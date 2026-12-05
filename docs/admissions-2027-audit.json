@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 143,
+    "schoolsWithCurrentRecords": 142,
     "schoolsWithCurrentDates": 128,
-    "schoolsWithOfficialCandidates": 146,
-    "currentListedDepartments": 1502,
+    "schoolsWithOfficialCandidates": 145,
+    "currentListedDepartments": 1637,
     "currentDepartmentsWithDates": 1002,
-    "confirmedRegistrationDeadlines": 1194,
+    "confirmedRegistrationDeadlines": 1196,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1417,18 +1417,17 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10290",
         "departmentCount": 18
       },
-      "siteCandidates": 1,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 0,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
-      "candidateSourceUrls": [
-        "https://yjs.cumtb.edu.cn/info/1013/16493.htm"
-      ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368184.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "已核对研招网招生单位代码 10290 及徐州校本部博士招生栏目。北京校区 2027 年招生简章归招生单位代码 11413，徐州校本部 2027 年简章待核实。",
+      "schoolAdmissionsIndex": "https://yz.cumt.edu.cn/index/bszs.htm"
     },
     {
       "slug": "cn-111",
@@ -1772,9 +1771,9 @@
         "departmentCount": 16
       },
       "siteCandidates": 16,
-      "sitesChecked": 16,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
+      "sitesChecked": 22,
+      "verifiedSchoolTimeItems": 7,
+      "verifiedCurrentDepartments": 16,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "https://yzb.hrbeu.edu.cn/2026/1111/c3261a353779/page.htm",
@@ -1784,7 +1783,9 @@
         "http://yzb.hrbeu.edu.cn/2026/1111/c3275a353779/page.htm",
         "http://yzb.hrbeu.edu.cn/2026/1111/c3275a353776/page.htm",
         "http://yzb.hrbeu.edu.cn/2026/1111/c3275a353770/page.htm",
-        "http://yzb.hrbeu.edu.cn/2026/1111/c3275a353773/page.htm"
+        "http://yzb.hrbeu.edu.cn/2026/1111/c3275a353773/page.htm",
+        "http://yzb.hrbeu.edu.cn/_upload/article/files/dd/9b/af011a8a48f681473027bfb1e4d5/cf50407f-e471-40f3-a219-19a525038e07.pdf",
+        "https://yzb.hrbeu.edu.cn/_upload/article/files/69/ec/49e12695466cab765c3b2c8dc491/5facc847-34f6-47f5-9642-d299725db0ea.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368091.dhtml",
@@ -2474,14 +2475,19 @@
         "departmentCount": 26
       },
       "siteCandidates": 9,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
+      "sitesChecked": 17,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 30,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368196.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjszs.njmu.edu.cn/2026/1204/c21032a311595/page.htm",
+        "https://yjszs.njmu.edu.cn/_upload/article/files/12/f0/c65af9f943fcb9d5ec74dbb6f778/f7674162-a4b4-4eff-8bb9-2bc0f122cc68.pdf",
+        "https://yjszs.njmu.edu.cn/_upload/article/files/73/93/328e04d2412786942579f6b3bf19/b26ffc1a-59c7-4656-9425-e0376e3b7f85.pdf"
+      ]
     },
     {
       "slug": "cn-169",
@@ -6070,14 +6076,17 @@
         "departmentCount": 22
       },
       "siteCandidates": 30,
-      "sitesChecked": 12,
+      "sitesChecked": 15,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
+      "verifiedCurrentDepartments": 23,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368439.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://gs.hainanu.edu.cn/info/1023/9182.htm"
+      ]
     },
     {
       "slug": "cn-505",
@@ -6716,15 +6725,39 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10019",
         "departmentCount": 19
       },
-      "siteCandidates": 3,
-      "sitesChecked": 8,
+      "siteCandidates": 22,
+      "sitesChecked": 30,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
+      "verifiedCurrentDepartments": 20,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367893.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://cab.cau.edu.cn/art/2026/10/22/art_48176_1142467.html",
+        "https://cast1.cau.edu.cn/art/2026/11/2/art_44406_1143908.html",
+        "https://cbs.cau.edu.cn/art/2026/10/30/art_8729_1143639.html",
+        "https://cem.cau.edu.cn/art/2026/10/28/art_56814_1143346.html",
+        "https://cgst.cau.edu.cn/art/2026/10/29/art_49907_1143465.html",
+        "https://ciee.cau.edu.cn/art/2026/10/23/art_50390_1142627.html",
+        "https://clst.cau.edu.cn/art/2026/10/28/art_31131_1143360.html",
+        "https://cm.cau.edu.cn/art/2026/11/6/art_25483_1144662.html",
+        "https://coe.cau.edu.cn/art/2026/10/30/art_39155_1143690.html",
+        "https://cohd.cau.edu.cn/art/2026/10/30/art_22198_1143598.html",
+        "https://cpp.cau.edu.cn/art/2026/10/28/art_25048_1143370.html",
+        "https://cvm.cau.edu.cn/art/2026/10/27/art_41942_1143200.html",
+        "https://dnh.cau.edu.cn/art/2026/10/30/art_36934_1143646.html",
+        "https://sci.cau.edu.cn/art/2026/10/27/art_40525_1143121.html",
+        "https://sils.cau.edu.cn/art/2026/11/11/art_57717_1145071.html",
+        "https://spxy.cau.edu.cn/art/2026/10/23/art_51298_1142515.html",
+        "https://water.cau.edu.cn/art/2026/11/2/art_45241_1143939.html",
+        "https://yt.cau.edu.cn/art/2026/10/29/art_43337_1143508.html",
+        "https://yyxy.cau.edu.cn/art/2026/10/23/art_3227_1142611.html",
+        "https://yz.cau.edu.cn/art/2026/10/23/art_41742_1142665.html",
+        "https://yz.cau.edu.cn/module/download/downfile.jsp?classid=0&filename=a720fdf9c55d406f8a54c256729ec5b8.xlsx",
+        "https://zihuan.cau.edu.cn/art/2026/11/2/art_49053_1143910.html"
+      ]
     },
     {
       "slug": "cn-558",
@@ -7037,14 +7070,18 @@
         "departmentCount": 37
       },
       "siteCandidates": 6,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 35,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367865.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjsh.ccmu.edu.cn/docs/2026-11/767701ada69d42bcb2e83d18fa868907.pdf",
+        "https://yjsh.ccmu.edu.cn/docs/2026-11/820c661b15614230aadc2c4d04aa4f17.pdf"
+      ]
     },
     {
       "slug": "cn-589",
@@ -7593,14 +7630,17 @@
         "departmentCount": 11
       },
       "siteCandidates": 5,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
+      "sitesChecked": 14,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 11,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367923.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjs.cumtb.edu.cn/2027nianzhongguokuangyedaxuebeijingboshizhaoshengjianzhang11.27.pdf"
+      ]
     },
     {
       "slug": "cn-1007",
