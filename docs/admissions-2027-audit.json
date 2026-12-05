@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 138,
-    "schoolsWithCurrentDates": 121,
-    "schoolsWithOfficialCandidates": 142,
-    "currentListedDepartments": 1239,
-    "currentDepartmentsWithDates": 916,
-    "confirmedRegistrationDeadlines": 1113,
+    "schoolsWithCurrentRecords": 139,
+    "schoolsWithCurrentDates": 123,
+    "schoolsWithOfficialCandidates": 143,
+    "currentListedDepartments": 1289,
+    "currentDepartmentsWithDates": 927,
+    "confirmedRegistrationDeadlines": 1124,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -339,13 +339,27 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10006",
         "departmentCount": 31
       },
-      "siteCandidates": 1,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 15,
+      "sitesChecked": 33,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 32,
+      "departmentsWithDates": 11,
       "candidateSourceUrls": [
-        "https://yzb.buaa.edu.cn/info/1036/3677.htm"
+        "https://yzb.buaa.edu.cn/info/1036/3677.htm",
+        "https://iai.buaa.edu.cn/info/1168/2032.htm",
+        "https://math.buaa.edu.cn/info/1058/5278.htm",
+        "https://me.buaa.edu.cn/info/1074/11737.htm",
+        "https://mse.buaa.edu.cn/info/1061/3194.htm",
+        "https://physics.buaa.edu.cn/info/1093/3084.htm",
+        "https://riae.buaa.edu.cn/info/1099/4159.htm",
+        "https://scse.buaa.edu.cn/info/1166/3401.htm",
+        "https://sem.buaa.edu.cn/info/1095/22066.htm",
+        "https://soft.buaa.edu.cn/info/1066/2444.htm",
+        "https://sse.buaa.edu.cn/info/1078/2871.htm",
+        "https://transportation.buaa.edu.cn/info/1152/6453.htm",
+        "https://yqgdxy.buaa.edu.cn/info/1093/2339.htm",
+        "https://yzb.buaa.edu.cn/info/1002/3701.htm",
+        "https://yzb.buaa.edu.cn/xlbs/zymlcx.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367883.dhtml",
@@ -1787,15 +1801,18 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10272",
         "departmentCount": 17
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 18,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368143.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://gs.sufe.edu.cn/Home/Detail/8083"
+      ]
     },
     {
       "slug": "cn-131",
