@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 99,
-    "schoolsWithCurrentDates": 91,
+    "schoolsWithCurrentRecords": 101,
+    "schoolsWithCurrentDates": 93,
     "schoolsWithOfficialCandidates": 128,
-    "currentListedDepartments": 617,
-    "currentDepartmentsWithDates": 410,
-    "confirmedRegistrationDeadlines": 511
+    "currentListedDepartments": 658,
+    "currentDepartmentsWithDates": 437,
+    "confirmedRegistrationDeadlines": 540
   },
   "checks": [
     {
@@ -666,8 +666,8 @@
       "siteCandidates": 1,
       "sitesChecked": 10,
       "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 27,
+      "departmentsWithDates": 27,
       "candidateSourceUrls": [
         "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
       ]
@@ -2810,8 +2810,8 @@
       },
       "siteCandidates": 8,
       "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 14,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "https://yz.gdufs.edu.cn/info/1009/3386.htm",
@@ -3336,7 +3336,7 @@
       },
       "siteCandidates": 3,
       "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [

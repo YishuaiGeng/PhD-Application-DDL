@@ -3341,7 +3341,494 @@
           }
         }
       ],
-      "departments": [],
+      "departments": [
+        {
+          "name": "天津医科大学基础医学院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "硕博连读及申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学朱宪彝纪念医院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "硕博连读及申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学生物医学工程与技术学院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "硕博连读及申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学第二医院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "硕博连读及申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学总医院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "硕博连读及申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学精神卫生中心",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学医学技术学部",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "硕博连读及申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学眼科临床学院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学眼科医院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学肿瘤医院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "硕博连读及申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学口腔医学院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学公共卫生学院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "硕博连读及申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学附属南开医院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "硕博连读及申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学药学院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "硕博连读及申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学护理学院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "硕博连读及申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "开滦总医院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学第一中心医院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学附属第二人民医院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学人民医院临床学院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学附属环湖医院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学附属第四中心医院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "江南大学",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学骨科临床学院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学三中心临床学院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "新乡医学院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津医科大学中心妇产科临床学院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        },
+        {
+          "name": "天津市蓟州区人民医院",
+          "source": {
+            "title": "天津医科大学2027年招收全日制博士研究生专业及导师查询表",
+            "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+          },
+          "windows": [
+            {
+              "label": "申请考核首次网报与材料提交",
+              "start": "2026-11-12",
+              "end": "2026-11-19T17:00:00+08:00",
+              "source": {
+                "title": "天津医科大学2027年全日制博士研究生招生章程",
+                "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+              }
+            }
+          ]
+        }
+      ],
       "notice": {
         "title": "天津医科大学2027年全日制博士研究生招生章程",
         "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
@@ -9813,6 +10300,162 @@
         "url": "https://yjsy.gzucm.edu.cn/info/1005/20036.htm"
       }
     },
+    "cn-290": {
+      "windows": [
+        {
+          "label": "硕博连读申请提交截止",
+          "source": {
+            "title": "广东外语外贸大学关于2027年招收硕博连读攻读博士学位研究生的通知",
+            "url": "https://yz.gdufs.edu.cn/info/1009/3366.htm"
+          },
+          "end": "2026-11-24T17:00:00+08:00",
+          "note": "按通知向对应招生单位递交申请。"
+        },
+        {
+          "label": "硕博连读网上缴费",
+          "source": {
+            "title": "广东外语外贸大学关于2027年招收硕博连读攻读博士学位研究生的通知",
+            "url": "https://yz.gdufs.edu.cn/info/1009/3366.htm"
+          },
+          "start": "2026-11-20T09:00:00+08:00",
+          "end": "2026-11-24T17:00:00+08:00",
+          "kind": "payment",
+          "note": "每天 09:00 至 17:00。"
+        }
+      ],
+      "departments": [
+        {
+          "code": "002",
+          "name": "经济贸易学院",
+          "source": {
+            "title": "广东外语外贸大学2027年博士研究生招生专业目录",
+            "url": "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "015",
+          "name": "广东国际战略研究院",
+          "source": {
+            "title": "广东外语外贸大学2027年博士研究生招生专业目录",
+            "url": "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "020",
+          "name": "金融学院",
+          "source": {
+            "title": "广东外语外贸大学2027年博士研究生招生专业目录",
+            "url": "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "008",
+          "name": "法学院",
+          "source": {
+            "title": "广东外语外贸大学2027年博士研究生招生专业目录",
+            "url": "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "001",
+          "name": "英语语言文化学院",
+          "source": {
+            "title": "广东外语外贸大学2027年博士研究生招生专业目录",
+            "url": "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "003",
+          "name": "国际商务英语学院",
+          "source": {
+            "title": "广东外语外贸大学2027年博士研究生招生专业目录",
+            "url": "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "005",
+          "name": "西方语言文化学院",
+          "source": {
+            "title": "广东外语外贸大学2027年博士研究生招生专业目录",
+            "url": "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "006",
+          "name": "东南亚学院（东南亚研究院）",
+          "source": {
+            "title": "广东外语外贸大学2027年博士研究生招生专业目录",
+            "url": "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "010",
+          "name": "高级翻译学院",
+          "source": {
+            "title": "广东外语外贸大学2027年博士研究生招生专业目录",
+            "url": "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "012",
+          "name": "外国语言学及应用语言学研究中心",
+          "source": {
+            "title": "广东外语外贸大学2027年博士研究生招生专业目录",
+            "url": "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "019",
+          "name": "新闻与传播学院",
+          "source": {
+            "title": "广东外语外贸大学2027年博士研究生招生专业目录",
+            "url": "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "022",
+          "name": "区域国别学院（区域国别研究院）",
+          "source": {
+            "title": "广东外语外贸大学2027年博士研究生招生专业目录",
+            "url": "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "024",
+          "name": "日语语言文化学院（东方学研究院）",
+          "source": {
+            "title": "广东外语外贸大学2027年博士研究生招生专业目录",
+            "url": "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "027",
+          "name": "亚非语言文化学院",
+          "source": {
+            "title": "广东外语外贸大学2027年博士研究生招生专业目录",
+            "url": "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm"
+          },
+          "windows": []
+        }
+      ],
+      "notice": {
+        "title": "广东外语外贸大学2027年博士研究生招生简章",
+        "url": "https://yz.gdufs.edu.cn/info/1009/3316.htm"
+      }
+    },
     "cn-311": {
       "windows": [
         {
@@ -10468,6 +11111,43 @@
       "notice": {
         "title": "西安建筑科技大学2027年学术学位博士研究生招生简章及专业目录",
         "url": "https://yzb.xauat.edu.cn/info/1020/8297.htm"
+      }
+    },
+    "cn-352": {
+      "windows": [
+        {
+          "label": "第一批申请考核与硕博连读网上报名缴费",
+          "source": {
+            "title": "西安科技大学2027年第一批学术学位博士研究生申请考核、硕博连读招生公告",
+            "url": "https://yjs.xust.edu.cn/info/1153/7767.htm"
+          },
+          "start": "2026-12-01",
+          "end": "2026-12-05",
+          "note": "适用于学院通知的合格考生。"
+        },
+        {
+          "label": "第一批申请考核与硕博连读材料提交",
+          "source": {
+            "title": "西安科技大学2027年第一批学术学位博士研究生申请考核、硕博连读招生公告",
+            "url": "https://yjs.xust.edu.cn/info/1153/7767.htm"
+          },
+          "kind": "materials",
+          "note": "公告要求于 2026 年 11 月 28 日之前递交报考学院。"
+        },
+        {
+          "label": "学术学位博士普通招考报名预告",
+          "source": {
+            "title": "西安科技大学2027年学术学位博士研究生招生章程",
+            "url": "https://yjs.xust.edu.cn/info/1153/7776.htm"
+          },
+          "tentative": true,
+          "note": "章程安排在 2027 年 4 月，具体日期及报名要求以学校公告为准。"
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "西安科技大学2027年学术学位博士研究生招生章程",
+        "url": "https://yjs.xust.edu.cn/info/1153/7776.htm"
       }
     },
     "cn-361": {
