@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 123,
-    "schoolsWithCurrentDates": 113,
+    "schoolsWithCurrentRecords": 127,
+    "schoolsWithCurrentDates": 115,
     "schoolsWithOfficialCandidates": 133,
-    "currentListedDepartments": 1107,
-    "currentDepartmentsWithDates": 809,
-    "confirmedRegistrationDeadlines": 1013
+    "currentListedDepartments": 1122,
+    "currentDepartmentsWithDates": 822,
+    "confirmedRegistrationDeadlines": 1014
   },
   "checks": [
     {
@@ -1306,8 +1306,8 @@
         "departmentCount": 16
       },
       "siteCandidates": 16,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
+      "sitesChecked": 16,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -1316,7 +1316,9 @@
         "https://yzb.hrbeu.edu.cn/2026/1116/c3261a353903/page.htm",
         "https://yzb.hrbeu.edu.cn/2026/1111/c3261a353773/page.htm",
         "http://yzb.hrbeu.edu.cn/2026/1111/c3275a353779/page.htm",
-        "http://yzb.hrbeu.edu.cn/2026/1111/c3275a353776/page.htm"
+        "http://yzb.hrbeu.edu.cn/2026/1111/c3275a353776/page.htm",
+        "http://yzb.hrbeu.edu.cn/2026/1111/c3275a353770/page.htm",
+        "http://yzb.hrbeu.edu.cn/2026/1111/c3275a353773/page.htm"
       ]
     },
     {
@@ -2185,8 +2187,8 @@
         "departmentCount": 4
       },
       "siteCandidates": 2,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 0,
+      "sitesChecked": 8,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -3719,13 +3721,31 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10530",
         "departmentCount": 15
       },
-      "siteCandidates": 1,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 19,
+      "sitesChecked": 44,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 15,
+      "departmentsWithDates": 13,
       "candidateSourceUrls": [
-        "https://yjsc.xtu.edu.cn:443/info/1087/10409.htm"
+        "https://yjsc.xtu.edu.cn:443/info/1087/10409.htm",
+        "https://aei.xtu.edu.cn/info/1040/5802.htm",
+        "https://bqsy.xtu.edu.cn/info/1014/4033.htm",
+        "https://business.xtu.edu.cn/index.jsp?cc=czhaoshengjy&cd=news&ac=view&id=202611040001",
+        "https://clxy.xtu.edu.cn/info/1003/10807.htm",
+        "https://fxxb.xtu.edu.cn/info/1091/8125.htm",
+        "https://glxy.xtu.edu.cn/info/1060/6249.htm",
+        "https://hgxy.xtu.edu.cn/info/1089/6990.htm",
+        "https://hjzy.xtu.edu.cn/info/1003/7395.htm",
+        "https://hxxy.xtu.edu.cn/info/1029/7629.htm",
+        "https://jwxy.xtu.edu.cn/info/1023/5211.htm",
+        "https://jxgc.xtu.edu.cn/info/1076/6103.htm",
+        "https://math.xtu.edu.cn/info/1059/5767.htm",
+        "https://mks.xtu.edu.cn/info/1045/5957.htm",
+        "https://wlxy.xtu.edu.cn/info/1089/4106.htm",
+        "https://wxy.xtu.edu.cn/info/1054/12898.htm",
+        "https://yjsc.xtu.edu.cn/info/1087/10409.htm",
+        "https://yjsc.xtu.edu.cn/info/1088/10325.htm",
+        "https://yjsc.xtu.edu.cn/info/1088/10370.htm"
       ]
     },
     {
@@ -4719,8 +4739,8 @@
         "departmentCount": 13
       },
       "siteCandidates": 1,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
