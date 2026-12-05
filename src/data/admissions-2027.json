@@ -19853,9 +19853,429 @@
           },
           "start": "2026-12-03",
           "end": "2026-12-16"
+        },
+        {
+          "label": "申请审核制纸质申请材料邮寄",
+          "source": {
+            "title": "延边大学2027年博士研究生申请审核制报考公告",
+            "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+          },
+          "end": "2026-12-14",
+          "kind": "materials",
+          "note": "材料须通过 EMS 寄至学科所在学院。"
+        },
+        {
+          "label": "申请审核制资格审核",
+          "source": {
+            "title": "延边大学2027年博士研究生申请审核制报考公告",
+            "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+          },
+          "start": "2026-12-17",
+          "end": "2026-12-23",
+          "kind": "review"
+        },
+        {
+          "label": "申请审核制综合考核",
+          "source": {
+            "title": "延边大学2027年博士研究生申请审核制报考公告",
+            "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+          },
+          "start": "2026-12-17",
+          "end": "2026-12-23",
+          "kind": "review",
+          "note": "具体考核日期由学科确定并通知考生。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "理学院",
+          "windows": [
+            {
+              "label": "申请审核制网上报名",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16"
+            },
+            {
+              "label": "申请审核制纸质申请材料邮寄",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "end": "2026-12-14",
+              "kind": "materials",
+              "note": "材料须通过 EMS 寄至学科所在学院。"
+            },
+            {
+              "label": "申请审核制资格审核",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核制综合考核",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review",
+              "note": "具体考核日期由学科确定并通知考生。"
+            },
+            {
+              "label": "学科招生目录【070200 物理学】",
+              "source": {
+                "title": "延边大学【070200 物理学】2027年博士研究生招生专业目录",
+                "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779151"
+              },
+              "kind": "review"
+            },
+            {
+              "label": "学科招生目录【070300 化学】",
+              "source": {
+                "title": "延边大学【070300 化学】2027年博士研究生招生专业目录",
+                "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779152"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "延边大学2027年博士研究生招生专业目录",
+            "url": "https://grad.ybu.edu.cn/info/1187/6841.htm"
+          },
+          "code": "001"
+        },
+        {
+          "name": "人文社会科学学院",
+          "windows": [
+            {
+              "label": "申请审核制网上报名",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16"
+            },
+            {
+              "label": "申请审核制纸质申请材料邮寄",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "end": "2026-12-14",
+              "kind": "materials",
+              "note": "材料须通过 EMS 寄至学科所在学院。"
+            },
+            {
+              "label": "申请审核制资格审核",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核制综合考核",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review",
+              "note": "具体考核日期由学科确定并通知考生。"
+            },
+            {
+              "label": "学科招生目录【0304J7 中华民族共同体学】",
+              "source": {
+                "title": "延边大学【0304J7 中华民族共同体学】2027年博士研究生招生专业目录",
+                "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779147"
+              },
+              "kind": "review"
+            },
+            {
+              "label": "学科招生目录【030400 民族学】",
+              "source": {
+                "title": "延边大学【030400 民族学】2027年博士研究生招生专业目录",
+                "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779148"
+              },
+              "kind": "review"
+            },
+            {
+              "label": "学科招生目录【060300 世界史】",
+              "source": {
+                "title": "延边大学【060300 世界史】2027年博士研究生招生专业目录",
+                "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779150"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "延边大学2027年博士研究生招生专业目录",
+            "url": "https://grad.ybu.edu.cn/info/1187/6841.htm"
+          },
+          "code": "005"
+        },
+        {
+          "name": "外国语学院",
+          "windows": [
+            {
+              "label": "申请审核制网上报名",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16"
+            },
+            {
+              "label": "申请审核制纸质申请材料邮寄",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "end": "2026-12-14",
+              "kind": "materials",
+              "note": "材料须通过 EMS 寄至学科所在学院。"
+            },
+            {
+              "label": "申请审核制资格审核",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核制综合考核",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review",
+              "note": "具体考核日期由学科确定并通知考生。"
+            },
+            {
+              "label": "学科招生目录【050200 外国语言文学】",
+              "source": {
+                "title": "延边大学【050200 外国语言文学】2027年博士研究生招生专业目录",
+                "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779149"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "延边大学2027年博士研究生招生专业目录",
+            "url": "https://grad.ybu.edu.cn/info/1187/6841.htm"
+          },
+          "code": "007"
+        },
+        {
+          "name": "医学院",
+          "windows": [
+            {
+              "label": "申请审核制网上报名",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16"
+            },
+            {
+              "label": "申请审核制纸质申请材料邮寄",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "end": "2026-12-14",
+              "kind": "materials",
+              "note": "材料须通过 EMS 寄至学科所在学院。"
+            },
+            {
+              "label": "申请审核制资格审核",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核制综合考核",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review",
+              "note": "具体考核日期由学科确定并通知考生。"
+            },
+            {
+              "label": "学科招生目录【071000 生物学】",
+              "source": {
+                "title": "延边大学【071000 生物学】2027年博士研究生招生专业目录",
+                "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779153"
+              },
+              "kind": "review"
+            },
+            {
+              "label": "学科招生目录【100100 基础医学】",
+              "source": {
+                "title": "延边大学【100100 基础医学】2027年博士研究生招生专业目录",
+                "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779155"
+              },
+              "kind": "review"
+            },
+            {
+              "label": "学科招生目录【100200 临床医学】",
+              "source": {
+                "title": "延边大学【100200 临床医学】2027年博士研究生招生专业目录",
+                "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779156"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "延边大学2027年博士研究生招生专业目录",
+            "url": "https://grad.ybu.edu.cn/info/1187/6841.htm"
+          },
+          "code": "011"
+        },
+        {
+          "name": "农学院",
+          "windows": [
+            {
+              "label": "申请审核制网上报名",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16"
+            },
+            {
+              "label": "申请审核制纸质申请材料邮寄",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "end": "2026-12-14",
+              "kind": "materials",
+              "note": "材料须通过 EMS 寄至学科所在学院。"
+            },
+            {
+              "label": "申请审核制资格审核",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核制综合考核",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review",
+              "note": "具体考核日期由学科确定并通知考生。"
+            },
+            {
+              "label": "学科招生目录【090500 畜牧学】",
+              "source": {
+                "title": "延边大学【090500 畜牧学】2027年博士研究生招生专业目录",
+                "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779154"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "延边大学2027年博士研究生招生专业目录",
+            "url": "https://grad.ybu.edu.cn/info/1187/6841.htm"
+          },
+          "code": "012"
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "申请审核制网上报名",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16"
+            },
+            {
+              "label": "申请审核制纸质申请材料邮寄",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "end": "2026-12-14",
+              "kind": "materials",
+              "note": "材料须通过 EMS 寄至学科所在学院。"
+            },
+            {
+              "label": "申请审核制资格审核",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核制综合考核",
+              "source": {
+                "title": "延边大学2027年博士研究生申请审核制报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review",
+              "note": "具体考核日期由学科确定并通知考生。"
+            },
+            {
+              "label": "学科招生目录【100700 药学】",
+              "source": {
+                "title": "延边大学【100700 药学】2027年博士研究生招生专业目录",
+                "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779157"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "延边大学2027年博士研究生招生专业目录",
+            "url": "https://grad.ybu.edu.cn/info/1187/6841.htm"
+          },
+          "code": "018"
+        }
+      ]
     },
     "cn-131": {
       "notice": {

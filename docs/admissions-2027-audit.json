@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 145,
     "schoolsWithCurrentDates": 131,
     "schoolsWithOfficialCandidates": 147,
-    "currentListedDepartments": 1905,
-    "currentDepartmentsWithDates": 1251,
-    "confirmedRegistrationDeadlines": 1537,
+    "currentListedDepartments": 1911,
+    "currentDepartmentsWithDates": 1257,
+    "confirmedRegistrationDeadlines": 1543,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1988,14 +1988,29 @@
         "departmentCount": 6
       },
       "siteCandidates": 15,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "sitesChecked": 25,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 6,
+      "departmentsWithDates": 6,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368055.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://grad.ybu.edu.cn/info/1187/6838.htm",
+        "https://grad.ybu.edu.cn/info/1187/6841.htm",
+        "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779147",
+        "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779148",
+        "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779149",
+        "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779150",
+        "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779151",
+        "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779152",
+        "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779153",
+        "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779154",
+        "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779155",
+        "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779156",
+        "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779157"
+      ]
     },
     {
       "slug": "cn-130",
