@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 110,
-    "schoolsWithCurrentDates": 102,
+    "schoolsWithCurrentRecords": 111,
+    "schoolsWithCurrentDates": 104,
     "schoolsWithOfficialCandidates": 131,
-    "currentListedDepartments": 895,
-    "currentDepartmentsWithDates": 672,
-    "confirmedRegistrationDeadlines": 852
+    "currentListedDepartments": 970,
+    "currentDepartmentsWithDates": 734,
+    "confirmedRegistrationDeadlines": 917
   },
   "checks": [
     {
@@ -756,8 +756,8 @@
       "siteCandidates": 3,
       "sitesChecked": 12,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 16,
+      "departmentsWithDates": 16,
       "candidateSourceUrls": [
         "http://yz.jiangnan.edu.cn/info/1010/3894.htm",
         "http://yz.jiangnan.edu.cn/info/1011/3900.htm",
@@ -932,8 +932,8 @@
       "siteCandidates": 1,
       "sitesChecked": 10,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 45,
+      "departmentsWithDates": 39,
       "candidateSourceUrls": [
         "https://zs.xmu.edu.cn/info/1174/37382.htm"
       ]
@@ -1862,9 +1862,9 @@
       },
       "siteCandidates": 17,
       "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 14,
+      "departmentsWithDates": 7,
       "candidateSourceUrls": [
         "https://grs.jxufe.edu.cn/news-show-4489.html",
         "https://grs.jxufe.edu.cn/news-show-4487.html",
@@ -5997,7 +5997,7 @@
       },
       "siteCandidates": 1,
       "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 1,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
