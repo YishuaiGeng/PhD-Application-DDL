@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 121,
-    "schoolsWithCurrentDates": 112,
-    "schoolsWithOfficialCandidates": 132,
-    "currentListedDepartments": 1057,
-    "currentDepartmentsWithDates": 806,
-    "confirmedRegistrationDeadlines": 1010
+    "schoolsWithCurrentRecords": 123,
+    "schoolsWithCurrentDates": 113,
+    "schoolsWithOfficialCandidates": 133,
+    "currentListedDepartments": 1107,
+    "currentDepartmentsWithDates": 809,
+    "confirmedRegistrationDeadlines": 1013
   },
   "checks": [
     {
@@ -66,10 +66,14 @@
         "departmentCount": 19
       },
       "siteCandidates": 4,
-      "sitesChecked": 6,
-      "verifiedSchoolTimeItems": 1,
+      "sitesChecked": 8,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "departmentsWithDates": 0,
+      "candidateSourceUrls": [
+        "https://grs.dlmu.edu.cn/info/1103/34851.htm",
+        "https://grs.dlmu.edu.cn/info/1103/34861.htm"
+      ]
     },
     {
       "slug": "cn-34",
@@ -310,11 +314,38 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10140",
         "departmentCount": 22
       },
-      "siteCandidates": 7,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "siteCandidates": 25,
+      "sitesChecked": 36,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 22,
+      "departmentsWithDates": 2,
+      "candidateSourceUrls": [
+        "https://ceri.lnu.edu.cn/info/1123/3043.htm",
+        "https://cfs.lnu.edu.cn/info/10384/71967.htm",
+        "https://chem.lnu.edu.cn/info/13616/66888.htm",
+        "https://chinese.lnu.edu.cn/info/10251/71788.htm",
+        "https://coba.lnu.edu.cn/info/1185/5039.htm",
+        "https://envi.lnu.edu.cn/info/10594/64573.htm",
+        "https://gdjyyjs.lnu.edu.cn/info/1027/1976.htm",
+        "https://gjgx.lnu.edu.cn/info/12685/71840.htm",
+        "https://grs.lnu.edu.cn/27bszsml.pdf",
+        "https://grs.lnu.edu.cn/info/12168/71944.htm",
+        "https://grs.lnu.edu.cn/info/12168/71947.htm",
+        "https://grs.lnu.edu.cn/info/12168/71954.htm",
+        "https://jmxy.lnu.edu.cn/info/1074/2869.htm",
+        "https://law.lnu.edu.cn/info/1093/2957.htm",
+        "https://lier.lnu.edu.cn/info/1043/2157.htm",
+        "https://lifesci.lnu.edu.cn/info/13949/65610.htm",
+        "https://lsxb.lnu.edu.cn/info/14279/2012.htm",
+        "https://marx.lnu.edu.cn/info/1008/2847.htm",
+        "https://ms.lnu.edu.cn/info/1034/1745.htm",
+        "https://phil.lnu.edu.cn/info/11825/64222.htm",
+        "https://phys.lnu.edu.cn/info/10301/67961.htm",
+        "https://pm.lnu.edu.cn/info/14258/70405.htm",
+        "https://sist.lnu.edu.cn/info/13544/2739.htm",
+        "https://xwycb.lnu.edu.cn/info/14083/65263.htm",
+        "https://yxy.lnu.edu.cn/info/10694/77203.htm"
+      ]
     },
     {
       "slug": "cn-51",
@@ -482,11 +513,14 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10358",
         "departmentCount": 32
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "siteCandidates": 1,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 9,
+      "departmentsWithDates": 0,
+      "candidateSourceUrls": [
+        "https://yz.ustc.edu.cn/article/2862/177?num=-1"
+      ]
     },
     {
       "slug": "cn-67",
@@ -1511,16 +1545,17 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10255",
         "departmentCount": 14
       },
-      "siteCandidates": 4,
-      "sitesChecked": 12,
+      "siteCandidates": 5,
+      "sitesChecked": 14,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
+      "verifiedCurrentDepartments": 14,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "https://yjszs.dhu.edu.cn/2027nbsyjszszyml/list.htm",
         "https://yjszs.dhu.edu.cn/2026/1203/c7126a386120/page.htm",
         "https://yjszs.dhu.edu.cn/2026/1203/c7126a386099/page.htm",
-        "https://yjszs.dhu.edu.cn/2026/1203/c8891a386099/page.htm"
+        "https://yjszs.dhu.edu.cn/2026/1203/c8891a386099/page.htm",
+        "https://yzbm.dhu.edu.cn/zsml/bszsml/index/2027"
       ]
     },
     {
@@ -1998,16 +2033,17 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10637",
         "departmentCount": 5
       },
-      "siteCandidates": 4,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 5,
+      "sitesChecked": 14,
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 5,
+      "departmentsWithDates": 1,
       "candidateSourceUrls": [
         "https://graduate.cqnu.edu.cn/info/10637/103887.htm",
         "https://graduate.cqnu.edu.cn/info/10637/103837.htm",
         "https://graduate.cqnu.edu.cn/info/10671/103838.htm",
-        "https://graduate.cqnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1609074132&wbfileid=D0577980589E54A2ECB67DE6BCE7C89E"
+        "https://graduate.cqnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1609074132&wbfileid=D0577980589E54A2ECB67DE6BCE7C89E",
+        "https://smkx.cqnu.edu.cn/info/1062/6068.htm"
       ]
     },
     {
