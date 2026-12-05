@@ -1105,7 +1105,651 @@
           }
         }
       ],
-      "departments": [],
+      "departments": [
+        {
+          "code": "102",
+          "name": "外国语言文学学院",
+          "source": {
+            "title": "外国语言文学学院2027年普通招考博士研究生实施细则",
+            "url": "https://fls.whu.edu.cn/info/1008/59291.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "103",
+          "name": "新闻与传播学院",
+          "source": {
+            "title": "新闻与传播学院2027年普通招考博士研究生实施细则",
+            "url": "https://journal.whu.edu.cn/20261102vbxm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "新闻与传播学院2027年普通招考博士研究生实施细则",
+                "url": "https://journal.whu.edu.cn/20261102vbxm"
+              },
+              "start": "2026-10-27",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "104",
+          "name": "信息管理学院",
+          "source": {
+            "title": "信息管理学院2027年普通招考博士研究生实施细则",
+            "url": "https://sim.whu.edu.cn/info/6011/117252.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "信息管理学院2027年普通招考博士研究生实施细则",
+                "url": "https://sim.whu.edu.cn/info/6011/117252.htm"
+              },
+              "start": "2026-10-27",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "105",
+          "name": "经济与管理学院",
+          "source": {
+            "title": "经济与管理学院2027年普通招考博士研究生实施细则",
+            "url": "https://ems.whu.edu.cn/info/2016/311331.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "106",
+          "name": "法学院",
+          "source": {
+            "title": "法学院2027年普通招考博士研究生实施细则",
+            "url": "https://golaw.whu.edu.cn/info/1004/14837.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "法学院2027年普通招考博士研究生实施细则",
+                "url": "https://golaw.whu.edu.cn/info/1004/14837.htm"
+              }
+            }
+          ]
+        },
+        {
+          "code": "111",
+          "name": "文学院",
+          "source": {
+            "title": "文学院2027年普通招考博士研究生实施细则",
+            "url": "https://chinese.whu.edu.cn/info/1060/34651.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "112",
+          "name": "历史学院",
+          "source": {
+            "title": "历史学院2027年普通招考博士研究生实施细则",
+            "url": "https://history.whu.edu.cn/info/1053/36901.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "113",
+          "name": "哲学学院",
+          "source": {
+            "title": "哲学学院2027年普通招考博士研究生实施细则",
+            "url": "https://philosophy.whu.edu.cn/info/1049/136601.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "哲学学院2027年普通招考博士研究生实施细则",
+                "url": "https://philosophy.whu.edu.cn/info/1049/136601.htm"
+              },
+              "start": "2026-10-28",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "114",
+          "name": "艺术学院",
+          "source": {
+            "title": "艺术学院2027年普通招考博士研究生实施细则",
+            "url": "https://art.whu.edu.cn/info/1531/18901.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "115",
+          "name": "政治与公共管理学院",
+          "source": {
+            "title": "政治与公共管理学院2027年普通招考博士研究生实施细则",
+            "url": "https://pspa.whu.edu.cn/info/1118/68251.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "政治与公共管理学院2027年普通招考博士研究生实施细则",
+                "url": "https://pspa.whu.edu.cn/info/1118/68251.htm"
+              },
+              "start": "2026-11-06",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "117",
+          "name": "社会学院",
+          "source": {
+            "title": "社会学院2027年普通招考博士研究生实施细则",
+            "url": "https://shxy.whu.edu.cn/info/1061/75832.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "社会学院2027年普通招考博士研究生实施细则",
+                "url": "https://shxy.whu.edu.cn/info/1061/75832.htm"
+              }
+            }
+          ]
+        },
+        {
+          "code": "118",
+          "name": "马克思主义学院",
+          "source": {
+            "title": "马克思主义学院2027年普通招考博士研究生实施细则",
+            "url": "https://marx.whu.edu.cn/info/1221/62571.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "马克思主义学院2027年普通招考博士研究生实施细则",
+                "url": "https://marx.whu.edu.cn/info/1221/62571.htm"
+              },
+              "start": "2026-10-27T09:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "201",
+          "name": "数学与统计学院",
+          "source": {
+            "title": "数学与统计学院2027年普通招考博士研究生实施细则",
+            "url": "https://maths.whu.edu.cn/info/1020/171442.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "数学与统计学院2027年普通招考博士研究生实施细则",
+                "url": "https://maths.whu.edu.cn/info/1020/171442.htm"
+              },
+              "start": "2026-11-13"
+            }
+          ]
+        },
+        {
+          "code": "202",
+          "name": "物理科学与技术学院",
+          "source": {
+            "title": "物理科学与技术学院2027年普通招考博士研究生实施细则",
+            "url": "https://physics.whu.edu.cn/info/1237/76251.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "物理科学与技术学院2027年普通招考博士研究生实施细则",
+                "url": "https://physics.whu.edu.cn/info/1237/76251.htm"
+              },
+              "start": "2026-11-09",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "203",
+          "name": "化学与分子科学学院",
+          "source": {
+            "title": "化学与分子科学学院2027年普通招考博士研究生实施细则",
+            "url": "https://chem.whu.edu.cn/info/1860/78691.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "化学与分子科学学院2027年普通招考博士研究生实施细则",
+                "url": "https://chem.whu.edu.cn/info/1860/78691.htm"
+              },
+              "start": "2026-10-28",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "204",
+          "name": "生命科学学院",
+          "source": {
+            "title": "生命科学学院2027年普通招考博士研究生实施细则",
+            "url": "https://bio.whu.edu.cn/info/1577/119966.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "205",
+          "name": "资源与环境科学学院",
+          "source": {
+            "title": "资源与环境科学学院2027年普通招考博士研究生实施细则",
+            "url": "https://sres.whu.edu.cn/info/3281/346901.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "206",
+          "name": "水利水电学院",
+          "source": {
+            "title": "水利水电学院2027年普通招考博士研究生实施细则",
+            "url": "https://swrh.whu.edu.cn/info/1041/117271.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "207",
+          "name": "电气与自动化学院",
+          "source": {
+            "title": "电气与自动化学院2027年普通招考博士研究生实施细则",
+            "url": "https://eea.whu.edu.cn/info/1052/86281.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "电气与自动化学院2027年普通招考博士研究生实施细则",
+                "url": "https://eea.whu.edu.cn/info/1052/86281.htm"
+              },
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "208",
+          "name": "动力与机械学院",
+          "source": {
+            "title": "动力与机械学院2027年普通招考博士研究生实施细则",
+            "url": "https://pmc.whu.edu.cn/info/1089/175751.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "动力与机械学院2027年普通招考博士研究生实施细则",
+                "url": "https://pmc.whu.edu.cn/info/1089/175751.htm"
+              },
+              "start": "2026-10-28",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "209",
+          "name": "城市设计学院",
+          "source": {
+            "title": "城市设计学院2027年普通招考博士研究生实施细则",
+            "url": "https://sud.whu.edu.cn/info/1521/52251.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "210",
+          "name": "土木建筑工程学院",
+          "source": {
+            "title": "土木建筑工程学院2027年普通招考博士研究生实施细则",
+            "url": "https://civ.whu.edu.cn/info/1188/72921.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "土木建筑工程学院2027年普通招考博士研究生实施细则",
+                "url": "https://civ.whu.edu.cn/info/1188/72921.htm"
+              }
+            }
+          ]
+        },
+        {
+          "code": "211",
+          "name": "计算机学院",
+          "source": {
+            "title": "计算机学院2027年普通招考博士研究生实施细则",
+            "url": "https://cs.whu.edu.cn/info/1055/68001.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网报及外语免试材料提交",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "计算机学院2027年普通招考博士研究生实施细则",
+                "url": "https://cs.whu.edu.cn/info/1055/68001.htm"
+              },
+              "start": "2026-10-28",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "212",
+          "name": "电子信息学院",
+          "source": {
+            "title": "电子信息学院2027年普通招考博士研究生实施细则",
+            "url": "https://eis.whu.edu.cn/info/1921/71611.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "213",
+          "name": "遥感信息工程学院",
+          "source": {
+            "title": "遥感信息工程学院2027年普通招考博士研究生实施细则",
+            "url": "https://rsgis.whu.edu.cn/info/1083/116480.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "遥感信息工程学院2027年普通招考博士研究生实施细则",
+                "url": "https://rsgis.whu.edu.cn/info/1083/116480.htm"
+              },
+              "start": "2026-10-27",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "214",
+          "name": "测绘学院",
+          "source": {
+            "title": "测绘学院2027年普通招考博士研究生实施细则",
+            "url": "https://www.sgg.whu.edu.cn/info/1380/46701.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "221",
+          "name": "国家网络安全学院",
+          "source": {
+            "title": "国家网络安全学院2027年普通招考博士研究生实施细则",
+            "url": "https://cse.whu.edu.cn/info/2501/50901.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "222",
+          "name": "人工智能学院",
+          "source": {
+            "title": "人工智能学院2027年普通招考博士研究生实施细则",
+            "url": "https://sai.whu.edu.cn/info/1601/23191.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "人工智能学院2027年普通招考博士研究生实施细则",
+                "url": "https://sai.whu.edu.cn/info/1601/23191.htm"
+              },
+              "start": "2026-10-27",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "223",
+          "name": "国家卓越工程师学院",
+          "source": {
+            "title": "国家卓越工程师学院2027年普通招考博士研究生实施细则",
+            "url": "https://ncee.whu.edu.cn/info/1141/10161.htm"
+          },
+          "windows": [
+            {
+              "label": "卓工博士专项网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "国家卓越工程师学院2027年普通招考博士研究生实施细则",
+                "url": "https://ncee.whu.edu.cn/info/1141/10161.htm"
+              },
+              "start": "2026-10-27",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "225",
+          "name": "地球与空间科学技术学院",
+          "source": {
+            "title": "地球与空间科学技术学院2027年普通招考博士研究生实施细则",
+            "url": "https://esst.whu.edu.cn/info/1481/18581.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "226",
+          "name": "机器人学院",
+          "source": {
+            "title": "机器人学院2027年普通招考博士研究生实施细则",
+            "url": "https://robotics.whu.edu.cn/info/1371/8121.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "机器人学院2027年普通招考博士研究生实施细则",
+                "url": "https://robotics.whu.edu.cn/info/1371/8121.htm"
+              },
+              "start": "2026-10-27",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "227",
+          "name": "集成电路学院",
+          "source": {
+            "title": "集成电路学院2027年普通招考博士研究生实施细则",
+            "url": "https://ic.whu.edu.cn/info/1441/6141.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "集成电路学院2027年普通招考博士研究生实施细则",
+                "url": "https://ic.whu.edu.cn/info/1441/6141.htm"
+              },
+              "start": "2026-10-28",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "301",
+          "name": "基础医学院",
+          "source": {
+            "title": "基础医学院2027年普通招考博士研究生实施细则",
+            "url": "https://wbm.whu.edu.cn/info/1212/73982.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "基础医学院2027年普通招考博士研究生实施细则",
+                "url": "https://wbm.whu.edu.cn/info/1212/73982.htm"
+              },
+              "start": "2026-10-27T09:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "302",
+          "name": "第一临床学院",
+          "source": {
+            "title": "第一临床学院2027年普通招考博士研究生实施细则",
+            "url": "https://www.rmhospital.com/article/id/17303.html"
+          },
+          "windows": []
+        },
+        {
+          "code": "303",
+          "name": "第二临床学院",
+          "source": {
+            "title": "第二临床学院2027年普通招考博士研究生实施细则",
+            "url": "https://www.znhospital.cn/graduate_student_Doctoral_enrollment_detail/18086.html"
+          },
+          "windows": []
+        },
+        {
+          "code": "304",
+          "name": "口腔医学院",
+          "source": {
+            "title": "口腔医学院2027年普通招考博士研究生实施细则",
+            "url": "https://www.whuss.com/article/13689"
+          },
+          "windows": []
+        },
+        {
+          "code": "305",
+          "name": "公共卫生学院",
+          "source": {
+            "title": "公共卫生学院2027年普通招考博士研究生实施细则",
+            "url": "https://sph.whu.edu.cn/info/1045/25811.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "公共卫生学院2027年普通招考博士研究生实施细则",
+                "url": "https://sph.whu.edu.cn/info/1045/25811.htm"
+              },
+              "start": "2026-10-28",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "306",
+          "name": "药学院",
+          "source": {
+            "title": "药学院2027年普通招考博士研究生实施细则",
+            "url": "https://pharmacy.whu.edu.cn/info/1147/48341.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "药学院2027年普通招考博士研究生实施细则",
+                "url": "https://pharmacy.whu.edu.cn/info/1147/48341.htm"
+              },
+              "start": "2026-10-28",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "307",
+          "name": "护理学院",
+          "source": {
+            "title": "护理学院2027年普通招考博士研究生实施细则",
+            "url": "https://sns.whu.edu.cn/info/1081/42363.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "护理学院2027年普通招考博士研究生实施细则",
+                "url": "https://sns.whu.edu.cn/info/1081/42363.htm"
+              },
+              "start": "2026-10-27",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "619",
+          "name": "测绘遥感信息工程全国重点实验室",
+          "source": {
+            "title": "测绘遥感信息工程全国重点实验室2027年普通招考博士研究生实施细则",
+            "url": "https://liesmars.whu.edu.cn/info/1058/70489.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "测绘遥感信息工程全国重点实验室2027年普通招考博士研究生实施细则",
+                "url": "https://liesmars.whu.edu.cn/info/1058/70489.htm"
+              },
+              "start": "2026-10-27",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        },
+        {
+          "code": "656",
+          "name": "前沿交叉学科研究院",
+          "source": {
+            "title": "前沿交叉学科研究院2027年普通招考博士研究生实施细则",
+            "url": "https://aais.whu.edu.cn/info/1321/22461.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "670",
+          "name": "科技与产业学院",
+          "source": {
+            "title": "科技与产业学院2027年普通招考博士研究生实施细则",
+            "url": "https://sti.whu.edu.cn/info/2131/3281.htm"
+          },
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "科技与产业学院2027年普通招考博士研究生实施细则",
+                "url": "https://sti.whu.edu.cn/info/2131/3281.htm"
+              },
+              "start": "2026-11-06",
+              "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            }
+          ]
+        }
+      ],
       "notice": {
         "title": "武汉大学2027年普通招考招收攻读博士学位研究生报名公告",
         "url": "https://wdyz.whu.edu.cn/info/1008/8163.htm"
@@ -9015,6 +9659,33 @@
         "url": "https://yjsy.gzucm.edu.cn/info/1005/20036.htm"
       }
     },
+    "cn-311": {
+      "windows": [
+        {
+          "label": "普通招考网上报名及材料提交",
+          "source": {
+            "title": "上海师范大学2027年博士研究生招生简章",
+            "url": "https://yjsc.shnu.edu.cn/2a/3c/c17243a862780/page.htm"
+          },
+          "start": "2026-12-07",
+          "end": "2027-03-04"
+        },
+        {
+          "label": "硕博连读网上报名",
+          "source": {
+            "title": "上海师范大学2027年博士研究生招生简章",
+            "url": "https://yjsc.shnu.edu.cn/2a/3c/c17243a862780/page.htm"
+          },
+          "start": "2026-12-07",
+          "end": "2027-03-04"
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "上海师范大学2027年博士研究生招生简章",
+        "url": "https://yjsc.shnu.edu.cn/2a/3c/c17243a862780/page.htm"
+      }
+    },
     "cn-323": {
       "notice": {
         "title": "华东政法大学2027年法律博士专业学位研究生招生简章",
@@ -9035,6 +9706,42 @@
       ],
       "departments": []
     },
+    "cn-332": {
+      "windows": [
+        {
+          "label": "申请审核制研招网报名与缴费",
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+          },
+          "start": "2026-11-21T08:00:00+08:00",
+          "end": "2026-12-23T22:00:00+08:00"
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+        "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+      }
+    },
+    "cn-342": {
+      "windows": [
+        {
+          "label": "校级招生章程所列报名月份",
+          "source": {
+            "title": "昆明理工大学2027年博士研究生招生章程",
+            "url": "https://yjs.kmust.edu.cn/info/1253/4431.htm"
+          },
+          "note": "“申请—审核”制预计当年 11 月底至 12 月初。学术学位普通招考和专业学位招考预计在 2027 年 3 月中下旬。具体日期以报名公告为准。",
+          "tentative": true
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "昆明理工大学2027年博士研究生招生章程",
+        "url": "https://yjs.kmust.edu.cn/info/1253/4431.htm"
+      }
+    },
     "cn-344": {
       "notice": {
         "title": "云南师范大学2027年博士研究生招生章程（第一批次）",
@@ -9052,6 +9759,34 @@
         }
       ],
       "departments": []
+    },
+    "cn-351": {
+      "windows": [
+        {
+          "label": "学术学位博士网上报名、审核及纸质材料提交",
+          "source": {
+            "title": "西安建筑科技大学2027年学术学位博士研究生招生简章及专业目录",
+            "url": "https://yzb.xauat.edu.cn/info/1020/8297.htm"
+          },
+          "start": "2026-12-04",
+          "end": "2027-03-19",
+          "note": "含硕博连读。"
+        },
+        {
+          "label": "专业学位博士网上报名、审核及纸质材料提交",
+          "source": {
+            "title": "西安建筑科技大学2027年专业学位博士研究生招生简章及专业目录",
+            "url": "https://yzb.xauat.edu.cn/info/1020/8327.htm"
+          },
+          "start": "2026-12-04",
+          "end": "2027-03-19"
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "西安建筑科技大学2027年学术学位博士研究生招生简章及专业目录",
+        "url": "https://yzb.xauat.edu.cn/info/1020/8297.htm"
+      }
     },
     "cn-361": {
       "notice": {
@@ -9286,6 +10021,34 @@
       "notice": {
         "title": "华中师范大学2027年博士研究生招生报考须知",
         "url": "https://gs.ccnu.edu.cn/info/1029/7263.htm"
+      }
+    },
+    "cn-421": {
+      "windows": [
+        {
+          "label": "硕博连读及申请考核制研招网报名",
+          "source": {
+            "title": "黑龙江大学2027年攻读博士学位研究生招生章程",
+            "url": "https://yjsy.hlju.edu.cn/info/1007/10282.htm"
+          },
+          "start": "2026-10-21",
+          "end": "2026-11-03",
+          "note": "普通招考另行通知。"
+        },
+        {
+          "label": "硕博连读及申请考核制材料寄送截止",
+          "source": {
+            "title": "黑龙江大学2027年攻读博士学位研究生招生章程",
+            "url": "https://yjsy.hlju.edu.cn/info/1007/10282.htm"
+          },
+          "end": "2026-11-04",
+          "kind": "materials"
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "黑龙江大学2027年攻读博士学位研究生招生章程",
+        "url": "https://yjsy.hlju.edu.cn/info/1007/10282.htm"
       }
     },
     "cn-448": {
@@ -9545,6 +10308,35 @@
       ],
       "departments": []
     },
+    "cn-581": {
+      "windows": [
+        {
+          "label": "普通招考研招网报名及缴费",
+          "source": {
+            "title": "外交学院2027年博士研究生招生章程",
+            "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm"
+          },
+          "start": "2026-11-25T00:00:00+08:00",
+          "end": "2026-12-26T00:00:00+08:00",
+          "note": "章程所列截止时间为 12 月 25 日 24:00。"
+        },
+        {
+          "label": "普通招考纸质材料寄达截止",
+          "source": {
+            "title": "外交学院2027年博士研究生招生章程",
+            "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm"
+          },
+          "end": "2026-12-31",
+          "kind": "materials",
+          "note": "以签收时间为准。"
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "外交学院2027年博士研究生招生章程",
+        "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm"
+      }
+    },
     "cn-584": {
       "notice": {
         "title": "首都医科大学2027年博士研究生申请考核制招生简章",
@@ -9573,6 +10365,34 @@
         }
       ],
       "departments": []
+    },
+    "cn-591": {
+      "windows": [
+        {
+          "label": "博士研招网报名与缴费",
+          "source": {
+            "title": "华北电力大学（保定）2027年招收博士研究生网上报名公告",
+            "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm"
+          },
+          "start": "2026-11-20T08:00:00+08:00",
+          "end": "2026-12-10T22:00:00+08:00",
+          "note": "直博生以及工程硕博士培养改革、三年一万人和能源电力领军工程博士等项目另行安排。"
+        },
+        {
+          "label": "申请材料寄送",
+          "source": {
+            "title": "华北电力大学（保定）2027年招收博士研究生网上报名公告",
+            "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm"
+          },
+          "kind": "materials",
+          "note": "公告要求在 2026 年 12 月 11 日前邮寄或送至各招生学院，邮寄以寄出邮戳为准。"
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "华北电力大学（保定）2027年招收博士研究生网上报名公告",
+        "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm"
+      }
     },
     "cn-594": {
       "notice": {
@@ -10112,6 +10932,25 @@
           ]
         }
       ]
+    },
+    "cn-787": {
+      "windows": [
+        {
+          "label": "校级报名系统开放预告",
+          "source": {
+            "title": "南通大学2027年博士学位研究生招生章程和专业目录",
+            "url": "https://yjszs.ntu.edu.cn/2026/1110/c7624a302461/page.htm"
+          },
+          "kind": "system",
+          "note": "章程预计 2026 年 11 月启动，具体以招生学院实施细则为准。",
+          "tentative": true
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "南通大学2027年博士学位研究生招生章程和专业目录",
+        "url": "https://yjszs.ntu.edu.cn/2026/1110/c7624a302461/page.htm"
+      }
     },
     "cn-831": {
       "notice": {
@@ -10670,6 +11509,43 @@
         "url": "https://admission.ucas.ac.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/06333290-2fbe-4df7-8289-8458630d6b1d"
       }
     },
+    "cn-3151": {
+      "windows": [
+        {
+          "label": "秋季入学硕转博网上报名",
+          "source": {
+            "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+            "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c9217a1130478/page.htm"
+          },
+          "note": "各招生学院公布各自起止时间。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "生命科学与技术学院",
+          "source": {
+            "title": "上海科技大学生命科学与技术学院与浙江钱塘高等研究院2027年生物学联合培养普招博士生招生报名通知",
+            "url": "https://slst.shanghaitech.edu.cn/2026/1127/c319a1130291/page.htm"
+          },
+          "windows": [
+            {
+              "label": "生物学联合培养普通招考网上报名",
+              "start": "2026-11-27",
+              "end": "2026-12-30",
+              "note": "公告写明包含截止当日。如顺延，以报名系统为准。",
+              "source": {
+                "title": "上海科技大学生命科学与技术学院与浙江钱塘高等研究院2027年生物学联合培养普招博士生招生报名通知",
+                "url": "https://slst.shanghaitech.edu.cn/2026/1127/c319a1130291/page.htm"
+              }
+            }
+          ]
+        }
+      ],
+      "notice": {
+        "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+        "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c9217a1130478/page.htm"
+      }
+    },
     "cn-3311": {
       "notice": {
         "title": "2027年少数民族高层次骨干人才计划克拉玛依专项研究生招生简章",
@@ -10688,6 +11564,25 @@
         }
       ],
       "departments": []
+    },
+    "cn-3429": {
+      "windows": [
+        {
+          "label": "符合条件的境外高校中国籍本科毕业生普通招考报名",
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm"
+          },
+          "start": "2026-10-20T09:00:00+08:00",
+          "end": "2026-11-20T20:00:00+08:00",
+          "note": "适用于符合条件的境外高校中国籍应届或往届本科毕业生。"
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "浙江大学医学院2027年博士研究生招生简章",
+        "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm"
+      }
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-05",
+  "checkedOn": "2026-12-06",
   "admissionYear": 2027,
   "chsiCatalogYear": 2026,
   "chsiDirectory": "https://yz.chsi.com.cn/bsmlcx/",
@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 90,
-    "schoolsWithCurrentDates": 84,
-    "schoolsWithOfficialCandidates": 119,
-    "currentListedDepartments": 497,
-    "currentDepartmentsWithDates": 347,
-    "confirmedRegistrationDeadlines": 433
+    "schoolsWithCurrentRecords": 100,
+    "schoolsWithCurrentDates": 92,
+    "schoolsWithOfficialCandidates": 128,
+    "currentListedDepartments": 540,
+    "currentDepartmentsWithDates": 373,
+    "confirmedRegistrationDeadlines": 468
   },
   "checks": [
     {
@@ -24,7 +24,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -52,7 +52,7 @@
         "departmentCount": 18
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -94,7 +94,7 @@
         "departmentCount": 22
       },
       "siteCandidates": 1,
-      "sitesChecked": 5,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -108,7 +108,7 @@
         "departmentCount": 20
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -122,7 +122,7 @@
         "departmentCount": 25
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -164,7 +164,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -178,7 +178,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -194,8 +194,8 @@
       "siteCandidates": 2,
       "sitesChecked": 10,
       "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 42,
+      "departmentsWithDates": 25,
       "candidateSourceUrls": [
         "https://wdyz.whu.edu.cn/info/1008/8163.htm",
         "https://wdyz.whu.edu.cn/info/1008/8153.htm"
@@ -210,7 +210,7 @@
         "departmentCount": 12
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -238,7 +238,7 @@
         "departmentCount": 17
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -266,7 +266,7 @@
         "departmentCount": 31
       },
       "siteCandidates": 1,
-      "sitesChecked": 4,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -283,7 +283,7 @@
         "departmentCount": 12
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -297,7 +297,7 @@
         "departmentCount": 18
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -353,7 +353,7 @@
         "departmentCount": 17
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -367,7 +367,7 @@
         "departmentCount": 24
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -395,7 +395,7 @@
         "departmentCount": 20
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -441,7 +441,7 @@
         "departmentCount": 18
       },
       "siteCandidates": 0,
-      "sitesChecked": 9,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -455,7 +455,7 @@
         "departmentCount": 38
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -469,7 +469,7 @@
         "departmentCount": 18
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -483,7 +483,7 @@
         "departmentCount": 32
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -497,7 +497,7 @@
         "departmentCount": 25
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -511,7 +511,7 @@
         "departmentCount": 16
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -525,7 +525,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -539,7 +539,7 @@
         "departmentCount": 14
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -553,7 +553,7 @@
         "departmentCount": 9
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -567,7 +567,7 @@
         "departmentCount": 9
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -599,7 +599,7 @@
         "departmentCount": 21
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -611,7 +611,7 @@
         "state": "unmatched"
       },
       "siteCandidates": 4,
-      "sitesChecked": 9,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -631,7 +631,7 @@
         "departmentCount": 22
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -712,7 +712,7 @@
         "departmentCount": 9
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -726,7 +726,7 @@
         "departmentCount": 6
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -773,7 +773,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -787,7 +787,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -801,7 +801,7 @@
         "departmentCount": 6
       },
       "siteCandidates": 1,
-      "sitesChecked": 8,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -818,7 +818,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -832,7 +832,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -846,7 +846,7 @@
         "departmentCount": 19
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -860,7 +860,7 @@
         "departmentCount": 29
       },
       "siteCandidates": 4,
-      "sitesChecked": 9,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 32,
       "departmentsWithDates": 18
@@ -902,7 +902,7 @@
         "departmentCount": 20
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1016,7 +1016,7 @@
         "departmentCount": 28
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1097,7 +1097,7 @@
         "departmentCount": 17
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1125,7 +1125,7 @@
         "departmentCount": 42
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1139,7 +1139,7 @@
         "departmentCount": 23
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1153,7 +1153,7 @@
         "departmentCount": 29
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1181,7 +1181,7 @@
         "departmentCount": 30
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1209,7 +1209,7 @@
         "departmentCount": 16
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1223,7 +1223,7 @@
         "departmentCount": 25
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1287,7 +1287,7 @@
         "departmentCount": 54
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1315,7 +1315,7 @@
         "departmentCount": 42
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1329,7 +1329,7 @@
         "departmentCount": 21
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1357,7 +1357,7 @@
         "departmentCount": 17
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1455,7 +1455,7 @@
         "departmentCount": 15
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1469,7 +1469,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1497,7 +1497,7 @@
         "departmentCount": 19
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1525,7 +1525,7 @@
         "departmentCount": 20
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1539,7 +1539,7 @@
         "departmentCount": 27
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1567,7 +1567,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1581,7 +1581,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1595,7 +1595,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1609,7 +1609,7 @@
         "departmentCount": 15
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1642,7 +1642,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1656,7 +1656,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1684,7 +1684,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1698,7 +1698,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1712,7 +1712,7 @@
         "departmentCount": 9
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1726,7 +1726,7 @@
         "departmentCount": 21
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 3,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1740,7 +1740,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1768,7 +1768,7 @@
         "departmentCount": 16
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1816,7 +1816,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1830,7 +1830,7 @@
         "departmentCount": 24
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1880,7 +1880,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1894,7 +1894,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1908,7 +1908,7 @@
         "departmentCount": 22
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1922,7 +1922,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 4,
-      "sitesChecked": 9,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -1942,7 +1942,7 @@
         "departmentCount": 12
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 3,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1956,7 +1956,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -1988,7 +1988,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2002,7 +2002,7 @@
         "departmentCount": 12
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2016,7 +2016,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2030,7 +2030,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2044,7 +2044,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2072,7 +2072,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 2,
-      "sitesChecked": 5,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -2104,7 +2104,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 1,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -2121,7 +2121,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2149,7 +2149,7 @@
         "departmentCount": 16
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2177,7 +2177,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2191,7 +2191,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2205,7 +2205,7 @@
         "departmentCount": 9
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2219,7 +2219,7 @@
         "departmentCount": 9
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2233,7 +2233,7 @@
         "departmentCount": 12
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2247,7 +2247,7 @@
         "departmentCount": 16
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2261,7 +2261,7 @@
         "departmentCount": 18
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 2,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2275,7 +2275,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 2,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2289,7 +2289,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 2,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2320,7 +2320,7 @@
         "departmentCount": 15
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2334,7 +2334,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2348,7 +2348,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2362,7 +2362,7 @@
         "departmentCount": 12
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2376,7 +2376,7 @@
         "departmentCount": 15
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2404,7 +2404,7 @@
         "departmentCount": 6
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2438,7 +2438,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2452,7 +2452,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2466,7 +2466,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2480,7 +2480,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 3,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2494,7 +2494,7 @@
         "departmentCount": 9
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2508,7 +2508,7 @@
         "departmentCount": 17
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2522,7 +2522,7 @@
         "departmentCount": 25
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2536,7 +2536,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2550,7 +2550,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2564,7 +2564,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2578,7 +2578,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2592,7 +2592,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2606,7 +2606,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2634,7 +2634,7 @@
         "departmentCount": 17
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2648,7 +2648,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2662,7 +2662,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2676,7 +2676,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2690,7 +2690,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2704,7 +2704,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2718,7 +2718,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2749,7 +2749,7 @@
         "departmentCount": 17
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2777,7 +2777,7 @@
         "departmentCount": 6
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2831,7 +2831,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2845,7 +2845,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 1,
-      "sitesChecked": 6,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -2862,7 +2862,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2876,7 +2876,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2890,7 +2890,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2932,7 +2932,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2946,7 +2946,7 @@
         "departmentCount": 9
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2960,7 +2960,7 @@
         "departmentCount": 30
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -2973,11 +2973,14 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10270",
         "departmentCount": 12
       },
-      "siteCandidates": 0,
-      "sitesChecked": 2,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "departmentsWithDates": 0,
+      "candidateSourceUrls": [
+        "https://yjsc.shnu.edu.cn/2a/3c/c17243a862780/page.htm"
+      ]
     },
     {
       "slug": "cn-313",
@@ -2988,7 +2991,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3002,7 +3005,7 @@
         "departmentCount": 16
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3016,7 +3019,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3030,7 +3033,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3044,7 +3047,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 9,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3058,7 +3061,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 9,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3086,7 +3089,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 2,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3100,7 +3103,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3114,7 +3117,7 @@
         "departmentCount": 33
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3127,11 +3130,14 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10712",
         "departmentCount": 20
       },
-      "siteCandidates": 0,
-      "sitesChecked": 1,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "departmentsWithDates": 0,
+      "candidateSourceUrls": [
+        "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+      ]
     },
     {
       "slug": "cn-334",
@@ -3142,7 +3148,7 @@
         "departmentCount": 28
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3170,7 +3176,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 3,
-      "sitesChecked": 6,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3189,8 +3195,8 @@
         "departmentCount": 18
       },
       "siteCandidates": 1,
-      "sitesChecked": 4,
-      "verifiedSchoolTimeItems": 0,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -3206,7 +3212,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3248,7 +3254,7 @@
         "departmentCount": 6
       },
       "siteCandidates": 5,
-      "sitesChecked": 8,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3269,7 +3275,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3283,7 +3289,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3297,7 +3303,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3310,11 +3316,15 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10703",
         "departmentCount": 13
       },
-      "siteCandidates": 0,
-      "sitesChecked": 1,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 8,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "departmentsWithDates": 0,
+      "candidateSourceUrls": [
+        "https://yzb.xauat.edu.cn/info/1020/8297.htm",
+        "https://yzb.xauat.edu.cn/info/1020/8327.htm"
+      ]
     },
     {
       "slug": "cn-352",
@@ -3325,7 +3335,7 @@
         "departmentCount": 12
       },
       "siteCandidates": 3,
-      "sitesChecked": 9,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3372,7 +3382,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3386,7 +3396,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3414,7 +3424,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 3,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3428,7 +3438,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3442,7 +3452,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3456,7 +3466,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3484,7 +3494,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3498,7 +3508,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3512,7 +3522,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 2,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3548,7 +3558,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3576,7 +3586,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3590,7 +3600,7 @@
         "departmentCount": 15
       },
       "siteCandidates": 1,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3607,7 +3617,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3621,7 +3631,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3663,7 +3673,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3677,7 +3687,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3691,7 +3701,7 @@
         "departmentCount": 17
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3705,7 +3715,7 @@
         "departmentCount": 6
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3719,7 +3729,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3733,7 +3743,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 4,
-      "sitesChecked": 9,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3767,7 +3777,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3782,7 +3792,7 @@
         "departmentCount": 0
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3796,7 +3806,7 @@
         "departmentCount": 16
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3810,7 +3820,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3862,11 +3872,14 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10212",
         "departmentCount": 17
       },
-      "siteCandidates": 0,
-      "sitesChecked": 1,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "departmentsWithDates": 0,
+      "candidateSourceUrls": [
+        "https://yjsy.hlju.edu.cn/info/1007/10282.htm"
+      ]
     },
     {
       "slug": "cn-422",
@@ -3877,7 +3890,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 3,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3891,7 +3904,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3905,7 +3918,7 @@
         "departmentCount": 18
       },
       "siteCandidates": 0,
-      "sitesChecked": 9,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3919,7 +3932,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3933,7 +3946,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3947,7 +3960,7 @@
         "departmentCount": 9
       },
       "siteCandidates": 3,
-      "sitesChecked": 7,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3966,7 +3979,7 @@
         "departmentCount": 18
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3980,7 +3993,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -3994,7 +4007,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4008,7 +4021,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4041,7 +4054,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4055,7 +4068,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4069,7 +4082,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4083,7 +4096,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4097,7 +4110,7 @@
         "departmentCount": 6
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4164,7 +4177,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4179,7 +4192,7 @@
         "departmentCount": 0
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4193,7 +4206,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 3,
-      "sitesChecked": 8,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4212,7 +4225,7 @@
         "departmentCount": 12
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4240,7 +4253,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 9,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4287,7 +4300,7 @@
         "departmentCount": 19
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 2,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4301,7 +4314,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4315,7 +4328,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4357,7 +4370,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4371,7 +4384,7 @@
         "departmentCount": 9
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 2,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4385,7 +4398,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 2,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4399,7 +4412,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4413,7 +4426,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4427,7 +4440,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4441,7 +4454,7 @@
         "departmentCount": 21
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 3,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4455,7 +4468,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4469,7 +4482,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4483,7 +4496,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4511,7 +4524,7 @@
         "departmentCount": 6
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4525,7 +4538,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4539,7 +4552,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4567,7 +4580,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 2,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4581,7 +4594,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 1,
-      "sitesChecked": 8,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4598,7 +4611,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4612,7 +4625,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4626,7 +4639,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4640,7 +4653,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4654,7 +4667,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4668,7 +4681,7 @@
         "departmentCount": 15
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4682,7 +4695,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4696,7 +4709,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4710,7 +4723,7 @@
         "departmentCount": 6
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4724,7 +4737,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4738,7 +4751,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4766,7 +4779,7 @@
         "departmentCount": 9
       },
       "siteCandidates": 0,
-      "sitesChecked": 9,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4780,7 +4793,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4794,7 +4807,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4808,7 +4821,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4822,7 +4835,7 @@
         "departmentCount": 17
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4850,7 +4863,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4878,7 +4891,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4892,7 +4905,7 @@
         "departmentCount": 12
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4906,7 +4919,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4941,7 +4954,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -4956,7 +4969,7 @@
         "departmentCount": 0
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5026,7 +5039,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5054,7 +5067,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 3,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5068,7 +5081,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5082,7 +5095,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5096,7 +5109,7 @@
         "departmentCount": 17
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5110,7 +5123,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5124,7 +5137,7 @@
         "departmentCount": 22
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5155,7 +5168,7 @@
         "departmentCount": 9
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5169,7 +5182,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5200,7 +5213,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 3,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5227,11 +5240,14 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10040",
         "departmentCount": 3
       },
-      "siteCandidates": 0,
-      "sitesChecked": 1,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 4,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "departmentsWithDates": 0,
+      "candidateSourceUrls": [
+        "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm"
+      ]
     },
     {
       "slug": "cn-584",
@@ -5256,7 +5272,7 @@
         "departmentCount": 21
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5270,11 +5286,14 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10079",
         "departmentCount": 0
       },
-      "siteCandidates": 0,
-      "sitesChecked": 1,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "departmentsWithDates": 0,
+      "candidateSourceUrls": [
+        "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm"
+      ]
     },
     {
       "slug": "cn-592",
@@ -5285,7 +5304,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5313,7 +5332,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5341,7 +5360,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 2,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5355,7 +5374,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5383,7 +5402,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5397,7 +5416,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5411,7 +5430,7 @@
         "departmentCount": 18
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5447,7 +5466,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5460,11 +5479,14 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10304",
         "departmentCount": 6
       },
-      "siteCandidates": 0,
-      "sitesChecked": 2,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "departmentsWithDates": 0,
+      "candidateSourceUrls": [
+        "https://yjszs.ntu.edu.cn/2026/1110/c7624a302461/page.htm"
+      ]
     },
     {
       "slug": "cn-830",
@@ -5475,7 +5497,7 @@
         "departmentCount": 15
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5517,7 +5539,7 @@
         "departmentCount": 14
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5531,7 +5553,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5545,7 +5567,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5559,7 +5581,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5573,7 +5595,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5587,7 +5609,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5689,7 +5711,7 @@
         "departmentCount": 6
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5717,7 +5739,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5731,7 +5753,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5745,7 +5767,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5759,7 +5781,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 3,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5773,7 +5795,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 3,
-      "sitesChecked": 5,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5792,7 +5814,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5806,7 +5828,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5830,7 +5852,7 @@
         "state": "unmatched"
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5842,7 +5864,7 @@
         "state": "unmatched"
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5920,11 +5942,14 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=14423",
         "departmentCount": 4
       },
-      "siteCandidates": 0,
-      "sitesChecked": 1,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "siteCandidates": 1,
+      "sitesChecked": 9,
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
+      "candidateSourceUrls": [
+        "https://yanzhao.shanghaitech.edu.cn/2026/1202/c9217a1130478/page.htm"
+      ]
     },
     {
       "slug": "cn-3254",
@@ -5935,7 +5960,7 @@
         "departmentCount": 15
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 3,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
@@ -5958,11 +5983,14 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 0,
-      "sitesChecked": 1,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 7,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "departmentsWithDates": 0,
+      "candidateSourceUrls": [
+        "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm"
+      ]
     },
     {
       "slug": "cn-3462",
@@ -5985,7 +6013,7 @@
         "state": "unmatched"
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
