@@ -40436,6 +40436,261 @@
           "code": "689"
         }
       ]
+    },
+    "cn-54": {
+      "notice": {
+        "title": "河北大学2027年硕博连读研究生招生工作的通知",
+        "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm"
+      },
+      "windows": [
+        {
+          "label": "硕博连读研招网报名",
+          "source": {
+            "title": "河北大学2027年硕博连读研究生招生工作的通知",
+            "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm"
+          },
+          "start": "2026-11-16T08:00:00+08:00",
+          "end": "2026-11-22T18:00:00+08:00",
+          "note": "适用于符合条件的河北大学在读全日制硕士研究生。报名后须按所报学院的实施细则提交材料。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "经济学院",
+          "windows": [
+            {
+              "label": "硕博连读提交申请材料",
+              "source": {
+                "title": "经济学院2027年硕博连读研究生招生录取工作实施细则",
+                "url": "https://ec.hbu.edu.cn/info/1084/3334.htm"
+              },
+              "end": "2026-11-23T10:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读复试",
+              "source": {
+                "title": "经济学院2027年硕博连读研究生考核安排",
+                "url": "https://ec.hbu.edu.cn/info/1084/3344.htm"
+              },
+              "start": "2026-11-25T15:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "经济学院2027年硕博连读研究生招生录取工作实施细则",
+            "url": "https://ec.hbu.edu.cn/info/1084/3334.htm"
+          }
+        },
+        {
+          "name": "新闻传播学院",
+          "windows": [
+            {
+              "label": "硕博连读纸质及电子材料提交",
+              "source": {
+                "title": "新闻传播学院2027年硕博连读研究生招生录取工作实施细则",
+                "url": "https://jc.hbu.edu.cn/info/1057/4057.htm"
+              },
+              "end": "2026-11-23T11:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读综合考核",
+              "source": {
+                "title": "新闻传播学院2027年硕博连读研究生考核安排",
+                "url": "https://jc.hbu.edu.cn/info/1057/4063.htm"
+              },
+              "start": "2026-11-24T16:30:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "新闻传播学院2027年硕博连读研究生招生录取工作实施细则",
+            "url": "https://jc.hbu.edu.cn/info/1057/4057.htm"
+          }
+        },
+        {
+          "name": "管理学院",
+          "windows": [
+            {
+              "label": "硕博连读电子版申请材料提交",
+              "source": {
+                "title": "管理学院2027年硕博连读研究生招生录取工作实施细则",
+                "url": "https://manage.hbu.edu.cn/info/1021/3616.htm"
+              },
+              "end": "2026-11-23T10:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读信息资源管理考核",
+              "source": {
+                "title": "管理学院2027年硕博连读研究生考核安排",
+                "url": "https://manage.hbu.edu.cn/info/1021/3654.htm"
+              },
+              "start": "2026-11-25T15:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读管理科学与工程及数字经济管理考核",
+              "source": {
+                "title": "管理学院2027年硕博连读研究生考核安排",
+                "url": "https://manage.hbu.edu.cn/info/1021/3654.htm"
+              },
+              "start": "2026-11-27T14:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "管理学院2027年硕博连读研究生招生录取工作实施细则",
+            "url": "https://manage.hbu.edu.cn/info/1021/3616.htm"
+          }
+        },
+        {
+          "name": "物理科学与技术学院",
+          "windows": [
+            {
+              "label": "硕博连读提交申请材料",
+              "source": {
+                "title": "物理科学与技术学院2027年硕博连读研究生招生录取工作实施细则",
+                "url": "https://wlxy.hbu.edu.cn/info/1040/3251.htm"
+              },
+              "end": "2026-11-24T11:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读综合考核",
+              "source": {
+                "title": "物理科学与技术学院2027年硕博连读研究生考核安排",
+                "url": "https://wlxy.hbu.edu.cn/info/1040/3273.htm"
+              },
+              "start": "2026-11-27T09:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "物理科学与技术学院2027年硕博连读研究生招生录取工作实施细则",
+            "url": "https://wlxy.hbu.edu.cn/info/1040/3251.htm"
+          }
+        },
+        {
+          "name": "质量技术监督学院",
+          "windows": [
+            {
+              "label": "硕博连读电子版申请材料提交",
+              "source": {
+                "title": "质量技术监督学院2027年硕博连读研究生招生录取工作实施细则",
+                "url": "https://zhijian.hbu.edu.cn/info/1037/3347.htm"
+              },
+              "end": "2026-11-23",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读综合考核",
+              "source": {
+                "title": "质量技术监督学院2027年硕博连读研究生考核安排",
+                "url": "https://zhijian.hbu.edu.cn/info/1037/3365.htm"
+              },
+              "start": "2026-11-27T09:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "质量技术监督学院2027年硕博连读研究生招生录取工作实施细则",
+            "url": "https://zhijian.hbu.edu.cn/info/1037/3347.htm"
+          }
+        },
+        {
+          "name": "基础医学院",
+          "windows": [
+            {
+              "label": "硕博连读纸质及电子材料提交",
+              "source": {
+                "title": "基础医学院2027年硕博连读研究生招生录取工作实施细则",
+                "url": "https://jcyxy.hbu.edu.cn/info/1110/2247.htm"
+              },
+              "end": "2026-11-23T09:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读综合面试",
+              "source": {
+                "title": "基础医学院2027年硕博连读研究生考核安排",
+                "url": "https://jcyxy.hbu.edu.cn/info/1110/2256.htm"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "基础医学院2027年硕博连读研究生招生录取工作实施细则",
+            "url": "https://jcyxy.hbu.edu.cn/info/1110/2247.htm"
+          }
+        }
+      ]
+    },
+    "cn-37": {
+      "notice": {
+        "title": "西北大学关于做好2027年硕博连读研究生选拔工作的通知",
+        "url": "https://yjs.nwu.edu.cn/info/1116/5683.htm"
+      },
+      "windows": [
+        {
+          "label": "硕博连读院系申请报名",
+          "source": {
+            "title": "西北大学关于做好2027年硕博连读研究生选拔工作的通知",
+            "url": "https://yjs.nwu.edu.cn/info/1116/5683.htm"
+          },
+          "end": "2026-10-24",
+          "note": "面向符合条件的本校全日制硕士研究生，具体截止时刻以所在院系通知为准。"
+        },
+        {
+          "label": "硕博连读研招网报名",
+          "source": {
+            "title": "西北大学关于做好2027年硕博连读研究生选拔工作的通知",
+            "url": "https://yjs.nwu.edu.cn/info/1116/5683.htm"
+          },
+          "note": "通过院系考核者拟于 2027 年 1 至 3 月完成研招网报名与材料上传，起止时间另行通知。",
+          "tentative": true
+        }
+      ],
+      "departments": [
+        {
+          "name": "区域国别学院",
+          "windows": [
+            {
+              "label": "硕博连读申请及材料提交",
+              "source": {
+                "title": "西北大学区域国别学院关于做好2027年硕博连读研究生选拔工作的通知",
+                "url": "https://imes.nwu.edu.cn/info/1047/4025.htm"
+              },
+              "end": "2026-10-24T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读综合考核答辩",
+              "source": {
+                "title": "西北大学区域国别学院关于做好2027年硕博连读研究生选拔工作的通知",
+                "url": "https://imes.nwu.edu.cn/info/1047/4025.htm"
+              },
+              "kind": "review",
+              "note": "具体日期和时间以学院正式通知为准。"
+            },
+            {
+              "label": "硕博连读考核结果和拟录取公示",
+              "source": {
+                "title": "西北大学区域国别学院关于做好2027年硕博连读研究生选拔工作的通知",
+                "url": "https://imes.nwu.edu.cn/info/1047/4025.htm"
+              },
+              "end": "2026-10-30",
+              "kind": "review",
+              "note": "学院须在该日期前启动公示，公示期不少于 3 日。"
+            }
+          ],
+          "source": {
+            "title": "西北大学区域国别学院关于做好2027年硕博连读研究生选拔工作的通知",
+            "url": "https://imes.nwu.edu.cn/info/1047/4025.htm"
+          }
+        }
+      ]
     }
   }
 }

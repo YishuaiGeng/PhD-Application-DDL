@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 142,
-    "schoolsWithCurrentDates": 128,
-    "schoolsWithOfficialCandidates": 145,
-    "currentListedDepartments": 1764,
-    "currentDepartmentsWithDates": 1111,
-    "confirmedRegistrationDeadlines": 1344,
+    "schoolsWithCurrentRecords": 144,
+    "schoolsWithCurrentDates": 130,
+    "schoolsWithOfficialCandidates": 147,
+    "currentListedDepartments": 1771,
+    "currentDepartmentsWithDates": 1118,
+    "confirmedRegistrationDeadlines": 1347,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -155,15 +155,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10697",
         "departmentCount": 25
       },
-      "siteCandidates": 0,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368552.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://imes.nwu.edu.cn/info/1047/4025.htm",
+        "https://yjs.nwu.edu.cn/info/1116/5683.htm"
+      ]
     },
     {
       "slug": "cn-38",
@@ -527,15 +531,30 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10075",
         "departmentCount": 24
       },
-      "siteCandidates": 0,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 13,
+      "sitesChecked": 23,
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 6,
+      "departmentsWithDates": 6,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367977.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://ec.hbu.edu.cn/info/1084/3334.htm",
+        "https://ec.hbu.edu.cn/info/1084/3344.htm",
+        "https://jc.hbu.edu.cn/info/1057/4057.htm",
+        "https://jc.hbu.edu.cn/info/1057/4063.htm",
+        "https://jcyxy.hbu.edu.cn/info/1110/2247.htm",
+        "https://jcyxy.hbu.edu.cn/info/1110/2256.htm",
+        "https://manage.hbu.edu.cn/info/1021/3616.htm",
+        "https://manage.hbu.edu.cn/info/1021/3654.htm",
+        "https://wlxy.hbu.edu.cn/info/1040/3251.htm",
+        "https://wlxy.hbu.edu.cn/info/1040/3273.htm",
+        "https://yjsy.hbu.edu.cn/info/1112/4502.htm",
+        "https://zhijian.hbu.edu.cn/info/1037/3347.htm",
+        "https://zhijian.hbu.edu.cn/info/1037/3365.htm"
+      ]
     },
     {
       "slug": "cn-57",
