@@ -18842,6 +18842,26 @@
           },
           "start": "2026-11-20",
           "end": "2026-12-10T12:00:00+08:00"
+        },
+        {
+          "label": "本校在读考生现场提交博士报名材料",
+          "source": {
+            "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+            "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+          },
+          "start": "2026-12-08",
+          "end": "2026-12-09",
+          "kind": "materials",
+          "note": "每日 09:00–12:00、13:30–17:00 现场收取。"
+        },
+        {
+          "label": "博士报名材料邮寄截止",
+          "source": {
+            "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+            "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+          },
+          "end": "2026-12-10T12:00:00+08:00",
+          "kind": "materials"
         }
       ],
       "departments": []
@@ -32189,6 +32209,16 @@
           "end": "2026-12-28T12:00:00+08:00"
         },
         {
+          "label": "学术学位首轮纸质材料送交报考学院",
+          "source": {
+            "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+            "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+          },
+          "start": "2026-11-25",
+          "end": "2026-12-28T17:00:00+08:00",
+          "kind": "materials"
+        },
+        {
           "label": "材料与化工专业学位首轮报名",
           "source": {
             "title": "西安工业大学2027年材料与化工专业学位博士研究生招生简章及专业目录",
@@ -32196,9 +32226,213 @@
           },
           "start": "2026-11-25",
           "end": "2026-12-28T12:00:00+08:00"
+        },
+        {
+          "label": "材料与化工专业学位首轮纸质材料送交材料与化工学院",
+          "source": {
+            "title": "西安工业大学2027年材料与化工专业学位博士研究生招生简章及专业目录",
+            "url": "https://grs.xatu.edu.cn/info/1024/5486.htm"
+          },
+          "start": "2026-11-25",
+          "end": "2026-12-28T17:00:00+08:00",
+          "kind": "materials"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "光电工程学院",
+          "windows": [
+            {
+              "label": "学术学位首轮报名",
+              "source": {
+                "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+                "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-28T12:00:00+08:00"
+            },
+            {
+              "label": "学术学位首轮纸质材料送交报考学院",
+              "source": {
+                "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+                "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-28T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+            "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+          },
+          "code": "001"
+        },
+        {
+          "name": "机电工程学院",
+          "windows": [
+            {
+              "label": "学术学位首轮报名",
+              "source": {
+                "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+                "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-28T12:00:00+08:00"
+            },
+            {
+              "label": "学术学位首轮纸质材料送交报考学院",
+              "source": {
+                "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+                "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-28T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+            "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+          },
+          "code": "002"
+        },
+        {
+          "name": "材料与化工学院",
+          "windows": [
+            {
+              "label": "学术学位首轮报名",
+              "source": {
+                "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+                "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-28T12:00:00+08:00"
+            },
+            {
+              "label": "学术学位首轮纸质材料送交报考学院",
+              "source": {
+                "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+                "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-28T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "材料与化工专业学位首轮报名",
+              "source": {
+                "title": "西安工业大学2027年材料与化工专业学位博士研究生招生简章及专业目录",
+                "url": "https://grs.xatu.edu.cn/info/1024/5486.htm"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-28T12:00:00+08:00"
+            },
+            {
+              "label": "材料与化工专业学位首轮纸质材料送交材料与化工学院",
+              "source": {
+                "title": "西安工业大学2027年材料与化工专业学位博士研究生招生简章及专业目录",
+                "url": "https://grs.xatu.edu.cn/info/1024/5486.htm"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-28T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+            "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+          },
+          "code": "003"
+        },
+        {
+          "name": "电子信息工程学院",
+          "windows": [
+            {
+              "label": "学术学位首轮报名",
+              "source": {
+                "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+                "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-28T12:00:00+08:00"
+            },
+            {
+              "label": "学术学位首轮纸质材料送交报考学院",
+              "source": {
+                "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+                "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-28T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+            "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+          },
+          "code": "004"
+        },
+        {
+          "name": "新能源科学与技术研究院",
+          "windows": [
+            {
+              "label": "学术学位首轮报名",
+              "source": {
+                "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+                "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-28T12:00:00+08:00"
+            },
+            {
+              "label": "学术学位首轮纸质材料送交报考学院",
+              "source": {
+                "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+                "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-28T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+            "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+          },
+          "code": "017"
+        },
+        {
+          "name": "交叉创新研究院",
+          "windows": [
+            {
+              "label": "学术学位首轮报名",
+              "source": {
+                "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+                "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-28T12:00:00+08:00"
+            },
+            {
+              "label": "学术学位首轮纸质材料送交报考学院",
+              "source": {
+                "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+                "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-28T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+            "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+          },
+          "code": "018"
+        }
+      ]
     },
     "cn-379": {
       "notice": {
@@ -34088,17 +34322,288 @@
     "cn-428": {
       "windows": [
         {
-          "label": "博士研招网报名",
+          "label": "申请考核及硕博连读研招网报名",
+          "source": {
+            "title": "长江大学2027年博士研究生招生章程",
+            "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+          },
+          "start": "2026-12-05",
+          "end": "2026-12-25"
+        },
+        {
+          "label": "公开招考研招网报名",
           "source": {
             "title": "长江大学2027年博士研究生招生章程",
             "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
           },
           "start": "2026-12-05",
           "end": "2027-03-25",
-          "note": "资格审查及后续缴费以各招生学院安排为准。"
+          "note": "公开招考适用院系按章程所列报名时间表。"
+        },
+        {
+          "label": "公开招考初试",
+          "source": {
+            "title": "长江大学2027年博士研究生招生章程",
+            "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+          },
+          "kind": "review",
+          "note": "章程拟安排在 2027 年 5 月左右，具体日期见后续公告。",
+          "tentative": true
         }
       ],
-      "departments": [],
+      "departments": [
+        {
+          "name": "化学与环境工程学院",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "start": "2026-12-05",
+              "end": "2026-12-25"
+            }
+          ],
+          "source": {
+            "title": "长江大学2027年博士研究生招生章程",
+            "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+          },
+          "code": "110"
+        },
+        {
+          "name": "石油工程学院（含低碳催化与二氧化碳利用全国重点实验室）",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "start": "2026-12-05",
+              "end": "2026-12-25"
+            },
+            {
+              "label": "公开招考研招网报名",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "start": "2026-12-05",
+              "end": "2027-03-25",
+              "note": "公开招考适用院系按章程所列报名时间表。"
+            },
+            {
+              "label": "公开招考初试",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "kind": "review",
+              "note": "章程拟安排在 2027 年 5 月左右，具体日期见后续公告。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "长江大学2027年博士研究生招生章程",
+            "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+          },
+          "code": "111"
+        },
+        {
+          "name": "地球物理与石油资源学院",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "start": "2026-12-05",
+              "end": "2026-12-25"
+            }
+          ],
+          "source": {
+            "title": "长江大学2027年博士研究生招生章程",
+            "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+          },
+          "code": "112"
+        },
+        {
+          "name": "地球科学学院（含非常规油气湖北省协同创新中心）",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "start": "2026-12-05",
+              "end": "2026-12-25"
+            },
+            {
+              "label": "公开招考研招网报名",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "start": "2026-12-05",
+              "end": "2027-03-25",
+              "note": "公开招考适用院系按章程所列报名时间表。"
+            },
+            {
+              "label": "公开招考初试",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "kind": "review",
+              "note": "章程拟安排在 2027 年 5 月左右，具体日期见后续公告。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "长江大学2027年博士研究生招生章程",
+            "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+          },
+          "code": "113"
+        },
+        {
+          "name": "资源与环境学院",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "start": "2026-12-05",
+              "end": "2026-12-25"
+            },
+            {
+              "label": "公开招考研招网报名",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "start": "2026-12-05",
+              "end": "2027-03-25",
+              "note": "公开招考适用院系按章程所列报名时间表。"
+            },
+            {
+              "label": "公开招考初试",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "kind": "review",
+              "note": "章程拟安排在 2027 年 5 月左右，具体日期见后续公告。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "长江大学2027年博士研究生招生章程",
+            "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+          },
+          "code": "114"
+        },
+        {
+          "name": "机械工程学院",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "start": "2026-12-05",
+              "end": "2026-12-25"
+            }
+          ],
+          "source": {
+            "title": "长江大学2027年博士研究生招生章程",
+            "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+          },
+          "code": "115"
+        },
+        {
+          "name": "电子信息与电气工程学院",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "start": "2026-12-05",
+              "end": "2026-12-25"
+            }
+          ],
+          "source": {
+            "title": "长江大学2027年博士研究生招生章程",
+            "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+          },
+          "code": "116"
+        },
+        {
+          "name": "农学院",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "start": "2026-12-05",
+              "end": "2026-12-25"
+            },
+            {
+              "label": "公开招考研招网报名",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "start": "2026-12-05",
+              "end": "2027-03-25",
+              "note": "公开招考适用院系按章程所列报名时间表。"
+            },
+            {
+              "label": "公开招考初试",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "kind": "review",
+              "note": "章程拟安排在 2027 年 5 月左右，具体日期见后续公告。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "长江大学2027年博士研究生招生章程",
+            "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+          },
+          "code": "119"
+        },
+        {
+          "name": "园艺园林学院",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "长江大学2027年博士研究生招生章程",
+                "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+              },
+              "start": "2026-12-05",
+              "end": "2026-12-25"
+            }
+          ],
+          "source": {
+            "title": "长江大学2027年博士研究生招生章程",
+            "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+          },
+          "code": "120"
+        }
+      ],
       "notice": {
         "title": "长江大学2027年博士研究生招生章程",
         "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
@@ -43620,16 +44125,292 @@
       },
       "windows": [
         {
-          "label": "网上报名",
+          "label": "博士研招网报名",
           "source": {
             "title": "海军军医大学2027年招收攻读博士学位研究生章程",
             "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
           },
           "start": "2026-11-20T08:30:00+08:00",
           "end": "2026-12-10T16:00:00+08:00"
+        },
+        {
+          "label": "纸质及电子报名材料提交报考院系",
+          "source": {
+            "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+            "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+          },
+          "end": "2026-12-15",
+          "kind": "materials",
+          "note": "纸质材料可送交或以 EMS 邮寄，以邮戳为准。"
+        },
+        {
+          "label": "研招网网上确认",
+          "source": {
+            "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+            "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+          },
+          "start": "2027-01-01T08:00:00+08:00",
+          "end": "2027-01-05T16:30:00+08:00",
+          "kind": "review"
+        },
+        {
+          "label": "复试安排",
+          "source": {
+            "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+            "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+          },
+          "kind": "review",
+          "note": "一般安排在 2027 年 4 月中下旬或 5 月初，具体日期以学校通知为准。",
+          "tentative": true
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "校直院系中心",
+          "windows": [
+            {
+              "label": "博士研招网报名",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "start": "2026-11-20T08:30:00+08:00",
+              "end": "2026-12-10T16:00:00+08:00"
+            },
+            {
+              "label": "纸质及电子报名材料提交报考院系",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials",
+              "note": "纸质材料可送交或以 EMS 邮寄，以邮戳为准。"
+            },
+            {
+              "label": "研招网网上确认",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "start": "2027-01-01T08:00:00+08:00",
+              "end": "2027-01-05T16:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "复试安排",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "kind": "review",
+              "note": "一般安排在 2027 年 4 月中下旬或 5 月初，具体日期以学校通知为准。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "海军军医大学2027年博士研究生招生专业目录",
+            "url": "https://ao.smmu.edu.cn/_upload/article/files/f7/47/dce22e5441b980f29bf8df62948f/2d354cdf-bb63-4a2b-ba20-b5051af53f32.xls"
+          },
+          "code": "001"
+        },
+        {
+          "name": "东方肝胆外科医院",
+          "windows": [
+            {
+              "label": "博士研招网报名",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "start": "2026-11-20T08:30:00+08:00",
+              "end": "2026-12-10T16:00:00+08:00"
+            },
+            {
+              "label": "纸质及电子报名材料提交报考院系",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials",
+              "note": "纸质材料可送交或以 EMS 邮寄，以邮戳为准。"
+            },
+            {
+              "label": "研招网网上确认",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "start": "2027-01-01T08:00:00+08:00",
+              "end": "2027-01-05T16:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "复试安排",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "kind": "review",
+              "note": "一般安排在 2027 年 4 月中下旬或 5 月初，具体日期以学校通知为准。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "海军军医大学2027年博士研究生招生专业目录",
+            "url": "https://ao.smmu.edu.cn/_upload/article/files/f7/47/dce22e5441b980f29bf8df62948f/2d354cdf-bb63-4a2b-ba20-b5051af53f32.xls"
+          },
+          "code": "114"
+        },
+        {
+          "name": "长海医院",
+          "windows": [
+            {
+              "label": "博士研招网报名",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "start": "2026-11-20T08:30:00+08:00",
+              "end": "2026-12-10T16:00:00+08:00"
+            },
+            {
+              "label": "纸质及电子报名材料提交报考院系",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials",
+              "note": "纸质材料可送交或以 EMS 邮寄，以邮戳为准。"
+            },
+            {
+              "label": "研招网网上确认",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "start": "2027-01-01T08:00:00+08:00",
+              "end": "2027-01-05T16:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "复试安排",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "kind": "review",
+              "note": "一般安排在 2027 年 4 月中下旬或 5 月初，具体日期以学校通知为准。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "海军军医大学2027年博士研究生招生专业目录",
+            "url": "https://ao.smmu.edu.cn/_upload/article/files/f7/47/dce22e5441b980f29bf8df62948f/2d354cdf-bb63-4a2b-ba20-b5051af53f32.xls"
+          },
+          "code": "112"
+        },
+        {
+          "name": "长征医院",
+          "windows": [
+            {
+              "label": "博士研招网报名",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "start": "2026-11-20T08:30:00+08:00",
+              "end": "2026-12-10T16:00:00+08:00"
+            },
+            {
+              "label": "纸质及电子报名材料提交报考院系",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials",
+              "note": "纸质材料可送交或以 EMS 邮寄，以邮戳为准。"
+            },
+            {
+              "label": "研招网网上确认",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "start": "2027-01-01T08:00:00+08:00",
+              "end": "2027-01-05T16:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "复试安排",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "kind": "review",
+              "note": "一般安排在 2027 年 4 月中下旬或 5 月初，具体日期以学校通知为准。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "海军军医大学2027年博士研究生招生专业目录",
+            "url": "https://ao.smmu.edu.cn/_upload/article/files/f7/47/dce22e5441b980f29bf8df62948f/2d354cdf-bb63-4a2b-ba20-b5051af53f32.xls"
+          },
+          "code": "113"
+        },
+        {
+          "name": "海军特色医学中心",
+          "windows": [
+            {
+              "label": "博士研招网报名",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "start": "2026-11-20T08:30:00+08:00",
+              "end": "2026-12-10T16:00:00+08:00"
+            },
+            {
+              "label": "纸质及电子报名材料提交报考院系",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials",
+              "note": "纸质材料可送交或以 EMS 邮寄，以邮戳为准。"
+            },
+            {
+              "label": "研招网网上确认",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "start": "2027-01-01T08:00:00+08:00",
+              "end": "2027-01-05T16:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "复试安排",
+              "source": {
+                "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+                "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+              },
+              "kind": "review",
+              "note": "一般安排在 2027 年 4 月中下旬或 5 月初，具体日期以学校通知为准。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "海军军医大学2027年博士研究生招生专业目录",
+            "url": "https://ao.smmu.edu.cn/_upload/article/files/f7/47/dce22e5441b980f29bf8df62948f/2d354cdf-bb63-4a2b-ba20-b5051af53f32.xls"
+          },
+          "code": "115"
+        }
+      ]
     },
     "cn-1006": {
       "notice": {
@@ -46370,8 +47151,844 @@
         "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
         "publishedAt": "2026-11-26"
       },
-      "windows": [],
-      "departments": []
+      "windows": [
+        {
+          "label": "普通招考研招网报名及缴费",
+          "source": {
+            "title": "湖南中医药大学2027年博士研究生招生简章",
+            "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+            "publishedAt": "2026-11-26"
+          },
+          "start": "2026-11-27",
+          "end": "2026-12-10"
+        },
+        {
+          "label": "普通招考报考材料提交",
+          "source": {
+            "title": "湖南中医药大学2027年博士研究生招生简章",
+            "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+            "publishedAt": "2026-11-26"
+          },
+          "start": "2026-11-27",
+          "end": "2026-12-10",
+          "kind": "materials"
+        },
+        {
+          "label": "普通招考初试",
+          "source": {
+            "title": "湖南中医药大学2027年博士研究生招生简章",
+            "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+            "publishedAt": "2026-11-26"
+          },
+          "start": "2027-03-13",
+          "end": "2027-03-14",
+          "kind": "review",
+          "note": "章程拟定，以学校后续通知为准。",
+          "tentative": true
+        },
+        {
+          "label": "申请考核校内系统网报",
+          "source": {
+            "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+            "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+          },
+          "start": "2026-11-27",
+          "end": "2026-12-10"
+        },
+        {
+          "label": "申请考核报考材料提交",
+          "source": {
+            "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+            "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+          },
+          "start": "2026-11-27",
+          "end": "2026-12-10",
+          "kind": "materials"
+        }
+      ],
+      "departments": [
+        {
+          "name": "人文与管理学院",
+          "windows": [
+            {
+              "label": "普通招考研招网报名及缴费",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2027-03-13",
+              "end": "2027-03-14",
+              "kind": "review",
+              "note": "章程拟定，以学校后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核校内系统网报",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "申请考核报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "申请考核招生专业目录",
+              "source": {
+                "title": "湖南中医药大学2027年申请考核制博士研究生招生专业目录",
+                "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=1D70CE8695AD083EECACAA9ECFF64D28"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "湖南中医药大学2027年博士研究生招生专业目录",
+            "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=EC855C58348A9DC4FC9FE494900A9A2A"
+          },
+          "code": "001"
+        },
+        {
+          "name": "中医学院",
+          "windows": [
+            {
+              "label": "普通招考研招网报名及缴费",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2027-03-13",
+              "end": "2027-03-14",
+              "kind": "review",
+              "note": "章程拟定，以学校后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核校内系统网报",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "申请考核报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "申请考核招生专业目录",
+              "source": {
+                "title": "湖南中医药大学2027年申请考核制博士研究生招生专业目录",
+                "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=1D70CE8695AD083EECACAA9ECFF64D28"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "湖南中医药大学2027年博士研究生招生专业目录",
+            "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=EC855C58348A9DC4FC9FE494900A9A2A"
+          },
+          "code": "002"
+        },
+        {
+          "name": "第一附属医院（第一中医临床学院）",
+          "windows": [
+            {
+              "label": "普通招考研招网报名及缴费",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2027-03-13",
+              "end": "2027-03-14",
+              "kind": "review",
+              "note": "章程拟定，以学校后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核校内系统网报",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "申请考核报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "申请考核招生专业目录",
+              "source": {
+                "title": "湖南中医药大学2027年申请考核制博士研究生招生专业目录",
+                "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=1D70CE8695AD083EECACAA9ECFF64D28"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "湖南中医药大学2027年博士研究生招生专业目录",
+            "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=EC855C58348A9DC4FC9FE494900A9A2A"
+          },
+          "code": "004"
+        },
+        {
+          "name": "第二附属医院（第二中医临床学院）",
+          "windows": [
+            {
+              "label": "普通招考研招网报名及缴费",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2027-03-13",
+              "end": "2027-03-14",
+              "kind": "review",
+              "note": "章程拟定，以学校后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核校内系统网报",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "申请考核报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "申请考核招生专业目录",
+              "source": {
+                "title": "湖南中医药大学2027年申请考核制博士研究生招生专业目录",
+                "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=1D70CE8695AD083EECACAA9ECFF64D28"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "湖南中医药大学2027年博士研究生招生专业目录",
+            "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=EC855C58348A9DC4FC9FE494900A9A2A"
+          },
+          "code": "005"
+        },
+        {
+          "name": "针灸推拿与康复学院",
+          "windows": [
+            {
+              "label": "普通招考研招网报名及缴费",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2027-03-13",
+              "end": "2027-03-14",
+              "kind": "review",
+              "note": "章程拟定，以学校后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核校内系统网报",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "申请考核报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "申请考核招生专业目录",
+              "source": {
+                "title": "湖南中医药大学2027年申请考核制博士研究生招生专业目录",
+                "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=1D70CE8695AD083EECACAA9ECFF64D28"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "湖南中医药大学2027年博士研究生招生专业目录",
+            "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=EC855C58348A9DC4FC9FE494900A9A2A"
+          },
+          "code": "006"
+        },
+        {
+          "name": "中西医结合学院",
+          "windows": [
+            {
+              "label": "普通招考研招网报名及缴费",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2027-03-13",
+              "end": "2027-03-14",
+              "kind": "review",
+              "note": "章程拟定，以学校后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核校内系统网报",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "申请考核报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "申请考核招生专业目录",
+              "source": {
+                "title": "湖南中医药大学2027年申请考核制博士研究生招生专业目录",
+                "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=1D70CE8695AD083EECACAA9ECFF64D28"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "湖南中医药大学2027年博士研究生招生专业目录",
+            "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=EC855C58348A9DC4FC9FE494900A9A2A"
+          },
+          "code": "007"
+        },
+        {
+          "name": "护理学院",
+          "windows": [
+            {
+              "label": "普通招考研招网报名及缴费",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2027-03-13",
+              "end": "2027-03-14",
+              "kind": "review",
+              "note": "章程拟定，以学校后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核校内系统网报",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "申请考核报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "申请考核招生专业目录",
+              "source": {
+                "title": "湖南中医药大学2027年申请考核制博士研究生招生专业目录",
+                "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=1D70CE8695AD083EECACAA9ECFF64D28"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "湖南中医药大学2027年博士研究生招生专业目录",
+            "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=EC855C58348A9DC4FC9FE494900A9A2A"
+          },
+          "code": "008"
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "普通招考研招网报名及缴费",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2027-03-13",
+              "end": "2027-03-14",
+              "kind": "review",
+              "note": "章程拟定，以学校后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核校内系统网报",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "申请考核报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "申请考核招生专业目录",
+              "source": {
+                "title": "湖南中医药大学2027年申请考核制博士研究生招生专业目录",
+                "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=1D70CE8695AD083EECACAA9ECFF64D28"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "湖南中医药大学2027年博士研究生招生专业目录",
+            "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=EC855C58348A9DC4FC9FE494900A9A2A"
+          },
+          "code": "010"
+        },
+        {
+          "name": "信息科学与工程学院",
+          "windows": [
+            {
+              "label": "普通招考研招网报名及缴费",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2027-03-13",
+              "end": "2027-03-14",
+              "kind": "review",
+              "note": "章程拟定，以学校后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核校内系统网报",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "申请考核报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "申请考核招生专业目录",
+              "source": {
+                "title": "湖南中医药大学2027年申请考核制博士研究生招生专业目录",
+                "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=1D70CE8695AD083EECACAA9ECFF64D28"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "湖南中医药大学2027年博士研究生招生专业目录",
+            "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=EC855C58348A9DC4FC9FE494900A9A2A"
+          },
+          "code": "011"
+        },
+        {
+          "name": "湖南省中医药研究院",
+          "windows": [
+            {
+              "label": "普通招考研招网报名及缴费",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2027-03-13",
+              "end": "2027-03-14",
+              "kind": "review",
+              "note": "章程拟定，以学校后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核校内系统网报",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "申请考核报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "申请考核招生专业目录",
+              "source": {
+                "title": "湖南中医药大学2027年申请考核制博士研究生招生专业目录",
+                "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=1D70CE8695AD083EECACAA9ECFF64D28"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "湖南中医药大学2027年博士研究生招生专业目录",
+            "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=EC855C58348A9DC4FC9FE494900A9A2A"
+          },
+          "code": "012"
+        },
+        {
+          "name": "中医药科学院（科技创新中心）",
+          "windows": [
+            {
+              "label": "普通招考研招网报名及缴费",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "湖南中医药大学2027年博士研究生招生简章",
+                "url": "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "start": "2027-03-13",
+              "end": "2027-03-14",
+              "kind": "review",
+              "note": "章程拟定，以学校后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核校内系统网报",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10"
+            },
+            {
+              "label": "申请考核报考材料提交",
+              "source": {
+                "title": "湖南中医药大学2027年招收申请考核制博士研究生实施办法",
+                "url": "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "申请考核招生专业目录",
+              "source": {
+                "title": "湖南中医药大学2027年申请考核制博士研究生招生专业目录",
+                "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=1D70CE8695AD083EECACAA9ECFF64D28"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "湖南中医药大学2027年博士研究生招生专业目录",
+            "url": "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=EC855C58348A9DC4FC9FE494900A9A2A"
+          },
+          "code": "013"
+        }
+      ]
     },
     "cn-179": {
       "notice": {
@@ -47818,25 +49435,75 @@
         {
           "label": "本科直博综合考核完成",
           "source": {
-            "title": "天津中医药大学2027年推免及直接攻读博士学位研究生招生录取工作办法（中药学、药学）",
-            "url": "https://yjsy.tjutcm.edu.cn/info/2003/10025.htm"
-          },
-          "end": "2026-10-12",
-          "kind": "review",
-          "note": "适用中药学、药学页面列出的推免报考安排，具体考核时间由院系通知。"
-        },
-        {
-          "label": "本科直博综合考核完成",
-          "source": {
             "title": "天津中医药大学2027年推免及直接攻读博士学位研究生招生录取工作办法（中医学院、中西医结合学院、针灸推拿学院）",
             "url": "https://yjsy.tjutcm.edu.cn/info/2003/10018.htm"
           },
           "end": "2026-10-12",
           "kind": "review",
-          "note": "适用中医学院、中西医结合学院、针灸推拿学院页面列出的推免报考安排。"
+          "note": "具体考核和材料截止时间由各招生学院通知。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "中医学院",
+          "windows": [
+            {
+              "label": "本科直博综合考核完成",
+              "source": {
+                "title": "天津中医药大学2027年推免及直接攻读博士学位研究生招生录取工作办法（中医学院、中西医结合学院、针灸推拿学院）",
+                "url": "https://yjsy.tjutcm.edu.cn/info/2003/10018.htm"
+              },
+              "end": "2026-10-12",
+              "kind": "review",
+              "note": "具体考核和材料截止时间由各招生学院通知。"
+            }
+          ],
+          "source": {
+            "title": "天津中医药大学2027年推免及直接攻读博士学位研究生招生录取工作办法（中医学院、中西医结合学院、针灸推拿学院）",
+            "url": "https://yjsy.tjutcm.edu.cn/info/2003/10018.htm"
+          },
+          "code": "023"
+        },
+        {
+          "name": "中西医结合学院",
+          "windows": [
+            {
+              "label": "本科直博综合考核完成",
+              "source": {
+                "title": "天津中医药大学2027年推免及直接攻读博士学位研究生招生录取工作办法（中医学院、中西医结合学院、针灸推拿学院）",
+                "url": "https://yjsy.tjutcm.edu.cn/info/2003/10018.htm"
+              },
+              "end": "2026-10-12",
+              "kind": "review",
+              "note": "具体考核和材料截止时间由各招生学院通知。"
+            }
+          ],
+          "source": {
+            "title": "天津中医药大学2027年推免及直接攻读博士学位研究生招生录取工作办法（中医学院、中西医结合学院、针灸推拿学院）",
+            "url": "https://yjsy.tjutcm.edu.cn/info/2003/10018.htm"
+          },
+          "code": "024"
+        },
+        {
+          "name": "针灸推拿学院",
+          "windows": [
+            {
+              "label": "本科直博综合考核完成",
+              "source": {
+                "title": "天津中医药大学2027年推免及直接攻读博士学位研究生招生录取工作办法（中医学院、中西医结合学院、针灸推拿学院）",
+                "url": "https://yjsy.tjutcm.edu.cn/info/2003/10018.htm"
+              },
+              "end": "2026-10-12",
+              "kind": "review",
+              "note": "具体考核和材料截止时间由各招生学院通知。"
+            }
+          ],
+          "source": {
+            "title": "天津中医药大学2027年推免及直接攻读博士学位研究生招生录取工作办法（中医学院、中西医结合学院、针灸推拿学院）",
+            "url": "https://yjsy.tjutcm.edu.cn/info/2003/10018.htm"
+          }
+        }
+      ]
     },
     "cn-212": {
       "notice": {

@@ -8,11 +8,11 @@
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
     "schoolsWithCurrentRecords": 151,
-    "schoolsWithCurrentDates": 137,
+    "schoolsWithCurrentDates": 138,
     "schoolsWithOfficialCandidates": 153,
-    "currentListedDepartments": 2047,
-    "currentDepartmentsWithDates": 1364,
-    "confirmedRegistrationDeadlines": 1687,
+    "currentListedDepartments": 2081,
+    "currentDepartmentsWithDates": 1398,
+    "confirmedRegistrationDeadlines": 1737,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1172,10 +1172,10 @@
         "departmentCount": 6
       },
       "siteCandidates": 3,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 3,
+      "departmentsWithDates": 3,
       "candidateSourceUrls": [
         "https://yjsy.tjutcm.edu.cn/info/2003/10092.htm",
         "https://yjsy.tjutcm.edu.cn/info/2003/10018.htm",
@@ -1753,14 +1753,17 @@
         "departmentCount": 13
       },
       "siteCandidates": 5,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368193.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+      ]
     },
     {
       "slug": "cn-118",
@@ -4864,14 +4867,18 @@
         "departmentCount": 6
       },
       "siteCandidates": 16,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 6,
+      "departmentsWithDates": 6,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368558.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://grs.xatu.edu.cn/info/1024/5481.htm",
+        "https://grs.xatu.edu.cn/info/1024/5486.htm"
+      ]
     },
     {
       "slug": "cn-363",
@@ -5345,16 +5352,17 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10541",
         "departmentCount": 11
       },
-      "siteCandidates": 4,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 5,
+      "sitesChecked": 16,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 11,
+      "departmentsWithDates": 11,
       "candidateSourceUrls": [
         "http://yjsy.hnucm.edu.cn/info/1092/6783.htm",
         "http://yjsy.hnucm.edu.cn/info/1092/6773.htm",
         "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=1D70CE8695AD083EECACAA9ECFF64D28",
-        "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=EC855C58348A9DC4FC9FE494900A9A2A"
+        "http://yjsy.hnucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1305969438&wbfileid=EC855C58348A9DC4FC9FE494900A9A2A",
+        "http://yjsy.hnucm.edu.cn/virtual_attach_file.vsb?afc=eMzLyao7rRo7lbohzLsUzNiUmVkn7U3Dol-8L4viMzGbo7-0gihFp2hmCIa0nky4nSybMkyYM77iMmT7L8-sUzAVM494U4lDUmGDozTRLNrFMl-DnmNYnNrFL4lDLzvJv2nto4OeosT/vDL0qIbtpYyPLRNYg4CsoRLJqdBnx&oid=1305969438&tid=1092&nid=6783&e=.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368389.dhtml",
@@ -5618,15 +5626,16 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10489",
         "departmentCount": 9
       },
-      "siteCandidates": 3,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 4,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 9,
+      "departmentsWithDates": 9,
       "candidateSourceUrls": [
         "https://gs.yangtzeu.edu.cn/info/1065/6685.htm",
         "https://gs.yangtzeu.edu.cn/info/1008/6684.htm",
-        "https://gs.yangtzeu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2106789281&wbfileid=17876141"
+        "https://gs.yangtzeu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2106789281&wbfileid=17876141",
+        "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368360.dhtml",
@@ -7991,14 +8000,18 @@
         "departmentCount": 5
       },
       "siteCandidates": 7,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 5,
+      "departmentsWithDates": 5,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368117.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm",
+        "https://ao.smmu.edu.cn/_upload/article/files/f7/47/dce22e5441b980f29bf8df62948f/2d354cdf-bb63-4a2b-ba20-b5051af53f32.xls"
+      ]
     },
     {
       "slug": "cn-960",
