@@ -24369,9 +24369,834 @@
           },
           "start": "2026-11-24T10:00:00+08:00",
           "end": "2026-12-15T17:00:00+08:00"
+        },
+        {
+          "label": "部分招生方向第二批次网上报名",
+          "source": {
+            "title": "福建师范大学各学院2027年博士研究生招生选拔考核实施细则",
+            "url": "https://yjsy.fjnu.edu.cn/f7/67/c17840a456551/page.htm"
+          },
+          "start": "2027-03-16T10:00:00+08:00",
+          "end": "2027-03-31T17:00:00+08:00",
+          "note": "适用院系和学历类型以各学院的招生选拔考核实施细则为准。"
+        },
+        {
+          "label": "部分招生方向第二批次网上报名",
+          "source": {
+            "title": "福建师范大学各学院2027年博士研究生招生选拔考核实施细则",
+            "url": "https://yjsy.fjnu.edu.cn/f7/67/c17840a456551/page.htm"
+          },
+          "start": "2027-03-16T10:00:00+08:00",
+          "end": "2027-03-31T17:00:00+08:00",
+          "note": "适用院系和学历类型以各学院的招生选拔考核实施细则为准。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "经济学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "经济学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://jjxy.fjnu.edu.cn/f8/01/c3814a456705/page.htm"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "经济学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://jjxy.fjnu.edu.cn/f8/01/c3814a456705/page.htm"
+              },
+              "end": "2026-12-17",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "经济学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://jjxy.fjnu.edu.cn/f8/01/c3814a456705/page.htm"
+              },
+              "end": "2026-12-30",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "001"
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "马克思主义学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://mkszyxy.fjnu.edu.cn/_upload/article/files/16/b3/90a630ca47ff81d47e0362caccc0/4ad01e5a-3359-4508-9e90-a4c4bbffb598.pdf"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "马克思主义学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://mkszyxy.fjnu.edu.cn/_upload/article/files/16/b3/90a630ca47ff81d47e0362caccc0/4ad01e5a-3359-4508-9e90-a4c4bbffb598.pdf"
+              },
+              "end": "2026-12-16T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "003"
+        },
+        {
+          "name": "教育学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "教育学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://jyxy.fjnu.edu.cn/f8/09/c10367a456713/page.htm"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "教育学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://jyxy.fjnu.edu.cn/f8/09/c10367a456713/page.htm"
+              },
+              "end": "2026-12-20",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "教育学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://jyxy.fjnu.edu.cn/f8/09/c10367a456713/page.htm"
+              },
+              "end": "2026-12-25",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "005"
+        },
+        {
+          "name": "体育科学学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "体育科学学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://tky.fjnu.edu.cn/_upload/article/files/36/d3/ba3baec644aeae9bdca5a8b8e352/24a17020-581c-49b7-bde9-efe7b1a4a0f7.pdf"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "体育科学学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://tky.fjnu.edu.cn/_upload/article/files/36/d3/ba3baec644aeae9bdca5a8b8e352/24a17020-581c-49b7-bde9-efe7b1a4a0f7.pdf"
+              },
+              "end": "2026-12-16",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "体育科学学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://tky.fjnu.edu.cn/_upload/article/files/36/d3/ba3baec644aeae9bdca5a8b8e352/24a17020-581c-49b7-bde9-efe7b1a4a0f7.pdf"
+              },
+              "end": "2026-12-25",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "006"
+        },
+        {
+          "name": "文学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "文学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://wxy.fjnu.edu.cn/_upload/article/files/e1/d7/80c0c0e54cf4920e02bffa8bb82f/e38d784e-65e2-4e65-8abc-4a7f820ad7a7.pdf"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "文学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://wxy.fjnu.edu.cn/_upload/article/files/e1/d7/80c0c0e54cf4920e02bffa8bb82f/e38d784e-65e2-4e65-8abc-4a7f820ad7a7.pdf"
+              },
+              "end": "2026-12-18",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "文学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://wxy.fjnu.edu.cn/_upload/article/files/e1/d7/80c0c0e54cf4920e02bffa8bb82f/e38d784e-65e2-4e65-8abc-4a7f820ad7a7.pdf"
+              },
+              "end": "2026-12-22",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "007"
+        },
+        {
+          "name": "心理学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "心理学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://psy.fjnu.edu.cn/_upload/article/files/8b/e2/d798240d485cb50e17550130e1aa/4920725d-ed16-4461-b3e9-658cafc83662.pdf"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "心理学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://psy.fjnu.edu.cn/_upload/article/files/8b/e2/d798240d485cb50e17550130e1aa/4920725d-ed16-4461-b3e9-658cafc83662.pdf"
+              },
+              "end": "2026-12-19",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "心理学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://psy.fjnu.edu.cn/_upload/article/files/8b/e2/d798240d485cb50e17550130e1aa/4920725d-ed16-4461-b3e9-658cafc83662.pdf"
+              },
+              "end": "2026-12-31",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "008"
+        },
+        {
+          "name": "纪检监察学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "纪检监察学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "http://jjjcxy.fjnu.edu.cn/f8/14/c18197a456724/page.htm"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位电子材料报送及纸质材料送达",
+              "source": {
+                "title": "纪检监察学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "http://jjjcxy.fjnu.edu.cn/f8/14/c18197a456724/page.htm"
+              },
+              "end": "2026-12-18",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "010"
+        },
+        {
+          "name": "外国语学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "外国语学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://cfl.fjnu.edu.cn/_upload/article/files/ec/74/f565c9b7436386615443f7979f25/52bfa898-f73b-49dd-bd51-8d23e823f3c3.pdf"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "外国语学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://cfl.fjnu.edu.cn/_upload/article/files/ec/74/f565c9b7436386615443f7979f25/52bfa898-f73b-49dd-bd51-8d23e823f3c3.pdf"
+              },
+              "end": "2026-12-16",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "外国语学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://cfl.fjnu.edu.cn/_upload/article/files/ec/74/f565c9b7436386615443f7979f25/52bfa898-f73b-49dd-bd51-8d23e823f3c3.pdf"
+              },
+              "end": "2026-12-17",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "011"
+        },
+        {
+          "name": "音乐学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "音乐学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://music.fjnu.edu.cn/_upload/article/files/89/98/3ee7788c48a49fb20db6394a0bdd/ebd219d0-c25b-4eed-9503-d3e166721f37.pdf"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "音乐学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://music.fjnu.edu.cn/_upload/article/files/89/98/3ee7788c48a49fb20db6394a0bdd/ebd219d0-c25b-4eed-9503-d3e166721f37.pdf"
+              },
+              "end": "2026-12-20",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "音乐学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://music.fjnu.edu.cn/_upload/article/files/89/98/3ee7788c48a49fb20db6394a0bdd/ebd219d0-c25b-4eed-9503-d3e166721f37.pdf"
+              },
+              "end": "2026-12-27",
+              "kind": "review"
+            },
+            {
+              "label": "专业学位网上报名",
+              "source": {
+                "title": "音乐学院2027年专业学位博士研究生招生选拔考核实施细则",
+                "url": "https://music.fjnu.edu.cn/_upload/article/files/2d/95/524f6ef4449e822a386cbdd80abb/5a607fbe-3eaa-4cb9-978c-5469f40dfbba.pdf"
+              },
+              "start": "2027-03-16T10:00:00+08:00",
+              "end": "2027-03-31T17:00:00+08:00"
+            },
+            {
+              "label": "专业学位申请材料寄达",
+              "source": {
+                "title": "音乐学院2027年专业学位博士研究生招生选拔考核实施细则",
+                "url": "https://music.fjnu.edu.cn/_upload/article/files/2d/95/524f6ef4449e822a386cbdd80abb/5a607fbe-3eaa-4cb9-978c-5469f40dfbba.pdf"
+              },
+              "end": "2027-04-05",
+              "kind": "materials"
+            },
+            {
+              "label": "专业学位完成材料审核",
+              "source": {
+                "title": "音乐学院2027年专业学位博士研究生招生选拔考核实施细则",
+                "url": "https://music.fjnu.edu.cn/_upload/article/files/2d/95/524f6ef4449e822a386cbdd80abb/5a607fbe-3eaa-4cb9-978c-5469f40dfbba.pdf"
+              },
+              "end": "2027-04-15",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "012"
+        },
+        {
+          "name": "美术学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "美术学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://art.fjnu.edu.cn/f8/33/c15173a456755/page.htm"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "美术学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://art.fjnu.edu.cn/f8/33/c15173a456755/page.htm"
+              },
+              "end": "2026-12-18",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "美术学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://art.fjnu.edu.cn/f8/33/c15173a456755/page.htm"
+              },
+              "end": "2026-12-28",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "013"
+        },
+        {
+          "name": "社会历史学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "社会历史学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://csh.fjnu.edu.cn/_upload/article/files/9b/fb/cd235fca477287ba0596e9028582/b6872f18-08f5-412c-96f3-5cf2e786eec6.pdf"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "社会历史学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://csh.fjnu.edu.cn/_upload/article/files/9b/fb/cd235fca477287ba0596e9028582/b6872f18-08f5-412c-96f3-5cf2e786eec6.pdf"
+              },
+              "end": "2026-12-16",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "社会历史学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://csh.fjnu.edu.cn/_upload/article/files/9b/fb/cd235fca477287ba0596e9028582/b6872f18-08f5-412c-96f3-5cf2e786eec6.pdf"
+              },
+              "end": "2026-12-21",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "014"
+        },
+        {
+          "name": "数学与统计学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "数学与统计学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://math.fjnu.edu.cn/_upload/article/files/fc/86/24a8655a487fb6dddc855dcc5912/f6fdc543-900f-46ad-baba-bce351922486.pdf"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "数学与统计学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://math.fjnu.edu.cn/_upload/article/files/fc/86/24a8655a487fb6dddc855dcc5912/f6fdc543-900f-46ad-baba-bce351922486.pdf"
+              },
+              "end": "2026-12-18",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "015"
+        },
+        {
+          "name": "物理与能源学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "物理与能源学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://cpe.fjnu.edu.cn/_upload/article/files/83/4f/4a7f45b84b4e8ccb7e97f7dc824a/1a7c51e6-1416-455b-b8f0-74c4c27b2d25.pdf"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "物理与能源学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://cpe.fjnu.edu.cn/_upload/article/files/83/4f/4a7f45b84b4e8ccb7e97f7dc824a/1a7c51e6-1416-455b-b8f0-74c4c27b2d25.pdf"
+              },
+              "end": "2026-12-21",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "物理与能源学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://cpe.fjnu.edu.cn/_upload/article/files/83/4f/4a7f45b84b4e8ccb7e97f7dc824a/1a7c51e6-1416-455b-b8f0-74c4c27b2d25.pdf"
+              },
+              "end": "2026-12-31",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "016"
+        },
+        {
+          "name": "光电与信息工程学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "光电与信息工程学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://paee.fjnu.edu.cn/f9/43/c11923a457027/page.htm"
+              },
+              "start": "2027-03-16T10:00:00+08:00",
+              "end": "2027-03-31T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "光电与信息工程学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://paee.fjnu.edu.cn/f9/43/c11923a457027/page.htm"
+              },
+              "end": "2027-04-15",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "光电与信息工程学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://paee.fjnu.edu.cn/f9/43/c11923a457027/page.htm"
+              },
+              "end": "2027-04-20",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "017"
+        },
+        {
+          "name": "化学与材料学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "化学与材料学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://chem.fjnu.edu.cn/_upload/article/files/fc/54/ce607cec4679b79cccca4152186a/4466bc81-8a1b-4c9b-b71a-8061b0d62e95.pdf"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "化学与材料学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://chem.fjnu.edu.cn/_upload/article/files/fc/54/ce607cec4679b79cccca4152186a/4466bc81-8a1b-4c9b-b71a-8061b0d62e95.pdf"
+              },
+              "end": "2026-12-19",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "化学与材料学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://chem.fjnu.edu.cn/_upload/article/files/fc/54/ce607cec4679b79cccca4152186a/4466bc81-8a1b-4c9b-b71a-8061b0d62e95.pdf"
+              },
+              "end": "2027-01-06",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "021"
+        },
+        {
+          "name": "环境与资源学院、碳中和现代产业学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "环境与资源学院、碳中和现代产业学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://env.fjnu.edu.cn/_upload/article/files/e8/c5/38eea6fe45f68b939df0c00bbe88/42de8a5d-1593-419a-a429-5cf4f456be35.pdf"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "环境与资源学院、碳中和现代产业学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://env.fjnu.edu.cn/_upload/article/files/e8/c5/38eea6fe45f68b939df0c00bbe88/42de8a5d-1593-419a-a429-5cf4f456be35.pdf"
+              },
+              "end": "2026-12-18",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "环境与资源学院、碳中和现代产业学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://env.fjnu.edu.cn/_upload/article/files/e8/c5/38eea6fe45f68b939df0c00bbe88/42de8a5d-1593-419a-a429-5cf4f456be35.pdf"
+              },
+              "end": "2026-12-25",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "023"
+        },
+        {
+          "name": "地理科学学院、碳中和未来技术学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "地理科学学院、碳中和未来技术学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://geo.fjnu.edu.cn/_upload/article/files/62/5f/838a00724db591dfa3910f1599f3/3dc7fce2-908f-48ee-ba4c-e1d2ac117355.pdf"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "地理科学学院、碳中和未来技术学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://geo.fjnu.edu.cn/_upload/article/files/62/5f/838a00724db591dfa3910f1599f3/3dc7fce2-908f-48ee-ba4c-e1d2ac117355.pdf"
+              },
+              "end": "2026-12-20",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "地理科学学院、碳中和未来技术学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://geo.fjnu.edu.cn/_upload/article/files/62/5f/838a00724db591dfa3910f1599f3/3dc7fce2-908f-48ee-ba4c-e1d2ac117355.pdf"
+              },
+              "end": "2026-12-20",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "024"
+        },
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "生命科学学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://life.fjnu.edu.cn/_upload/article/files/0e/45/bd24ff164cd2816e5707fcbc1dbb/2e23dcf5-2175-40b7-ba89-925ad2c3bfa9.pdf"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "生命科学学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://life.fjnu.edu.cn/_upload/article/files/0e/45/bd24ff164cd2816e5707fcbc1dbb/2e23dcf5-2175-40b7-ba89-925ad2c3bfa9.pdf"
+              },
+              "end": "2026-12-16",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "生命科学学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://life.fjnu.edu.cn/_upload/article/files/0e/45/bd24ff164cd2816e5707fcbc1dbb/2e23dcf5-2175-40b7-ba89-925ad2c3bfa9.pdf"
+              },
+              "end": "2026-12-18",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "025"
+        },
+        {
+          "name": "传播学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "传播学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://cbxy.fjnu.edu.cn/f8/a6/c12130a456870/page.htm"
+              },
+              "start": "2027-03-16T10:00:00+08:00",
+              "end": "2027-03-31T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "传播学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://cbxy.fjnu.edu.cn/f8/a6/c12130a456870/page.htm"
+              },
+              "end": "2027-04-01",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "传播学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://cbxy.fjnu.edu.cn/f8/a6/c12130a456870/page.htm"
+              },
+              "end": "2027-04-15",
+              "kind": "review"
+            },
+            {
+              "label": "专业学位网上报名",
+              "source": {
+                "title": "传播学院2027年专业学位博士研究生招生选拔考核实施细则",
+                "url": "https://cbxy.fjnu.edu.cn/f8/a5/c12130a456869/page.htm"
+              },
+              "start": "2027-03-16T10:00:00+08:00",
+              "end": "2027-03-31T17:00:00+08:00"
+            },
+            {
+              "label": "专业学位申请材料寄达",
+              "source": {
+                "title": "传播学院2027年专业学位博士研究生招生选拔考核实施细则",
+                "url": "https://cbxy.fjnu.edu.cn/f8/a5/c12130a456869/page.htm"
+              },
+              "end": "2027-04-01",
+              "kind": "materials"
+            },
+            {
+              "label": "专业学位完成材料审核",
+              "source": {
+                "title": "传播学院2027年专业学位博士研究生招生选拔考核实施细则",
+                "url": "https://cbxy.fjnu.edu.cn/f8/a5/c12130a456869/page.htm"
+              },
+              "end": "2027-04-15",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "026"
+        },
+        {
+          "name": "计算机与网络空间安全学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "计算机与网络空间安全学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://ccs.fjnu.edu.cn/_upload/article/files/86/ab/eb371bd1452cbbf2f8a3a2149d4c/f771f108-ddae-4c98-93de-0dc88e937892.pdf"
+              },
+              "start": "2026-11-24T10:00:00+08:00",
+              "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料寄达",
+              "source": {
+                "title": "计算机与网络空间安全学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://ccs.fjnu.edu.cn/_upload/article/files/86/ab/eb371bd1452cbbf2f8a3a2149d4c/f771f108-ddae-4c98-93de-0dc88e937892.pdf"
+              },
+              "end": "2026-12-18",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "计算机与网络空间安全学院2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://ccs.fjnu.edu.cn/_upload/article/files/86/ab/eb371bd1452cbbf2f8a3a2149d4c/f771f108-ddae-4c98-93de-0dc88e937892.pdf"
+              },
+              "end": "2026-12-30",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "027"
+        },
+        {
+          "name": "海峡柔性电子（未来科技）学院（研究院）",
+          "windows": [
+            {
+              "label": "学术学位网上报名",
+              "source": {
+                "title": "海峡柔性电子（未来科技）学院（研究院）2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://sife.fjnu.edu.cn/_upload/article/files/65/6a/202f851440beabe59cf774ce02ab/6be7ceaf-e8d3-4b12-b69f-d19da0096848.pdf"
+              },
+              "start": "2027-03-16T10:00:00+08:00",
+              "end": "2027-03-31T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请材料递交",
+              "source": {
+                "title": "海峡柔性电子（未来科技）学院（研究院）2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://sife.fjnu.edu.cn/_upload/article/files/65/6a/202f851440beabe59cf774ce02ab/6be7ceaf-e8d3-4b12-b69f-d19da0096848.pdf"
+              },
+              "end": "2027-04-07",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位完成材料审核",
+              "source": {
+                "title": "海峡柔性电子（未来科技）学院（研究院）2027年学术学位博士研究生招生选拔考核实施细则",
+                "url": "https://sife.fjnu.edu.cn/_upload/article/files/65/6a/202f851440beabe59cf774ce02ab/6be7ceaf-e8d3-4b12-b69f-d19da0096848.pdf"
+              },
+              "end": "2027-04-13",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf"
+          },
+          "code": "038"
+        }
+      ]
     },
     "cn-498": {
       "windows": [
@@ -27006,7 +27831,1608 @@
           "end": "2026-12-15"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "国家治理学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "国家治理学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://gjzl.swu.edu.cn/info/1022/4081.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "国家治理学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://gjzl.swu.edu.cn/info/1022/4081.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "国家治理学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://gjzl.swu.edu.cn/info/1022/4081.htm"
+              },
+              "end": "2026-12-14",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "301"
+        },
+        {
+          "name": "法学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "法学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://law.swu.edu.cn/info/1004/8116.htm"
+              },
+              "start": "2026-11-18",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "法学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://law.swu.edu.cn/info/1004/8116.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "法学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://law.swu.edu.cn/info/1004/8116.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "302"
+        },
+        {
+          "name": "经济管理学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "经济管理学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://cem.swu.edu.cn/info/1237/8541.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "经济管理学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://cem.swu.edu.cn/info/1237/8541.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "经济管理学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://cem.swu.edu.cn/info/1237/8541.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "303"
+        },
+        {
+          "name": "教育学部",
+          "windows": [
+            {
+              "label": "学术型秋季批次网报及缴费",
+              "source": {
+                "title": "教育学部2027年博士研究生申请考核招生工作实施细则（学术型）",
+                "url": "https://jyxb.swu.edu.cn/__local/7/14/12/3BCEEA273B914CF3702120F0B4C_1E1624C0_5C170.pdf"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "学术型秋季批次纸质材料寄送",
+              "source": {
+                "title": "教育学部2027年博士研究生申请考核招生工作实施细则（学术型）",
+                "url": "https://jyxb.swu.edu.cn/__local/7/14/12/3BCEEA273B914CF3702120F0B4C_1E1624C0_5C170.pdf"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "学术型秋季批次电子材料提交",
+              "source": {
+                "title": "教育学部2027年博士研究生申请考核招生工作实施细则（学术型）",
+                "url": "https://jyxb.swu.edu.cn/__local/7/14/12/3BCEEA273B914CF3702120F0B4C_1E1624C0_5C170.pdf"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "专业型秋季批次网报及缴费",
+              "source": {
+                "title": "教育学部2027年博士研究生申请考核招生工作实施细则（专业型）",
+                "url": "https://jyxb.swu.edu.cn/__local/9/61/98/8721C4EDD302607254440B6B594_024B8CFA_55D35.pdf"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "专业型秋季批次纸质材料寄送",
+              "source": {
+                "title": "教育学部2027年博士研究生申请考核招生工作实施细则（专业型）",
+                "url": "https://jyxb.swu.edu.cn/__local/9/61/98/8721C4EDD302607254440B6B594_024B8CFA_55D35.pdf"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "专业型秋季批次电子材料提交",
+              "source": {
+                "title": "教育学部2027年博士研究生申请考核招生工作实施细则（专业型）",
+                "url": "https://jyxb.swu.edu.cn/__local/9/61/98/8721C4EDD302607254440B6B594_024B8CFA_55D35.pdf"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "305"
+        },
+        {
+          "name": "心理学部",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "心理学部2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://psy.swu.edu.cn/info/1085/4862.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "心理学部2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://psy.swu.edu.cn/info/1085/4862.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "心理学部2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://psy.swu.edu.cn/info/1085/4862.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "306"
+        },
+        {
+          "name": "体育学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "体育学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://tyxy.swu.edu.cn/info/1064/3713.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "体育学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://tyxy.swu.edu.cn/info/1064/3713.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "体育学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://tyxy.swu.edu.cn/info/1064/3713.htm"
+              },
+              "end": "2026-12-10",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "307"
+        },
+        {
+          "name": "文学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "文学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://chinese.swu.edu.cn/info/1087/5841.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "文学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://chinese.swu.edu.cn/info/1087/5841.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "文学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://chinese.swu.edu.cn/info/1087/5841.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "308"
+        },
+        {
+          "name": "新闻传媒学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "新闻传媒学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://xwcm.swu.edu.cn/info/1072/4011.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "新闻传媒学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://xwcm.swu.edu.cn/info/1072/4011.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "新闻传媒学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://xwcm.swu.edu.cn/info/1072/4011.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "309"
+        },
+        {
+          "name": "外国语学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "外国语学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://foreign.swu.edu.cn/info/1005/8243.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "外国语学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://foreign.swu.edu.cn/info/1005/8243.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "外国语学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://foreign.swu.edu.cn/info/1005/8243.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "310"
+        },
+        {
+          "name": "美术学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "美术学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://art.swu.edu.cn/info/1133/3511.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "美术学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://art.swu.edu.cn/info/1133/3511.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials",
+              "note": "以邮戳寄出时间为准。"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "美术学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://art.swu.edu.cn/info/1133/3511.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "312"
+        },
+        {
+          "name": "历史文化学院 民族学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "历史文化学院 民族学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://his.swu.edu.cn/info/1219/4003.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "历史文化学院 民族学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://his.swu.edu.cn/info/1219/4003.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "历史文化学院 民族学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://his.swu.edu.cn/info/1219/4003.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "313"
+        },
+        {
+          "name": "数学与统计学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "数学与统计学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://math.swu.edu.cn/info/1070/4828.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "数学与统计学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://math.swu.edu.cn/info/1070/4828.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "数学与统计学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://math.swu.edu.cn/info/1070/4828.htm"
+              },
+              "end": "2026-12-14",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "314"
+        },
+        {
+          "name": "物理科学与技术学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "物理科学与技术学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://physics.swu.edu.cn/info/1059/6233.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "物理科学与技术学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://physics.swu.edu.cn/info/1059/6233.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "物理科学与技术学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://physics.swu.edu.cn/info/1059/6233.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "315"
+        },
+        {
+          "name": "化学化工学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "化学化工学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://chemistry.swu.edu.cn/info/1082/3626.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "化学化工学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://chemistry.swu.edu.cn/info/1082/3626.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "化学化工学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://chemistry.swu.edu.cn/info/1082/3626.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "316"
+        },
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "生命科学学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://smkxxy.swu.edu.cn/info/1050/3761.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "生命科学学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://smkxxy.swu.edu.cn/info/1050/3761.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "生命科学学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://smkxxy.swu.edu.cn/info/1050/3761.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "317"
+        },
+        {
+          "name": "地理科学学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "地理科学学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://geography.swu.edu.cn/info/1057/4026.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "地理科学学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://geography.swu.edu.cn/info/1057/4026.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "地理科学学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://geography.swu.edu.cn/info/1057/4026.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "318"
+        },
+        {
+          "name": "材料与能源学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "材料与能源学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://fmae.swu.edu.cn/info/1136/6362.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "材料与能源学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://fmae.swu.edu.cn/info/1136/6362.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "材料与能源学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://fmae.swu.edu.cn/info/1136/6362.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "319"
+        },
+        {
+          "name": "资源环境学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "资源环境学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://zihuan.swu.edu.cn/info/1051/13826.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "资源环境学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://zihuan.swu.edu.cn/info/1051/13826.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "资源环境学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://zihuan.swu.edu.cn/info/1051/13826.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "320"
+        },
+        {
+          "name": "计算机与信息科学学院 软件学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "计算机与信息科学学院 软件学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://cis.swu.edu.cn/info/1145/6094.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "计算机与信息科学学院 软件学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://cis.swu.edu.cn/info/1145/6094.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "计算机与信息科学学院 软件学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://cis.swu.edu.cn/info/1145/6094.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "321"
+        },
+        {
+          "name": "工程技术学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "工程技术学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://gcjsxy.swu.edu.cn/info/1147/4624.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "工程技术学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://gcjsxy.swu.edu.cn/info/1147/4624.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "工程技术学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://gcjsxy.swu.edu.cn/info/1147/4624.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "322"
+        },
+        {
+          "name": "食品科学学院",
+          "windows": [
+            {
+              "label": "学术型秋季批次网报及缴费",
+              "source": {
+                "title": "食品科学学院2027年博士研究生申请考核招生工作实施细则（学术型）",
+                "url": "https://spxy.swu.edu.cn/info/1102/5297.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "学术型秋季批次纸质材料寄送",
+              "source": {
+                "title": "食品科学学院2027年博士研究生申请考核招生工作实施细则（学术型）",
+                "url": "https://spxy.swu.edu.cn/info/1102/5297.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "学术型秋季批次电子材料提交",
+              "source": {
+                "title": "食品科学学院2027年博士研究生申请考核招生工作实施细则（学术型）",
+                "url": "https://spxy.swu.edu.cn/info/1102/5297.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "学术型秋季批次材料初审",
+              "source": {
+                "title": "食品科学学院2027年博士研究生申请考核招生工作实施细则（学术型）",
+                "url": "https://spxy.swu.edu.cn/info/1102/5297.htm"
+              },
+              "end": "2026-12-18",
+              "kind": "review"
+            },
+            {
+              "label": "学术型秋季批次按通知补充材料",
+              "source": {
+                "title": "食品科学学院2027年博士研究生申请考核招生工作实施细则（学术型）",
+                "url": "https://spxy.swu.edu.cn/info/1102/5297.htm"
+              },
+              "end": "2026-12-21",
+              "kind": "materials",
+              "note": "适用于学院初审后通知完善材料的考生。"
+            },
+            {
+              "label": "专业型秋季批次网报及缴费",
+              "source": {
+                "title": "食品科学学院2027年博士研究生申请考核招生工作实施细则（专业型）",
+                "url": "https://spxy.swu.edu.cn/info/1102/5298.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "专业型秋季批次纸质材料寄送",
+              "source": {
+                "title": "食品科学学院2027年博士研究生申请考核招生工作实施细则（专业型）",
+                "url": "https://spxy.swu.edu.cn/info/1102/5298.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "专业型秋季批次电子材料提交",
+              "source": {
+                "title": "食品科学学院2027年博士研究生申请考核招生工作实施细则（专业型）",
+                "url": "https://spxy.swu.edu.cn/info/1102/5298.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "专业型秋季批次材料初审",
+              "source": {
+                "title": "食品科学学院2027年博士研究生申请考核招生工作实施细则（专业型）",
+                "url": "https://spxy.swu.edu.cn/info/1102/5298.htm"
+              },
+              "end": "2026-12-18",
+              "kind": "review"
+            },
+            {
+              "label": "专业型秋季批次按通知补充材料",
+              "source": {
+                "title": "食品科学学院2027年博士研究生申请考核招生工作实施细则（专业型）",
+                "url": "https://spxy.swu.edu.cn/info/1102/5298.htm"
+              },
+              "end": "2026-12-21",
+              "kind": "materials",
+              "note": "适用于学院初审后通知完善材料的考生。"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "324"
+        },
+        {
+          "name": "园艺园林学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "园艺园林学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://yyyl.swu.edu.cn/info/1068/4811.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "园艺园林学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://yyyl.swu.edu.cn/info/1068/4811.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "园艺园林学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://yyyl.swu.edu.cn/info/1068/4811.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "325"
+        },
+        {
+          "name": "农学与生物科技学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "农学与生物科技学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://agronomy.swu.edu.cn/info/1064/6661.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "农学与生物科技学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://agronomy.swu.edu.cn/info/1064/6661.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "农学与生物科技学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://agronomy.swu.edu.cn/info/1064/6661.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "326"
+        },
+        {
+          "name": "植物保护学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "植物保护学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://zhibao.swu.edu.cn/info/1152/9403.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "植物保护学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://zhibao.swu.edu.cn/info/1152/9403.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "植物保护学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://zhibao.swu.edu.cn/info/1152/9403.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "327"
+        },
+        {
+          "name": "动物科学技术学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "动物科学技术学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://dwkj.swu.edu.cn/info/1043/4048.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "动物科学技术学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://dwkj.swu.edu.cn/info/1043/4048.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "动物科学技术学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://dwkj.swu.edu.cn/info/1043/4048.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "328"
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "学术型秋季批次网报及缴费",
+              "source": {
+                "title": "药学院2027年博士研究生申请考核招生工作实施细则（学术型）",
+                "url": "https://pharmacy.swu.edu.cn/info/1057/5371.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "学术型秋季批次纸质材料寄送",
+              "source": {
+                "title": "药学院2027年博士研究生申请考核招生工作实施细则（学术型）",
+                "url": "https://pharmacy.swu.edu.cn/info/1057/5371.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "学术型秋季批次电子材料提交",
+              "source": {
+                "title": "药学院2027年博士研究生申请考核招生工作实施细则（学术型）",
+                "url": "https://pharmacy.swu.edu.cn/info/1057/5371.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "专业型秋季批次网报及缴费",
+              "source": {
+                "title": "药学院2027年博士研究生申请考核招生工作实施细则（专业型）",
+                "url": "https://pharmacy.swu.edu.cn/info/1057/5372.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "专业型秋季批次纸质材料寄送",
+              "source": {
+                "title": "药学院2027年博士研究生申请考核招生工作实施细则（专业型）",
+                "url": "https://pharmacy.swu.edu.cn/info/1057/5372.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "专业型秋季批次电子材料提交",
+              "source": {
+                "title": "药学院2027年博士研究生申请考核招生工作实施细则（专业型）",
+                "url": "https://pharmacy.swu.edu.cn/info/1057/5372.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "329"
+        },
+        {
+          "name": "教师教育学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "教师教育学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "http://cte.swu.edu.cn/info/1088/5291.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "教师教育学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "http://cte.swu.edu.cn/info/1088/5291.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "教师教育学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "http://cte.swu.edu.cn/info/1088/5291.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "330"
+        },
+        {
+          "name": "蚕桑纺织与生物质科学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "蚕桑纺织与生物质科学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://csfzswz.swu.edu.cn/info/1071/2863.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "蚕桑纺织与生物质科学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://csfzswz.swu.edu.cn/info/1071/2863.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "蚕桑纺织与生物质科学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://csfzswz.swu.edu.cn/info/1071/2863.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "331"
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "马克思主义学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://marxism.swu.edu.cn/info/1074/5849.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "马克思主义学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://marxism.swu.edu.cn/info/1074/5849.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "马克思主义学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://marxism.swu.edu.cn/info/1074/5849.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "332"
+        },
+        {
+          "name": "电子信息工程学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "电子信息工程学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://ceie.swu.edu.cn/info/1029/6256.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "电子信息工程学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://ceie.swu.edu.cn/info/1029/6256.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "电子信息工程学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://ceie.swu.edu.cn/info/1029/6256.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "333"
+        },
+        {
+          "name": "人工智能学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "人工智能学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://ai.swu.edu.cn/info/1102/4128.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "人工智能学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://ai.swu.edu.cn/info/1102/4128.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "人工智能学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://ai.swu.edu.cn/info/1102/4128.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "334"
+        },
+        {
+          "name": "动物医学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "动物医学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://dwyx.swu.edu.cn/info/1071/4023.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "动物医学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://dwyx.swu.edu.cn/info/1071/4023.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "动物医学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://dwyx.swu.edu.cn/info/1071/4023.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "335"
+        },
+        {
+          "name": "水产学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "水产学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://scxy.swu.edu.cn/info/1048/3092.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "水产学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://scxy.swu.edu.cn/info/1048/3092.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "水产学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://scxy.swu.edu.cn/info/1048/3092.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "336"
+        },
+        {
+          "name": "商贸学院",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "商贸学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://smxy.swu.edu.cn/info/1066/3413.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "商贸学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://smxy.swu.edu.cn/info/1066/3413.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "商贸学院2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://smxy.swu.edu.cn/info/1066/3413.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "337"
+        },
+        {
+          "name": "西南民族教育与心理研究中心",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "西南民族教育与心理研究中心2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://epc.swu.edu.cn/info/1040/6961.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "西南民族教育与心理研究中心2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://epc.swu.edu.cn/info/1040/6961.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "西南民族教育与心理研究中心2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://epc.swu.edu.cn/info/1040/6961.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "401"
+        },
+        {
+          "name": "汉语言文献研究所",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "汉语言文献研究所2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://wxs.swu.edu.cn/info/1018/2281.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "汉语言文献研究所2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://wxs.swu.edu.cn/info/1018/2281.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "汉语言文献研究所2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://wxs.swu.edu.cn/info/1018/2281.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "405"
+        },
+        {
+          "name": "资源昆虫高效养殖与利用全国重点实验室",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "资源昆虫高效养殖与利用全国重点实验室2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://sklsgb.swu.edu.cn/info/1027/3142.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "资源昆虫高效养殖与利用全国重点实验室2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://sklsgb.swu.edu.cn/info/1027/3142.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "资源昆虫高效养殖与利用全国重点实验室2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://sklsgb.swu.edu.cn/info/1027/3142.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "408"
+        },
+        {
+          "name": "柑桔研究所（中国农业科学院柑桔研究所）",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "柑桔研究所（中国农业科学院柑桔研究所）2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://gjs.swu.edu.cn/info/1026/7873.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "柑桔研究所（中国农业科学院柑桔研究所）2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://gjs.swu.edu.cn/info/1026/7873.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "柑桔研究所（中国农业科学院柑桔研究所）2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://gjs.swu.edu.cn/info/1026/7873.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "411"
+        },
+        {
+          "name": "前沿交叉研究院生物学研究中心",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "前沿交叉研究院生物学研究中心2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://biosci.swu.edu.cn/info/1039/3108.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "前沿交叉研究院生物学研究中心2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://biosci.swu.edu.cn/info/1039/3108.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "前沿交叉研究院生物学研究中心2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://biosci.swu.edu.cn/info/1039/3108.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "413"
+        },
+        {
+          "name": "发育生物学与再生医学研究中心",
+          "windows": [
+            {
+              "label": "秋季批次网报及缴费",
+              "source": {
+                "title": "发育生物学与再生医学研究中心2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://devreg.swu.edu.cn/info/1032/1651.htm"
+              },
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            {
+              "label": "秋季批次纸质材料寄送",
+              "source": {
+                "title": "发育生物学与再生医学研究中心2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://devreg.swu.edu.cn/info/1032/1651.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次电子材料提交",
+              "source": {
+                "title": "发育生物学与再生医学研究中心2027年博士研究生申请考核招生工作实施细则",
+                "url": "https://devreg.swu.edu.cn/info/1032/1651.htm"
+              },
+              "end": "2026-12-15",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西南大学2027年博士研究生招生章程及招生专业目录",
+            "url": "http://yz.swu.edu.cn/info/1008/3603.htm"
+          },
+          "code": "414"
+        }
+      ]
     },
     "cn-936": {
       "notice": {
