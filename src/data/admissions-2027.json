@@ -12325,7 +12325,36 @@
       "departments": [
         {
           "name": "经济学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "经济学院2027年博士研究生招生考试实施细则",
+                "url": "https://econ.swufe.edu.cn/info/1020/21531.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12334,7 +12363,36 @@
         },
         {
           "name": "财政税务学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "财政税务学院2027年博士研究生招生考试实施细则",
+                "url": "https://spft.swufe.edu.cn/info/1049/36943.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12343,7 +12401,36 @@
         },
         {
           "name": "金融学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "金融学院2027年博士研究生招生考试实施细则",
+                "url": "https://jinrong.swufe.edu.cn/info/1097/33987.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12352,7 +12439,36 @@
         },
         {
           "name": "工商管理学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "工商管理学院2027年博士研究生招生考试实施细则",
+                "url": "https://gs.swufe.edu.cn/info/1050/38831.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12361,7 +12477,36 @@
         },
         {
           "name": "国际商学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "国际商学院2027年博士研究生招生考试实施细则",
+                "url": "https://sib.swufe.edu.cn/info/1159/16184.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12370,7 +12515,36 @@
         },
         {
           "name": "统计与数据科学学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "统计与数据科学学院2027年博士研究生招生考试实施细则",
+                "url": "https://stat.swufe.edu.cn/info/2291/33161.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12379,7 +12553,36 @@
         },
         {
           "name": "中国金融研究院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "中国金融研究院（不含博士研究生创新培养项目）2027年博士研究生招生考试实施细则",
+                "url": "https://icfs.swufe.edu.cn/info/1032/20086.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12388,7 +12591,36 @@
         },
         {
           "name": "公共管理学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "公共管理学院2027年博士研究生招生实施细则",
+                "url": "https://spa.swufe.edu.cn/info/1041/19281.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12397,7 +12629,60 @@
         },
         {
           "name": "会计学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "会计学院2027年博士研究生招生考试实施细则（学术学位）",
+                "url": "https://kj.swufe.edu.cn/info/1073/72902.htm"
+              },
+              "kind": "review"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "2027年会计、审计博士专业学位研究生招生考试实施细则（一）",
+                "url": "https://kj.swufe.edu.cn/info/1073/73092.htm"
+              },
+              "kind": "review"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "2027年会计、审计博士专业学位研究生招生考试实施细则（二）",
+                "url": "https://kj.swufe.edu.cn/info/1073/73112.htm"
+              },
+              "kind": "review"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "2027年会计、审计博士专业学位研究生招生考试实施细则（三）",
+                "url": "https://kj.swufe.edu.cn/info/1073/73102.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12406,7 +12691,16 @@
         },
         {
           "name": "计算机与人工智能学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "计算机与人工智能学院2027年博士研究生招生考试实施细则",
+                "url": "https://it.swufe.edu.cn/info/1166/23288.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12415,7 +12709,16 @@
         },
         {
           "name": "外国语学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "外国语学院2027年博士研究生招生考试实施细则",
+                "url": "https://jmwy.swufe.edu.cn/info/1103/32813.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12424,7 +12727,36 @@
         },
         {
           "name": "法学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "法学院2027年博士研究生招生考试实施细则",
+                "url": "https://lawschool.swufe.edu.cn/info/1291/81565.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12433,7 +12765,36 @@
         },
         {
           "name": "马克思主义学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "马克思主义学院2027年博士研究生招生考试实施细则",
+                "url": "https://mks.swufe.edu.cn/info/1051/18861.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12442,7 +12803,16 @@
         },
         {
           "name": "体育学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "体育学院2027年博士研究生招生考试实施细则",
+                "url": "https://tyxy.swufe.edu.cn/info/1082/10411.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12451,7 +12821,36 @@
         },
         {
           "name": "数学学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "数学学院2027年博士研究生招生考试实施细则",
+                "url": "https://math.swufe.edu.cn/info/1088/27181.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12460,7 +12859,36 @@
         },
         {
           "name": "经济与管理研究院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "经济与管理研究院2027年博士研究生招生考试实施细则-经济与管理研究院",
+                "url": "https://riem.swufe.edu.cn/info/1431/23821.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12469,7 +12897,36 @@
         },
         {
           "name": "中国西部经济研究院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "中国西部经济研究院2027年博士研究生招生考试实施细则",
+                "url": "https://zgxbjjyjy.swufe.edu.cn/info/1026/9311.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12478,7 +12935,60 @@
         },
         {
           "name": "社会发展研究院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "社会发展研究院2027年博士研究生招生考试实施细则（学术学位）",
+                "url": "https://sfy.swufe.edu.cn/info/1078/10369.htm"
+              },
+              "kind": "review"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "社会发展研究院2027年博士研究生招生考试实施细则 （专业学位01-05方向）",
+                "url": "https://sfy.swufe.edu.cn/info/1078/10439.htm"
+              },
+              "kind": "review"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "2027年社会工作博士专业学位研究生招生考试实施细则  06金融社会工作（可持续金融）方向",
+                "url": "https://sfy.swufe.edu.cn/info/1078/10449.htm"
+              },
+              "kind": "review"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "2027年社会工作博士专业学位研究生招生考试实施细则 07金融社会工作（可持续金融）方向",
+                "url": "https://sfy.swufe.edu.cn/info/1078/10459.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12487,7 +12997,16 @@
         },
         {
           "name": "管理科学与工程学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "管理科学与工程学院2027年博士研究生招生考试实施细则",
+                "url": "https://gk.swufe.edu.cn/info/1103/7555.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
@@ -12496,10 +13015,129 @@
         },
         {
           "name": "国际金融学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials",
+              "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "国际金融学院2027年博士研究生招生考试实施细则",
+                "url": "https://soif.swufe.edu.cn/info/1051/2831.htm"
+              },
+              "kind": "review"
+            }
+          ],
           "source": {
             "title": "西南财经大学2027年博士研究生招生专业目录",
             "url": "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
+          },
+          "code": "035"
+        },
+        {
+          "name": "统计交叉创新研究院",
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "具体招生方向见专业目录备注。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "统计交叉创新研究院2027年博士研究生招生考试实施细则-数据科学与商业智能联合实验室",
+                "url": "https://dsbi.swufe.edu.cn/info/1141/5231.htm"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西南财经大学2027年博士研究生招生考试实施细则汇总",
+            "url": "https://yz.swufe.edu.cn/info/1091/13421.htm"
+          }
+        },
+        {
+          "name": "中国行为经济与行为金融研究中心",
+          "windows": [
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "中国行为经济与行为金融研究中心 2027年博士研究生招生考试实施细则-中国行为经济与行为金融研究中心",
+                "url": "https://ccbef.swufe.edu.cn/info/1019/5791.htm"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西南财经大学2027年博士研究生招生考试实施细则汇总",
+            "url": "https://yz.swufe.edu.cn/info/1091/13421.htm"
+          }
+        },
+        {
+          "name": "智慧经济科学研究中心",
+          "windows": [
+            {
+              "label": "第一批普通招考项目研招网报名",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-11",
+              "note": "具体招生方向见专业目录备注。"
+            },
+            {
+              "label": "第一批普通招考项目申请材料提交",
+              "source": {
+                "title": "西南财经大学2027年第一批普通招考博士研究生招生考试报名通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+              },
+              "end": "2026-12-13",
+              "kind": "materials"
+            },
+            {
+              "label": "博士招生实施细则",
+              "source": {
+                "title": "智慧经济科学研究中心2027年博士研究生招生考试实施细则",
+                "url": "https://ies.swufe.edu.cn/info/1461/4191.htm"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西南财经大学2027年博士研究生招生考试实施细则汇总",
+            "url": "https://yz.swufe.edu.cn/info/1091/13421.htm"
           }
         }
       ]
@@ -33600,7 +34238,133 @@
           "note": "简章安排在 2027 年 3 月，具体日期以招生学院公告为准。"
         }
       ],
-      "departments": [],
+      "departments": [
+        {
+          "name": "哲学与社会发展学院",
+          "windows": [],
+          "source": {
+            "title": "华侨大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
+          },
+          "code": "010"
+        },
+        {
+          "name": "经济与金融学院",
+          "windows": [],
+          "source": {
+            "title": "华侨大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
+          },
+          "code": "020"
+        },
+        {
+          "name": "数量经济与统计研究院",
+          "windows": [],
+          "source": {
+            "title": "华侨大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
+          },
+          "code": "021"
+        },
+        {
+          "name": "华侨华人与区域国别研究院",
+          "windows": [],
+          "source": {
+            "title": "华侨大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
+          },
+          "code": "035"
+        },
+        {
+          "name": "外国语学院",
+          "windows": [],
+          "source": {
+            "title": "华侨大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
+          },
+          "code": "052"
+        },
+        {
+          "name": "数学科学学院",
+          "windows": [],
+          "source": {
+            "title": "华侨大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
+          },
+          "code": "070"
+        },
+        {
+          "name": "机电及自动化学院／制造工程研究院",
+          "windows": [],
+          "source": {
+            "title": "华侨大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
+          },
+          "code": "080"
+        },
+        {
+          "name": "材料科学与工程学院／发光材料与信息显示研究院／医学院",
+          "windows": [],
+          "source": {
+            "title": "华侨大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
+          },
+          "code": "081"
+        },
+        {
+          "name": "信息科学与工程学院",
+          "windows": [],
+          "source": {
+            "title": "华侨大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
+          }
+        },
+        {
+          "name": "建筑学院",
+          "windows": [],
+          "source": {
+            "title": "华侨大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
+          },
+          "code": "085"
+        },
+        {
+          "name": "土木工程学院",
+          "windows": [],
+          "source": {
+            "title": "华侨大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
+          },
+          "code": "086"
+        },
+        {
+          "name": "化工学院／先进碳转化技术研究院",
+          "windows": [],
+          "source": {
+            "title": "华侨大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
+          },
+          "code": "087"
+        },
+        {
+          "name": "工商管理学院",
+          "windows": [],
+          "source": {
+            "title": "华侨大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
+          },
+          "code": "120"
+        },
+        {
+          "name": "旅游学院",
+          "windows": [],
+          "source": {
+            "title": "华侨大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
+          },
+          "code": "121"
+        }
+      ],
       "notice": {
         "title": "华侨大学2027年博士研究生招生简章",
         "url": "https://yjszs.hqu.edu.cn/info/1015/5029.htm"
@@ -36046,16 +36810,977 @@
       },
       "windows": [
         {
-          "label": "秋季批次硕博连读报名",
+          "label": "秋季批次硕博连读报名、上传材料及缴费",
           "source": {
-            "title": "山东第一医科大学2027年招收攻读博士学位研究生报名通知",
-            "url": "https://yz.sdfmu.edu.cn/info/1034/6515.htm"
+            "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+            "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
           },
           "start": "2026-11-12T09:00:00+08:00",
           "end": "2026-11-24T23:59:00+08:00"
+        },
+        {
+          "label": "秋季批次硕博连读补充材料",
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+            "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+          },
+          "end": "2026-11-25T16:00:00+08:00",
+          "kind": "materials",
+          "note": "仅限报名退回修改的考生。"
+        },
+        {
+          "label": "秋季批次硕博连读招生单位审核并公示考核名单",
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+            "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+          },
+          "end": "2026-11-26",
+          "kind": "review"
+        },
+        {
+          "label": "秋季批次硕博连读招生单位考核",
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+            "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+          },
+          "end": "2026-11-30",
+          "kind": "review"
+        },
+        {
+          "label": "秋季批次申请考核报名及上传材料",
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+            "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+          },
+          "start": "2026-11-25T09:00:00+08:00",
+          "end": "2027-01-12T23:59:00+08:00"
+        },
+        {
+          "label": "秋季批次申请考核缴费",
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+            "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+          },
+          "start": "2026-11-25T09:00:00+08:00",
+          "end": "2027-01-12T23:59:00+08:00",
+          "kind": "payment",
+          "note": "财务系统维护期间每月 25 日至 30 日暂停缴费。"
+        },
+        {
+          "label": "秋季批次申请考核补充材料",
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+            "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+          },
+          "end": "2027-01-14T16:00:00+08:00",
+          "kind": "materials",
+          "note": "仅限报名退回修改的考生。"
+        },
+        {
+          "label": "秋季批次申请考核招生单位审核并公示考核名单",
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+            "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+          },
+          "end": "2027-01-15",
+          "kind": "review"
+        },
+        {
+          "label": "秋季批次申请考核招生单位考核",
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+            "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+          },
+          "start": "2027-01-18",
+          "end": "2027-01-22",
+          "kind": "review"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "临床与基础医学院",
+          "windows": [
+            {
+              "label": "秋季批次硕博连读报名、上传材料及缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-12T09:00:00+08:00",
+              "end": "2026-11-24T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次硕博连读补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-25T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次硕博连读招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-26",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次硕博连读招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-30",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次申请考核报名及上传材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次申请考核缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00",
+              "kind": "payment",
+              "note": "财务系统维护期间每月 25 日至 30 日暂停缴费。"
+            },
+            {
+              "label": "秋季批次申请考核补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-14T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次申请考核招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-15",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次申请考核招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2027-01-18",
+              "end": "2027-01-22",
+              "kind": "review"
+            },
+            {
+              "label": "招生单位录取工作细则",
+              "source": {
+                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
+                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+              },
+              "kind": "review",
+              "note": "具体考核场次以招生单位通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生招生专业目录（秋季批次）",
+            "url": "https://yz.sdfmu.edu.cn/__local/B/F6/DC/0E2AD0CF1F94614FCD3C72645D9_606066A8_20648.pdf"
+          },
+          "code": "327"
+        },
+        {
+          "name": "脑科学与类脑研究院",
+          "windows": [
+            {
+              "label": "秋季批次申请考核报名及上传材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次申请考核缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00",
+              "kind": "payment",
+              "note": "财务系统维护期间每月 25 日至 30 日暂停缴费。"
+            },
+            {
+              "label": "秋季批次申请考核补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-14T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次申请考核招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-15",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次申请考核招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2027-01-18",
+              "end": "2027-01-22",
+              "kind": "review"
+            },
+            {
+              "label": "招生单位录取工作细则",
+              "source": {
+                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
+                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+              },
+              "kind": "review",
+              "note": "具体考核场次以招生单位通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生招生专业目录（秋季批次）",
+            "url": "https://yz.sdfmu.edu.cn/__local/B/F6/DC/0E2AD0CF1F94614FCD3C72645D9_606066A8_20648.pdf"
+          },
+          "code": "402"
+        },
+        {
+          "name": "附属省立医院",
+          "windows": [
+            {
+              "label": "秋季批次硕博连读报名、上传材料及缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-12T09:00:00+08:00",
+              "end": "2026-11-24T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次硕博连读补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-25T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次硕博连读招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-26",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次硕博连读招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-30",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次申请考核报名及上传材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次申请考核缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00",
+              "kind": "payment",
+              "note": "财务系统维护期间每月 25 日至 30 日暂停缴费。"
+            },
+            {
+              "label": "秋季批次申请考核补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-14T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次申请考核招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-15",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次申请考核招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2027-01-18",
+              "end": "2027-01-22",
+              "kind": "review"
+            },
+            {
+              "label": "招生单位录取工作细则",
+              "source": {
+                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
+                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+              },
+              "kind": "review",
+              "note": "具体考核场次以招生单位通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生招生专业目录（秋季批次）",
+            "url": "https://yz.sdfmu.edu.cn/__local/B/F6/DC/0E2AD0CF1F94614FCD3C72645D9_606066A8_20648.pdf"
+          },
+          "code": "505"
+        },
+        {
+          "name": "第一附属医院",
+          "windows": [
+            {
+              "label": "秋季批次硕博连读报名、上传材料及缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-12T09:00:00+08:00",
+              "end": "2026-11-24T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次硕博连读补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-25T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次硕博连读招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-26",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次硕博连读招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-30",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次申请考核报名及上传材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次申请考核缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00",
+              "kind": "payment",
+              "note": "财务系统维护期间每月 25 日至 30 日暂停缴费。"
+            },
+            {
+              "label": "秋季批次申请考核补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-14T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次申请考核招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-15",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次申请考核招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2027-01-18",
+              "end": "2027-01-22",
+              "kind": "review"
+            },
+            {
+              "label": "招生单位录取工作细则",
+              "source": {
+                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
+                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+              },
+              "kind": "review",
+              "note": "具体考核场次以招生单位通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生招生专业目录（秋季批次）",
+            "url": "https://yz.sdfmu.edu.cn/__local/B/F6/DC/0E2AD0CF1F94614FCD3C72645D9_606066A8_20648.pdf"
+          },
+          "code": "506"
+        },
+        {
+          "name": "附属肿瘤医院",
+          "windows": [
+            {
+              "label": "秋季批次硕博连读报名、上传材料及缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-12T09:00:00+08:00",
+              "end": "2026-11-24T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次硕博连读补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-25T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次硕博连读招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-26",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次硕博连读招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-30",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次申请考核报名及上传材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次申请考核缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00",
+              "kind": "payment",
+              "note": "财务系统维护期间每月 25 日至 30 日暂停缴费。"
+            },
+            {
+              "label": "秋季批次申请考核补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-14T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次申请考核招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-15",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次申请考核招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2027-01-18",
+              "end": "2027-01-22",
+              "kind": "review"
+            },
+            {
+              "label": "招生单位录取工作细则",
+              "source": {
+                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
+                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+              },
+              "kind": "review",
+              "note": "具体考核场次以招生单位通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生招生专业目录（秋季批次）",
+            "url": "https://yz.sdfmu.edu.cn/__local/B/F6/DC/0E2AD0CF1F94614FCD3C72645D9_606066A8_20648.pdf"
+          },
+          "code": "509"
+        },
+        {
+          "name": "附属皮肤病医院",
+          "windows": [
+            {
+              "label": "秋季批次申请考核报名及上传材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次申请考核缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00",
+              "kind": "payment",
+              "note": "财务系统维护期间每月 25 日至 30 日暂停缴费。"
+            },
+            {
+              "label": "秋季批次申请考核补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-14T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次申请考核招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-15",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次申请考核招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2027-01-18",
+              "end": "2027-01-22",
+              "kind": "review"
+            },
+            {
+              "label": "招生单位录取工作细则",
+              "source": {
+                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
+                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+              },
+              "kind": "review",
+              "note": "具体考核场次以招生单位通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生招生专业目录（秋季批次）",
+            "url": "https://yz.sdfmu.edu.cn/__local/B/F6/DC/0E2AD0CF1F94614FCD3C72645D9_606066A8_20648.pdf"
+          },
+          "code": "512"
+        },
+        {
+          "name": "附属眼科研究所",
+          "windows": [
+            {
+              "label": "秋季批次申请考核报名及上传材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次申请考核缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00",
+              "kind": "payment",
+              "note": "财务系统维护期间每月 25 日至 30 日暂停缴费。"
+            },
+            {
+              "label": "秋季批次申请考核补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-14T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次申请考核招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-15",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次申请考核招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2027-01-18",
+              "end": "2027-01-22",
+              "kind": "review"
+            },
+            {
+              "label": "招生单位录取工作细则",
+              "source": {
+                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
+                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+              },
+              "kind": "review",
+              "note": "具体考核场次以招生单位通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生招生专业目录（秋季批次）",
+            "url": "https://yz.sdfmu.edu.cn/__local/B/F6/DC/0E2AD0CF1F94614FCD3C72645D9_606066A8_20648.pdf"
+          },
+          "code": "510"
+        },
+        {
+          "name": "附属中心医院",
+          "windows": [
+            {
+              "label": "秋季批次硕博连读报名、上传材料及缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-12T09:00:00+08:00",
+              "end": "2026-11-24T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次硕博连读补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-25T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次硕博连读招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-26",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次硕博连读招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2026-11-30",
+              "kind": "review"
+            },
+            {
+              "label": "招生单位录取工作细则",
+              "source": {
+                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
+                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+              },
+              "kind": "review",
+              "note": "具体考核场次以招生单位通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生招生专业目录（秋季批次）",
+            "url": "https://yz.sdfmu.edu.cn/__local/B/F6/DC/0E2AD0CF1F94614FCD3C72645D9_606066A8_20648.pdf"
+          },
+          "code": "515"
+        },
+        {
+          "name": "医学科技创新中心",
+          "windows": [
+            {
+              "label": "秋季批次申请考核报名及上传材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次申请考核缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00",
+              "kind": "payment",
+              "note": "财务系统维护期间每月 25 日至 30 日暂停缴费。"
+            },
+            {
+              "label": "秋季批次申请考核补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-14T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次申请考核招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-15",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次申请考核招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2027-01-18",
+              "end": "2027-01-22",
+              "kind": "review"
+            },
+            {
+              "label": "招生单位录取工作细则",
+              "source": {
+                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
+                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+              },
+              "kind": "review",
+              "note": "具体考核场次以招生单位通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生招生专业目录（秋季批次）",
+            "url": "https://yz.sdfmu.edu.cn/__local/B/F6/DC/0E2AD0CF1F94614FCD3C72645D9_606066A8_20648.pdf"
+          },
+          "code": "401"
+        },
+        {
+          "name": "生物医学科学学院",
+          "windows": [
+            {
+              "label": "秋季批次申请考核报名及上传材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次申请考核缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00",
+              "kind": "payment",
+              "note": "财务系统维护期间每月 25 日至 30 日暂停缴费。"
+            },
+            {
+              "label": "秋季批次申请考核补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-14T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次申请考核招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-15",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次申请考核招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2027-01-18",
+              "end": "2027-01-22",
+              "kind": "review"
+            },
+            {
+              "label": "招生单位录取工作细则",
+              "source": {
+                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
+                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+              },
+              "kind": "review",
+              "note": "具体考核场次以招生单位通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生招生专业目录（秋季批次）",
+            "url": "https://yz.sdfmu.edu.cn/__local/B/F6/DC/0E2AD0CF1F94614FCD3C72645D9_606066A8_20648.pdf"
+          }
+        },
+        {
+          "name": "公共卫生与健康管理学院",
+          "windows": [
+            {
+              "label": "秋季批次申请考核报名及上传材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00"
+            },
+            {
+              "label": "秋季批次申请考核缴费",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2026-11-25T09:00:00+08:00",
+              "end": "2027-01-12T23:59:00+08:00",
+              "kind": "payment",
+              "note": "财务系统维护期间每月 25 日至 30 日暂停缴费。"
+            },
+            {
+              "label": "秋季批次申请考核补充材料",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-14T16:00:00+08:00",
+              "kind": "materials",
+              "note": "仅限报名退回修改的考生。"
+            },
+            {
+              "label": "秋季批次申请考核招生单位审核并公示考核名单",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "end": "2027-01-15",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次申请考核招生单位考核",
+              "source": {
+                "title": "山东第一医科大学2027年博士研究生秋季批次招生工作安排",
+                "url": "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf"
+              },
+              "start": "2027-01-18",
+              "end": "2027-01-22",
+              "kind": "review"
+            },
+            {
+              "label": "招生单位录取工作细则",
+              "source": {
+                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
+                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+              },
+              "kind": "review",
+              "note": "具体考核场次以招生单位通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生招生专业目录（秋季批次）",
+            "url": "https://yz.sdfmu.edu.cn/__local/B/F6/DC/0E2AD0CF1F94614FCD3C72645D9_606066A8_20648.pdf"
+          },
+          "code": "317"
+        }
+      ]
     },
     "cn-556": {
       "notice": {
@@ -37520,16 +39245,54 @@
       },
       "windows": [
         {
-          "label": "通知所列网上报名",
+          "label": "申请考核、硕博连读及本科直博线上报名",
           "source": {
             "title": "中国人民公安大学2027年硕博连读、申请考核、本科直博博士研究生招生报名通知",
             "url": "https://yzb.ppsuc.edu.cn/info/1004/5994.htm"
           },
           "start": "2026-08-05",
           "end": "2026-08-25"
+        },
+        {
+          "label": "免初试博士调剂志愿填报",
+          "source": {
+            "title": "中国人民公安大学2027年免初试博士研究生调剂通知",
+            "url": "https://yzb.ppsuc.edu.cn/info/1004/6194.htm"
+          },
+          "end": "2026-11-23T12:00:00+08:00",
+          "note": "仅适用于已参加本校免初试博士复试、综合面试合格且符合公告要求的考生。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "不区分院系所",
+          "windows": [
+            {
+              "label": "申请考核、硕博连读及本科直博线上报名",
+              "source": {
+                "title": "中国人民公安大学2027年硕博连读、申请考核、本科直博博士研究生招生报名通知",
+                "url": "https://yzb.ppsuc.edu.cn/info/1004/5994.htm"
+              },
+              "start": "2026-08-05",
+              "end": "2026-08-25"
+            },
+            {
+              "label": "免初试博士调剂志愿填报",
+              "source": {
+                "title": "中国人民公安大学2027年免初试博士研究生调剂通知",
+                "url": "https://yzb.ppsuc.edu.cn/info/1004/6194.htm"
+              },
+              "end": "2026-11-23T12:00:00+08:00",
+              "note": "仅适用于已参加本校免初试博士复试、综合面试合格且符合公告要求的考生。"
+            }
+          ],
+          "source": {
+            "title": "中国人民公安大学2027年博士专业目录及学科交叉中心招生计划",
+            "url": "https://yzb.ppsuc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1397331361&wbfileid=791A4928FAEF5EB5F5A44D1F49B07BA3"
+          },
+          "code": "000"
+        }
+      ]
     },
     "cn-581": {
       "windows": [
@@ -38236,16 +39999,126 @@
       },
       "windows": [
         {
-          "label": "线上报名",
+          "label": "申请考核研招网报名",
           "source": {
             "title": "国际关系学院2027年博士研究生招生简章",
             "url": "https://yjszs.uir.cn/info/1431/8292.htm"
           },
           "start": "2026-11-16T09:00:00+08:00",
           "end": "2026-12-16T17:00:00+08:00"
+        },
+        {
+          "label": "申请考核纸质及电子申请材料提交",
+          "source": {
+            "title": "国际关系学院2027年博士研究生招生简章",
+            "url": "https://yjszs.uir.cn/info/1431/8292.htm"
+          },
+          "end": "2026-12-16T17:00:00+08:00",
+          "kind": "materials"
+        },
+        {
+          "label": "硕博连读研招网报名",
+          "source": {
+            "title": "国际关系学院2027年硕博连读招生公告",
+            "url": "https://yjszs.uir.cn/info/1431/8302.htm"
+          },
+          "start": "2026-11-16T09:00:00+08:00",
+          "end": "2026-12-16T17:00:00+08:00"
+        },
+        {
+          "label": "硕博连读纸质及电子申请材料提交",
+          "source": {
+            "title": "国际关系学院2027年硕博连读招生公告",
+            "url": "https://yjszs.uir.cn/info/1431/8302.htm"
+          },
+          "end": "2026-12-16T17:00:00+08:00",
+          "kind": "materials"
+        },
+        {
+          "label": "高校思想政治工作骨干专项研招网报名",
+          "source": {
+            "title": "国际关系学院2027年高校思想政治工作骨干专项招生公告",
+            "url": "https://yjszs.uir.cn/info/1431/8312.htm"
+          },
+          "start": "2026-11-16T09:00:00+08:00",
+          "end": "2026-12-16T17:00:00+08:00"
+        },
+        {
+          "label": "高校思想政治工作骨干专项纸质及电子申请材料提交",
+          "source": {
+            "title": "国际关系学院2027年高校思想政治工作骨干专项招生公告",
+            "url": "https://yjszs.uir.cn/info/1431/8312.htm"
+          },
+          "end": "2026-12-16T17:00:00+08:00",
+          "kind": "materials"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "不区分院系所",
+          "windows": [
+            {
+              "label": "申请考核研招网报名",
+              "source": {
+                "title": "国际关系学院2027年博士研究生招生简章",
+                "url": "https://yjszs.uir.cn/info/1431/8292.htm"
+              },
+              "start": "2026-11-16T09:00:00+08:00",
+              "end": "2026-12-16T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质及电子申请材料提交",
+              "source": {
+                "title": "国际关系学院2027年博士研究生招生简章",
+                "url": "https://yjszs.uir.cn/info/1431/8292.htm"
+              },
+              "end": "2026-12-16T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读研招网报名",
+              "source": {
+                "title": "国际关系学院2027年硕博连读招生公告",
+                "url": "https://yjszs.uir.cn/info/1431/8302.htm"
+              },
+              "start": "2026-11-16T09:00:00+08:00",
+              "end": "2026-12-16T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读纸质及电子申请材料提交",
+              "source": {
+                "title": "国际关系学院2027年硕博连读招生公告",
+                "url": "https://yjszs.uir.cn/info/1431/8302.htm"
+              },
+              "end": "2026-12-16T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "高校思想政治工作骨干专项研招网报名",
+              "source": {
+                "title": "国际关系学院2027年高校思想政治工作骨干专项招生公告",
+                "url": "https://yjszs.uir.cn/info/1431/8312.htm"
+              },
+              "start": "2026-11-16T09:00:00+08:00",
+              "end": "2026-12-16T17:00:00+08:00"
+            },
+            {
+              "label": "高校思想政治工作骨干专项纸质及电子申请材料提交",
+              "source": {
+                "title": "国际关系学院2027年高校思想政治工作骨干专项招生公告",
+                "url": "https://yjszs.uir.cn/info/1431/8312.htm"
+              },
+              "end": "2026-12-16T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "国际关系学院2027年博士研究生招生专业目录",
+            "url": "https://yjszs.uir.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2041331165&wbfileid=CE04E4004668D0A1C1F846DB71B221A7"
+          },
+          "code": "000"
+        }
+      ]
     },
     "cn-599": {
       "notice": {
@@ -44398,7 +46271,98 @@
           "note": "章程指向研招网博士网报，具体时间由学校另行通知。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "化学化工学院",
+          "windows": [],
+          "source": {
+            "title": "东北石油大学2027年博士研究生招生专业目录",
+            "url": "https://yjsb.nepu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1596416069&wbfileid=ADE7FDB81940F4E1DA23B17157140442"
+          },
+          "code": "003"
+        },
+        {
+          "name": "地球科学学院",
+          "windows": [],
+          "source": {
+            "title": "东北石油大学2027年博士研究生招生专业目录",
+            "url": "https://yjsb.nepu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1596416069&wbfileid=ADE7FDB81940F4E1DA23B17157140442"
+          },
+          "code": "001"
+        },
+        {
+          "name": "寒地工程学院",
+          "windows": [],
+          "source": {
+            "title": "东北石油大学2027年博士研究生招生专业目录",
+            "url": "https://yjsb.nepu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1596416069&wbfileid=ADE7FDB81940F4E1DA23B17157140442"
+          },
+          "code": "005"
+        },
+        {
+          "name": "新能源与材料学院",
+          "windows": [],
+          "source": {
+            "title": "东北石油大学2027年博士研究生招生专业目录",
+            "url": "https://yjsb.nepu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1596416069&wbfileid=ADE7FDB81940F4E1DA23B17157140442"
+          },
+          "code": "018"
+        },
+        {
+          "name": "机械科学与工程学院",
+          "windows": [],
+          "source": {
+            "title": "东北石油大学2027年博士研究生招生专业目录",
+            "url": "https://yjsb.nepu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1596416069&wbfileid=ADE7FDB81940F4E1DA23B17157140442"
+          },
+          "code": "004"
+        },
+        {
+          "name": "物理与电子工程学院",
+          "windows": [],
+          "source": {
+            "title": "东北石油大学2027年博士研究生招生专业目录",
+            "url": "https://yjsb.nepu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1596416069&wbfileid=ADE7FDB81940F4E1DA23B17157140442"
+          },
+          "code": "009"
+        },
+        {
+          "name": "电气信息工程学院",
+          "windows": [],
+          "source": {
+            "title": "东北石油大学2027年博士研究生招生专业目录",
+            "url": "https://yjsb.nepu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1596416069&wbfileid=ADE7FDB81940F4E1DA23B17157140442"
+          },
+          "code": "006"
+        },
+        {
+          "name": "石油工程学院",
+          "windows": [],
+          "source": {
+            "title": "东北石油大学2027年博士研究生招生专业目录",
+            "url": "https://yjsb.nepu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1596416069&wbfileid=ADE7FDB81940F4E1DA23B17157140442"
+          },
+          "code": "002"
+        },
+        {
+          "name": "经济管理学院",
+          "windows": [],
+          "source": {
+            "title": "东北石油大学2027年博士研究生招生专业目录",
+            "url": "https://yjsb.nepu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1596416069&wbfileid=ADE7FDB81940F4E1DA23B17157140442"
+          },
+          "code": "008"
+        },
+        {
+          "name": "计算机与信息技术学院",
+          "windows": [],
+          "source": {
+            "title": "东北石油大学2027年博士研究生招生专业目录",
+            "url": "https://yjsb.nepu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1596416069&wbfileid=ADE7FDB81940F4E1DA23B17157140442"
+          },
+          "code": "007"
+        }
+      ]
     },
     "cn-402": {
       "notice": {

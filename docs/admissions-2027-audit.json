@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 151,
     "schoolsWithCurrentDates": 137,
     "schoolsWithOfficialCandidates": 153,
-    "currentListedDepartments": 2007,
-    "currentDepartmentsWithDates": 1333,
-    "confirmedRegistrationDeadlines": 1645,
+    "currentListedDepartments": 2047,
+    "currentDepartmentsWithDates": 1364,
+    "confirmedRegistrationDeadlines": 1687,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1320,18 +1320,48 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10651",
         "departmentCount": 19
       },
-      "siteCandidates": 3,
-      "sitesChecked": 14,
+      "siteCandidates": 32,
+      "sitesChecked": 45,
       "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 20,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 23,
+      "departmentsWithDates": 18,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368491.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "https://yz.swufe.edu.cn/info/1091/13461.htm",
-        "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm"
+        "https://yzcx.swufe.edu.cn/chaxun/yzb/bs/bs2027/01_bsjzml/2027bsml.htm",
+        "https://ccbef.swufe.edu.cn/info/1019/5791.htm",
+        "https://dsbi.swufe.edu.cn/info/1141/5231.htm",
+        "https://econ.swufe.edu.cn/info/1020/21531.htm",
+        "https://gk.swufe.edu.cn/info/1103/7555.htm",
+        "https://gs.swufe.edu.cn/info/1050/38831.htm",
+        "https://icfs.swufe.edu.cn/info/1032/20086.htm",
+        "https://ies.swufe.edu.cn/info/1461/4191.htm",
+        "https://it.swufe.edu.cn/info/1166/23288.htm",
+        "https://jinrong.swufe.edu.cn/info/1097/33987.htm",
+        "https://jmwy.swufe.edu.cn/info/1103/32813.htm",
+        "https://kj.swufe.edu.cn/info/1073/72902.htm",
+        "https://kj.swufe.edu.cn/info/1073/73092.htm",
+        "https://kj.swufe.edu.cn/info/1073/73102.htm",
+        "https://kj.swufe.edu.cn/info/1073/73112.htm",
+        "https://lawschool.swufe.edu.cn/info/1291/81565.htm",
+        "https://math.swufe.edu.cn/info/1088/27181.htm",
+        "https://mks.swufe.edu.cn/info/1051/18861.htm",
+        "https://riem.swufe.edu.cn/info/1431/23821.htm",
+        "https://sfy.swufe.edu.cn/info/1078/10369.htm",
+        "https://sfy.swufe.edu.cn/info/1078/10439.htm",
+        "https://sfy.swufe.edu.cn/info/1078/10449.htm",
+        "https://sfy.swufe.edu.cn/info/1078/10459.htm",
+        "https://sib.swufe.edu.cn/info/1159/16184.htm",
+        "https://soif.swufe.edu.cn/info/1051/2831.htm",
+        "https://spa.swufe.edu.cn/info/1041/19281.htm",
+        "https://spft.swufe.edu.cn/info/1049/36943.htm",
+        "https://stat.swufe.edu.cn/info/2291/33161.htm",
+        "https://tyxy.swufe.edu.cn/info/1082/10411.htm",
+        "https://yz.swufe.edu.cn/info/1091/13421.htm",
+        "https://zgxbjjyjy.swufe.edu.cn/info/1026/9311.htm"
       ]
     },
     {
@@ -5797,9 +5827,9 @@
         "departmentCount": 10
       },
       "siteCandidates": 6,
-      "sitesChecked": 11,
+      "sitesChecked": 13,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
+      "verifiedCurrentDepartments": 10,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "https://yjsb.nepu.edu.cn/info/1099/6247.htm",
@@ -5975,15 +6005,16 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10385",
         "departmentCount": 13
       },
-      "siteCandidates": 3,
-      "sitesChecked": 12,
+      "siteCandidates": 4,
+      "sitesChecked": 14,
       "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
+      "verifiedCurrentDepartments": 14,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "https://yjszs.hqu.edu.cn/info/1015/5029.htm",
         "https://yjszs.hqu.edu.cn/info/1015/5009.htm",
-        "https://yjszs.hqu.edu.cn/info/1022/5019.htm"
+        "https://yjszs.hqu.edu.cn/info/1022/5019.htm",
+        "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368255.dhtml",
@@ -6946,15 +6977,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10439",
         "departmentCount": 17
       },
-      "siteCandidates": 2,
-      "sitesChecked": 6,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 4,
+      "sitesChecked": 21,
+      "verifiedSchoolTimeItems": 9,
+      "verifiedCurrentDepartments": 11,
+      "departmentsWithDates": 11,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368298.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf",
+        "https://yz.sdfmu.edu.cn/__local/B/F6/DC/0E2AD0CF1F94614FCD3C72645D9_606066A8_20648.pdf",
+        "https://yz.sdfmu.edu.cn/info/1034/6515.htm",
+        "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+      ]
     },
     {
       "slug": "cn-556",
@@ -7313,14 +7350,20 @@
         "departmentCount": 1
       },
       "siteCandidates": 7,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "sitesChecked": 14,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367870.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yzb.ppsuc.edu.cn/info/1004/5994.htm",
+        "https://yzb.ppsuc.edu.cn/info/1004/6104.htm",
+        "https://yzb.ppsuc.edu.cn/info/1004/6194.htm",
+        "https://yzb.ppsuc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1397331361&wbfileid=791A4928FAEF5EB5F5A44D1F49B07BA3"
+      ]
     },
     {
       "slug": "cn-581",
@@ -7429,14 +7472,20 @@
         "departmentCount": 1
       },
       "siteCandidates": 6,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "sitesChecked": 16,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367871.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjszs.uir.cn/info/1431/8292.htm",
+        "https://yjszs.uir.cn/info/1431/8302.htm",
+        "https://yjszs.uir.cn/info/1431/8312.htm",
+        "https://yjszs.uir.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2041331165&wbfileid=CE04E4004668D0A1C1F846DB71B221A7"
+      ]
     },
     {
       "slug": "cn-595",
