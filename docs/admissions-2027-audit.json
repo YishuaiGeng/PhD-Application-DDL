@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 118,
-    "schoolsWithCurrentDates": 111,
+    "schoolsWithCurrentRecords": 121,
+    "schoolsWithCurrentDates": 112,
     "schoolsWithOfficialCandidates": 132,
-    "currentListedDepartments": 993,
-    "currentDepartmentsWithDates": 754,
-    "confirmedRegistrationDeadlines": 947
+    "currentListedDepartments": 1057,
+    "currentDepartmentsWithDates": 806,
+    "confirmedRegistrationDeadlines": 1010
   },
   "checks": [
     {
@@ -1237,10 +1237,17 @@
         "departmentCount": 53
       },
       "siteCandidates": 8,
-      "sitesChecked": 12,
+      "sitesChecked": 17,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 49,
-      "departmentsWithDates": 47
+      "verifiedCurrentDepartments": 52,
+      "departmentsWithDates": 50,
+      "candidateSourceUrls": [
+        "https://yzb.jlu.edu.cn/info/1051/3808.htm",
+        "https://yzb.jlu.edu.cn/info/1051/3809.htm",
+        "https://yzb.jlu.edu.cn/info/1051/3810.htm",
+        "https://yzb.jlu.edu.cn/info/1051/3811.htm",
+        "https://yzb.jlu.edu.cn/info/1051/3812.htm"
+      ]
     },
     {
       "slug": "cn-123",
@@ -1373,11 +1380,58 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10269",
         "departmentCount": 37
       },
-      "siteCandidates": 6,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "siteCandidates": 45,
+      "sitesChecked": 60,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 39,
+      "departmentsWithDates": 34,
+      "candidateSourceUrls": [
+        "http://www.lps.ecnu.edu.cn/19/5a/c41792a792922/page.htm",
+        "http://www.philo.ecnu.edu.cn/19/92/c36259a792978/page.htm",
+        "https://aiedu.ecnu.edu.cn/19/3e/c49538a792894/page.htm",
+        "https://art.ecnu.edu.cn/18/ed/c45236a792813/page.htm",
+        "https://chem.ecnu.edu.cn/19/be/c26579a793022/page.htm",
+        "https://chinese.ecnu.edu.cn/19/4e/c12744a792910/page.htm",
+        "https://chinese.ecnu.edu.cn/19/51/c12744a792913/page.htm",
+        "https://comm.ecnu.edu.cn/19/52/c41509a792914/page.htm",
+        "https://comm.ecnu.edu.cn/19/53/c41509a792915/page.htm",
+        "https://cs.ecnu.edu.cn/19/ad/c19867a793005/page.htm",
+        "https://cte.ecnu.edu.cn/19/49/c49204a792905/page.htm",
+        "https://dase.ecnu.edu.cn/19/9b/c41465a792987/page.htm",
+        "https://ed.ecnu.edu.cn/19/5f/c45914a792927/page.htm",
+        "https://fl.ecnu.edu.cn/19/4a/c11684a792906/page.htm",
+        "https://geo.ecnu.edu.cn/19/d1/c42720a793041/page.htm",
+        "https://geoai.ecnu.edu.cn/19/7a/c48289a792954/page.htm",
+        "https://history.ecnu.edu.cn/19/47/c33433a792903/page.htm",
+        "https://ieeic.ecnu.edu.cn/19/46/c48907a792902/page.htm",
+        "https://iqspm.ecnu.edu.cn/news/test2.html",
+        "https://law.ecnu.edu.cn/19/7b/c45056a792955/page.htm",
+        "https://law.ecnu.edu.cn/19/7c/c45056a792956/page.htm",
+        "https://life.ecnu.edu.cn/19/0c/c18138a792844/page.htm",
+        "https://math.ecnu.edu.cn/gg/20261112_2027bsyjszsgzff.pdf",
+        "https://mks.ecnu.edu.cn/19/4b/c2707a792907/page.htm",
+        "https://music.ecnu.edu.cn/18/ee/c800a792814/page.htm",
+        "https://pharm.ecnu.edu.cn/19/ae/c43776a793006/page.htm",
+        "https://polis.ecnu.edu.cn/a/1779",
+        "https://psy.ecnu.edu.cn/19/94/c17481a792980/page.htm",
+        "https://sc.ecnu.edu.cn/19/b4/c50224a793012/page.htm",
+        "https://sees.ecnu.edu.cn/18/84/c41127a792708/page.htm",
+        "https://sees.ecnu.edu.cn/19/61/c41127a792929/page.htm",
+        "https://sei.ecnu.edu.cn/19/4d/c33171a792909/page.htm",
+        "https://sem.ecnu.edu.cn/19/4f/c42845a792911/page.htm",
+        "https://si-mian.ecnu.edu.cn/18/99/c19267a792729/page.htm",
+        "https://si-mian.ecnu.edu.cn/19/5d/c19267a792925/page.htm",
+        "https://sii.ecnu.edu.cn/19/55/c52126a792917/page.htm",
+        "https://soci.ecnu.edu.cn/19/9a/c10663a792986/page.htm",
+        "https://stat.ecnu.edu.cn/19/a9/c9708a793001/page.htm",
+        "https://tyxx.ecnu.edu.cn/18/ea/c37979a792810/page.htm",
+        "https://tyxx.ecnu.edu.cn/18/eb/c37979a792811/page.htm",
+        "https://yjsy.ecnu.edu.cn/19/72/c42082a792946/page.htm",
+        "https://yjszs-ks.ecnu.edu.cn/zsml/bszsml/index/2027",
+        "https://yjszs.ecnu.edu.cn/18/d5/c43459a792789/page.htm",
+        "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm",
+        "https://zhwx.ecnu.edu.cn/17/f0/c28583a792560/page.htm"
+      ]
     },
     {
       "slug": "cn-132",
@@ -1404,11 +1458,31 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10251",
         "departmentCount": 15
       },
-      "siteCandidates": 4,
-      "sitesChecked": 12,
+      "siteCandidates": 18,
+      "sitesChecked": 30,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "verifiedCurrentDepartments": 16,
+      "departmentsWithDates": 15,
+      "candidateSourceUrls": [
+        "https://biotech.ecust.edu.cn/2026/1104/c7799a195215/page.htm",
+        "https://bs.ecust.edu.cn/cms/ecust/index/enrollmentInformation/519132227371010.html",
+        "https://chem.ecust.edu.cn/2026/1104/c6646a195216/page.htm",
+        "https://cise.ecust.edu.cn/2026/1104/c7692a195220/page.htm",
+        "https://clxy.ecust.edu.cn/2026/1105/c13645a195261/page.htm",
+        "https://cpsa.ecust.edu.cn/2026/1104/c12411a195221/page.htm",
+        "https://cpsa.ecust.edu.cn/2026/1104/c12411a195226/page.htm",
+        "https://gschool.ecust.edu.cn/2026/1103/c12707a195134/page.htm",
+        "https://gschool.ecust.edu.cn/2026/1103/c12707a195135/page.htm",
+        "https://gschool.ecust.edu.cn/_s51/2026/1104/c8311a195237/page.psp",
+        "https://hgxy.ecust.edu.cn/2026/1105/c14721a195250/page.htm",
+        "https://marx.ecust.edu.cn/2026/1104/c10831a195243/page.htm",
+        "https://math.ecust.edu.cn/2026/1105/c13395a195263/page.htm",
+        "https://mech.ecust.edu.cn/2026/1105/c10994a195318/page.htm",
+        "https://pharmacy.ecust.edu.cn/2026/1104/c2658a195222/page.htm",
+        "https://physics.ecust.edu.cn/2026/1105/c13326a195266/page.htm",
+        "https://zhxy.ecust.edu.cn/2026/1105/c6481a195262/page.htm",
+        "https://zhxy.ecust.edu.cn/2026/1105/c6481a195265/page.htm"
+      ]
     },
     {
       "slug": "cn-134",
@@ -3753,7 +3827,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 4,
-      "sitesChecked": 10,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3844,8 +3918,8 @@
         "departmentCount": 13
       },
       "siteCandidates": 36,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
+      "sitesChecked": 14,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 15,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -4045,9 +4119,9 @@
         "departmentCount": 5
       },
       "siteCandidates": 3,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 6,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "https://yjs.hbut.edu.cn/info/1014/19803.htm",
@@ -4134,8 +4208,8 @@
         "departmentCount": 10
       },
       "siteCandidates": 6,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
