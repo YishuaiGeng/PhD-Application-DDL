@@ -8,11 +8,11 @@
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
     "schoolsWithCurrentRecords": 105,
-    "schoolsWithCurrentDates": 96,
+    "schoolsWithCurrentDates": 97,
     "schoolsWithOfficialCandidates": 130,
-    "currentListedDepartments": 732,
-    "currentDepartmentsWithDates": 527,
-    "confirmedRegistrationDeadlines": 636
+    "currentListedDepartments": 742,
+    "currentDepartmentsWithDates": 542,
+    "confirmedRegistrationDeadlines": 651
   },
   "checks": [
     {
@@ -3542,8 +3542,8 @@
       "siteCandidates": 7,
       "sitesChecked": 12,
       "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 10,
+      "departmentsWithDates": 10,
       "candidateSourceUrls": [
         "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
         "https://yzb.cust.edu.cn/zsxx/43c27b70d59c4edf8422509410ac138d.htm",
@@ -5487,9 +5487,9 @@
       },
       "siteCandidates": 1,
       "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 1,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 6,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 5,
       "candidateSourceUrls": [
         "https://yjszs.ntu.edu.cn/2026/1110/c7624a302461/page.htm"
       ]
