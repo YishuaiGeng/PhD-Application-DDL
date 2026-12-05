@@ -34,6 +34,7 @@ const regions = [...new Set(overviewUniversities.map((u) => u.region))].sort((a,
       <select id="filter-status" aria-label="招生状态" class={selectClass}>
         <option value="all">全部招生状态</option>
         <option value="报名开放">报名开放</option>
+        <option value="尚未开始">尚未开始</option>
         <option value="临近截止">临近截止</option>
         <option value="紧急截止">紧急截止</option>
         <option value="已过截止">已过截止</option>

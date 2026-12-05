@@ -1,0 +1,21 @@
+---
+import { windowText, type AdmissionWindow } from '@/data/admissions';
+
+interface Props {
+  windows: AdmissionWindow[];
+}
+
+const { windows } = Astro.props;
+---
+<ul class="flex flex-col gap-sm divide-y divide-outline">
+  {windows.map((window) => (
+    <li class="flex flex-col gap-xs pt-sm">
+      <div class="flex flex-wrap justify-between gap-xs">
+        <span class="font-label text-label-md text-on-surface">{window.label}</span>
+        <span class="font-mono text-mono-sm text-on-surface">{windowText(window)}</span>
+      </div>
+      {window.note && <p class="font-body text-body-sm text-on-surface-muted">{window.note}</p>}
+      <a href={window.source.url} class="text-primary text-label-sm hover:underline w-fit">{window.source.title}</a>
+    </li>
+  ))}
+</ul>

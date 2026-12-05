@@ -6,40 +6,42 @@ import SegmentedTabs from '@/components/SegmentedTabs.astro';
 import EmptyState from '@/components/EmptyState.astro';
 import Pill from '@/components/Pill.astro';
 import { directoryRows } from '@/data/directory';
+import { calendarInstant, registrationState } from '@/data/admissions';
 import { daysUntil, urgencyOf } from '@/lib/time';
 import { panelClass, toneOfUrgency, type Tone } from '@/lib/ui';
 import { withBase } from '@/lib/url';
 import { SITE } from '@/data/site';
 
-type Status = 'open' | 'expired' | 'pending';
+type Status = ReturnType<typeof registrationState>;
 
 /** 推导每行的截止状态，并按“未截止（近→远）→ 已截止（近→远）→ 待公布”排序 */
 const rows = directoryRows
   .map((r) => {
-    let status: Status;
+    const status = registrationState(r.opensAt, r.deadline);
     let pill: { text: string; tone: Tone };
-    if (!r.deadline) {
-      status = 'pending';
-      pill = { text: '待收录', tone: 'neutral' };
-    } else {
+    if (status === 'pending') {
+      pill = { text: r.deadline ? '开始时间待收录' : '待收录', tone: 'neutral' };
+    } else if (status === 'upcoming') {
+      pill = { text: '尚未开始', tone: 'neutral' };
+    } else if (r.deadline) {
       const d = daysUntil(r.deadline);
       const u = urgencyOf(r.deadline);
-      if (d < 0) {
-        status = 'expired';
-        pill = { text: `已过截止 · 逾期 ${-d} 天`, tone: 'neutral' };
+      if (status === 'expired') {
+        pill = { text: '已过截止', tone: 'neutral' };
       } else {
-        status = 'open';
         const left = d === 0 ? '今日截止' : `剩 ${d} 天`;
         pill = { text: u === 'urgent' ? `未截止 · 紧急${left}` : `未截止 · ${left}`, tone: toneOfUrgency(u) };
       }
+    } else {
+      pill = { text: '截止时间待收录', tone: 'neutral' };
     }
     return { ...r, status, pill, urgent: urgencyOf(r.deadline) === 'urgent' };
   })
   .sort((a, b) => {
-    const order = { open: 0, expired: 1, pending: 2 };
+    const order = { open: 0, upcoming: 1, expired: 2, pending: 3 };
     if (order[a.status] !== order[b.status]) return order[a.status] - order[b.status];
     if (!a.deadline || !b.deadline) return 0;
-    const diff = Date.parse(a.deadline) - Date.parse(b.deadline);
+    const diff = calendarInstant(a.deadline, true) - calendarInstant(b.deadline, true);
     return a.status === 'expired' ? -diff : diff;
   });
 
@@ -63,10 +65,9 @@ const urgentCount = rows.filter((r) => r.status === 'open' && r.urgent).length;
     </div>
     <div class={`${panelClass} p-lg flex items-center justify-between`}>
       <div class="flex flex-col gap-xs">
-        <span class="font-label text-label-sm text-on-surface-muted">已过首轮截止日期</span>
+        <span class="font-label text-label-sm text-on-surface-muted">已收录批次已截止</span>
         <span class="font-mono text-headline-lg text-on-surface tabular-nums">{count('expired')} 所</span>
       </div>
-      <Pill tone="neutral" size="md">可关注第二批</Pill>
     </div>
     <div class={`${panelClass} p-lg flex items-center justify-between`}>
       <div class="flex flex-col gap-xs">
@@ -84,6 +85,7 @@ const urgentCount = rows.filter((r) => r.status === 'open' && r.urgent).length;
       items={[
         { value: 'all', label: `全部院校 (${rows.length})` },
         { value: 'open', label: `尚未截止 (${openCount})` },
+        { value: 'upcoming', label: `尚未开始 (${count('upcoming')})` },
         { value: 'expired', label: `已过截止日期 (${count('expired')})` },
         { value: 'pending', label: `日期待收录 (${count('pending')})` },
       ]}
@@ -99,7 +101,7 @@ const urgentCount = rows.filter((r) => r.status === 'open' && r.urgent).length;
             <th class="py-md px-lg font-medium">院校名称与地区</th>
             <th class="py-md px-lg font-medium">{SITE.year} 简章发布时间</th>
             <th class="py-md px-lg font-medium">适用范围与代表批次</th>
-            <th class="py-md px-lg font-medium">截止日期（北京时间）</th>
+            <th class="py-md px-lg font-medium">报名时间（北京时间）</th>
             <th class="py-md px-lg font-medium">是否已过截止</th>
             <th class="py-md px-lg font-medium text-right">操作</th>
           </tr>

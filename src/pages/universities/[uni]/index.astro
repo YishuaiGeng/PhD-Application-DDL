@@ -6,6 +6,8 @@ import SearchInput from '@/components/SearchInput.astro';
 import EmptyState from '@/components/EmptyState.astro';
 import CollegeCard from '@/components/CollegeCard.astro';
 import Pill from '@/components/Pill.astro';
+import AdmissionsWindows from '@/components/AdmissionsWindows.astro';
+import { admissionsOf, catalogOf } from '@/data/admissions';
 import { universities } from '@/data/universities';
 import { collegesOf } from '@/data/colleges';
 import type { University } from '@/lib/types';
@@ -20,6 +22,8 @@ const { u } = Astro.props as { u: University };
 const list = collegesOf(u.slug);
 const unit = u.stats?.totalLabel.includes('院所') ? '研究所' : '学院';
 const detail = u.detail;
+const admissions = admissionsOf(u.slug);
+const historical = catalogOf(u.slug);
 const outlineBtn = 'inline-flex items-center gap-xs px-md py-sm rounded bg-surface-card border border-outline-strong text-on-surface hover:bg-surface-subtle font-label text-label-md transition-colors duration-state-change';
 ---
 <BaseLayout title={`${u.name} — 学校详情`} active="overview">
@@ -77,10 +81,16 @@ const outlineBtn = 'inline-flex items-center gap-xs px-md py-sm rounded bg-surfa
     <div class="flex flex-wrap items-center justify-between gap-md">
       <h2 class="font-headline text-title-md text-on-surface flex items-center gap-sm">
         <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">account_balance</span>
-        校级统一安排（{u.year} 级）
+        校级招生安排（{u.year} 级）
       </h2>
     </div>
-    {detail ? (
+    {admissions ? (
+      <div class="flex flex-col gap-md">
+        {admissions.notice && <a href={admissions.notice.url} class="text-primary text-body-sm hover:underline w-fit">{admissions.notice.title}</a>}
+        {admissions.windows.length ? <AdmissionsWindows windows={admissions.windows} /> :
+          <p class="font-body text-body-sm text-on-surface-muted">校级报名日期待收录。</p>}
+      </div>
+    ) : detail ? (
       <div class="grid grid-cols-1 md:grid-cols-3 gap-lg pt-sm border-t border-outline">
         <div class="flex flex-col gap-xs">
           <span class="font-label text-label-sm text-on-surface-muted">全校报名时间</span>
@@ -114,6 +124,32 @@ const outlineBtn = 'inline-flex items-center gap-xs px-md py-sm rounded bg-surfa
       </div>
     ) : <p class="font-body text-body-md text-on-surface-muted">当年博士招生简章、报名截止和材料要求待收录。</p>}
   </section>
+
+  {admissions?.departments.length ? <section class={panelClass + ' p-xl flex flex-col gap-md'} aria-label="当年院系招生时间">
+    <h2 class="font-headline text-title-md text-on-surface">{u.year} 年已核验院系招生信息</h2>
+    <div class="divide-y divide-outline">
+      {admissions.departments.map((department) => (
+        <details class="py-sm">
+          <summary class="cursor-pointer font-label text-on-surface">
+            {department.name}{department.code && <span class="ml-sm text-on-surface-muted">{department.code}</span>}
+          </summary>
+          {department.windows.length ? <AdmissionsWindows windows={department.windows} /> :
+            <p class="pt-xs text-body-sm text-on-surface-muted">院系独立日期待收录。</p>}
+          {department.source && <a href={department.source.url} class="text-primary text-label-sm hover:underline">{department.source.title}</a>}
+        </details>
+      ))}
+    </div>
+  </section> : null}
+
+  {historical && <section class={panelClass + ' p-xl'} aria-label="往年研招网院系目录">
+    <details>
+      <summary class="cursor-pointer font-headline text-title-md text-on-surface">{historical.year} 年研招网招生院系目录 · {historical.departments.length} 个</summary>
+      <ul class="py-sm grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-xs text-body-sm text-on-surface-muted">
+        {historical.departments.map((department) => <li>{department.code} · {department.name}</li>)}
+      </ul>
+      <a href={historical.url} class="text-primary text-label-sm hover:underline">研招网目录原文</a>
+    </details>
+  </section>}
 
   {list.length > 0 ? (
     <>
@@ -156,7 +192,7 @@ const outlineBtn = 'inline-flex items-center gap-xs px-md py-sm rounded bg-surfa
         <EmptyState id="college-empty" title={`未找到符合条件的${unit}`} hint="请调整关键词或阶段筛选条件。" />
       </section>
     </>
-  ) : (
+  ) : !admissions?.departments.length && (
     <section class={`${panelClass} p-3xl text-center flex flex-col items-center gap-md`}>
       <span class="material-symbols-outlined text-[36px] text-on-surface-muted" aria-hidden="true">hourglass_empty</span>
       <p class="font-headline text-title-md text-on-surface">{unit}级招生信息整理中</p>

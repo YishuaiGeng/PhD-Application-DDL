@@ -43,6 +43,7 @@ export interface University {
     title: string;
     /** ISO（+08:00）；缺省表示待公布 */
     deadline?: string;
+    opensAt?: string;
     deadlineText: string; // 12 月 10 日 17:00（北京时间）
     countdownLabel?: string; // “材料截止”→ 距材料截止 N 天
     pendingBadge?: string; // 官方日期待公布 / 平台信息待补充
@@ -201,6 +202,7 @@ export interface DirectoryRow {
   scopeText: string;
   /** ISO；缺省 = 待公布 */
   deadline?: string;
+  opensAt?: string;
   deadlineText: string; // 展示文案；待公布时如 “官方日期待公布”
   viewLabel: string; // 查看学院 / 查看院所
 }

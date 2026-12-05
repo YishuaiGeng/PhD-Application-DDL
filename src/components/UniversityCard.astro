@@ -3,6 +3,7 @@ import Pill from '@/components/Pill.astro';
 import FollowIconButton from '@/components/FollowIconButton.astro';
 import type { University } from '@/lib/types';
 import { countdownText, statusLabelOf, urgencyOf } from '@/lib/time';
+import { registrationState } from '@/data/admissions';
 import { cardClass, toneOfUrgency } from '@/lib/ui';
 import { withBase } from '@/lib/url';
 
@@ -12,9 +13,11 @@ interface Props {
 const { u } = Astro.props;
 const { keyDate: k } = u;
 const href = withBase(`/universities/${u.slug}`);
-const status = k.deadline ? statusLabelOf(k.deadline) : '待公布';
+const phase = registrationState(k.opensAt, k.deadline);
+const status = phase === 'upcoming' ? '尚未开始' : phase === 'expired' ? '已过截止'
+  : phase === 'open' ? statusLabelOf(k.deadline) : '待公布';
 const tone = toneOfUrgency(urgencyOf(k.deadline));
-const badge = k.deadline ? countdownText(k.countdownLabel ?? '截止', k.deadline) : k.pendingBadge;
+const badge = phase === 'upcoming' ? '尚未开始' : phase === 'expired' ? '已过截止' : k.deadline ? countdownText(k.countdownLabel ?? '截止', k.deadline) : k.pendingBadge;
 ---
 <article
   class={`school-card ${cardClass} cursor-pointer`}
