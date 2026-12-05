@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 144,
-    "schoolsWithCurrentDates": 130,
+    "schoolsWithCurrentRecords": 145,
+    "schoolsWithCurrentDates": 131,
     "schoolsWithOfficialCandidates": 147,
-    "currentListedDepartments": 1872,
-    "currentDepartmentsWithDates": 1218,
-    "confirmedRegistrationDeadlines": 1476,
+    "currentListedDepartments": 1905,
+    "currentDepartmentsWithDates": 1251,
+    "confirmedRegistrationDeadlines": 1537,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -4338,14 +4338,24 @@
         "departmentCount": 10
       },
       "siteCandidates": 10,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "sitesChecked": 20,
+      "verifiedSchoolTimeItems": 15,
+      "verifiedCurrentDepartments": 11,
+      "departmentsWithDates": 11,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368150.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://gs.ecupl.edu.cn/2026/1029/c13333a228786/page.htm",
+        "https://gs.ecupl.edu.cn/2026/1030/c13333a228816/page.htm",
+        "https://gs.ecupl.edu.cn/2026/1030/c13333a228817/page.htm",
+        "https://gs.ecupl.edu.cn/2026/1113/c13333a229323/page.htm",
+        "https://gs.ecupl.edu.cn/2026/1113/c13333a229330/page.htm",
+        "https://gs.ecupl.edu.cn/2026/1113/c13333a229337/page.htm",
+        "https://gs.ecupl.edu.cn/_upload/article/files/4c/e3/84a477d64bdca1888a0d9d9f1527/517b7f71-d7f8-49cb-ac7a-487902ae1eea.pdf",
+        "https://gs.ecupl.edu.cn/_upload/article/files/f3/c5/d71afc24420ebe8497cdda5cf01c/f7e4f02d-39a8-4005-ac7d-c7181d62baaa.pdf"
+      ]
     },
     {
       "slug": "cn-324",
@@ -5085,14 +5095,17 @@
         "departmentCount": 10
       },
       "siteCandidates": 8,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 10,
+      "departmentsWithDates": 10,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368379.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://graduate.hnust.edu.cn/docs/2026-11/5950eecd21a04b1f8cc0f0abe53ea7b6.pdf"
+      ]
     },
     {
       "slug": "cn-389",
@@ -5102,15 +5115,45 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10536",
         "departmentCount": 12
       },
-      "siteCandidates": 8,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 28,
+      "sitesChecked": 40,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 12,
+      "departmentsWithDates": 12,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368397.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.csust.edu.cn/__local/0/00/AC/4F48B1CBF612E3849A0290FAA3E_B3D8D9DB_3A6C5.pdf",
+        "https://www.csust.edu.cn/__local/C/CC/74/BA1F09B8B045FC83202C0F406C2_3EE09939_22698.pdf",
+        "https://www.csust.edu.cn/__local/E/F1/C3/705DF17DABF28E3D9975FD79CBA_ECF2288A_BBC3C.pdf",
+        "https://www.csust.edu.cn/dq/info/1380/20435.htm",
+        "https://www.csust.edu.cn/dq/info/1380/20436.htm",
+        "https://www.csust.edu.cn/jgxy/info/1048/17727.htm",
+        "https://www.csust.edu.cn/jgxy/info/1048/17729.htm",
+        "https://www.csust.edu.cn/jtxy/info/2002/29837.htm",
+        "https://www.csust.edu.cn/jtxy/info/2002/29838.htm",
+        "https://www.csust.edu.cn/jtysgcxy/info/1115/20445.htm",
+        "https://www.csust.edu.cn/jtysgcxy/info/1115/20446.htm",
+        "https://www.csust.edu.cn/ndxy/info/1054/13733.htm",
+        "https://www.csust.edu.cn/qjxy/info/1036/15786.htm",
+        "https://www.csust.edu.cn/qjxy/info/1036/15788.htm",
+        "https://www.csust.edu.cn/rgznxy/info/1159/2541.htm",
+        "https://www.csust.edu.cn/slgc/info/1171/21818.htm",
+        "https://www.csust.edu.cn/slgc/info/1171/21819.htm",
+        "https://www.csust.edu.cn/stxy/info/1030/11051.htm",
+        "https://www.csust.edu.cn/stxy/info/1030/11052.htm",
+        "https://www.csust.edu.cn/tmjz/info/1070/18518.htm",
+        "https://www.csust.edu.cn/tmjz/info/1070/18519.htm",
+        "https://www.csust.edu.cn/wdxy/info/1505/12491.htm",
+        "https://www.csust.edu.cn/wdxy/info/1505/12492.htm",
+        "https://www.csust.edu.cn/yjsy/info/1114/11916.htm",
+        "https://www.csust.edu.cn/yjsy/info/1114/11917.htm",
+        "https://www.csust.edu.cn/yjsy/info/1114/11918.htm",
+        "https://www.csust.edu.cn/yjsy/info/1114/11921.htm",
+        "https://www.csust.edu.cn/yjsy/info/1114/11935.htm"
+      ]
     },
     {
       "slug": "cn-390",
@@ -7850,8 +7893,8 @@
         "departmentCount": 9
       },
       "siteCandidates": 2,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
