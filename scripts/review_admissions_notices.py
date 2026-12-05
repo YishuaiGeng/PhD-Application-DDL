@@ -45,6 +45,10 @@ def inspect_source(record, follow=True):
         body = section.get_text()
         fmt = "html"
         if follow:
+            for player in section.select("[pdfsrc]"):
+                href = urljoin(canonical, player["pdfsrc"].strip())
+                if university_domain(href) == university_domain(canonical):
+                    child_docs.append({"title": record["title"], "url": href})
             for a in section.select("a[href]"):
                 label = a.get_text(" ", strip=True)
                 try:

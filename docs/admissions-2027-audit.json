@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 64,
-    "schoolsWithCurrentDates": 57,
+    "schoolsWithCurrentRecords": 67,
+    "schoolsWithCurrentDates": 64,
     "schoolsWithOfficialCandidates": 104,
-    "currentListedDepartments": 301,
-    "currentDepartmentsWithDates": 187,
-    "confirmedRegistrationDeadlines": 241
+    "currentListedDepartments": 406,
+    "currentDepartmentsWithDates": 278,
+    "confirmedRegistrationDeadlines": 336
   },
   "checks": [
     {
@@ -849,8 +849,8 @@
       "siteCandidates": 4,
       "sitesChecked": 9,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "verifiedCurrentDepartments": 32,
+      "departmentsWithDates": 18
     },
     {
       "slug": "cn-98",
@@ -1027,7 +1027,7 @@
       },
       "siteCandidates": 0,
       "sitesChecked": 1,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
     },
@@ -1055,9 +1055,9 @@
       },
       "siteCandidates": 6,
       "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 50,
+      "departmentsWithDates": 50
     },
     {
       "slug": "cn-112",
@@ -1273,7 +1273,7 @@
       },
       "siteCandidates": 4,
       "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
     },
@@ -1357,7 +1357,7 @@
       },
       "siteCandidates": 1,
       "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -1455,7 +1455,7 @@
       },
       "siteCandidates": 7,
       "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 29,
       "departmentsWithDates": 0
     },
@@ -5378,9 +5378,9 @@
       },
       "siteCandidates": 7,
       "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 23,
+      "departmentsWithDates": 23,
       "candidateSourceUrls": [
         "https://yz.uestc.edu.cn/info/1081/6017.htm",
         "https://yz.uestc.edu.cn/info/1081/5999.htm",
