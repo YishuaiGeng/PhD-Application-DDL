@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 396,
     "chsiListedDepartments": 5309,
-    "schoolsWithCurrentRecords": 25,
-    "schoolsWithCurrentDates": 23,
+    "schoolsWithCurrentRecords": 33,
+    "schoolsWithCurrentDates": 28,
     "schoolsWithOfficialCandidates": 104,
-    "currentListedDepartments": 58,
-    "currentDepartmentsWithDates": 38,
-    "confirmedRegistrationDeadlines": 62
+    "currentListedDepartments": 124,
+    "currentDepartmentsWithDates": 90,
+    "confirmedRegistrationDeadlines": 118
   },
   "checks": [
     {
@@ -138,8 +138,8 @@
       "siteCandidates": 12,
       "sitesChecked": 12,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "verifiedCurrentDepartments": 17,
+      "departmentsWithDates": 17
     },
     {
       "slug": "cn-39",
@@ -379,14 +379,9 @@
       },
       "siteCandidates": 3,
       "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
-      "candidateSourceUrls": [
-        "https://gr.xidian.edu.cn/info/1075/21804.htm",
-        "https://gr.xidian.edu.cn/info/1075/21764.htm",
-        "https://gr.xidian.edu.cn/info/1075/21754.htm"
-      ]
+      "departmentsWithDates": 0
     },
     {
       "slug": "cn-58",
@@ -871,15 +866,9 @@
       },
       "siteCandidates": 4,
       "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
-      "candidateSourceUrls": [
-        "https://yz.lzu.edu.cn/boshishengzhaosheng/boshibaoming/2026/1105/339796.html",
-        "https://yz.lzu.edu.cn/boshishengzhaosheng/boshijianzhang/2026/1104/339721.html",
-        "https://yz.lzu.edu.cn/boshishengzhaosheng/boshijianzhang/2026/1104/339720.html",
-        "https://yz.lzu.edu.cn/yz/upload/files/20261105/fb7410a1fa4545a29855cee9f0a3421d.doc"
-      ]
+      "departmentsWithDates": 0
     },
     {
       "slug": "cn-98",
@@ -913,16 +902,8 @@
       "siteCandidates": 47,
       "sitesChecked": 12,
       "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
-      "candidateSourceUrls": [
-        "https://yz.scu.edu.cn/zsxx/Details/3844758a-0cef-4908-ad5c-1968a89e97d8",
-        "https://yz.scu.edu.cn/zsxx/Details/5e211015-7f53-4c99-8f20-12c117723a24",
-        "https://sesu.scu.edu.cn/info/1053/12462.htm",
-        "http://law.scu.edu.cn/info/1012/18637.htm",
-        "http://flc.scu.edu.cn/info/1026/10251.htm",
-        "https://art.scu.edu.cn/info/1048/11416.htm"
-      ]
+      "verifiedCurrentDepartments": 49,
+      "departmentsWithDates": 35
     },
     {
       "slug": "cn-100",
@@ -1106,15 +1087,7 @@
       "sitesChecked": 12,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
-      "candidateSourceUrls": [
-        "https://yzb.nju.edu.cn/f7/af/c47864a849839/page.htm",
-        "https://yzb.nju.edu.cn/f7/95/c47864a849813/page.htm",
-        "https://yzb.nju.edu.cn/f7/98/c47865a849816/page.htm",
-        "https://yzb.nju.edu.cn/f7/ba/c47865a849850/page.htm",
-        "https://yzb.nju.edu.cn/f7/b9/c47865a849849/page.htm",
-        "https://yzb.nju.edu.cn/f8/6d/c47865a850029/page.htm"
-      ]
+      "departmentsWithDates": 0
     },
     {
       "slug": "cn-112",
@@ -1140,17 +1113,9 @@
       },
       "siteCandidates": 21,
       "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
-      "candidateSourceUrls": [
-        "https://zsgz.njau.edu.cn/info/1009/1773.htm",
-        "https://zsgz.njau.edu.cn/info/1008/1772.htm",
-        "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245195",
-        "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245196",
-        "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245197",
-        "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245198"
-      ]
+      "departmentsWithDates": 0
     },
     {
       "slug": "cn-114",
@@ -1358,13 +1323,7 @@
       "sitesChecked": 11,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
-      "candidateSourceUrls": [
-        "https://www.yz.sdu.edu.cn/info/1022/1508.htm",
-        "https://www.yz.sdu.edu.cn/info/1022/1504.htm",
-        "https://www.yz.sdu.edu.cn/info/1010/1506.htm",
-        "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
-      ]
+      "departmentsWithDates": 0
     },
     {
       "slug": "cn-127",
@@ -1755,14 +1714,9 @@
       },
       "siteCandidates": 3,
       "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
-      "candidateSourceUrls": [
-        "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
-        "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
-        "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/d3ce7a6d-56b0-4413-b425-68b9d9495ad2.zip"
-      ]
+      "departmentsWithDates": 0
     },
     {
       "slug": "cn-163",
@@ -1900,17 +1854,9 @@
       },
       "siteCandidates": 10,
       "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
-      "candidateSourceUrls": [
-        "https://gra.njtech.edu.cn/zsw/info/1006/1720.htm",
-        "https://gra.njtech.edu.cn/zsw/info/1009/1718.htm",
-        "https://gra.njtech.edu.cn/zsw/info/1006/1717.htm",
-        "https://gra.njtech.edu.cn/zsw/article.jsp?urltype=news.NewsContentUrl&wbtreeid=1008&wbnewsid=1705",
-        "https://gra.njtech.edu.cn/zsw/info/1006/1716.htm",
-        "https://gra.njtech.edu.cn/zsw/info/1006/1715.htm"
-      ]
+      "departmentsWithDates": 0
     },
     {
       "slug": "cn-172",
