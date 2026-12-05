@@ -1,0 +1,26 @@
+---
+/** 详情页标题区的“关注学校 / 关注学院”按钮 */
+interface Props {
+  id: string;
+  name: string;
+  /** 如“学校”“学院” */
+  noun: string;
+}
+const { id, name, noun } = Astro.props;
+const base = 'inline-flex items-center gap-xs px-md py-sm rounded font-label text-label-md transition-colors duration-state-change';
+const classOn = `${base} bg-primary-container text-on-primary-container hover:opacity-90`;
+const classOff = `${base} bg-surface-card border border-outline-strong text-on-surface hover:bg-surface-subtle`;
+---
+<button
+  type="button"
+  data-follow-btn
+  data-follow-id={id}
+  data-follow-name={name}
+  data-class-on={classOn}
+  data-class-off={classOff}
+  aria-pressed="false"
+  class={classOff}
+>
+  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">star</span>
+  <span data-follow-label data-on={`已关注${noun}`} data-off={`关注${noun}`}>关注{noun}</span>
+</button>

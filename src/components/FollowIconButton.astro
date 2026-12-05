@@ -1,0 +1,19 @@
+---
+/** 卡片右上角的星标关注按钮，状态由 scripts/app.ts 在客户端同步 */
+interface Props {
+  id: string;
+  name: string;
+}
+const { id, name } = Astro.props;
+---
+<button
+  type="button"
+  data-follow-btn
+  data-follow-id={id}
+  data-follow-name={name}
+  aria-label={`关注${name}`}
+  aria-pressed="false"
+  class="inline-flex items-center justify-center w-8 h-8 rounded border border-outline bg-surface-card text-on-surface-muted hover:text-primary hover:border-outline-strong transition-colors duration-state-change shrink-0"
+>
+  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">star</span>
+</button>

@@ -1,0 +1,95 @@
+---
+import Pill from '@/components/Pill.astro';
+import FollowIconButton from '@/components/FollowIconButton.astro';
+import type { University } from '@/lib/types';
+import { countdownText, statusLabelOf, urgencyOf } from '@/lib/time';
+import { cardClass, toneOfUrgency } from '@/lib/ui';
+import { withBase } from '@/lib/url';
+
+interface Props {
+  u: University;
+}
+const { u } = Astro.props;
+const { keyDate: k } = u;
+const href = withBase(`/universities/${u.slug}`);
+const status = k.deadline ? statusLabelOf(k.deadline) : '待公布';
+const tone = toneOfUrgency(urgencyOf(k.deadline));
+const badge = k.deadline ? countdownText(k.countdownLabel ?? '截止', k.deadline) : k.pendingBadge;
+---
+<article
+  class={`school-card ${cardClass} cursor-pointer`}
+  data-card-href={href}
+  data-name={u.name}
+  data-region={u.region}
+  data-year={u.year}
+  data-status={status}
+  data-disciplines={u.disciplines.join(',')}
+  data-related={JSON.stringify(u.relatedColleges)}
+  data-follow-id={`u:${u.slug}`}
+>
+  <div class="flex flex-col gap-lg">
+    <header class="flex items-start justify-between gap-md">
+      <div class="flex items-center gap-md">
+        {u.logoUrl ? (
+          <img src={withBase(u.logoUrl)} alt="" width="40" height="40" loading="lazy" class="w-10 h-10 rounded bg-white object-contain shrink-0" />
+        ) : (
+          <div class="w-10 h-10 rounded bg-primary-container text-on-primary-container flex items-center justify-center font-headline text-title-md shrink-0">{u.initial}</div>
+        )}
+        <div>
+          <h2 class="font-headline text-headline-md text-on-surface-card">{u.name}</h2>
+          <p class="font-body text-body-sm text-on-surface-muted tabular-nums">{u.region} · {u.year} 招生年度</p>
+        </div>
+      </div>
+      <FollowIconButton id={`u:${u.slug}`} name={u.name} />
+    </header>
+
+    <div class="discipline-match hidden px-md py-xs rounded-sm bg-primary-container text-on-primary-container font-body text-body-sm"></div>
+
+    {u.stats && <div class="grid grid-cols-3 gap-xs p-sm rounded bg-surface border border-outline text-center">
+      <div class="flex flex-col">
+        <span class="font-mono text-mono-md text-on-surface tabular-nums">{u.stats.total}</span>
+        <span class="font-body text-label-sm text-on-surface-muted">{u.stats.totalLabel}</span>
+      </div>
+      <div class="flex flex-col border-x border-outline">
+        <span class="font-mono text-mono-md text-primary tabular-nums">{u.stats.open}</span>
+        <span class="font-body text-label-sm text-on-surface-muted">{u.stats.openLabel}</span>
+      </div>
+      <div class="flex flex-col">
+        <span class="font-mono text-mono-md text-on-surface tabular-nums">{u.stats.notices}</span>
+        <span class="font-body text-label-sm text-on-surface-muted">有新通知</span>
+      </div>
+    </div>}
+
+    <div class="flex flex-col gap-xs p-md rounded bg-surface-subtle">
+      <div class="flex items-center justify-between gap-sm">
+        <span class="font-label text-label-sm text-on-surface-subtle flex items-center gap-xs">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">calendar_today</span>
+          {k.scopeLabel}
+        </span>
+        {badge && <Pill tone={tone}><span role="status">{badge}</span></Pill>}
+      </div>
+      <p class="font-label text-label-md text-on-surface">{k.title}</p>
+      <p class="font-mono text-mono-sm text-on-surface-subtle tabular-nums">{k.deadlineText}</p>
+    </div>
+
+    {u.latestUpdate.text && <div class="flex items-start gap-sm">
+      <span class="material-symbols-outlined text-[16px] text-primary mt-0.5 shrink-0" aria-hidden="true">update</span>
+      <p class="font-body text-body-sm text-on-surface-muted">
+        <span class="text-on-surface font-medium">最新动态：</span>{u.latestUpdate.text}
+      </p>
+    </div>}
+  </div>
+
+  <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
+    <span class="font-body text-label-sm text-on-surface-muted tabular-nums">{u.updatedAtText}</span>
+    <div class="flex items-center gap-sm">
+      {(u.detail || k.deadline) && <a href={`${href}#school-guide`} class="inline-flex items-center gap-xs px-sm py-xs rounded border border-outline bg-surface-card text-on-surface-muted hover:text-on-surface hover:border-outline-strong font-label text-label-sm transition-colors duration-state-change">
+        <span>{u.guideLinkLabel}</span>
+        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+      </a>}
+      <a href={href} class="inline-flex items-center justify-center px-md py-xs rounded bg-primary text-on-primary hover:opacity-95 font-label text-label-sm transition-colors duration-state-change">
+        {u.viewLabel}
+      </a>
+    </div>
+  </footer>
+</article>

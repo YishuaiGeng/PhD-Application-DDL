@@ -1,0 +1,30 @@
+import type { University } from '@/lib/types';
+import { SITE } from './site';
+import catalog from './university-catalog.json';
+
+export const universities: University[] = catalog.map((school) => {
+  const points = school.doctoralPoints.slice(0, 2).map((item) => item.name + ' ' + item.count + ' 个');
+  return {
+    ...school,
+    initial: school.name[0],
+    year: SITE.year,
+    inOverview: true,
+    disciplines: [],
+    relatedColleges: {},
+    keyDate: {
+      scopeLabel: '博士招生',
+      title: '当年报名时间待收录',
+      deadlineText: points.join(' · ') || '已列入研招网 2026 年博士专业目录',
+    },
+    latestUpdate: { text: '', atText: '' },
+    updatedAtText: school.collegeCode ? '院校代码 ' + school.collegeCode : '',
+    guideLinkLabel: '校级简章',
+    viewLabel: '院校详情',
+  };
+});
+
+export const overviewUniversities = universities.filter((u) => u.inOverview);
+
+export function getUniversity(slug: string): University | undefined {
+  return universities.find((u) => u.slug === slug);
+}

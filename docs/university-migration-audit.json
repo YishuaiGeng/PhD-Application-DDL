@@ -1,0 +1,6304 @@
+{
+  "checkedOn": "2026-12-05",
+  "candidateSource": "数智升学本机公开接口 GET /portal-api/colleges?featureTags=研",
+  "whaleStackDetail": "GET /portal-api/colleges/{id} 的 profile.degreePoints",
+  "catalogSource": "https://yz.chsi.com.cn/bsmlcx/",
+  "scope": "「研」是推荐免试（保研）资格标签。先查院校档案的正数博士点条目，联合培养单独记录。再用研招网 2026 博士专业目录核对其余单位。未匹配只表示当前证据不足。",
+  "candidates": 440,
+  "imported": 409,
+  "statusCounts": {
+    "院校档案有独立博士点记录": 402,
+    "暂无足够证据": 29,
+    "研招网博士目录查到同名招生单位": 7,
+    "仅有联合培养博士点记录": 2
+  },
+  "schools": [
+    {
+      "name": "北京工业大学",
+      "whaleStackId": 1,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 22
+        },
+        {
+          "name": "博士专业学位授予点",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "北京大学",
+      "whaleStackId": 2,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 53
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "内蒙古大学",
+      "whaleStackId": 3,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 13
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "大连海事大学",
+      "whaleStackId": 4,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 10
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨工业大学",
+      "whaleStackId": 5,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 36
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "云南大学",
+      "whaleStackId": 6,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 22
+        },
+        {
+          "name": "专业博士学位授权",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "长安大学",
+      "whaleStackId": 7,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 13
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "西北大学",
+      "whaleStackId": 8,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 25
+        },
+        {
+          "name": "专业博士学位授权类别",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "北京交通大学",
+      "whaleStackId": 9,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 21
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "北京外国语大学",
+      "whaleStackId": 10,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "中央音乐学院",
+      "whaleStackId": 11,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "河北工业大学",
+      "whaleStackId": 12,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 11
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "武汉大学",
+      "whaleStackId": 13,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 53
+        },
+        {
+          "name": "博士专业学位",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "北京林业大学",
+      "whaleStackId": 14,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "湖南大学",
+      "whaleStackId": 15,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 36
+        }
+      ]
+    },
+    {
+      "name": "中央民族大学",
+      "whaleStackId": 16,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "中国人民大学",
+      "whaleStackId": 17,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 28
+        },
+        {
+          "name": "专业学位类别博士学位授权点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "北京航空航天大学",
+      "whaleStackId": 18,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 35
+        }
+      ]
+    },
+    {
+      "name": "北京邮电大学",
+      "whaleStackId": 19,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 15
+        },
+        {
+          "name": "专业博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "北京中医药大学",
+      "whaleStackId": 20,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 42
+        },
+        {
+          "name": "专业学位类别博士学位授权点",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "name": "辽宁大学",
+      "whaleStackId": 21,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "name": "西南交通大学",
+      "whaleStackId": 22,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 20
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "北京师范大学",
+      "whaleStackId": 23,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 34
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "对外经济贸易大学",
+      "whaleStackId": 24,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        },
+        {
+          "name": "专业学位博士授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "河北大学",
+      "whaleStackId": 25,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 18
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "河北经贸大学",
+      "whaleStackId": 27,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E6%B2%B3%E5%8C%97%E7%BB%8F%E8%B4%B8%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E6%B2%B3%E5%8C%97%E7%BB%8F%E8%B4%B8%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "西安电子科技大学",
+      "whaleStackId": 28,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 19
+        }
+      ]
+    },
+    {
+      "name": "湖南师范大学",
+      "whaleStackId": 29,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 21
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "南开大学",
+      "whaleStackId": 30,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 34
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 1
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "天津大学",
+      "whaleStackId": 31,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 38
+        }
+      ]
+    },
+    {
+      "name": "中国海洋大学",
+      "whaleStackId": 32,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 20
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "郑州大学",
+      "whaleStackId": 33,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 36
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "合肥工业大学",
+      "whaleStackId": 34,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 20
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "中国科学技术大学",
+      "whaleStackId": 37,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 34
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "安徽大学",
+      "whaleStackId": 38,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "博士学位授权一级学科和专业学位授权类别",
+          "count": 23
+        }
+      ]
+    },
+    {
+      "name": "安徽理工大学",
+      "whaleStackId": 39,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 35
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "安徽工业大学",
+      "whaleStackId": 40,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "安徽农业大学",
+      "whaleStackId": 41,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "name": "济南大学",
+      "whaleStackId": 42,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "安徽医科大学",
+      "whaleStackId": 43,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 44
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "同济大学",
+      "whaleStackId": 44,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 42
+        },
+        {
+          "name": "专业博士学位授权点",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "name": "新疆大学",
+      "whaleStackId": 45,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 16
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "上海交通大学医学院",
+      "whaleStackId": 46,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "上海大学",
+      "whaleStackId": 47,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 28
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "南京航空航天大学",
+      "whaleStackId": 48,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 20
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "天津医科大学",
+      "whaleStackId": 49,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "天津师范大学",
+      "whaleStackId": 50,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 12
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "天津工业大学",
+      "whaleStackId": 51,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "自主设置交叉学科博士学位授予点",
+          "count": 9
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "天津理工大学",
+      "whaleStackId": 52,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "天津科技大学",
+      "whaleStackId": 53,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "天津财经大学",
+      "whaleStackId": 54,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "天津商业大学",
+      "whaleStackId": 55,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%A4%A9%E6%B4%A5%E5%95%86%E4%B8%9A%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%A4%A9%E6%B4%A5%E5%95%86%E4%B8%9A%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "江南大学",
+      "whaleStackId": 56,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 13
+        },
+        {
+          "name": "专业学位博士授权类别",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "天津外国语大学",
+      "whaleStackId": 57,
+      "status": "研招网博士目录查到同名招生单位",
+      "doctoralPoints": [],
+      "chsi2026": {
+        "searchUrl": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%A4%A9%E6%B4%A5%E5%A4%96%E5%9B%BD%E8%AF%AD%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+        "admissionCode": "10068",
+        "catalogUrl": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10068"
+      },
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%A4%A9%E6%B4%A5%E5%A4%96%E5%9B%BD%E8%AF%AD%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 1
+        }
+      ]
+    },
+    {
+      "name": "中国民航大学",
+      "whaleStackId": 58,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "天津中医药大学",
+      "whaleStackId": 59,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "博士专业学位授予点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "天津职业技术师范大学",
+      "whaleStackId": 60,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "天津体育学院",
+      "whaleStackId": 62,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "天津美术学院",
+      "whaleStackId": 65,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%A4%A9%E6%B4%A5%E7%BE%8E%E6%9C%AF%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%A4%A9%E6%B4%A5%E7%BE%8E%E6%9C%AF%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "广西大学",
+      "whaleStackId": 66,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 19
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "兰州大学",
+      "whaleStackId": 67,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 31
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "华南师范大学",
+      "whaleStackId": 68,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 20
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "四川大学",
+      "whaleStackId": 69,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 53
+        },
+        {
+          "name": "博士专业学位",
+          "count": 19
+        }
+      ]
+    },
+    {
+      "name": "四川农业大学",
+      "whaleStackId": 70,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 12
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 61
+        },
+        {
+          "name": "博士专业学位授予类别",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "西南财经大学",
+      "whaleStackId": 71,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 10
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "厦门大学",
+      "whaleStackId": 72,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 39
+        }
+      ]
+    },
+    {
+      "name": "福州大学",
+      "whaleStackId": 73,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 19
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "中山大学",
+      "whaleStackId": 74,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 63
+        }
+      ]
+    },
+    {
+      "name": "华南理工大学",
+      "whaleStackId": 75,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 36
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "暨南大学",
+      "whaleStackId": 76,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 28
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "西北工业大学",
+      "whaleStackId": 77,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 31
+        }
+      ]
+    },
+    {
+      "name": "南昌大学",
+      "whaleStackId": 78,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 27
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "东南大学",
+      "whaleStackId": 79,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 49
+        },
+        {
+          "name": "博士专业学位授权点类别",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "name": "中国矿业大学",
+      "whaleStackId": 80,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 21
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "南京大学",
+      "whaleStackId": 81,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 45
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 1
+        },
+        {
+          "name": "专业博士学位授权点",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "name": "南京理工大学",
+      "whaleStackId": 82,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 23
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "南京农业大学",
+      "whaleStackId": 83,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 17
+        },
+        {
+          "name": "博士专业学位授予权",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "浙江大学",
+      "whaleStackId": 84,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 62
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "name": "南京师范大学",
+      "whaleStackId": 85,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 24
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 7
+        },
+        {
+          "name": "博士学位授权二级学科专业(不含一级学科覆盖)",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "河海大学",
+      "whaleStackId": 86,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 20
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "中国药科大学",
+      "whaleStackId": 87,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "苏州大学",
+      "whaleStackId": 88,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 33
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "重庆大学",
+      "whaleStackId": 89,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 38
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "name": "中国石油大学（华东）",
+      "whaleStackId": 90,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 16
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "中国地质大学（武汉）",
+      "whaleStackId": 91,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 19
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "吉林大学",
+      "whaleStackId": 92,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 51
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "name": "中南大学",
+      "whaleStackId": 93,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 44
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 14
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨工程大学",
+      "whaleStackId": 94,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 17
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "上海交通大学",
+      "whaleStackId": 95,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 52
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "name": "山东大学",
+      "whaleStackId": 96,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 53
+        },
+        {
+          "name": "专业学位博士授权类别",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "name": "华中科技大学",
+      "whaleStackId": 97,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 49
+        }
+      ]
+    },
+    {
+      "name": "武汉理工大学",
+      "whaleStackId": 98,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 23
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "延边大学",
+      "whaleStackId": 99,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 10
+        },
+        {
+          "name": "博士学位授权学科",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "name": "上海财经大学",
+      "whaleStackId": 100,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 10
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 61
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "华东师范大学",
+      "whaleStackId": 101,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 36
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "name": "复旦大学",
+      "whaleStackId": 102,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 44
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "华东理工大学",
+      "whaleStackId": 103,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 18
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "东北大学",
+      "whaleStackId": 104,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 27
+        }
+      ]
+    },
+    {
+      "name": "东华大学",
+      "whaleStackId": 105,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 14
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "上海外国语大学",
+      "whaleStackId": 106,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 22
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "东北农业大学",
+      "whaleStackId": 107,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 12
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "大连理工大学",
+      "whaleStackId": 108,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 31
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "太原理工大学",
+      "whaleStackId": 109,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "name": "清华大学",
+      "whaleStackId": 110,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 69
+        },
+        {
+          "name": "博士学位授予点",
+          "count": 15
+        }
+      ]
+    },
+    {
+      "name": "东北师范大学",
+      "whaleStackId": 111,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 24
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "北京理工大学",
+      "whaleStackId": 112,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 38
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "name": "北京科技大学",
+      "whaleStackId": 113,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 21
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "南京艺术学院",
+      "whaleStackId": 117,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "常州大学",
+      "whaleStackId": 123,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "华东交通大学",
+      "whaleStackId": 124,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "徐州医科大学",
+      "whaleStackId": 125,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "杭州电子科技大学",
+      "whaleStackId": 126,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 10
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "南京邮电大学",
+      "whaleStackId": 127,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 10
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "江苏科技大学",
+      "whaleStackId": 128,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "南京中医药大学",
+      "whaleStackId": 129,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "苏州科技大学",
+      "whaleStackId": 130,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "南京财经大学",
+      "whaleStackId": 131,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "江西理工大学",
+      "whaleStackId": 132,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "南京信息工程大学",
+      "whaleStackId": 133,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 11
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "江苏师范大学",
+      "whaleStackId": 134,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "南京医科大学",
+      "whaleStackId": 135,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 54
+        },
+        {
+          "name": "交叉学科博士学位授权点",
+          "count": 6
+        },
+        {
+          "name": "专业博士学位授权点",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "南京林业大学",
+      "whaleStackId": 136,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 11
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "江苏大学",
+      "whaleStackId": 137,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 16
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "南京工业大学",
+      "whaleStackId": 138,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "博士专业学位授予点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "江西农业大学",
+      "whaleStackId": 139,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "扬州大学",
+      "whaleStackId": 140,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 19
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "江西师范大学",
+      "whaleStackId": 141,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 14
+        },
+        {
+          "name": "专业学位博士授予点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "江西财经大学",
+      "whaleStackId": 142,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "name": "东华理工大学",
+      "whaleStackId": 143,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "南昌航空大学",
+      "whaleStackId": 144,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "重庆医科大学",
+      "whaleStackId": 145,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "重庆师范大学",
+      "whaleStackId": 146,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "西南政法大学",
+      "whaleStackId": 147,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "南京体育学院",
+      "whaleStackId": 148,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%8D%97%E4%BA%AC%E4%BD%93%E8%82%B2%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%8D%97%E4%BA%AC%E4%BD%93%E8%82%B2%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "景德镇陶瓷大学",
+      "whaleStackId": 149,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "重庆邮电大学",
+      "whaleStackId": 150,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "专业学位类别博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "江西中医药大学",
+      "whaleStackId": 151,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "四川外国语大学",
+      "whaleStackId": 159,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        },
+        {
+          "name": "专业博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "四川美术学院",
+      "whaleStackId": 162,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "石河子大学",
+      "whaleStackId": 165,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 13
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "鲁迅美术学院",
+      "whaleStackId": 166,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E9%B2%81%E8%BF%85%E7%BE%8E%E6%9C%AF%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E9%B2%81%E8%BF%85%E7%BE%8E%E6%9C%AF%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "沈阳体育学院",
+      "whaleStackId": 169,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "辽宁中医药大学",
+      "whaleStackId": 171,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 19
+        }
+      ]
+    },
+    {
+      "name": "沈阳音乐学院",
+      "whaleStackId": 172,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E6%B2%88%E9%98%B3%E9%9F%B3%E4%B9%90%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E6%B2%88%E9%98%B3%E9%9F%B3%E4%B9%90%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "沈阳航空航天大学",
+      "whaleStackId": 175,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "大连海洋大学",
+      "whaleStackId": 176,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%A4%A7%E8%BF%9E%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%A4%A7%E8%BF%9E%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "大连工业大学",
+      "whaleStackId": 177,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "沈阳建筑大学",
+      "whaleStackId": 178,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "渤海大学",
+      "whaleStackId": 180,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E6%B8%A4%E6%B5%B7%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E6%B8%A4%E6%B5%B7%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "沈阳化工大学",
+      "whaleStackId": 181,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        },
+        {
+          "name": "博士专业学位点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "大连外国语大学",
+      "whaleStackId": 182,
+      "status": "研招网博士目录查到同名招生单位",
+      "doctoralPoints": [],
+      "chsi2026": {
+        "searchUrl": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%A4%A7%E8%BF%9E%E5%A4%96%E5%9B%BD%E8%AF%AD%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+        "admissionCode": "10172",
+        "catalogUrl": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10172"
+      },
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%A4%A7%E8%BF%9E%E5%A4%96%E5%9B%BD%E8%AF%AD%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 1
+        }
+      ]
+    },
+    {
+      "name": "大连大学",
+      "whaleStackId": 184,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%A4%A7%E8%BF%9E%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%A4%A7%E8%BF%9E%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "大连医科大学",
+      "whaleStackId": 185,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "大连交通大学",
+      "whaleStackId": 186,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "沈阳师范大学",
+      "whaleStackId": 187,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E6%B2%88%E9%98%B3%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E6%B2%88%E9%98%B3%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "辽宁科技大学",
+      "whaleStackId": 188,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "辽宁石油化工大学",
+      "whaleStackId": 189,
+      "status": "仅有联合培养博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "联合培养博士点",
+          "count": 2
+        }
+      ],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E8%BE%BD%E5%AE%81%E7%9F%B3%E6%B2%B9%E5%8C%96%E5%B7%A5%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E8%BE%BD%E5%AE%81%E7%9F%B3%E6%B2%B9%E5%8C%96%E5%B7%A5%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "辽宁师范大学",
+      "whaleStackId": 191,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 10
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "沈阳药科大学",
+      "whaleStackId": 192,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 21
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "沈阳工业大学",
+      "whaleStackId": 193,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "交叉学科博士点",
+          "count": 3
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "沈阳农业大学",
+      "whaleStackId": 194,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 11
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "东北财经大学",
+      "whaleStackId": 195,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 48
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "中国医科大学",
+      "whaleStackId": 196,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "专业学位类别博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "西南民族大学",
+      "whaleStackId": 197,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "成都理工大学",
+      "whaleStackId": 198,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "博士专业学位授予点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "新疆农业大学",
+      "whaleStackId": 199,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "新疆医科大学",
+      "whaleStackId": 200,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "新疆师范大学",
+      "whaleStackId": 201,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "专业博士学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "新疆财经大学",
+      "whaleStackId": 203,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "宁波大学",
+      "whaleStackId": 206,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 13
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "浙江师范大学",
+      "whaleStackId": 207,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 15
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "浙江工业大学",
+      "whaleStackId": 208,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 16
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "浙江理工大学",
+      "whaleStackId": 209,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "西华大学",
+      "whaleStackId": 211,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E8%A5%BF%E5%8D%8E%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E8%A5%BF%E5%8D%8E%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "浙江农林大学",
+      "whaleStackId": 215,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "浙江中医药大学",
+      "whaleStackId": 216,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "温州医科大学",
+      "whaleStackId": 217,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "专业博士学位授权点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "杭州师范大学",
+      "whaleStackId": 218,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "专业学位博士授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "浙江工商大学",
+      "whaleStackId": 223,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "name": "浙江财经大学",
+      "whaleStackId": 224,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "中国美术学院",
+      "whaleStackId": 225,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "专业型博士学位点",
+          "count": 3
+        },
+        {
+          "name": "学术型博士学位点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "山西大学",
+      "whaleStackId": 227,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 19
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "西南科技大学",
+      "whaleStackId": 228,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 23
+        }
+      ]
+    },
+    {
+      "name": "成都中医药大学",
+      "whaleStackId": 229,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 31
+        }
+      ]
+    },
+    {
+      "name": "四川师范大学",
+      "whaleStackId": 230,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "西华师范大学",
+      "whaleStackId": 231,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "西南石油大学",
+      "whaleStackId": 233,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 37
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "山西农业大学",
+      "whaleStackId": 234,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "成都信息工程大学",
+      "whaleStackId": 235,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "山西医科大学",
+      "whaleStackId": 236,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "山西师范大学",
+      "whaleStackId": 237,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "西南医科大学",
+      "whaleStackId": 239,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "山西财经大学",
+      "whaleStackId": 240,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "中北大学",
+      "whaleStackId": 242,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "太原科技大学",
+      "whaleStackId": 243,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "汕头大学",
+      "whaleStackId": 248,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 52
+        }
+      ]
+    },
+    {
+      "name": "深圳大学",
+      "whaleStackId": 249,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 23
+        },
+        {
+          "name": "专业学位博士授权类别",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "五邑大学",
+      "whaleStackId": 250,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E4%BA%94%E9%82%91%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E4%BA%94%E9%82%91%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "广东工业大学",
+      "whaleStackId": 251,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 12
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 45
+        },
+        {
+          "name": "博士专业学位授予点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "华南农业大学",
+      "whaleStackId": 252,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 13
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "广东海洋大学",
+      "whaleStackId": 253,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "广州中医药大学",
+      "whaleStackId": 254,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "广东外语外贸大学",
+      "whaleStackId": 255,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 26
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "广州大学",
+      "whaleStackId": 258,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 12
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "广州医科大学",
+      "whaleStackId": 260,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "专业学位博士授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "广东药科大学",
+      "whaleStackId": 261,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "广东财经大学",
+      "whaleStackId": 267,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "广州美术学院",
+      "whaleStackId": 269,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "佛山大学",
+      "whaleStackId": 271,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "上海理工大学",
+      "whaleStackId": 272,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "上海工程技术大学",
+      "whaleStackId": 273,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "上海海洋大学",
+      "whaleStackId": 274,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "上海中医药大学",
+      "whaleStackId": 275,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "专业学位类别（领域）博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "上海师范大学",
+      "whaleStackId": 276,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 14
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "上海海事大学",
+      "whaleStackId": 278,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "安徽师范大学",
+      "whaleStackId": 279,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 12
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "上海应用技术大学",
+      "whaleStackId": 280,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "上海电力大学",
+      "whaleStackId": 282,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "上海对外经贸大学",
+      "whaleStackId": 283,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "安徽建筑大学",
+      "whaleStackId": 285,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "华东政法大学",
+      "whaleStackId": 286,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "博士专业学位授予点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "上海体育大学",
+      "whaleStackId": 287,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "专业博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "皖南医科大学",
+      "whaleStackId": 288,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E7%9A%96%E5%8D%97%E5%8C%BB%E7%A7%91%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E7%9A%96%E5%8D%97%E5%8C%BB%E7%A7%91%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "上海音乐学院",
+      "whaleStackId": 289,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "西安交通大学",
+      "whaleStackId": 293,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 43
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "西北农林科技大学",
+      "whaleStackId": 295,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 17
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "陕西师范大学",
+      "whaleStackId": 297,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 25
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "安徽财经大学",
+      "whaleStackId": 298,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "延安大学",
+      "whaleStackId": 299,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "昆明理工大学",
+      "whaleStackId": 305,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 18
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "云南农业大学",
+      "whaleStackId": 306,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 27
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "云南师范大学",
+      "whaleStackId": 307,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        },
+        {
+          "name": "专业博士学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "云南民族大学",
+      "whaleStackId": 308,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "西南林业大学",
+      "whaleStackId": 309,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "昆明医科大学",
+      "whaleStackId": 310,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "云南中医药大学",
+      "whaleStackId": 311,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "西安理工大学",
+      "whaleStackId": 312,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 15
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "西安建筑科技大学",
+      "whaleStackId": 314,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 10
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "西安科技大学",
+      "whaleStackId": 315,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "西安石油大学",
+      "whaleStackId": 317,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "云南财经大学",
+      "whaleStackId": 319,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "陕西科技大学",
+      "whaleStackId": 320,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "name": "西安工程大学",
+      "whaleStackId": 321,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "西安工业大学",
+      "whaleStackId": 324,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "二级学科博士点",
+          "count": 12
+        },
+        {
+          "name": "博士学位授权一级学科及博士专业学位授权点",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "西安邮电大学",
+      "whaleStackId": 326,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "二级交叉学科博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "西藏大学",
+      "whaleStackId": 327,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "陕西中医药大学",
+      "whaleStackId": 328,
+      "status": "研招网博士目录查到同名招生单位",
+      "doctoralPoints": [],
+      "chsi2026": {
+        "searchUrl": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E9%99%95%E8%A5%BF%E4%B8%AD%E5%8C%BB%E8%8D%AF%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+        "admissionCode": "10716",
+        "catalogUrl": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10716"
+      },
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E9%99%95%E8%A5%BF%E4%B8%AD%E5%8C%BB%E8%8D%AF%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 1
+        }
+      ]
+    },
+    {
+      "name": "青海大学",
+      "whaleStackId": 330,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "青海师范大学",
+      "whaleStackId": 333,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "青海民族大学",
+      "whaleStackId": 335,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "西安外国语大学",
+      "whaleStackId": 336,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 17
+        }
+      ]
+    },
+    {
+      "name": "北华大学",
+      "whaleStackId": 337,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%8C%97%E5%8D%8E%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%8C%97%E5%8D%8E%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "西北政法大学",
+      "whaleStackId": 339,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 8
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "长春理工大学",
+      "whaleStackId": 342,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "长春工业大学",
+      "whaleStackId": 344,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "西安美术学院",
+      "whaleStackId": 345,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "吉林农业大学",
+      "whaleStackId": 347,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 11
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "湘潭大学",
+      "whaleStackId": 348,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "name": "吉首大学",
+      "whaleStackId": 349,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "长春师范大学",
+      "whaleStackId": 350,
+      "status": "研招网博士目录查到同名招生单位",
+      "doctoralPoints": [],
+      "chsi2026": {
+        "searchUrl": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E9%95%BF%E6%98%A5%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+        "admissionCode": "10205",
+        "catalogUrl": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10205"
+      },
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E9%95%BF%E6%98%A5%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 1
+        }
+      ]
+    },
+    {
+      "name": "湖南科技大学",
+      "whaleStackId": 351,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "长沙理工大学",
+      "whaleStackId": 352,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 13
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "吉林师范大学",
+      "whaleStackId": 353,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "南华大学",
+      "whaleStackId": 354,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        },
+        {
+          "name": "含博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "湖南农业大学",
+      "whaleStackId": 355,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 12
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "东北电力大学",
+      "whaleStackId": 356,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "中南林业科技大学",
+      "whaleStackId": 364,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "湖南中医药大学",
+      "whaleStackId": 365,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 24
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "长春中医药大学",
+      "whaleStackId": 367,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "湖南工商大学",
+      "whaleStackId": 370,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "吉林财经大学",
+      "whaleStackId": 375,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "中南财经政法大学",
+      "whaleStackId": 377,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "华中农业大学",
+      "whaleStackId": 380,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 15
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "东北林业大学",
+      "whaleStackId": 382,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "华中师范大学",
+      "whaleStackId": 383,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 24
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "黑龙江大学",
+      "whaleStackId": 384,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 12
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "佳木斯大学",
+      "whaleStackId": 385,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "中南民族大学",
+      "whaleStackId": 386,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "齐齐哈尔大学",
+      "whaleStackId": 387,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E9%BD%90%E9%BD%90%E5%93%88%E5%B0%94%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E9%BD%90%E9%BD%90%E5%93%88%E5%B0%94%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "湖北大学",
+      "whaleStackId": 388,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨理工大学",
+      "whaleStackId": 389,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "name": "黑龙江八一农垦大学",
+      "whaleStackId": 390,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "长江大学",
+      "whaleStackId": 391,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨医科大学",
+      "whaleStackId": 392,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "name": "江汉大学",
+      "whaleStackId": 393,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "三峡大学",
+      "whaleStackId": 394,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "武汉纺织大学",
+      "whaleStackId": 395,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "湖北工业大学",
+      "whaleStackId": 396,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "武汉工程大学",
+      "whaleStackId": 397,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "武汉轻工大学",
+      "whaleStackId": 399,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "湖北中医药大学",
+      "whaleStackId": 400,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "博士学位授权点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "黑龙江中医药大学",
+      "whaleStackId": 404,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 31
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨商业大学",
+      "whaleStackId": 407,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "东北石油大学",
+      "whaleStackId": 409,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "武汉体育学院",
+      "whaleStackId": 411,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "黑龙江科技大学",
+      "whaleStackId": 413,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "郑州轻工业大学",
+      "whaleStackId": 421,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "博士学位授权交叉学科",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "河南大学",
+      "whaleStackId": 422,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 24
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "河南科技大学",
+      "whaleStackId": 423,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 10
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "河南农业大学",
+      "whaleStackId": 425,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 10
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "河南理工大学",
+      "whaleStackId": 426,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "华北水利水电大学",
+      "whaleStackId": 427,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "华侨大学",
+      "whaleStackId": 428,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "name": "河南工业大学",
+      "whaleStackId": 429,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "福建农林大学",
+      "whaleStackId": 430,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 12
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "西藏民族大学",
+      "whaleStackId": 432,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "集美大学",
+      "whaleStackId": 433,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "博士专业学位授权点（农业）",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "福建师范大学",
+      "whaleStackId": 435,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 19
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "闽南师范大学",
+      "whaleStackId": 438,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "西北民族大学",
+      "whaleStackId": 442,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "河南医药大学",
+      "whaleStackId": 444,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E6%B2%B3%E5%8D%97%E5%8C%BB%E8%8D%AF%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E6%B2%B3%E5%8D%97%E5%8C%BB%E8%8D%AF%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "兰州理工大学",
+      "whaleStackId": 445,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "兰州交通大学",
+      "whaleStackId": 449,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "河南财经政法大学",
+      "whaleStackId": 451,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "青岛农业大学",
+      "whaleStackId": 452,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "甘肃农业大学",
+      "whaleStackId": 453,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        },
+        {
+          "name": "交叉学科博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "聊城大学",
+      "whaleStackId": 455,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E8%81%8A%E5%9F%8E%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E8%81%8A%E5%9F%8E%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "西北师范大学",
+      "whaleStackId": 456,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 12
+        },
+        {
+          "name": "博士专业授权点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "甘肃中医药大学",
+      "whaleStackId": 458,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "青岛大学",
+      "whaleStackId": 459,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点和专业学位博士点",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "name": "兰州财经大学",
+      "whaleStackId": 460,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "海南大学",
+      "whaleStackId": 463,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 16
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "内蒙古科技大学",
+      "whaleStackId": 464,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "内蒙古民族大学",
+      "whaleStackId": 465,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "青岛科技大学",
+      "whaleStackId": 466,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "name": "内蒙古工业大学",
+      "whaleStackId": 467,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "青岛理工大学",
+      "whaleStackId": 468,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        },
+        {
+          "name": "专业博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "曲阜师范大学",
+      "whaleStackId": 469,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 12
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "海南师范大学",
+      "whaleStackId": 470,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "海南医科大学",
+      "whaleStackId": 471,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "专业学位博士授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "贵州师范大学",
+      "whaleStackId": 472,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "贵州医科大学",
+      "whaleStackId": 473,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "专业学位类别博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "贵州民族大学",
+      "whaleStackId": 474,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "内蒙古农业大学",
+      "whaleStackId": 475,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 15
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "遵义医科大学",
+      "whaleStackId": 476,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "内蒙古师范大学",
+      "whaleStackId": 477,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "贵州中医药大学",
+      "whaleStackId": 479,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        },
+        {
+          "name": "专业学位类别博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "内蒙古医科大学",
+      "whaleStackId": 482,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "山东建筑大学",
+      "whaleStackId": 485,
+      "status": "研招网博士目录查到同名招生单位",
+      "doctoralPoints": [],
+      "chsi2026": {
+        "searchUrl": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%B1%B1%E4%B8%9C%E5%BB%BA%E7%AD%91%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+        "admissionCode": "10430",
+        "catalogUrl": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10430"
+      },
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%B1%B1%E4%B8%9C%E5%BB%BA%E7%AD%91%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 1
+        }
+      ]
+    },
+    {
+      "name": "广西医科大学",
+      "whaleStackId": 487,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "广西师范大学",
+      "whaleStackId": 488,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 10
+        },
+        {
+          "name": "专业博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "桂林电子科技大学",
+      "whaleStackId": 489,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "桂林理工大学",
+      "whaleStackId": 490,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "博士学位授权点",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "山东财经大学",
+      "whaleStackId": 492,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "山东科技大学",
+      "whaleStackId": 494,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 11
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "桂林医科大学",
+      "whaleStackId": 495,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "山东理工大学",
+      "whaleStackId": 497,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "山东农业大学",
+      "whaleStackId": 499,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 11
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "广西民族大学",
+      "whaleStackId": 500,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "宁夏大学",
+      "whaleStackId": 501,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "name": "北方民族大学",
+      "whaleStackId": 502,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "宁夏医科大学",
+      "whaleStackId": 503,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "齐鲁工业大学",
+      "whaleStackId": 504,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "山东艺术学院",
+      "whaleStackId": 506,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "山东第一医科大学",
+      "whaleStackId": 508,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "北京化工大学",
+      "whaleStackId": 513,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "中国农业大学",
+      "whaleStackId": 514,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 27
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "中国传媒大学",
+      "whaleStackId": 515,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "北方工业大学",
+      "whaleStackId": 517,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "中央戏剧学院",
+      "whaleStackId": 518,
+      "status": "研招网博士目录查到同名招生单位",
+      "doctoralPoints": [],
+      "chsi2026": {
+        "searchUrl": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E4%B8%AD%E5%A4%AE%E6%88%8F%E5%89%A7%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=1&yjfxmc=",
+        "admissionCode": "10048",
+        "catalogUrl": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10048"
+      },
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E4%B8%AD%E5%A4%AE%E6%88%8F%E5%89%A7%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 1
+        }
+      ]
+    },
+    {
+      "name": "北京电影学院",
+      "whaleStackId": 519,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "中央美术学院",
+      "whaleStackId": 520,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        },
+        {
+          "name": "专业学位类别博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "北京电子科技学院",
+      "whaleStackId": 521,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "中央财经大学",
+      "whaleStackId": 522,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "北京服装学院",
+      "whaleStackId": 523,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "中国政法大学",
+      "whaleStackId": 525,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 42
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "北京工商大学",
+      "whaleStackId": 526,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 1
+        },
+        {
+          "name": "联合培养博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "中国音乐学院",
+      "whaleStackId": 527,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        },
+        {
+          "name": "专业学位博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "北京建筑大学",
+      "whaleStackId": 528,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "北京协和医学院",
+      "whaleStackId": 529,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "name": "北京联合大学",
+      "whaleStackId": 531,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "博士学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "中国人民公安大学",
+      "whaleStackId": 532,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "name": "外交学院",
+      "whaleStackId": 536,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "首都医科大学",
+      "whaleStackId": 538,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        },
+        {
+          "name": "博士学位授权点",
+          "count": 59
+        }
+      ]
+    },
+    {
+      "name": "北京物资学院",
+      "whaleStackId": 540,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%8C%97%E4%BA%AC%E7%89%A9%E8%B5%84%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%8C%97%E4%BA%AC%E7%89%A9%E8%B5%84%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "首都师范大学",
+      "whaleStackId": 542,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 19
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "华北电力大学（保定）",
+      "whaleStackId": 544,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "北京语言大学",
+      "whaleStackId": 545,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "国际关系学院",
+      "whaleStackId": 546,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "河北师范大学",
+      "whaleStackId": 547,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 11
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "河北医科大学",
+      "whaleStackId": 548,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "华北理工大学",
+      "whaleStackId": 549,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "河北农业大学",
+      "whaleStackId": 550,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 10
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "燕山大学",
+      "whaleStackId": 551,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 14
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "河北工程大学",
+      "whaleStackId": 554,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "石家庄铁道大学",
+      "whaleStackId": 558,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "山东师范大学",
+      "whaleStackId": 570,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 16
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "电子科技大学",
+      "whaleStackId": 601,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 23
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "辽宁工程技术大学",
+      "whaleStackId": 705,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "南通大学",
+      "whaleStackId": 706,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "中国地质大学（北京）",
+      "whaleStackId": 741,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 16
+        },
+        {
+          "name": "博士专业学位授予点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "华北电力大学（北京）",
+      "whaleStackId": 742,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 10
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "中国石油大学（北京）",
+      "whaleStackId": 743,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 14
+        },
+        {
+          "name": "专业学位类别博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "河南师范大学",
+      "whaleStackId": 744,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 13
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "北京体育大学",
+      "whaleStackId": 769,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "河南中医药大学",
+      "whaleStackId": 775,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "首都经济贸易大学",
+      "whaleStackId": 777,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "专业博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "北京信息科技大学",
+      "whaleStackId": 780,
+      "status": "研招网博士目录查到同名招生单位",
+      "doctoralPoints": [],
+      "chsi2026": {
+        "searchUrl": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%8C%97%E4%BA%AC%E4%BF%A1%E6%81%AF%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+        "admissionCode": "11232",
+        "catalogUrl": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11232"
+      },
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%8C%97%E4%BA%AC%E4%BF%A1%E6%81%AF%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 1
+        }
+      ]
+    },
+    {
+      "name": "山西中医药大学",
+      "whaleStackId": 813,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "西南大学",
+      "whaleStackId": 826,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 30
+        },
+        {
+          "name": "专业博士学位",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "贵州大学",
+      "whaleStackId": 827,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 22
+        },
+        {
+          "name": "专业博士学位授权点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "海军军医大学",
+      "whaleStackId": 828,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "博士学位授权点",
+          "count": 83
+        }
+      ]
+    },
+    {
+      "name": "南方医科大学",
+      "whaleStackId": 850,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 11
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "中国矿业大学（北京）",
+      "whaleStackId": 890,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 18
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "武汉科技大学",
+      "whaleStackId": 891,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "重庆交通大学",
+      "whaleStackId": 902,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 5
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "福建医科大学",
+      "whaleStackId": 904,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "福建中医药大学",
+      "whaleStackId": 905,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "博士学位授权点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "蚌埠医科大学",
+      "whaleStackId": 906,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E8%9A%8C%E5%9F%A0%E5%8C%BB%E7%A7%91%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E8%9A%8C%E5%9F%A0%E5%8C%BB%E7%A7%91%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "广西中医药大学",
+      "whaleStackId": 914,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨师范大学",
+      "whaleStackId": 934,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 9
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "成都体育学院",
+      "whaleStackId": 952,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "塔里木大学",
+      "whaleStackId": 955,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "山东中医药大学",
+      "whaleStackId": 988,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 4
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "name": "安徽中医药大学",
+      "whaleStackId": 1035,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "专业学位类别（领域）博士学位授权点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "宁波诺丁汉大学",
+      "whaleStackId": 1046,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%AE%81%E6%B3%A2%E8%AF%BA%E4%B8%81%E6%B1%89%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%AE%81%E6%B3%A2%E8%AF%BA%E4%B8%81%E6%B1%89%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "北京大学医学部",
+      "whaleStackId": 1047,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 11
+        },
+        {
+          "name": "专业学位类别博士学位授予点",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "东北大学秦皇岛分校",
+      "whaleStackId": 1048,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 27
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "广西艺术学院",
+      "whaleStackId": 1150,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%B9%BF%E8%A5%BF%E8%89%BA%E6%9C%AF%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%B9%BF%E8%A5%BF%E8%89%BA%E6%9C%AF%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "四川音乐学院",
+      "whaleStackId": 1151,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%9B%9B%E5%B7%9D%E9%9F%B3%E4%B9%90%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%9B%9B%E5%B7%9D%E9%9F%B3%E4%B9%90%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨工业大学（威海）",
+      "whaleStackId": 1203,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        },
+        {
+          "name": "博士点",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨体育学院",
+      "whaleStackId": 1842,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 1
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "成都大学",
+      "whaleStackId": 2109,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E6%88%90%E9%83%BD%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E6%88%90%E9%83%BD%E5%A4%A7%E5%AD%A6&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "北京第二外国语学院",
+      "whaleStackId": 2198,
+      "status": "仅有联合培养博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "联合培养博士点",
+          "count": 1
+        }
+      ],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%8C%97%E4%BA%AC%E7%AC%AC%E4%BA%8C%E5%A4%96%E5%9B%BD%E8%AF%AD%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%8C%97%E4%BA%AC%E7%AC%AC%E4%BA%8C%E5%A4%96%E5%9B%BD%E8%AF%AD%E5%AD%A6%E9%99%A2&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "南方科技大学",
+      "whaleStackId": 2339,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 14
+        },
+        {
+          "name": "专业类别博士点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "河北中医药大学",
+      "whaleStackId": 2387,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 2
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "大连理工大学（盘锦校区）",
+      "whaleStackId": 2428,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%A4%A7%E8%BF%9E%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%EF%BC%88%E7%9B%98%E9%94%A6%E6%A0%A1%E5%8C%BA%EF%BC%89&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%A4%A7%E8%BF%9E%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%EF%BC%88%E7%9B%98%E9%94%A6%E6%A0%A1%E5%8C%BA%EF%BC%89&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "中国科学院大学",
+      "whaleStackId": 2436,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 54
+        },
+        {
+          "name": "博士专业学位授权点",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "中国人民大学（苏州校区）",
+      "whaleStackId": 2439,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%A4%A7%E5%AD%A6%EF%BC%88%E8%8B%8F%E5%B7%9E%E6%A0%A1%E5%8C%BA%EF%BC%89&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%A4%A7%E5%AD%A6%EF%BC%88%E8%8B%8F%E5%B7%9E%E6%A0%A1%E5%8C%BA%EF%BC%89&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "上海科技大学",
+      "whaleStackId": 2440,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 6
+        },
+        {
+          "name": "博士专业学位授权类别",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "合肥工业大学（宣城校区）",
+      "whaleStackId": 2441,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%90%88%E8%82%A5%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%EF%BC%88%E5%AE%A3%E5%9F%8E%E6%A0%A1%E5%8C%BA%EF%BC%89&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%90%88%E8%82%A5%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%EF%BC%88%E5%AE%A3%E5%9F%8E%E6%A0%A1%E5%8C%BA%EF%BC%89&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "香港中文大学（深圳）",
+      "whaleStackId": 2455,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%A6%EF%BC%88%E6%B7%B1%E5%9C%B3%EF%BC%89&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%A6%EF%BC%88%E6%B7%B1%E5%9C%B3%EF%BC%89&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "中国社会科学院大学",
+      "whaleStackId": 2497,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 19
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 135
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨工业大学（深圳）",
+      "whaleStackId": 2498,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%93%88%E5%B0%94%E6%BB%A8%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%EF%BC%88%E6%B7%B1%E5%9C%B3%EF%BC%89&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%93%88%E5%B0%94%E6%BB%A8%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%EF%BC%88%E6%B7%B1%E5%9C%B3%EF%BC%89&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "name": "中国石油大学（北京）克拉玛依校区",
+      "whaleStackId": 2542,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 14
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 7
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "浙江大学医学院",
+      "whaleStackId": 2640,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        },
+        {
+          "name": "博士专业学位类别",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "西湖大学",
+      "whaleStackId": 2659,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "name": "汕头大学医学院",
+      "whaleStackId": 2947,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 3
+        },
+        {
+          "name": "二级学科博士点",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "北京师范大学（珠海校区）",
+      "whaleStackId": 2949,
+      "status": "院校档案有独立博士点记录",
+      "doctoralPoints": [
+        {
+          "name": "一级学科博士点",
+          "count": 34
+        },
+        {
+          "name": "专业学位博士点",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "北京交通大学（威海校区）",
+      "whaleStackId": 2950,
+      "status": "暂无足够证据",
+      "doctoralPoints": [],
+      "catalogChecks": [
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%8C%97%E4%BA%AC%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6%EF%BC%88%E5%A8%81%E6%B5%B7%E6%A0%A1%E5%8C%BA%EF%BC%89&zymc=&dsxm=&xxfs=1&yjfxmc=",
+          "total": 0
+        },
+        {
+          "url": "https://yz.chsi.com.cn/bsmlcx/cx/dwIndex?dwmc=%E5%8C%97%E4%BA%AC%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6%EF%BC%88%E5%A8%81%E6%B5%B7%E6%A0%A1%E5%8C%BA%EF%BC%89&zymc=&dsxm=&xxfs=2&yjfxmc=",
+          "total": 0
+        }
+      ]
+    }
+  ]
+}

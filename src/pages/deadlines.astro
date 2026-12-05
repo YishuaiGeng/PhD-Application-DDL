@@ -1,0 +1,161 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import SearchInput from '@/components/SearchInput.astro';
+import SegmentedTabs from '@/components/SegmentedTabs.astro';
+import EmptyState from '@/components/EmptyState.astro';
+import Pill from '@/components/Pill.astro';
+import { directoryRows } from '@/data/directory';
+import { daysUntil, urgencyOf } from '@/lib/time';
+import { panelClass, toneOfUrgency, type Tone } from '@/lib/ui';
+import { withBase } from '@/lib/url';
+import { SITE } from '@/data/site';
+
+type Status = 'open' | 'expired' | 'pending';
+
+/** 推导每行的截止状态，并按“未截止（近→远）→ 已截止（近→远）→ 待公布”排序 */
+const rows = directoryRows
+  .map((r) => {
+    let status: Status;
+    let pill: { text: string; tone: Tone };
+    if (!r.deadline) {
+      status = 'pending';
+      pill = { text: '待收录', tone: 'neutral' };
+    } else {
+      const d = daysUntil(r.deadline);
+      const u = urgencyOf(r.deadline);
+      if (d < 0) {
+        status = 'expired';
+        pill = { text: `已过截止 · 逾期 ${-d} 天`, tone: 'neutral' };
+      } else {
+        status = 'open';
+        const left = d === 0 ? '今日截止' : `剩 ${d} 天`;
+        pill = { text: u === 'urgent' ? `未截止 · 紧急${left}` : `未截止 · ${left}`, tone: toneOfUrgency(u) };
+      }
+    }
+    return { ...r, status, pill, urgent: urgencyOf(r.deadline) === 'urgent' };
+  })
+  .sort((a, b) => {
+    const order = { open: 0, expired: 1, pending: 2 };
+    if (order[a.status] !== order[b.status]) return order[a.status] - order[b.status];
+    if (!a.deadline || !b.deadline) return 0;
+    const diff = Date.parse(a.deadline) - Date.parse(b.deadline);
+    return a.status === 'expired' ? -diff : diff;
+  });
+
+const count = (s: Status) => rows.filter((r) => r.status === s).length;
+const openCount = count('open');
+const urgentCount = rows.filter((r) => r.status === 'open' && r.urgent).length;
+---
+<BaseLayout title="院校截止总表 — 简章发布与截止状态" active="deadlines">
+  <PageHeader title="院校招生简章与截止状态总表" desc={`一表对照 ${SITE.year} 级各高校招生简章发布日期、当前是否已过截止时间及最新批次安排。`}>
+    <span class="font-body text-body-sm">当前列表：</span>
+    <span id="table-count" class="font-mono text-mono-md text-on-surface tabular-nums">{rows.length} 所院校</span>
+  </PageHeader>
+
+  <section aria-label="截止状态统计" class="grid grid-cols-1 sm:grid-cols-3 gap-lg">
+    <div class={`${panelClass} p-lg flex items-center justify-between`}>
+      <div class="flex flex-col gap-xs">
+        <span class="font-label text-label-sm text-on-surface-muted">尚未截止（可继续申请）</span>
+        <span class="font-mono text-headline-lg text-primary tabular-nums">{openCount} 所</span>
+      </div>
+      <Pill tone={urgentCount ? 'error' : 'primary'} size="md">{urgentCount ? `含 ${urgentCount} 所紧急` : '暂无紧急'}</Pill>
+    </div>
+    <div class={`${panelClass} p-lg flex items-center justify-between`}>
+      <div class="flex flex-col gap-xs">
+        <span class="font-label text-label-sm text-on-surface-muted">已过首轮截止日期</span>
+        <span class="font-mono text-headline-lg text-on-surface tabular-nums">{count('expired')} 所</span>
+      </div>
+      <Pill tone="neutral" size="md">可关注第二批</Pill>
+    </div>
+    <div class={`${panelClass} p-lg flex items-center justify-between`}>
+      <div class="flex flex-col gap-xs">
+        <span class="font-label text-label-sm text-on-surface-muted">截止日期待收录</span>
+        <span class="font-mono text-headline-lg text-on-surface tabular-nums">{count('pending')} 所</span>
+      </div>
+      <Pill tone="neutral" size="md">持续追踪中</Pill>
+    </div>
+  </section>
+
+  <section aria-label="筛选与搜索" class={`${panelClass} p-lg flex flex-col md:flex-row md:items-center justify-between gap-md`}>
+    <SegmentedTabs
+      group="status"
+      ariaLabel="截止状态筛选"
+      items={[
+        { value: 'all', label: `全部院校 (${rows.length})` },
+        { value: 'open', label: `尚未截止 (${openCount})` },
+        { value: 'expired', label: `已过截止日期 (${count('expired')})` },
+        { value: 'pending', label: `日期待收录 (${count('pending')})` },
+      ]}
+    />
+    <SearchInput id="search-directory" placeholder="搜索院校或地区..." label="搜索院校名称" class="md:w-72" />
+  </section>
+
+  <section aria-label="院校截止总表" class={`${panelClass} overflow-hidden`}>
+    <div class="overflow-x-auto">
+      <table class="w-full min-w-[880px] text-left border-collapse">
+        <thead>
+          <tr class="bg-surface-subtle border-b border-outline font-label text-label-sm text-on-surface-subtle">
+            <th class="py-md px-lg font-medium">院校名称与地区</th>
+            <th class="py-md px-lg font-medium">{SITE.year} 简章发布时间</th>
+            <th class="py-md px-lg font-medium">适用范围与代表批次</th>
+            <th class="py-md px-lg font-medium">截止日期（北京时间）</th>
+            <th class="py-md px-lg font-medium">是否已过截止</th>
+            <th class="py-md px-lg font-medium text-right">操作</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-outline font-body text-body-sm">
+          {rows.map((r) => {
+            const href = r.uniSlug ? withBase(`/universities/${r.uniSlug}`) : '#';
+            const expired = r.status === 'expired';
+            return (
+              <tr class="dir-row hover:bg-surface/60" data-status={r.status} data-name={`${r.name} ${r.region}`}>
+                <td class="py-lg px-lg align-middle">
+                  <div class={`font-headline text-title-md ${expired ? 'text-on-surface-muted' : 'text-on-surface'}`}>{r.name}</div>
+                  <div class="font-body text-label-sm text-on-surface-muted">{r.region}{r.unitCount && ` · ${r.unitCount}`}</div>
+                </td>
+                <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">{r.guidePublishedText}</td>
+                <td class="py-lg px-lg align-middle text-on-surface-muted">{r.scopeText}</td>
+                <td class={`py-lg px-lg align-middle ${
+                  !r.deadline ? 'font-body text-body-sm text-on-surface-muted'
+                  : expired ? 'font-mono text-mono-sm text-on-surface-muted line-through tabular-nums'
+                  : 'font-mono text-mono-sm text-on-surface tabular-nums'}`}>{r.deadlineText}</td>
+                <td class="py-lg px-lg align-middle"><Pill tone={r.pill.tone}>{r.pill.text}</Pill></td>
+                <td class="py-lg px-lg align-middle text-right">
+                  <div class="inline-flex items-center gap-sm">
+                    {r.guidePublishedText !== '待收录' && <a href={`${href}#school-guide`} class="text-on-surface-muted hover:text-on-surface font-label text-label-sm">简章</a>}
+                    <a href={href} class="text-primary hover:underline font-label text-label-sm">{r.viewLabel}</a>
+                  </div>
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <EmptyState id="directory-empty" title="未找到匹配的院校" hint="请更换关键词或切换截止状态。" />
+</BaseLayout>
+
+<script>
+  import { bindTabs, byId } from '@/scripts/dom';
+
+  const search = byId<HTMLInputElement>('search-directory');
+  const rows = [...document.querySelectorAll<HTMLElement>('.dir-row')];
+  let status = 'all';
+
+  const apply = () => {
+    const q = search.value.trim().toLowerCase();
+    let visible = 0;
+    rows.forEach((r) => {
+      const show = (status === 'all' || r.dataset.status === status) && (!q || r.dataset.name!.toLowerCase().includes(q));
+      r.classList.toggle('hidden', !show);
+      if (show) visible++;
+    });
+    byId('table-count').textContent = `${visible} 所院校`;
+    byId('directory-empty').classList.toggle('hidden', visible > 0);
+  };
+
+  bindTabs('status', (v) => { status = v; apply(); });
+  search.addEventListener('input', apply);
+</script>

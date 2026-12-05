@@ -1,0 +1,13 @@
+---
+interface Props {
+  id: string;
+  title: string;
+  hint: string;
+}
+const { id, title, hint } = Astro.props;
+---
+<div id={id} class="hidden bg-surface-card border border-outline rounded-md p-3xl text-center flex flex-col items-center gap-md mt-xl">
+  <span class="material-symbols-outlined text-[36px] text-on-surface-muted" aria-hidden="true">search_off</span>
+  <p class="font-headline text-title-md text-on-surface">{title}</p>
+  <p class="font-body text-body-md text-on-surface-muted">{hint}</p>
+</div>

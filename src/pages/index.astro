@@ -1,0 +1,152 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import SearchInput from '@/components/SearchInput.astro';
+import EmptyState from '@/components/EmptyState.astro';
+import UniversityCard from '@/components/UniversityCard.astro';
+import { overviewUniversities } from '@/data/universities';
+import { updates } from '@/data/updates';
+import { SITE } from '@/data/site';
+import { selectClass, checkboxClass, panelClass } from '@/lib/ui';
+
+const regions = [...new Set(overviewUniversities.map((u) => u.region))].sort((a, b) => a.localeCompare(b, 'zh-CN'));
+---
+<BaseLayout title="院校总览 — 博士招生院校" active="overview">
+  <PageHeader title="博士招生院校" desc="查看各院校及学院的申请时间、材料要求与最新通知。">
+    <span class="font-body text-body-sm">当前筛选结果：</span>
+    <span id="result-count" class="font-mono text-mono-md text-on-surface tabular-nums">{overviewUniversities.length} 所院校</span>
+  </PageHeader>
+
+  <section aria-label="院校搜索与筛选" class={`${panelClass} p-lg flex flex-col gap-md`}>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-md items-center">
+      <SearchInput id="search-school" placeholder="搜索学校名称..." label="搜索学校名称" class="sm:col-span-2" />
+      <select id="filter-year" aria-label="招生年度" class={selectClass}>
+        <option value={SITE.year} selected>{SITE.year} 招生年度</option>
+      </select>
+      <select id="filter-region" aria-label="所在地区" class={selectClass}>
+        <option value="all">全部地区</option>
+        {regions.map((r) => <option value={r}>{r}</option>)}
+      </select>
+      <select id="filter-discipline" aria-label="学科方向" class={selectClass}>
+        <option value="all">全部学科方向</option>
+        {SITE.disciplines.map((d) => <option value={d}>{d}</option>)}
+      </select>
+      <select id="filter-status" aria-label="招生状态" class={selectClass}>
+        <option value="all">全部招生状态</option>
+        <option value="报名开放">报名开放</option>
+        <option value="临近截止">临近截止</option>
+        <option value="紧急截止">紧急截止</option>
+        <option value="已过截止">已过截止</option>
+        <option value="待公布">信息待补充</option>
+      </select>
+    </div>
+    <div class="flex flex-wrap items-center justify-between gap-md pt-sm border-t border-outline">
+      <div class="flex flex-wrap items-center gap-lg">
+        <label class="inline-flex items-center gap-sm cursor-pointer select-none">
+          <input id="filter-followed" type="checkbox" class={checkboxClass} />
+          <span class="font-label text-label-md text-on-surface">仅看关注</span>
+        </label>
+        <span id="discipline-hint" class="hidden font-body text-body-sm text-on-primary-container bg-primary-container px-sm py-xs rounded-sm">
+          已按学科筛选：卡片内将提示该校对应相关学院
+        </span>
+      </div>
+      <div class="flex items-center gap-lg">
+        <button type="button" id="toggle-updates-btn" class="inline-flex items-center gap-xs font-label text-label-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">notifications</span>
+          近期更新动态
+        </button>
+        <button type="button" id="reset-filters-btn" class="font-label text-label-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+          重置筛选条件
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="updates-panel" class={`hidden ${panelClass} p-lg flex flex-col gap-md`}>
+    <div class="flex items-center justify-between">
+      <div class="flex items-center gap-sm">
+        <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">notifications_active</span>
+        <h2 class="font-headline text-title-md text-on-surface">近期全站更新动态</h2>
+      </div>
+      <button type="button" id="close-updates-btn" class="font-label text-label-sm text-on-surface-muted hover:text-on-surface">收起</button>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+      {!updates.length && <p class="font-body text-body-sm text-on-surface-muted">暂无已核实的招生动态。</p>}
+      {updates.map((it) => (
+        <div class="p-md rounded bg-surface border border-outline flex flex-col gap-xs">
+          <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">{it.atText}</span>
+          <span class="font-label text-label-md text-on-surface">{it.source}</span>
+          <span class="font-body text-body-sm text-on-surface-muted">{it.text}</span>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section aria-label="院校列表">
+    <div id="school-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-xl items-stretch">
+      {overviewUniversities.map((u) => <UniversityCard u={u} />)}
+    </div>
+    <EmptyState id="empty-state" title="未找到符合当前筛选条件的院校" hint="请尝试更换关键词、放宽学科或地区条件。" />
+  </section>
+</BaseLayout>
+
+<script>
+  import { isFollowed, FOLLOW_EVENT } from '@/scripts/app';
+  import { byId, onAnyChange } from '@/scripts/dom';
+
+  const search = byId<HTMLInputElement>('search-school');
+  const year = byId<HTMLSelectElement>('filter-year');
+  const region = byId<HTMLSelectElement>('filter-region');
+  const discipline = byId<HTMLSelectElement>('filter-discipline');
+  const status = byId<HTMLSelectElement>('filter-status');
+  const followed = byId<HTMLInputElement>('filter-followed');
+  const panel = byId('updates-panel');
+  const cards = [...document.querySelectorAll<HTMLElement>('.school-card')];
+
+  function apply() {
+    const q = search.value.trim().toLowerCase();
+    const disc = discipline.value;
+    let visible = 0;
+    byId('discipline-hint').classList.toggle('hidden', disc === 'all');
+
+    cards.forEach((card) => {
+      const ds = card.dataset;
+      const discs = ds.disciplines!.split(',');
+      const show =
+        (!q || ds.name!.toLowerCase().includes(q)) &&
+        ds.year === year.value &&
+        (region.value === 'all' || ds.region === region.value) &&
+        (disc === 'all' || discs.includes(disc)) &&
+        (status.value === 'all' || ds.status === status.value) &&
+        (!followed.checked || isFollowed(ds.followId!));
+      card.classList.toggle('hidden', !show);
+      if (show) visible++;
+
+      const box = card.querySelector<HTMLElement>('.discipline-match')!;
+      const related = (JSON.parse(ds.related!) as Record<string, string>)[disc];
+      box.classList.toggle('hidden', !related);
+      if (related) box.textContent = `相关学院：${related}`;
+    });
+
+    byId('result-count').textContent = `${visible} 所院校`;
+    byId('empty-state').classList.toggle('hidden', visible > 0);
+  }
+
+  onAnyChange(['search-school', 'filter-year', 'filter-region', 'filter-discipline', 'filter-status', 'filter-followed'], apply);
+  document.addEventListener(FOLLOW_EVENT, apply);
+
+  byId('reset-filters-btn').addEventListener('click', () => {
+    search.value = '';
+    year.selectedIndex = 0;
+    region.value = discipline.value = status.value = 'all';
+    followed.checked = false;
+    apply();
+  });
+  byId('toggle-updates-btn').addEventListener('click', () => panel.classList.toggle('hidden'));
+  byId('close-updates-btn').addEventListener('click', () => panel.classList.add('hidden'));
+
+  const params = new URLSearchParams(location.search);
+  if (params.get('followed') === '1') followed.checked = true;
+  if (params.get('updates') === '1') panel.classList.remove('hidden');
+  apply();
+</script>

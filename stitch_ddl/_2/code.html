@@ -1,0 +1,664 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>示例大学 A · 计算机学院 — 学院招生详情 | 数智申博</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#F7F8FA',
+        'on-surface': '#182230',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#182230',
+        'surface-subtle': '#F1F3F7',
+        'on-surface-subtle': '#475467',
+        'on-surface-muted': '#667085',
+        'outline': '#E4E7EC',
+        'outline-strong': '#D0D5DD',
+        'primary': '#365CD4',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EEF2FF',
+        'on-primary-container': '#1E3A8A',
+        'success': '#1F7A52',
+        'on-success': '#FFFFFF',
+        'success-container': '#ECFDF3',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF7ED',
+        'on-warning-container': '#7C2D12',
+        'error': '#C0362C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEF2F2',
+        'on-error-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+        'section': '40px',
+      },
+      fontFamily: {
+        'display': ['"Schibsted Grotesk"', 'sans-serif'],
+        'headline': ['"Schibsted Grotesk"', 'sans-serif'],
+        'title': ['"Schibsted Grotesk"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- 顶部导航（全站共享外壳） -->
+  <header class="bg-surface-card border-b border-outline sticky top-0 z-30">
+    <div class="max-w-[1280px] mx-auto px-lg sm:px-2xl h-16 flex items-center justify-between gap-lg">
+      <div class="flex items-center gap-3xl">
+        <a href="../universities-overview/UniversitiesOverview.html" class="flex items-center gap-sm text-on-surface hover:text-primary transition-colors duration-state-change">
+          <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">school</span>
+          </span>
+          <span class="font-headline text-headline-md tracking-tight" data-design-text-token="headline-md">数智申博</span>
+        </a>
+        <nav aria-label="主导航" class="hidden md:flex items-center gap-xs">
+          <a href="../universities-overview/UniversitiesOverview.html" class="px-md py-sm rounded bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">院校总览</a>
+          <a href="../deadlines-directory/DeadlinesDirectory.html" class="px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md" data-design-text-token="label-md">截止总表</a>
+          <a href="../supervisor-recruitment/SupervisorRecruitment.html" class="px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md" data-design-text-token="label-md">博导招生</a>
+          <a href="../resource-library/ResourceLibrary.html" class="px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md" data-design-text-token="label-md">资料库</a>
+          <a href="../universities-overview/UniversitiesOverview.html" class="inline-flex items-center gap-xs px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md">
+            <span data-design-text-token="label-md">我的关注</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center px-sm py-0.5 rounded-full bg-surface-subtle text-on-surface-subtle font-mono text-mono-sm tabular-nums">2</span>
+          </a>
+          <a href="#notices" class="inline-flex items-center gap-xs px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md">
+            <span data-design-text-token="label-md">更新动态</span>
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="inline-block w-2 h-2 rounded-full bg-primary" aria-label="有新更新"></span>
+          </a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-md">
+        <div class="hidden sm:flex items-center gap-xs px-md py-xs rounded-sm bg-surface-subtle text-on-surface-subtle">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">schedule</span>
+          <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">演示时刻 2026-12-04 14:00 (北京时间)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 w-full max-w-[1280px] mx-auto px-lg sm:px-2xl py-2xl sm:py-3xl flex flex-col gap-2xl">
+
+    <!-- 面包屑导航 -->
+    <nav aria-label="面包屑" class="flex items-center gap-sm font-body text-body-sm text-on-surface-muted">
+      <a href="../universities-overview/UniversitiesOverview.html" class="hover:text-primary transition-colors duration-state-change">院校总览</a>
+      <span aria-hidden="true">/</span>
+      <a href="../university-detail/UniversityDetail.html" class="hover:text-primary transition-colors duration-state-change">示例大学 A</a>
+      <span aria-hidden="true">/</span>
+      <span class="text-on-surface font-medium">计算机学院</span>
+    </nav>
+
+    <!-- 学院标题区 -->
+    <section class="bg-surface-card border border-outline rounded-md p-2xl shadow-sm flex flex-col gap-xl">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-lg">
+        <div class="flex flex-col gap-sm">
+          <div class="flex flex-wrap items-center gap-sm">
+            <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">计算机学院</h1>
+            <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">报名开放</span>
+            <span id="header-countdown-badge" class="px-sm py-0.5 rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm tabular-nums">距材料提交截止剩 6 天</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-md font-body text-body-sm text-on-surface-muted tabular-nums">
+            <span>所属学校：<a href="../university-detail/UniversityDetail.html" class="text-on-surface hover:text-primary underline decoration-outline-strong">示例大学 A</a></span>
+            <span>·</span>
+            <span>2027 招生年度</span>
+            <span>·</span>
+            <span>官方发布：2026-11-18 10:00</span>
+            <span>·</span>
+            <span>最近检查：2026-12-04 10:30（北京时间）</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-sm">
+          <button type="button" id="follow-college-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" aria-pressed="true" class="inline-flex items-center gap-xs px-md py-sm rounded bg-primary-container text-on-primary-container hover:opacity-90 font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+            <span data-design-text-token="label-md">已关注学院</span>
+          </button>
+          <a href="#notices" class="inline-flex items-center gap-xs px-md py-sm rounded bg-surface-card border border-outline-strong text-on-surface hover:bg-surface-subtle font-label text-label-md transition-colors duration-state-change">
+            <span>官方招生通知</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 招生方式与批次切换 -->
+      <div class="pt-lg border-t border-outline flex flex-col md:flex-row md:items-center justify-between gap-md">
+        <div class="flex flex-wrap items-center gap-lg">
+          <!-- 招生方式 -->
+          <div class="flex items-center gap-sm">
+            <span class="font-label text-label-sm text-on-surface-muted">招生方式：</span>
+            <div role="tablist" aria-label="招生方式切换" class="inline-flex items-center gap-xs p-xs rounded bg-surface-subtle border border-outline">
+              <button role="tab" type="button" data-method="apply" aria-selected="true" class="method-tab px-md py-xs rounded-sm bg-surface-card text-on-surface shadow-sm font-label text-label-md transition-colors duration-state-change">申请考核</button>
+              <button role="tab" type="button" data-method="master-phd" aria-selected="false" class="method-tab px-md py-xs rounded-sm text-on-surface-subtle hover:text-on-surface font-label text-label-md transition-colors duration-state-change">硕博连读</button>
+            </div>
+          </div>
+
+          <!-- 招生批次 -->
+          <div class="flex items-center gap-sm" data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <span class="font-label text-label-sm text-on-surface-muted">招生批次：</span>
+            <div role="tablist" aria-label="招生批次切换" class="inline-flex items-center gap-xs p-xs rounded bg-surface-subtle border border-outline">
+              <button role="tab" type="button" id="tab-batch-1" data-batch="1" aria-selected="true" class="batch-tab px-md py-xs rounded-sm bg-surface-card text-on-surface shadow-sm font-label text-label-md transition-colors duration-state-change">第一批</button>
+              <button role="tab" type="button" id="tab-batch-2" data-batch="2" aria-selected="false" class="batch-tab px-md py-xs rounded-sm text-on-surface-subtle hover:text-on-surface font-label text-label-md transition-colors duration-state-change">第二批</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="inline-flex items-center gap-xs px-md py-xs rounded bg-primary-container text-on-primary-container font-label text-label-sm">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">info</span>
+          <span id="active-scope-label">当前查看：2027 年 · 申请考核 · 第一批</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 区域 A：申请时间线 -->
+    <section id="timeline" aria-label="申请时间线" class="bg-surface-card border border-outline rounded-md p-2xl shadow-sm flex flex-col gap-xl">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-sm">
+        <div>
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">区域 A · 申请时间线</h2>
+          <p class="font-body text-body-sm text-on-surface-muted">所有日期与时刻均为北京时间，未公布具体时刻的节点仅展示公布日期。</p>
+        </div>
+        <span id="timeline-scope-tag" class="font-label text-label-sm text-on-surface-subtle bg-surface-subtle px-md py-xs rounded-sm w-fit">申请考核 · 第一批（共 8 个节点）</span>
+      </div>
+
+      <!-- 第一批时间线 -->
+      <div id="timeline-batch-1" class="relative pl-6 sm:pl-8 border-l-2 border-outline flex flex-col gap-xl">
+
+        <!-- 已结束节点 1 -->
+        <div class="relative flex flex-col sm:flex-row sm:items-start justify-between gap-sm">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1 w-3.5 h-3.5 rounded-full bg-outline-strong border-2 border-surface-card"></span>
+          <div class="flex flex-col gap-xs">
+            <div class="flex flex-wrap items-center gap-sm">
+              <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">2026 年 11 月 18 日 10:00（北京时间）</span>
+              <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">已结束</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface-muted">招生通知发布</h3>
+            <p class="font-body text-body-md text-on-surface-muted">学院官网发布 2027 年“申请-考核”制博士招生工作实施细则及导师招生目录。</p>
+          </div>
+          <a href="#notices" class="inline-flex items-center gap-xs font-label text-label-sm text-primary hover:underline shrink-0">
+            <span>官方通知</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </div>
+
+        <!-- 已结束节点 2 -->
+        <div class="relative flex flex-col sm:flex-row sm:items-start justify-between gap-sm">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1 w-3.5 h-3.5 rounded-full bg-outline-strong border-2 border-surface-card"></span>
+          <div class="flex flex-col gap-xs">
+            <div class="flex flex-wrap items-center gap-sm">
+              <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">2026 年 11 月 20 日 09:00（北京时间）</span>
+              <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">已结束</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface-muted">网上报名开放</h3>
+            <p class="font-body text-body-md text-on-surface-muted">登录示例大学 A 研究生招生报名系统完成注册、填报个人信息与报考导师。</p>
+          </div>
+        </div>
+
+        <!-- 即将截止节点 -->
+        <div class="relative flex flex-col sm:flex-row sm:items-start justify-between gap-sm">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1 w-3.5 h-3.5 rounded-full bg-primary border-2 border-surface-card"></span>
+          <div class="flex flex-col gap-xs">
+            <div class="flex flex-wrap items-center gap-sm">
+              <span class="font-mono text-mono-sm text-on-surface tabular-nums font-semibold">2026 年 12 月 08 日 17:00（北京时间）</span>
+              <span class="px-sm py-0.5 rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm tabular-nums">距网上报名截止 4 天</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">网上报名截止</h3>
+            <p class="font-body text-body-md text-on-surface-muted">须在系统内完成信息确认并缴纳报名费 200 元，逾期系统自动关闭。</p>
+          </div>
+        </div>
+
+        <!-- 当前关键节点（适度突出） -->
+        <div class="relative p-lg rounded-md bg-primary-container/40 border border-primary/40 flex flex-col sm:flex-row sm:items-start justify-between gap-sm">
+          <span class="absolute -left-[32px] sm:-left-[40px] top-5 w-4 h-4 rounded-full bg-primary border-2 border-surface-card ring-4 ring-primary-container"></span>
+          <div class="flex flex-col gap-xs">
+            <div class="flex flex-wrap items-center gap-sm">
+              <span class="font-mono text-mono-md text-primary tabular-nums font-semibold">2026 年 12 月 10 日 17:00（北京时间）</span>
+              <span class="px-sm py-0.5 rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm tabular-nums">当前关键节点 · 距材料提交截止 6 天</span>
+              <span class="px-sm py-0.5 rounded-sm bg-surface-card border border-outline text-on-surface-subtle font-label text-label-sm">时间调整（原 12 月 5 日）</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">材料提交截止（送达截止）</h3>
+            <p class="font-body text-body-md text-on-surface">电子版材料须于系统截止前上传合并 PDF；纸质报名表与密封推荐信须于 12 月 10 日 17:00 前送达学院研招办。</p>
+          </div>
+          <a href="#materials" class="inline-flex items-center gap-xs font-label text-label-sm text-primary hover:underline shrink-0">
+            <span>查看材料清单</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_downward</span>
+          </a>
+        </div>
+
+        <!-- 补充材料截止 -->
+        <div class="relative flex flex-col sm:flex-row sm:items-start justify-between gap-sm">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1 w-3.5 h-3.5 rounded-full bg-outline-strong border-2 border-surface-card"></span>
+          <div class="flex flex-col gap-xs">
+            <div class="flex flex-wrap items-center gap-sm">
+              <span class="font-mono text-mono-sm text-on-surface tabular-nums">2026 年 12 月 13 日 17:00（北京时间）</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">补充材料截止</h3>
+            <p class="font-body text-body-md text-on-surface-muted">仅适用于初审格式退回需补正材料的考生，逾期不再受理。</p>
+          </div>
+        </div>
+
+        <!-- 资格审核 -->
+        <div class="relative flex flex-col sm:flex-row sm:items-start justify-between gap-sm">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1 w-3.5 h-3.5 rounded-full bg-outline-strong border-2 border-surface-card"></span>
+          <div class="flex flex-col gap-xs">
+            <div class="flex flex-wrap items-center gap-sm">
+              <span class="font-mono text-mono-sm text-on-surface tabular-nums">2026 年 12 月 18 日（具体时刻未公布）</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">资格审核与复试名单公布</h3>
+            <p class="font-body text-body-md text-on-surface-muted">学院审核专家组完成材料评审，在学院官网公示进入综合考核考生名单。</p>
+          </div>
+        </div>
+
+        <!-- 笔试与综合考核 -->
+        <div class="relative flex flex-col sm:flex-row sm:items-start justify-between gap-sm">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1 w-3.5 h-3.5 rounded-full bg-outline-strong border-2 border-surface-card"></span>
+          <div class="flex flex-col gap-xs">
+            <div class="flex flex-wrap items-center gap-sm">
+              <span class="font-mono text-mono-sm text-on-surface tabular-nums">2026 年 12 月 26 日（具体时刻未公布）</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">笔试与综合面试</h3>
+            <p class="font-body text-body-md text-on-surface-muted">包含专业基础笔试（2 小时）及不少于 20 分钟的专家组综合面试（含外语口语测试）。</p>
+          </div>
+        </div>
+
+        <!-- 拟录取公示（待公布） -->
+        <div class="relative flex flex-col sm:flex-row sm:items-start justify-between gap-sm">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1 w-3.5 h-3.5 rounded-full bg-surface-subtle border-2 border-outline-strong"></span>
+          <div class="flex flex-col gap-xs">
+            <div class="flex flex-wrap items-center gap-sm">
+              <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">官方日期待公布</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">拟录取公示</h3>
+            <p class="font-body text-body-md text-on-surface-muted">预计于综合考核结束后 5 个工作日内在学院及研究生院官网同步公示。</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 第二批时间线（切换标签时展示） -->
+      <div id="timeline-batch-2" class="hidden relative pl-6 sm:pl-8 border-l-2 border-outline flex flex-col gap-xl">
+        <div class="relative flex flex-col sm:flex-row sm:items-start justify-between gap-sm">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1 w-3.5 h-3.5 rounded-full bg-primary border-2 border-surface-card"></span>
+          <div class="flex flex-col gap-xs">
+            <div class="flex flex-wrap items-center gap-sm">
+              <span class="font-mono text-mono-sm text-on-surface tabular-nums">2027 年 3 月 01 日 09:00（北京时间）</span>
+              <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">报名尚未开始</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">第二批网上报名开放</h3>
+            <p class="font-body text-body-md text-on-surface-muted">面向剩余招生计划及专项计划开放报名。</p>
+          </div>
+        </div>
+        <div class="relative flex flex-col sm:flex-row sm:items-start justify-between gap-sm">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1 w-3.5 h-3.5 rounded-full bg-outline-strong border-2 border-surface-card"></span>
+          <div class="flex flex-col gap-xs">
+            <span class="font-mono text-mono-sm text-on-surface tabular-nums">2027 年 3 月 20 日 17:00（北京时间）</span>
+            <h3 class="font-headline text-title-md text-on-surface">第二批网上报名及材料提交截止</h3>
+            <p class="font-body text-body-md text-on-surface-muted">具体安排待第一批录取完成后进一步确认。</p>
+          </div>
+        </div>
+        <div class="relative flex flex-col sm:flex-row sm:items-start justify-between gap-sm">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1 w-3.5 h-3.5 rounded-full bg-surface-subtle border-2 border-outline-strong"></span>
+          <div class="flex flex-col gap-xs">
+            <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm w-fit">官方日期待公布</span>
+            <h3 class="font-headline text-title-md text-on-surface">第二批综合考核</h3>
+            <p class="font-body text-body-md text-on-surface-muted">预计 2027 年 4 月中旬举行。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 区域 B：申请材料 -->
+    <section id="materials" aria-label="申请材料" class="bg-surface-card border border-outline rounded-md p-2xl shadow-sm flex flex-col gap-lg">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-sm">
+        <div>
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">区域 B · 申请材料清单</h2>
+          <p class="font-body text-body-sm text-on-surface-muted">明确区分必交、条件性提交与选交材料，并标明学校要求与学院/本批次补充说明。</p>
+        </div>
+        <span class="font-mono text-mono-sm text-on-surface-subtle bg-surface-subtle px-md py-xs rounded-sm tabular-nums">共 7 项材料</span>
+      </div>
+
+      <div class="overflow-x-auto border border-outline rounded">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-surface-subtle border-b border-outline font-label text-label-sm text-on-surface-subtle">
+              <th class="py-md px-lg font-medium">材料名称与来源</th>
+              <th class="py-md px-lg font-medium">具体要求（含学校要求与学院补充）</th>
+              <th class="py-md px-lg font-medium">提交属性</th>
+              <th class="py-md px-lg font-medium">提交方式</th>
+              <th class="py-md px-lg font-medium">截止时间（北京时间）</th>
+              <th class="py-md px-lg font-medium text-right">模板 / 说明</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-outline font-body text-body-sm">
+            <tr class="hover:bg-surface/60">
+              <td class="py-lg px-lg align-top">
+                <div class="font-label text-label-md text-on-surface mb-xs">博士生招生报名登记表</div>
+                <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">学校要求</span>
+              </td>
+              <td class="py-lg px-lg align-top text-on-surface-muted">报名系统生成后双面打印并本人签字，须加盖档案所在单位或学院公章。</td>
+              <td class="py-lg px-lg align-top">
+                <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">必交</span>
+              </td>
+              <td class="py-lg px-lg align-top text-on-surface">系统上传 + 纸质邮寄（送达截止）</td>
+              <td class="py-lg px-lg align-top font-mono text-mono-sm text-on-surface tabular-nums">12 月 10 日 17:00</td>
+              <td class="py-lg px-lg align-top text-right">
+                <a href="#notices" class="text-primary hover:underline font-label text-label-sm">系统导出</a>
+              </td>
+            </tr>
+            <tr class="hover:bg-surface/60">
+              <td class="py-lg px-lg align-top">
+                <div class="font-label text-label-md text-on-surface mb-xs">个人研究计划书</div>
+                <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">学院补充</span>
+              </td>
+              <td class="py-lg px-lg align-top text-on-surface-muted">不少于 3000 字，须包含拟研究问题、国内外现状、研究思路与预期成果。</td>
+              <td class="py-lg px-lg align-top">
+                <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">必交</span>
+              </td>
+              <td class="py-lg px-lg align-top text-on-surface">系统上传 PDF</td>
+              <td class="py-lg px-lg align-top font-mono text-mono-sm text-on-surface tabular-nums">12 月 10 日 17:00</td>
+              <td class="py-lg px-lg align-top text-right">
+                <a href="#notices" class="text-primary hover:underline font-label text-label-sm">参考模板</a>
+              </td>
+            </tr>
+            <tr class="hover:bg-surface/60">
+              <td class="py-lg px-lg align-top">
+                <div class="font-label text-label-md text-on-surface mb-xs">两位专家推荐信</div>
+                <div class="flex flex-wrap gap-xs">
+                  <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">学校要求</span>
+                  <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">学院补充</span>
+                </div>
+              </td>
+              <td class="py-lg px-lg align-top text-on-surface-muted">须由教授或相当职称专家亲笔签名；<span class="text-on-surface font-medium">学院补充：</span>第一批支持专家通过系统邮件链接直传。</td>
+              <td class="py-lg px-lg align-top">
+                <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">必交</span>
+              </td>
+              <td class="py-lg px-lg align-top text-on-surface">系统直传 / 纸质邮寄（送达截止）</td>
+              <td class="py-lg px-lg align-top font-mono text-mono-sm text-on-surface tabular-nums">12 月 10 日 17:00</td>
+              <td class="py-lg px-lg align-top text-right">
+                <a href="#notices" class="text-primary hover:underline font-label text-label-sm">下载模板</a>
+              </td>
+            </tr>
+            <tr class="hover:bg-surface/60">
+              <td class="py-lg px-lg align-top">
+                <div class="font-label text-label-md text-on-surface mb-xs">本科及硕士阶段成绩单</div>
+                <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">学校要求</span>
+              </td>
+              <td class="py-lg px-lg align-top text-on-surface-muted">须加盖教务处或人事档案管理部门红色公章，应届生可先提交已修全部课程成绩。</td>
+              <td class="py-lg px-lg align-top">
+                <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">必交</span>
+              </td>
+              <td class="py-lg px-lg align-top text-on-surface">系统上传彩色扫描件</td>
+              <td class="py-lg px-lg align-top font-mono text-mono-sm text-on-surface tabular-nums">12 月 10 日 17:00</td>
+              <td class="py-lg px-lg align-top text-right">
+                <span class="text-on-surface-muted font-label text-label-sm">无需模板</span>
+              </td>
+            </tr>
+            <tr class="hover:bg-surface/60">
+              <td class="py-lg px-lg align-top">
+                <div class="font-label text-label-md text-on-surface mb-xs">外语水平证明</div>
+                <div class="flex flex-wrap gap-xs">
+                  <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">学校要求</span>
+                  <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">学院补充</span>
+                </div>
+              </td>
+              <td class="py-lg px-lg align-top text-on-surface-muted">CET-6 ≥ 425、TOEFL ≥ 85 或 IELTS ≥ 6.0；<span class="text-on-surface font-medium">学院补充：</span>CCF A 类论文一作可申请免英语笔试。</td>
+              <td class="py-lg px-lg align-top">
+                <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">必交</span>
+              </td>
+              <td class="py-lg px-lg align-top text-on-surface">系统上传</td>
+              <td class="py-lg px-lg align-top font-mono text-mono-sm text-on-surface tabular-nums">12 月 10 日 17:00</td>
+              <td class="py-lg px-lg align-top text-right">
+                <a href="#notices" class="text-primary hover:underline font-label text-label-sm">免试细则</a>
+              </td>
+            </tr>
+            <tr class="hover:bg-surface/60">
+              <td class="py-lg px-lg align-top">
+                <div class="font-label text-label-md text-on-surface mb-xs">代表性学术成果与科研证明</div>
+                <span class="px-sm py-0.5 rounded-sm bg-success-container text-on-success-container font-label text-label-sm">本批次要求</span>
+              </td>
+              <td class="py-lg px-lg align-top text-on-surface-muted">已发表论文首页及检索证明、发明专利授权书或省部级以上学科竞赛获奖证书（最多 5 项）。</td>
+              <td class="py-lg px-lg align-top">
+                <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">选交</span>
+              </td>
+              <td class="py-lg px-lg align-top text-on-surface">系统上传合并 PDF</td>
+              <td class="py-lg px-lg align-top font-mono text-mono-sm text-on-surface tabular-nums">12 月 10 日 17:00</td>
+              <td class="py-lg px-lg align-top text-right">
+                <span class="text-on-surface-muted font-label text-label-sm">无需模板</span>
+              </td>
+            </tr>
+            <tr class="hover:bg-surface/60">
+              <td class="py-lg px-lg align-top">
+                <div class="font-label text-label-md text-on-surface mb-xs">定向就业单位同意报考证明</div>
+                <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">学校要求</span>
+              </td>
+              <td class="py-lg px-lg align-top text-on-surface-muted">仅在职定向就业考生须提交，应由所在单位人事部门出具并盖章。</td>
+              <td class="py-lg px-lg align-top">
+                <span class="px-sm py-0.5 rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm">条件性提交</span>
+              </td>
+              <td class="py-lg px-lg align-top text-on-surface">邮件提交（cs_yzb@example.edu.cn）</td>
+              <td class="py-lg px-lg align-top font-mono text-mono-sm text-on-surface tabular-nums">12 月 10 日 17:00</td>
+              <td class="py-lg px-lg align-top text-right">
+                <a href="#notices" class="text-primary hover:underline font-label text-label-sm">下载模板</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 区域 C：官方通知与变更记录 -->
+    <section id="notices" aria-label="官方通知与变更记录" class="grid grid-cols-1 lg:grid-cols-5 gap-xl items-start">
+
+      <!-- 变更记录（占 2 列） -->
+      <div class="lg:col-span-2 bg-surface-card border border-outline rounded-md p-2xl shadow-sm flex flex-col gap-lg">
+        <div class="flex items-center justify-between gap-sm">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">时间与要求变更记录</h2>
+          <span class="px-sm py-0.5 rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm">1 条变更</span>
+        </div>
+
+        <article class="p-lg rounded bg-surface border border-outline flex flex-col gap-md">
+          <div class="flex items-center justify-between gap-sm">
+            <span class="font-label text-label-md text-on-surface">第一批材料提交截止时间调整</span>
+            <span class="px-sm py-0.5 rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm">官方宣布延期</span>
+          </div>
+          <div class="flex flex-col gap-xs font-body text-body-sm">
+            <div class="flex items-start gap-sm">
+              <span class="text-on-surface-muted shrink-0 w-14">原内容：</span>
+              <span class="font-mono text-mono-sm text-on-surface-muted line-through tabular-nums">2026-12-05 17:00（北京时间）</span>
+            </div>
+            <div class="flex items-start gap-sm">
+              <span class="text-on-surface-muted shrink-0 w-14">新内容：</span>
+              <span class="font-mono text-mono-sm text-primary font-semibold tabular-nums">2026-12-10 17:00（北京时间）</span>
+            </div>
+            <div class="flex items-start gap-sm">
+              <span class="text-on-surface-muted shrink-0 w-14">依据：</span>
+              <span class="text-on-surface">《关于延长 2027 年第一批博士申请材料提交时间的通知》</span>
+            </div>
+          </div>
+          <div class="pt-sm border-t border-outline font-mono text-mono-sm text-on-surface-muted tabular-nums">
+            记录更新时间：2026-12-04 10:30（北京时间）
+          </div>
+        </article>
+      </div>
+
+      <!-- 官方通知列表（占 3 列） -->
+      <div class="lg:col-span-3 bg-surface-card border border-outline rounded-md p-2xl shadow-sm flex flex-col gap-lg">
+        <div class="flex items-center justify-between gap-sm">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">区域 C · 官方通知原文</h2>
+          <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">共 3 份公告</span>
+        </div>
+
+        <div class="flex flex-col gap-md">
+          <a href="#notices" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="p-lg rounded bg-surface border border-outline hover:border-primary transition-colors duration-state-change flex items-center justify-between gap-md">
+            <div class="flex flex-col gap-xs">
+              <div class="flex flex-wrap items-center gap-xs">
+                <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">最新通知</span>
+                <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">申请考核 · 第一批</span>
+              </div>
+              <h3 class="font-headline text-title-md text-on-surface">关于延长 2027 年第一批博士申请材料提交时间的通知</h3>
+              <p class="font-body text-body-sm text-on-surface-muted tabular-nums">示例大学 A 计算机学院 · 官方发布时间：2026-12-04 09:40（北京时间）</p>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">open_in_new</span>
+          </a>
+
+          <a href="#notices" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="p-lg rounded bg-surface border border-outline hover:border-primary transition-colors duration-state-change flex items-center justify-between gap-md">
+            <div class="flex flex-col gap-xs">
+              <div class="flex flex-wrap items-center gap-xs">
+                <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">申请考核 · 第一批 / 第二批</span>
+              </div>
+              <h3 class="font-headline text-title-md text-on-surface">计算机学院 2027 年博士研究生“申请-考核”制招生工作实施细则</h3>
+              <p class="font-body text-body-sm text-on-surface-muted tabular-nums">示例大学 A 计算机学院 · 官方发布时间：2026-11-18 10:00（北京时间）</p>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">open_in_new</span>
+          </a>
+
+          <a href="#notices" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="p-lg rounded bg-surface border border-outline hover:border-primary transition-colors duration-state-change flex items-center justify-between gap-md">
+            <div class="flex flex-col gap-xs">
+              <div class="flex flex-wrap items-center gap-xs">
+                <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">全校通用</span>
+              </div>
+              <h3 class="font-headline text-title-md text-on-surface">示例大学 A 2027 年博士研究生招生简章</h3>
+              <p class="font-body text-body-sm text-on-surface-muted tabular-nums">示例大学 A 研究生院 · 官方发布时间：2026-11-15 15:00（北京时间）</p>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">open_in_new</span>
+          </a>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const batchTabs = Array.from(document.querySelectorAll('.batch-tab'));
+      const methodTabs = Array.from(document.querySelectorAll('.method-tab'));
+      const activeScopeLabel = document.getElementById('active-scope-label');
+      const timelineScopeTag = document.getElementById('timeline-scope-tag');
+      const timelineB1 = document.getElementById('timeline-batch-1');
+      const timelineB2 = document.getElementById('timeline-batch-2');
+      const headerBadge = document.getElementById('header-countdown-badge');
+      const followBtn = document.getElementById('follow-college-btn');
+
+      let currentMethod = '申请考核';
+      let currentBatch = '1';
+
+      function syncScope() {
+        const batchText = currentBatch === '1' ? '第一批' : '第二批';
+        activeScopeLabel.textContent = `当前查看：2027 年 · ${currentMethod} · ${batchText}`;
+        if (currentBatch === '1') {
+          timelineB1.classList.remove('hidden');
+          timelineB2.classList.add('hidden');
+          timelineScopeTag.textContent = `${currentMethod} · 第一批（共 8 个节点）`;
+          headerBadge.textContent = '距材料提交截止剩 6 天';
+        } else {
+          timelineB1.classList.add('hidden');
+          timelineB2.classList.remove('hidden');
+          timelineScopeTag.textContent = `${currentMethod} · 第二批（共 3 个节点）`;
+          headerBadge.textContent = '第二批报名尚未开始';
+        }
+      }
+
+      batchTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          currentBatch = tab.dataset.batch;
+          batchTabs.forEach(t => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.className = active
+              ? 'batch-tab px-md py-xs rounded-sm bg-surface-card text-on-surface shadow-sm font-label text-label-md transition-colors duration-state-change'
+              : 'batch-tab px-md py-xs rounded-sm text-on-surface-subtle hover:text-on-surface font-label text-label-md transition-colors duration-state-change';
+          });
+          syncScope();
+        });
+      });
+
+      methodTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          currentMethod = tab.dataset.method === 'apply' ? '申请考核' : '硕博连读';
+          methodTabs.forEach(t => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.className = active
+              ? 'method-tab px-md py-xs rounded-sm bg-surface-card text-on-surface shadow-sm font-label text-label-md transition-colors duration-state-change'
+              : 'method-tab px-md py-xs rounded-sm text-on-surface-subtle hover:text-on-surface font-label text-label-md transition-colors duration-state-change';
+          });
+          syncScope();
+        });
+      });
+
+      followBtn.addEventListener('click', () => {
+        const pressed = followBtn.getAttribute('aria-pressed') === 'true';
+        const next = !pressed;
+        followBtn.setAttribute('aria-pressed', next ? 'true' : 'false');
+        const label = followBtn.querySelector('[data-design-text-token]');
+        const icon = followBtn.querySelector('.material-symbols-outlined');
+        if (next) {
+          followBtn.className = 'inline-flex items-center gap-xs px-md py-sm rounded bg-primary-container text-on-primary-container hover:opacity-90 font-label text-label-md transition-colors duration-state-change';
+          label.textContent = '已关注学院';
+          icon.style.fontVariationSettings = "'FILL' 1";
+        } else {
+          followBtn.className = 'inline-flex items-center gap-xs px-md py-sm rounded bg-surface-card border border-outline-strong text-on-surface hover:bg-surface-subtle font-label text-label-md transition-colors duration-state-change';
+          label.textContent = '关注学院';
+          icon.style.fontVariationSettings = "'FILL' 0";
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

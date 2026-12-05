@@ -1,0 +1,13 @@
+---
+import { pillClass, type Tone } from '@/lib/ui';
+
+interface Props {
+  tone: Tone;
+  class?: string;
+  /** md = 稍高的标签（py-xs），用于阶段/状态说明 */
+  size?: 'sm' | 'md';
+}
+const { tone, class: extra = '', size = 'sm' } = Astro.props;
+const pad = size === 'md' ? 'py-xs' : 'py-0.5';
+---
+<span class={`inline-flex items-center px-sm ${pad} rounded-sm font-label text-label-sm tabular-nums ${pillClass[tone]} ${extra}`}><slot /></span>

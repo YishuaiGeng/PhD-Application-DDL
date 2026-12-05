@@ -1,0 +1,503 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>申博资料库 — 文书模板与复试经验 | 数智申博</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#F7F8FA',
+        'on-surface': '#182230',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#182230',
+        'surface-subtle': '#F1F3F7',
+        'on-surface-subtle': '#475467',
+        'on-surface-muted': '#667085',
+        'outline': '#E4E7EC',
+        'outline-strong': '#D0D5DD',
+        'primary': '#365CD4',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EEF2FF',
+        'on-primary-container': '#1E3A8A',
+        'success': '#1F7A52',
+        'on-success': '#FFFFFF',
+        'success-container': '#ECFDF3',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF7ED',
+        'on-warning-container': '#7C2D12',
+        'error': '#C0362C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEF2F2',
+        'on-error-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+        'section': '40px',
+      },
+      fontFamily: {
+        'display': ['"Schibsted Grotesk"', 'sans-serif'],
+        'headline': ['"Schibsted Grotesk"', 'sans-serif'],
+        'title': ['"Schibsted Grotesk"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- 顶部导航（全站共享外壳） -->
+  <header class="bg-surface-card border-b border-outline sticky top-0 z-30">
+    <div class="max-w-[1280px] mx-auto px-lg sm:px-2xl h-16 flex items-center justify-between gap-lg">
+      <div class="flex items-center gap-3xl">
+        <a href="../universities-overview/UniversitiesOverview.html" class="flex items-center gap-sm text-on-surface hover:text-primary transition-colors duration-state-change">
+          <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">school</span>
+          </span>
+          <span class="font-headline text-headline-md tracking-tight" data-design-text-token="headline-md">数智申博</span>
+        </a>
+        <nav aria-label="主导航" class="hidden md:flex items-center gap-xs">
+          <a href="../universities-overview/UniversitiesOverview.html" class="px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md" data-design-text-token="label-md">院校总览</a>
+          <a href="../deadlines-directory/DeadlinesDirectory.html" class="px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md" data-design-text-token="label-md">截止总表</a>
+          <a href="../supervisor-recruitment/SupervisorRecruitment.html" class="px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md" data-design-text-token="label-md">博导招生</a>
+          <a href="ResourceLibrary.html" class="px-md py-sm rounded bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">资料库</a>
+          <a href="../universities-overview/UniversitiesOverview.html" class="inline-flex items-center gap-xs px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md">
+            <span data-design-text-token="label-md">我的关注</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center px-sm py-0.5 rounded-full bg-surface-subtle text-on-surface-subtle font-mono text-mono-sm tabular-nums">2</span>
+          </a>
+          <a href="../universities-overview/UniversitiesOverview.html" class="inline-flex items-center gap-xs px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md">
+            <span data-design-text-token="label-md">更新动态</span>
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="inline-block w-2 h-2 rounded-full bg-primary" aria-label="有新更新"></span>
+          </a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-md">
+        <div class="hidden sm:flex items-center gap-xs px-md py-xs rounded-sm bg-surface-subtle text-on-surface-subtle">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">schedule</span>
+          <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">演示时刻 2026-12-04 14:00 (北京时间)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 w-full max-w-[1280px] mx-auto px-lg sm:px-2xl py-2xl sm:py-3xl flex flex-col gap-2xl">
+
+    <!-- 页面标题区 -->
+    <section class="flex flex-col sm:flex-row sm:items-end justify-between gap-lg">
+      <div class="flex flex-col gap-xs">
+        <h1 class="font-headline text-display-lg-mobile sm:text-headline-lg text-on-surface" data-design-text-token="headline-lg">申博资料库</h1>
+        <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">汇总学术简历、研究计划书、套磁信模板，以及按院校与学科整理的“申请-考核”复试经验。</p>
+      </div>
+      <div class="flex items-center gap-sm text-on-surface-muted">
+        <span class="font-body text-body-sm">已收录资源：</span>
+        <span id="resource-count" class="font-mono text-mono-md text-on-surface tabular-nums">8 项（4 套模板 · 4 篇经验）</span>
+      </div>
+    </section>
+
+    <!-- 分类标签与搜索筛选栏 -->
+    <section aria-label="资料筛选与搜索" class="bg-surface-card border border-outline rounded-md p-lg shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-md">
+      <div role="tablist" aria-label="资料类别" class="inline-flex flex-wrap items-center gap-xs p-xs rounded bg-surface-subtle border border-outline w-fit">
+        <button role="tab" type="button" data-cat="all" aria-selected="true" class="cat-tab px-md py-xs rounded-sm bg-surface-card text-on-surface shadow-sm font-label text-label-md transition-colors duration-state-change">全部资料</button>
+        <button role="tab" type="button" data-cat="template" aria-selected="false" class="cat-tab px-md py-xs rounded-sm text-on-surface-subtle hover:text-on-surface font-label text-label-md transition-colors duration-state-change">文书与简历模板</button>
+        <button role="tab" type="button" data-cat="experience" aria-selected="false" class="cat-tab px-md py-xs rounded-sm text-on-surface-subtle hover:text-on-surface font-label text-label-md transition-colors duration-state-change">复试与经验帖</button>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-md">
+        <select id="filter-res-discipline" class="px-md py-sm rounded bg-surface-card border border-outline text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+          <option value="all">全部学科方向</option>
+          <option value="通用">全学科通用</option>
+          <option value="计算机与信息">计算机与信息</option>
+          <option value="电子与自动化">电子与自动化</option>
+        </select>
+
+        <div class="w-full sm:w-72">
+          <label class="w-full block">
+            <span class="sr-only">搜索模板或经验帖</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[18px] text-on-surface-muted absolute left-md pointer-events-none" aria-hidden="true">search</span>
+              <input id="search-resource" type="search" placeholder="搜索模板名称、院校或关键词..." class="w-full pl-3xl pr-md py-sm rounded bg-surface-card border border-outline text-on-surface placeholder:text-on-surface-muted font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+            </div>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模块 A：常用文书与简历模板 -->
+    <section id="section-templates" aria-label="文书与简历模板" class="flex flex-col gap-lg">
+      <div class="flex items-center justify-between gap-md">
+        <h2 class="font-headline text-headline-md text-on-surface flex items-center gap-sm" data-design-text-token="headline-md">
+          <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">description</span>
+          常用文书与简历模板
+        </h2>
+        <span class="font-body text-body-sm text-on-surface-muted">支持在线展开结构预览与正文复制</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-xl items-stretch">
+
+        <!-- 模板 1 -->
+        <article data-cat="template" data-discipline="通用" data-text="学术简历 Academic CV 中英文双语模板 LaTeX Word 套磁" class="res-item bg-surface-card border border-outline rounded-md p-xl shadow-sm hover:border-outline-strong hover:shadow transition-colors duration-state-change flex flex-col justify-between gap-lg h-full">
+          <div class="flex flex-col gap-md">
+            <header class="flex items-start justify-between gap-sm">
+              <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">简历模板</span>
+              <span class="font-mono text-mono-sm text-on-surface-muted">Word / LaTeX</span>
+            </header>
+            <h3 class="font-headline text-headline-md text-on-surface">学术简历（Academic CV）双语模板</h3>
+            <p class="font-body text-body-sm text-on-surface-muted">突出教育背景、已发表论文（含一作/CCF 分区标注）、科研项目与获奖，适合导师套磁及系统上传。</p>
+            <div class="p-md rounded bg-surface-subtle font-body text-label-sm text-on-surface-subtle">
+              包含模块：个人简介 · 教育经历 · 论文与专利 · 科研项目 · 学术服务
+            </div>
+          </div>
+          <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">更新 2026-11-20</span>
+            <button type="button" class="preview-btn px-md py-xs rounded bg-primary text-on-primary hover:opacity-95 font-label text-label-sm transition-colors duration-state-change" data-title="学术简历（Academic CV）双语模板" data-preview="【标准学术简历结构】
+1. 基本信息与研究兴趣（Research Interests）
+2. 教育背景（本硕院校、GPA/排名、导师）
+3. 发表论文与在投成果（按发表时间倒序，加粗本人姓名并标注 CCF/SCI 分区）
+4. 核心科研项目（项目来源、担任角色、关键技术与量化成果）
+5. 荣誉奖励与外语水平（CET-6 / IELTS / TOEFL）">
+              预览结构
+            </button>
+          </footer>
+        </article>
+
+        <!-- 模板 2 -->
+        <article data-cat="template" data-discipline="通用" data-text="博士研究计划书 Research Proposal 框架 学院补充材料 3000字" class="res-item bg-surface-card border border-outline rounded-md p-xl shadow-sm hover:border-outline-strong hover:shadow transition-colors duration-state-change flex flex-col justify-between gap-lg h-full">
+          <div class="flex flex-col gap-md">
+            <header class="flex items-start justify-between gap-sm">
+              <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">研究计划</span>
+              <span class="font-mono text-mono-sm text-on-surface-muted">Word / Markdown</span>
+            </header>
+            <h3 class="font-headline text-headline-md text-on-surface">研究计划书（Proposal）框架</h3>
+            <p class="font-body text-body-sm text-on-surface-muted">对照多所高校“不少于 3000 字”的学院补充要求整理，含理工科实验路线与人文社科文献综述双版本。</p>
+            <div class="p-md rounded bg-surface-subtle font-body text-label-sm text-on-surface-subtle">
+              关联要求：示例大学 A 计算机学院必交材料（12-10 截止）
+            </div>
+          </div>
+          <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">更新 2026-11-26</span>
+            <button type="button" class="preview-btn px-md py-xs rounded bg-primary text-on-primary hover:opacity-95 font-label text-label-sm transition-colors duration-state-change" data-title="博士研究计划书（Research Proposal）框架" data-preview="【博士研究计划书建议章节（约 3500 字）】
+一、选题背景与研究意义（400–600 字）
+二、国内外研究现状与现存瓶颈（800–1000 字，附核心参考文献）
+三、主要研究内容与拟解决的关键科学问题（1000 字）
+四、研究方法、技术路线与可行性分析（800 字）
+五、博士期间分阶段研究进度与预期成果（300 字）">
+              预览结构
+            </button>
+          </footer>
+        </article>
+
+        <!-- 模板 3 -->
+        <article data-cat="template" data-discipline="通用" data-text="套磁信 首次联系博导 中英文邮件模板 跟进话术" class="res-item bg-surface-card border border-outline rounded-md p-xl shadow-sm hover:border-outline-strong hover:shadow transition-colors duration-state-change flex flex-col justify-between gap-lg h-full">
+          <div class="flex flex-col gap-md">
+            <header class="flex items-start justify-between gap-sm">
+              <span class="px-sm py-0.5 rounded-sm bg-success-container text-on-success-container font-label text-label-sm">导师沟通</span>
+              <span class="font-mono text-mono-sm text-on-surface-muted">4 种场景</span>
+            </header>
+            <h3 class="font-headline text-headline-md text-on-surface">套磁信（联系博导）中英文邮件模板</h3>
+            <p class="font-body text-body-sm text-on-surface-muted">涵盖首次联系询问名额、结合导师近期论文切入、以及 5 天未回复后的礼貌跟进邮件话术。</p>
+            <div class="p-md rounded bg-surface-subtle font-body text-label-sm text-on-surface-subtle">
+              搭配使用：配合“博导招生”页面中公布的课题组邮箱直投
+            </div>
+          </div>
+          <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">更新 2026-12-01</span>
+            <button type="button" class="preview-btn px-md py-xs rounded bg-primary text-on-primary hover:opacity-95 font-label text-label-sm transition-colors duration-state-change" data-title="套磁信（联系博导）邮件模板" data-preview="【邮件标题建议】2027 级博士申请咨询 - 姓名 - 本硕院校 - 研究方向
+
+尊敬的 X 老师：
+您好！我是 XX 大学 XX 学院 2027 届硕士毕业生 XXX。近期拜读了您课题组发表在 XXX 上的工作，对其中的 XXX 方法非常感兴趣……
+附件附上我的个人学术简历（CV）与代表作首页，不知您 2027 年是否还有博士招生名额？期待您的回复，祝工作顺利！">
+              预览正文
+            </button>
+          </footer>
+        </article>
+
+        <!-- 模板 4 -->
+        <article data-cat="template" data-discipline="通用" data-text="专家推荐信 参考模板 教授 密封签字 系统直传" class="res-item bg-surface-card border border-outline rounded-md p-xl shadow-sm hover:border-outline-strong hover:shadow transition-colors duration-state-change flex flex-col justify-between gap-lg h-full">
+          <div class="flex flex-col gap-md">
+            <header class="flex items-start justify-between gap-sm">
+              <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">推荐信</span>
+              <span class="font-mono text-mono-sm text-on-surface-muted">Word</span>
+            </header>
+            <h3 class="font-headline text-headline-md text-on-surface">专家推荐信参考模板（双版本）</h3>
+            <p class="font-body text-body-sm text-on-surface-muted">包含硕士生导师推荐信与授课教授推荐信两套参考，附带纸质密封骑缝签字及系统直传注意事项。</p>
+            <div class="p-md rounded bg-surface-subtle font-body text-label-sm text-on-surface-subtle">
+              提醒：部分学院要求使用校级专用表头，请以学院简章附件为准
+            </div>
+          </div>
+          <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">更新 2026-11-18</span>
+            <button type="button" class="preview-btn px-md py-xs rounded bg-primary text-on-primary hover:opacity-95 font-label text-label-sm transition-colors duration-state-change" data-title="专家推荐信参考模板" data-preview="【专家推荐信核心要素】
+1. 推荐人与被推荐人的认识时间与指导关系
+2. 对申请者科研能力、独立思考与学术道德的具体事例评价
+3. 推荐结论与推荐人职称、单位、亲笔签名及日期">
+              预览结构
+            </button>
+          </footer>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 模块 B：复试真题与经验帖 -->
+    <section id="section-experiences" aria-label="复试与经验帖" class="flex flex-col gap-lg">
+      <div class="flex items-center justify-between gap-md">
+        <h2 class="font-headline text-headline-md text-on-surface flex items-center gap-sm" data-design-text-token="headline-md">
+          <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">forum</span>
+          复试流程与经验复盘
+        </h2>
+        <span class="font-body text-body-sm text-on-surface-muted">按院校、学院与考核方式归档整理</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-xl items-stretch">
+
+        <!-- 经验帖 1 -->
+        <article data-cat="experience" data-discipline="计算机与信息" data-text="示例大学 A 计算机学院 申请考核 复试复盘 算法 系统结构 英文面试" class="res-item bg-surface-card border border-outline rounded-md p-xl shadow-sm hover:border-outline-strong hover:shadow transition-colors duration-state-change flex flex-col justify-between gap-md h-full">
+          <div class="flex flex-col gap-sm">
+            <div class="flex flex-wrap items-center justify-between gap-sm">
+              <div class="flex items-center gap-xs">
+                <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">经验复盘</span>
+                <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">计算机与信息</span>
+              </div>
+              <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">1,284 次浏览</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">示例大学 A · 计算机学院“申请-考核”复试全流程复盘</h3>
+            <p class="font-body text-body-sm text-on-surface-muted">包含专业基础笔试（算法设计与操作系统）题型回忆、20 分钟专家组面试提问节奏，以及 3 分钟英文科研自述结构。</p>
+          </div>
+          <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">整理于 2026-11-28</span>
+            <div class="flex items-center gap-md">
+              <a href="../college-detail/CollegeDetail.html" class="font-label text-label-sm text-on-surface-muted hover:text-on-surface">对应学院详情</a>
+              <button type="button" class="preview-btn font-label text-label-sm text-primary hover:underline" data-title="示例大学 A · 计算机学院复试复盘" data-preview="【考核构成】专业笔试（40%）+ 综合面试（60%）
+【面试流程】3 分钟英文自我介绍 -&gt; 8 分钟 PPT 科研汇报 -&gt; 9 分钟专家组自由提问（重点追问代表作实验消融与未来博士研究计划的可行性）。">阅读全文</button>
+            </div>
+          </footer>
+        </article>
+
+        <!-- 经验帖 2 -->
+        <article data-cat="experience" data-discipline="电子与自动化" data-text="示例大学 A 自动化学院 综合考核 PPT 陈述 专家盲审" class="res-item bg-surface-card border border-outline rounded-md p-xl shadow-sm hover:border-outline-strong hover:shadow transition-colors duration-state-change flex flex-col justify-between gap-md h-full">
+          <div class="flex flex-col gap-sm">
+            <div class="flex flex-wrap items-center justify-between gap-sm">
+              <div class="flex items-center gap-xs">
+                <span class="px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">经验复盘</span>
+                <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">电子与自动化</span>
+              </div>
+              <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">862 次浏览</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">示例大学 A · 自动化学院综合考核与 PPT 汇报要点</h3>
+            <p class="font-body text-body-sm text-on-surface-muted">第一批考核名单公布后如何快速打磨 15 页科研汇报 PPT，及控制理论/模式识别高频专业问答清单。</p>
+          </div>
+          <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">整理于 2026-11-25</span>
+            <div class="flex items-center gap-md">
+              <a href="../university-detail/UniversityDetail.html" class="font-label text-label-sm text-on-surface-muted hover:text-on-surface">对应学校详情</a>
+              <button type="button" class="preview-btn font-label text-label-sm text-primary hover:underline" data-title="示例大学 A · 自动化学院综合考核要点" data-preview="【PPT 建议页数】12–15 页，严格控制在 10 分钟内讲完。
+【高频提问】1. 硕士课题与拟报考导师方向的结合点；2. 若实验结果不收敛如何定位问题；3. 英文专业文献现场翻译。">阅读全文</button>
+            </div>
+          </footer>
+        </article>
+
+        <!-- 经验帖 3 -->
+        <article data-cat="experience" data-discipline="计算机与信息" data-text="示例研究机构 C 计算技术研究所 申请考核 工程落地 代码细节" class="res-item bg-surface-card border border-outline rounded-md p-xl shadow-sm hover:border-outline-strong hover:shadow transition-colors duration-state-change flex flex-col justify-between gap-md h-full">
+          <div class="flex flex-col gap-sm">
+            <div class="flex flex-wrap items-center justify-between gap-sm">
+              <div class="flex items-center gap-xs">
+                <span class="px-sm py-0.5 rounded-sm bg-success-container text-on-success-container font-label text-label-sm">院所经验</span>
+                <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">计算机与信息</span>
+              </div>
+              <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">945 次浏览</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">示例研究机构 C · 计算技术研究所上岸经验与导师组面试风格</h3>
+            <p class="font-body text-body-sm text-on-surface-muted">研究所考核更关注实际科研产出与代码复现能力，附导师组视频预面试常见问题整理。</p>
+          </div>
+          <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">整理于 2026-11-20</span>
+            <div class="flex items-center gap-md">
+              <a href="../supervisor-recruitment/SupervisorRecruitment.html" class="font-label text-label-sm text-on-surface-muted hover:text-on-surface">查看在招博导</a>
+              <button type="button" class="preview-btn font-label text-label-sm text-primary hover:underline" data-title="示例研究机构 C · 计算技术研究所经验" data-preview="【考核特点】无统一闭卷笔试，重在材料初审与课题组深度技术面。建议提前梳理开源代码仓库与论文实验细节。">阅读全文</button>
+            </div>
+          </footer>
+        </article>
+
+        <!-- 经验帖 4 -->
+        <article data-cat="experience" data-discipline="电子与自动化" data-text="示例大学 B 信息科学与工程学院 英语免试 笔试真题" class="res-item bg-surface-card border border-outline rounded-md p-xl shadow-sm hover:border-outline-strong hover:shadow transition-colors duration-state-change flex flex-col justify-between gap-md h-full">
+          <div class="flex flex-col gap-sm">
+            <div class="flex flex-wrap items-center justify-between gap-sm">
+              <div class="flex items-center gap-xs">
+                <span class="px-sm py-0.5 rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm">政策对照</span>
+                <span class="px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">电子与自动化</span>
+              </div>
+              <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">710 次浏览</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface">示例大学 B · 外语免试条件对照与校级网报避坑提示</h3>
+            <p class="font-body text-body-sm text-on-surface-muted">汇总 CET-6、IELTS、TOEFL 及一作英文论文免试外语笔试的具体门槛，及网上缴费确认时间节点。</p>
+          </div>
+          <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">整理于 2026-11-16</span>
+            <div class="flex items-center gap-md">
+              <a href="../deadlines-directory/DeadlinesDirectory.html" class="font-label text-label-sm text-on-surface-muted hover:text-on-surface">查看截止总表</a>
+              <button type="button" class="preview-btn font-label text-label-sm text-primary hover:underline" data-title="示例大学 B · 外语免试与网报避坑" data-preview="【免试门槛】CET-6 &gt;= 480 或 IELTS &gt;= 6.5 或以第一作者发表 SCI 英文论文一篇。
+【网报提醒】提交信息后必须在 12 月 6 日 17:00 前完成线上缴费才算报名成功。">阅读全文</button>
+            </div>
+          </footer>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 在线预览弹窗（点击“预览结构/阅读全文”展示） -->
+    <div id="preview-modal" class="hidden fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-lg" role="dialog" aria-modal="true" aria-labelledby="preview-modal-title">
+      <div class="bg-surface-card border border-outline rounded-md max-w-xl w-full p-2xl shadow-lg flex flex-col gap-lg">
+        <div class="flex items-start justify-between gap-md">
+          <h3 id="preview-modal-title" class="font-headline text-headline-md text-on-surface">资源预览</h3>
+          <button type="button" id="close-preview-btn" aria-label="关闭预览" class="inline-flex items-center justify-center w-8 h-8 rounded border border-outline text-on-surface-muted hover:text-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <pre id="preview-modal-body" class="p-lg rounded bg-surface border border-outline font-body text-body-sm text-on-surface whitespace-pre-wrap leading-relaxed"></pre>
+        <div class="flex items-center justify-end gap-sm">
+          <button type="button" id="copy-preview-btn" class="px-md py-sm rounded bg-primary text-on-primary hover:opacity-95 font-label text-label-md transition-colors duration-state-change">复制正文内容</button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script>
+    (function () {
+      const catTabs = Array.from(document.querySelectorAll('.cat-tab'));
+      const disciplineSelect = document.getElementById('filter-res-discipline');
+      const searchInput = document.getElementById('search-resource');
+      const items = Array.from(document.querySelectorAll('.res-item'));
+      const sectionTemplates = document.getElementById('section-templates');
+      const sectionExperiences = document.getElementById('section-experiences');
+      const countEl = document.getElementById('resource-count');
+
+      let currentCat = 'all';
+
+      function applyFilters() {
+        const d = disciplineSelect.value;
+        const q = searchInput.value.trim().toLowerCase();
+        let visibleTemplates = 0;
+        let visibleExp = 0;
+
+        items.forEach(item => {
+          const matchCat = currentCat === 'all' || item.dataset.cat === currentCat;
+          const matchDisc = d === 'all' || item.dataset.discipline === d;
+          const matchQ = !q || item.dataset.text.toLowerCase().includes(q);
+          const show = matchCat && matchDisc && matchQ;
+          item.classList.toggle('hidden', !show);
+          if (show) {
+            if (item.dataset.cat === 'template') visibleTemplates++;
+            else visibleExp++;
+          }
+        });
+
+        sectionTemplates.classList.toggle('hidden', visibleTemplates === 0);
+        sectionExperiences.classList.toggle('hidden', visibleExp === 0);
+        const total = visibleTemplates + visibleExp;
+        countEl.textContent = `${total} 项（${visibleTemplates} 套模板 · ${visibleExp} 篇经验）`;
+      }
+
+      catTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          currentCat = tab.dataset.cat;
+          catTabs.forEach(t => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.className = active
+              ? 'cat-tab px-md py-xs rounded-sm bg-surface-card text-on-surface shadow-sm font-label text-label-md transition-colors duration-state-change'
+              : 'cat-tab px-md py-xs rounded-sm text-on-surface-subtle hover:text-on-surface font-label text-label-md transition-colors duration-state-change';
+          });
+          applyFilters();
+        });
+      });
+
+      [disciplineSelect, searchInput].forEach(el => {
+        el.addEventListener('input', applyFilters);
+        el.addEventListener('change', applyFilters);
+      });
+
+      const modal = document.getElementById('preview-modal');
+      const modalTitle = document.getElementById('preview-modal-title');
+      const modalBody = document.getElementById('preview-modal-body');
+      const closeBtn = document.getElementById('close-preview-btn');
+      const copyBtn = document.getElementById('copy-preview-btn');
+
+      document.querySelectorAll('.preview-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          modalTitle.textContent = btn.dataset.title;
+          modalBody.textContent = btn.dataset.preview;
+          copyBtn.textContent = '复制正文内容';
+          modal.classList.remove('hidden');
+        });
+      });
+
+      closeBtn.addEventListener('click', () => modal.classList.add('hidden'));
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.classList.add('hidden');
+      });
+      copyBtn.addEventListener('click', () => {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(modalBody.textContent).catch(() => {});
+        }
+        copyBtn.textContent = '已复制到剪贴板';
+      });
+    })();
+  </script>
+
+
+</body></html>

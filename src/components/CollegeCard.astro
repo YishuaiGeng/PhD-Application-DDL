@@ -1,0 +1,92 @@
+---
+import Pill from '@/components/Pill.astro';
+import FollowIconButton from '@/components/FollowIconButton.astro';
+import type { College } from '@/lib/types';
+import { daysUntil, remainText } from '@/lib/time';
+import { cardClass, keyBoxClass } from '@/lib/ui';
+import { withBase } from '@/lib/url';
+
+interface Props {
+  c: College;
+}
+const { c } = Astro.props;
+const href = withBase(`/universities/${c.uniSlug}/${c.slug}`);
+const box = keyBoxClass[c.key.tone];
+const remainClass = c.key.tone === 'neutral' ? 'text-primary' : box.label;
+const d = c.key.deadline ? daysUntil(c.key.deadline) : undefined;
+const urgent = d !== undefined && d >= 0 && d <= 7;
+---
+<article
+  class={`college-card ${cardClass} cursor-pointer`}
+  data-card-href={href}
+  data-name={c.searchText}
+  data-method={c.methodFilter}
+  data-stage={c.stage}
+  data-urgent={String(urgent)}
+  data-follow-id={`c:${c.uniSlug}/${c.slug}`}
+>
+  <div class="flex flex-col gap-md">
+    <header class="flex items-start justify-between gap-sm">
+      <div>
+        <div class="flex flex-wrap items-center gap-xs mb-xs">
+          {c.headerTags.map((t) => <Pill tone={t.tone}>{t.text}</Pill>)}
+        </div>
+        <h3 class="font-headline text-headline-md text-on-surface-card">{c.name}</h3>
+      </div>
+      <FollowIconButton id={`c:${c.uniSlug}/${c.slug}`} name={c.name} />
+    </header>
+
+    <p class="font-body text-body-sm text-on-surface-muted">{c.fieldsText}</p>
+
+    <div class="flex flex-wrap items-center justify-between gap-xs">
+      <Pill tone="neutral" size="md">{c.methodLabel}</Pill>
+      <Pill tone={c.stageTone} size="md">{c.stage}</Pill>
+    </div>
+
+    <div class={`p-md rounded flex flex-col gap-xs ${box.box}`}>
+      <div class="flex items-center justify-between gap-sm">
+        <span class={`font-label text-label-sm ${box.label}`}>{c.key.label}</span>
+        {c.key.deadline ? (
+          <span class={`font-mono text-mono-sm font-semibold tabular-nums ${remainClass}`}>{remainText(c.key.deadline)}</span>
+        ) : (
+          <span class="font-label text-label-sm text-on-surface-subtle">{c.key.pendingText}</span>
+        )}
+      </div>
+      <span class={c.key.pendingBody ? 'font-body text-body-md text-on-surface' : 'font-mono text-mono-md text-on-surface tabular-nums'}>{c.key.valueText}</span>
+    </div>
+
+    <div class="flex flex-col gap-xs text-body-sm">
+      {c.preview.map((p, i) => (
+        <div class={`flex items-center justify-between gap-sm py-xs ${i < c.preview.length - 1 ? 'border-b border-outline' : ''}`}>
+          <span class="text-on-surface-muted">{p.label}</span>
+          <span class={`${p.body ? 'font-body text-body-sm' : 'font-mono text-mono-sm tabular-nums'} ${p.muted ? 'text-on-surface-muted' : 'text-on-surface'} text-right`}>{p.valueText}</span>
+        </div>
+      ))}
+    </div>
+
+    <div class="flex flex-col gap-xs">
+      <p class="font-body text-body-sm text-on-surface-muted">
+        <span class="text-on-surface font-medium">材料摘要：</span>{c.materialsSummary}
+      </p>
+      <a href={`${href}#materials`} class="font-label text-label-sm text-primary hover:underline inline-flex items-center gap-xs w-fit">
+        <span>{c.materialsLinkText}</span>
+        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+  </div>
+
+  <footer class="pt-md border-t border-outline flex flex-col gap-sm">
+    <div class="flex items-center justify-between gap-sm text-label-sm text-on-surface-muted">
+      <span>{c.update.text}</span>
+      <span class="tabular-nums shrink-0">{c.update.atText}</span>
+    </div>
+    <a
+      href={href}
+      class={c.ctaOutline
+        ? 'w-full inline-flex items-center justify-center px-md py-sm rounded bg-surface-card border border-outline-strong text-on-surface hover:bg-surface-subtle font-label text-label-md transition-colors duration-state-change'
+        : 'w-full inline-flex items-center justify-center px-md py-sm rounded bg-primary text-on-primary hover:opacity-95 font-label text-label-md transition-colors duration-state-change'}
+    >
+      查看时间线与材料
+    </a>
+  </footer>
+</article>

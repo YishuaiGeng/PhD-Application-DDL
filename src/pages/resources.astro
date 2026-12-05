@@ -1,0 +1,162 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import SearchInput from '@/components/SearchInput.astro';
+import SegmentedTabs from '@/components/SegmentedTabs.astro';
+import EmptyState from '@/components/EmptyState.astro';
+import Pill from '@/components/Pill.astro';
+import { resources } from '@/data/resources';
+import { SITE } from '@/data/site';
+import { cardClass, panelClass, selectClass } from '@/lib/ui';
+import { withBase } from '@/lib/url';
+import type { ResourceItem } from '@/lib/types';
+
+const templates = resources.filter((r) => r.cat === 'template');
+const experiences = resources.filter((r) => r.cat === 'experience');
+const disciplineOptions = [...new Set(resources.map((r) => r.discipline))];
+
+const sections: { id: string; icon: string; title: string; hint: string; items: ResourceItem[]; cols: string }[] = [
+  { id: 'section-templates', icon: 'description', title: '常用文书与简历模板', hint: '支持在线展开结构预览与正文复制', items: templates, cols: 'md:grid-cols-2 lg:grid-cols-3' },
+  { id: 'section-experiences', icon: 'forum', title: '复试流程与经验复盘', hint: '按院校、学院与考核方式归档整理', items: experiences, cols: 'md:grid-cols-2' },
+];
+---
+<BaseLayout title="申博资料库 — 文书模板与复试经验" active="resources">
+  <PageHeader title="申博资料库" desc="汇总学术简历、研究计划书、套磁信模板，以及按院校与学科整理的“申请-考核”复试经验。">
+    <span class="font-body text-body-sm">已收录资源：</span>
+    <span id="resource-count" class="font-mono text-mono-md text-on-surface tabular-nums">
+      {resources.length} 项（{templates.length} 套模板 · {experiences.length} 篇经验）
+    </span>
+  </PageHeader>
+
+  <section aria-label="资料筛选与搜索" class={`${panelClass} p-lg flex flex-col lg:flex-row lg:items-center justify-between gap-md`}>
+    <SegmentedTabs
+      group="cat"
+      ariaLabel="资料类别"
+      items={[
+        { value: 'all', label: '全部资料' },
+        { value: 'template', label: '文书与简历模板' },
+        { value: 'experience', label: '复试与经验帖' },
+      ]}
+    />
+    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-md">
+      <select id="filter-res-discipline" aria-label="学科方向" class={`${selectClass} sm:w-48`}>
+        <option value="all">全部学科方向</option>
+        {disciplineOptions.map((d) => <option value={d}>{d === '通用' ? '全学科通用' : d}</option>)}
+      </select>
+      <SearchInput id="search-resource" placeholder="搜索模板名称、院校或关键词..." label="搜索模板或经验帖" class="sm:w-72" />
+    </div>
+  </section>
+
+  {sections.map((sec) => (
+    <section id={sec.id} aria-label={sec.title} class="flex flex-col gap-lg">
+      <div class="flex flex-wrap items-center justify-between gap-md">
+        <h2 class="font-headline text-headline-md text-on-surface flex items-center gap-sm">
+          <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">{sec.icon}</span>
+          {sec.title}
+        </h2>
+        <span class="font-body text-body-sm text-on-surface-muted">{sec.hint}</span>
+      </div>
+      <div class={`grid grid-cols-1 ${sec.cols} gap-xl items-stretch`}>
+        {sec.items.map((r) => (
+          <article class={`res-item ${cardClass}`} data-cat={r.cat} data-discipline={r.discipline} data-text={`${r.searchText} ${r.title}`}>
+            <div class="flex flex-col gap-md">
+              <header class="flex flex-wrap items-center justify-between gap-sm">
+                <div class="flex items-center gap-xs">
+                  <Pill tone={r.headerLeft.tone}>{r.headerLeft.text}</Pill>
+                  {r.cat === 'experience' && <Pill tone="neutral">{r.discipline}</Pill>}
+                </div>
+                <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">{r.headerRight ?? r.views}</span>
+              </header>
+              <h3 class={`font-headline text-on-surface ${r.cat === 'template' ? 'text-headline-md' : 'text-title-md'}`}>{r.title}</h3>
+              <p class="font-body text-body-sm text-on-surface-muted">{r.desc}</p>
+              {r.noteBox && <div class="p-md rounded bg-surface-subtle font-body text-label-sm text-on-surface-subtle">{r.noteBox}</div>}
+            </div>
+            <footer class="pt-md border-t border-outline flex items-center justify-between gap-sm">
+              <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">{r.updatedText}</span>
+              <div class="flex items-center gap-md">
+                {r.link && <a href={withBase(r.link.href)} class="font-label text-label-sm text-on-surface-muted hover:text-on-surface">{r.link.text}</a>}
+                <button
+                  type="button"
+                  class={r.cat === 'template'
+                    ? 'preview-btn px-md py-xs rounded bg-primary text-on-primary hover:opacity-95 font-label text-label-sm transition-colors duration-state-change'
+                    : 'preview-btn font-label text-label-sm text-primary hover:underline'}
+                  data-title={r.preview.title}
+                  data-preview={r.preview.body}
+                >{r.preview.buttonText}</button>
+              </div>
+            </footer>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+  <EmptyState id="resource-empty" title="未找到匹配的资料" hint="请更换关键词或切换类别、学科方向。" />
+
+  <dialog id="preview-modal" aria-labelledby="preview-modal-title" class="bg-transparent p-lg max-w-xl w-full backdrop:bg-on-surface/40">
+    <div class="bg-surface-card border border-outline rounded-md p-2xl shadow-lg flex flex-col gap-lg">
+      <div class="flex items-start justify-between gap-md">
+        <h3 id="preview-modal-title" class="font-headline text-headline-md text-on-surface">资源预览</h3>
+        <button type="button" id="close-preview-btn" aria-label="关闭预览" class="inline-flex items-center justify-center w-8 h-8 rounded border border-outline text-on-surface-muted hover:text-on-surface shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <pre id="preview-modal-body" class="p-lg rounded bg-surface border border-outline font-body text-body-sm text-on-surface whitespace-pre-wrap leading-relaxed max-h-[60vh] overflow-y-auto"></pre>
+      <div class="flex items-center justify-end gap-sm">
+        <button type="button" id="copy-preview-btn" class="px-md py-sm rounded bg-primary text-on-primary hover:opacity-95 font-label text-label-md transition-colors duration-state-change">复制正文内容</button>
+      </div>
+    </div>
+  </dialog>
+</BaseLayout>
+
+<script>
+  import { bindTabs, byId, onAnyChange } from '@/scripts/dom';
+
+  const discipline = byId<HTMLSelectElement>('filter-res-discipline');
+  const search = byId<HTMLInputElement>('search-resource');
+  const items = [...document.querySelectorAll<HTMLElement>('.res-item')];
+  let cat = 'all';
+
+  const apply = () => {
+    const q = search.value.trim().toLowerCase();
+    let tpl = 0;
+    let exp = 0;
+    items.forEach((it) => {
+      const ok =
+        (cat === 'all' || it.dataset.cat === cat) &&
+        (discipline.value === 'all' || it.dataset.discipline === discipline.value) &&
+        (!q || it.dataset.text!.toLowerCase().includes(q));
+      it.classList.toggle('hidden', !ok);
+      if (ok) it.dataset.cat === 'template' ? tpl++ : exp++;
+    });
+    byId('section-templates').classList.toggle('hidden', tpl === 0);
+    byId('section-experiences').classList.toggle('hidden', exp === 0);
+    byId('resource-empty').classList.toggle('hidden', tpl + exp > 0);
+    byId('resource-count').textContent = `${tpl + exp} 项（${tpl} 套模板 · ${exp} 篇经验）`;
+  };
+  bindTabs('cat', (v) => { cat = v; apply(); });
+  onAnyChange(['filter-res-discipline', 'search-resource'], apply);
+
+  /* ---- 预览弹窗（原生 dialog：自带 Esc 关闭与焦点管理） ---- */
+  const modal = byId<HTMLDialogElement>('preview-modal');
+  const body = byId('preview-modal-body');
+  const copyBtn = byId('copy-preview-btn');
+
+  document.querySelectorAll<HTMLElement>('.preview-btn').forEach((btn) =>
+    btn.addEventListener('click', () => {
+      byId('preview-modal-title').textContent = btn.dataset.title!;
+      body.textContent = btn.dataset.preview!;
+      copyBtn.textContent = '复制正文内容';
+      modal.showModal();
+    }),
+  );
+  byId('close-preview-btn').addEventListener('click', () => modal.close());
+  modal.addEventListener('click', (e) => { if (e.target === modal) modal.close(); });
+  copyBtn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(body.textContent ?? '');
+      copyBtn.textContent = '已复制到剪贴板';
+    } catch {
+      copyBtn.textContent = '复制失败，请手动选择文本';
+    }
+  });
+</script>

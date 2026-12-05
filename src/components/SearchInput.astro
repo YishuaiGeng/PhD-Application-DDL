@@ -1,0 +1,21 @@
+---
+interface Props {
+  id: string;
+  placeholder: string;
+  label: string;
+  class?: string;
+}
+const { id, placeholder, label, class: extra = '' } = Astro.props;
+---
+<label class={`w-full block ${extra}`}>
+  <span class="sr-only">{label}</span>
+  <div class="relative flex items-center">
+    <span class="material-symbols-outlined text-[18px] text-on-surface-muted absolute left-md pointer-events-none" aria-hidden="true">search</span>
+    <input
+      id={id}
+      type="search"
+      placeholder={placeholder}
+      class="w-full pl-3xl pr-md py-sm rounded bg-surface-card border border-outline text-on-surface placeholder:text-on-surface-muted font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors duration-state-change"
+    />
+  </div>
+</label>

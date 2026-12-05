@@ -1,0 +1,20 @@
+---
+import { withBase } from '@/lib/url';
+
+interface Props {
+  items: { label: string; href?: string }[];
+}
+const { items } = Astro.props;
+---
+<nav aria-label="面包屑" class="flex flex-wrap items-center gap-sm font-body text-body-sm text-on-surface-muted">
+  {items.map((it, i) => (
+    <>
+      {i > 0 && <span aria-hidden="true">/</span>}
+      {it.href ? (
+        <a href={withBase(it.href)} class="hover:text-primary transition-colors duration-state-change">{it.label}</a>
+      ) : (
+        <span class="text-on-surface font-medium" aria-current="page">{it.label}</span>
+      )}
+    </>
+  ))}
+</nav>

@@ -1,0 +1,247 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import FollowButton from '@/components/FollowButton.astro';
+import SegmentedTabs from '@/components/SegmentedTabs.astro';
+import Timeline from '@/components/Timeline.astro';
+import Pill from '@/components/Pill.astro';
+import { colleges } from '@/data/colleges';
+import { getUniversity } from '@/data/universities';
+import type { College, University } from '@/lib/types';
+import { daysUntil, remainText, urgencyOf } from '@/lib/time';
+import { panelClass, toneOfUrgency } from '@/lib/ui';
+
+export function getStaticPaths() {
+  return colleges.flatMap((c) => {
+    const u = getUniversity(c.uniSlug);
+    return u ? [{ params: { uni: c.uniSlug, college: c.slug }, props: { c, u } }] : [];
+  });
+}
+
+const { c, u } = Astro.props as { c: College; u: University };
+const d = c.detail;
+const uniHref = `/universities/${u.slug}`;
+
+/** 标题区倒计时徽章：“距材料提交截止剩 N 天” */
+function headerBadge(label: string, deadline: string) {
+  const n = daysUntil(deadline);
+  return n < 0 ? `${label}已逾期 ${-n} 天` : `距${label}${remainText(deadline)}`;
+}
+const firstBatch = d?.batches[0];
+const headerBadgeText = d?.headerCountdown ? headerBadge(d.headerCountdown.label, d.headerCountdown.deadline) : undefined;
+const headerTone = d?.headerCountdown ? toneOfUrgency(urgencyOf(d.headerCountdown.deadline)) : 'neutral';
+const changeCount = d?.changes.length ?? 0;
+---
+<BaseLayout title={`${u.name} · ${c.name} — 学院招生详情`} active="overview">
+  <Breadcrumb items={[{ label: '院校总览', href: '/' }, { label: u.name, href: uniHref }, { label: c.name }]} />
+
+  <section class={`${panelClass} p-2xl flex flex-col gap-xl`}>
+    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-lg">
+      <div class="flex flex-col gap-sm">
+        <div class="flex flex-wrap items-center gap-sm">
+          <h1 class="font-headline text-headline-lg text-on-surface">{c.name}</h1>
+          <Pill tone={d?.statusPill.tone ?? c.stageTone}>{d?.statusPill.text ?? c.stage}</Pill>
+          {headerBadgeText && (
+            <Pill tone={headerTone}><span id="header-countdown-badge" data-default={headerBadgeText}>{headerBadgeText}</span></Pill>
+          )}
+        </div>
+        <div class="flex flex-wrap items-center gap-md font-body text-body-sm text-on-surface-muted tabular-nums">
+          <span>所属学校：<a href={uniHref} class="text-on-surface hover:text-primary underline decoration-outline-strong">{u.name}</a></span>
+          <span>·</span>
+          <span>{u.year} 招生年度</span>
+          {d && (<><span>·</span><span>{d.publishedText}</span><span>·</span><span>{d.lastCheckedText}</span></>)}
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-sm">
+        <FollowButton id={`c:${c.uniSlug}/${c.slug}`} name={c.name} noun="学院" />
+        <a href="#notices" class="inline-flex items-center gap-xs px-md py-sm rounded bg-surface-card border border-outline-strong text-on-surface hover:bg-surface-subtle font-label text-label-md transition-colors duration-state-change">
+          <span>官方招生通知</span>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+        </a>
+      </div>
+    </div>
+
+    {d && firstBatch && (
+      <div class="pt-lg border-t border-outline flex flex-col md:flex-row md:items-center justify-between gap-md">
+        <div class="flex flex-wrap items-center gap-lg">
+          <div class="flex items-center gap-sm">
+            <span class="font-label text-label-sm text-on-surface-muted">招生方式：</span>
+            <SegmentedTabs group="method" ariaLabel="招生方式切换" items={d.methods.map((m) => ({ value: m, label: m }))} />
+          </div>
+          <div class="flex items-center gap-sm">
+            <span class="font-label text-label-sm text-on-surface-muted">招生批次：</span>
+            <SegmentedTabs group="batch" ariaLabel="招生批次切换" items={d.batches.map((b) => ({ value: b.id, label: b.label }))} />
+          </div>
+        </div>
+        <div class="inline-flex items-center gap-xs px-md py-xs rounded bg-primary-container text-on-primary-container font-label text-label-sm">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">info</span>
+          <span id="active-scope-label">当前查看：{u.year} 年 · {d.methods[0]} · {firstBatch.label}</span>
+        </div>
+      </div>
+    )}
+  </section>
+
+  {d ? (
+    <>
+      <section id="timeline" aria-label="申请时间线" class={`${panelClass} p-2xl flex flex-col gap-xl`}>
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-sm">
+          <div>
+            <h2 class="font-headline text-headline-md text-on-surface">申请时间线</h2>
+            <p class="font-body text-body-sm text-on-surface-muted">所有日期与时刻均为北京时间，未公布具体时刻的节点仅展示公布日期。</p>
+          </div>
+          <span id="timeline-scope-tag" class="font-label text-label-sm text-on-surface-subtle bg-surface-subtle px-md py-xs rounded-sm w-fit">
+            {d.methods[0]} · {firstBatch!.label}（共 {firstBatch!.nodeCount} 个节点）
+          </span>
+        </div>
+        {d.batches.map((b, i) => (
+          <div class="batch-timeline" data-batch={b.id} data-label={b.label} data-count={b.nodeCount} data-header-badge={b.headerBadgeText ?? ''}>
+            <Timeline id={`timeline-batch-${b.id}`} nodes={b.nodes} hidden={i > 0} />
+          </div>
+        ))}
+      </section>
+
+      <section id="materials" aria-label="申请材料" class={`${panelClass} p-2xl flex flex-col gap-lg`}>
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-sm">
+          <div>
+            <h2 class="font-headline text-headline-md text-on-surface">申请材料清单</h2>
+            <p class="font-body text-body-sm text-on-surface-muted">明确区分必交、条件性提交与选交材料，并标明学校要求与学院/本批次补充说明。</p>
+          </div>
+          <span class="font-mono text-mono-sm text-on-surface-subtle bg-surface-subtle px-md py-xs rounded-sm tabular-nums w-fit">共 {d.materials.length} 项材料</span>
+        </div>
+        <div class="overflow-x-auto border border-outline rounded">
+          <table class="w-full min-w-[880px] text-left border-collapse">
+            <thead>
+              <tr class="bg-surface-subtle border-b border-outline font-label text-label-sm text-on-surface-subtle">
+                <th class="py-md px-lg font-medium">材料名称与来源</th>
+                <th class="py-md px-lg font-medium">具体要求（含学校要求与学院补充）</th>
+                <th class="py-md px-lg font-medium">提交属性</th>
+                <th class="py-md px-lg font-medium">提交方式</th>
+                <th class="py-md px-lg font-medium whitespace-nowrap">截止时间（北京时间）</th>
+                <th class="py-md px-lg font-medium text-right whitespace-nowrap">模板 / 说明</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline font-body text-body-sm">
+              {d.materials.map((m) => (
+                <tr class="hover:bg-surface/60">
+                  <td class="py-lg px-lg align-top">
+                    <div class="font-label text-label-md text-on-surface mb-xs">{m.name}</div>
+                    <div class="flex flex-wrap gap-xs">{m.sources.map((s) => <Pill tone={s.tone}>{s.text}</Pill>)}</div>
+                  </td>
+                  <td class="py-lg px-lg align-top text-on-surface-muted" set:html={m.requirementHtml} />
+                  <td class="py-lg px-lg align-top whitespace-nowrap"><Pill tone={m.nature.tone}>{m.nature.text}</Pill></td>
+                  <td class="py-lg px-lg align-top text-on-surface">{m.method}</td>
+                  <td class={`py-lg px-lg align-top whitespace-nowrap font-mono text-mono-sm tabular-nums ${m.deadlinePending ? 'text-on-surface-muted' : 'text-on-surface'}`}>{m.deadlineText}</td>
+                  <td class="py-lg px-lg align-top text-right whitespace-nowrap">
+                    {m.template.href
+                      ? <a href={m.template.href} class="text-primary hover:underline font-label text-label-sm">{m.template.text}</a>
+                      : <span class="text-on-surface-muted font-label text-label-sm">{m.template.text}</span>}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="notices" aria-label="官方通知与变更记录" class="grid grid-cols-1 lg:grid-cols-5 gap-xl items-start">
+        <div class={`lg:col-span-2 ${panelClass} p-2xl flex flex-col gap-lg`}>
+          <div class="flex items-center justify-between gap-sm">
+            <h2 class="font-headline text-headline-md text-on-surface">时间与要求变更记录</h2>
+            <Pill tone={changeCount ? 'warning' : 'neutral'}>{changeCount} 条变更</Pill>
+          </div>
+          {changeCount === 0 && <p class="font-body text-body-sm text-on-surface-muted">暂无变更记录。</p>}
+          {d.changes.map((ch) => (
+            <article class="p-lg rounded bg-surface border border-outline flex flex-col gap-md">
+              <div class="flex items-center justify-between gap-sm">
+                <span class="font-label text-label-md text-on-surface">{ch.title}</span>
+                <Pill tone={ch.badge.tone}>{ch.badge.text}</Pill>
+              </div>
+              <dl class="flex flex-col gap-xs font-body text-body-sm">
+                <div class="flex items-start gap-sm">
+                  <dt class="text-on-surface-muted shrink-0 w-14">原内容：</dt>
+                  <dd class="font-mono text-mono-sm text-on-surface-muted line-through tabular-nums">{ch.oldText}</dd>
+                </div>
+                <div class="flex items-start gap-sm">
+                  <dt class="text-on-surface-muted shrink-0 w-14">新内容：</dt>
+                  <dd class="font-mono text-mono-sm text-primary font-semibold tabular-nums">{ch.newText}</dd>
+                </div>
+                <div class="flex items-start gap-sm">
+                  <dt class="text-on-surface-muted shrink-0 w-14">依据：</dt>
+                  <dd class="text-on-surface">{ch.basis}</dd>
+                </div>
+              </dl>
+              <div class="pt-sm border-t border-outline font-mono text-mono-sm text-on-surface-muted tabular-nums">{ch.recordedAtText}</div>
+            </article>
+          ))}
+        </div>
+
+        <div class={`lg:col-span-3 ${panelClass} p-2xl flex flex-col gap-lg`}>
+          <div class="flex items-center justify-between gap-sm">
+            <h2 class="font-headline text-headline-md text-on-surface">官方通知原文</h2>
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">共 {d.notices.length} 份公告</span>
+          </div>
+          <div class="flex flex-col gap-md">
+            {d.notices.map((n) => (
+              <div class="p-lg rounded bg-surface border border-outline hover:border-primary transition-colors duration-state-change flex items-center justify-between gap-md">
+                <div class="flex flex-col gap-xs">
+                  <div class="flex flex-wrap items-center gap-xs">{n.badges.map((b) => <Pill tone={b.tone}>{b.text}</Pill>)}</div>
+                  <h3 class="font-headline text-title-md text-on-surface">{n.title}</h3>
+                  <p class="font-body text-body-sm text-on-surface-muted tabular-nums">{n.metaText}</p>
+                </div>
+                <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">open_in_new</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </>
+  ) : (
+    <>
+      <section id="timeline" class={`${panelClass} p-2xl flex flex-col gap-lg`}>
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-sm">
+          <h2 class="font-headline text-headline-md text-on-surface">关键时间节点</h2>
+          <Pill tone="neutral" size="md">{c.methodLabel}</Pill>
+        </div>
+        <div class="flex flex-col gap-xs text-body-md">
+          {c.preview.map((p, i) => (
+            <div class={`flex items-center justify-between gap-md py-sm ${i < c.preview.length - 1 ? 'border-b border-outline' : ''}`}>
+              <span class="text-on-surface-muted">{p.label}</span>
+              <span class={`${p.body ? 'font-body' : 'font-mono tabular-nums'} ${p.muted ? 'text-on-surface-muted' : 'text-on-surface'}`}>{p.valueText}</span>
+            </div>
+          ))}
+        </div>
+      </section>
+      <section id="materials" class={`${panelClass} p-2xl flex flex-col gap-md`}>
+        <h2 class="font-headline text-headline-md text-on-surface">材料摘要</h2>
+        <p class="font-body text-body-md text-on-surface">{c.materialsSummary}</p>
+        <p id="notices" class="font-body text-body-sm text-on-surface-muted">
+          完整时间线、材料清单与官方通知原文正在核对中，最近动态：{c.update.text}（{c.update.atText}）。
+        </p>
+      </section>
+    </>
+  )}
+</BaseLayout>
+
+<script>
+  import { bindTabs, byId } from '@/scripts/dom';
+
+  const scope = document.getElementById('active-scope-label');
+  if (scope) {
+    const year = scope.textContent!.match(/\d{4}/)?.[0];
+    const blocks = [...document.querySelectorAll<HTMLElement>('.batch-timeline')];
+    const badge = document.getElementById('header-countdown-badge');
+    let method = document.querySelector<HTMLElement>('[data-tab-group="method"]')!.dataset.value!;
+    let batch = blocks[0].dataset.batch!;
+
+    const sync = () => {
+      const block = blocks.find((b) => b.dataset.batch === batch)!;
+      blocks.forEach((b) => b.querySelector('[id^="timeline-batch-"]')!.classList.toggle('hidden', b !== block));
+      scope.textContent = `当前查看：${year} 年 · ${method} · ${block.dataset.label}`;
+      byId('timeline-scope-tag').textContent = `${method} · ${block.dataset.label}（共 ${block.dataset.count} 个节点）`;
+      if (badge) badge.textContent = block.dataset.headerBadge || badge.dataset.default!;
+    };
+
+    bindTabs('method', (v) => { method = v; sync(); });
+    bindTabs('batch', (v) => { batch = v; sync(); });
+  }
+</script>

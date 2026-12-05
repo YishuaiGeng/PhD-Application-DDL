@@ -1,0 +1,26 @@
+---
+import { tabClass } from '@/lib/ui';
+
+interface Props {
+  group: string;
+  ariaLabel: string;
+  items: { value: string; label: string }[];
+  /** 默认选中值（缺省为第一项） */
+  value?: string;
+}
+const { group, ariaLabel, items, value = items[0]?.value } = Astro.props;
+---
+<div role="tablist" aria-label={ariaLabel} class="inline-flex flex-wrap items-center gap-xs p-xs rounded bg-surface-subtle border border-outline w-fit">
+  {items.map((it) => (
+    <button
+      role="tab"
+      type="button"
+      data-tab-group={group}
+      data-value={it.value}
+      aria-selected={String(it.value === value)}
+      class={it.value === value ? tabClass.active : tabClass.inactive}
+    >
+      {it.label}
+    </button>
+  ))}
+</div>

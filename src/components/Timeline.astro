@@ -1,0 +1,57 @@
+---
+import Pill from '@/components/Pill.astro';
+import type { TimelineNode } from '@/lib/types';
+import { countdownText, urgencyOf } from '@/lib/time';
+import { toneOfUrgency } from '@/lib/ui';
+
+interface Props {
+  id: string;
+  nodes: TimelineNode[];
+  hidden?: boolean;
+}
+const { id, nodes, hidden = false } = Astro.props;
+
+const dotClass: Record<TimelineNode['dot'], string> = {
+  done: 'bg-outline-strong border-2 border-surface-card',
+  next: 'bg-primary border-2 border-surface-card',
+  upcoming: 'bg-outline-strong border-2 border-surface-card',
+  pending: 'bg-surface-subtle border-2 border-outline-strong',
+  current: 'bg-primary border-2 border-surface-card ring-4 ring-primary-container',
+};
+
+function dateClassOf(n: TimelineNode) {
+  if (n.dateClass) return n.dateClass;
+  return `font-mono text-mono-sm tabular-nums ${n.dot === 'done' ? 'text-on-surface-muted' : 'text-on-surface'}`;
+}
+---
+<div id={id} class={`${hidden ? 'hidden ' : ''}relative pl-6 sm:pl-8 border-l-2 border-outline flex flex-col gap-xl`}>
+  {nodes.map((n) => {
+    const cd = n.countdown;
+    const cdText = cd ? countdownText(cd.label, cd.deadline) : undefined;
+    const cdTone = cd ? toneOfUrgency(urgencyOf(cd.deadline)) : 'neutral';
+    return (
+      <div class={n.highlight
+        ? 'relative p-lg rounded-md bg-primary-container/40 border border-primary/40 flex flex-col sm:flex-row sm:items-start justify-between gap-sm'
+        : 'relative flex flex-col sm:flex-row sm:items-start justify-between gap-sm'}>
+        <span class={n.highlight
+          ? `absolute -left-[32px] sm:-left-[40px] top-5 w-4 h-4 rounded-full ${dotClass[n.dot]}`
+          : `absolute -left-[31px] sm:-left-[39px] top-1 w-3.5 h-3.5 rounded-full ${dotClass[n.dot]}`}></span>
+        <div class="flex flex-col gap-xs">
+          <div class="flex flex-wrap items-center gap-sm">
+            {n.dateText && <span class={dateClassOf(n)}>{n.dateText}</span>}
+            {cdText && <Pill tone={cdTone}>{n.highlight ? `当前关键节点 · ${cdText}` : cdText}</Pill>}
+            {n.badges?.map((b) => <Pill tone={b.tone}>{b.text}</Pill>)}
+          </div>
+          <h3 class={`font-headline text-title-md ${n.titleMuted ? 'text-on-surface-muted' : 'text-on-surface'}`}>{n.title}</h3>
+          <p class={`font-body text-body-md ${n.descStrong ? 'text-on-surface' : 'text-on-surface-muted'}`}>{n.desc}</p>
+        </div>
+        {n.link && (
+          <a href={n.link.href} class="inline-flex items-center gap-xs font-label text-label-sm text-primary hover:underline shrink-0">
+            <span>{n.link.text}</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">{n.link.icon}</span>
+          </a>
+        )}
+      </div>
+    );
+  })}
+</div>

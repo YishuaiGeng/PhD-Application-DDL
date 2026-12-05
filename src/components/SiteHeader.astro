@@ -1,0 +1,54 @@
+---
+import { SITE, type NavKey } from '@/data/site';
+import { withBase } from '@/lib/url';
+
+interface Props {
+  active?: NavKey;
+}
+const { active } = Astro.props;
+
+const linkBase = 'px-md py-sm rounded font-label text-label-md transition-colors duration-state-change whitespace-nowrap';
+const linkOn = `${linkBase} bg-primary-container text-on-primary-container`;
+const linkOff = `${linkBase} text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle`;
+---
+<header class="bg-surface-card border-b border-outline sticky top-0 z-30">
+  <div class="max-w-[1280px] mx-auto px-lg sm:px-2xl h-16 flex items-center justify-between gap-lg">
+    <div class="flex items-center gap-3xl">
+      <a href={withBase('/')} class="flex items-center gap-sm text-on-surface hover:text-primary transition-colors duration-state-change">
+        <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">school</span>
+        </span>
+        <span class="font-headline text-headline-md tracking-tight">{SITE.name}</span>
+      </a>
+      <nav aria-label="主导航" class="hidden md:flex items-center gap-xs">
+        {SITE.nav.map((n) => (
+          <a href={withBase(n.href)} class={n.key === active ? linkOn : linkOff} aria-current={n.key === active ? 'page' : undefined}>{n.label}</a>
+        ))}
+        <a href={withBase('/?followed=1')} class={`inline-flex items-center gap-xs ${linkOff}`}>
+          <span>我的关注</span>
+          <span data-follow-count class="inline-flex items-center justify-center px-sm py-0.5 rounded-full bg-surface-subtle text-on-surface-subtle font-mono text-mono-sm tabular-nums">0</span>
+        </a>
+        <a href={withBase('/?updates=1')} class={`inline-flex items-center gap-xs ${linkOff}`}>
+          <span>更新动态</span>
+          <span class="inline-block w-2 h-2 rounded-full bg-primary" aria-label="有新更新"></span>
+        </a>
+      </nav>
+    </div>
+    <div class="hidden sm:flex items-center gap-xs px-md py-xs rounded-sm bg-surface-subtle text-on-surface-subtle">
+      <span class="material-symbols-outlined text-[15px]" aria-hidden="true">schedule</span>
+      <span data-bjt-clock class="font-mono text-mono-sm tabular-nums">北京时间</span>
+    </div>
+  </div>
+  <!-- 移动端导航：横向滚动 -->
+  <nav aria-label="主导航（移动端）" class="md:hidden border-t border-outline overflow-x-auto">
+    <div class="flex items-center gap-xs px-lg py-sm w-max">
+      {SITE.nav.map((n) => (
+        <a href={withBase(n.href)} class={n.key === active ? linkOn : linkOff}>{n.label}</a>
+      ))}
+      <a href={withBase('/?followed=1')} class={`inline-flex items-center gap-xs ${linkOff}`}>
+        <span>我的关注</span>
+        <span data-follow-count class="inline-flex items-center justify-center px-sm py-0.5 rounded-full bg-surface-subtle text-on-surface-subtle font-mono text-mono-sm tabular-nums">0</span>
+      </a>
+    </div>
+  </nav>
+</header>

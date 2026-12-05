@@ -1,0 +1,418 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>院校截止总表 — 简章发布与截止状态列表 | 数智申博</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#F7F8FA',
+        'on-surface': '#182230',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#182230',
+        'surface-subtle': '#F1F3F7',
+        'on-surface-subtle': '#475467',
+        'on-surface-muted': '#667085',
+        'outline': '#E4E7EC',
+        'outline-strong': '#D0D5DD',
+        'primary': '#365CD4',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EEF2FF',
+        'on-primary-container': '#1E3A8A',
+        'success': '#1F7A52',
+        'on-success': '#FFFFFF',
+        'success-container': '#ECFDF3',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF7ED',
+        'on-warning-container': '#7C2D12',
+        'error': '#C0362C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEF2F2',
+        'on-error-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+        'section': '40px',
+      },
+      fontFamily: {
+        'display': ['"Schibsted Grotesk"', 'sans-serif'],
+        'headline': ['"Schibsted Grotesk"', 'sans-serif'],
+        'title': ['"Schibsted Grotesk"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- 顶部导航（全站共享外壳） -->
+  <header class="bg-surface-card border-b border-outline sticky top-0 z-30">
+    <div class="max-w-[1280px] mx-auto px-lg sm:px-2xl h-16 flex items-center justify-between gap-lg">
+      <div class="flex items-center gap-3xl">
+        <a href="../universities-overview/UniversitiesOverview.html" class="flex items-center gap-sm text-on-surface hover:text-primary transition-colors duration-state-change">
+          <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">school</span>
+          </span>
+          <span class="font-headline text-headline-md tracking-tight" data-design-text-token="headline-md">数智申博</span>
+        </a>
+        <nav aria-label="主导航" class="hidden md:flex items-center gap-xs">
+          <a href="../universities-overview/UniversitiesOverview.html" class="px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md" data-design-text-token="label-md">院校总览</a>
+          <a href="DeadlinesDirectory.html" class="px-md py-sm rounded bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">截止总表</a>
+          <a href="../supervisor-recruitment/SupervisorRecruitment.html" class="px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md" data-design-text-token="label-md">博导招生</a>
+          <a href="../resource-library/ResourceLibrary.html" class="px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md" data-design-text-token="label-md">资料库</a>
+          <a href="../universities-overview/UniversitiesOverview.html" class="inline-flex items-center gap-xs px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md">
+            <span data-design-text-token="label-md">我的关注</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center px-sm py-0.5 rounded-full bg-surface-subtle text-on-surface-subtle font-mono text-mono-sm tabular-nums">2</span>
+          </a>
+          <a href="../universities-overview/UniversitiesOverview.html" class="inline-flex items-center gap-xs px-md py-sm rounded text-on-surface-muted hover:text-on-surface hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-md">
+            <span data-design-text-token="label-md">更新动态</span>
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="inline-block w-2 h-2 rounded-full bg-primary" aria-label="有新更新"></span>
+          </a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-md">
+        <div class="hidden sm:flex items-center gap-xs px-md py-xs rounded-sm bg-surface-subtle text-on-surface-subtle">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">schedule</span>
+          <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">演示时刻 2026-12-04 14:00 (北京时间)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 w-full max-w-[1280px] mx-auto px-lg sm:px-2xl py-2xl sm:py-3xl flex flex-col gap-2xl">
+
+    <!-- 页面标题区 -->
+    <section class="flex flex-col sm:flex-row sm:items-end justify-between gap-lg">
+      <div class="flex flex-col gap-xs">
+        <h1 class="font-headline text-display-lg-mobile sm:text-headline-lg text-on-surface" data-design-text-token="headline-lg">院校招生简章与截止状态总表</h1>
+        <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">一表对照 2027 级各高校招生简章发布日期、当前是否已过截止时间及最新批次安排。</p>
+      </div>
+      <div class="flex items-center gap-sm text-on-surface-muted">
+        <span class="font-body text-body-sm">当前列表：</span>
+        <span id="table-count" class="font-mono text-mono-md text-on-surface tabular-nums">8 所院校</span>
+      </div>
+    </section>
+
+    <!-- 概览统计条 -->
+    <section aria-label="截止状态统计" class="grid grid-cols-1 sm:grid-cols-3 gap-lg">
+      <div class="bg-surface-card border border-outline rounded-md p-lg shadow-sm flex items-center justify-between">
+        <div class="flex flex-col gap-xs">
+          <span class="font-label text-label-sm text-on-surface-muted">尚未截止（可继续申请）</span>
+          <span class="font-mono text-headline-lg text-primary tabular-nums">4 所</span>
+        </div>
+        <span class="px-sm py-xs rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">含 1 所紧急</span>
+      </div>
+      <div class="bg-surface-card border border-outline rounded-md p-lg shadow-sm flex items-center justify-between">
+        <div class="flex flex-col gap-xs">
+          <span class="font-label text-label-sm text-on-surface-muted">已过首轮截止日期</span>
+          <span class="font-mono text-headline-lg text-on-surface tabular-nums">2 所</span>
+        </div>
+        <span class="px-sm py-xs rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">可关注第二批</span>
+      </div>
+      <div class="bg-surface-card border border-outline rounded-md p-lg shadow-sm flex items-center justify-between">
+        <div class="flex flex-col gap-xs">
+          <span class="font-label text-label-sm text-on-surface-muted">已发简章 · 截止日期待公布</span>
+          <span class="font-mono text-headline-lg text-on-surface tabular-nums">2 所</span>
+        </div>
+        <span class="px-sm py-xs rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">持续追踪中</span>
+      </div>
+    </section>
+
+    <!-- 状态标签切换与搜索 -->
+    <section aria-label="筛选与搜索" class="bg-surface-card border border-outline rounded-md p-lg shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-md">
+      <div role="tablist" aria-label="截止状态筛选" class="inline-flex flex-wrap items-center gap-xs p-xs rounded bg-surface-subtle border border-outline w-fit">
+        <button role="tab" type="button" data-status="all" aria-selected="true" class="status-tab px-md py-xs rounded-sm bg-surface-card text-on-surface shadow-sm font-label text-label-md transition-colors duration-state-change">全部院校 (8)</button>
+        <button role="tab" type="button" data-status="open" aria-selected="false" class="status-tab px-md py-xs rounded-sm text-on-surface-subtle hover:text-on-surface font-label text-label-md transition-colors duration-state-change">尚未截止 (4)</button>
+        <button role="tab" type="button" data-status="expired" aria-selected="false" class="status-tab px-md py-xs rounded-sm text-on-surface-subtle hover:text-on-surface font-label text-label-md transition-colors duration-state-change">已过截止日期 (2)</button>
+        <button role="tab" type="button" data-status="pending" aria-selected="false" class="status-tab px-md py-xs rounded-sm text-on-surface-subtle hover:text-on-surface font-label text-label-md transition-colors duration-state-change">日期待公布 (2)</button>
+      </div>
+
+      <div class="w-full md:w-72">
+        <label class="w-full block">
+          <span class="sr-only">搜索院校名称</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[18px] text-on-surface-muted absolute left-md pointer-events-none" aria-hidden="true">search</span>
+            <input id="search-directory" type="search" placeholder="搜索院校或地区..." class="w-full pl-3xl pr-md py-sm rounded bg-surface-card border border-outline text-on-surface placeholder:text-on-surface-muted font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+          </div>
+        </label>
+      </div>
+    </section>
+
+    <!-- 院校简章与截止状态列表表格 -->
+    <section aria-label="院校截止总表" class="bg-surface-card border border-outline rounded-md shadow-sm overflow-hidden">
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-surface-subtle border-b border-outline font-label text-label-sm text-on-surface-subtle">
+              <th class="py-md px-lg font-medium">院校名称与地区</th>
+              <th class="py-md px-lg font-medium">2027 简章发布时间</th>
+              <th class="py-md px-lg font-medium">适用范围与代表批次</th>
+              <th class="py-md px-lg font-medium">截止日期（北京时间）</th>
+              <th class="py-md px-lg font-medium">是否已过截止</th>
+              <th class="py-md px-lg font-medium text-right">操作</th>
+            </tr>
+          </thead>
+          <tbody id="directory-body" class="divide-y divide-outline font-body text-body-sm">
+
+            <!-- 1. 尚未截止 · 紧急 -->
+            <tr class="dir-row hover:bg-surface/60" data-status="open" data-name="示例大学 B 上海市">
+              <td class="py-lg px-lg align-middle">
+                <div class="font-headline text-title-md text-on-surface">示例大学 B</div>
+                <div class="font-body text-label-sm text-on-surface-muted">上海市 · 9 个学院</div>
+              </td>
+              <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">2026-11-12</td>
+              <td class="py-lg px-lg align-middle text-on-surface-muted">校级统一网报（全校通用）</td>
+              <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">2026-12-06 17:00</td>
+              <td class="py-lg px-lg align-middle">
+                <span class="inline-flex items-center px-sm py-0.5 rounded-sm bg-error-container text-on-error-container font-label text-label-sm tabular-nums">未截止 · 紧急剩 2 天</span>
+              </td>
+              <td class="py-lg px-lg align-middle text-right">
+                <div class="inline-flex items-center gap-sm">
+                  <a href="../university-detail/UniversityDetail.html#school-guide" class="text-on-surface-muted hover:text-on-surface font-label text-label-sm">简章</a>
+                  <a href="../university-detail/UniversityDetail.html" class="text-primary hover:underline font-label text-label-sm">查看学院</a>
+                </div>
+              </td>
+            </tr>
+
+            <!-- 2. 尚未截止 · 临近 -->
+            <tr class="dir-row hover:bg-surface/60" data-status="open" data-name="示例大学 A 北京市">
+              <td class="py-lg px-lg align-middle">
+                <div class="font-headline text-title-md text-on-surface">示例大学 A</div>
+                <div class="font-body text-label-sm text-on-surface-muted">北京市 · 12 个学院</div>
+              </td>
+              <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">2026-11-15</td>
+              <td class="py-lg px-lg align-middle text-on-surface-muted">分学院安排 · 计算机学院第一批</td>
+              <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">2026-12-10 17:00</td>
+              <td class="py-lg px-lg align-middle">
+                <span class="inline-flex items-center px-sm py-0.5 rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm tabular-nums">未截止 · 剩 6 天</span>
+              </td>
+              <td class="py-lg px-lg align-middle text-right">
+                <div class="inline-flex items-center gap-sm">
+                  <a href="../university-detail/UniversityDetail.html#school-guide" class="text-on-surface-muted hover:text-on-surface font-label text-label-sm">简章</a>
+                  <a href="../university-detail/UniversityDetail.html" class="text-primary hover:underline font-label text-label-sm">查看学院</a>
+                </div>
+              </td>
+            </tr>
+
+            <!-- 3. 尚未截止 · 正常 -->
+            <tr class="dir-row hover:bg-surface/60" data-status="open" data-name="示例研究机构 C 北京市">
+              <td class="py-lg px-lg align-middle">
+                <div class="font-headline text-title-md text-on-surface">示例研究机构 C</div>
+                <div class="font-body text-label-sm text-on-surface-muted">北京市 · 6 个研究所</div>
+              </td>
+              <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">2026-11-20</td>
+              <td class="py-lg px-lg align-middle text-on-surface-muted">分院所安排 · 计算技术研究所</td>
+              <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">2026-12-18（时刻未公布）</td>
+              <td class="py-lg px-lg align-middle">
+                <span class="inline-flex items-center px-sm py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm tabular-nums">未截止 · 剩 14 天</span>
+              </td>
+              <td class="py-lg px-lg align-middle text-right">
+                <div class="inline-flex items-center gap-sm">
+                  <a href="../university-detail/UniversityDetail.html#school-guide" class="text-on-surface-muted hover:text-on-surface font-label text-label-sm">简章</a>
+                  <a href="../university-detail/UniversityDetail.html" class="text-primary hover:underline font-label text-label-sm">查看院所</a>
+                </div>
+              </td>
+            </tr>
+
+            <!-- 4. 尚未截止 · 正常 -->
+            <tr class="dir-row hover:bg-surface/60" data-status="open" data-name="示例理工大学 D 江苏省">
+              <td class="py-lg px-lg align-middle">
+                <div class="font-headline text-title-md text-on-surface">示例理工大学 D</div>
+                <div class="font-body text-label-sm text-on-surface-muted">江苏省 · 10 个学院</div>
+              </td>
+              <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">2026-11-22</td>
+              <td class="py-lg px-lg align-middle text-on-surface-muted">校级统一网报（全校通用）</td>
+              <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">2026-12-22 23:59</td>
+              <td class="py-lg px-lg align-middle">
+                <span class="inline-flex items-center px-sm py-0.5 rounded-sm bg-success-container text-on-success-container font-label text-label-sm tabular-nums">未截止 · 剩 18 天</span>
+              </td>
+              <td class="py-lg px-lg align-middle text-right">
+                <div class="inline-flex items-center gap-sm">
+                  <a href="../university-detail/UniversityDetail.html#school-guide" class="text-on-surface-muted hover:text-on-surface font-label text-label-sm">简章</a>
+                  <a href="../university-detail/UniversityDetail.html" class="text-primary hover:underline font-label text-label-sm">查看学院</a>
+                </div>
+              </td>
+            </tr>
+
+            <!-- 5. 已过截止日期 -->
+            <tr class="dir-row hover:bg-surface/60" data-status="expired" data-name="示例航空航天大学 G 北京市">
+              <td class="py-lg px-lg align-middle">
+                <div class="font-headline text-title-md text-on-surface-muted">示例航空航天大学 G</div>
+                <div class="font-body text-label-sm text-on-surface-muted">北京市 · 14 个学院</div>
+              </td>
+              <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">2026-10-18</td>
+              <td class="py-lg px-lg align-middle text-on-surface-muted">校级统一第一批（第二批待公布）</td>
+              <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface-muted line-through tabular-nums">2026-11-25 17:00</td>
+              <td class="py-lg px-lg align-middle">
+                <span class="inline-flex items-center px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm tabular-nums">已过截止 · 逾期 9 天</span>
+              </td>
+              <td class="py-lg px-lg align-middle text-right">
+                <div class="inline-flex items-center gap-sm">
+                  <a href="../university-detail/UniversityDetail.html#school-guide" class="text-on-surface-muted hover:text-on-surface font-label text-label-sm">简章</a>
+                  <a href="../university-detail/UniversityDetail.html" class="text-primary hover:underline font-label text-label-sm">查看学院</a>
+                </div>
+              </td>
+            </tr>
+
+            <!-- 6. 已过截止日期 -->
+            <tr class="dir-row hover:bg-surface/60" data-status="expired" data-name="示例财经大学 H 上海市">
+              <td class="py-lg px-lg align-middle">
+                <div class="font-headline text-title-md text-on-surface-muted">示例财经大学 H</div>
+                <div class="font-body text-label-sm text-on-surface-muted">上海市 · 8 个学院</div>
+              </td>
+              <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">2026-10-25</td>
+              <td class="py-lg px-lg align-middle text-on-surface-muted">分学院安排 · 第一批材料提交</td>
+              <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface-muted line-through tabular-nums">2026-11-30 17:00</td>
+              <td class="py-lg px-lg align-middle">
+                <span class="inline-flex items-center px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm tabular-nums">已过截止 · 逾期 4 天</span>
+              </td>
+              <td class="py-lg px-lg align-middle text-right">
+                <div class="inline-flex items-center gap-sm">
+                  <a href="../university-detail/UniversityDetail.html#school-guide" class="text-on-surface-muted hover:text-on-surface font-label text-label-sm">简章</a>
+                  <a href="../university-detail/UniversityDetail.html" class="text-primary hover:underline font-label text-label-sm">查看学院</a>
+                </div>
+              </td>
+            </tr>
+
+            <!-- 7. 日期待公布 -->
+            <tr class="dir-row hover:bg-surface/60" data-status="pending" data-name="示例医科大学 E 广东省">
+              <td class="py-lg px-lg align-middle">
+                <div class="font-headline text-title-md text-on-surface">示例医科大学 E</div>
+                <div class="font-body text-label-sm text-on-surface-muted">广东省 · 8 个学院</div>
+              </td>
+              <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">2026-11-28</td>
+              <td class="py-lg px-lg align-middle text-on-surface-muted">分学院安排 · 基础医学院第一批</td>
+              <td class="py-lg px-lg align-middle font-body text-body-sm text-on-surface-muted">官方日期待公布</td>
+              <td class="py-lg px-lg align-middle">
+                <span class="inline-flex items-center px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">日期待公布</span>
+              </td>
+              <td class="py-lg px-lg align-middle text-right">
+                <div class="inline-flex items-center gap-sm">
+                  <a href="../university-detail/UniversityDetail.html#school-guide" class="text-on-surface-muted hover:text-on-surface font-label text-label-sm">简章</a>
+                  <a href="../university-detail/UniversityDetail.html" class="text-primary hover:underline font-label text-label-sm">查看学院</a>
+                </div>
+              </td>
+            </tr>
+
+            <!-- 8. 日期待公布 -->
+            <tr class="dir-row hover:bg-surface/60" data-status="pending" data-name="示例师范大学 F 湖北省">
+              <td class="py-lg px-lg align-middle">
+                <div class="font-headline text-title-md text-on-surface">示例师范大学 F</div>
+                <div class="font-body text-label-sm text-on-surface-muted">湖北省 · 7 个学院</div>
+              </td>
+              <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">2026-12-01</td>
+              <td class="py-lg px-lg align-middle text-on-surface-muted">校级统一网报（教育学部滚动预报名）</td>
+              <td class="py-lg px-lg align-middle font-body text-body-sm text-on-surface-muted">平台信息待补充</td>
+              <td class="py-lg px-lg align-middle">
+                <span class="inline-flex items-center px-sm py-0.5 rounded-sm bg-surface-subtle text-on-surface-subtle font-label text-label-sm">日期待公布</span>
+              </td>
+              <td class="py-lg px-lg align-middle text-right">
+                <div class="inline-flex items-center gap-sm">
+                  <a href="../university-detail/UniversityDetail.html#school-guide" class="text-on-surface-muted hover:text-on-surface font-label text-label-sm">简章</a>
+                  <a href="../university-detail/UniversityDetail.html" class="text-primary hover:underline font-label text-label-sm">查看学院</a>
+                </div>
+              </td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const tabs = Array.from(document.querySelectorAll('.status-tab'));
+      const searchInput = document.getElementById('search-directory');
+      const rows = Array.from(document.querySelectorAll('.dir-row'));
+      const countEl = document.getElementById('table-count');
+      let currentStatus = 'all';
+
+      function applyFilters() {
+        const q = searchInput.value.trim().toLowerCase();
+        let visible = 0;
+        rows.forEach(r => {
+          const matchStatus = currentStatus === 'all' || r.dataset.status === currentStatus;
+          const matchSearch = !q || r.dataset.name.toLowerCase().includes(q);
+          const show = matchStatus && matchSearch;
+          r.classList.toggle('hidden', !show);
+          if (show) visible++;
+        });
+        countEl.textContent = visible + ' 所院校';
+      }
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          currentStatus = tab.dataset.status;
+          tabs.forEach(t => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.className = active
+              ? 'status-tab px-md py-xs rounded-sm bg-surface-card text-on-surface shadow-sm font-label text-label-md transition-colors duration-state-change'
+              : 'status-tab px-md py-xs rounded-sm text-on-surface-subtle hover:text-on-surface font-label text-label-md transition-colors duration-state-change';
+          });
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,205 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import FollowButton from '@/components/FollowButton.astro';
+import SearchInput from '@/components/SearchInput.astro';
+import EmptyState from '@/components/EmptyState.astro';
+import CollegeCard from '@/components/CollegeCard.astro';
+import Pill from '@/components/Pill.astro';
+import { universities } from '@/data/universities';
+import { collegesOf } from '@/data/colleges';
+import type { University } from '@/lib/types';
+import { selectClass, checkboxClass, panelClass } from '@/lib/ui';
+import { withBase } from '@/lib/url';
+
+export function getStaticPaths() {
+  return universities.map((u) => ({ params: { uni: u.slug }, props: { u } }));
+}
+
+const { u } = Astro.props as { u: University };
+const list = collegesOf(u.slug);
+const unit = u.stats?.totalLabel.includes('院所') ? '研究所' : '学院';
+const detail = u.detail;
+const outlineBtn = 'inline-flex items-center gap-xs px-md py-sm rounded bg-surface-card border border-outline-strong text-on-surface hover:bg-surface-subtle font-label text-label-md transition-colors duration-state-change';
+---
+<BaseLayout title={`${u.name} — 学校详情`} active="overview">
+  <Breadcrumb items={[{ label: '院校总览', href: '/' }, { label: u.name }]} />
+
+  <section class={`${panelClass} p-2xl flex flex-col lg:flex-row lg:items-center justify-between gap-xl`}>
+    <div class="flex items-start sm:items-center gap-lg">
+      {u.logoUrl ? (
+        <img src={withBase(u.logoUrl)} alt="" width="56" height="56" class="w-14 h-14 rounded-md bg-white object-contain shrink-0" />
+      ) : (
+        <div class="w-14 h-14 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center font-headline text-headline-lg shrink-0">{u.initial}</div>
+      )}
+      <div class="flex flex-col gap-xs">
+        <div class="flex flex-wrap items-center gap-sm">
+          <h1 class="font-headline text-headline-lg text-on-surface">{u.name}</h1>
+          <Pill tone="neutral">{u.year} 招生年度</Pill>
+        </div>
+        <div class="flex flex-wrap items-center gap-md font-body text-body-sm text-on-surface-muted tabular-nums">
+          <span class="inline-flex items-center gap-xs">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>{u.region}
+          </span>
+          {u.city && u.city !== u.region && <span>{u.city}</span>}
+          {u.collegeCode && <span>院校代码 {u.collegeCode}</span>}
+          {detail?.collegesNote && <span>{detail.collegesNote}</span>}
+          {detail?.lastCheckedText && <span>{detail.lastCheckedText}</span>}
+        </div>
+      </div>
+    </div>
+    <div class="flex flex-wrap items-center gap-sm">
+      <FollowButton id={`u:${u.slug}`} name={u.name} noun="学校" />
+      {u.officialUrl && <a href={u.officialUrl} class={outlineBtn}>
+        <span>院校网站</span>
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+      </a>}
+      {u.doctoralCatalogUrl && <a href={u.doctoralCatalogUrl} class={outlineBtn}>
+        <span>研招网博士目录</span>
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+      </a>}
+    </div>
+  </section>
+
+  {(u.introduction || u.doctoralPoints?.length || u.sourceUrl) && <section aria-label="院校档案" class={`${panelClass} p-xl flex flex-col gap-md`}>
+    <h2 class="font-headline text-title-md text-on-surface">院校档案</h2>
+    {u.introduction && <p class="font-body text-body-md text-on-surface">{u.introduction}</p>}
+    {!!u.doctoralPoints?.length && <dl class="flex flex-wrap gap-lg">
+      {u.doctoralPoints.map((item) => <div>
+        <dt class="font-label text-label-sm text-on-surface-muted">{item.name}</dt>
+        <dd class="font-mono text-mono-md text-on-surface">{item.count} 个</dd>
+      </div>)}
+    </dl>}
+    {u.sourceUrl && <a class="text-primary hover:underline text-body-sm w-fit" href={u.sourceUrl}>查看数智升学院校档案</a>}
+  </section>}
+
+  <section id="school-guide" aria-label="校级安排" class={`${panelClass} p-xl flex flex-col gap-md`}>
+    <div class="flex flex-wrap items-center justify-between gap-md">
+      <h2 class="font-headline text-title-md text-on-surface flex items-center gap-sm">
+        <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">account_balance</span>
+        校级统一安排（{u.year} 级）
+      </h2>
+    </div>
+    {detail ? (
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-lg pt-sm border-t border-outline">
+        <div class="flex flex-col gap-xs">
+          <span class="font-label text-label-sm text-on-surface-muted">全校报名时间</span>
+          <p class="font-body text-body-md text-on-surface" set:html={detail.arrangement.applyTimeHtml} />
+        </div>
+        <div class="flex flex-col gap-xs">
+          <span class="font-label text-label-sm text-on-surface-muted">学校统一基础要求</span>
+          <p class="font-body text-body-md text-on-surface" set:html={detail.arrangement.requirementsHtml} />
+        </div>
+        <div class="flex flex-col gap-xs">
+          <span class="font-label text-label-sm text-on-surface-muted">校级最新通知</span>
+          <span class="font-body text-body-md text-primary inline-flex items-center gap-xs">
+            <span>{detail.arrangement.notice.title}</span>
+            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">open_in_new</span>
+          </span>
+          <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">{detail.arrangement.notice.publishedText}</span>
+        </div>
+      </div>
+    ) : u.keyDate.deadline || u.latestUpdate.text ? (
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-lg pt-sm border-t border-outline">
+        <div class="flex flex-col gap-xs">
+          <span class="font-label text-label-sm text-on-surface-muted">{u.keyDate.scopeLabel}</span>
+          <p class="font-body text-body-md text-on-surface">{u.keyDate.title}</p>
+          <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">{u.keyDate.deadlineText}</span>
+        </div>
+        <div class="flex flex-col gap-xs">
+          <span class="font-label text-label-sm text-on-surface-muted">最新动态</span>
+          <p class="font-body text-body-md text-on-surface">{u.latestUpdate.text}</p>
+          <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums">{u.updatedAtText}</span>
+        </div>
+      </div>
+    ) : <p class="font-body text-body-md text-on-surface-muted">当年博士招生简章、报名截止和材料要求待收录。</p>}
+  </section>
+
+  {list.length > 0 ? (
+    <>
+      <section aria-label={`${unit}搜索与筛选`} class={`${panelClass} p-lg flex flex-col gap-md`}>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-md items-center">
+          <SearchInput id="search-college" placeholder={`搜索${unit}或专业名称（如：计算机、人工智能）...`} label={`搜索${unit}或专业名称`} class="sm:col-span-2" />
+          <select id="filter-method" aria-label="招生方式" class={selectClass}>
+            <option value="all">全部招生方式</option>
+            <option value="申请考核">申请考核</option>
+            <option value="硕博连读">硕博连读</option>
+          </select>
+          <select id="filter-stage" aria-label="当前阶段" class={selectClass}>
+            <option value="all">全部当前阶段</option>
+            <option value="报名开放">报名开放</option>
+            <option value="报名尚未开始">报名尚未开始</option>
+            <option value="网报已截止">网报已截止 · 补充材料中</option>
+            <option value="考核安排已公布">考核安排已公布</option>
+            <option value="时间待补充">时间待补充</option>
+          </select>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-md pt-sm border-t border-outline">
+          <div class="flex flex-wrap items-center gap-lg">
+            <label class="inline-flex items-center gap-sm cursor-pointer select-none">
+              <input id="filter-college-followed" type="checkbox" class={checkboxClass} />
+              <span class="font-label text-label-md text-on-surface">仅看关注</span>
+            </label>
+            <label class="inline-flex items-center gap-sm cursor-pointer select-none">
+              <input id="filter-urgent" type="checkbox" class={checkboxClass} />
+              <span class="font-label text-label-md text-on-surface">近期截止（7 天内）</span>
+            </label>
+          </div>
+          <span id="college-count" class="font-mono text-mono-sm text-on-surface-muted tabular-nums">共 {list.length} 个{unit}</span>
+        </div>
+      </section>
+
+      <section aria-label={`${unit}列表`}>
+        <div id="college-grid" data-unit={unit} class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-xl items-stretch">
+          {list.map((c) => <CollegeCard c={c} />)}
+        </div>
+        <EmptyState id="college-empty" title={`未找到符合条件的${unit}`} hint="请调整关键词或阶段筛选条件。" />
+      </section>
+    </>
+  ) : (
+    <section class={`${panelClass} p-3xl text-center flex flex-col items-center gap-md`}>
+      <span class="material-symbols-outlined text-[36px] text-on-surface-muted" aria-hidden="true">hourglass_empty</span>
+      <p class="font-headline text-title-md text-on-surface">{unit}级招生信息整理中</p>
+      <p class="font-body text-body-md text-on-surface-muted">{unit}招生批次及材料清单待收录。</p>
+      <a href={withBase('/deadlines')} class="inline-flex items-center justify-center px-md py-sm rounded bg-primary text-on-primary hover:opacity-95 font-label text-label-md">查看截止总表</a>
+    </section>
+  )}
+</BaseLayout>
+
+<script>
+  import { isFollowed, FOLLOW_EVENT } from '@/scripts/app';
+  import { byId, onAnyChange } from '@/scripts/dom';
+
+  const grid = document.getElementById('college-grid');
+  if (grid) {
+    const unit = grid.dataset.unit;
+    const search = byId<HTMLInputElement>('search-college');
+    const method = byId<HTMLSelectElement>('filter-method');
+    const stage = byId<HTMLSelectElement>('filter-stage');
+    const followed = byId<HTMLInputElement>('filter-college-followed');
+    const urgent = byId<HTMLInputElement>('filter-urgent');
+    const cards = [...grid.querySelectorAll<HTMLElement>('.college-card')];
+
+    const apply = () => {
+      const q = search.value.trim().toLowerCase();
+      let visible = 0;
+      cards.forEach((card) => {
+        const ds = card.dataset;
+        const show =
+          (!q || ds.name!.toLowerCase().includes(q)) &&
+          (method.value === 'all' || ds.method === method.value) &&
+          (stage.value === 'all' || ds.stage!.startsWith(stage.value)) &&
+          (!followed.checked || isFollowed(ds.followId!)) &&
+          (!urgent.checked || ds.urgent === 'true');
+        card.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      byId('college-count').textContent = `共 ${visible} 个${unit}`;
+      byId('college-empty').classList.toggle('hidden', visible > 0);
+    };
+
+    onAnyChange(['search-college', 'filter-method', 'filter-stage', 'filter-college-followed', 'filter-urgent'], apply);
+    document.addEventListener(FOLLOW_EVENT, apply);
+    apply();
+  }
+</script>
