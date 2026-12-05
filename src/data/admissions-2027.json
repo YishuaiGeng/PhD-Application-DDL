@@ -8677,7 +8677,787 @@
           "kind": "materials"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "政治与行政学院",
+          "windows": [
+            {
+              "label": "第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年政治学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://zzyxz.tjnu.edu.cn/__local/1/26/D3/C397FF9C18D742D4287138D0C62_17295415_5B838.pdf"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "第一批纸质及电子申请材料",
+              "source": {
+                "title": "天津师范大学2027年政治学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://zzyxz.tjnu.edu.cn/__local/1/26/D3/C397FF9C18D742D4287138D0C62_17295415_5B838.pdf"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "第一批综合考核",
+              "source": {
+                "title": "天津师范大学2027年政治学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://zzyxz.tjnu.edu.cn/__local/1/26/D3/C397FF9C18D742D4287138D0C62_17295415_5B838.pdf"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "具体时间以学院电话通知为准。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "天津师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4091.htm"
+          },
+          "code": "002"
+        },
+        {
+          "name": "历史文化学院",
+          "windows": [
+            {
+              "label": "第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年中国史学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://lswh.tjnu.edu.cn/__local/C/E2/94/A62F7BC65FF0B78704D99060EE0_B0D90D2F_39E2F.pdf"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "第一批纸质及电子申请材料",
+              "source": {
+                "title": "天津师范大学2027年中国史学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://lswh.tjnu.edu.cn/__local/C/E2/94/A62F7BC65FF0B78704D99060EE0_B0D90D2F_39E2F.pdf"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "第一批材料审核结果公布",
+              "source": {
+                "title": "天津师范大学2027年中国史学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://lswh.tjnu.edu.cn/__local/C/E2/94/A62F7BC65FF0B78704D99060EE0_B0D90D2F_39E2F.pdf"
+              },
+              "end": "2026-12-07",
+              "kind": "review"
+            },
+            {
+              "label": "第一批现场确认",
+              "source": {
+                "title": "天津师范大学2027年中国史学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://lswh.tjnu.edu.cn/__local/C/E2/94/A62F7BC65FF0B78704D99060EE0_B0D90D2F_39E2F.pdf"
+              },
+              "start": "2026-12-10",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "第一批综合考核",
+              "source": {
+                "title": "天津师范大学2027年中国史学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://lswh.tjnu.edu.cn/__local/C/E2/94/A62F7BC65FF0B78704D99060EE0_B0D90D2F_39E2F.pdf"
+              },
+              "start": "2026-12-10",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "天津师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4091.htm"
+          },
+          "code": "004"
+        },
+        {
+          "name": "化学学院",
+          "windows": [
+            {
+              "label": "第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年化学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://hxxy.tjnu.edu.cn/info/1137/5536.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "第一批纸质及电子申请材料",
+              "source": {
+                "title": "天津师范大学2027年化学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://hxxy.tjnu.edu.cn/info/1137/5536.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "第一批综合考核",
+              "source": {
+                "title": "天津师范大学2027年化学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://hxxy.tjnu.edu.cn/info/1137/5536.htm"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "具体场次以院系后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "第一批现场确认",
+              "source": {
+                "title": "天津师范大学2027年化学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://hxxy.tjnu.edu.cn/info/1137/5536.htm"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "具体日期以院系后续通知为准。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "天津师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4091.htm"
+          },
+          "code": "007"
+        },
+        {
+          "name": "地理学部",
+          "windows": [
+            {
+              "label": "第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年地理学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://csyhj.tjnu.edu.cn/__local/D/BE/52/2A75AB648E2BCAFEAE2E9D3EAD1_18BFE93F_3613E.pdf"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "第一批纸质及电子申请材料",
+              "source": {
+                "title": "天津师范大学2027年地理学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://csyhj.tjnu.edu.cn/__local/D/BE/52/2A75AB648E2BCAFEAE2E9D3EAD1_18BFE93F_3613E.pdf"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "第一批现场确认",
+              "source": {
+                "title": "天津师范大学2027年地理学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://csyhj.tjnu.edu.cn/__local/D/BE/52/2A75AB648E2BCAFEAE2E9D3EAD1_18BFE93F_3613E.pdf"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-20",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "第一批综合考核",
+              "source": {
+                "title": "天津师范大学2027年地理学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://csyhj.tjnu.edu.cn/__local/D/BE/52/2A75AB648E2BCAFEAE2E9D3EAD1_18BFE93F_3613E.pdf"
+              },
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "确切场次以地理学部通知为准。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "天津师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4091.htm"
+          },
+          "code": "008"
+        },
+        {
+          "name": "管理学院",
+          "windows": [
+            {
+              "label": "院系申请考核细则",
+              "source": {
+                "title": "天津师范大学2027年信息资源管理学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://glxy.tjnu.edu.cn/info/1074/3826.htm"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "天津师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4091.htm"
+          },
+          "code": "013"
+        },
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年生物学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://smkx.tjnu.edu.cn/info/1177/5714.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "第一批纸质及电子申请材料",
+              "source": {
+                "title": "天津师范大学2027年生物学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://smkx.tjnu.edu.cn/info/1177/5714.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "第一批材料审核结果发布",
+              "source": {
+                "title": "天津师范大学2027年生物学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://smkx.tjnu.edu.cn/info/1177/5714.htm"
+              },
+              "end": "2026-12-07",
+              "kind": "review"
+            },
+            {
+              "label": "第一批综合考核",
+              "source": {
+                "title": "天津师范大学2027年生物学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://smkx.tjnu.edu.cn/info/1177/5714.htm"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "细则时间表列 12 月 10 至 20 日，考核操作段列 12 月 10 日，具体以学院后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "第一批现场确认",
+              "source": {
+                "title": "天津师范大学2027年生物学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://smkx.tjnu.edu.cn/info/1177/5714.htm"
+              },
+              "start": "2026-12-10",
+              "kind": "review",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "天津师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4091.htm"
+          },
+          "code": "017"
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年马克思主义理论学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://mkszy.tjnu.edu.cn/info/1096/4714.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "第一批纸质及电子申请材料",
+              "source": {
+                "title": "天津师范大学2027年马克思主义理论学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://mkszy.tjnu.edu.cn/info/1096/4714.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "第一批材料审核结果发布",
+              "source": {
+                "title": "天津师范大学2027年马克思主义理论学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://mkszy.tjnu.edu.cn/info/1096/4714.htm"
+              },
+              "end": "2026-12-07",
+              "kind": "review"
+            },
+            {
+              "label": "第一批现场确认",
+              "source": {
+                "title": "天津师范大学2027年马克思主义理论学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://mkszy.tjnu.edu.cn/info/1096/4714.htm"
+              },
+              "start": "2026-12-11T08:00:00+08:00",
+              "end": "2026-12-11T08:50:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "第一批笔试",
+              "source": {
+                "title": "天津师范大学2027年马克思主义理论学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://mkszy.tjnu.edu.cn/info/1096/4714.htm"
+              },
+              "start": "2026-12-11T09:00:00+08:00",
+              "end": "2026-12-11T11:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "第一批面试",
+              "source": {
+                "title": "天津师范大学2027年马克思主义理论学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://mkszy.tjnu.edu.cn/info/1096/4714.htm"
+              },
+              "start": "2026-12-12T08:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "第二批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年马克思主义理论学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://mkszy.tjnu.edu.cn/info/1096/4714.htm"
+              },
+              "start": "2027-04-30",
+              "end": "2027-05-21",
+              "note": "第一批次如未完成招生计划，学院才开启第二批次，以学院后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "第二批申请材料提交",
+              "source": {
+                "title": "天津师范大学2027年马克思主义理论学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://mkszy.tjnu.edu.cn/info/1096/4714.htm"
+              },
+              "end": "2027-05-24",
+              "kind": "materials",
+              "note": "第一批次如未完成招生计划，学院才开启第二批次，以学院后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "第二批材料审核结果发布",
+              "source": {
+                "title": "天津师范大学2027年马克思主义理论学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://mkszy.tjnu.edu.cn/info/1096/4714.htm"
+              },
+              "end": "2027-06-02",
+              "kind": "review",
+              "note": "第一批次如未完成招生计划，学院才开启第二批次，以学院后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "第二批综合考核",
+              "source": {
+                "title": "天津师范大学2027年马克思主义理论学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://mkszy.tjnu.edu.cn/info/1096/4714.htm"
+              },
+              "start": "2027-06-06",
+              "end": "2027-06-10",
+              "kind": "review",
+              "note": "第一批次如未完成招生计划，学院才开启第二批次，以学院后续通知为准。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "天津师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4091.htm"
+          },
+          "code": "019"
+        },
+        {
+          "name": "新闻传播学院",
+          "windows": [
+            {
+              "label": "第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年新闻传播学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://xwcb.tjnu.edu.cn/info/1018/5743.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "第一批纸质及电子申请材料",
+              "source": {
+                "title": "天津师范大学2027年新闻传播学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://xwcb.tjnu.edu.cn/info/1018/5743.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "第一批材料审核结果发布",
+              "source": {
+                "title": "天津师范大学2027年新闻传播学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://xwcb.tjnu.edu.cn/info/1018/5743.htm"
+              },
+              "end": "2026-12-04",
+              "kind": "review"
+            },
+            {
+              "label": "第一批现场确认",
+              "source": {
+                "title": "天津师范大学2027年新闻传播学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://xwcb.tjnu.edu.cn/info/1018/5743.htm"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "具体日期以学院后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "第一批综合考核",
+              "source": {
+                "title": "天津师范大学2027年新闻传播学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://xwcb.tjnu.edu.cn/info/1018/5743.htm"
+              },
+              "start": "2026-12-17",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "天津师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4091.htm"
+          },
+          "code": "023"
+        },
+        {
+          "name": "欧洲文明研究院",
+          "windows": [
+            {
+              "label": "世界史第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年世界史学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://eshistory.tjnu.edu.cn/__local/E/35/19/CACE5C5C2D35524BCF3289AD92A_024C8FE4_BBB29.pdf"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "世界史第一批申请材料",
+              "source": {
+                "title": "天津师范大学2027年世界史学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://eshistory.tjnu.edu.cn/__local/E/35/19/CACE5C5C2D35524BCF3289AD92A_024C8FE4_BBB29.pdf"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "世界史第一批材料审核结果公布",
+              "source": {
+                "title": "天津师范大学2027年世界史学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://eshistory.tjnu.edu.cn/__local/E/35/19/CACE5C5C2D35524BCF3289AD92A_024C8FE4_BBB29.pdf"
+              },
+              "end": "2026-12-07",
+              "kind": "review"
+            },
+            {
+              "label": "世界史第一批综合考核",
+              "source": {
+                "title": "天津师范大学2027年世界史学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://eshistory.tjnu.edu.cn/__local/E/35/19/CACE5C5C2D35524BCF3289AD92A_024C8FE4_BBB29.pdf"
+              },
+              "start": "2026-12-17",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "天津师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4091.htm"
+          },
+          "code": "432"
+        },
+        {
+          "name": "心理学部",
+          "windows": [
+            {
+              "label": "心理学学术学位第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年心理学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://psych.tjnu.edu.cn/info/1044/3868.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "心理学学术学位第一批纸质及电子申请材料",
+              "source": {
+                "title": "天津师范大学2027年心理学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://psych.tjnu.edu.cn/info/1044/3868.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "心理学学术学位第一批综合考核",
+              "source": {
+                "title": "天津师范大学2027年心理学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://psych.tjnu.edu.cn/info/1044/3868.htm"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "具体场次以院系后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "心理学学术学位第一批现场确认",
+              "source": {
+                "title": "天津师范大学2027年心理学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://psych.tjnu.edu.cn/info/1044/3868.htm"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "具体日期以院系后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "教育博士（学生发展与教育）第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年教育博士专业学位研究生“申请-考核”制招生工作实施细则（学生发展与教育）",
+                "url": "https://psych.tjnu.edu.cn/info/1044/3867.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "教育博士（学生发展与教育）第一批纸质及电子申请材料",
+              "source": {
+                "title": "天津师范大学2027年教育博士专业学位研究生“申请-考核”制招生工作实施细则（学生发展与教育）",
+                "url": "https://psych.tjnu.edu.cn/info/1044/3867.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "教育博士（学生发展与教育）第一批综合考核",
+              "source": {
+                "title": "天津师范大学2027年教育博士专业学位研究生“申请-考核”制招生工作实施细则（学生发展与教育）",
+                "url": "https://psych.tjnu.edu.cn/info/1044/3867.htm"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "具体场次以院系后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "教育博士（学生发展与教育）第一批现场确认",
+              "source": {
+                "title": "天津师范大学2027年教育博士专业学位研究生“申请-考核”制招生工作实施细则（学生发展与教育）",
+                "url": "https://psych.tjnu.edu.cn/info/1044/3867.htm"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "具体日期以院系后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "应用心理专业学位第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年应用心理博士专业学位研究生“申请-考核”制招生工作实施细则",
+                "url": "https://psych.tjnu.edu.cn/info/1044/3866.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "应用心理专业学位第一批纸质及电子申请材料",
+              "source": {
+                "title": "天津师范大学2027年应用心理博士专业学位研究生“申请-考核”制招生工作实施细则",
+                "url": "https://psych.tjnu.edu.cn/info/1044/3866.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "应用心理专业学位第一批综合考核",
+              "source": {
+                "title": "天津师范大学2027年应用心理博士专业学位研究生“申请-考核”制招生工作实施细则",
+                "url": "https://psych.tjnu.edu.cn/info/1044/3866.htm"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "具体场次以院系后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "应用心理专业学位第一批现场确认",
+              "source": {
+                "title": "天津师范大学2027年应用心理博士专业学位研究生“申请-考核”制招生工作实施细则",
+                "url": "https://psych.tjnu.edu.cn/info/1044/3866.htm"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "具体日期以院系后续通知为准。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "天津师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4091.htm"
+          },
+          "code": "434"
+        },
+        {
+          "name": "教育学部",
+          "windows": [
+            {
+              "label": "教育学学术学位第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年教育学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://jyxb.tjnu.edu.cn/__local/A/CC/AC/EE9D9BD45E7CAF2E2C60304BA19_64AE3342_779F8.pdf"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "教育学学术学位第一批纸质及电子申请材料",
+              "source": {
+                "title": "天津师范大学2027年教育学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://jyxb.tjnu.edu.cn/__local/A/CC/AC/EE9D9BD45E7CAF2E2C60304BA19_64AE3342_779F8.pdf"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "教育学学术学位第一批现场确认及综合考核",
+              "source": {
+                "title": "天津师范大学2027年教育学学科博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://jyxb.tjnu.edu.cn/__local/A/CC/AC/EE9D9BD45E7CAF2E2C60304BA19_64AE3342_779F8.pdf"
+              },
+              "kind": "review",
+              "note": "日期由教育学部另行通知。"
+            },
+            {
+              "label": "教育博士（学校课程与教学、教育领导与管理）第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年教育博士专业学位研究生“申请-考核”制招生工作实施细则（学校课程与教学、教育领导与管理）",
+                "url": "https://jyxb.tjnu.edu.cn/__local/C/CD/85/EB6186B8AF73F998E361EA97710_F46CA418_74697.pdf"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "教育博士（学校课程与教学、教育领导与管理）第一批纸质及电子申请材料",
+              "source": {
+                "title": "天津师范大学2027年教育博士专业学位研究生“申请-考核”制招生工作实施细则（学校课程与教学、教育领导与管理）",
+                "url": "https://jyxb.tjnu.edu.cn/__local/C/CD/85/EB6186B8AF73F998E361EA97710_F46CA418_74697.pdf"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "教育博士（学校课程与教学、教育领导与管理）第一批现场确认及综合考核",
+              "source": {
+                "title": "天津师范大学2027年教育博士专业学位研究生“申请-考核”制招生工作实施细则（学校课程与教学、教育领导与管理）",
+                "url": "https://jyxb.tjnu.edu.cn/__local/C/CD/85/EB6186B8AF73F998E361EA97710_F46CA418_74697.pdf"
+              },
+              "kind": "review",
+              "note": "日期由教育学部另行通知。"
+            }
+          ],
+          "source": {
+            "title": "天津师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4091.htm"
+          },
+          "code": "435"
+        },
+        {
+          "name": "学科交叉中心",
+          "windows": [
+            {
+              "label": "第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年学科交叉中心博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://yjsy.tjnu.edu.cn/info/1265/4102.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "第一批纸质及电子申请材料",
+              "source": {
+                "title": "天津师范大学2027年学科交叉中心博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://yjsy.tjnu.edu.cn/info/1265/4102.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "第一批综合考核",
+              "source": {
+                "title": "天津师范大学2027年学科交叉中心博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://yjsy.tjnu.edu.cn/info/1265/4102.htm"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "具体场次以院系后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "第一批材料审核结果发布",
+              "source": {
+                "title": "天津师范大学2027年学科交叉中心博士研究生“申请-考核”制招生工作实施细则",
+                "url": "https://yjsy.tjnu.edu.cn/info/1265/4102.htm"
+              },
+              "end": "2026-12-07",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "天津师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4091.htm"
+          },
+          "code": "523"
+        },
+        {
+          "name": "国际中文教育发展研究院",
+          "windows": [
+            {
+              "label": "第一批申请考核网报",
+              "source": {
+                "title": "天津师范大学2027年国际中文教育博士专业学位研究生“申请-考核”制招生工作实施细则",
+                "url": "https://gjxy.tjnu.edu.cn/info/1047/4631.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27"
+            },
+            {
+              "label": "第一批纸质及电子申请材料",
+              "source": {
+                "title": "天津师范大学2027年国际中文教育博士专业学位研究生“申请-考核”制招生工作实施细则",
+                "url": "https://gjxy.tjnu.edu.cn/info/1047/4631.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "第一批综合考核",
+              "source": {
+                "title": "天津师范大学2027年国际中文教育博士专业学位研究生“申请-考核”制招生工作实施细则",
+                "url": "https://gjxy.tjnu.edu.cn/info/1047/4631.htm"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "具体场次以院系后续通知为准。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "天津师范大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4091.htm"
+          },
+          "code": "607"
+        }
+      ]
     },
     "cn-80": {
       "windows": [
@@ -15227,16 +16007,749 @@
       },
       "windows": [
         {
-          "label": "硕博连读及申请考核网报",
+          "label": "硕博连读及申请考核研招网报名及缴费",
           "source": {
             "title": "南京农业大学2027年博士研究生招生章程",
             "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
           },
           "start": "2026-11-13T08:00:00+08:00",
           "end": "2026-12-04T17:00:00+08:00"
+        },
+        {
+          "label": "硕博连读及申请考核电子材料上传",
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "start": "2026-11-13T08:00:00+08:00",
+          "end": "2026-12-04T17:00:00+08:00",
+          "kind": "materials"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "农学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "001农学院2027年博士申请考核制招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245195"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "001"
+        },
+        {
+          "name": "植物保护学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "002植物保护学院2027年博士研究生申请考核制招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245196"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "002"
+        },
+        {
+          "name": "资源与环境科学学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "003资源与环境科学学院2027年博士招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245197"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "003"
+        },
+        {
+          "name": "园艺学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "004园艺学院2027年博士申请考核制招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245198"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "004"
+        },
+        {
+          "name": "动物科技学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "005动物科技学院2027年博士申请考核制招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245199"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "005"
+        },
+        {
+          "name": "经济管理学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "006经济管理学院2027年博士招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245200"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "006"
+        },
+        {
+          "name": "动物医学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "007动物医学院2027年博士申请考核制招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245201"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "007"
+        },
+        {
+          "name": "食品科技学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "008食品科技学院2027年博士申请考核制招生方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245202"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "008"
+        },
+        {
+          "name": "公共管理学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "009公共管理学院2027年博士研究生招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245203"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "009"
+        },
+        {
+          "name": "人文与社会发展学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "010人文与社会发展学院2027年博士申请考核制招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245204"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "010"
+        },
+        {
+          "name": "理学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "011理学院2027年博士申请考核制招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245205"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "011"
+        },
+        {
+          "name": "工学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "012工学院2027年博士招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245206"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "012"
+        },
+        {
+          "name": "渔业学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "013渔业学院2027年博士研究生招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245207"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "013"
+        },
+        {
+          "name": "信息管理学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "014信息管理学院2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245208"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "014"
+        },
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "016生命科学学院2027年博士招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245209"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "016"
+        },
+        {
+          "name": "金融学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "018金融学院2027年博士研究生招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245210"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "018"
+        },
+        {
+          "name": "智慧农业学院（人工智能学院）",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "019智慧农业学院（人工智能学院）2027年博士招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245211"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "019"
+        },
+        {
+          "name": "草业学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "020草业学院2027年博士招生工作方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245212"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "020"
+        },
+        {
+          "name": "前沿交叉研究院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名及缴费",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料上传",
+              "source": {
+                "title": "南京农业大学2027年博士研究生招生章程",
+                "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+              },
+              "start": "2026-11-13T08:00:00+08:00",
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系博士招生工作方案",
+              "source": {
+                "title": "022前沿交叉研究院2027年博士研究生申请考核方案",
+                "url": "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245213"
+              },
+              "kind": "review",
+              "note": "具体考核时间见学院后续通知。"
+            }
+          ],
+          "source": {
+            "title": "南京农业大学2027年博士研究生招生章程",
+            "url": "https://zsgz.njau.edu.cn/info/1009/1773.htm"
+          },
+          "code": "022"
+        }
+      ]
     },
     "cn-117": {
       "notice": {
@@ -21055,9 +22568,725 @@
           },
           "start": "2026-11-06",
           "end": "2026-11-16T12:00:00+08:00"
+        },
+        {
+          "label": "全日制现场确认与资格初审",
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生章程",
+            "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+            "publishedAt": "2026-11-06"
+          },
+          "start": "2026-11-18T09:30:00+08:00",
+          "end": "2026-11-18T16:00:00+08:00",
+          "kind": "review"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "中医学院",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "001"
+        },
+        {
+          "name": "第一临床医学院、附属医院（江苏省中医院）",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "002"
+        },
+        {
+          "name": "针灸推拿学院·养生康复学院",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "003"
+        },
+        {
+          "name": "医学院",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "004"
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "005"
+        },
+        {
+          "name": "护理学院",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "007"
+        },
+        {
+          "name": "中西医结合学院",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "008"
+        },
+        {
+          "name": "人工智能与信息技术学院",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "009"
+        },
+        {
+          "name": "马克思主义学院·医学人文学院",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "010"
+        },
+        {
+          "name": "中医药文献研究院",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "011"
+        },
+        {
+          "name": "第二临床医学院、第二附属医院（江苏省第二中医院）",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "013"
+        },
+        {
+          "name": "附属南京中医院（南京市中医院）",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "014"
+        },
+        {
+          "name": "第三临床医学院、附属中西医结合医院（江苏省中医药研究院）",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "015"
+        },
+        {
+          "name": "苏州附属医院（苏州市中医医院）",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "017"
+        },
+        {
+          "name": "常州附属医院（常州市中医医院）",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "018"
+        },
+        {
+          "name": "无锡临床医学院、附属无锡医院（无锡市中医医院）",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "019"
+        },
+        {
+          "name": "鼓楼临床医学院（南京鼓楼医院）",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "022"
+        },
+        {
+          "name": "第四临床医学院、附属南京医院（南京市第二医院）",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "028"
+        },
+        {
+          "name": "康缘中药学院",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "032"
+        },
+        {
+          "name": "养老服务与管理学院",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "033"
+        },
+        {
+          "name": "中西医结合临床医学院（常州市第一人民医院）",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "041"
+        },
+        {
+          "name": "南京市第一医院",
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-16T12:00:00+08:00"
+            },
+            {
+              "label": "全日制现场确认与资格初审",
+              "source": {
+                "title": "南京中医药大学2027年全日制博士研究生招生章程",
+                "url": "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-18T09:30:00+08:00",
+              "end": "2026-11-18T16:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南京中医药大学2027年全日制博士研究生招生专业目录",
+            "url": "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+            "publishedAt": "2026-11-06"
+          },
+          "code": "042"
+        }
+      ]
     },
     "cn-168": {
       "notice": {
@@ -27559,9 +29788,833 @@
           },
           "start": "2026-11-01",
           "end": "2026-11-14"
+        },
+        {
+          "label": "硕博连读纸质申请材料提交",
+          "source": {
+            "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+          },
+          "end": "2026-11-14",
+          "kind": "materials"
+        },
+        {
+          "label": "硕博连读及申请审核现场综合考核报到",
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核报到通知",
+            "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+            "publishedAt": "2026-11-20"
+          },
+          "start": "2026-11-25",
+          "end": "2026-11-27",
+          "kind": "review",
+          "note": "每天 08:00–12:00、15:00–18:00 办理。"
+        },
+        {
+          "label": "硕博连读及申请审核现场综合考核缴费",
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核报到通知",
+            "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+            "publishedAt": "2026-11-20"
+          },
+          "end": "2026-11-25T18:00:00+08:00",
+          "kind": "payment"
+        },
+        {
+          "label": "公开招考网报",
+          "source": {
+            "title": "广西医科大学2027年全日制博士研究生招生简章",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241318.html"
+          },
+          "start": "2026-12-10",
+          "end": "2026-12-25"
+        },
+        {
+          "label": "公开招考申请材料上传",
+          "source": {
+            "title": "广西医科大学2027年全日制博士研究生招生简章",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241318.html"
+          },
+          "start": "2026-12-10",
+          "end": "2026-12-25",
+          "kind": "materials"
+        },
+        {
+          "label": "在职医师专业学位网报",
+          "source": {
+            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+            "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+            "publishedAt": "2026-11-27"
+          },
+          "start": "2026-12-01T08:00:00+08:00",
+          "end": "2026-12-15T18:00:00+08:00"
+        },
+        {
+          "label": "在职医师专业学位网上提交材料",
+          "source": {
+            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+            "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+            "publishedAt": "2026-11-27"
+          },
+          "start": "2026-12-01T08:00:00+08:00",
+          "end": "2026-12-15T18:00:00+08:00",
+          "kind": "materials"
+        },
+        {
+          "label": "在职医师专业学位资格审核通过后缴费",
+          "source": {
+            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+            "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+            "publishedAt": "2026-11-27"
+          },
+          "start": "2027-01-06",
+          "end": "2027-01-07",
+          "kind": "payment"
+        },
+        {
+          "label": "在职医师专业学位全国医学博士英语初试",
+          "source": {
+            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+            "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+            "publishedAt": "2026-11-27"
+          },
+          "start": "2027-03-13T08:30:00+08:00",
+          "end": "2027-03-13T11:30:00+08:00",
+          "kind": "review"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "基础医学院",
+          "windows": [
+            {
+              "label": "硕博连读和申请审核网上报名",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "start": "2026-11-01",
+              "end": "2026-11-14"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "end": "2026-11-14",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-26T15:00:00+08:00",
+              "kind": "review",
+              "note": "适用学科及地点见时间安排表。"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-27",
+              "kind": "review",
+              "note": "不同学科或方向的开始时间为 09:00、15:00、15:30、15:40、16:20。具体场次及地点见时间安排表。"
+            }
+          ],
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士招生专业目录",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261030311164717413.pdf"
+          },
+          "code": "001"
+        },
+        {
+          "name": "第一临床医学院",
+          "windows": [
+            {
+              "label": "硕博连读和申请审核网上报名",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "start": "2026-11-01",
+              "end": "2026-11-14"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "end": "2026-11-14",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-26",
+              "kind": "review",
+              "note": "不同学科或方向的开始时间为 08:00、09:00、09:30、10:00、11:00、12:00、12:30、13:00、13:45、14:30、15:00、15:30、16:00、16:30、18:30、19:00。具体场次及地点见时间安排表。"
+            },
+            {
+              "label": "在职医师专业学位网报",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2026-12-01T08:00:00+08:00",
+              "end": "2026-12-15T18:00:00+08:00"
+            },
+            {
+              "label": "在职医师专业学位网上提交材料",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2026-12-01T08:00:00+08:00",
+              "end": "2026-12-15T18:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "在职医师专业学位资格审核通过后缴费",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2027-01-06",
+              "end": "2027-01-07",
+              "kind": "payment"
+            },
+            {
+              "label": "在职医师专业学位全国医学博士英语初试",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2027-03-13T08:30:00+08:00",
+              "end": "2027-03-13T11:30:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士招生专业目录",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261030311164717413.pdf"
+          },
+          "code": "002"
+        },
+        {
+          "name": "肿瘤医学院",
+          "windows": [
+            {
+              "label": "硕博连读和申请审核网上报名",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "start": "2026-11-01",
+              "end": "2026-11-14"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "end": "2026-11-14",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-27T08:00:00+08:00",
+              "end": "2026-11-27T12:00:00+08:00",
+              "kind": "review",
+              "note": "适用学科及地点见时间安排表。"
+            },
+            {
+              "label": "在职医师专业学位网报",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2026-12-01T08:00:00+08:00",
+              "end": "2026-12-15T18:00:00+08:00"
+            },
+            {
+              "label": "在职医师专业学位网上提交材料",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2026-12-01T08:00:00+08:00",
+              "end": "2026-12-15T18:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "在职医师专业学位资格审核通过后缴费",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2027-01-06",
+              "end": "2027-01-07",
+              "kind": "payment"
+            },
+            {
+              "label": "在职医师专业学位全国医学博士英语初试",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2027-03-13T08:30:00+08:00",
+              "end": "2027-03-13T11:30:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士招生专业目录",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261030311164717413.pdf"
+          },
+          "code": "003"
+        },
+        {
+          "name": "口腔医学院",
+          "windows": [
+            {
+              "label": "硕博连读和申请审核网上报名",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "start": "2026-11-01",
+              "end": "2026-11-14"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "end": "2026-11-14",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-26",
+              "kind": "review",
+              "note": "不同学科或方向的开始时间为 08:30、14:30。具体场次及地点见时间安排表。"
+            },
+            {
+              "label": "在职医师专业学位网报",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2026-12-01T08:00:00+08:00",
+              "end": "2026-12-15T18:00:00+08:00"
+            },
+            {
+              "label": "在职医师专业学位网上提交材料",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2026-12-01T08:00:00+08:00",
+              "end": "2026-12-15T18:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "在职医师专业学位资格审核通过后缴费",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2027-01-06",
+              "end": "2027-01-07",
+              "kind": "payment"
+            },
+            {
+              "label": "在职医师专业学位全国医学博士英语初试",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2027-03-13T08:30:00+08:00",
+              "end": "2027-03-13T11:30:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士招生专业目录",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261030311164717413.pdf"
+          },
+          "code": "004"
+        },
+        {
+          "name": "公共卫生学院",
+          "windows": [
+            {
+              "label": "硕博连读和申请审核网上报名",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "start": "2026-11-01",
+              "end": "2026-11-14"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "end": "2026-11-14",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-26T15:00:00+08:00",
+              "end": "2026-11-26T18:00:00+08:00",
+              "kind": "review",
+              "note": "适用学科及地点见时间安排表。"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-27T08:30:00+08:00",
+              "end": "2026-11-27T12:00:00+08:00",
+              "kind": "review",
+              "note": "适用学科及地点见时间安排表。"
+            }
+          ],
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士招生专业目录",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261030311164717413.pdf"
+          },
+          "code": "005"
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "硕博连读和申请审核网上报名",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "start": "2026-11-01",
+              "end": "2026-11-14"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "end": "2026-11-14",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-26",
+              "kind": "review",
+              "note": "不同学科或方向的开始时间为 15:00、16:00、16:30、17:00。具体场次及地点见时间安排表。"
+            }
+          ],
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士招生专业目录",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261030311164717413.pdf"
+          },
+          "code": "006"
+        },
+        {
+          "name": "护理学院",
+          "windows": [
+            {
+              "label": "硕博连读和申请审核网上报名",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "start": "2026-11-01",
+              "end": "2026-11-14"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "end": "2026-11-14",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-27T08:00:00+08:00",
+              "kind": "review",
+              "note": "适用学科及地点见时间安排表。"
+            }
+          ],
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士招生专业目录",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261030311164717413.pdf"
+          },
+          "code": "007"
+        },
+        {
+          "name": "信息与管理学院",
+          "windows": [
+            {
+              "label": "硕博连读和申请审核网上报名",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "start": "2026-11-01",
+              "end": "2026-11-14"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "end": "2026-11-14",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-26T09:00:00+08:00",
+              "kind": "review",
+              "note": "适用学科及地点见时间安排表。"
+            }
+          ],
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士招生专业目录",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261030311164717413.pdf"
+          },
+          "code": "009"
+        },
+        {
+          "name": "第二临床医学院",
+          "windows": [
+            {
+              "label": "硕博连读和申请审核网上报名",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "start": "2026-11-01",
+              "end": "2026-11-14"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "end": "2026-11-14",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-25T14:30:00+08:00",
+              "kind": "review",
+              "note": "适用学科及地点见时间安排表。"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-26",
+              "kind": "review",
+              "note": "不同学科或方向的开始时间为 14:00、14:30、15:00、15:30。具体场次及地点见时间安排表。"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-27T09:00:00+08:00",
+              "kind": "review",
+              "note": "适用学科及地点见时间安排表。"
+            },
+            {
+              "label": "在职医师专业学位网报",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2026-12-01T08:00:00+08:00",
+              "end": "2026-12-15T18:00:00+08:00"
+            },
+            {
+              "label": "在职医师专业学位网上提交材料",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2026-12-01T08:00:00+08:00",
+              "end": "2026-12-15T18:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "在职医师专业学位资格审核通过后缴费",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2027-01-06",
+              "end": "2027-01-07",
+              "kind": "payment"
+            },
+            {
+              "label": "在职医师专业学位全国医学博士英语初试",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
+                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2027-03-13T08:30:00+08:00",
+              "end": "2027-03-13T11:30:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士招生专业目录",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261030311164717413.pdf"
+          },
+          "code": "010"
+        },
+        {
+          "name": "武鸣临床医学院",
+          "windows": [
+            {
+              "label": "硕博连读和申请审核网上报名",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "start": "2026-11-01",
+              "end": "2026-11-14"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "end": "2026-11-14",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-26T09:00:00+08:00",
+              "end": "2026-11-26T10:00:00+08:00",
+              "kind": "review",
+              "note": "适用学科及地点见时间安排表。"
+            }
+          ],
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士招生专业目录",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261030311164717413.pdf"
+          },
+          "code": "011"
+        },
+        {
+          "name": "再生医学与医用生物资源开发应用省部共建协同创新中心",
+          "windows": [
+            {
+              "label": "硕博连读和申请审核网上报名",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "start": "2026-11-01",
+              "end": "2026-11-14"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "end": "2026-11-14",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-26T10:00:00+08:00",
+              "end": "2026-11-26T12:00:00+08:00",
+              "kind": "review",
+              "note": "适用学科及地点见时间安排表。"
+            }
+          ],
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士招生专业目录",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261030311164717413.pdf"
+          },
+          "code": "041"
+        },
+        {
+          "name": "靶向肿瘤学实验室",
+          "windows": [
+            {
+              "label": "硕博连读和申请审核网上报名",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "start": "2026-11-01",
+              "end": "2026-11-14"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "end": "2026-11-14",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-26T18:00:00+08:00",
+              "end": "2026-11-26T22:00:00+08:00",
+              "kind": "review",
+              "note": "适用学科及地点见时间安排表。"
+            }
+          ],
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士招生专业目录",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261030311164717413.pdf"
+          },
+          "code": "042"
+        },
+        {
+          "name": "生命科学研究院",
+          "windows": [
+            {
+              "label": "硕博连读和申请审核网上报名",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "start": "2026-11-01",
+              "end": "2026-11-14"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+              },
+              "end": "2026-11-14",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请审核现场综合考核",
+              "source": {
+                "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核时间安排表",
+                "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-27T09:00:00+08:00",
+              "end": "2026-11-27T12:00:00+08:00",
+              "kind": "review",
+              "note": "适用学科及地点见时间安排表。"
+            }
+          ],
+          "source": {
+            "title": "广西医科大学2027年硕博连读及申请审核博士招生专业目录",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261030311164717413.pdf"
+          },
+          "code": "064"
+        }
+      ]
     },
     "cn-546": {
       "windows": [
@@ -27618,7 +30671,600 @@
           "end": "2026-12-14T17:00:00+08:00"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "化学工程学院",
+          "windows": [
+            {
+              "label": "申请考核网报及缴费",
+              "source": {
+                "title": "001化学工程学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/025bcec5-3362-4ed6-bd18-51830711e744.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质材料提交",
+              "source": {
+                "title": "001化学工程学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/025bcec5-3362-4ed6-bd18-51830711e744.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials",
+              "note": "须在正常工作日提交。"
+            },
+            {
+              "label": "申请考核学术型普通博士综合素质考核",
+              "source": {
+                "title": "001化学工程学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/025bcec5-3362-4ed6-bd18-51830711e744.pdf"
+              },
+              "start": "2027-01-05",
+              "end": "2027-01-14",
+              "kind": "review",
+              "note": "具体时间、地点及面试形式另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核其他类别综合素质考核",
+              "source": {
+                "title": "001化学工程学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/025bcec5-3362-4ed6-bd18-51830711e744.pdf"
+              },
+              "kind": "review",
+              "note": "专业学位博士、科研经费博士及其他专项类别预计于 2027 年 5 月考核。",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读网报及缴费",
+              "source": {
+                "title": "001化学工程学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/6be484f9-dffa-4797-8bfc-3ce813881010.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读纸质材料提交",
+              "source": {
+                "title": "001化学工程学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/6be484f9-dffa-4797-8bfc-3ce813881010.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials",
+              "note": "须在正常工作日提交。"
+            },
+            {
+              "label": "硕博连读普通博士综合素质考核",
+              "source": {
+                "title": "001化学工程学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/6be484f9-dffa-4797-8bfc-3ce813881010.pdf"
+              },
+              "start": "2027-01-05",
+              "end": "2027-01-14",
+              "kind": "review",
+              "note": "具体时间、地点及面试形式另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读其他类别综合素质考核",
+              "source": {
+                "title": "001化学工程学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/6be484f9-dffa-4797-8bfc-3ce813881010.pdf"
+              },
+              "kind": "review",
+              "note": "科研经费博士及其他专项类别预计于 2027 年 5 月考核。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "北京化工大学2027年各招生单位博士研究生招生工作实施细则",
+            "url": "https://graduate.buct.edu.cn/2026/1113/c1392a224408/page.htm"
+          },
+          "code": "001"
+        },
+        {
+          "name": "材料科学与工程学院",
+          "windows": [
+            {
+              "label": "申请考核网报及缴费",
+              "source": {
+                "title": "002材料科学与工程学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/459133b9-b666-47aa-9929-5461b07fdd0d.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质材料提交",
+              "source": {
+                "title": "002材料科学与工程学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/459133b9-b666-47aa-9929-5461b07fdd0d.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials",
+              "note": "须在正常工作日提交。"
+            },
+            {
+              "label": "硕博连读网报及缴费",
+              "source": {
+                "title": "002材料科学与工程学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/6b430eb5-9c14-4e9b-af09-7cc25cf627dd.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读纸质材料提交",
+              "source": {
+                "title": "002材料科学与工程学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/6b430eb5-9c14-4e9b-af09-7cc25cf627dd.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials",
+              "note": "须在正常工作日提交。"
+            },
+            {
+              "label": "申请考核综合素质考核",
+              "source": {
+                "title": "002材料科学与工程学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/459133b9-b666-47aa-9929-5461b07fdd0d.pdf"
+              },
+              "kind": "review",
+              "note": "具体时间和地点由院系另行通知。"
+            },
+            {
+              "label": "硕博连读综合素质考核",
+              "source": {
+                "title": "002材料科学与工程学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/6b430eb5-9c14-4e9b-af09-7cc25cf627dd.pdf"
+              },
+              "kind": "review",
+              "note": "具体时间和地点由院系另行通知。"
+            }
+          ],
+          "source": {
+            "title": "北京化工大学2027年各招生单位博士研究生招生工作实施细则",
+            "url": "https://graduate.buct.edu.cn/2026/1113/c1392a224408/page.htm"
+          },
+          "code": "002"
+        },
+        {
+          "name": "机电工程学院",
+          "windows": [
+            {
+              "label": "申请考核网报及缴费",
+              "source": {
+                "title": "003机电工程学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/db474ede-87e3-4795-9fc9-454ba6948a6d.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质材料提交",
+              "source": {
+                "title": "003机电工程学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/db474ede-87e3-4795-9fc9-454ba6948a6d.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials",
+              "note": "须在正常工作日提交。"
+            },
+            {
+              "label": "申请考核综合考核",
+              "source": {
+                "title": "003机电工程学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/db474ede-87e3-4795-9fc9-454ba6948a6d.pdf"
+              },
+              "kind": "review",
+              "note": "预计于 2027 年 5 月前完成，具体安排另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读网报及缴费",
+              "source": {
+                "title": "003机电工程学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/3f5a2798-5c85-4040-a7f1-92fb77f8782a.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读纸质材料提交",
+              "source": {
+                "title": "003机电工程学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/3f5a2798-5c85-4040-a7f1-92fb77f8782a.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials",
+              "note": "须在正常工作日提交。"
+            },
+            {
+              "label": "硕博连读综合考核",
+              "source": {
+                "title": "003机电工程学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/3f5a2798-5c85-4040-a7f1-92fb77f8782a.pdf"
+              },
+              "kind": "review",
+              "note": "预计于 2027 年 5 月前完成，具体安排另行通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "北京化工大学2027年各招生单位博士研究生招生工作实施细则",
+            "url": "https://graduate.buct.edu.cn/2026/1113/c1392a224408/page.htm"
+          },
+          "code": "003"
+        },
+        {
+          "name": "信息科学与技术学院",
+          "windows": [
+            {
+              "label": "申请考核网报及缴费",
+              "source": {
+                "title": "004信息科学与技术学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/16f00c92-7708-42a8-baa0-1c60e5da714c.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质材料提交",
+              "source": {
+                "title": "004信息科学与技术学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/16f00c92-7708-42a8-baa0-1c60e5da714c.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials",
+              "note": "须在正常工作日提交。"
+            },
+            {
+              "label": "硕博连读网报及缴费",
+              "source": {
+                "title": "004信息科学与技术学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/bf7a72d5-5712-4c88-b558-3f94fab76d2c.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读纸质材料提交",
+              "source": {
+                "title": "004信息科学与技术学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/bf7a72d5-5712-4c88-b558-3f94fab76d2c.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials",
+              "note": "须在正常工作日提交。"
+            },
+            {
+              "label": "申请考核综合素质考核",
+              "source": {
+                "title": "004信息科学与技术学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/16f00c92-7708-42a8-baa0-1c60e5da714c.pdf"
+              },
+              "kind": "review",
+              "note": "具体时间和地点由院系另行通知。"
+            },
+            {
+              "label": "硕博连读综合素质考核",
+              "source": {
+                "title": "004信息科学与技术学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/bf7a72d5-5712-4c88-b558-3f94fab76d2c.pdf"
+              },
+              "kind": "review",
+              "note": "具体时间和地点由院系另行通知。"
+            }
+          ],
+          "source": {
+            "title": "北京化工大学2027年各招生单位博士研究生招生工作实施细则",
+            "url": "https://graduate.buct.edu.cn/2026/1113/c1392a224408/page.htm"
+          },
+          "code": "004"
+        },
+        {
+          "name": "经济管理学院",
+          "windows": [
+            {
+              "label": "申请考核网报及缴费",
+              "source": {
+                "title": "005经济管理学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/26afe7f2-9f04-4253-b318-083277336b1f.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质材料提交",
+              "source": {
+                "title": "005经济管理学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/26afe7f2-9f04-4253-b318-083277336b1f.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "申请考核材料初审名单公示",
+              "source": {
+                "title": "005经济管理学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/26afe7f2-9f04-4253-b318-083277336b1f.pdf"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "学院将在该日期前公示通过初审名单。"
+            },
+            {
+              "label": "申请考核综合考核",
+              "source": {
+                "title": "005经济管理学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/26afe7f2-9f04-4253-b318-083277336b1f.pdf"
+              },
+              "kind": "review",
+              "note": "预计于 2027 年 5 月前完成，具体安排另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读网报及缴费",
+              "source": {
+                "title": "005经济管理学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/25ff7063-051a-4460-862f-f18bf1176a24.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读纸质材料提交",
+              "source": {
+                "title": "005经济管理学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/25ff7063-051a-4460-862f-f18bf1176a24.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读材料初审名单公示",
+              "source": {
+                "title": "005经济管理学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/25ff7063-051a-4460-862f-f18bf1176a24.pdf"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "学院将在该日期前公示通过初审名单。"
+            },
+            {
+              "label": "硕博连读综合考核",
+              "source": {
+                "title": "005经济管理学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/25ff7063-051a-4460-862f-f18bf1176a24.pdf"
+              },
+              "kind": "review",
+              "note": "预计于 2027 年 5 月前完成，具体安排另行通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "北京化工大学2027年各招生单位博士研究生招生工作实施细则",
+            "url": "https://graduate.buct.edu.cn/2026/1113/c1392a224408/page.htm"
+          },
+          "code": "005"
+        },
+        {
+          "name": "化学学院",
+          "windows": [
+            {
+              "label": "申请考核网报及缴费",
+              "source": {
+                "title": "006化学学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/3e662344-817a-4272-8bde-361e0d66ade7.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质材料提交",
+              "source": {
+                "title": "006化学学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/3e662344-817a-4272-8bde-361e0d66ade7.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials",
+              "note": "须在正常工作日提交。"
+            },
+            {
+              "label": "硕博连读网报及缴费",
+              "source": {
+                "title": "006化学学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/fed623ed-30a0-4ee9-a00c-6cb66b49a43d.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读纸质材料提交",
+              "source": {
+                "title": "006化学学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/fed623ed-30a0-4ee9-a00c-6cb66b49a43d.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials",
+              "note": "须在正常工作日提交。"
+            },
+            {
+              "label": "申请考核综合素质考核",
+              "source": {
+                "title": "006化学学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/3e662344-817a-4272-8bde-361e0d66ade7.pdf"
+              },
+              "kind": "review",
+              "note": "具体时间和地点由院系另行通知。"
+            },
+            {
+              "label": "硕博连读综合素质考核",
+              "source": {
+                "title": "006化学学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/fed623ed-30a0-4ee9-a00c-6cb66b49a43d.pdf"
+              },
+              "kind": "review",
+              "note": "具体时间和地点由院系另行通知。"
+            }
+          ],
+          "source": {
+            "title": "北京化工大学2027年各招生单位博士研究生招生工作实施细则",
+            "url": "https://graduate.buct.edu.cn/2026/1113/c1392a224408/page.htm"
+          },
+          "code": "006"
+        },
+        {
+          "name": "生命科学与技术学院",
+          "windows": [
+            {
+              "label": "申请考核网报及缴费",
+              "source": {
+                "title": "007生命科学与技术学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/65c02244-568e-4c14-9a73-501ae9d8ea75.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质材料提交",
+              "source": {
+                "title": "007生命科学与技术学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/65c02244-568e-4c14-9a73-501ae9d8ea75.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "申请考核综合考核",
+              "source": {
+                "title": "007生命科学与技术学院2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/65c02244-568e-4c14-9a73-501ae9d8ea75.pdf"
+              },
+              "kind": "review",
+              "note": "预计于 2027 年 5 月前完成，具体安排另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读网报及缴费",
+              "source": {
+                "title": "007生命科学与技术学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/20c1dbdc-45f8-48c8-bdb1-db4b76227fb3.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读纸质材料提交",
+              "source": {
+                "title": "007生命科学与技术学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/20c1dbdc-45f8-48c8-bdb1-db4b76227fb3.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读综合考核",
+              "source": {
+                "title": "007生命科学与技术学院2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/20c1dbdc-45f8-48c8-bdb1-db4b76227fb3.pdf"
+              },
+              "kind": "review",
+              "note": "预计于 2027 年 5 月前完成，具体安排另行通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "北京化工大学2027年各招生单位博士研究生招生工作实施细则",
+            "url": "https://graduate.buct.edu.cn/2026/1113/c1392a224408/page.htm"
+          },
+          "code": "007"
+        },
+        {
+          "name": "软物质科学与工程高精尖创新中心",
+          "windows": [
+            {
+              "label": "申请考核网报及缴费",
+              "source": {
+                "title": "012软物质科学与工程高精尖创新中心2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/c812521d-fd0d-4597-8bb1-7b3ad7887c8d.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质材料提交",
+              "source": {
+                "title": "012软物质科学与工程高精尖创新中心2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/c812521d-fd0d-4597-8bb1-7b3ad7887c8d.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials",
+              "note": "须在正常工作日提交。"
+            },
+            {
+              "label": "硕博连读网报及缴费",
+              "source": {
+                "title": "012软物质科学与工程高精尖创新中心2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/98b6be18-79e2-4283-9f9d-98f9944e6e53.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00"
+            },
+            {
+              "label": "硕博连读纸质材料提交",
+              "source": {
+                "title": "012软物质科学与工程高精尖创新中心2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/98b6be18-79e2-4283-9f9d-98f9944e6e53.pdf"
+              },
+              "start": "2026-11-23T09:00:00+08:00",
+              "end": "2026-12-14T17:00:00+08:00",
+              "kind": "materials",
+              "note": "须在正常工作日提交。"
+            },
+            {
+              "label": "申请考核综合素质考核",
+              "source": {
+                "title": "012软物质科学与工程高精尖创新中心2027年“申请-考核”制招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/c812521d-fd0d-4597-8bb1-7b3ad7887c8d.pdf"
+              },
+              "kind": "review",
+              "note": "具体时间和地点由院系另行通知。"
+            },
+            {
+              "label": "硕博连读综合素质考核",
+              "source": {
+                "title": "012软物质科学与工程高精尖创新中心2027年“硕博连读”招收博士研究生工作实施细则",
+                "url": "https://graduate.buct.edu.cn/_upload/article/files/b2/bf/073039464b07903ec25297769bd8/98b6be18-79e2-4283-9f9d-98f9944e6e53.pdf"
+              },
+              "kind": "review",
+              "note": "具体时间和地点由院系另行通知。"
+            }
+          ],
+          "source": {
+            "title": "北京化工大学2027年各招生单位博士研究生招生工作实施细则",
+            "url": "https://graduate.buct.edu.cn/2026/1113/c1392a224408/page.htm"
+          },
+          "code": "012"
+        }
+      ]
     },
     "cn-557": {
       "notice": {
@@ -29204,16 +32850,382 @@
       },
       "windows": [
         {
-          "label": "网上报名",
+          "label": "博士研究生研招网报名及缴费",
           "source": {
             "title": "燕山大学2027年博士学位研究生招生简章",
             "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
           },
           "start": "2026-11-13",
           "end": "2027-01-03"
+        },
+        {
+          "label": "各类型考生纸质及电子材料交至报考学院",
+          "source": {
+            "title": "燕山大学2027年博士学位研究生招生简章",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+          },
+          "end": "2027-01-03",
+          "kind": "materials"
+        },
+        {
+          "label": "科研经费博士研究生专项计划网报",
+          "source": {
+            "title": "燕山大学2027年科研经费博士研究生专项计划博士招生简章",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7116.htm"
+          },
+          "start": "2026-11-13",
+          "end": "2027-01-03",
+          "note": "专项简章规定报考流程和资格审核按学校博士招生简章执行。"
+        },
+        {
+          "label": "少数民族高层次骨干人才计划网报",
+          "source": {
+            "title": "燕山大学2027年少数民族高层次骨干人才计划博士招生简章",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7117.htm"
+          },
+          "start": "2026-11-13",
+          "end": "2027-01-03",
+          "note": "专项简章规定报考流程和资格审核按学校博士招生简章执行。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "机械工程学院",
+          "windows": [
+            {
+              "label": "博士研究生研招网报名及缴费",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2027-01-03"
+            },
+            {
+              "label": "各类型考生纸质及电子材料交至报考学院",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "end": "2027-01-03",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "燕山大学2027年博士研究生招生专业目录",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7118.htm"
+          },
+          "code": "001"
+        },
+        {
+          "name": "材料科学与工程学院",
+          "windows": [
+            {
+              "label": "博士研究生研招网报名及缴费",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2027-01-03"
+            },
+            {
+              "label": "各类型考生纸质及电子材料交至报考学院",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "end": "2027-01-03",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "燕山大学2027年博士研究生招生专业目录",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7118.htm"
+          },
+          "code": "002"
+        },
+        {
+          "name": "电气工程学院",
+          "windows": [
+            {
+              "label": "博士研究生研招网报名及缴费",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2027-01-03"
+            },
+            {
+              "label": "各类型考生纸质及电子材料交至报考学院",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "end": "2027-01-03",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "燕山大学2027年博士研究生招生专业目录",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7118.htm"
+          },
+          "code": "003"
+        },
+        {
+          "name": "信息科学与工程学院",
+          "windows": [
+            {
+              "label": "博士研究生研招网报名及缴费",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2027-01-03"
+            },
+            {
+              "label": "各类型考生纸质及电子材料交至报考学院",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "end": "2027-01-03",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "燕山大学2027年博士研究生招生专业目录",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7118.htm"
+          },
+          "code": "004"
+        },
+        {
+          "name": "经济管理学院",
+          "windows": [
+            {
+              "label": "博士研究生研招网报名及缴费",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2027-01-03"
+            },
+            {
+              "label": "各类型考生纸质及电子材料交至报考学院",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "end": "2027-01-03",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "燕山大学2027年博士研究生招生专业目录",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7118.htm"
+          },
+          "code": "005"
+        },
+        {
+          "name": "建筑工程与力学学院",
+          "windows": [
+            {
+              "label": "博士研究生研招网报名及缴费",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2027-01-03"
+            },
+            {
+              "label": "各类型考生纸质及电子材料交至报考学院",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "end": "2027-01-03",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "燕山大学2027年博士研究生招生专业目录",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7118.htm"
+          },
+          "code": "006"
+        },
+        {
+          "name": "理学院",
+          "windows": [
+            {
+              "label": "博士研究生研招网报名及缴费",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2027-01-03"
+            },
+            {
+              "label": "各类型考生纸质及电子材料交至报考学院",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "end": "2027-01-03",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "燕山大学2027年博士研究生招生专业目录",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7118.htm"
+          },
+          "code": "007"
+        },
+        {
+          "name": "文法学院",
+          "windows": [
+            {
+              "label": "博士研究生研招网报名及缴费",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2027-01-03"
+            },
+            {
+              "label": "各类型考生纸质及电子材料交至报考学院",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "end": "2027-01-03",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "燕山大学2027年博士研究生招生专业目录",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7118.htm"
+          },
+          "code": "008"
+        },
+        {
+          "name": "环境与化学工程学院",
+          "windows": [
+            {
+              "label": "博士研究生研招网报名及缴费",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2027-01-03"
+            },
+            {
+              "label": "各类型考生纸质及电子材料交至报考学院",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "end": "2027-01-03",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "燕山大学2027年博士研究生招生专业目录",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7118.htm"
+          },
+          "code": "011"
+        },
+        {
+          "name": "车辆与能源学院",
+          "windows": [
+            {
+              "label": "博士研究生研招网报名及缴费",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2027-01-03"
+            },
+            {
+              "label": "各类型考生纸质及电子材料交至报考学院",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "end": "2027-01-03",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "燕山大学2027年博士研究生招生专业目录",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7118.htm"
+          },
+          "code": "012"
+        },
+        {
+          "name": "艺术与设计学院",
+          "windows": [
+            {
+              "label": "博士研究生研招网报名及缴费",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2027-01-03"
+            },
+            {
+              "label": "各类型考生纸质及电子材料交至报考学院",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "end": "2027-01-03",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "燕山大学2027年博士研究生招生专业目录",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7118.htm"
+          },
+          "code": "013"
+        },
+        {
+          "name": "人工智能学院",
+          "windows": [
+            {
+              "label": "博士研究生研招网报名及缴费",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2027-01-03"
+            },
+            {
+              "label": "各类型考生纸质及电子材料交至报考学院",
+              "source": {
+                "title": "燕山大学2027年博士学位研究生招生简章",
+                "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+              },
+              "end": "2027-01-03",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "燕山大学2027年博士研究生招生专业目录",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7118.htm"
+          },
+          "code": "021"
+        }
+      ]
     },
     "cn-661": {
       "notice": {
@@ -32507,6 +36519,38 @@
           "end": "2026-11-18"
         },
         {
+          "label": "全日制网报通过后缴纳报名费",
+          "source": {
+            "title": "福建医科大学2027年招收全日制博士研究生简章",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+          },
+          "start": "2026-11-23",
+          "end": "2026-11-25",
+          "kind": "payment"
+        },
+        {
+          "label": "全日制学院资格评审",
+          "source": {
+            "title": "福建医科大学2027年招收全日制博士研究生简章",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+          },
+          "start": "2026-11-27",
+          "end": "2026-12-03",
+          "kind": "review"
+        },
+        {
+          "label": "全日制现场综合考核",
+          "source": {
+            "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+            "publishedAt": "2026-12-04"
+          },
+          "start": "2026-12-09",
+          "end": "2026-12-11",
+          "kind": "review",
+          "note": "各面试小组另行通知具体场次。"
+        },
+        {
           "label": "在职医师专业学位网上报名",
           "source": {
             "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
@@ -32514,9 +36558,1106 @@
           },
           "start": "2026-12-01",
           "end": "2027-01-04"
+        },
+        {
+          "label": "在职医师专业学位网报通过后缴纳报名费",
+          "source": {
+            "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+          },
+          "start": "2027-01-07",
+          "end": "2027-01-11",
+          "kind": "payment"
+        },
+        {
+          "label": "在职医师专业学位复试",
+          "source": {
+            "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+          },
+          "kind": "review",
+          "note": "拟于 2027 年 4 至 5 月由各学院组织。",
+          "tentative": true
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "基础医学院",
+          "windows": [
+            {
+              "label": "全日制网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-18"
+            },
+            {
+              "label": "全日制网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-23",
+              "end": "2026-11-25",
+              "kind": "payment"
+            },
+            {
+              "label": "全日制学院资格评审",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "全日制现场综合考核",
+              "source": {
+                "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "各面试小组另行通知具体场次。"
+            },
+            {
+              "label": "在职医师专业学位网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-01-04"
+            },
+            {
+              "label": "在职医师专业学位网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2027-01-07",
+              "end": "2027-01-11",
+              "kind": "payment"
+            },
+            {
+              "label": "在职医师专业学位复试",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "kind": "review",
+              "note": "拟于 2027 年 4 至 5 月由各学院组织。",
+              "tentative": true
+            },
+            {
+              "label": "全日制院系申请考核细则",
+              "source": {
+                "title": "福建医科大学基础医学院博士研究生申请考核实施细则",
+                "url": "https://bms.fjmu.edu.cn/2026/1109/c8398a221285/page.htm"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建医科大学2027年全日制博士招生公告（一）及各学院实施细则",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2437a221256/page.htm"
+          },
+          "code": "001"
+        },
+        {
+          "name": "公共卫生学院",
+          "windows": [
+            {
+              "label": "全日制网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-18"
+            },
+            {
+              "label": "全日制网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-23",
+              "end": "2026-11-25",
+              "kind": "payment"
+            },
+            {
+              "label": "全日制学院资格评审",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "全日制现场综合考核",
+              "source": {
+                "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "各面试小组另行通知具体场次。"
+            },
+            {
+              "label": "全日制院系申请考核细则",
+              "source": {
+                "title": "福建医科大学公共卫生学院博士研究生申请考核实施细则",
+                "url": "https://www.fjmu.edu.cn/ggwsxy/2026/1109/c3016a221274/page.htm"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建医科大学2027年全日制博士招生公告（一）及各学院实施细则",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2437a221256/page.htm"
+          },
+          "code": "002"
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "全日制网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-18"
+            },
+            {
+              "label": "全日制网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-23",
+              "end": "2026-11-25",
+              "kind": "payment"
+            },
+            {
+              "label": "全日制学院资格评审",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "全日制现场综合考核",
+              "source": {
+                "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "各面试小组另行通知具体场次。"
+            },
+            {
+              "label": "全日制院系申请考核细则",
+              "source": {
+                "title": "福建医科大学药学院博士研究生申请考核实施细则",
+                "url": "https://yxy.fjmu.edu.cn/2026/1109/c2837a221311/page.htm"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建医科大学2027年全日制博士招生公告（一）及各学院实施细则",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2437a221256/page.htm"
+          },
+          "code": "003"
+        },
+        {
+          "name": "护理学院",
+          "windows": [
+            {
+              "label": "全日制网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-18"
+            },
+            {
+              "label": "全日制网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-23",
+              "end": "2026-11-25",
+              "kind": "payment"
+            },
+            {
+              "label": "全日制学院资格评审",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "全日制现场综合考核",
+              "source": {
+                "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "各面试小组另行通知具体场次。"
+            },
+            {
+              "label": "全日制院系申请考核细则",
+              "source": {
+                "title": "福建医科大学护理学院博士研究生申请考核实施细则",
+                "url": "https://www.fjmu.edu.cn/hlxy/2026/1106/c8038a221244/page.htm"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建医科大学2027年全日制博士招生公告（一）及各学院实施细则",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2437a221256/page.htm"
+          },
+          "code": "004"
+        },
+        {
+          "name": "口腔医学院",
+          "windows": [
+            {
+              "label": "全日制网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-18"
+            },
+            {
+              "label": "全日制网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-23",
+              "end": "2026-11-25",
+              "kind": "payment"
+            },
+            {
+              "label": "全日制学院资格评审",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "全日制现场综合考核",
+              "source": {
+                "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "各面试小组另行通知具体场次。"
+            },
+            {
+              "label": "在职医师专业学位网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-01-04"
+            },
+            {
+              "label": "在职医师专业学位网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2027-01-07",
+              "end": "2027-01-11",
+              "kind": "payment"
+            },
+            {
+              "label": "在职医师专业学位复试",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "kind": "review",
+              "note": "拟于 2027 年 4 至 5 月由各学院组织。",
+              "tentative": true
+            },
+            {
+              "label": "全日制院系申请考核细则",
+              "source": {
+                "title": "福建医科大学口腔医学院博士研究生申请考核实施细则",
+                "url": "https://www.fjkqyy.com/show/7774.html"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建医科大学2027年全日制博士招生公告（一）及各学院实施细则",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2437a221256/page.htm"
+          },
+          "code": "005"
+        },
+        {
+          "name": "医学技术与工程学院",
+          "windows": [
+            {
+              "label": "全日制网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-18"
+            },
+            {
+              "label": "全日制网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-23",
+              "end": "2026-11-25",
+              "kind": "payment"
+            },
+            {
+              "label": "全日制学院资格评审",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "全日制现场综合考核",
+              "source": {
+                "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "各面试小组另行通知具体场次。"
+            }
+          ],
+          "source": {
+            "title": "福建医科大学2027年全日制博士招生公告（一）及各学院实施细则",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2437a221256/page.htm"
+          },
+          "code": "006"
+        },
+        {
+          "name": "第一临床医学院",
+          "windows": [
+            {
+              "label": "全日制网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-18"
+            },
+            {
+              "label": "全日制网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-23",
+              "end": "2026-11-25",
+              "kind": "payment"
+            },
+            {
+              "label": "全日制学院资格评审",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "全日制现场综合考核",
+              "source": {
+                "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "各面试小组另行通知具体场次。"
+            },
+            {
+              "label": "在职医师专业学位网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-01-04"
+            },
+            {
+              "label": "在职医师专业学位网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2027-01-07",
+              "end": "2027-01-11",
+              "kind": "payment"
+            },
+            {
+              "label": "在职医师专业学位复试",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "kind": "review",
+              "note": "拟于 2027 年 4 至 5 月由各学院组织。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "福建医科大学2027年全日制博士招生公告（一）及各学院实施细则",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2437a221256/page.htm"
+          },
+          "code": "008"
+        },
+        {
+          "name": "第二临床医学院",
+          "windows": [
+            {
+              "label": "全日制网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-18"
+            },
+            {
+              "label": "全日制网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-23",
+              "end": "2026-11-25",
+              "kind": "payment"
+            },
+            {
+              "label": "全日制学院资格评审",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "全日制现场综合考核",
+              "source": {
+                "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "各面试小组另行通知具体场次。"
+            },
+            {
+              "label": "在职医师专业学位网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-01-04"
+            },
+            {
+              "label": "在职医师专业学位网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2027-01-07",
+              "end": "2027-01-11",
+              "kind": "payment"
+            },
+            {
+              "label": "在职医师专业学位复试",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "kind": "review",
+              "note": "拟于 2027 年 4 至 5 月由各学院组织。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "福建医科大学2027年全日制博士招生公告（一）及各学院实施细则",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2437a221256/page.htm"
+          },
+          "code": "009"
+        },
+        {
+          "name": "协和临床医学院",
+          "windows": [
+            {
+              "label": "全日制网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-18"
+            },
+            {
+              "label": "全日制网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-23",
+              "end": "2026-11-25",
+              "kind": "payment"
+            },
+            {
+              "label": "全日制学院资格评审",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "全日制现场综合考核",
+              "source": {
+                "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "各面试小组另行通知具体场次。"
+            },
+            {
+              "label": "在职医师专业学位网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-01-04"
+            },
+            {
+              "label": "在职医师专业学位网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2027-01-07",
+              "end": "2027-01-11",
+              "kind": "payment"
+            },
+            {
+              "label": "在职医师专业学位复试",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "kind": "review",
+              "note": "拟于 2027 年 4 至 5 月由各学院组织。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "福建医科大学2027年全日制博士招生公告（一）及各学院实施细则",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2437a221256/page.htm"
+          },
+          "code": "010"
+        },
+        {
+          "name": "省立临床医学院",
+          "windows": [
+            {
+              "label": "全日制网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-18"
+            },
+            {
+              "label": "全日制网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-23",
+              "end": "2026-11-25",
+              "kind": "payment"
+            },
+            {
+              "label": "全日制学院资格评审",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "全日制现场综合考核",
+              "source": {
+                "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "各面试小组另行通知具体场次。"
+            },
+            {
+              "label": "在职医师专业学位网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-01-04"
+            },
+            {
+              "label": "在职医师专业学位网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2027-01-07",
+              "end": "2027-01-11",
+              "kind": "payment"
+            },
+            {
+              "label": "在职医师专业学位复试",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "kind": "review",
+              "note": "拟于 2027 年 4 至 5 月由各学院组织。",
+              "tentative": true
+            },
+            {
+              "label": "全日制院系申请考核细则",
+              "source": {
+                "title": "福建医科大学省立临床医学院博士研究生申请考核实施细则",
+                "url": "https://www.fjsl.com.cn/info/5191/128511.htm"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建医科大学2027年全日制博士招生公告（一）及各学院实施细则",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2437a221256/page.htm"
+          },
+          "code": "011"
+        },
+        {
+          "name": "福总临床医学院",
+          "windows": [
+            {
+              "label": "全日制网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-18"
+            },
+            {
+              "label": "全日制网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-23",
+              "end": "2026-11-25",
+              "kind": "payment"
+            },
+            {
+              "label": "全日制学院资格评审",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "全日制现场综合考核",
+              "source": {
+                "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "各面试小组另行通知具体场次。"
+            },
+            {
+              "label": "在职医师专业学位网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-01-04"
+            },
+            {
+              "label": "在职医师专业学位网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2027-01-07",
+              "end": "2027-01-11",
+              "kind": "payment"
+            },
+            {
+              "label": "在职医师专业学位复试",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "kind": "review",
+              "note": "拟于 2027 年 4 至 5 月由各学院组织。",
+              "tentative": true
+            },
+            {
+              "label": "全日制院系申请考核细则",
+              "source": {
+                "title": "福建医科大学福总临床医学院博士研究生申请考核实施细则",
+                "url": "https://yjsy.fjmu.edu.cn/_upload/article/files/08/7d/82b10ae648a5afc055412c1b1a54/a7fd55a8-9cdc-4459-a716-378791eabe5c.pdf"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建医科大学2027年全日制博士招生公告（一）及各学院实施细则",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2437a221256/page.htm"
+          },
+          "code": "012"
+        },
+        {
+          "name": "临床医学联合单位",
+          "windows": [
+            {
+              "label": "全日制网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-18"
+            },
+            {
+              "label": "全日制网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-23",
+              "end": "2026-11-25",
+              "kind": "payment"
+            },
+            {
+              "label": "全日制学院资格评审",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "全日制现场综合考核",
+              "source": {
+                "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "各面试小组另行通知具体场次。"
+            },
+            {
+              "label": "在职医师专业学位网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-01-04"
+            },
+            {
+              "label": "在职医师专业学位网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2027-01-07",
+              "end": "2027-01-11",
+              "kind": "payment"
+            },
+            {
+              "label": "在职医师专业学位复试",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "kind": "review",
+              "note": "拟于 2027 年 4 至 5 月由各学院组织。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "福建医科大学2027年全日制博士招生公告（一）及各学院实施细则",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2437a221256/page.htm"
+          },
+          "code": "014"
+        },
+        {
+          "name": "妇儿临床医学院",
+          "windows": [
+            {
+              "label": "全日制网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-18"
+            },
+            {
+              "label": "全日制网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-23",
+              "end": "2026-11-25",
+              "kind": "payment"
+            },
+            {
+              "label": "全日制学院资格评审",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "全日制现场综合考核",
+              "source": {
+                "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "各面试小组另行通知具体场次。"
+            },
+            {
+              "label": "在职医师专业学位网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-01-04"
+            },
+            {
+              "label": "在职医师专业学位网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2027-01-07",
+              "end": "2027-01-11",
+              "kind": "payment"
+            },
+            {
+              "label": "在职医师专业学位复试",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "kind": "review",
+              "note": "拟于 2027 年 4 至 5 月由各学院组织。",
+              "tentative": true
+            },
+            {
+              "label": "全日制院系申请考核细则",
+              "source": {
+                "title": "福建医科大学妇儿临床医学院博士研究生申请考核实施细则",
+                "url": "https://www.fjsfy.com/yhb/zpjx/yjsjy/zsgz/202611/t20261109_11130.htm"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建医科大学2027年全日制博士招生公告（一）及各学院实施细则",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2437a221256/page.htm"
+          },
+          "code": "015"
+        },
+        {
+          "name": "肿瘤临床医学院",
+          "windows": [
+            {
+              "label": "全日制网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-18"
+            },
+            {
+              "label": "全日制网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-23",
+              "end": "2026-11-25",
+              "kind": "payment"
+            },
+            {
+              "label": "全日制学院资格评审",
+              "source": {
+                "title": "福建医科大学2027年招收全日制博士研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "全日制现场综合考核",
+              "source": {
+                "title": "福建医科大学2027年全日制博士综合考核及面试通知",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1204/c2437a222634/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "各面试小组另行通知具体场次。"
+            },
+            {
+              "label": "在职医师专业学位网上报名",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-01-04"
+            },
+            {
+              "label": "在职医师专业学位网报通过后缴纳报名费",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "start": "2027-01-07",
+              "end": "2027-01-11",
+              "kind": "payment"
+            },
+            {
+              "label": "在职医师专业学位复试",
+              "source": {
+                "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+                "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+              },
+              "kind": "review",
+              "note": "拟于 2027 年 4 至 5 月由各学院组织。",
+              "tentative": true
+            },
+            {
+              "label": "全日制院系申请考核细则",
+              "source": {
+                "title": "福建医科大学肿瘤临床医学院博士研究生申请考核实施细则",
+                "url": "http://fjth.com.cn/fjsykdx/yjsjy/202611/t20261106_20723.htm"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "福建医科大学2027年全日制博士招生公告（一）及各学院实施细则",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2437a221256/page.htm"
+          },
+          "code": "016"
+        }
+      ]
     },
     "cn-1091": {
       "windows": [
