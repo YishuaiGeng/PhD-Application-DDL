@@ -16085,7 +16085,18 @@
         },
         {
           "name": "国家卓越工程师学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "工程硕博士培养改革专项校内本科直博报名",
+              "source": {
+                "title": "山东大学国家卓越工程师学院2027年工程硕博士培养改革专项招生简章",
+                "url": "https://gsee.sdu.edu.cn/info/1022/1844.htm",
+                "publishedAt": "2026-09-01"
+              },
+              "end": "2026-09-05",
+              "note": "适用于符合推免和联培企业要求的山东大学在读全日制应届本科生，经所在学院报名。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -31374,6 +31385,325 @@
             "url": "https://zje.zju.edu.cn/2026/1022/c77408a3218020/page.htm"
           },
           "code": "710"
+        }
+      ]
+    },
+    "cn-106": {
+      "notice": {
+        "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+        "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+        "publishedAt": "2026-11-04"
+      },
+      "windows": [
+        {
+          "label": "港澳台侨博士春季入学网报及材料提交",
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨研究生招生简章",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c33031a865958/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "start": "2026-11-12",
+          "end": "2026-12-13",
+          "note": "报名期间完成网报、材料电子版上传及缴费。"
+        },
+        {
+          "label": "港澳台侨博士春季入学学院材料初审",
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨研究生招生简章",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c33031a865958/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "end": "2026-12-18",
+          "kind": "review",
+          "note": "通过初审后，复试日期以各学院官网通知为准。"
+        },
+        {
+          "label": "港澳台侨博士秋季入学网报及材料提交",
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨研究生招生简章",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c33031a865958/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "start": "2027-01-21",
+          "end": "2027-05-09",
+          "note": "报名期间完成网报、材料电子版上传及缴费。"
+        },
+        {
+          "label": "港澳台侨博士秋季入学学院材料初审",
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨研究生招生简章",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c33031a865958/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "end": "2027-05-14",
+          "kind": "review",
+          "note": "通过初审后，复试日期以各学院官网通知为准。"
+        },
+        {
+          "label": "来华留学博士春季入学网报及材料提交",
+          "source": {
+            "title": "2027年暨南大学招收来华留学研究生招生简章",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c33045a865959/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "start": "2026-11-12",
+          "end": "2026-12-13",
+          "note": "报名期间完成网报、材料电子版上传及缴费。"
+        },
+        {
+          "label": "来华留学博士春季入学学院材料初审",
+          "source": {
+            "title": "2027年暨南大学招收来华留学研究生招生简章",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c33045a865959/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "end": "2026-12-18",
+          "kind": "review",
+          "note": "通过初审后，复试日期以各学院官网通知为准。"
+        },
+        {
+          "label": "来华留学博士秋季入学网报及材料提交",
+          "source": {
+            "title": "2027年暨南大学招收来华留学研究生招生简章",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c33045a865959/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "start": "2027-01-21",
+          "end": "2027-05-09",
+          "note": "报名期间完成网报、材料电子版上传及缴费。"
+        },
+        {
+          "label": "来华留学博士秋季入学学院材料初审",
+          "source": {
+            "title": "2027年暨南大学招收来华留学研究生招生简章",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c33045a865959/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "end": "2027-05-14",
+          "kind": "review",
+          "note": "通过初审后，复试日期以各学院官网通知为准。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "经济学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "001"
+        },
+        {
+          "name": "法学院/知识产权学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "003"
+        },
+        {
+          "name": "国际关系学院/华侨华人研究院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "004"
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "005"
+        },
+        {
+          "name": "文学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "006"
+        },
+        {
+          "name": "华文学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "007"
+        },
+        {
+          "name": "新闻与传播学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "009"
+        },
+        {
+          "name": "信息科学技术学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "010"
+        },
+        {
+          "name": "物理与光电工程学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "011"
+        },
+        {
+          "name": "生命科学技术学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "012"
+        },
+        {
+          "name": "管理学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "013"
+        },
+        {
+          "name": "基础医学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "014"
+        },
+        {
+          "name": "药学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "015"
+        },
+        {
+          "name": "第一临床医学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "016"
+        },
+        {
+          "name": "公共管理学院/应急管理学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "019"
+        },
+        {
+          "name": "深圳旅游学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "022"
+        },
+        {
+          "name": "化学与材料学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "026"
+        },
+        {
+          "name": "国际学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "030"
+        },
+        {
+          "name": "力学与建筑工程学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "031"
+        },
+        {
+          "name": "中医学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "032"
+        },
+        {
+          "name": "环境与气候学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "051"
+        },
+        {
+          "name": "网络空间安全学院",
+          "windows": [],
+          "source": {
+            "title": "2027年暨南大学招收港澳台侨及来华留学博士研究生招生专业目录",
+            "url": "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "052"
         }
       ]
     }

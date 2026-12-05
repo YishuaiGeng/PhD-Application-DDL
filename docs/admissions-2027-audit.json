@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 141,
-    "schoolsWithCurrentDates": 125,
+    "schoolsWithCurrentRecords": 142,
+    "schoolsWithCurrentDates": 127,
     "schoolsWithOfficialCandidates": 145,
-    "currentListedDepartments": 1449,
-    "currentDepartmentsWithDates": 970,
-    "confirmedRegistrationDeadlines": 1172,
+    "currentListedDepartments": 1471,
+    "currentDepartmentsWithDates": 971,
+    "confirmedRegistrationDeadlines": 1177,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1331,13 +1331,16 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10559",
         "departmentCount": 23
       },
-      "siteCandidates": 1,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 4,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 8,
+      "verifiedCurrentDepartments": 22,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
-        "http://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm"
+        "http://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+        "https://yz.jnu.edu.cn/2026/1103/c33031a865958/page.htm",
+        "https://yz.jnu.edu.cn/2026/1103/c33045a865959/page.htm",
+        "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368414.dhtml",
@@ -1817,17 +1820,18 @@
         "departmentCount": 73
       },
       "siteCandidates": 4,
-      "sitesChecked": 14,
+      "sitesChecked": 15,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 72,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368289.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index",
-        "https://www.yz.sdu.edu.cn/info/1022/1504.htm"
+        "https://www.yz.sdu.edu.cn/info/1022/1504.htm",
+        "https://gsee.sdu.edu.cn/info/1022/1844.htm"
       ]
     },
     {
