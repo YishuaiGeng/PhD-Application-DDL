@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 155,
-    "schoolsWithCurrentDates": 142,
-    "schoolsWithOfficialCandidates": 156,
-    "currentListedDepartments": 2167,
-    "currentDepartmentsWithDates": 1481,
-    "confirmedRegistrationDeadlines": 1790,
+    "schoolsWithCurrentRecords": 156,
+    "schoolsWithCurrentDates": 143,
+    "schoolsWithOfficialCandidates": 157,
+    "currentListedDepartments": 2188,
+    "currentDepartmentsWithDates": 1502,
+    "confirmedRegistrationDeadlines": 1828,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -196,14 +196,19 @@
         "departmentCount": 22
       },
       "siteCandidates": 3,
-      "sitesChecked": 8,
-      "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367862.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+        "https://graduate.bfsu.edu.cn/info/1047/4646.htm",
+        "https://graduate.bfsu.edu.cn/info/1047/4696.htm"
+      ]
     },
     {
       "slug": "cn-40",
@@ -564,15 +569,25 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10701",
         "departmentCount": 15
       },
-      "siteCandidates": 3,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 8,
+      "sitesChecked": 20,
+      "verifiedSchoolTimeItems": 9,
+      "verifiedCurrentDepartments": 4,
+      "departmentsWithDates": 4,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368557.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://gr.xidian.edu.cn/info/1075/21764.htm",
+        "https://gr.xidian.edu.cn/info/1075/21804.htm",
+        "https://gr.xidian.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1281831001&wbfileid=22118F19E495B4F63163FBEC98A70864",
+        "https://gr.xidian.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1281831001&wbfileid=2EC184053A4396442E042E9D38E12ED3",
+        "https://gr.xidian.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1281831001&wbfileid=4C3AE26037E6E6D3AE0AFE2A47759B6E",
+        "https://gr.xidian.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1281831001&wbfileid=7A3166DD4B47197DB05DC3C09C5DDD37",
+        "https://gr.xidian.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1281831001&wbfileid=AB00FC8DD1F5C6A1BA73E37105C34CC1",
+        "https://gr.xidian.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1281831001&wbfileid=D97074B866729F22C0243BFA36708963"
+      ]
     },
     {
       "slug": "cn-58",
@@ -4698,14 +4713,17 @@
         "departmentCount": 9
       },
       "siteCandidates": 1,
-      "sitesChecked": 6,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "sitesChecked": 7,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 9,
+      "departmentsWithDates": 9,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368518.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://grs.ynnu.edu.cn/info/1036/1554.htm"
+      ]
     },
     {
       "slug": "cn-345",
@@ -5928,13 +5946,14 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10522",
         "departmentCount": 9
       },
-      "siteCandidates": 1,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 2,
+      "siteCandidates": 2,
+      "sitesChecked": 9,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
-        "https://yjsy.whsu.edu.cn/info/1062/29945.htm"
+        "https://yjsy.whsu.edu.cn/info/1062/29945.htm",
+        "https://yjsy.whsu.edu.cn/info/1062/29975.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368375.dhtml",
@@ -7329,13 +7348,16 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10011",
         "departmentCount": 7
       },
-      "siteCandidates": 1,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 4,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 7,
+      "departmentsWithDates": 7,
       "candidateSourceUrls": [
-        "https://yzb.btbu.edu.cn/bszs/4c2b892736ff47d0815edff6812fdc1a.htm"
+        "https://yzb.btbu.edu.cn/bszs/4c2b892736ff47d0815edff6812fdc1a.htm",
+        "https://yzb.btbu.edu.cn/3ba74a7792454d90a38cbb63339659b0.htm",
+        "https://yzb.btbu.edu.cn/bszs/07f84851e83b4395ad467d6da3504b8b.htm",
+        "https://yzb.btbu.edu.cn/docs/2026-11/fbc43122e7014fdd88a0cf2dcd3d8d76.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367888.dhtml",
@@ -7571,15 +7593,18 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10094",
         "departmentCount": 10
       },
-      "siteCandidates": 0,
-      "sitesChecked": 6,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 7,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367982.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjsy.hebtu.edu.cn/a/2026/10/10/F1FC65026587436CA4C720D9BD26D930.html"
+      ]
     },
     {
       "slug": "cn-596",
