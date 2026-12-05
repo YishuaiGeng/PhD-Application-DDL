@@ -55497,6 +55497,1324 @@
         }
       ],
       "departments": []
+    },
+    "cn-284": {
+      "notice": {
+        "title": "深圳大学2027年直博生招生工作实施方案",
+        "url": "https://yz.szu.edu.cn/info/1042/15256.htm",
+        "publishedAt": "2026-09-15"
+      },
+      "windows": [
+        {
+          "label": "本科直博研招网推免服务系统填报志愿",
+          "source": {
+            "title": "深圳大学2027年直博生招生工作实施方案",
+            "url": "https://yz.szu.edu.cn/info/1042/15256.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "note": "开放时间以研招网公告为准，院系材料日期见各院系细则。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "计算机与软件学院",
+          "windows": [
+            {
+              "label": "本科直博实施细则",
+              "source": {
+                "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+                "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+              },
+              "kind": "review",
+              "note": "请查学校汇总公告中的本院系链接。"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "110"
+        },
+        {
+          "name": "经济学院",
+          "windows": [
+            {
+              "label": "本科直博纸质材料提交",
+              "source": {
+                "title": "深圳大学经济学院2027年“直博生”招生工作实施细则",
+                "url": "https://eco.szu.edu.cn/info/1068/6129.htm"
+              },
+              "end": "2026-10-08",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博研招网推免服务系统报名",
+              "source": {
+                "title": "深圳大学经济学院2027年“直博生”招生工作实施细则",
+                "url": "https://eco.szu.edu.cn/info/1068/6129.htm"
+              },
+              "start": "2026-09-21",
+              "note": "院系细则明确列出开放日期。"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "112"
+        },
+        {
+          "name": "材料学院",
+          "windows": [
+            {
+              "label": "本科直博材料科学与工程纸质材料提交",
+              "source": {
+                "title": "深圳大学材料学院材料科学与工程专业2027年“直博生”招生工作实施细则",
+                "url": "https://cmse.szu.edu.cn/info/1546/11883.htm"
+              },
+              "end": "2026-09-30",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博材料科学与工程电子材料提交",
+              "source": {
+                "title": "深圳大学材料学院材料科学与工程专业2027年“直博生”招生工作实施细则",
+                "url": "https://cmse.szu.edu.cn/info/1546/11883.htm"
+              },
+              "end": "2026-09-30",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "101"
+        },
+        {
+          "name": "数学科学学院",
+          "windows": [
+            {
+              "label": "本科直博纸质材料提交",
+              "source": {
+                "title": "深圳大学数学科学学院2027年“直博生”招生工作实施细则",
+                "url": "https://math.szu.edu.cn/info/1034/9416.htm"
+              },
+              "end": "2026-10-08",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "119"
+        },
+        {
+          "name": "医学部",
+          "windows": [
+            {
+              "label": "本科直博实施细则",
+              "source": {
+                "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+                "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+              },
+              "kind": "review",
+              "note": "请查学校汇总公告中的本院系链接。"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "124"
+        },
+        {
+          "name": "土木与交通工程学院",
+          "windows": [
+            {
+              "label": "本科直博土木工程纸质材料提交",
+              "source": {
+                "title": "深圳大学土木与交通工程学院土木工程专业2027年“直博生”招生工作实施细则",
+                "url": "https://ce.szu.edu.cn/info/3411/73661.htm"
+              },
+              "end": "2026-09-23",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博土木水利纸质材料提交",
+              "source": {
+                "title": "深圳大学土木与交通工程学院土木水利专业2027年“直博生”招生工作实施细则",
+                "url": "https://ce.szu.edu.cn/info/3411/73671.htm"
+              },
+              "end": "2026-09-23",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "121"
+        },
+        {
+          "name": "人文学院",
+          "windows": [
+            {
+              "label": "本科直博纸质材料提交",
+              "source": {
+                "title": "深圳大学人文学院2027年“直博生”招生工作实施细则",
+                "url": "https://wxy.szu.edu.cn/info/1083/4332.htm"
+              },
+              "end": "2026-09-30",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博电子材料提交",
+              "source": {
+                "title": "深圳大学人文学院2027年“直博生”招生工作实施细则",
+                "url": "https://wxy.szu.edu.cn/info/1083/4332.htm"
+              },
+              "end": "2026-09-30",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "115"
+        },
+        {
+          "name": "建筑与城市规划学院",
+          "windows": [
+            {
+              "label": "本科直博实施细则",
+              "source": {
+                "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+                "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+              },
+              "kind": "review",
+              "note": "请查学校汇总公告中的本院系链接。"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "111"
+        },
+        {
+          "name": "高等研究院",
+          "windows": [
+            {
+              "label": "本科直博纸质材料提交",
+              "source": {
+                "title": "深圳大学高等研究院2027年“直博生”招生工作实施细则",
+                "url": "https://ias.szu.edu.cn/info/1030/7805.htm"
+              },
+              "end": "2026-10-08",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "106"
+        },
+        {
+          "name": "集成电路学院",
+          "windows": [
+            {
+              "label": "本科直博纸质材料提交",
+              "source": {
+                "title": "深圳大学集成电路学院2027年“直博生”招生工作实施细则",
+                "url": "https://ceie.szu.edu.cn/info/1045/7002.htm"
+              },
+              "end": "2026-10-08",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          }
+        },
+        {
+          "name": "人工智能学院",
+          "windows": [
+            {
+              "label": "本科直博纸质材料提交",
+              "source": {
+                "title": "深圳大学人工智能学院2027年“直博生”招生工作实施细则",
+                "url": "https://ai.szu.edu.cn/info/1107/6780.htm"
+              },
+              "end": "2026-10-08",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "167"
+        },
+        {
+          "name": "生命与海洋科学学院",
+          "windows": [
+            {
+              "label": "本科直博生物学纸质材料提交",
+              "source": {
+                "title": "深圳大学生命与海洋科学学院生物学专业2027年“直博生”招生工作实施细则",
+                "url": "https://bio.szu.edu.cn/info/1144/6483.htm"
+              },
+              "end": "2026-09-30",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博生物学电子材料提交",
+              "source": {
+                "title": "深圳大学生命与海洋科学学院生物学专业2027年“直博生”招生工作实施细则",
+                "url": "https://bio.szu.edu.cn/info/1144/6483.htm"
+              },
+              "end": "2026-09-30",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "117"
+        },
+        {
+          "name": "化学与环境工程学院",
+          "windows": [
+            {
+              "label": "本科直博纸质材料提交",
+              "source": {
+                "title": "深圳大学化学与环境工程学院2027年“直博生”招生工作实施细则",
+                "url": "https://chem.szu.edu.cn/info/1243/15213.htm"
+              },
+              "end": "2026-09-30",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博电子材料提交",
+              "source": {
+                "title": "深圳大学化学与环境工程学院2027年“直博生”招生工作实施细则",
+                "url": "https://chem.szu.edu.cn/info/1243/15213.htm"
+              },
+              "end": "2026-09-30",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "108"
+        },
+        {
+          "name": "微纳光电子学研究院",
+          "windows": [
+            {
+              "label": "本科直博纸质材料提交",
+              "source": {
+                "title": "深圳大学微纳光电子学研究院2027年“直博生”招生工作实施细则",
+                "url": "https://imo.szu.edu.cn/info/1034/2243.htm"
+              },
+              "end": "2026-10-08",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "127"
+        },
+        {
+          "name": "教育学部",
+          "windows": [
+            {
+              "label": "本科直博纸质材料提交",
+              "source": {
+                "title": "深圳大学教育学部2027年“直博生”招生工作实施细则",
+                "url": "https://fe.szu.edu.cn/info/1017/4476.htm"
+              },
+              "end": "2026-09-30",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博研招网推免服务系统开放",
+              "source": {
+                "title": "深圳大学教育学部2027年“直博生”招生工作实施细则",
+                "url": "https://fe.szu.edu.cn/info/1017/4476.htm"
+              },
+              "start": "2026-09-21"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "118"
+        },
+        {
+          "name": "中国经济特区研究中心",
+          "windows": [
+            {
+              "label": "本科直博纸质材料提交",
+              "source": {
+                "title": "深圳大学中国经济特区研究中心2027年“直博生”招生工作实施细则",
+                "url": "http://www.ccsezr.org.cn/index.php?m=content&c=index&a=show&catid=96&id=320"
+              },
+              "end": "2026-10-08",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "128"
+        },
+        {
+          "name": "电子与信息工程学院",
+          "windows": [
+            {
+              "label": "本科直博纸质材料提交",
+              "source": {
+                "title": "深圳大学电子与信息工程学院2027年“直博生”招生工作实施细则",
+                "url": "https://ceie.szu.edu.cn/info/1045/7012.htm"
+              },
+              "end": "2026-10-08",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "104"
+        },
+        {
+          "name": "物理与光电工程学院",
+          "windows": [
+            {
+              "label": "本科直博纸质材料提交",
+              "source": {
+                "title": "深圳大学物理与光电工程学院2027年“直博生”招生工作实施细则",
+                "url": "https://cpoe.szu.edu.cn/info/1154/9452.htm"
+              },
+              "end": "2026-09-30",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博电子材料提交",
+              "source": {
+                "title": "深圳大学物理与光电工程学院2027年“直博生”招生工作实施细则",
+                "url": "https://cpoe.szu.edu.cn/info/1154/9452.htm"
+              },
+              "end": "2026-09-30",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "123"
+        },
+        {
+          "name": "机电与控制工程学院",
+          "windows": [
+            {
+              "label": "本科直博纸质材料提交",
+              "source": {
+                "title": "深圳大学机电与控制工程学院2027年“直博生”招生工作实施细则",
+                "url": "https://cmce.szu.edu.cn/info/1568/11075.htm"
+              },
+              "end": "2026-09-30",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博电子材料提交",
+              "source": {
+                "title": "深圳大学机电与控制工程学院2027年“直博生”招生工作实施细则",
+                "url": "https://cmce.szu.edu.cn/info/1568/11075.htm"
+              },
+              "end": "2026-09-30T12:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "深圳大学2027年各专业直博生招生工作实施细则汇总",
+            "url": "https://yz.szu.edu.cn/info/1042/15276.htm"
+          },
+          "code": "109"
+        }
+      ]
+    },
+    "cn-262": {
+      "notice": {
+        "title": "山西大学2027年招收推荐免试研究生（含直博生）工作章程",
+        "url": "https://yjszsw.sxu.edu.cn/sszs/4dc6be9d10f54cb2a0ef49ecd1d4ad3d.htm",
+        "publishedAt": "2026-09-16"
+      },
+      "windows": [
+        {
+          "label": "本科直博推免服务系统正式填报志愿",
+          "source": {
+            "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+            "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+            "publishedAt": "2026-09-11"
+          },
+          "start": "2026-09-21",
+          "note": "具体截止时间和复试安排以学校及院系通知为准。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "哲学学院",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "001"
+        },
+        {
+          "name": "科学技术哲学研究中心",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "002"
+        },
+        {
+          "name": "法学院",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "004"
+        },
+        {
+          "name": "政治与公共管理学院",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "005"
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "006"
+        },
+        {
+          "name": "文学院",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "010"
+        },
+        {
+          "name": "外国语学院",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "012"
+        },
+        {
+          "name": "数学与统计学院",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "014"
+        },
+        {
+          "name": "环境与资源学院",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "016"
+        },
+        {
+          "name": "分子科学研究所",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "017"
+        },
+        {
+          "name": "化学化工学院",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "018"
+        },
+        {
+          "name": "计算机与信息技术学院",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "022"
+        },
+        {
+          "name": "考古文博学院",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "025"
+        },
+        {
+          "name": "资源与环境工程研究所",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "036"
+        },
+        {
+          "name": "光量子技术与器件全国重点实验室",
+          "windows": [
+            {
+              "label": "本科直博推免服务系统正式填报志愿",
+              "source": {
+                "title": "山西大学2027年招收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjszsw.sxu.edu.cn/sszs/db0e596cc44245529a5d5fde3379d55a.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-21",
+              "note": "具体截止时间和复试安排以学校及院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "山西大学2027年招收直博生专业一览表",
+            "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/60e3fa88a37149b592b7cc73691f4fb9.pdf"
+          },
+          "code": "037"
+        }
+      ]
+    },
+    "cn-429": {
+      "notice": {
+        "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+        "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+      },
+      "windows": [
+        {
+          "label": "第三轮本科直博研招网推免服务系统报名",
+          "source": {
+            "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+          },
+          "start": "2026-10-10T17:00:00+08:00",
+          "end": "2026-10-13T10:00:00+08:00"
+        },
+        {
+          "label": "第三轮本科直博复试材料报送报考学院",
+          "source": {
+            "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+          },
+          "end": "2026-10-13T12:00:00+08:00",
+          "kind": "materials",
+          "note": "仅适用于已收到通知并确认参加复试的考生。"
+        },
+        {
+          "label": "第三轮本科直博院系复试",
+          "source": {
+            "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+          },
+          "start": "2026-10-14",
+          "end": "2026-10-16",
+          "kind": "review",
+          "note": "具体日期及方式由所报考的学院通知。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "基础医学院",
+          "windows": [
+            {
+              "label": "第三轮本科直博研招网推免服务系统报名",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-10T17:00:00+08:00",
+              "end": "2026-10-13T10:00:00+08:00"
+            },
+            {
+              "label": "第三轮本科直博复试材料报送报考学院",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "end": "2026-10-13T12:00:00+08:00",
+              "kind": "materials",
+              "note": "仅适用于已收到通知并确认参加复试的考生。"
+            },
+            {
+              "label": "第三轮本科直博院系复试",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-14",
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "具体日期及方式由所报考的学院通知。"
+            }
+          ],
+          "source": {
+            "title": "哈尔滨医科大学2027年本科直博生招生专业目录（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17827820"
+          },
+          "code": "001"
+        },
+        {
+          "name": "公共卫生学院",
+          "windows": [
+            {
+              "label": "第三轮本科直博研招网推免服务系统报名",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-10T17:00:00+08:00",
+              "end": "2026-10-13T10:00:00+08:00"
+            },
+            {
+              "label": "第三轮本科直博复试材料报送报考学院",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "end": "2026-10-13T12:00:00+08:00",
+              "kind": "materials",
+              "note": "仅适用于已收到通知并确认参加复试的考生。"
+            },
+            {
+              "label": "第三轮本科直博院系复试",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-14",
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "具体日期及方式由所报考的学院通知。"
+            }
+          ],
+          "source": {
+            "title": "哈尔滨医科大学2027年本科直博生招生专业目录（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17827820"
+          },
+          "code": "002"
+        },
+        {
+          "name": "地病中心",
+          "windows": [
+            {
+              "label": "第三轮本科直博研招网推免服务系统报名",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-10T17:00:00+08:00",
+              "end": "2026-10-13T10:00:00+08:00"
+            },
+            {
+              "label": "第三轮本科直博复试材料报送报考学院",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "end": "2026-10-13T12:00:00+08:00",
+              "kind": "materials",
+              "note": "仅适用于已收到通知并确认参加复试的考生。"
+            },
+            {
+              "label": "第三轮本科直博院系复试",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-14",
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "具体日期及方式由所报考的学院通知。"
+            }
+          ],
+          "source": {
+            "title": "哈尔滨医科大学2027年本科直博生招生专业目录（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17827820"
+          },
+          "code": "003"
+        },
+        {
+          "name": "第一临床医学院",
+          "windows": [
+            {
+              "label": "第三轮本科直博研招网推免服务系统报名",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-10T17:00:00+08:00",
+              "end": "2026-10-13T10:00:00+08:00"
+            },
+            {
+              "label": "第三轮本科直博复试材料报送报考学院",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "end": "2026-10-13T12:00:00+08:00",
+              "kind": "materials",
+              "note": "仅适用于已收到通知并确认参加复试的考生。"
+            },
+            {
+              "label": "第三轮本科直博院系复试",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-14",
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "具体日期及方式由所报考的学院通知。"
+            }
+          ],
+          "source": {
+            "title": "哈尔滨医科大学2027年本科直博生招生专业目录（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17827820"
+          },
+          "code": "004"
+        },
+        {
+          "name": "第二临床医学院",
+          "windows": [
+            {
+              "label": "第三轮本科直博研招网推免服务系统报名",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-10T17:00:00+08:00",
+              "end": "2026-10-13T10:00:00+08:00"
+            },
+            {
+              "label": "第三轮本科直博复试材料报送报考学院",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "end": "2026-10-13T12:00:00+08:00",
+              "kind": "materials",
+              "note": "仅适用于已收到通知并确认参加复试的考生。"
+            },
+            {
+              "label": "第三轮本科直博院系复试",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-14",
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "具体日期及方式由所报考的学院通知。"
+            }
+          ],
+          "source": {
+            "title": "哈尔滨医科大学2027年本科直博生招生专业目录（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17827820"
+          },
+          "code": "005"
+        },
+        {
+          "name": "第三临床医学院",
+          "windows": [
+            {
+              "label": "第三轮本科直博研招网推免服务系统报名",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-10T17:00:00+08:00",
+              "end": "2026-10-13T10:00:00+08:00"
+            },
+            {
+              "label": "第三轮本科直博复试材料报送报考学院",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "end": "2026-10-13T12:00:00+08:00",
+              "kind": "materials",
+              "note": "仅适用于已收到通知并确认参加复试的考生。"
+            },
+            {
+              "label": "第三轮本科直博院系复试",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-14",
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "具体日期及方式由所报考的学院通知。"
+            }
+          ],
+          "source": {
+            "title": "哈尔滨医科大学2027年本科直博生招生专业目录（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17827820"
+          },
+          "code": "006"
+        },
+        {
+          "name": "第四临床医学院",
+          "windows": [
+            {
+              "label": "第三轮本科直博研招网推免服务系统报名",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-10T17:00:00+08:00",
+              "end": "2026-10-13T10:00:00+08:00"
+            },
+            {
+              "label": "第三轮本科直博复试材料报送报考学院",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "end": "2026-10-13T12:00:00+08:00",
+              "kind": "materials",
+              "note": "仅适用于已收到通知并确认参加复试的考生。"
+            },
+            {
+              "label": "第三轮本科直博院系复试",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-14",
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "具体日期及方式由所报考的学院通知。"
+            }
+          ],
+          "source": {
+            "title": "哈尔滨医科大学2027年本科直博生招生专业目录（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17827820"
+          },
+          "code": "007"
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "第三轮本科直博研招网推免服务系统报名",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-10T17:00:00+08:00",
+              "end": "2026-10-13T10:00:00+08:00"
+            },
+            {
+              "label": "第三轮本科直博复试材料报送报考学院",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "end": "2026-10-13T12:00:00+08:00",
+              "kind": "materials",
+              "note": "仅适用于已收到通知并确认参加复试的考生。"
+            },
+            {
+              "label": "第三轮本科直博院系复试",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-14",
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "具体日期及方式由所报考的学院通知。"
+            }
+          ],
+          "source": {
+            "title": "哈尔滨医科大学2027年本科直博生招生专业目录（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17827820"
+          },
+          "code": "008"
+        },
+        {
+          "name": "口腔医学院",
+          "windows": [
+            {
+              "label": "第三轮本科直博研招网推免服务系统报名",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-10T17:00:00+08:00",
+              "end": "2026-10-13T10:00:00+08:00"
+            },
+            {
+              "label": "第三轮本科直博复试材料报送报考学院",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "end": "2026-10-13T12:00:00+08:00",
+              "kind": "materials",
+              "note": "仅适用于已收到通知并确认参加复试的考生。"
+            },
+            {
+              "label": "第三轮本科直博院系复试",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-14",
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "具体日期及方式由所报考的学院通知。"
+            }
+          ],
+          "source": {
+            "title": "哈尔滨医科大学2027年本科直博生招生专业目录（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17827820"
+          },
+          "code": "012"
+        },
+        {
+          "name": "卫生管理学院",
+          "windows": [
+            {
+              "label": "第三轮本科直博研招网推免服务系统报名",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-10T17:00:00+08:00",
+              "end": "2026-10-13T10:00:00+08:00"
+            },
+            {
+              "label": "第三轮本科直博复试材料报送报考学院",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "end": "2026-10-13T12:00:00+08:00",
+              "kind": "materials",
+              "note": "仅适用于已收到通知并确认参加复试的考生。"
+            },
+            {
+              "label": "第三轮本科直博院系复试",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-14",
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "具体日期及方式由所报考的学院通知。"
+            }
+          ],
+          "source": {
+            "title": "哈尔滨医科大学2027年本科直博生招生专业目录（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17827820"
+          },
+          "code": "013"
+        },
+        {
+          "name": "第六临床医学院",
+          "windows": [
+            {
+              "label": "第三轮本科直博研招网推免服务系统报名",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-10T17:00:00+08:00",
+              "end": "2026-10-13T10:00:00+08:00"
+            },
+            {
+              "label": "第三轮本科直博复试材料报送报考学院",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "end": "2026-10-13T12:00:00+08:00",
+              "kind": "materials",
+              "note": "仅适用于已收到通知并确认参加复试的考生。"
+            },
+            {
+              "label": "第三轮本科直博院系复试",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-14",
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "具体日期及方式由所报考的学院通知。"
+            }
+          ],
+          "source": {
+            "title": "哈尔滨医科大学2027年本科直博生招生专业目录（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17827820"
+          },
+          "code": "016"
+        },
+        {
+          "name": "医工交叉学院",
+          "windows": [
+            {
+              "label": "第三轮本科直博研招网推免服务系统报名",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-10T17:00:00+08:00",
+              "end": "2026-10-13T10:00:00+08:00"
+            },
+            {
+              "label": "第三轮本科直博复试材料报送报考学院",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "end": "2026-10-13T12:00:00+08:00",
+              "kind": "materials",
+              "note": "仅适用于已收到通知并确认参加复试的考生。"
+            },
+            {
+              "label": "第三轮本科直博院系复试",
+              "source": {
+                "title": "哈尔滨医科大学2027年招收推荐免试研究生（含本科直博生）通知（第三轮）",
+                "url": "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm"
+              },
+              "start": "2026-10-14",
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "具体日期及方式由所报考的学院通知。"
+            }
+          ],
+          "source": {
+            "title": "哈尔滨医科大学2027年本科直博生招生专业目录（第三轮）",
+            "url": "http://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17827820"
+          },
+          "code": "017"
+        }
+      ]
+    },
+    "cn-258": {
+      "notice": {
+        "title": "浙江财经大学2027年接收推荐免试攻读研究生（含直博生）章程",
+        "url": "https://gs.zufe.edu.cn/info/1019/10609.htm"
+      },
+      "windows": [
+        {
+          "label": "本科直博研招网推免服务系统填报志愿",
+          "source": {
+            "title": "浙江财经大学2027年接收推荐免试攻读研究生（含直博生）章程",
+            "url": "https://gs.zufe.edu.cn/info/1019/10609.htm"
+          },
+          "start": "2026-09-21"
+        }
+      ],
+      "departments": []
     }
   }
 }
