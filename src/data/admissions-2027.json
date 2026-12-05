@@ -23590,6 +23590,498 @@
         }
       ],
       "departments": []
+    },
+    "cn-241": {
+      "notice": {
+        "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+        "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+        "publishedAt": "2026-12-05"
+      },
+      "windows": [
+        {
+          "label": "学术学位网上报名及材料寄送",
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+            "publishedAt": "2026-12-05"
+          },
+          "start": "2026-12-08",
+          "end": "2027-03-08"
+        },
+        {
+          "label": "专业学位网上报名及材料寄送",
+          "source": {
+            "title": "浙江师范大学2027年专业学位博士研究生招生章程",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595427/page.htm",
+            "publishedAt": "2026-12-05"
+          },
+          "start": "2026-12-08",
+          "end": "2027-03-08"
+        },
+        {
+          "label": "学术学位网上缴费",
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+            "publishedAt": "2026-12-05"
+          },
+          "start": "2027-03-22T08:00:00+08:00",
+          "end": "2027-03-26T17:00:00+08:00",
+          "kind": "payment"
+        },
+        {
+          "label": "专业学位网上缴费",
+          "source": {
+            "title": "浙江师范大学2027年专业学位博士研究生招生章程",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595427/page.htm",
+            "publishedAt": "2026-12-05"
+          },
+          "start": "2027-03-22T08:00:00+08:00",
+          "end": "2027-03-26T17:00:00+08:00",
+          "kind": "payment"
+        }
+      ],
+      "departments": [
+        {
+          "code": "162",
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        },
+        {
+          "code": "163",
+          "name": "教育学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "专业学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年专业学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595427/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        },
+        {
+          "code": "164",
+          "name": "心理学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "专业学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年专业学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595427/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        },
+        {
+          "code": "169",
+          "name": "人文学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        },
+        {
+          "code": "171",
+          "name": "外国语学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        },
+        {
+          "code": "173",
+          "name": "艺术学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "专业学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年专业学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595427/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        },
+        {
+          "code": "177",
+          "name": "数学科学学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        },
+        {
+          "code": "178",
+          "name": "物理与电子信息工程学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        },
+        {
+          "code": "179",
+          "name": "化学与材料科学学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        },
+        {
+          "code": "180",
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        },
+        {
+          "code": "181",
+          "name": "计算机科学与技术学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        },
+        {
+          "code": "185",
+          "name": "地理与环境科学学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        },
+        {
+          "code": "191",
+          "name": "国际文化与社会发展学院",
+          "windows": [
+            {
+              "label": "专业学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年专业学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595427/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年专业学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595429/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        },
+        {
+          "code": "195",
+          "name": "非洲研究院（非洲区域国别学院）",
+          "windows": [
+            {
+              "label": "学术学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        },
+        {
+          "code": "197",
+          "name": "浙江师范大学堪萨斯大学联合教育学院",
+          "windows": [
+            {
+              "label": "学术学位网上报名及材料寄送",
+              "source": {
+                "title": "浙江师范大学2027年学术学位博士研究生招生章程",
+                "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-08",
+              "end": "2027-03-08",
+              "note": "按校级章程执行。"
+            }
+          ],
+          "source": {
+            "title": "浙江师范大学2027年学术学位博士研究生招生专业目录",
+            "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
+            "publishedAt": "2026-12-05"
+          }
+        }
+      ]
+    },
+    "cn-306": {
+      "notice": {
+        "title": "佛山大学2027年各学院博士研究生招生联系方式",
+        "url": "https://www.fosu.edu.cn/yjszs/bszs/bszs_lxwm/21185.html",
+        "publishedAt": "2026-09-11"
+      },
+      "windows": [],
+      "departments": [
+        {
+          "code": "151",
+          "name": "机电工程与自动化学院",
+          "windows": [],
+          "source": {
+            "title": "佛山大学2027年各学院博士研究生招生联系方式",
+            "url": "https://www.fosu.edu.cn/yjszs/bszs/bszs_lxwm/21185.html",
+            "publishedAt": "2026-09-11"
+          }
+        },
+        {
+          "code": "159",
+          "name": "动物科技学院",
+          "windows": [],
+          "source": {
+            "title": "佛山大学2027年各学院博士研究生招生联系方式",
+            "url": "https://www.fosu.edu.cn/yjszs/bszs/bszs_lxwm/21185.html",
+            "publishedAt": "2026-09-11"
+          }
+        }
+      ]
+    },
+    "cn-89": {
+      "notice": {
+        "title": "天津中医药大学2027年推免及直接攻读博士学位研究生招生录取工作办法（中医学院、中西医结合学院、针灸推拿学院）",
+        "url": "https://yjsy.tjutcm.edu.cn/info/2003/10018.htm"
+      },
+      "windows": [
+        {
+          "label": "本科直博综合考核完成",
+          "source": {
+            "title": "天津中医药大学2027年推免及直接攻读博士学位研究生招生录取工作办法（中药学、药学）",
+            "url": "https://yjsy.tjutcm.edu.cn/info/2003/10025.htm"
+          },
+          "end": "2026-10-12",
+          "kind": "review",
+          "note": "适用中药学、药学页面列出的推免报考安排，具体考核时间由院系通知。"
+        },
+        {
+          "label": "本科直博综合考核完成",
+          "source": {
+            "title": "天津中医药大学2027年推免及直接攻读博士学位研究生招生录取工作办法（中医学院、中西医结合学院、针灸推拿学院）",
+            "url": "https://yjsy.tjutcm.edu.cn/info/2003/10018.htm"
+          },
+          "end": "2026-10-12",
+          "kind": "review",
+          "note": "适用中医学院、中西医结合学院、针灸推拿学院页面列出的推免报考安排。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-212": {
+      "notice": {
+        "title": "沈阳建筑大学2027年接收优秀应届本科毕业生免试攻读硕士（博士）学位研究生招生章程",
+        "url": "http://grs.sjzu.edu.cn/info/1184/20519.htm"
+      },
+      "windows": [
+        {
+          "label": "本科直博正式报名",
+          "source": {
+            "title": "沈阳建筑大学2027年接收优秀应届本科毕业生免试攻读硕士（博士）学位研究生招生章程",
+            "url": "http://grs.sjzu.edu.cn/info/1184/20519.htm"
+          },
+          "note": "开通后通过全国推免服务系统填报，具体时间以学校和各学院通知为准。"
+        }
+      ],
+      "departments": []
     }
   }
 }
