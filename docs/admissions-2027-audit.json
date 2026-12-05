@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 61,
-    "schoolsWithCurrentDates": 55,
+    "schoolsWithCurrentRecords": 64,
+    "schoolsWithCurrentDates": 57,
     "schoolsWithOfficialCandidates": 104,
-    "currentListedDepartments": 280,
-    "currentDepartmentsWithDates": 176,
-    "confirmedRegistrationDeadlines": 230
+    "currentListedDepartments": 301,
+    "currentDepartmentsWithDates": 187,
+    "confirmedRegistrationDeadlines": 241
   },
   "checks": [
     {
@@ -5442,7 +5442,7 @@
       },
       "siteCandidates": 0,
       "sitesChecked": 2,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
     },
@@ -5771,9 +5771,9 @@
       },
       "siteCandidates": 0,
       "sitesChecked": 2,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 21,
+      "departmentsWithDates": 11
     },
     {
       "slug": "cn-1218",
@@ -5900,7 +5900,7 @@
       },
       "siteCandidates": 0,
       "sitesChecked": 3,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0
     },

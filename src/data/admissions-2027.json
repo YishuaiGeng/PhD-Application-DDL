@@ -5820,6 +5820,38 @@
       ],
       "departments": []
     },
+    "cn-831": {
+      "notice": {
+        "title": "华北电力大学2027年招收博士研究生网上报名公告",
+        "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm",
+        "publishedAt": "2026-11-18"
+      },
+      "windows": [
+        {
+          "label": "招生单位 10054 网上报名及缴费",
+          "source": {
+            "title": "华北电力大学2027年招收博士研究生网上报名公告",
+            "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm",
+            "publishedAt": "2026-11-18"
+          },
+          "start": "2026-11-20T08:00:00+08:00",
+          "end": "2026-12-10T22:00:00+08:00",
+          "note": "本批不含直博及需企业推荐在职生源的专项。"
+        },
+        {
+          "label": "申请材料邮寄",
+          "source": {
+            "title": "华北电力大学2027年招收博士研究生网上报名公告",
+            "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm",
+            "publishedAt": "2026-11-18"
+          },
+          "end": "2026-12-11",
+          "kind": "materials",
+          "note": "原文为 12 月 11 日前，以寄出邮戳为准。"
+        }
+      ],
+      "departments": []
+    },
     "cn-832": {
       "notice": {
         "title": "中国石油大学（北京）2027年博士研究生招生章程",
@@ -5915,6 +5947,385 @@
           },
           "start": "2026-12-01",
           "end": "2027-01-04"
+        }
+      ],
+      "departments": []
+    },
+    "cn-1217": {
+      "notice": {
+        "title": "北京大学医学部2027年博士研究生招生简章",
+        "url": "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/d185d6a41b344c7b9f22e538c4cf086f.htm"
+      },
+      "windows": [
+        {
+          "label": "申请考核网上报名及材料上传",
+          "source": {
+            "title": "北京大学医学部2027年博士研究生招生简章",
+            "url": "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/d185d6a41b344c7b9f22e538c4cf086f.htm"
+          },
+          "start": "2026-10-26T09:00:00+08:00",
+          "end": "2026-12-25T17:00:00+08:00"
+        }
+      ],
+      "departments": [
+        {
+          "code": "891",
+          "name": "基础医学院",
+          "source": {
+            "title": "北京大学医学部基础医学院2027年博士研究生招生细则",
+            "url": "https://sbms.bjmu.edu.cn/tzgg/7f1158b79fae4fd7a7fc54344b353fbb.htm"
+          },
+          "windows": [
+            {
+              "label": "申请考核网上报名及材料上传",
+              "source": {
+                "title": "北京大学医学部基础医学院2027年博士研究生招生细则",
+                "url": "https://sbms.bjmu.edu.cn/tzgg/7f1158b79fae4fd7a7fc54344b353fbb.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "892",
+          "name": "药学院",
+          "source": {
+            "title": "北京大学医学部药学院2027年博士研究生招生细则",
+            "url": "https://sps.bjmu.edu.cn/jxtz/7d4d8adce0aa4e62b19ba323cbe75a13.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "893",
+          "name": "公共卫生学院",
+          "source": {
+            "title": "北京大学医学部公共卫生学院2027年博士研究生招生细则",
+            "url": "https://sph.pku.edu.cn/info/1022/48311.htm"
+          },
+          "windows": [
+            {
+              "label": "申请考核网上报名及材料上传",
+              "source": {
+                "title": "北京大学医学部公共卫生学院2027年博士研究生招生细则",
+                "url": "https://sph.pku.edu.cn/info/1022/48311.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "邮寄报考材料",
+              "source": {
+                "title": "北京大学医学部公共卫生学院2027年博士研究生招生细则",
+                "url": "https://sph.pku.edu.cn/info/1022/48311.htm"
+              },
+              "end": "2026-12-27T17:00:00+08:00",
+              "kind": "materials",
+              "note": "简章要求在该时间前通过 EMS 邮寄。"
+            }
+          ]
+        },
+        {
+          "code": "894",
+          "name": "护理学院",
+          "source": {
+            "title": "北京大学医学部护理学院2027年博士研究生招生细则",
+            "url": "https://nursing.bjmu.edu.cn/jyjx/tzgg2/0d14afcd6af8495abf9e82ab31ce92a2.htm"
+          },
+          "windows": [
+            {
+              "label": "申请考核网上报名及材料上传",
+              "source": {
+                "title": "北京大学医学部护理学院2027年博士研究生招生细则",
+                "url": "https://nursing.bjmu.edu.cn/jyjx/tzgg2/0d14afcd6af8495abf9e82ab31ce92a2.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "邮寄报考材料",
+              "source": {
+                "title": "北京大学医学部护理学院2027年博士研究生招生细则",
+                "url": "https://nursing.bjmu.edu.cn/jyjx/tzgg2/0d14afcd6af8495abf9e82ab31ce92a2.htm"
+              },
+              "end": "2026-12-25T17:00:00+08:00",
+              "kind": "materials",
+              "note": "简章要求在该时间前通过顺丰邮寄。"
+            }
+          ]
+        },
+        {
+          "code": "895",
+          "name": "医学人文学院",
+          "source": {
+            "title": "北京大学医学部医学人文学院2027年博士研究生招生细则",
+            "url": "https://shh.bjmu.edu.cn/tzgg2/743840ef97e349d2ad51c0ee438e4448.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "910",
+          "name": "北京大学第一临床医学院（北京大学第一医院）",
+          "source": {
+            "title": "北京大学医学部北京大学第一临床医学院 （北京大学第一医院）2027年博士研究生招生细则",
+            "url": "https://www.pkufh.com/Html/News/Articles/71893.html"
+          },
+          "windows": []
+        },
+        {
+          "code": "920",
+          "name": "北京大学第二临床医学院（北京大学人民医院）",
+          "source": {
+            "title": "北京大学医学部北京大学第二临床医学院 （北京大学人民医院）2027年博士研究生招生细则",
+            "url": "https://www.pkuph.cn/jyjx_jxxw_info/29963.html"
+          },
+          "windows": []
+        },
+        {
+          "code": "930",
+          "name": "北京大学第三临床医学院（北京大学第三医院）",
+          "source": {
+            "title": "北京大学医学部北京大学第三临床医学院 （北京大学第三医院）2027年博士研究生招生细则",
+            "url": "https://edu.puh3.net.cn/cme_web/v27.02/cme_web/index.w?puh3#!cme_news_show//{%22news_id%22:101526,%22part_id%22:%228%22}"
+          },
+          "windows": []
+        },
+        {
+          "code": "931",
+          "name": "北京大学第四临床医学院（北京积水潭医院）",
+          "source": {
+            "title": "北京大学医学部北京大学第四临床医学院 （北京积水潭医院）2027年博士研究生招生细则",
+            "url": "https://www.jst-hosp.com.cn/Html/News/Articles/49317.html"
+          },
+          "windows": []
+        },
+        {
+          "code": "940",
+          "name": "北京大学口腔医学院（北京大学口腔医院）",
+          "source": {
+            "title": "北京大学医学部北京大学口腔医学院 （北京大学口腔医院）2027年博士研究生招生细则",
+            "url": "https://ss.bjmu.edu.cn/Html/News/Articles/7101.html"
+          },
+          "windows": [
+            {
+              "label": "申请考核网上报名及材料上传",
+              "source": {
+                "title": "北京大学医学部北京大学口腔医学院 （北京大学口腔医院）2027年博士研究生招生细则",
+                "url": "https://ss.bjmu.edu.cn/Html/News/Articles/7101.html"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "950",
+          "name": "北京大学精神卫生研究所（北京大学第六医院）",
+          "source": {
+            "title": "北京大学医学部北京大学精神卫生研究所 （北京大学第六医院）2027年博士研究生招生细则",
+            "url": "https://pkuh6.cn/Html/News/Articles/7102.html"
+          },
+          "windows": [
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "北京大学医学部北京大学精神卫生研究所 （北京大学第六医院）2027年博士研究生招生细则",
+                "url": "https://pkuh6.cn/Html/News/Articles/7102.html"
+              },
+              "end": "2026-12-28",
+              "kind": "materials",
+              "note": "以寄出时间为准，原文为 12 月 28 日前。"
+            }
+          ]
+        },
+        {
+          "code": "960",
+          "name": "北京大学临床肿瘤学院（北京大学肿瘤医院）",
+          "source": {
+            "title": "北京大学医学部北京大学临床肿瘤学院 （北京大学肿瘤医院）2027年博士研究生招生细则",
+            "url": "https://teach.bjcancer.org/Html/News/Articles/3926.html"
+          },
+          "windows": [
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "北京大学医学部北京大学临床肿瘤学院 （北京大学肿瘤医院）2027年博士研究生招生细则",
+                "url": "https://teach.bjcancer.org/Html/News/Articles/3926.html"
+              },
+              "end": "2026-12-25",
+              "kind": "materials",
+              "note": "以寄出时间为准，原文为 12 月 25 日前。"
+            }
+          ]
+        },
+        {
+          "code": "971",
+          "name": "北京大学第五临床医学院（北京医院）",
+          "source": {
+            "title": "北京大学医学部北京大学第五临床医学院 （北京医院）2027年博士研究生招生细则",
+            "url": "https://www.bjhmoh.cn/index.php?r=archives/education/list&id=543&t=1792994060"
+          },
+          "windows": []
+        },
+        {
+          "code": "972",
+          "name": "北京大学中日友好临床医学院（中日友好医院）",
+          "source": {
+            "title": "北京大学医学部北京大学中日友好临床医学院 （中日友好医院）2027年博士研究生招生细则",
+            "url": "https://www.zryhyy.com.cn/zryhyy/c103711/202610/430cea1b256c475eb593906055d28a52.shtml"
+          },
+          "windows": [
+            {
+              "label": "申请考核网上报名及材料上传",
+              "source": {
+                "title": "北京大学医学部北京大学中日友好临床医学院 （中日友好医院）2027年博士研究生招生细则",
+                "url": "https://www.zryhyy.com.cn/zryhyy/c103711/202610/430cea1b256c475eb593906055d28a52.shtml"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达截止",
+              "source": {
+                "title": "北京大学医学部北京大学中日友好临床医学院 （中日友好医院）2027年博士研究生招生细则",
+                "url": "https://www.zryhyy.com.cn/zryhyy/c103711/202610/430cea1b256c475eb593906055d28a52.shtml"
+              },
+              "end": "2026-12-30",
+              "kind": "materials",
+              "note": "以寄达时间为准。"
+            }
+          ]
+        },
+        {
+          "code": "975",
+          "name": "北京大学首都儿科研究所教学医院（首都儿科研究所）",
+          "source": {
+            "title": "北京大学医学部北京大学首都儿科研究所教学医院 （首都儿科研究所）2027年博士研究生招生细则",
+            "url": "https://www.shouer.com.cn/yjszs/19013.html"
+          },
+          "windows": [
+            {
+              "label": "申请考核网上报名及材料上传",
+              "source": {
+                "title": "北京大学医学部北京大学首都儿科研究所教学医院 （首都儿科研究所）2027年博士研究生招生细则",
+                "url": "https://www.shouer.com.cn/yjszs/19013.html"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达截止",
+              "source": {
+                "title": "北京大学医学部北京大学首都儿科研究所教学医院 （首都儿科研究所）2027年博士研究生招生细则",
+                "url": "https://www.shouer.com.cn/yjszs/19013.html"
+              },
+              "end": "2026-12-30",
+              "kind": "materials",
+              "note": "以寄达时间为准。"
+            }
+          ]
+        },
+        {
+          "code": "978",
+          "name": "北京大学首钢医院",
+          "source": {
+            "title": "北京大学医学部北京大学首钢医院2027年博士研究生招生细则",
+            "url": "https://www.sgyy.com.cn/article/b7a847c9ac1aeef1ee2a5461803794d463dae20ba6aa50c18e1db75d41b8d638"
+          },
+          "windows": []
+        },
+        {
+          "code": "980",
+          "name": "北京大学三〇二临床医学院（解放军总医院第五医学中心）",
+          "source": {
+            "title": "北京大学医学部北京大学三〇二临床医学院 （解放军总医院第五医学中心)2027年博士研究生招生细则",
+            "url": "https://mp.weixin.qq.com/s/vCy1mBjyP6sdPUhdl2E9Zg"
+          },
+          "windows": []
+        },
+        {
+          "code": "982",
+          "name": "北京大学回龙观临床医学院（北京回龙观医院）",
+          "source": {
+            "title": "北京大学医学部北京大学回龙观临床医学院 （北京回龙观医院）2027年博士研究生招生细则",
+            "url": "https://www.bjhlgh.cn/jypx/tzgg/863701811277893.shtml"
+          },
+          "windows": [
+            {
+              "label": "申请考核网上报名及材料上传",
+              "source": {
+                "title": "北京大学医学部2027年博士研究生招生简章",
+                "url": "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/d185d6a41b344c7b9f22e538c4cf086f.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "985",
+          "name": "医学技术研究院",
+          "source": {
+            "title": "北京大学医学部医学技术研究院2027年博士研究生招生细则",
+            "url": "https://imt.bjmu.edu.cn/zszp_2/zsxx_2/744849b25b6d457fb88eba9deff73d92.htm"
+          },
+          "windows": [
+            {
+              "label": "申请考核网上报名及材料上传",
+              "source": {
+                "title": "北京大学医学部医学技术研究院2027年博士研究生招生细则",
+                "url": "https://imt.bjmu.edu.cn/zszp_2/zsxx_2/744849b25b6d457fb88eba9deff73d92.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "986",
+          "name": "临床医学高等研究院",
+          "source": {
+            "title": "北京大学医学部临床医学高等研究院2027年博士研究生招生细则",
+            "url": "https://iacm.bjmu.edu.cn/jypx/zsdt/bsssyjs/31ed7ac8c29c4e12b82582a1082765cb.htm"
+          },
+          "windows": [
+            {
+              "label": "申请考核网上报名及材料上传",
+              "source": {
+                "title": "北京大学医学部临床医学高等研究院2027年博士研究生招生细则",
+                "url": "https://iacm.bjmu.edu.cn/jypx/zsdt/bsssyjs/31ed7ac8c29c4e12b82582a1082765cb.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "987",
+          "name": "北京大学深圳研究生院（北京大学深圳医院）",
+          "source": {
+            "title": "北京大学医学部北京大学深圳研究生院 （北京大学深圳医院）2027年博士研究生招生细则",
+            "url": "https://www.pkuszh.com.cn/xsb_jx_jxdt/010064200009823.html"
+          },
+          "windows": []
+        }
+      ]
+    },
+    "cn-3311": {
+      "notice": {
+        "title": "2027年少数民族高层次骨干人才计划克拉玛依专项研究生招生简章",
+        "url": "https://www.cupk.edu.cn/yjsb/c/2026-09-29/538911.shtml",
+        "publishedAt": "2026-10-08"
+      },
+      "windows": [
+        {
+          "label": "克拉玛依专项博士报名",
+          "source": {
+            "title": "2027年少数民族高层次骨干人才计划克拉玛依专项研究生招生简章",
+            "url": "https://www.cupk.edu.cn/yjsb/c/2026-09-29/538911.shtml",
+            "publishedAt": "2026-10-08"
+          },
+          "note": "博士报名按报考高校的博士招生简章执行，校区简章未列统一博士网报日期。"
         }
       ],
       "departments": []
