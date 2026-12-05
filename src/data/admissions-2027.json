@@ -61196,6 +61196,1410 @@
           "note": "此日期为学校规定的学院报送节点。"
         }
       ]
+    },
+    "cn-116": {
+      "notice": {
+        "title": "河海大学2027年接收推荐免试研究生（含直博生）网上报名及复试录取有关事项的通知",
+        "url": "https://gs.hhu.edu.cn/2026/0917/c17277a335052/page.htm"
+      },
+      "windows": [
+        {
+          "label": "直博研招网志愿填报",
+          "source": {
+            "title": "河海大学2027年接收推荐免试研究生（含直博生）网上报名及复试录取有关事项的通知",
+            "url": "https://gs.hhu.edu.cn/2026/0917/c17277a335052/page.htm"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "note": "获得推免资格者可填报，院系复试及接收安排见相关单位通知。"
+        },
+        {
+          "label": "直博各单位发放复试通知",
+          "source": {
+            "title": "河海大学2027年接收推荐免试研究生（含直博生）网上报名及复试录取有关事项的通知",
+            "url": "https://gs.hhu.edu.cn/2026/0917/c17277a335052/page.htm"
+          },
+          "start": "2026-09-22T08:00:00+08:00",
+          "kind": "review",
+          "note": "各单位按报名情况依次发放，并按各单位细则组织考核。"
+        },
+        {
+          "label": "直博各单位发放待录取通知",
+          "source": {
+            "title": "河海大学2027年接收推荐免试研究生（含直博生）网上报名及复试录取有关事项的通知",
+            "url": "https://gs.hhu.edu.cn/2026/0917/c17277a335052/page.htm"
+          },
+          "start": "2026-09-24T08:00:00+08:00",
+          "kind": "review"
+        },
+        {
+          "label": "直博考生确认待录取通知",
+          "source": {
+            "title": "河海大学2027年接收推荐免试研究生（含直博生）网上报名及复试录取有关事项的通知",
+            "url": "https://gs.hhu.edu.cn/2026/0917/c17277a335052/page.htm"
+          },
+          "start": "2026-09-24T14:00:00+08:00",
+          "kind": "review",
+          "note": "收到后按招生单位通知的时限确认。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-251": {
+      "notice": {
+        "title": "温州医科大学2027年接收推荐免试攻读研究生（含直博生）招生简章",
+        "url": "https://yjsy.wmu.edu.cn/info/2481/163664.htm"
+      },
+      "windows": [
+        {
+          "label": "直博校内系统预报名",
+          "source": {
+            "title": "温州医科大学2027年接收推荐免试攻读研究生（含直博生）招生简章",
+            "url": "https://yjsy.wmu.edu.cn/info/2481/163664.htm"
+          },
+          "start": "2026-09-16",
+          "end": "2026-09-18T16:00:00+08:00"
+        },
+        {
+          "label": "直博研招网推免服务系统开放",
+          "source": {
+            "title": "温州医科大学2027年推荐免试研究生（含直博生）报名系统开放时间的通知（10月12日更新）",
+            "url": "https://yjsy.wmu.edu.cn/info/2481/163824.htm"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "note": "各直博培养单位的关闭时间见下方院系日程。"
+        },
+        {
+          "label": "直博培养单位综合考核",
+          "source": {
+            "title": "温州医科大学2027年各培养单位推荐免试研究生（含直博生）面试通知",
+            "url": "https://yjsy.wmu.edu.cn/info/2481/163794.htm"
+          },
+          "kind": "review",
+          "note": "以学院、附属医院等培养单位的分批通知为准。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "第一临床医学院（信息与工程学院）",
+          "windows": [
+            {
+              "label": "直博校内系统预报名",
+              "source": {
+                "title": "温州医科大学2027年接收推荐免试攻读研究生（含直博生）招生简章",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163664.htm"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-18T16:00:00+08:00"
+            },
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "温州医科大学2027年推荐免试研究生（含直博生）报名系统开放时间的通知（10月12日更新）",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163824.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-09-30T09:00:00+08:00",
+              "note": "按学校 10 月 12 日更新公告。"
+            }
+          ],
+          "source": {
+            "title": "温州医科大学2027年接收推荐免试直接攻读博士学位研究生专业目录",
+            "url": "https://yjszs.wmu.edu.cn/yzbm/zsml/bszsmltm/index/2027"
+          },
+          "code": "001"
+        },
+        {
+          "name": "第二临床医学院",
+          "windows": [
+            {
+              "label": "直博校内系统预报名",
+              "source": {
+                "title": "温州医科大学2027年接收推荐免试攻读研究生（含直博生）招生简章",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163664.htm"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-18T16:00:00+08:00"
+            },
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "温州医科大学2027年推荐免试研究生（含直博生）报名系统开放时间的通知（10月12日更新）",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163824.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-05T09:00:00+08:00",
+              "note": "按学校 10 月 12 日更新公告。"
+            }
+          ],
+          "source": {
+            "title": "温州医科大学2027年接收推荐免试直接攻读博士学位研究生专业目录",
+            "url": "https://yjszs.wmu.edu.cn/yzbm/zsml/bszsmltm/index/2027"
+          },
+          "code": "002"
+        },
+        {
+          "name": "眼视光学院（生物医学工程学院）",
+          "windows": [
+            {
+              "label": "直博校内系统预报名",
+              "source": {
+                "title": "温州医科大学2027年接收推荐免试攻读研究生（含直博生）招生简章",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163664.htm"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-18T16:00:00+08:00"
+            },
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "温州医科大学2027年推荐免试研究生（含直博生）报名系统开放时间的通知（10月12日更新）",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163824.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-08T09:00:00+08:00",
+              "note": "按学校 10 月 12 日更新公告。"
+            }
+          ],
+          "source": {
+            "title": "温州医科大学2027年接收推荐免试直接攻读博士学位研究生专业目录",
+            "url": "https://yjszs.wmu.edu.cn/yzbm/zsml/bszsmltm/index/2027"
+          },
+          "code": "003"
+        },
+        {
+          "name": "检验医学院（生命科学学院）",
+          "windows": [
+            {
+              "label": "直博校内系统预报名",
+              "source": {
+                "title": "温州医科大学2027年接收推荐免试攻读研究生（含直博生）招生简章",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163664.htm"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-18T16:00:00+08:00"
+            },
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "温州医科大学2027年推荐免试研究生（含直博生）报名系统开放时间的通知（10月12日更新）",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163824.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-09-22T08:00:00+08:00",
+              "note": "按学校 10 月 12 日更新公告。"
+            }
+          ],
+          "source": {
+            "title": "温州医科大学2027年接收推荐免试直接攻读博士学位研究生专业目录",
+            "url": "https://yjszs.wmu.edu.cn/yzbm/zsml/bszsmltm/index/2027"
+          },
+          "code": "004"
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "直博校内系统预报名",
+              "source": {
+                "title": "温州医科大学2027年接收推荐免试攻读研究生（含直博生）招生简章",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163664.htm"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-18T16:00:00+08:00"
+            },
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "温州医科大学2027年推荐免试研究生（含直博生）报名系统开放时间的通知（10月12日更新）",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163824.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-09T09:00:00+08:00",
+              "note": "按学校 10 月 12 日更新公告。"
+            }
+          ],
+          "source": {
+            "title": "温州医科大学2027年接收推荐免试直接攻读博士学位研究生专业目录",
+            "url": "https://yjszs.wmu.edu.cn/yzbm/zsml/bszsmltm/index/2027"
+          },
+          "code": "005"
+        },
+        {
+          "name": "基础医学院",
+          "windows": [
+            {
+              "label": "直博校内系统预报名",
+              "source": {
+                "title": "温州医科大学2027年接收推荐免试攻读研究生（含直博生）招生简章",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163664.htm"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-18T16:00:00+08:00"
+            },
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "温州医科大学2027年推荐免试研究生（含直博生）报名系统开放时间的通知（10月12日更新）",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163824.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-09T09:00:00+08:00",
+              "note": "按学校 10 月 12 日更新公告。"
+            }
+          ],
+          "source": {
+            "title": "温州医科大学2027年接收推荐免试直接攻读博士学位研究生专业目录",
+            "url": "https://yjszs.wmu.edu.cn/yzbm/zsml/bszsmltm/index/2027"
+          },
+          "code": "006"
+        },
+        {
+          "name": "口腔医学院",
+          "windows": [
+            {
+              "label": "直博校内系统预报名",
+              "source": {
+                "title": "温州医科大学2027年接收推荐免试攻读研究生（含直博生）招生简章",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163664.htm"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-18T16:00:00+08:00"
+            },
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "温州医科大学2027年推荐免试研究生（含直博生）报名系统开放时间的通知（10月12日更新）",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163824.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-09T10:00:00+08:00",
+              "note": "按学校 10 月 12 日更新公告。"
+            }
+          ],
+          "source": {
+            "title": "温州医科大学2027年接收推荐免试直接攻读博士学位研究生专业目录",
+            "url": "https://yjszs.wmu.edu.cn/yzbm/zsml/bszsmltm/index/2027"
+          },
+          "code": "007"
+        },
+        {
+          "name": "公共卫生学院",
+          "windows": [
+            {
+              "label": "直博校内系统预报名",
+              "source": {
+                "title": "温州医科大学2027年接收推荐免试攻读研究生（含直博生）招生简章",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163664.htm"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-18T16:00:00+08:00"
+            },
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "温州医科大学2027年推荐免试研究生（含直博生）报名系统开放时间的通知（10月12日更新）",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163824.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-09-21T13:30:00+08:00",
+              "note": "按学校 10 月 12 日更新公告。"
+            },
+            {
+              "label": "第一批直博现场报到及材料审查",
+              "source": {
+                "title": "温州医科大学公共卫生学院2027年推免复试通知（第1批）",
+                "url": "https://sph.wmu.edu.cn/info/1461/18181.htm"
+              },
+              "start": "2026-09-24T08:10:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "第一批直博面试",
+              "source": {
+                "title": "温州医科大学公共卫生学院2027年推免复试通知（第1批）",
+                "url": "https://sph.wmu.edu.cn/info/1461/18181.htm"
+              },
+              "start": "2026-09-24T09:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "温州医科大学2027年接收推荐免试直接攻读博士学位研究生专业目录",
+            "url": "https://yjszs.wmu.edu.cn/yzbm/zsml/bszsmltm/index/2027"
+          },
+          "code": "009"
+        },
+        {
+          "name": "精神医学学院",
+          "windows": [
+            {
+              "label": "直博校内系统预报名",
+              "source": {
+                "title": "温州医科大学2027年接收推荐免试攻读研究生（含直博生）招生简章",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163664.htm"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-18T16:00:00+08:00"
+            },
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "温州医科大学2027年推荐免试研究生（含直博生）报名系统开放时间的通知（10月12日更新）",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163824.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-09-28T09:00:00+08:00",
+              "note": "按学校 10 月 12 日更新公告。"
+            }
+          ],
+          "source": {
+            "title": "温州医科大学2027年接收推荐免试直接攻读博士学位研究生专业目录",
+            "url": "https://yjszs.wmu.edu.cn/yzbm/zsml/bszsmltm/index/2027"
+          },
+          "code": "010"
+        },
+        {
+          "name": "康复医学院",
+          "windows": [
+            {
+              "label": "直博校内系统预报名",
+              "source": {
+                "title": "温州医科大学2027年接收推荐免试攻读研究生（含直博生）招生简章",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163664.htm"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-18T16:00:00+08:00"
+            },
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "温州医科大学2027年推荐免试研究生（含直博生）报名系统开放时间的通知（10月12日更新）",
+                "url": "https://yjsy.wmu.edu.cn/info/2481/163824.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-09-28T11:30:00+08:00",
+              "note": "按学校 10 月 12 日更新公告。"
+            },
+            {
+              "label": "第一批直博现场报到及材料审查",
+              "source": {
+                "title": "温州医科大学康复学科2027年推免复试通知（第一批）",
+                "url": "https://kfyxy.wmu.edu.cn/info/1131/10442.htm"
+              },
+              "start": "2026-09-22T15:00:00+08:00",
+              "end": "2026-09-22T16:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "第一批直博复试报到",
+              "source": {
+                "title": "温州医科大学康复学科2027年推免复试通知（第一批）",
+                "url": "https://kfyxy.wmu.edu.cn/info/1131/10442.htm"
+              },
+              "start": "2026-09-23T08:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "第二批直博现场报到及材料审查",
+              "source": {
+                "title": "温州医科大学康复学科2027年推免复试通知（第二批）",
+                "url": "https://kfyxy.wmu.edu.cn/info/1131/10522.htm"
+              },
+              "start": "2026-10-09T09:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "第二批直博面试",
+              "source": {
+                "title": "温州医科大学康复学科2027年推免复试通知（第二批）",
+                "url": "https://kfyxy.wmu.edu.cn/info/1131/10522.htm"
+              },
+              "start": "2026-10-09T09:30:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "温州医科大学2027年接收推荐免试直接攻读博士学位研究生专业目录",
+            "url": "https://yjszs.wmu.edu.cn/yzbm/zsml/bszsmltm/index/2027"
+          },
+          "code": "014"
+        }
+      ]
+    },
+    "cn-288": {
+      "notice": {
+        "title": "广东海洋大学2027年接收推荐免试攻读研究生（含直博生）简章",
+        "url": "https://grs.gdou.edu.cn/info/1029/8232.htm"
+      },
+      "windows": [
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网 2027 年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "note": "学校简章规定以教育部公布的填报时间为准，直博生各专业选拔细则见学校和学院公告。",
+          "kind": "system"
+        },
+        {
+          "label": "各学院完成直博复试、体检及拟录取",
+          "source": {
+            "title": "广东海洋大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+            "url": "https://grs.gdou.edu.cn/info/1029/8242.htm"
+          },
+          "end": "2026-10-18",
+          "kind": "review",
+          "note": "此为学校规定的院系工作节点，具体复试和体检日期由各学院确定。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "水产学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校简章规定以教育部公布的填报时间为准，直博生各专业选拔细则见学校和学院公告。",
+              "kind": "system"
+            },
+            {
+              "label": "各学院完成直博复试、体检及拟录取",
+              "source": {
+                "title": "广东海洋大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://grs.gdou.edu.cn/info/1029/8242.htm"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "此为学校规定的院系工作节点，具体复试和体检日期由各学院确定。"
+            }
+          ],
+          "source": {
+            "title": "广东海洋大学2027年接收推免生专业目录",
+            "url": "https://grs.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1612707460&wbfileid=22BCFB820F7B1876DA222FD4CD2C0D30"
+          },
+          "code": "001"
+        },
+        {
+          "name": "海洋与气象学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校简章规定以教育部公布的填报时间为准，直博生各专业选拔细则见学校和学院公告。",
+              "kind": "system"
+            },
+            {
+              "label": "各学院完成直博复试、体检及拟录取",
+              "source": {
+                "title": "广东海洋大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://grs.gdou.edu.cn/info/1029/8242.htm"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "此为学校规定的院系工作节点，具体复试和体检日期由各学院确定。"
+            }
+          ],
+          "source": {
+            "title": "广东海洋大学2027年接收推免生专业目录",
+            "url": "https://grs.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1612707460&wbfileid=22BCFB820F7B1876DA222FD4CD2C0D30"
+          },
+          "code": "002"
+        },
+        {
+          "name": "食品科技学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校简章规定以教育部公布的填报时间为准，直博生各专业选拔细则见学校和学院公告。",
+              "kind": "system"
+            },
+            {
+              "label": "各学院完成直博复试、体检及拟录取",
+              "source": {
+                "title": "广东海洋大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://grs.gdou.edu.cn/info/1029/8242.htm"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "此为学校规定的院系工作节点，具体复试和体检日期由各学院确定。"
+            }
+          ],
+          "source": {
+            "title": "广东海洋大学2027年接收推免生专业目录",
+            "url": "https://grs.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1612707460&wbfileid=22BCFB820F7B1876DA222FD4CD2C0D30"
+          },
+          "code": "003"
+        },
+        {
+          "name": "管理学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校简章规定以教育部公布的填报时间为准，直博生各专业选拔细则见学校和学院公告。",
+              "kind": "system"
+            },
+            {
+              "label": "各学院完成直博复试、体检及拟录取",
+              "source": {
+                "title": "广东海洋大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://grs.gdou.edu.cn/info/1029/8242.htm"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "此为学校规定的院系工作节点，具体复试和体检日期由各学院确定。"
+            }
+          ],
+          "source": {
+            "title": "广东海洋大学2027年接收推免生专业目录",
+            "url": "https://grs.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1612707460&wbfileid=22BCFB820F7B1876DA222FD4CD2C0D30"
+          },
+          "code": "008"
+        },
+        {
+          "name": "化学与环境学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校简章规定以教育部公布的填报时间为准，直博生各专业选拔细则见学校和学院公告。",
+              "kind": "system"
+            },
+            {
+              "label": "各学院完成直博复试、体检及拟录取",
+              "source": {
+                "title": "广东海洋大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://grs.gdou.edu.cn/info/1029/8242.htm"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "此为学校规定的院系工作节点，具体复试和体检日期由各学院确定。"
+            }
+          ],
+          "source": {
+            "title": "广东海洋大学2027年接收推免生专业目录",
+            "url": "https://grs.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1612707460&wbfileid=22BCFB820F7B1876DA222FD4CD2C0D30"
+          },
+          "code": "011"
+        },
+        {
+          "name": "船舶与海运学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校简章规定以教育部公布的填报时间为准，直博生各专业选拔细则见学校和学院公告。",
+              "kind": "system"
+            },
+            {
+              "label": "各学院完成直博复试、体检及拟录取",
+              "source": {
+                "title": "广东海洋大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://grs.gdou.edu.cn/info/1029/8242.htm"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "此为学校规定的院系工作节点，具体复试和体检日期由各学院确定。"
+            }
+          ],
+          "source": {
+            "title": "广东海洋大学2027年接收推免生专业目录",
+            "url": "https://grs.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1612707460&wbfileid=22BCFB820F7B1876DA222FD4CD2C0D30"
+          },
+          "code": "012"
+        }
+      ]
+    },
+    "cn-1018": {
+      "notice": {
+        "title": "重庆交通大学2027年招收推荐免试研究生（含直博生）章程",
+        "url": "https://yjszs.cqjtu.edu.cn/info/1101/2735.htm"
+      },
+      "windows": [
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网 2027 年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "note": "学校章程要求在国家规定时间内填报。具体复试安排由各招生学院公布。",
+          "kind": "system"
+        },
+        {
+          "label": "直博复试申请材料提交",
+          "source": {
+            "title": "重庆交通大学2027年招收推荐免试研究生（含直博生）章程",
+            "url": "https://yjszs.cqjtu.edu.cn/info/1101/2735.htm"
+          },
+          "kind": "materials",
+          "note": "按招生学院要求提交个人陈述、专家推荐信等材料。"
+        },
+        {
+          "label": "直博综合考核",
+          "source": {
+            "title": "重庆交通大学2027年招收推荐免试研究生（含直博生）章程",
+            "url": "https://yjszs.cqjtu.edu.cn/info/1101/2735.htm"
+          },
+          "kind": "review",
+          "note": "学院通过研招网发出复试通知。收到通知后须在 24 小时内确认。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "土木工程学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求在国家规定时间内填报。具体复试安排由各招生学院公布。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试申请材料提交",
+              "source": {
+                "title": "重庆交通大学2027年招收推荐免试研究生（含直博生）章程",
+                "url": "https://yjszs.cqjtu.edu.cn/info/1101/2735.htm"
+              },
+              "kind": "materials",
+              "note": "按招生学院要求提交个人陈述、专家推荐信等材料。"
+            },
+            {
+              "label": "直博综合考核",
+              "source": {
+                "title": "重庆交通大学2027年招收推荐免试研究生（含直博生）章程",
+                "url": "https://yjszs.cqjtu.edu.cn/info/1101/2735.htm"
+              },
+              "kind": "review",
+              "note": "学院通过研招网发出复试通知。收到通知后须在 24 小时内确认。"
+            }
+          ],
+          "source": {
+            "title": "重庆交通大学2027年招生专业目录（★为接收推免直博生的学术专业）",
+            "url": "https://yjszs.cqjtu.edu.cn/__local/F/C4/43/482A91E324FA77F743E3D20FC65_BC0E36E9_40040.pdf"
+          },
+          "code": "001"
+        },
+        {
+          "name": "河海学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求在国家规定时间内填报。具体复试安排由各招生学院公布。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试申请材料提交",
+              "source": {
+                "title": "重庆交通大学2027年招收推荐免试研究生（含直博生）章程",
+                "url": "https://yjszs.cqjtu.edu.cn/info/1101/2735.htm"
+              },
+              "kind": "materials",
+              "note": "按招生学院要求提交个人陈述、专家推荐信等材料。"
+            },
+            {
+              "label": "直博综合考核",
+              "source": {
+                "title": "重庆交通大学2027年招收推荐免试研究生（含直博生）章程",
+                "url": "https://yjszs.cqjtu.edu.cn/info/1101/2735.htm"
+              },
+              "kind": "review",
+              "note": "学院通过研招网发出复试通知。收到通知后须在 24 小时内确认。"
+            }
+          ],
+          "source": {
+            "title": "重庆交通大学2027年招生专业目录（★为接收推免直博生的学术专业）",
+            "url": "https://yjszs.cqjtu.edu.cn/__local/F/C4/43/482A91E324FA77F743E3D20FC65_BC0E36E9_40040.pdf"
+          },
+          "code": "002"
+        },
+        {
+          "name": "交通运输学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求在国家规定时间内填报。具体复试安排由各招生学院公布。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试申请材料提交",
+              "source": {
+                "title": "重庆交通大学2027年招收推荐免试研究生（含直博生）章程",
+                "url": "https://yjszs.cqjtu.edu.cn/info/1101/2735.htm"
+              },
+              "kind": "materials",
+              "note": "按招生学院要求提交个人陈述、专家推荐信等材料。"
+            },
+            {
+              "label": "直博综合考核",
+              "source": {
+                "title": "重庆交通大学2027年招收推荐免试研究生（含直博生）章程",
+                "url": "https://yjszs.cqjtu.edu.cn/info/1101/2735.htm"
+              },
+              "kind": "review",
+              "note": "学院通过研招网发出复试通知。收到通知后须在 24 小时内确认。"
+            }
+          ],
+          "source": {
+            "title": "重庆交通大学2027年招生专业目录（★为接收推免直博生的学术专业）",
+            "url": "https://yjszs.cqjtu.edu.cn/__local/F/C4/43/482A91E324FA77F743E3D20FC65_BC0E36E9_40040.pdf"
+          },
+          "code": "003"
+        },
+        {
+          "name": "经济与管理学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求在国家规定时间内填报。具体复试安排由各招生学院公布。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试申请材料提交",
+              "source": {
+                "title": "重庆交通大学2027年招收推荐免试研究生（含直博生）章程",
+                "url": "https://yjszs.cqjtu.edu.cn/info/1101/2735.htm"
+              },
+              "kind": "materials",
+              "note": "按招生学院要求提交个人陈述、专家推荐信等材料。"
+            },
+            {
+              "label": "直博综合考核",
+              "source": {
+                "title": "重庆交通大学2027年招收推荐免试研究生（含直博生）章程",
+                "url": "https://yjszs.cqjtu.edu.cn/info/1101/2735.htm"
+              },
+              "kind": "review",
+              "note": "学院通过研招网发出复试通知。收到通知后须在 24 小时内确认。"
+            }
+          ],
+          "source": {
+            "title": "重庆交通大学2027年招生专业目录（★为接收推免直博生的学术专业）",
+            "url": "https://yjszs.cqjtu.edu.cn/__local/F/C4/43/482A91E324FA77F743E3D20FC65_BC0E36E9_40040.pdf"
+          },
+          "code": "009"
+        },
+        {
+          "name": "数学与统计学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求在国家规定时间内填报。具体复试安排由各招生学院公布。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试申请材料提交",
+              "source": {
+                "title": "重庆交通大学2027年招收推荐免试研究生（含直博生）章程",
+                "url": "https://yjszs.cqjtu.edu.cn/info/1101/2735.htm"
+              },
+              "kind": "materials",
+              "note": "按招生学院要求提交个人陈述、专家推荐信等材料。"
+            },
+            {
+              "label": "直博综合考核",
+              "source": {
+                "title": "重庆交通大学2027年招收推荐免试研究生（含直博生）章程",
+                "url": "https://yjszs.cqjtu.edu.cn/info/1101/2735.htm"
+              },
+              "kind": "review",
+              "note": "学院通过研招网发出复试通知。收到通知后须在 24 小时内确认。"
+            }
+          ],
+          "source": {
+            "title": "重庆交通大学2027年招生专业目录（★为接收推免直博生的学术专业）",
+            "url": "https://yjszs.cqjtu.edu.cn/__local/F/C4/43/482A91E324FA77F743E3D20FC65_BC0E36E9_40040.pdf"
+          },
+          "code": "012"
+        }
+      ]
+    },
+    "cn-307": {
+      "notice": {
+        "title": "上海理工大学2027年招收推免生（含直博生）章程",
+        "url": "https://yz.usst.edu.cn/2026/0920/c3397a370838/page.htm"
+      },
+      "windows": [
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网 2027 年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "note": "学校章程要求教育部开通推免服务系统后填报，学院具体接收安排请见本校通知。",
+          "kind": "system"
+        },
+        {
+          "label": "直博复试材料提交院系审查",
+          "source": {
+            "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+            "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+          },
+          "kind": "materials",
+          "note": "在复试时提交，含两份申请学科专业领域内的专家推荐书。"
+        },
+        {
+          "label": "直博院系复试",
+          "source": {
+            "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+            "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+          },
+          "kind": "review",
+          "note": "各学院自行确定具体复试时间和地点。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "能源与动力工程学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求教育部开通推免服务系统后填报，学院具体接收安排请见本校通知。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试材料提交院系审查",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "materials",
+              "note": "在复试时提交，含两份申请学科专业领域内的专家推荐书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "review",
+              "note": "各学院自行确定具体复试时间和地点。"
+            }
+          ],
+          "source": {
+            "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+            "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+          }
+        },
+        {
+          "name": "光电信息与计算机工程学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求教育部开通推免服务系统后填报，学院具体接收安排请见本校通知。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试材料提交院系审查",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "materials",
+              "note": "在复试时提交，含两份申请学科专业领域内的专家推荐书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "review",
+              "note": "各学院自行确定具体复试时间和地点。"
+            }
+          ],
+          "source": {
+            "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+            "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+          }
+        },
+        {
+          "name": "管理学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求教育部开通推免服务系统后填报，学院具体接收安排请见本校通知。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试材料提交院系审查",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "materials",
+              "note": "在复试时提交，含两份申请学科专业领域内的专家推荐书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "review",
+              "note": "各学院自行确定具体复试时间和地点。"
+            }
+          ],
+          "source": {
+            "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+            "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+          }
+        },
+        {
+          "name": "机械工程学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求教育部开通推免服务系统后填报，学院具体接收安排请见本校通知。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试材料提交院系审查",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "materials",
+              "note": "在复试时提交，含两份申请学科专业领域内的专家推荐书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "review",
+              "note": "各学院自行确定具体复试时间和地点。"
+            }
+          ],
+          "source": {
+            "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+            "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+          }
+        },
+        {
+          "name": "环境与建筑学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求教育部开通推免服务系统后填报，学院具体接收安排请见本校通知。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试材料提交院系审查",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "materials",
+              "note": "在复试时提交，含两份申请学科专业领域内的专家推荐书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "review",
+              "note": "各学院自行确定具体复试时间和地点。"
+            }
+          ],
+          "source": {
+            "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+            "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+          }
+        },
+        {
+          "name": "基础学部",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求教育部开通推免服务系统后填报，学院具体接收安排请见本校通知。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试材料提交院系审查",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "materials",
+              "note": "在复试时提交，含两份申请学科专业领域内的专家推荐书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "review",
+              "note": "各学院自行确定具体复试时间和地点。"
+            }
+          ],
+          "source": {
+            "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+            "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+          }
+        },
+        {
+          "name": "健康科学与工程学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求教育部开通推免服务系统后填报，学院具体接收安排请见本校通知。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试材料提交院系审查",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "materials",
+              "note": "在复试时提交，含两份申请学科专业领域内的专家推荐书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "review",
+              "note": "各学院自行确定具体复试时间和地点。"
+            }
+          ],
+          "source": {
+            "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+            "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+          }
+        },
+        {
+          "name": "出版学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求教育部开通推免服务系统后填报，学院具体接收安排请见本校通知。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试材料提交院系审查",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "materials",
+              "note": "在复试时提交，含两份申请学科专业领域内的专家推荐书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "review",
+              "note": "各学院自行确定具体复试时间和地点。"
+            }
+          ],
+          "source": {
+            "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+            "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+          }
+        },
+        {
+          "name": "材料与化学学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求教育部开通推免服务系统后填报，学院具体接收安排请见本校通知。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试材料提交院系审查",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "materials",
+              "note": "在复试时提交，含两份申请学科专业领域内的专家推荐书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "review",
+              "note": "各学院自行确定具体复试时间和地点。"
+            }
+          ],
+          "source": {
+            "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+            "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+          }
+        },
+        {
+          "name": "智能科技学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求教育部开通推免服务系统后填报，学院具体接收安排请见本校通知。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试材料提交院系审查",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "materials",
+              "note": "在复试时提交，含两份申请学科专业领域内的专家推荐书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "review",
+              "note": "各学院自行确定具体复试时间和地点。"
+            }
+          ],
+          "source": {
+            "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+            "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+          }
+        },
+        {
+          "name": "卓越工程师学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校章程要求教育部开通推免服务系统后填报，学院具体接收安排请见本校通知。",
+              "kind": "system"
+            },
+            {
+              "label": "直博复试材料提交院系审查",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "materials",
+              "note": "在复试时提交，含两份申请学科专业领域内的专家推荐书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+                "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+              },
+              "kind": "review",
+              "note": "各学院自行确定具体复试时间和地点。"
+            }
+          ],
+          "source": {
+            "title": "上海理工大学2027年招收推免生（含直博生）章程及院系表",
+            "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+          }
+        }
+      ]
+    },
+    "cn-531": {
+      "notice": {
+        "title": "广西师范大学2027年接收推荐免试攻读研究生（含硕士生、直博生）招生简章",
+        "url": "http://www.yz.gxnu.edu.cn/2026/0918/c12734a350034/page.htm"
+      },
+      "windows": [
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网 2027 年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "note": "填报时选择直博生类型。简章列出马克思主义理论、教育学、中国语言文学、世界史、化学、软件工程、公共管理学七个直博专业。",
+          "kind": "system"
+        },
+        {
+          "label": "直博院系复试",
+          "source": {
+            "title": "广西师范大学2027年接收推荐免试攻读研究生（含硕士生、直博生）招生简章",
+            "url": "http://www.yz.gxnu.edu.cn/2026/0918/c12734a350034/page.htm"
+          },
+          "kind": "review",
+          "note": "具体时间及方式由二级招生单位确定并通知。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-268": {
+      "notice": {
+        "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+        "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+      },
+      "windows": [
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网 2027 年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "note": "学校要求通过研招网推免服务系统填报。实际接收专业及院系安排见学校和各招生学院。",
+          "kind": "system"
+        },
+        {
+          "label": "直博申请材料提交报考学院",
+          "source": {
+            "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+            "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+          },
+          "kind": "materials",
+          "note": "完成网上报名后提交申请材料，含直博个人陈述和专家推荐信。"
+        },
+        {
+          "label": "直博招生学院复试",
+          "source": {
+            "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+            "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+          },
+          "kind": "review",
+          "note": "学院按通知组织线上或现场复试。"
+        }
+      ],
+      "departments": []
     }
   }
 }
