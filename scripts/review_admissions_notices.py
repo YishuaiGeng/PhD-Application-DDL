@@ -23,6 +23,7 @@ DOC = re.compile(r"章程|简章|报考|报名|工作通知|实施方案|专业�
 SKIP = re.compile(r"硕士研究生招生简章|在读在职博士.*外语|外语统一考试|宣传周|宣讲会|录取名单|复试名单")
 ATTACHMENT = re.compile(r"简章|章程|报名|网上报考|时间安排|专业目录|招生目录|实施细则|附件")
 APP_CYCLE = re.compile(r"2027.{0,100}(?:博士|攻读博士)|博士.{0,70}2027")
+VSB_PDF = re.compile(r"""showVsbpdfIframe\(\s*['"](/__local/[^'"\s]+\.pdf)['"]""", re.I)
 
 
 def inspect_source(record, follow=True):
@@ -45,6 +46,9 @@ def inspect_source(record, follow=True):
         body = section.get_text()
         fmt = "html"
         if follow:
+            for script in doc.find_all("script", string=VSB_PDF):
+                for path in VSB_PDF.findall(script.string):
+                    child_docs.append({"title": record["title"], "url": urljoin(canonical, path)})
             for player in section.select("[pdfsrc]"):
                 href = urljoin(canonical, player["pdfsrc"].strip())
                 if university_domain(href) == university_domain(canonical):
@@ -70,10 +74,14 @@ def inspect_source(record, follow=True):
             passages.append(span)
     if not APP_CYCLE.search(normalize(record["title"]) + flat[:4000]):
         return []
+    links = {}
+    for child in child_docs:
+        if child["url"] not in {url, canonical}:
+            links.setdefault(child["url"], child)
     return [{
         "title": title, "listedTitle": record["title"], "url": canonical, "format": fmt,
         "contentHead": flat[:280], "passages": passages[:26],
-    }, *[child for child in child_docs[:4] if child["url"] != url]]
+    }, *list(links.values())[:4]]
 
 
 def school_sources(slug, candidates, existing):

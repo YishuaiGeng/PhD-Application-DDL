@@ -4137,6 +4137,26 @@
             "url": "https://yz.tongji.edu.cn/info/1011/4293.htm"
           },
           "note": "学校公布的院系截止时间见下方。部分院系另列春季与秋季入学安排。"
+        },
+        {
+          "label": "秋季入学第一批普通招考报名系统开放",
+          "source": {
+            "title": "同济大学2027年招收普通招考博士生网报公告",
+            "url": "https://yz.tongji.edu.cn/__local/2/19/A2/017D86513B6359F4050F2079264_F4560530_390FF.pdf"
+          },
+          "kind": "system",
+          "start": "2026-11-17T08:00:00+08:00",
+          "end": "2026-12-23T17:00:00+08:00",
+          "note": "具体报名截止时间以学院公告为准。"
+        },
+        {
+          "label": "秋季入学非全日制工程博士报名缴费截止",
+          "source": {
+            "title": "同济大学2027年非全日制工程类专业学位博士研究生招生通知",
+            "url": "https://yz.tongji.edu.cn/__local/1/BB/1A/726E61A1D12656C0639ABE4F319_DAD245CF_42AD2.pdf"
+          },
+          "end": "2027-01-16T17:00:00+08:00",
+          "note": "公告说明自发布之日起开放。"
         }
       ],
       "departments": [
@@ -15514,6 +15534,374 @@
       ],
       "departments": []
     },
+    "cn-170": {
+      "windows": [
+        {
+          "label": "普通招收与优秀导师自主招收研招网报名",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生章程",
+            "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+          },
+          "start": "2026-12-06",
+          "end": "2027-01-10"
+        },
+        {
+          "label": "硕博连读研招网报名",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生章程",
+            "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+          },
+          "start": "2026-11-13",
+          "end": "2026-11-25"
+        },
+        {
+          "label": "普通招收与优秀导师自主招收提交材料",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生章程",
+            "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+          },
+          "start": "2027-01-04",
+          "end": "2027-01-10",
+          "kind": "materials"
+        },
+        {
+          "label": "直接攻博与硕博连读提交材料",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生章程",
+            "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+          },
+          "start": "2026-11-15",
+          "end": "2026-11-25",
+          "kind": "materials"
+        }
+      ],
+      "departments": [
+        {
+          "code": "002",
+          "name": "农业工程学院",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "009",
+          "name": "食品科学与工程学院",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "015",
+          "name": "低空技术学院",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "005",
+          "name": "能源动力工程学部",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "004",
+          "name": "汽车与交通工程学部",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "017",
+          "name": "临床医学与医学检验学院",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "001",
+          "name": "机械工程学院",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "003",
+          "name": "材料科学与工程学院",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "007",
+          "name": "电气信息工程学院",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "008",
+          "name": "环境与安全工程学院",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "013",
+          "name": "计算机科学与通信工程学院",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "036",
+          "name": "智能科学与技术学院",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "014",
+          "name": "数学科学学院",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "016",
+          "name": "化学化工学院",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "011",
+          "name": "管理学院",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        },
+        {
+          "code": "012",
+          "name": "财经学院",
+          "source": {
+            "title": "江苏大学2027年博士研究生招生专业目录",
+            "url": "https://yz.ujs.edu.cn/__local/5/48/98/70F3554A080693339AC85D5C509_41C62A5B_511FC.pdf"
+          },
+          "windows": [
+            {
+              "label": "普通招收与优秀导师自主招收研招网报名",
+              "source": {
+                "title": "江苏大学2027年博士研究生招生章程",
+                "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+              },
+              "start": "2026-12-06",
+              "end": "2027-01-10",
+              "note": "校级简章规定的普通招收与优秀导师自主招收时段。各专业可用的招收方式请见目录。"
+            }
+          ]
+        }
+      ],
+      "notice": {
+        "title": "江苏大学2027年博士研究生招生章程",
+        "url": "https://yz.ujs.edu.cn/__local/A/72/60/7444ACF97A52ACFB537D6938861_10A165EB_54F39.pdf"
+      }
+    },
     "cn-171": {
       "notice": {
         "title": "南京工业大学2027年博士研究生招生工作的通知（第一批次）",
@@ -17048,6 +17436,116 @@
         "url": "https://yjs.kmust.edu.cn/info/1253/4431.htm"
       }
     },
+    "cn-343": {
+      "windows": [
+        {
+          "label": "第一批硕博连读与申请考核研招网报名",
+          "source": {
+            "title": "云南农业大学2027年博士研究生招生章程",
+            "url": "https://yjs.ynau.edu.cn/__local/A/0E/68/BC20504ECCA072C2AE012EFFC95_A939AABF_606C1.pdf"
+          },
+          "start": "2026-11-19",
+          "end": "2027-02-25",
+          "note": "该批次接受非定向就业考生。"
+        },
+        {
+          "label": "硕博连读与申请考核后续批次报名预告",
+          "source": {
+            "title": "云南农业大学2027年博士研究生招生章程",
+            "url": "https://yjs.ynau.edu.cn/__local/A/0E/68/BC20504ECCA072C2AE012EFFC95_A939AABF_606C1.pdf"
+          },
+          "tentative": true,
+          "note": "预计 2027 年 3 至 5 月，具体日程见学校各批次公告。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "植物保护学院",
+          "source": {
+            "title": "植物保护学院2027年博士研究生招生实施细则",
+            "url": "https://zby.ynau.edu.cn/info/1058/7549.htm"
+          },
+          "windows": [
+            {
+              "label": "第一批硕博连读与申请考核研招网报名",
+              "source": {
+                "title": "植物保护学院2027年博士研究生招生实施细则",
+                "url": "https://zby.ynau.edu.cn/info/1058/7549.htm"
+              },
+              "start": "2026-11-19",
+              "end": "2027-02-25",
+              "note": "该批次接受非定向就业考生。"
+            }
+          ]
+        },
+        {
+          "name": "农学与生物技术学院",
+          "source": {
+            "title": "农学与生物技术学院2027年博士研究生招生实施细则",
+            "url": "https://nx.ynau.edu.cn/info/1099/6743.htm"
+          },
+          "windows": [
+            {
+              "label": "第一批硕博连读与申请考核研招网报名",
+              "source": {
+                "title": "农学与生物技术学院2027年博士研究生招生实施细则",
+                "url": "https://nx.ynau.edu.cn/info/1099/6743.htm"
+              },
+              "start": "2026-11-19",
+              "end": "2027-02-25",
+              "note": "该批次接受非定向就业考生。"
+            }
+          ]
+        },
+        {
+          "name": "资源与环境学院",
+          "source": {
+            "title": "资源与环境学院2027年博士研究生招生实施细则",
+            "url": "https://zhxy.ynau.edu.cn/info/1047/5649.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "动物科学技术学院",
+          "source": {
+            "title": "动物科学技术学院2027年博士研究生招生实施细则",
+            "url": "https://dky.ynau.edu.cn/View.asp?id=970"
+          },
+          "windows": []
+        },
+        {
+          "name": "食品科学技术学院",
+          "source": {
+            "title": "食品科学技术学院2027年博士研究生招生实施细则",
+            "url": "https://spxy.ynau.edu.cn/info/1566/9903.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "动物医学院",
+          "source": {
+            "title": "动物医学院2027年博士研究生招生实施细则",
+            "url": "https://dwyx.ynau.edu.cn/info/1431/10481.htm"
+          },
+          "windows": [
+            {
+              "label": "第一批硕博连读与申请考核研招网报名",
+              "source": {
+                "title": "动物医学院2027年博士研究生招生实施细则",
+                "url": "https://dwyx.ynau.edu.cn/info/1431/10481.htm"
+              },
+              "start": "2026-11-19",
+              "end": "2027-02-25",
+              "note": "该批次接受非定向就业考生。"
+            }
+          ]
+        }
+      ],
+      "notice": {
+        "title": "云南农业大学2027年博士研究生招生章程",
+        "url": "https://yjs.ynau.edu.cn/__local/A/0E/68/BC20504ECCA072C2AE012EFFC95_A939AABF_606C1.pdf"
+      }
+    },
     "cn-344": {
       "notice": {
         "title": "云南师范大学2027年博士研究生招生章程（第一批次）",
@@ -17065,6 +17563,33 @@
         }
       ],
       "departments": []
+    },
+    "cn-346": {
+      "windows": [
+        {
+          "label": "第一批硕博连读网上报名",
+          "source": {
+            "title": "西南林业大学2027年博士研究生招生章程",
+            "url": "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf"
+          },
+          "start": "2026-11-20T09:00:00+08:00",
+          "end": "2026-11-30T17:00:00+08:00"
+        },
+        {
+          "label": "后续批次报名预告",
+          "source": {
+            "title": "西南林业大学2027年博士研究生招生章程",
+            "url": "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf"
+          },
+          "tentative": true,
+          "note": "学校预计安排在 2027 年 3 至 5 月，具体日期另行公布。"
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "西南林业大学2027年博士研究生招生章程",
+        "url": "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf"
+      }
     },
     "cn-351": {
       "windows": [
@@ -18110,6 +18635,25 @@
         "url": "https://yjsy.hlju.edu.cn/info/1007/10282.htm"
       }
     },
+    "cn-428": {
+      "windows": [
+        {
+          "label": "博士研招网报名",
+          "source": {
+            "title": "长江大学2027年博士研究生招生章程",
+            "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+          },
+          "start": "2026-12-05",
+          "end": "2027-03-25",
+          "note": "资格审查及后续缴费以各招生学院安排为准。"
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "长江大学2027年博士研究生招生章程",
+        "url": "https://gs.yangtzeu.edu.cn/__local/A/C7/D5/F0FED3455EC89C334851B868752_F4993AD0_3E326.pdf"
+      }
+    },
     "cn-448": {
       "windows": [
         {
@@ -18135,6 +18679,64 @@
       "notice": {
         "title": "武汉体育学院2027年博士研究生招生章程",
         "url": "https://yjsy.whsu.edu.cn/info/1062/29945.htm"
+      }
+    },
+    "cn-460": {
+      "windows": [
+        {
+          "label": "高温轻合金及应用技术全国重点实验室专项网上报名",
+          "source": {
+            "title": "河南科技大学2027年博士研究生专项招生简章及专业目录",
+            "url": "https://yjsc.haust.edu.cn/__local/5/7C/86/24581D4F3077449CBA6F5C737B1_F914F09D_5F830.pdf"
+          },
+          "start": "2026-11-23",
+          "end": "2026-12-23",
+          "note": "适用于该专项申请考核及硕博连读。"
+        },
+        {
+          "label": "高温轻合金及应用技术全国重点实验室专项电子材料截止",
+          "source": {
+            "title": "河南科技大学2027年博士研究生专项招生简章及专业目录",
+            "url": "https://yjsc.haust.edu.cn/__local/5/7C/86/24581D4F3077449CBA6F5C737B1_F914F09D_5F830.pdf"
+          },
+          "end": "2026-12-24T00:00:00+08:00",
+          "kind": "materials"
+        }
+      ],
+      "departments": [
+        {
+          "code": "Z01",
+          "name": "高温轻合金及应用技术全国重点实验室",
+          "source": {
+            "title": "河南科技大学2027年博士研究生专项招生简章及专业目录",
+            "url": "https://yjsc.haust.edu.cn/__local/5/7C/86/24581D4F3077449CBA6F5C737B1_F914F09D_5F830.pdf"
+          },
+          "windows": [
+            {
+              "label": "高温轻合金及应用技术全国重点实验室专项网上报名",
+              "source": {
+                "title": "河南科技大学2027年博士研究生专项招生简章及专业目录",
+                "url": "https://yjsc.haust.edu.cn/__local/5/7C/86/24581D4F3077449CBA6F5C737B1_F914F09D_5F830.pdf"
+              },
+              "start": "2026-11-23",
+              "end": "2026-12-23",
+              "note": "适用于该专项申请考核及硕博连读。"
+            },
+            {
+              "label": "高温轻合金及应用技术全国重点实验室专项电子材料截止",
+              "source": {
+                "title": "河南科技大学2027年博士研究生专项招生简章及专业目录",
+                "url": "https://yjsc.haust.edu.cn/__local/5/7C/86/24581D4F3077449CBA6F5C737B1_F914F09D_5F830.pdf"
+              },
+              "end": "2026-12-24T00:00:00+08:00",
+              "kind": "materials"
+            }
+          ]
+        }
+      ],
+      "notice": {
+        "title": "河南科技大学2027年博士研究生专项招生简章及专业目录",
+        "url": "https://yjsc.haust.edu.cn/__local/5/7C/86/24581D4F3077449CBA6F5C737B1_F914F09D_5F830.pdf"
       }
     },
     "cn-463": {
@@ -18397,6 +18999,25 @@
         }
       ],
       "departments": []
+    },
+    "cn-546": {
+      "windows": [
+        {
+          "label": "第一批硕博连读及申请考核网报与提交材料",
+          "source": {
+            "title": "宁夏医科大学2027年博士研究生招生简章",
+            "url": "https://www.nxmu.edu.cn/__local/6/05/5B/2161A0C98F349676BC1C131BC18_6978CC69_4233D.pdf"
+          },
+          "start": "2026-11-25T08:00:00+08:00",
+          "end": "2026-12-06T22:00:00+08:00",
+          "note": "校方简章说明缴费时间另行通知。"
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "宁夏医科大学2027年博士研究生招生简章",
+        "url": "https://www.nxmu.edu.cn/__local/6/05/5B/2161A0C98F349676BC1C131BC18_6978CC69_4233D.pdf"
+      }
     },
     "cn-551": {
       "notice": {
@@ -19697,6 +20318,61 @@
         }
       ],
       "departments": []
+    },
+    "cn-1091": {
+      "windows": [
+        {
+          "label": "硕博连读与申请考核网上报名及提交材料",
+          "source": {
+            "title": "塔里木大学2027年博士研究生招生章程",
+            "url": "https://yjsb.taru.edu.cn/__local/7/C9/20/59698F23D257BAEC0334523DE57_F205C121_32302.pdf"
+          },
+          "start": "2026-12-07",
+          "end": "2026-12-24"
+        },
+        {
+          "label": "硕博连读与申请考核线下材料提交截止",
+          "source": {
+            "title": "塔里木大学2027年博士研究生招生章程",
+            "url": "https://yjsb.taru.edu.cn/__local/7/C9/20/59698F23D257BAEC0334523DE57_F205C121_32302.pdf"
+          },
+          "end": "2026-12-25",
+          "kind": "materials"
+        },
+        {
+          "label": "硕博连读与申请考核材料审核",
+          "source": {
+            "title": "塔里木大学2027年博士研究生招生章程",
+            "url": "https://yjsb.taru.edu.cn/__local/7/C9/20/59698F23D257BAEC0334523DE57_F205C121_32302.pdf"
+          },
+          "start": "2026-12-26",
+          "end": "2026-12-30",
+          "kind": "review"
+        },
+        {
+          "label": "普通招考网上报名",
+          "source": {
+            "title": "塔里木大学2027年博士研究生招生章程",
+            "url": "https://yjsb.taru.edu.cn/__local/7/C9/20/59698F23D257BAEC0334523DE57_F205C121_32302.pdf"
+          },
+          "start": "2027-04-01",
+          "end": "2027-04-28"
+        },
+        {
+          "label": "普通招考材料提交",
+          "source": {
+            "title": "塔里木大学2027年博士研究生招生章程",
+            "url": "https://yjsb.taru.edu.cn/__local/7/C9/20/59698F23D257BAEC0334523DE57_F205C121_32302.pdf"
+          },
+          "kind": "materials",
+          "note": "校方章程要求在 2027 年 4 月 30 日前交至学校研招办。"
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "塔里木大学2027年博士研究生招生章程",
+        "url": "https://yjsb.taru.edu.cn/__local/7/C9/20/59698F23D257BAEC0334523DE57_F205C121_32302.pdf"
+      }
     },
     "cn-1217": {
       "notice": {

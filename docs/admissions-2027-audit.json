@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 111,
-    "schoolsWithCurrentDates": 104,
-    "schoolsWithOfficialCandidates": 131,
-    "currentListedDepartments": 970,
-    "currentDepartmentsWithDates": 734,
-    "confirmedRegistrationDeadlines": 917
+    "schoolsWithCurrentRecords": 118,
+    "schoolsWithCurrentDates": 111,
+    "schoolsWithOfficialCandidates": 132,
+    "currentListedDepartments": 993,
+    "currentDepartmentsWithDates": 754,
+    "confirmedRegistrationDeadlines": 947
   },
   "checks": [
     {
@@ -582,7 +582,7 @@
       },
       "siteCandidates": 2,
       "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 1,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 30,
       "departmentsWithDates": 30,
       "candidateSourceUrls": [
@@ -1786,9 +1786,9 @@
       },
       "siteCandidates": 4,
       "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 16,
+      "departmentsWithDates": 16,
       "candidateSourceUrls": [
         "https://yz.ujs.edu.cn/info/1010/9047.htm",
         "https://yz.ujs.edu.cn/info/1010/9077.htm",
@@ -3218,11 +3218,14 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10676",
         "departmentCount": 7
       },
-      "siteCandidates": 0,
+      "siteCandidates": 1,
       "sitesChecked": 4,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 6,
+      "departmentsWithDates": 3,
+      "candidateSourceUrls": [
+        "https://yjs.ynau.edu.cn/__local/A/0E/68/BC20504ECCA072C2AE012EFFC95_A939AABF_606C1.pdf"
+      ]
     },
     {
       "slug": "cn-344",
@@ -3262,7 +3265,7 @@
       },
       "siteCandidates": 5,
       "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -3968,7 +3971,7 @@
       },
       "siteCandidates": 3,
       "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -4214,9 +4217,9 @@
       },
       "siteCandidates": 3,
       "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "candidateSourceUrls": [
         "https://yjsc.haust.edu.cn/info/1053/8812.htm",
         "https://yjsc.haust.edu.cn/info/1034/8822.htm",
@@ -4946,7 +4949,7 @@
       },
       "siteCandidates": 5,
       "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -5808,7 +5811,7 @@
       },
       "siteCandidates": 3,
       "sitesChecked": 6,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
