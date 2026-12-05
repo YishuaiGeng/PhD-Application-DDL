@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 155,
     "schoolsWithCurrentDates": 142,
     "schoolsWithOfficialCandidates": 156,
-    "currentListedDepartments": 2127,
-    "currentDepartmentsWithDates": 1441,
-    "confirmedRegistrationDeadlines": 1750,
+    "currentListedDepartments": 2167,
+    "currentDepartmentsWithDates": 1481,
+    "confirmedRegistrationDeadlines": 1790,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1753,16 +1753,17 @@
         "departmentCount": 13
       },
       "siteCandidates": 5,
-      "sitesChecked": 13,
-      "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 12,
+      "departmentsWithDates": 12,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368193.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
-        "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+        "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm",
+        "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
       ]
     },
     {
@@ -3359,13 +3360,23 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10758",
         "departmentCount": 10
       },
-      "siteCandidates": 1,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 11,
+      "sitesChecked": 21,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 8,
+      "departmentsWithDates": 8,
       "candidateSourceUrls": [
-        "https://yjsc.xjau.edu.cn/2026/1030/c2153a119211/page.htm"
+        "https://yjsc.xjau.edu.cn/2026/1030/c2153a119211/page.htm",
+        "https://chce.xjau.edu.cn/_upload/article/files/dc/b3/4a9dd2434d8b891c9d204814f253/23e5de9d-ff1e-4d97-9a29-9eb2729e5724.pdf",
+        "https://cyxy.xjau.edu.cn/2026/1118/c1796a119610/page.htm",
+        "https://dkxy.xjau.edu.cn/2026/1119/c1133a119618/page.htm",
+        "https://dyxy.xjau.edu.cn/2026/1118/c1720a119609/page.htm",
+        "https://jmxy.xjau.edu.cn/_upload/article/files/ac/e0/8fc3e32a4dc382a703139b3d6c2a/468621f0-2818-465e-b14a-2a60e92e54fc.pdf",
+        "https://mee.xjau.edu.cn/_upload/article/files/16/30/4ed054e9475e91f91c00a34dd3b1/5c5092de-366d-42e8-b549-65a1250bbbbc.pdf",
+        "https://nxy.xjau.edu.cn/_upload/article/files/ed/f1/217e3fda41e09f3c1d072346875f/bf7f2551-5f10-4259-bb01-da49950d5c7a.pdf",
+        "https://yjsc.xjau.edu.cn/2026/1113/c2154a119527/page.htm",
+        "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm",
+        "https://yyxy.xjau.edu.cn/_upload/article/files/e2/c6/718b1a654e9a8174d1ff126212de/ff8e54f0-967a-4d9c-a8e9-63a86f6442e0.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368611.dhtml",
@@ -4542,13 +4553,35 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10712",
         "departmentCount": 20
       },
-      "siteCandidates": 1,
-      "sitesChecked": 10,
+      "siteCandidates": 23,
+      "sitesChecked": 33,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 20,
+      "departmentsWithDates": 20,
       "candidateSourceUrls": [
-        "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+        "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm",
+        "https://cem.nwafu.edu.cn/zsxx2/45852c0ecaa14359866da835bbda1f14.htm",
+        "https://cf.nwafu.edu.cn/docs/2026-11/e7da912362e1473fbb5f3653837d20ac.pdf",
+        "https://cga.nwsuaf.edu.cn/docs/2026-11/2f8ad09aeec743549545ba7cc33710c1.pdf",
+        "https://ch.nwafu.edu.cn/zsgz/9c12d218cf714c11ac47db7173dc1313.htm",
+        "https://cie.nwafu.edu.cn/jyjx/yjspy/yjszs/7f5293ad3b5a496380f55222220cb3b9.htm",
+        "https://cmee.nwafu.edu.cn/xwzx/xytz/7f3d9b5e4bb04c38be311178bb96d8f0.htm",
+        "https://dkxy.nwafu.edu.cn/tzgg/b906327c88d54fbfb01de46313c6860b.htm",
+        "https://dyxy.nwafu.edu.cn/tzgg/a51890a48d8248b69b4241ed888f8ec6.htm",
+        "https://food.nwafu.edu.cn/jyjx/yjsjy/yjszsyj/f7eec22ec5b947659d9b1af205c75674.htm",
+        "https://hxyyxy.nwafu.edu.cn/yjsjy/yjszsB/c4366573f6e14c298b1657668e8815b8.htm",
+        "https://iswc.cas.cn/rcpy/yjsjy/zsxx/xbnlkjdxzs/202611/t20261119_8311782.html",
+        "https://life.nwafu.edu.cn/yjsjy/zsjy/6ff8cd8f401945278b581858e4b4ecc0.htm",
+        "https://lxy.nwafu.edu.cn/docs/2026-11/819473dcb5a243b7bf9e04b2d800814d.pdf",
+        "https://nxy.nwsuaf.edu.cn/docs/2026-11/0c5afafbf018410983fbdf40ae84f9d3.pdf",
+        "https://ppc.nwafu.edu.cn/docs/2026-11/6edf42fcfcbc4538ad8f2e642913b76c.pdf",
+        "https://sjxy.nwafu.edu.cn/tzggB/5e2c44bc9b1b4744892eab1cdc52301e.htm",
+        "https://wine.nwafu.edu.cn/xydt/tzgg/xytzgg/c6d51f9749a441e6891ad7e2a3836132.htm",
+        "https://ylxy.nwafu.edu.cn/tzgg/22be61bf95cc457786fe69eba483a366.htm",
+        "https://yyxy.nwafu.edu.cn/tzgg/dab90e1298644bd589171e47203b8e65.htm",
+        "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf",
+        "https://yz.nwsuaf.edu.cn/wbtlm/595d6c43ce644511a7ad1341ff79df4f.htm",
+        "https://zhxy.nwafu.edu.cn/tzgg/2f3ca62e122645c48c9c29f952fa1855.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368564.dhtml",

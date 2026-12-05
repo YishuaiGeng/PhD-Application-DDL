@@ -18835,7 +18835,7 @@
       },
       "windows": [
         {
-          "label": "网上报名",
+          "label": "中国药科大学博士报名系统网报",
           "source": {
             "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
             "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
@@ -18862,9 +18862,608 @@
           },
           "end": "2026-12-10T12:00:00+08:00",
           "kind": "materials"
+        },
+        {
+          "label": "硕博连读及申请考核复试",
+          "source": {
+            "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+            "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+          },
+          "kind": "review",
+          "note": "校方暂定于 2027 年 3 月进行线下笔试和面试，具体日期及细则由学校及各学院另行公布。",
+          "tentative": true
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "中国药科大学博士报名系统网报",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-11-20",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "本校在读考生现场提交博士报名材料",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-09",
+              "kind": "materials",
+              "note": "每日 09:00–12:00、13:30–17:00 现场收取。"
+            },
+            {
+              "label": "博士报名材料邮寄截止",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "end": "2026-12-10T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请考核复试",
+              "source": {
+                "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+                "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+              },
+              "kind": "review",
+              "note": "校方暂定于 2027 年 3 月进行线下笔试和面试，具体日期及细则由学校及各学院另行公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+            "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+          },
+          "code": "001"
+        },
+        {
+          "name": "中药学院",
+          "windows": [
+            {
+              "label": "中国药科大学博士报名系统网报",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-11-20",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "本校在读考生现场提交博士报名材料",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-09",
+              "kind": "materials",
+              "note": "每日 09:00–12:00、13:30–17:00 现场收取。"
+            },
+            {
+              "label": "博士报名材料邮寄截止",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "end": "2026-12-10T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请考核复试",
+              "source": {
+                "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+                "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+              },
+              "kind": "review",
+              "note": "校方暂定于 2027 年 3 月进行线下笔试和面试，具体日期及细则由学校及各学院另行公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+            "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+          },
+          "code": "002"
+        },
+        {
+          "name": "生命科学与技术学院",
+          "windows": [
+            {
+              "label": "中国药科大学博士报名系统网报",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-11-20",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "本校在读考生现场提交博士报名材料",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-09",
+              "kind": "materials",
+              "note": "每日 09:00–12:00、13:30–17:00 现场收取。"
+            },
+            {
+              "label": "博士报名材料邮寄截止",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "end": "2026-12-10T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请考核复试",
+              "source": {
+                "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+                "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+              },
+              "kind": "review",
+              "note": "校方暂定于 2027 年 3 月进行线下笔试和面试，具体日期及细则由学校及各学院另行公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+            "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+          },
+          "code": "003"
+        },
+        {
+          "name": "国际医药商学院",
+          "windows": [
+            {
+              "label": "中国药科大学博士报名系统网报",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-11-20",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "本校在读考生现场提交博士报名材料",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-09",
+              "kind": "materials",
+              "note": "每日 09:00–12:00、13:30–17:00 现场收取。"
+            },
+            {
+              "label": "博士报名材料邮寄截止",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "end": "2026-12-10T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请考核复试",
+              "source": {
+                "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+                "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+              },
+              "kind": "review",
+              "note": "校方暂定于 2027 年 3 月进行线下笔试和面试，具体日期及细则由学校及各学院另行公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+            "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+          },
+          "code": "004"
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "中国药科大学博士报名系统网报",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-11-20",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "本校在读考生现场提交博士报名材料",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-09",
+              "kind": "materials",
+              "note": "每日 09:00–12:00、13:30–17:00 现场收取。"
+            },
+            {
+              "label": "博士报名材料邮寄截止",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "end": "2026-12-10T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请考核复试",
+              "source": {
+                "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+                "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+              },
+              "kind": "review",
+              "note": "校方暂定于 2027 年 3 月进行线下笔试和面试，具体日期及细则由学校及各学院另行公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+            "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+          },
+          "code": "006"
+        },
+        {
+          "name": "多靶标天然药物全国重点实验室",
+          "windows": [
+            {
+              "label": "中国药科大学博士报名系统网报",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-11-20",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "本校在读考生现场提交博士报名材料",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-09",
+              "kind": "materials",
+              "note": "每日 09:00–12:00、13:30–17:00 现场收取。"
+            },
+            {
+              "label": "博士报名材料邮寄截止",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "end": "2026-12-10T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请考核复试",
+              "source": {
+                "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+                "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+              },
+              "kind": "review",
+              "note": "校方暂定于 2027 年 3 月进行线下笔试和面试，具体日期及细则由学校及各学院另行公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+            "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+          },
+          "code": "007"
+        },
+        {
+          "name": "工学院",
+          "windows": [
+            {
+              "label": "中国药科大学博士报名系统网报",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-11-20",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "本校在读考生现场提交博士报名材料",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-09",
+              "kind": "materials",
+              "note": "每日 09:00–12:00、13:30–17:00 现场收取。"
+            },
+            {
+              "label": "博士报名材料邮寄截止",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "end": "2026-12-10T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请考核复试",
+              "source": {
+                "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+                "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+              },
+              "kind": "review",
+              "note": "校方暂定于 2027 年 3 月进行线下笔试和面试，具体日期及细则由学校及各学院另行公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+            "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+          },
+          "code": "008"
+        },
+        {
+          "name": "基础医学与临床药学学院",
+          "windows": [
+            {
+              "label": "中国药科大学博士报名系统网报",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-11-20",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "本校在读考生现场提交博士报名材料",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-09",
+              "kind": "materials",
+              "note": "每日 09:00–12:00、13:30–17:00 现场收取。"
+            },
+            {
+              "label": "博士报名材料邮寄截止",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "end": "2026-12-10T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请考核复试",
+              "source": {
+                "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+                "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+              },
+              "kind": "review",
+              "note": "校方暂定于 2027 年 3 月进行线下笔试和面试，具体日期及细则由学校及各学院另行公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+            "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+          },
+          "code": "009"
+        },
+        {
+          "name": "生物药物学院",
+          "windows": [
+            {
+              "label": "中国药科大学博士报名系统网报",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-11-20",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "本校在读考生现场提交博士报名材料",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-09",
+              "kind": "materials",
+              "note": "每日 09:00–12:00、13:30–17:00 现场收取。"
+            },
+            {
+              "label": "博士报名材料邮寄截止",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "end": "2026-12-10T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请考核复试",
+              "source": {
+                "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+                "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+              },
+              "kind": "review",
+              "note": "校方暂定于 2027 年 3 月进行线下笔试和面试，具体日期及细则由学校及各学院另行公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+            "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+          },
+          "code": "012"
+        },
+        {
+          "name": "生物医药卓越工程师学院",
+          "windows": [
+            {
+              "label": "中国药科大学博士报名系统网报",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-11-20",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "本校在读考生现场提交博士报名材料",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-09",
+              "kind": "materials",
+              "note": "每日 09:00–12:00、13:30–17:00 现场收取。"
+            },
+            {
+              "label": "博士报名材料邮寄截止",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "end": "2026-12-10T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请考核复试",
+              "source": {
+                "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+                "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+              },
+              "kind": "review",
+              "note": "校方暂定于 2027 年 3 月进行线下笔试和面试，具体日期及细则由学校及各学院另行公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+            "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+          },
+          "code": "014"
+        },
+        {
+          "name": "化学学院",
+          "windows": [
+            {
+              "label": "中国药科大学博士报名系统网报",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-11-20",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "本校在读考生现场提交博士报名材料",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-09",
+              "kind": "materials",
+              "note": "每日 09:00–12:00、13:30–17:00 现场收取。"
+            },
+            {
+              "label": "博士报名材料邮寄截止",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "end": "2026-12-10T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请考核复试",
+              "source": {
+                "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+                "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+              },
+              "kind": "review",
+              "note": "校方暂定于 2027 年 3 月进行线下笔试和面试，具体日期及细则由学校及各学院另行公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+            "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+          },
+          "code": "016"
+        },
+        {
+          "name": "人工智能学院",
+          "windows": [
+            {
+              "label": "中国药科大学博士报名系统网报",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-11-20",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "本校在读考生现场提交博士报名材料",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-09",
+              "kind": "materials",
+              "note": "每日 09:00–12:00、13:30–17:00 现场收取。"
+            },
+            {
+              "label": "博士报名材料邮寄截止",
+              "source": {
+                "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+                "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+              },
+              "end": "2026-12-10T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读及申请考核复试",
+              "source": {
+                "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+                "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+              },
+              "kind": "review",
+              "note": "校方暂定于 2027 年 3 月进行线下笔试和面试，具体日期及细则由学校及各学院另行公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国药科大学2027年博士研究生招生简章及招生专业目录",
+            "url": "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
+          },
+          "code": "017"
+        }
+      ]
     },
     "cn-119": {
       "notice": {
@@ -27522,14 +28121,511 @@
           "label": "博士网上报名与缴费",
           "start": "2026-10-31",
           "end": "2026-11-30",
-          "note": "少数民族高层次骨干人才计划、新疆高等研究院专项计划等以其后续通知为准。",
+          "note": "适用于普通计划及少数民族高层次骨干人才计划。新疆高等研究院专项计划另行通知。",
           "source": {
             "title": "新疆农业大学2027年博士研究生网上报名有关事宜的通知",
             "url": "https://yjsc.xjau.edu.cn/2026/1030/c2153a119211/page.htm"
           }
+        },
+        {
+          "label": "院系审核结果公示",
+          "source": {
+            "title": "新疆农业大学2027年博士研究生招生录取工作方案",
+            "url": "https://yjsc.xjau.edu.cn/2026/1113/c2154a119527/page.htm"
+          },
+          "end": "2026-12-14",
+          "kind": "review"
+        },
+        {
+          "label": "各院系综合考核成绩及排名公示",
+          "source": {
+            "title": "新疆农业大学2027年博士研究生招生录取工作方案",
+            "url": "https://yjsc.xjau.edu.cn/2026/1113/c2154a119527/page.htm"
+          },
+          "end": "2026-12-30",
+          "kind": "review"
         }
       ],
-      "departments": [],
+      "departments": [
+        {
+          "name": "水利与土木工程学院",
+          "windows": [
+            {
+              "label": "博士网上报名与缴费",
+              "start": "2026-10-31",
+              "end": "2026-11-30",
+              "note": "适用于普通计划及少数民族高层次骨干人才计划。新疆高等研究院专项计划另行通知。",
+              "source": {
+                "title": "新疆农业大学2027年博士研究生网上报名有关事宜的通知",
+                "url": "https://yjsc.xjau.edu.cn/2026/1030/c2153a119211/page.htm"
+              }
+            },
+            {
+              "label": "院系申请材料提交",
+              "source": {
+                "title": "新疆农业大学水利与土木工程学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://chce.xjau.edu.cn/_upload/article/files/dc/b3/4a9dd2434d8b891c9d204814f253/23e5de9d-ff1e-4d97-9a29-9eb2729e5724.pdf"
+              },
+              "end": "2026-12-10T20:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系材料审核",
+              "source": {
+                "title": "新疆农业大学水利与土木工程学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://chce.xjau.edu.cn/_upload/article/files/dc/b3/4a9dd2434d8b891c9d204814f253/23e5de9d-ff1e-4d97-9a29-9eb2729e5724.pdf"
+              },
+              "end": "2026-12-14",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
+            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+          },
+          "code": "002"
+        },
+        {
+          "name": "机电工程学院",
+          "windows": [
+            {
+              "label": "博士网上报名与缴费",
+              "start": "2026-10-31",
+              "end": "2026-11-30",
+              "note": "适用于普通计划及少数民族高层次骨干人才计划。新疆高等研究院专项计划另行通知。",
+              "source": {
+                "title": "新疆农业大学2027年博士研究生网上报名有关事宜的通知",
+                "url": "https://yjsc.xjau.edu.cn/2026/1030/c2153a119211/page.htm"
+              }
+            },
+            {
+              "label": "院系申请材料提交",
+              "source": {
+                "title": "新疆农业大学机电工程学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://mee.xjau.edu.cn/_upload/article/files/16/30/4ed054e9475e91f91c00a34dd3b1/5c5092de-366d-42e8-b549-65a1250bbbbc.pdf"
+              },
+              "end": "2026-12-02T19:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系材料审核",
+              "source": {
+                "title": "新疆农业大学机电工程学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://mee.xjau.edu.cn/_upload/article/files/16/30/4ed054e9475e91f91c00a34dd3b1/5c5092de-366d-42e8-b549-65a1250bbbbc.pdf"
+              },
+              "end": "2026-12-10",
+              "kind": "review"
+            },
+            {
+              "label": "英语水平测试",
+              "source": {
+                "title": "新疆农业大学机电工程学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://mee.xjau.edu.cn/_upload/article/files/16/30/4ed054e9475e91f91c00a34dd3b1/5c5092de-366d-42e8-b549-65a1250bbbbc.pdf"
+              },
+              "start": "2026-12-16T10:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "加试",
+              "source": {
+                "title": "新疆农业大学机电工程学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://mee.xjau.edu.cn/_upload/article/files/16/30/4ed054e9475e91f91c00a34dd3b1/5c5092de-366d-42e8-b549-65a1250bbbbc.pdf"
+              },
+              "start": "2026-12-16T16:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "综合考核",
+              "source": {
+                "title": "新疆农业大学机电工程学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://mee.xjau.edu.cn/_upload/article/files/16/30/4ed054e9475e91f91c00a34dd3b1/5c5092de-366d-42e8-b549-65a1250bbbbc.pdf"
+              },
+              "start": "2026-12-18T10:00:00+08:00",
+              "kind": "review",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
+            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+          },
+          "code": "003"
+        },
+        {
+          "name": "农学院",
+          "windows": [
+            {
+              "label": "博士网上报名与缴费",
+              "start": "2026-10-31",
+              "end": "2026-11-30",
+              "note": "适用于普通计划及少数民族高层次骨干人才计划。新疆高等研究院专项计划另行通知。",
+              "source": {
+                "title": "新疆农业大学2027年博士研究生网上报名有关事宜的通知",
+                "url": "https://yjsc.xjau.edu.cn/2026/1030/c2153a119211/page.htm"
+              }
+            },
+            {
+              "label": "院系申请材料提交",
+              "source": {
+                "title": "新疆农业大学农学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://nxy.xjau.edu.cn/_upload/article/files/ed/f1/217e3fda41e09f3c1d072346875f/bf7f2551-5f10-4259-bb01-da49950d5c7a.pdf"
+              },
+              "end": "2026-12-08T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系材料审核",
+              "source": {
+                "title": "新疆农业大学农学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://nxy.xjau.edu.cn/_upload/article/files/ed/f1/217e3fda41e09f3c1d072346875f/bf7f2551-5f10-4259-bb01-da49950d5c7a.pdf"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-11",
+              "kind": "review"
+            },
+            {
+              "label": "英语水平测试",
+              "source": {
+                "title": "新疆农业大学农学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://nxy.xjau.edu.cn/_upload/article/files/ed/f1/217e3fda41e09f3c1d072346875f/bf7f2551-5f10-4259-bb01-da49950d5c7a.pdf"
+              },
+              "start": "2026-12-22T10:30:00+08:00",
+              "end": "2026-12-22T12:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "综合考核",
+              "source": {
+                "title": "新疆农业大学农学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://nxy.xjau.edu.cn/_upload/article/files/ed/f1/217e3fda41e09f3c1d072346875f/bf7f2551-5f10-4259-bb01-da49950d5c7a.pdf"
+              },
+              "start": "2026-12-24",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
+            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+          },
+          "code": "001"
+        },
+        {
+          "name": "园艺学院",
+          "windows": [
+            {
+              "label": "博士网上报名与缴费",
+              "start": "2026-10-31",
+              "end": "2026-11-30",
+              "note": "适用于普通计划及少数民族高层次骨干人才计划。新疆高等研究院专项计划另行通知。",
+              "source": {
+                "title": "新疆农业大学2027年博士研究生网上报名有关事宜的通知",
+                "url": "https://yjsc.xjau.edu.cn/2026/1030/c2153a119211/page.htm"
+              }
+            },
+            {
+              "label": "院系申请材料提交",
+              "source": {
+                "title": "新疆农业大学园艺学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yyxy.xjau.edu.cn/_upload/article/files/e2/c6/718b1a654e9a8174d1ff126212de/ff8e54f0-967a-4d9c-a8e9-63a86f6442e0.pdf"
+              },
+              "end": "2026-12-07T19:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系材料审核",
+              "source": {
+                "title": "新疆农业大学园艺学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yyxy.xjau.edu.cn/_upload/article/files/e2/c6/718b1a654e9a8174d1ff126212de/ff8e54f0-967a-4d9c-a8e9-63a86f6442e0.pdf"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-11",
+              "kind": "review"
+            },
+            {
+              "label": "英语水平测试",
+              "source": {
+                "title": "新疆农业大学园艺学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yyxy.xjau.edu.cn/_upload/article/files/e2/c6/718b1a654e9a8174d1ff126212de/ff8e54f0-967a-4d9c-a8e9-63a86f6442e0.pdf"
+              },
+              "start": "2026-12-22T10:30:00+08:00",
+              "end": "2026-12-22T12:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "专业知识及科研能力笔试",
+              "source": {
+                "title": "新疆农业大学园艺学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yyxy.xjau.edu.cn/_upload/article/files/e2/c6/718b1a654e9a8174d1ff126212de/ff8e54f0-967a-4d9c-a8e9-63a86f6442e0.pdf"
+              },
+              "start": "2026-12-24",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
+            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+          },
+          "code": "027"
+        },
+        {
+          "name": "动物科学学院",
+          "windows": [
+            {
+              "label": "博士网上报名与缴费",
+              "start": "2026-10-31",
+              "end": "2026-11-30",
+              "note": "适用于普通计划及少数民族高层次骨干人才计划。新疆高等研究院专项计划另行通知。",
+              "source": {
+                "title": "新疆农业大学2027年博士研究生网上报名有关事宜的通知",
+                "url": "https://yjsc.xjau.edu.cn/2026/1030/c2153a119211/page.htm"
+              }
+            },
+            {
+              "label": "院系申请材料提交",
+              "source": {
+                "title": "新疆农业大学动物科学学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://dkxy.xjau.edu.cn/2026/1119/c1133a119618/page.htm"
+              },
+              "end": "2026-12-07T19:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系材料审核",
+              "source": {
+                "title": "新疆农业大学动物科学学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://dkxy.xjau.edu.cn/2026/1119/c1133a119618/page.htm"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-11",
+              "kind": "review"
+            },
+            {
+              "label": "英语水平测试",
+              "source": {
+                "title": "新疆农业大学动物科学学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://dkxy.xjau.edu.cn/2026/1119/c1133a119618/page.htm"
+              },
+              "start": "2026-12-22T10:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "加试",
+              "source": {
+                "title": "新疆农业大学动物科学学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://dkxy.xjau.edu.cn/2026/1119/c1133a119618/page.htm"
+              },
+              "start": "2026-12-22T15:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "申请考核综合考核",
+              "source": {
+                "title": "新疆农业大学动物科学学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://dkxy.xjau.edu.cn/2026/1119/c1133a119618/page.htm"
+              },
+              "start": "2026-12-24",
+              "end": "2026-12-25",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
+            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+          },
+          "code": "007"
+        },
+        {
+          "name": "动物医学学院",
+          "windows": [
+            {
+              "label": "博士网上报名与缴费",
+              "start": "2026-10-31",
+              "end": "2026-11-30",
+              "note": "适用于普通计划及少数民族高层次骨干人才计划。新疆高等研究院专项计划另行通知。",
+              "source": {
+                "title": "新疆农业大学2027年博士研究生网上报名有关事宜的通知",
+                "url": "https://yjsc.xjau.edu.cn/2026/1030/c2153a119211/page.htm"
+              }
+            },
+            {
+              "label": "院系申请材料提交",
+              "source": {
+                "title": "新疆农业大学动物医学学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://dyxy.xjau.edu.cn/2026/1118/c1720a119609/page.htm"
+              },
+              "end": "2026-12-04T19:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系材料审核",
+              "source": {
+                "title": "新疆农业大学动物医学学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://dyxy.xjau.edu.cn/2026/1118/c1720a119609/page.htm"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-09",
+              "kind": "review"
+            },
+            {
+              "label": "综合考核",
+              "source": {
+                "title": "新疆农业大学动物医学学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://dyxy.xjau.edu.cn/2026/1118/c1720a119609/page.htm"
+              },
+              "start": "2026-12-24",
+              "end": "2026-12-25",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
+            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+          },
+          "code": "009"
+        },
+        {
+          "name": "草业学院",
+          "windows": [
+            {
+              "label": "博士网上报名与缴费",
+              "start": "2026-10-31",
+              "end": "2026-11-30",
+              "note": "适用于普通计划及少数民族高层次骨干人才计划。新疆高等研究院专项计划另行通知。",
+              "source": {
+                "title": "新疆农业大学2027年博士研究生网上报名有关事宜的通知",
+                "url": "https://yjsc.xjau.edu.cn/2026/1030/c2153a119211/page.htm"
+              }
+            },
+            {
+              "label": "院系申请材料提交",
+              "source": {
+                "title": "新疆农业大学草业学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://cyxy.xjau.edu.cn/2026/1118/c1796a119610/page.htm"
+              },
+              "end": "2026-12-07",
+              "kind": "materials"
+            },
+            {
+              "label": "院系材料审核",
+              "source": {
+                "title": "新疆农业大学草业学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://cyxy.xjau.edu.cn/2026/1118/c1796a119610/page.htm"
+              },
+              "start": "2026-12-08",
+              "kind": "review"
+            },
+            {
+              "label": "英语水平测试",
+              "source": {
+                "title": "新疆农业大学草业学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://cyxy.xjau.edu.cn/2026/1118/c1796a119610/page.htm"
+              },
+              "start": "2026-12-21T10:30:00+08:00",
+              "end": "2026-12-21T12:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "综合考核",
+              "source": {
+                "title": "新疆农业大学草业学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://cyxy.xjau.edu.cn/2026/1118/c1796a119610/page.htm"
+              },
+              "start": "2026-12-23",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
+            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+          },
+          "code": "004"
+        },
+        {
+          "name": "经济管理学院",
+          "windows": [
+            {
+              "label": "博士网上报名与缴费",
+              "start": "2026-10-31",
+              "end": "2026-11-30",
+              "note": "适用于普通计划及少数民族高层次骨干人才计划。新疆高等研究院专项计划另行通知。",
+              "source": {
+                "title": "新疆农业大学2027年博士研究生网上报名有关事宜的通知",
+                "url": "https://yjsc.xjau.edu.cn/2026/1030/c2153a119211/page.htm"
+              }
+            },
+            {
+              "label": "院系申请材料提交",
+              "source": {
+                "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://jmxy.xjau.edu.cn/_upload/article/files/ac/e0/8fc3e32a4dc382a703139b3d6c2a/468621f0-2818-465e-b14a-2a60e92e54fc.pdf"
+              },
+              "end": "2026-12-03T20:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "院系材料审核",
+              "source": {
+                "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://jmxy.xjau.edu.cn/_upload/article/files/ac/e0/8fc3e32a4dc382a703139b3d6c2a/468621f0-2818-465e-b14a-2a60e92e54fc.pdf"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-14",
+              "kind": "review"
+            },
+            {
+              "label": "英语水平测试",
+              "source": {
+                "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://jmxy.xjau.edu.cn/_upload/article/files/ac/e0/8fc3e32a4dc382a703139b3d6c2a/468621f0-2818-465e-b14a-2a60e92e54fc.pdf"
+              },
+              "start": "2026-12-23T11:00:00+08:00",
+              "end": "2026-12-23T12:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "加试",
+              "source": {
+                "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://jmxy.xjau.edu.cn/_upload/article/files/ac/e0/8fc3e32a4dc382a703139b3d6c2a/468621f0-2818-465e-b14a-2a60e92e54fc.pdf"
+              },
+              "start": "2026-12-23T16:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "申请考核专业笔试及英语考核",
+              "source": {
+                "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://jmxy.xjau.edu.cn/_upload/article/files/ac/e0/8fc3e32a4dc382a703139b3d6c2a/468621f0-2818-465e-b14a-2a60e92e54fc.pdf"
+              },
+              "start": "2026-12-24",
+              "kind": "review"
+            },
+            {
+              "label": "申请考核综合面试",
+              "source": {
+                "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://jmxy.xjau.edu.cn/_upload/article/files/ac/e0/8fc3e32a4dc382a703139b3d6c2a/468621f0-2818-465e-b14a-2a60e92e54fc.pdf"
+              },
+              "start": "2026-12-25T09:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读综合考核",
+              "source": {
+                "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://jmxy.xjau.edu.cn/_upload/article/files/ac/e0/8fc3e32a4dc382a703139b3d6c2a/468621f0-2818-465e-b14a-2a60e92e54fc.pdf"
+              },
+              "start": "2026-12-25T18:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
+            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+          },
+          "code": "021"
+        }
+      ],
       "notice": {
         "title": "新疆农业大学2027年博士研究生网上报名有关事宜的通知",
         "url": "https://yjsc.xjau.edu.cn/2026/1030/c2153a119211/page.htm"
@@ -31181,7 +32277,869 @@
           "end": "2026-12-23T22:00:00+08:00"
         }
       ],
-      "departments": [],
+      "departments": [
+        {
+          "name": "农学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核纸质材料提交",
+              "source": {
+                "title": "西北农林科技大学农学院2027年博士研究生申请审核制招生细则",
+                "url": "https://nxy.nwsuaf.edu.cn/docs/2026-11/0c5afafbf018410983fbdf40ae84f9d3.pdf"
+              },
+              "end": "2026-12-27",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "001"
+        },
+        {
+          "name": "植物保护学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核纸质申请材料提交",
+              "source": {
+                "title": "西北农林科技大学植物保护学院2027年博士研究生申请审核制招生细则",
+                "url": "https://ppc.nwafu.edu.cn/docs/2026-11/6edf42fcfcbc4538ad8f2e642913b76c.pdf"
+              },
+              "start": "2026-12-20",
+              "end": "2026-12-31",
+              "kind": "materials"
+            },
+            {
+              "label": "申请审核资格审查",
+              "source": {
+                "title": "西北农林科技大学植物保护学院2027年博士研究生申请审核制招生细则",
+                "url": "https://ppc.nwafu.edu.cn/docs/2026-11/6edf42fcfcbc4538ad8f2e642913b76c.pdf"
+              },
+              "end": "2027-01-11",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核英语加试",
+              "source": {
+                "title": "西北农林科技大学植物保护学院2027年博士研究生申请审核制招生细则",
+                "url": "https://ppc.nwafu.edu.cn/docs/2026-11/6edf42fcfcbc4538ad8f2e642913b76c.pdf"
+              },
+              "start": "2027-01-13T09:00:00+08:00",
+              "end": "2027-01-13T11:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核综合考核",
+              "source": {
+                "title": "西北农林科技大学植物保护学院2027年博士研究生申请审核制招生细则",
+                "url": "https://ppc.nwafu.edu.cn/docs/2026-11/6edf42fcfcbc4538ad8f2e642913b76c.pdf"
+              },
+              "start": "2027-01-14",
+              "end": "2027-01-15",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "002"
+        },
+        {
+          "name": "园艺学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核资格审查",
+              "source": {
+                "title": "西北农林科技大学园艺学院2027年博士研究生申请审核制招生细则",
+                "url": "https://yyxy.nwafu.edu.cn/tzgg/dab90e1298644bd589171e47203b8e65.htm"
+              },
+              "start": "2026-11-21",
+              "end": "2026-12-31",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核初选审查",
+              "source": {
+                "title": "西北农林科技大学园艺学院2027年博士研究生申请审核制招生细则",
+                "url": "https://yyxy.nwafu.edu.cn/tzgg/dab90e1298644bd589171e47203b8e65.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-10",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核综合考核",
+              "source": {
+                "title": "西北农林科技大学园艺学院2027年博士研究生申请审核制招生细则",
+                "url": "https://yyxy.nwafu.edu.cn/tzgg/dab90e1298644bd589171e47203b8e65.htm"
+              },
+              "start": "2027-01-11",
+              "end": "2027-01-15",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "003"
+        },
+        {
+          "name": "动物科技学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核电子版材料提交",
+              "source": {
+                "title": "西北农林科技大学动物科技学院2027年博士研究生申请审核制招生细则",
+                "url": "https://dkxy.nwafu.edu.cn/tzgg/b906327c88d54fbfb01de46313c6860b.htm"
+              },
+              "end": "2026-12-24",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "004"
+        },
+        {
+          "name": "动物医学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核电子版材料提交",
+              "source": {
+                "title": "西北农林科技大学动物医学院2027年博士研究生申请审核制招生细则",
+                "url": "https://dyxy.nwafu.edu.cn/tzgg/a51890a48d8248b69b4241ed888f8ec6.htm"
+              },
+              "start": "2026-11-21",
+              "end": "2026-12-23",
+              "kind": "materials"
+            },
+            {
+              "label": "申请审核纸质材料邮寄",
+              "source": {
+                "title": "西北农林科技大学动物医学院2027年博士研究生申请审核制招生细则",
+                "url": "https://dyxy.nwafu.edu.cn/tzgg/a51890a48d8248b69b4241ed888f8ec6.htm"
+              },
+              "end": "2026-12-25",
+              "kind": "materials"
+            },
+            {
+              "label": "申请审核资格审查",
+              "source": {
+                "title": "西北农林科技大学动物医学院2027年博士研究生申请审核制招生细则",
+                "url": "https://dyxy.nwafu.edu.cn/tzgg/a51890a48d8248b69b4241ed888f8ec6.htm"
+              },
+              "start": "2026-12-25",
+              "end": "2027-01-08",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核综合考核",
+              "source": {
+                "title": "西北农林科技大学动物医学院2027年博士研究生申请审核制招生细则",
+                "url": "https://dyxy.nwafu.edu.cn/tzgg/a51890a48d8248b69b4241ed888f8ec6.htm"
+              },
+              "start": "2027-01-09",
+              "end": "2027-01-16",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "005"
+        },
+        {
+          "name": "林学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核院系招生细则",
+              "source": {
+                "title": "西北农林科技大学林学院2027年博士研究生申请审核制招生细则",
+                "url": "https://cf.nwafu.edu.cn/docs/2026-11/e7da912362e1473fbb5f3653837d20ac.pdf"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "006"
+        },
+        {
+          "name": "资源环境学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核纸质材料提交",
+              "source": {
+                "title": "西北农林科技大学资源环境学院2027年博士研究生申请审核制招生细则",
+                "url": "https://zhxy.nwafu.edu.cn/tzgg/2f3ca62e122645c48c9c29f952fa1855.htm"
+              },
+              "end": "2026-12-27",
+              "kind": "materials"
+            },
+            {
+              "label": "申请审核资格审查",
+              "source": {
+                "title": "西北农林科技大学资源环境学院2027年博士研究生申请审核制招生细则",
+                "url": "https://zhxy.nwafu.edu.cn/tzgg/2f3ca62e122645c48c9c29f952fa1855.htm"
+              },
+              "start": "2026-12-28",
+              "end": "2026-12-30",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核综合考核",
+              "source": {
+                "title": "西北农林科技大学资源环境学院2027年博士研究生申请审核制招生细则",
+                "url": "https://zhxy.nwafu.edu.cn/tzgg/2f3ca62e122645c48c9c29f952fa1855.htm"
+              },
+              "start": "2026-12-31",
+              "end": "2027-01-22",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "007"
+        },
+        {
+          "name": "水利与建筑工程学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核学院电子版材料提交",
+              "source": {
+                "title": "西北农林科技大学水利与建筑工程学院2027年博士研究生申请审核制招生细则",
+                "url": "https://sjxy.nwafu.edu.cn/tzggB/5e2c44bc9b1b4744892eab1cdc52301e.htm"
+              },
+              "end": "2026-12-22",
+              "kind": "materials"
+            },
+            {
+              "label": "申请审核纸质材料提交",
+              "source": {
+                "title": "西北农林科技大学水利与建筑工程学院2027年博士研究生申请审核制招生细则",
+                "url": "https://sjxy.nwafu.edu.cn/tzggB/5e2c44bc9b1b4744892eab1cdc52301e.htm"
+              },
+              "end": "2026-12-25",
+              "kind": "materials"
+            },
+            {
+              "label": "申请审核资格审查",
+              "source": {
+                "title": "西北农林科技大学水利与建筑工程学院2027年博士研究生申请审核制招生细则",
+                "url": "https://sjxy.nwafu.edu.cn/tzggB/5e2c44bc9b1b4744892eab1cdc52301e.htm"
+              },
+              "start": "2026-11-21",
+              "end": "2027-01-04",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "008"
+        },
+        {
+          "name": "机械与电子工程学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核电子版材料报送学院",
+              "source": {
+                "title": "西北农林科技大学机械与电子工程学院2027年博士研究生申请审核制招生细则",
+                "url": "https://cmee.nwafu.edu.cn/xwzx/xytz/7f3d9b5e4bb04c38be311178bb96d8f0.htm"
+              },
+              "end": "2026-12-23",
+              "kind": "materials"
+            },
+            {
+              "label": "申请审核资格审核",
+              "source": {
+                "title": "西北农林科技大学机械与电子工程学院2027年博士研究生申请审核制招生细则",
+                "url": "https://cmee.nwafu.edu.cn/xwzx/xytz/7f3d9b5e4bb04c38be311178bb96d8f0.htm"
+              },
+              "start": "2026-12-24",
+              "end": "2026-12-27",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核考核组初选",
+              "source": {
+                "title": "西北农林科技大学机械与电子工程学院2027年博士研究生申请审核制招生细则",
+                "url": "https://cmee.nwafu.edu.cn/xwzx/xytz/7f3d9b5e4bb04c38be311178bb96d8f0.htm"
+              },
+              "start": "2026-12-28",
+              "end": "2026-12-29",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核综合考核",
+              "source": {
+                "title": "西北农林科技大学机械与电子工程学院2027年博士研究生申请审核制招生细则",
+                "url": "https://cmee.nwafu.edu.cn/xwzx/xytz/7f3d9b5e4bb04c38be311178bb96d8f0.htm"
+              },
+              "start": "2026-12-30",
+              "end": "2027-01-08",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "009"
+        },
+        {
+          "name": "信息工程学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核院系招生细则",
+              "source": {
+                "title": "西北农林科技大学信息工程学院2027年博士研究生申请审核制招生细则",
+                "url": "https://cie.nwafu.edu.cn/jyjx/yjspy/yjszs/7f5293ad3b5a496380f55222220cb3b9.htm"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "010"
+        },
+        {
+          "name": "食品科学与工程学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核纸质材料提交",
+              "source": {
+                "title": "西北农林科技大学食品科学与工程学院2027年博士研究生申请审核制招生细则",
+                "url": "https://food.nwafu.edu.cn/jyjx/yjsjy/yjszsyj/f7eec22ec5b947659d9b1af205c75674.htm"
+              },
+              "end": "2026-12-25",
+              "kind": "materials"
+            },
+            {
+              "label": "申请审核资格审查及初审",
+              "source": {
+                "title": "西北农林科技大学食品科学与工程学院2027年博士研究生申请审核制招生细则",
+                "url": "https://food.nwafu.edu.cn/jyjx/yjsjy/yjszsyj/f7eec22ec5b947659d9b1af205c75674.htm"
+              },
+              "start": "2026-12-28",
+              "end": "2026-12-30",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核综合考核",
+              "source": {
+                "title": "西北农林科技大学食品科学与工程学院2027年博士研究生申请审核制招生细则",
+                "url": "https://food.nwafu.edu.cn/jyjx/yjsjy/yjszsyj/f7eec22ec5b947659d9b1af205c75674.htm"
+              },
+              "start": "2027-01-12",
+              "end": "2027-01-14",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "011"
+        },
+        {
+          "name": "葡萄酒学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核电子版材料提交",
+              "source": {
+                "title": "西北农林科技大学葡萄酒学院2027年博士研究生申请审核制招生细则",
+                "url": "https://wine.nwafu.edu.cn/xydt/tzgg/xytzgg/c6d51f9749a441e6891ad7e2a3836132.htm"
+              },
+              "end": "2026-12-24",
+              "kind": "materials"
+            },
+            {
+              "label": "申请审核资格审核通过后纸质材料邮寄",
+              "source": {
+                "title": "西北农林科技大学葡萄酒学院2027年博士研究生申请审核制招生细则",
+                "url": "https://wine.nwafu.edu.cn/xydt/tzgg/xytzgg/c6d51f9749a441e6891ad7e2a3836132.htm"
+              },
+              "end": "2027-01-10",
+              "kind": "materials"
+            },
+            {
+              "label": "申请审核资格审查",
+              "source": {
+                "title": "西北农林科技大学葡萄酒学院2027年博士研究生申请审核制招生细则",
+                "url": "https://wine.nwafu.edu.cn/xydt/tzgg/xytzgg/c6d51f9749a441e6891ad7e2a3836132.htm"
+              },
+              "start": "2026-12-24",
+              "end": "2027-01-20",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "012"
+        },
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核纸质材料提交",
+              "source": {
+                "title": "西北农林科技大学生命科学学院2027年博士研究生申请审核制招生细则",
+                "url": "https://life.nwafu.edu.cn/yjsjy/zsjy/6ff8cd8f401945278b581858e4b4ecc0.htm"
+              },
+              "end": "2026-12-27",
+              "kind": "materials"
+            },
+            {
+              "label": "申请审核资格审查",
+              "source": {
+                "title": "西北农林科技大学生命科学学院2027年博士研究生申请审核制招生细则",
+                "url": "https://life.nwafu.edu.cn/yjsjy/zsjy/6ff8cd8f401945278b581858e4b4ecc0.htm"
+              },
+              "end": "2026-12-28",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "申请审核初选审查",
+              "source": {
+                "title": "西北农林科技大学生命科学学院2027年博士研究生申请审核制招生细则",
+                "url": "https://life.nwafu.edu.cn/yjsjy/zsjy/6ff8cd8f401945278b581858e4b4ecc0.htm"
+              },
+              "end": "2026-12-29",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "申请审核复审考核",
+              "source": {
+                "title": "西北农林科技大学生命科学学院2027年博士研究生申请审核制招生细则",
+                "url": "https://life.nwafu.edu.cn/yjsjy/zsjy/6ff8cd8f401945278b581858e4b4ecc0.htm"
+              },
+              "end": "2027-01-08",
+              "kind": "review",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "013"
+        },
+        {
+          "name": "理学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核纸质材料提交",
+              "source": {
+                "title": "西北农林科技大学理学院2027年博士研究生申请审核制招生细则",
+                "url": "https://lxy.nwafu.edu.cn/docs/2026-11/819473dcb5a243b7bf9e04b2d800814d.pdf"
+              },
+              "end": "2026-12-31",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "014"
+        },
+        {
+          "name": "经济管理学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核申请材料提交",
+              "source": {
+                "title": "西北农林科技大学经济管理学院2027年博士研究生申请审核制招生细则",
+                "url": "https://cem.nwafu.edu.cn/zsxx2/45852c0ecaa14359866da835bbda1f14.htm"
+              },
+              "end": "2026-12-26",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "015"
+        },
+        {
+          "name": "人文社会发展学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核院系招生细则",
+              "source": {
+                "title": "西北农林科技大学人文社会发展学院2027年博士研究生申请审核制招生细则",
+                "url": "https://ch.nwafu.edu.cn/zsgz/9c12d218cf714c11ac47db7173dc1313.htm"
+              },
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "016"
+        },
+        {
+          "name": "水土保持科学与工程学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核纸质材料提交",
+              "source": {
+                "title": "西北农林科技大学水土保持科学与工程学院2027年博士研究生申请审核制招生细则",
+                "url": "https://iswc.cas.cn/rcpy/yjsjy/zsxx/xbnlkjdxzs/202611/t20261119_8311782.html"
+              },
+              "end": "2026-12-30",
+              "kind": "materials"
+            },
+            {
+              "label": "申请审核资格审查及初选",
+              "source": {
+                "title": "西北农林科技大学水土保持科学与工程学院2027年博士研究生申请审核制招生细则",
+                "url": "https://iswc.cas.cn/rcpy/yjsjy/zsxx/xbnlkjdxzs/202611/t20261119_8311782.html"
+              },
+              "end": "2027-01-06",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核综合考核",
+              "source": {
+                "title": "西北农林科技大学水土保持科学与工程学院2027年博士研究生申请审核制招生细则",
+                "url": "https://iswc.cas.cn/rcpy/yjsjy/zsxx/xbnlkjdxzs/202611/t20261119_8311782.html"
+              },
+              "end": "2027-01-20",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "021"
+        },
+        {
+          "name": "风景园林艺术学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核纸质材料提交",
+              "source": {
+                "title": "西北农林科技大学风景园林艺术学院2027年博士研究生申请审核制招生细则",
+                "url": "https://ylxy.nwafu.edu.cn/tzgg/22be61bf95cc457786fe69eba483a366.htm"
+              },
+              "end": "2026-12-30",
+              "kind": "materials"
+            },
+            {
+              "label": "申请审核资格审查",
+              "source": {
+                "title": "西北农林科技大学风景园林艺术学院2027年博士研究生申请审核制招生细则",
+                "url": "https://ylxy.nwafu.edu.cn/tzgg/22be61bf95cc457786fe69eba483a366.htm"
+              },
+              "end": "2027-01-05",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "申请审核初选审查",
+              "source": {
+                "title": "西北农林科技大学风景园林艺术学院2027年博士研究生申请审核制招生细则",
+                "url": "https://ylxy.nwafu.edu.cn/tzgg/22be61bf95cc457786fe69eba483a366.htm"
+              },
+              "end": "2027-01-10",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "申请审核心理测试",
+              "source": {
+                "title": "西北农林科技大学风景园林艺术学院2027年博士研究生申请审核制招生细则",
+                "url": "https://ylxy.nwafu.edu.cn/tzgg/22be61bf95cc457786fe69eba483a366.htm"
+              },
+              "end": "2027-01-21",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "申请审核综合考核",
+              "source": {
+                "title": "西北农林科技大学风景园林艺术学院2027年博士研究生申请审核制招生细则",
+                "url": "https://ylxy.nwafu.edu.cn/tzgg/22be61bf95cc457786fe69eba483a366.htm"
+              },
+              "end": "2027-01-22",
+              "kind": "review",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "024"
+        },
+        {
+          "name": "化学与药学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核纸质材料提交",
+              "source": {
+                "title": "西北农林科技大学化学与药学院2027年博士研究生申请审核制招生细则",
+                "url": "https://hxyyxy.nwafu.edu.cn/yjsjy/yjszsB/c4366573f6e14c298b1657668e8815b8.htm"
+              },
+              "end": "2026-12-27",
+              "kind": "materials"
+            },
+            {
+              "label": "申请审核资格审查",
+              "source": {
+                "title": "西北农林科技大学化学与药学院2027年博士研究生申请审核制招生细则",
+                "url": "https://hxyyxy.nwafu.edu.cn/yjsjy/yjszsB/c4366573f6e14c298b1657668e8815b8.htm"
+              },
+              "end": "2026-12-31",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核初选",
+              "source": {
+                "title": "西北农林科技大学化学与药学院2027年博士研究生申请审核制招生细则",
+                "url": "https://hxyyxy.nwafu.edu.cn/yjsjy/yjszsB/c4366573f6e14c298b1657668e8815b8.htm"
+              },
+              "end": "2027-01-15",
+              "kind": "review"
+            },
+            {
+              "label": "申请审核综合考核成绩公示",
+              "source": {
+                "title": "西北农林科技大学化学与药学院2027年博士研究生申请审核制招生细则",
+                "url": "https://hxyyxy.nwafu.edu.cn/yjsjy/yjszsB/c4366573f6e14c298b1657668e8815b8.htm"
+              },
+              "end": "2027-03-10",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "025"
+        },
+        {
+          "name": "草业与草原学院",
+          "windows": [
+            {
+              "label": "申请审核制研招网报名与缴费",
+              "source": {
+                "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
+                "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
+              },
+              "start": "2026-11-21T08:00:00+08:00",
+              "end": "2026-12-23T22:00:00+08:00"
+            },
+            {
+              "label": "申请审核报名材料提交",
+              "source": {
+                "title": "西北农林科技大学草业与草原学院2027年博士研究生申请审核制招生细则",
+                "url": "https://cga.nwsuaf.edu.cn/docs/2026-11/2f8ad09aeec743549545ba7cc33710c1.pdf"
+              },
+              "end": "2026-12-29",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "西北农林科技大学2027年博士研究生招生专业目录",
+            "url": "https://yz.nwsuaf.edu.cn/docs/2026-11/ce113ee4482c4f55bc8acbe9343b4487.pdf"
+          },
+          "code": "026"
+        }
+      ],
       "notice": {
         "title": "西北农林科技大学2027年博士研究生招生章程及专业目录",
         "url": "https://yz.nwsuaf.edu.cn/zsxx/bsszs/79417d9bc9f248b5a32f27c8cf3cf4ca.htm"
