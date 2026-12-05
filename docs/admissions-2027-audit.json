@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 101,
-    "schoolsWithCurrentDates": 93,
-    "schoolsWithOfficialCandidates": 128,
-    "currentListedDepartments": 693,
-    "currentDepartmentsWithDates": 437,
-    "confirmedRegistrationDeadlines": 540
+    "schoolsWithCurrentRecords": 105,
+    "schoolsWithCurrentDates": 96,
+    "schoolsWithOfficialCandidates": 130,
+    "currentListedDepartments": 732,
+    "currentDepartmentsWithDates": 527,
+    "confirmedRegistrationDeadlines": 636
   },
   "checks": [
     {
@@ -875,9 +875,9 @@
       },
       "siteCandidates": 5,
       "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 31,
-      "departmentsWithDates": 0
+      "departmentsWithDates": 30
     },
     {
       "slug": "cn-99",
@@ -1484,9 +1484,9 @@
       },
       "siteCandidates": 7,
       "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 2,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 29,
-      "departmentsWithDates": 0
+      "departmentsWithDates": 29
     },
     {
       "slug": "cn-139",
@@ -3116,11 +3116,15 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10698",
         "departmentCount": 33
       },
-      "siteCandidates": 0,
+      "siteCandidates": 2,
       "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 34,
+      "departmentsWithDates": 31,
+      "candidateSourceUrls": [
+        "https://yz.xjtu.edu.cn/info/1084/4443.htm",
+        "https://yz.xjtu.edu.cn/info/1084/4446.htm"
+      ]
     },
     {
       "slug": "cn-332",
@@ -3537,7 +3541,7 @@
       },
       "siteCandidates": 7,
       "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -4268,7 +4272,7 @@
       },
       "siteCandidates": 3,
       "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -4467,11 +4471,16 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10735",
         "departmentCount": 5
       },
-      "siteCandidates": 0,
+      "siteCandidates": 3,
       "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "verifiedSchoolTimeItems": 9,
+      "verifiedCurrentDepartments": 5,
+      "departmentsWithDates": 0,
+      "candidateSourceUrls": [
+        "https://yjsc.gszy.edu.cn/show/id/5497.html",
+        "https://yjsc.gszy.edu.cn/show/id/5501.html",
+        "https://yjsc.gszy.edu.cn/show/id/5496.html"
+      ]
     },
     {
       "slug": "cn-499",
