@@ -1073,6 +1073,44 @@
       ],
       "departments": []
     },
+    "cn-42": {
+      "windows": [
+        {
+          "label": "普通招考网上报名及缴费",
+          "start": "2026-10-27T09:00:00+08:00",
+          "end": "2026-11-25T17:00:00+08:00",
+          "source": {
+            "title": "武汉大学2027年普通招考招收攻读博士学位研究生报名公告",
+            "url": "https://wdyz.whu.edu.cn/info/1008/8163.htm"
+          }
+        },
+        {
+          "label": "普通招考外语水平考试",
+          "start": "2026-12-20",
+          "kind": "review",
+          "note": "暂定，具体安排以准考证和后续通知为准。",
+          "tentative": true,
+          "source": {
+            "title": "武汉大学2027年普通招考招收攻读博士学位研究生报名公告",
+            "url": "https://wdyz.whu.edu.cn/info/1008/8163.htm"
+          }
+        },
+        {
+          "label": "专项计划网报月份",
+          "note": "章程安排在 2027 年 3 月至 5 月，具体以专项公告为准。",
+          "tentative": true,
+          "source": {
+            "title": "武汉大学2027年招收攻读博士学位研究生章程",
+            "url": "https://wdyz.whu.edu.cn/info/1008/8153.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "武汉大学2027年普通招考招收攻读博士学位研究生报名公告",
+        "url": "https://wdyz.whu.edu.cn/info/1008/8163.htm"
+      }
+    },
     "cn-46": {
       "notice": {
         "title": "中国人民大学2027年博士研究生招生简章",
@@ -1091,6 +1129,23 @@
         }
       ],
       "departments": []
+    },
+    "cn-47": {
+      "windows": [
+        {
+          "label": "网上报名与材料提交",
+          "note": "具体时间按各招生单位通知执行。",
+          "source": {
+            "title": "北京航空航天大学招收2027年博士研究生招生简章",
+            "url": "https://yzb.buaa.edu.cn/info/1036/3677.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "北京航空航天大学招收2027年博士研究生招生简章",
+        "url": "https://yzb.buaa.edu.cn/info/1036/3677.htm"
+      }
     },
     "cn-50": {
       "notice": {
@@ -2554,6 +2609,100 @@
       ],
       "departments": []
     },
+    "cn-60": {
+      "windows": [
+        {
+          "label": "秋季学期报名系统开放",
+          "start": "2026-10-12",
+          "end": "2026-12-31T12:00:00+08:00",
+          "kind": "system",
+          "note": "学院可在系统开放期内设置更早的报名截止。",
+          "source": {
+            "title": "天津大学2027年博士研究生招生简章",
+            "url": "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202610/t20261008_324747.htm"
+          }
+        },
+        {
+          "label": "春季学期报名系统开放",
+          "start": "2027-03-01",
+          "end": "2027-04-09T12:00:00+08:00",
+          "kind": "system",
+          "note": "学院可在系统开放期内设置更早的报名截止。",
+          "source": {
+            "title": "天津大学2027年博士研究生招生简章",
+            "url": "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202610/t20261008_324747.htm"
+          }
+        },
+        {
+          "label": "专业学位博士第一阶段网上报名",
+          "start": "2026-10-26",
+          "end": "2026-12-31T12:00:00+08:00",
+          "source": {
+            "title": "天津大学2027年专业学位博士研究生招生简章",
+            "url": "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202610/t20261026_324807.htm"
+          }
+        },
+        {
+          "label": "专业学位博士第二阶段网上报名",
+          "start": "2027-03-01",
+          "end": "2027-04-30T12:00:00+08:00",
+          "source": {
+            "title": "天津大学2027年专业学位博士研究生招生简章",
+            "url": "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202610/t20261026_324807.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "天津大学2027年博士研究生招生简章",
+        "url": "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202610/t20261008_324747.htm"
+      }
+    },
+    "cn-77": {
+      "windows": [
+        {
+          "label": "申请考核网上报名",
+          "start": "2026-11-30",
+          "end": "2026-12-25",
+          "source": {
+            "title": "南京航空航天大学2027年博士研究生招生章程",
+            "url": "https://www.graduate.nuaa.edu.cn/2026/1130/c2145a419157/page.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "南京航空航天大学2027年博士研究生招生章程",
+        "url": "https://www.graduate.nuaa.edu.cn/2026/1130/c2145a419157/page.htm"
+      }
+    },
+    "cn-78": {
+      "windows": [
+        {
+          "label": "硕博连读及申请考核首次网报与材料提交",
+          "start": "2026-11-12",
+          "end": "2026-11-19T17:00:00+08:00",
+          "source": {
+            "title": "天津医科大学2027年全日制博士研究生招生章程",
+            "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+          }
+        },
+        {
+          "label": "修改报名信息和补充材料截止",
+          "end": "2026-11-27T11:00:00+08:00",
+          "kind": "materials",
+          "source": {
+            "title": "天津医科大学2027年全日制博士研究生招生章程",
+            "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "天津医科大学2027年全日制博士研究生招生章程",
+        "url": "https://gs.tmu.edu.cn/2026/1110/c3146a90926/page.htm"
+      }
+    },
     "cn-79": {
       "notice": {
         "title": "天津师范大学2027年招收攻读博士学位研究生简章",
@@ -2609,6 +2758,33 @@
       ],
       "departments": []
     },
+    "cn-80": {
+      "windows": [
+        {
+          "label": "第一批网上报名及缴费",
+          "start": "2026-12-05T09:00:00+08:00",
+          "end": "2027-01-05T17:00:00+08:00",
+          "source": {
+            "title": "天津工业大学2027年博士研究生招生简章",
+            "url": "https://yjsb.tiangong.edu.cn/2026/1204/c2869a120069/page.htm"
+          }
+        },
+        {
+          "label": "第二批网上报名及缴费",
+          "start": "2027-01-25T09:00:00+08:00",
+          "end": "2027-04-06T17:00:00+08:00",
+          "source": {
+            "title": "天津工业大学2027年博士研究生招生简章",
+            "url": "https://yjsb.tiangong.edu.cn/2026/1204/c2869a120069/page.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "天津工业大学2027年博士研究生招生简章",
+        "url": "https://yjsb.tiangong.edu.cn/2026/1204/c2869a120069/page.htm"
+      }
+    },
     "cn-84": {
       "notice": {
         "title": "天津财经大学2027年博士研究生招生申请考核制报考须知",
@@ -2635,6 +2811,23 @@
         }
       ],
       "departments": []
+    },
+    "cn-86": {
+      "windows": [
+        {
+          "label": "申请考核及硕博连读",
+          "note": "报名及寄送材料的具体时间见各招生学院选拔办法。",
+          "source": {
+            "title": "江南大学2027年博士研究生招生章程",
+            "url": "https://yz.jiangnan.edu.cn/info/1010/3894.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "江南大学2027年博士研究生招生章程",
+        "url": "https://yz.jiangnan.edu.cn/info/1010/3894.htm"
+      }
     },
     "cn-97": {
       "notice": {
@@ -4192,6 +4385,1476 @@
       ],
       "departments": []
     },
+    "cn-102": {
+      "windows": [
+        {
+          "label": "博士网上报名及缴费",
+          "start": "2026-11-15T00:00:00+08:00",
+          "end": "2026-12-05T17:00:00+08:00",
+          "note": "对口支援西部地区高校、援疆师资、高校思政工作骨干和部省合建高校等专项另行通知。",
+          "source": {
+            "title": "厦门大学2027年博士研究生招生考试网上报名公告",
+            "url": "https://zs.xmu.edu.cn/info/1174/37382.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "厦门大学2027年博士研究生招生考试网上报名公告",
+        "url": "https://zs.xmu.edu.cn/info/1174/37382.htm"
+      }
+    },
+    "cn-103": {
+      "windows": [
+        {
+          "label": "秋季学期学术学位博士网上报名",
+          "start": "2026-11-30",
+          "end": "2026-12-14",
+          "source": {
+            "title": "福州大学2027年学术学位博士研究生招生简章",
+            "url": "https://yjsy.fzu.edu.cn/info/1070/6218.htm"
+          }
+        },
+        {
+          "label": "秋季学期工程类专业学位博士网上报名",
+          "start": "2026-11-30",
+          "end": "2026-12-14",
+          "source": {
+            "title": "福州大学2027年工程类专业学位博士研究生招生简章",
+            "url": "https://yjsy.fzu.edu.cn/info/1070/6219.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "福州大学2027年学术学位博士研究生招生简章",
+        "url": "https://yjsy.fzu.edu.cn/info/1070/6218.htm"
+      }
+    },
+    "cn-104": {
+      "windows": [
+        {
+          "label": "本批次网上报名及缴费",
+          "start": "2026-11-23T10:00:00+08:00",
+          "end": "2026-12-21T00:00:00+08:00",
+          "note": "公告的系统关闭时间为 12 月 20 日 24:00。具体报名截止时间以各院系简章为准。",
+          "source": {
+            "title": "中山大学2027年博士研究生招生网上报名通知",
+            "url": "https://graduate.sysu.edu.cn/zsw/article/548"
+          }
+        }
+      ],
+      "departments": [
+        {
+          "code": "100",
+          "name": "岭南学院",
+          "source": {
+            "title": "岭南学院2027年博士研究生招生简章",
+            "url": "https://lingnan.sysu.edu.cn/doctorprogram/article/548"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "岭南学院2027年博士研究生招生简章",
+                "url": "https://lingnan.sysu.edu.cn/doctorprogram/article/548"
+              }
+            }
+          ]
+        },
+        {
+          "code": "111",
+          "name": "中国语言文学系",
+          "source": {
+            "title": "中国语言文学系2027年博士研究生招生简章",
+            "url": "https://chinese.sysu.edu.cn/article/2438"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "中国语言文学系2027年博士研究生招生简章",
+                "url": "https://chinese.sysu.edu.cn/article/2438"
+              }
+            }
+          ]
+        },
+        {
+          "code": "112",
+          "name": "历史学系",
+          "source": {
+            "title": "历史学系2027年博士研究生招生简章",
+            "url": "https://history.sysu.edu.cn/article/1639"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "历史学系2027年博士研究生招生简章",
+                "url": "https://history.sysu.edu.cn/article/1639"
+              }
+            }
+          ]
+        },
+        {
+          "code": "113",
+          "name": "哲学系",
+          "source": {
+            "title": "哲学系2027年博士研究生招生简章",
+            "url": "https://philosophy.sysu.edu.cn/article/6772"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "哲学系2027年博士研究生招生简章",
+                "url": "https://philosophy.sysu.edu.cn/article/6772"
+              }
+            }
+          ]
+        },
+        {
+          "code": "120",
+          "name": "法学院",
+          "source": {
+            "title": "法学院2027年博士研究生招生简章",
+            "url": "https://law.sysu.edu.cn/article/1204"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "法学院2027年博士研究生招生简章",
+                "url": "https://law.sysu.edu.cn/article/1204"
+              }
+            }
+          ]
+        },
+        {
+          "code": "130",
+          "name": "政治与公共事务管理学院",
+          "source": {
+            "title": "政治与公共事务管理学院2027年博士研究生招生简章",
+            "url": "https://sog.sysu.edu.cn/article/4299"
+          },
+          "windows": []
+        },
+        {
+          "code": "140",
+          "name": "管理学院",
+          "source": {
+            "title": "管理学院2027年博士研究生招生简章",
+            "url": "https://mpacc.sysu.edu.cn/mpacc/show-50-4529.html"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "管理学院2027年博士研究生招生简章",
+                "url": "https://mpacc.sysu.edu.cn/mpacc/show-50-4529.html"
+              }
+            }
+          ]
+        },
+        {
+          "code": "144",
+          "name": "管理学院（创业学院）",
+          "source": {
+            "title": "管理学院（创业学院）2027年博士研究生招生简章",
+            "url": "https://bschool.sysu.edu.cn/zs/1422292.htm"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "管理学院（创业学院）2027年博士研究生招生简章",
+                "url": "https://bschool.sysu.edu.cn/zs/1422292.htm"
+              }
+            }
+          ]
+        },
+        {
+          "code": "150",
+          "name": "外国语学院",
+          "source": {
+            "title": "外国语学院2027年博士研究生招生简章",
+            "url": "https://fls.sysu.edu.cn/article/4480"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "外国语学院2027年博士研究生招生简章",
+                "url": "https://fls.sysu.edu.cn/article/4480"
+              }
+            }
+          ]
+        },
+        {
+          "code": "170",
+          "name": "新闻传播学院",
+          "source": {
+            "title": "新闻传播学院2027年博士研究生招生简章",
+            "url": "https://sjc.sysu.edu.cn/article/1490"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "新闻传播学院2027年博士研究生招生简章",
+                "url": "https://sjc.sysu.edu.cn/article/1490"
+              }
+            }
+          ]
+        },
+        {
+          "code": "200",
+          "name": "信息管理学院",
+          "source": {
+            "title": "信息管理学院2027年博士研究生招生简章",
+            "url": "https://ischool.sysu.edu.cn/zh-hans/article/1120"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "信息管理学院2027年博士研究生招生简章",
+                "url": "https://ischool.sysu.edu.cn/zh-hans/article/1120"
+              }
+            }
+          ]
+        },
+        {
+          "code": "210",
+          "name": "国际翻译学院",
+          "source": {
+            "title": "国际翻译学院2027年博士研究生招生简章",
+            "url": "https://sti.sysu.edu.cn/zh-hans/article/1335"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "国际翻译学院2027年博士研究生招生简章",
+                "url": "https://sti.sysu.edu.cn/zh-hans/article/1335"
+              }
+            }
+          ]
+        },
+        {
+          "code": "230",
+          "name": "社会学与人类学学院",
+          "source": {
+            "title": "社会学与人类学学院2027年博士研究生招生简章",
+            "url": "https://ssa.sysu.edu.cn/article/4131"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "社会学与人类学学院2027年博士研究生招生简章",
+                "url": "https://ssa.sysu.edu.cn/article/4131"
+              }
+            }
+          ]
+        },
+        {
+          "code": "242",
+          "name": "博雅学院",
+          "source": {
+            "title": "博雅学院2027年博士研究生招生简章",
+            "url": "https://lac.sysu.edu.cn/zsxx/bgxz/1422249.htm"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "博雅学院2027年博士研究生招生简章",
+                "url": "https://lac.sysu.edu.cn/zsxx/bgxz/1422249.htm"
+              }
+            }
+          ]
+        },
+        {
+          "code": "250",
+          "name": "马克思主义学院",
+          "source": {
+            "title": "马克思主义学院2027年博士研究生招生简章",
+            "url": "https://mkszyxy.sysu.edu.cn/syxxgg/xxgg/1422259.htm"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "马克思主义学院2027年博士研究生招生简章",
+                "url": "https://mkszyxy.sysu.edu.cn/docs/2026-11/20261120164123699209.pdf"
+              }
+            }
+          ]
+        },
+        {
+          "code": "260",
+          "name": "心理学系",
+          "source": {
+            "title": "心理学系2027年博士研究生招生简章",
+            "url": "https://psy.sysu.edu.cn/article/1393"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "心理学系2027年博士研究生招生简章",
+                "url": "https://psy.sysu.edu.cn/article/1393"
+              }
+            }
+          ]
+        },
+        {
+          "code": "290",
+          "name": "材料科学与工程学院",
+          "source": {
+            "title": "材料科学与工程学院2027年博士研究生招生简章",
+            "url": "https://mse.sysu.edu.cn/article/3833"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "材料科学与工程学院2027年博士研究生招生简章",
+                "url": "https://mse.sysu.edu.cn/article/3833"
+              }
+            }
+          ]
+        },
+        {
+          "code": "310",
+          "name": "化学学院",
+          "source": {
+            "title": "化学学院2027年博士研究生招生简章",
+            "url": "https://ce.sysu.edu.cn/zh-hans/article/9320"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "化学学院2027年博士研究生招生简章",
+                "url": "https://ce.sysu.edu.cn/zh-hans/article/9320"
+              }
+            }
+          ]
+        },
+        {
+          "code": "321",
+          "name": "地球科学与工程学院",
+          "source": {
+            "title": "地球科学与工程学院2027年博士研究生招生简章",
+            "url": "https://gs.sysu.edu.cn/article/2461"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "地球科学与工程学院2027年博士研究生招生简章",
+                "url": "https://gs.sysu.edu.cn/article/2461"
+              }
+            }
+          ]
+        },
+        {
+          "code": "330",
+          "name": "生命科学学院",
+          "source": {
+            "title": "生命科学学院2027年博士研究生招生简章",
+            "url": "https://lifesciences.sysu.edu.cn/zh-hans/article/5836"
+          },
+          "windows": []
+        },
+        {
+          "code": "340",
+          "name": "数学学院",
+          "source": {
+            "title": "数学学院2027年博士研究生招生简章",
+            "url": "https://math.sysu.edu.cn/article/4007"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "数学学院2027年博士研究生招生简章",
+                "url": "https://math.sysu.edu.cn/article/4007"
+              }
+            }
+          ]
+        },
+        {
+          "code": "360",
+          "name": "药学院（广州）",
+          "source": {
+            "title": "药学院（广州）2027年博士研究生招生简章",
+            "url": "https://sps.sysu.edu.cn/article/12474"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "药学院（广州）2027年博士研究生招生简章",
+                "url": "https://sps.sysu.edu.cn/article/12474"
+              }
+            }
+          ]
+        },
+        {
+          "code": "370",
+          "name": "地理科学与规划学院",
+          "source": {
+            "title": "地理科学与规划学院2027年博士研究生招生简章",
+            "url": "https://gp.sysu.edu.cn/article/4853"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "地理科学与规划学院2027年博士研究生招生简章",
+                "url": "https://gp.sysu.edu.cn/article/4853"
+              }
+            }
+          ]
+        },
+        {
+          "code": "380",
+          "name": "环境科学与工程学院",
+          "source": {
+            "title": "环境科学与工程学院2027年博士研究生招生简章",
+            "url": "https://sese.sysu.edu.cn/article/7248"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "环境科学与工程学院2027年博士研究生招生简章",
+                "url": "https://sese.sysu.edu.cn/article/7248"
+              }
+            }
+          ]
+        },
+        {
+          "code": "400",
+          "name": "旅游学院",
+          "source": {
+            "title": "旅游学院2027年博士研究生招生简章",
+            "url": "https://stm.sysu.edu.cn/article/5651"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "旅游学院2027年博士研究生招生简章",
+                "url": "https://stm.sysu.edu.cn/article/5651"
+              }
+            }
+          ]
+        },
+        {
+          "code": "410",
+          "name": "国际金融学院",
+          "source": {
+            "title": "国际金融学院2027年博士研究生招生简章",
+            "url": "https://isbf.sysu.edu.cn/zh-hans/article/3101"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "国际金融学院2027年博士研究生招生简章",
+                "url": "https://isbf.sysu.edu.cn/zh-hans/article/3101"
+              }
+            }
+          ]
+        },
+        {
+          "code": "420",
+          "name": "海洋科学学院",
+          "source": {
+            "title": "海洋科学学院2027年博士研究生招生简章",
+            "url": "https://marine.sysu.edu.cn/article/11065"
+          },
+          "windows": []
+        },
+        {
+          "code": "450",
+          "name": "中法核工程与技术学院",
+          "source": {
+            "title": "中法核工程与技术学院2027年博士研究生招生简章",
+            "url": "https://ifcen.sysu.edu.cn/article/1761"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "中法核工程与技术学院2027年博士研究生招生简章",
+                "url": "https://ifcen.sysu.edu.cn/article/1761"
+              }
+            }
+          ]
+        },
+        {
+          "code": "500",
+          "name": "中山医学院（广州）",
+          "source": {
+            "title": "中山医学院（广州）2027年博士研究生招生简章",
+            "url": "https://zssom.sysu.edu.cn/article/12390"
+          },
+          "windows": []
+        },
+        {
+          "code": "510",
+          "name": "公共卫生学院",
+          "source": {
+            "title": "公共卫生学院2027年博士研究生招生简章",
+            "url": "https://sph.sysu.edu.cn/article/3221"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "公共卫生学院2027年博士研究生招生简章",
+                "url": "https://sph.sysu.edu.cn/article/3221"
+              }
+            }
+          ]
+        },
+        {
+          "code": "520",
+          "name": "光华口腔医学院",
+          "source": {
+            "title": "光华口腔医学院2027年博士研究生招生简章",
+            "url": "https://www.zdkqyy.com/article/4861"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "光华口腔医学院2027年博士研究生招生简章",
+                "url": "https://www.zdkqyy.com/article/4861"
+              }
+            }
+          ]
+        },
+        {
+          "code": "530",
+          "name": "护理学院",
+          "source": {
+            "title": "护理学院2027年博士研究生招生简章",
+            "url": "https://nursing.sysu.edu.cn/zh-hans/article/3345"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "护理学院2027年博士研究生招生简章",
+                "url": "https://nursing.sysu.edu.cn/zh-hans/article/3345"
+              }
+            }
+          ]
+        },
+        {
+          "code": "580",
+          "name": "生物安全学院",
+          "source": {
+            "title": "生物安全学院2027年博士研究生招生简章",
+            "url": "https://phs.sysu.edu.cn/zh-hans/article/1447"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "生物安全学院2027年博士研究生招生简章",
+                "url": "https://phs.sysu.edu.cn/zh-hans/article/1447"
+              }
+            }
+          ]
+        },
+        {
+          "code": "590",
+          "name": "中山医学院（深圳）",
+          "source": {
+            "title": "中山医学院（深圳）2027年博士研究生招生简章",
+            "url": "https://szmed.sysu.edu.cn/zh-hans/article/3777"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "中山医学院（深圳）2027年博士研究生招生简章",
+                "url": "https://szmed.sysu.edu.cn/zh-hans/article/3777"
+              }
+            }
+          ]
+        },
+        {
+          "code": "590",
+          "name": "中山医学院（深圳）-附属第七医院",
+          "source": {
+            "title": "中山大学各招生单位2027年博士研究生招生简章汇总",
+            "url": "https://graduate.sysu.edu.cn/zsw/article/557"
+          },
+          "windows": []
+        },
+        {
+          "code": "590",
+          "name": "中山医学院（深圳）-附属第八医院",
+          "source": {
+            "title": "中山大学各招生单位2027年博士研究生招生简章汇总",
+            "url": "https://graduate.sysu.edu.cn/zsw/article/557"
+          },
+          "windows": []
+        },
+        {
+          "code": "650",
+          "name": "国际关系学院",
+          "source": {
+            "title": "国际关系学院2027年博士研究生招生简章",
+            "url": "https://sir.sysu.edu.cn/article/1789"
+          },
+          "windows": []
+        },
+        {
+          "code": "670",
+          "name": "计算机学院",
+          "source": {
+            "title": "计算机学院2027年博士研究生招生简章",
+            "url": "https://cse.sysu.edu.cn/article/3707"
+          },
+          "windows": []
+        },
+        {
+          "code": "710",
+          "name": "物理与天文学院",
+          "source": {
+            "title": "物理与天文学院2027年博士研究生招生简章",
+            "url": "https://spa.sysu.edu.cn/zh-hans/article/2827"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "物理与天文学院2027年博士研究生招生简章",
+                "url": "https://spa.sysu.edu.cn/zh-hans/article/2827"
+              }
+            }
+          ]
+        },
+        {
+          "code": "721",
+          "name": "哲学系（珠海）",
+          "source": {
+            "title": "哲学系（珠海）2027年博士研究生招生简章",
+            "url": "https://phil-zh.sysu.edu.cn/zh-hans/article/2474"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "哲学系（珠海）2027年博士研究生招生简章",
+                "url": "https://phil-zh.sysu.edu.cn/zh-hans/article/2474"
+              }
+            }
+          ]
+        },
+        {
+          "code": "722",
+          "name": "历史学系（珠海）",
+          "source": {
+            "title": "历史学系（珠海）2027年博士研究生招生简章",
+            "url": "https://historyzh.sysu.edu.cn/article/2400"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "历史学系（珠海）2027年博士研究生招生简章",
+                "url": "https://historyzh.sysu.edu.cn/article/2400"
+              }
+            }
+          ]
+        },
+        {
+          "code": "723",
+          "name": "中国语言文学系（珠海）",
+          "source": {
+            "title": "中国语言文学系（珠海）2027年博士研究生招生简章",
+            "url": "https://chinesezh.sysu.edu.cn/zh-hans/node/2478"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "note": "院系公告写明从公告发布之日起至 12 月 20 日前，未列出具体截止时刻。",
+              "source": {
+                "title": "中国语言文学系（珠海）2027年博士研究生招生简章",
+                "url": "https://chinesezh.sysu.edu.cn/zh-hans/node/2478"
+              }
+            }
+          ]
+        },
+        {
+          "code": "724",
+          "name": "人工智能学院",
+          "source": {
+            "title": "人工智能学院2027年博士研究生招生简章",
+            "url": "https://sai.sysu.edu.cn/article/796"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "人工智能学院2027年博士研究生招生简章",
+                "url": "https://sai.sysu.edu.cn/article/796"
+              }
+            }
+          ]
+        },
+        {
+          "code": "725",
+          "name": "软件工程学院",
+          "source": {
+            "title": "软件工程学院2027年博士研究生招生简章",
+            "url": "https://sse.sysu.edu.cn/article/1152"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "软件工程学院2027年博士研究生招生简章",
+                "url": "https://sse.sysu.edu.cn/article/1152"
+              }
+            }
+          ]
+        },
+        {
+          "code": "741",
+          "name": "大气科学学院",
+          "source": {
+            "title": "大气科学学院2027年博士研究生招生简章",
+            "url": "https://atmos.sysu.edu.cn/article/4736"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-25T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "大气科学学院2027年博士研究生招生简章",
+                "url": "https://atmos.sysu.edu.cn/article/4736"
+              }
+            }
+          ]
+        },
+        {
+          "code": "742",
+          "name": "数学学院（珠海）",
+          "source": {
+            "title": "数学学院（珠海）2027年博士研究生招生简章",
+            "url": "https://mathzh.sysu.edu.cn/zh-hans/article/2496"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "数学学院（珠海）2027年博士研究生招生简章",
+                "url": "https://mathzh.sysu.edu.cn/zh-hans/article/2496"
+              }
+            }
+          ]
+        },
+        {
+          "code": "743",
+          "name": "物理学院",
+          "source": {
+            "title": "物理学院2027年博士研究生招生简章",
+            "url": "https://phys.sysu.edu.cn/article/1901"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "物理学院2027年博士研究生招生简章",
+                "url": "https://phys.sysu.edu.cn/article/1901"
+              }
+            }
+          ]
+        },
+        {
+          "code": "751",
+          "name": "药学院（深圳）",
+          "source": {
+            "title": "药学院（深圳）2027年博士研究生招生简章",
+            "url": "https://yxysz.sysu.edu.cn/zh-hans/article/1698"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "药学院（深圳）2027年博士研究生招生简章",
+                "url": "https://yxysz.sysu.edu.cn/zh-hans/article/1698"
+              }
+            }
+          ]
+        },
+        {
+          "code": "753",
+          "name": "理学院",
+          "source": {
+            "title": "理学院2027年博士研究生招生简章",
+            "url": "https://science.sysu.edu.cn/article/1579"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "理学院2027年博士研究生招生简章",
+                "url": "https://science.sysu.edu.cn/article/1579"
+              }
+            }
+          ]
+        },
+        {
+          "code": "754",
+          "name": "集成电路学院",
+          "source": {
+            "title": "集成电路学院2027年博士研究生招生简章",
+            "url": "https://sic.sysu.edu.cn/rc/rc05/1422263.htm"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "集成电路学院2027年博士研究生招生简章",
+                "url": "https://sic.sysu.edu.cn/rc/rc05/1422263.htm"
+              }
+            }
+          ]
+        },
+        {
+          "code": "755",
+          "name": "先进制造学院",
+          "source": {
+            "title": "先进制造学院2027年博士研究生招生简章",
+            "url": "https://am.sysu.edu.cn/article/557"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "先进制造学院2027年博士研究生招生简章",
+                "url": "https://am.sysu.edu.cn/article/557"
+              }
+            }
+          ]
+        },
+        {
+          "code": "756",
+          "name": "先进能源学院",
+          "source": {
+            "title": "先进能源学院2027年博士研究生招生简章",
+            "url": "https://ae.sysu.edu.cn/article/669"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "先进能源学院2027年博士研究生招生简章",
+                "url": "https://ae.sysu.edu.cn/article/669"
+              }
+            }
+          ]
+        },
+        {
+          "code": "757",
+          "name": "网络空间安全学院",
+          "source": {
+            "title": "网络空间安全学院2027年博士研究生招生简章",
+            "url": "https://scst.sysu.edu.cn/article/532"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "网络空间安全学院2027年博士研究生招生简章",
+                "url": "https://scst.sysu.edu.cn/article/532"
+              }
+            }
+          ]
+        },
+        {
+          "code": "758",
+          "name": "柔性电子学院",
+          "source": {
+            "title": "柔性电子学院2027年博士研究生招生简章",
+            "url": "https://sofe.sysu.edu.cn/zh-hans/article/558"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "柔性电子学院2027年博士研究生招生简章",
+                "url": "https://sofe.sysu.edu.cn/zh-hans/article/558"
+              }
+            }
+          ]
+        },
+        {
+          "code": "760",
+          "name": "航空航天学院",
+          "source": {
+            "title": "中山大学各招生单位2027年博士研究生招生简章汇总",
+            "url": "https://graduate.sysu.edu.cn/zsw/article/557"
+          },
+          "windows": []
+        },
+        {
+          "code": "761",
+          "name": "化学工程与技术学院",
+          "source": {
+            "title": "化学工程与技术学院2027年博士研究生招生简章",
+            "url": "https://cet.sysu.edu.cn/article/1983"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "化学工程与技术学院2027年博士研究生招生简章",
+                "url": "https://cet.sysu.edu.cn/article/1983"
+              }
+            }
+          ]
+        },
+        {
+          "code": "762",
+          "name": "电子与信息工程学院",
+          "source": {
+            "title": "电子与信息工程学院2027年博士研究生招生简章",
+            "url": "https://seit.sysu.edu.cn/article/3127"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "电子与信息工程学院2027年博士研究生招生简章",
+                "url": "https://seit.sysu.edu.cn/article/3127"
+              }
+            }
+          ]
+        },
+        {
+          "code": "764",
+          "name": "土木工程学院",
+          "source": {
+            "title": "土木工程学院2027年博士研究生招生简章",
+            "url": "https://civil.sysu.edu.cn/article/3367"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "土木工程学院2027年博士研究生招生简章",
+                "url": "https://civil.sysu.edu.cn/article/3367"
+              }
+            }
+          ]
+        },
+        {
+          "code": "765",
+          "name": "电子与通信工程学院",
+          "source": {
+            "title": "电子与通信工程学院2027年博士研究生招生简章",
+            "url": "https://sece.sysu.edu.cn/zs/zs01/1422261.htm"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "电子与通信工程学院2027年博士研究生招生简章",
+                "url": "https://sece.sysu.edu.cn/zs/zs01/1422261.htm"
+              }
+            }
+          ]
+        },
+        {
+          "code": "766",
+          "name": "智能工程学院",
+          "source": {
+            "title": "智能工程学院2027年博士研究生招生简章",
+            "url": "https://ise.sysu.edu.cn/article/1803"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "智能工程学院2027年博士研究生招生简章",
+                "url": "https://ise.sysu.edu.cn/article/1803"
+              }
+            }
+          ]
+        },
+        {
+          "code": "767",
+          "name": "海洋工程与技术学院",
+          "source": {
+            "title": "海洋工程与技术学院2027年博士研究生招生简章",
+            "url": "https://soet.sysu.edu.cn/zh-hans/article/1462"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "海洋工程与技术学院2027年博士研究生招生简章",
+                "url": "https://soet.sysu.edu.cn/zh-hans/article/1462"
+              }
+            }
+          ]
+        },
+        {
+          "code": "768",
+          "name": "材料学院",
+          "source": {
+            "title": "材料学院2027年博士研究生招生简章",
+            "url": "https://materials.sysu.edu.cn/article/936"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "材料学院2027年博士研究生招生简章",
+                "url": "https://materials.sysu.edu.cn/article/936"
+              }
+            }
+          ]
+        },
+        {
+          "code": "769",
+          "name": "生物医学工程学院",
+          "source": {
+            "title": "生物医学工程学院2027年博士研究生招生简章",
+            "url": "https://bme.sysu.edu.cn/noticezs/1422248.htm"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "生物医学工程学院2027年博士研究生招生简章",
+                "url": "https://bme.sysu.edu.cn/noticezs/1422248.htm"
+              }
+            }
+          ]
+        },
+        {
+          "code": "770",
+          "name": "农业与生物技术学院",
+          "source": {
+            "title": "农业与生物技术学院2027年博士研究生招生简章",
+            "url": "https://ab.sysu.edu.cn/zh-hans/article/1471"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "农业与生物技术学院2027年博士研究生招生简章",
+                "url": "https://ab.sysu.edu.cn/zh-hans/article/1471"
+              }
+            }
+          ]
+        },
+        {
+          "code": "771",
+          "name": "系统科学与工程学院",
+          "source": {
+            "title": "系统科学与工程学院2027年博士研究生招生简章",
+            "url": "https://ssse.sysu.edu.cn/article/1559"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "系统科学与工程学院2027年博士研究生招生简章",
+                "url": "https://ssse.sysu.edu.cn/article/1559"
+              }
+            }
+          ]
+        },
+        {
+          "code": "772",
+          "name": "微电子科学与技术学院",
+          "source": {
+            "title": "微电子科学与技术学院2027年博士研究生招生简章",
+            "url": "https://mst.sysu.edu.cn/article/1413"
+          },
+          "windows": []
+        },
+        {
+          "code": "773",
+          "name": "遥感科学与技术学院",
+          "source": {
+            "title": "遥感科学与技术学院2027年博士研究生招生简章",
+            "url": "https://sges.sysu.edu.cn/article/1755"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "遥感科学与技术学院2027年博士研究生招生简章",
+                "url": "https://sges.sysu.edu.cn/article/1755"
+              }
+            }
+          ]
+        },
+        {
+          "code": "774",
+          "name": "生态学院",
+          "source": {
+            "title": "生态学院2027年博士研究生招生简章",
+            "url": "https://eco.sysu.edu.cn/article/1611"
+          },
+          "windows": []
+        },
+        {
+          "code": "800",
+          "name": "附属第一医院",
+          "source": {
+            "title": "附属第一医院2027年博士研究生招生简章",
+            "url": "https://www.fahsysu.org.cn/article/40103"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "附属第一医院2027年博士研究生招生简章",
+                "url": "https://www.fahsysu.org.cn/article/40103"
+              }
+            }
+          ]
+        },
+        {
+          "code": "810",
+          "name": "孙逸仙纪念医院",
+          "source": {
+            "title": "孙逸仙纪念医院2027年博士研究生招生简章",
+            "url": "https://yxjy.gzsys.org.cn/articleView?id=250777&fd=2&cat=2&type=2&catName=%E6%8B%9B%E7%94%9F"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "孙逸仙纪念医院2027年博士研究生招生简章",
+                "url": "https://yxjy.gzsys.org.cn/articleView?id=250777&fd=2&cat=2&type=2&catName=%E6%8B%9B%E7%94%9F"
+              }
+            }
+          ]
+        },
+        {
+          "code": "820",
+          "name": "附属第三医院",
+          "source": {
+            "title": "中山大学各招生单位2027年博士研究生招生简章汇总",
+            "url": "https://graduate.sysu.edu.cn/zsw/article/557"
+          },
+          "windows": []
+        },
+        {
+          "code": "830",
+          "name": "中山眼科中心",
+          "source": {
+            "title": "中山眼科中心2027年博士研究生招生简章",
+            "url": "https://www.gzzoc.org.cn/node/14821"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "中山眼科中心2027年博士研究生招生简章",
+                "url": "https://www.gzzoc.org.cn/node/14821"
+              }
+            }
+          ]
+        },
+        {
+          "code": "840",
+          "name": "肿瘤防治中心",
+          "source": {
+            "title": "中山大学各招生单位2027年博士研究生招生简章汇总",
+            "url": "https://graduate.sysu.edu.cn/zsw/article/557"
+          },
+          "windows": []
+        },
+        {
+          "code": "880",
+          "name": "附属第六医院",
+          "source": {
+            "title": "附属第六医院2027年博士研究生招生简章",
+            "url": "https://www.sysu6h.cn/teaching/graduate/admission/14433"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "附属第六医院2027年博士研究生招生简章",
+                "url": "https://www.sysu6h.cn/teaching/graduate/admission/14433"
+              }
+            }
+          ]
+        },
+        {
+          "code": "890",
+          "name": "附属第五医院",
+          "source": {
+            "title": "附属第五医院2027年博士研究生招生简章",
+            "url": "https://www.sysu5.cn/enrollment/graduate/14706"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "附属第五医院2027年博士研究生招生简章",
+                "url": "https://www.sysu5.cn/enrollment/graduate/14706"
+              }
+            }
+          ]
+        },
+        {
+          "code": "991",
+          "name": "粤港澳发展研究院",
+          "source": {
+            "title": "粤港澳发展研究院2027年博士研究生招生简章",
+            "url": "https://ygafz.sysu.edu.cn/article/2246"
+          },
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "院系公告所列截止时间为 12 月 20 日 24:00。",
+              "source": {
+                "title": "粤港澳发展研究院2027年博士研究生招生简章",
+                "url": "https://ygafz.sysu.edu.cn/article/2246"
+              }
+            }
+          ]
+        }
+      ],
+      "notice": {
+        "title": "中山大学2027年博士研究生招生网上报名通知",
+        "url": "https://graduate.sysu.edu.cn/zsw/article/548"
+      }
+    },
+    "cn-105": {
+      "windows": [
+        {
+          "label": "研招网网上报名",
+          "start": "2026-10-25",
+          "end": "2026-11-15",
+          "source": {
+            "title": "华南理工大学2027年博士研究生招生章程及招生专业目录",
+            "url": "https://yz.scut.edu.cn/2026/1020/c30108a638097/page.htm"
+          }
+        },
+        {
+          "label": "校内系统分批网上确认",
+          "start": "2026-11-14",
+          "end": "2026-11-22",
+          "kind": "review",
+          "note": "完成研招网报名后按报考指引分批确认。",
+          "source": {
+            "title": "华南理工大学2027年博士研究生招生章程及招生专业目录",
+            "url": "https://yz.scut.edu.cn/2026/1020/c30108a638097/page.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "华南理工大学2027年博士研究生招生章程及招生专业目录",
+        "url": "https://yz.scut.edu.cn/2026/1020/c30108a638097/page.htm"
+      }
+    },
     "cn-109": {
       "notice": {
         "title": "东南大学2027年全日制博士研究生报名须知",
@@ -4222,6 +5885,24 @@
         }
       ],
       "departments": []
+    },
+    "cn-110": {
+      "windows": [
+        {
+          "label": "网上报名与缴费",
+          "start": "2026-12-01T08:00:00+08:00",
+          "end": "2026-12-30T17:00:00+08:00",
+          "source": {
+            "title": "中国矿业大学（北京）2027年博士招生章程及专业目录",
+            "url": "https://yjs.cumtb.edu.cn/info/1013/16493.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "中国矿业大学（北京）2027年博士招生章程及专业目录",
+        "url": "https://yjs.cumtb.edu.cn/info/1013/16493.htm"
+      }
     },
     "cn-111": {
       "notice": {
@@ -5403,10 +7084,23 @@
     },
     "cn-122": {
       "notice": {
-        "title": "吉林大学各招生单位2027年全日制博士招生实施办法（细则）",
-        "url": "https://yzb.jlu.edu.cn/info/1050/3761.htm"
+        "title": "吉林大学2027年招收攻读博士学位研究生招生简章（全日制）",
+        "url": "https://yzb.jlu.edu.cn/info/1051/3731.htm",
+        "publishedAt": "2026-10-30"
       },
-      "windows": [],
+      "windows": [
+        {
+          "label": "全日制博士网上报名及缴费",
+          "start": "2026-11-10",
+          "end": "2026-11-25",
+          "note": "本科直博生无须参加该次报名。材料提交、资格审核和综合考核以各招生单位实施细则为准。",
+          "source": {
+            "title": "吉林大学2027年招收攻读博士学位研究生招生简章（全日制）",
+            "url": "https://yzb.jlu.edu.cn/info/1051/3731.htm",
+            "publishedAt": "2026-10-30"
+          }
+        }
+      ],
       "departments": [
         {
           "name": "哲学社会学院",
@@ -5547,7 +7241,17 @@
             "title": "吉林大学行政学院2027年博士研究生招生实施细则",
             "url": "https://adm.jlu.edu.cn/info/1109/30660.htm"
           },
-          "windows": [],
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "start": "2026-11-10",
+              "end": "2026-11-25",
+              "source": {
+                "title": "行政学院2027年博士研究生招生实施细则",
+                "url": "https://adm.jlu.edu.cn/info/1109/30660.htm"
+              }
+            }
+          ],
           "code": "203"
         },
         {
@@ -5622,7 +7326,16 @@
             "title": "化学学院2027年博士研究生申请考核制招生工作通知",
             "url": "https://chem.jlu.edu.cn/info/1008/18670.htm"
           },
-          "windows": [],
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "end": "2026-11-25",
+              "source": {
+                "title": "化学学院2027年博士研究生招生实施细则",
+                "url": "https://chem.jlu.edu.cn/info/1008/18670.htm"
+              }
+            }
+          ],
           "code": "303"
         },
         {
@@ -5650,7 +7363,16 @@
             "title": "吉林大学未来科学国际合作联合实验室2027年博士研究生申请考核制招生工作通知（一）",
             "url": "http://icfs.jlu.edu.cn/info/1008/3799.htm"
           },
-          "windows": [],
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "end": "2026-11-25",
+              "source": {
+                "title": "未来科学国际合作联合实验室2027年博士研究生招生实施细则",
+                "url": "http://icfs.jlu.edu.cn/info/1008/3799.htm"
+              }
+            }
+          ],
           "code": "305"
         },
         {
@@ -5792,7 +7514,17 @@
             "title": "吉林大学食品科学与工程学院2027年“申请考核制”博士研究生招生实施细则",
             "url": "https://spxy.jlu.edu.cn/info/1044/4249.htm"
           },
-          "windows": [],
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "start": "2026-11-10",
+              "end": "2026-11-25",
+              "source": {
+                "title": "食品科学与工程学院2027年博士研究生招生实施细则",
+                "url": "https://spxy.jlu.edu.cn/info/1044/4249.htm"
+              }
+            }
+          ],
           "code": "406"
         },
         {
@@ -5915,7 +7647,17 @@
             "title": "吉林大学人工智能学院2027年博士研究生“申请考核制”招生实施细则",
             "url": "https://sai.jlu.edu.cn/info/1033/5591.htm"
           },
-          "windows": [],
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "start": "2026-11-10",
+              "end": "2026-11-25",
+              "source": {
+                "title": "人工智能学院2027年博士研究生招生实施细则",
+                "url": "https://sai.jlu.edu.cn/info/1033/5591.htm"
+              }
+            }
+          ],
           "code": "506"
         },
         {
@@ -6114,7 +7856,17 @@
             "title": "吉林大学药学院2027年博士研究生“申请考核制” （含“少数民族高层次骨干人才计划”）招生实施细则",
             "url": "https://yxy.jlu.edu.cn/info/1257/3935.htm"
           },
-          "windows": [],
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "start": "2026-11-10",
+              "end": "2026-11-25",
+              "source": {
+                "title": "药学院2027年博士研究生招生实施细则",
+                "url": "https://yxy.jlu.edu.cn/info/1257/3935.htm"
+              }
+            }
+          ],
           "code": "707"
         },
         {
@@ -6170,7 +7922,17 @@
             "title": "关于吉林大学动物科学学院招收2027年 “申请审核制”博士研究生的通知",
             "url": "http://dwkx.jlu.edu.cn/info/1072/8597.htm"
           },
-          "windows": [],
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "start": "2026-11-10",
+              "end": "2026-11-25",
+              "source": {
+                "title": "动物科学学院2027年博士研究生招生实施细则",
+                "url": "http://dwkx.jlu.edu.cn/info/1072/8597.htm"
+              }
+            }
+          ],
           "code": "808"
         },
         {
@@ -6348,6 +8110,24 @@
         }
       ],
       "departments": []
+    },
+    "cn-135": {
+      "windows": [
+        {
+          "label": "博士网上报名统一开放",
+          "start": "2026-12-07T09:00:00+08:00",
+          "note": "各二级单位自行确定截止时间和后续批次。",
+          "source": {
+            "title": "东华大学2027年博士研究生招生简章",
+            "url": "https://yjszs.dhu.edu.cn/2026/1203/c7126a386099/page.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "东华大学2027年博士研究生招生简章",
+        "url": "https://yjszs.dhu.edu.cn/2026/1203/c7126a386099/page.htm"
+      }
     },
     "cn-138": {
       "notice": {
@@ -6618,7 +8398,17 @@
         "title": "清华大学2027年各院系博士生招生简章",
         "url": "https://yz.tsinghua.edu.cn/info/1010/3243.htm"
       },
-      "windows": [],
+      "windows": [
+        {
+          "label": "创新领军工程博士项目网上申请",
+          "start": "2026-12-01T10:00:00+08:00",
+          "end": "2026-12-31T16:00:00+08:00",
+          "source": {
+            "title": "清华大学创新领军工程博士项目2027年博士研究生招生简章",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/c37efd4f-8f49-4590-b1d5-3885af8d38a3"
+          }
+        }
+      ],
       "departments": [
         {
           "code": "000",
@@ -7093,6 +8883,72 @@
       ],
       "departments": []
     },
+    "cn-233": {
+      "windows": [
+        {
+          "label": "博士网上报名与缴费",
+          "start": "2026-10-31",
+          "end": "2026-11-30",
+          "note": "少数民族高层次骨干人才计划、新疆高等研究院专项计划等以其后续通知为准。",
+          "source": {
+            "title": "新疆农业大学2027年博士研究生网上报名有关事宜的通知",
+            "url": "https://yjsc.xjau.edu.cn/2026/1030/c2153a119211/page.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "新疆农业大学2027年博士研究生网上报名有关事宜的通知",
+        "url": "https://yjsc.xjau.edu.cn/2026/1030/c2153a119211/page.htm"
+      }
+    },
+    "cn-249": {
+      "windows": [
+        {
+          "label": "硕博连读第一批网上报名及缴费",
+          "start": "2026-12-07",
+          "end": "2026-12-27",
+          "source": {
+            "title": "浙江农林大学2027年博士研究生招生章程",
+            "url": "https://yjszs.zafu.edu.cn/info/1031/3425.htm"
+          }
+        },
+        {
+          "label": "申请考核第一批网上报名及缴费",
+          "start": "2026-12-07",
+          "end": "2027-02-28",
+          "source": {
+            "title": "浙江农林大学2027年博士研究生招生章程",
+            "url": "https://yjszs.zafu.edu.cn/info/1031/3425.htm"
+          }
+        },
+        {
+          "label": "硕博连读第一批网上确认",
+          "start": "2026-12-28",
+          "end": "2026-12-30",
+          "kind": "review",
+          "source": {
+            "title": "浙江农林大学2027年博士研究生招生章程",
+            "url": "https://yjszs.zafu.edu.cn/info/1031/3425.htm"
+          }
+        },
+        {
+          "label": "申请考核第一批网上确认",
+          "start": "2027-03-01",
+          "end": "2027-03-05",
+          "kind": "review",
+          "source": {
+            "title": "浙江农林大学2027年博士研究生招生章程",
+            "url": "https://yjszs.zafu.edu.cn/info/1031/3425.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "浙江农林大学2027年博士研究生招生章程",
+        "url": "https://yjszs.zafu.edu.cn/info/1031/3425.htm"
+      }
+    },
     "cn-270": {
       "notice": {
         "title": "成都信息工程大学2027年博士研究生招生网上报名公告（第一批硕博连读报考）",
@@ -7130,6 +8986,34 @@
         }
       ],
       "departments": []
+    },
+    "cn-289": {
+      "windows": [
+        {
+          "label": "普通全日制申请考核第一轮网上报名",
+          "start": "2026-12-01",
+          "end": "2026-12-06",
+          "note": "含定向高层次人才培养专项。",
+          "source": {
+            "title": "广州中医药大学2027年申请考核制博士报考公告（普通全日制常规类别第一轮）",
+            "url": "https://yjsy.gzucm.edu.cn/info/1005/20036.htm"
+          }
+        },
+        {
+          "label": "中医经典传承专项网上报名",
+          "start": "2026-12-01",
+          "end": "2026-12-06",
+          "source": {
+            "title": "广州中医药大学2027年中医经典传承专项申请考核制博士报考公告",
+            "url": "https://yjsy.gzucm.edu.cn/info/1005/20066.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "广州中医药大学2027年申请考核制博士报考公告（普通全日制常规类别第一轮）",
+        "url": "https://yjsy.gzucm.edu.cn/info/1005/20036.htm"
+      }
     },
     "cn-323": {
       "notice": {
@@ -7240,6 +9124,196 @@
         }
       ],
       "departments": []
+    },
+    "cn-419": {
+      "windows": [],
+      "departments": [
+        {
+          "code": "001",
+          "name": "林学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "002",
+          "name": "园林学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "003",
+          "name": "野生动物与自然保护地学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "004",
+          "name": "化学化工与资源利用学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "005",
+          "name": "经济管理学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "006",
+          "name": "材料科学与工程学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "008",
+          "name": "机电工程学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "009",
+          "name": "土木与交通学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "012",
+          "name": "计算机与人工智能学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "013",
+          "name": "马克思主义学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "014",
+          "name": "生命科学学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "016",
+          "name": "生态学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "017",
+          "name": "控制与信息工程学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "018",
+          "name": "食品与健康学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        },
+        {
+          "code": "019",
+          "name": "未来技术学院",
+          "source": {
+            "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+            "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+          },
+          "windows": []
+        }
+      ],
+      "notice": {
+        "title": "东北林业大学各学院2027年申请考核制博士研究生招生简章",
+        "url": "https://yz.nefu.edu.cn/info/1028/4806.htm"
+      }
+    },
+    "cn-420": {
+      "windows": [
+        {
+          "label": "博士网上报名及缴费",
+          "start": "2026-11-05T10:00:00+08:00",
+          "end": "2026-12-01T17:00:00+08:00",
+          "note": "含硕博连读，本科直博另有安排。",
+          "source": {
+            "title": "华中师范大学2027年博士研究生招生报考须知",
+            "url": "https://gs.ccnu.edu.cn/info/1029/7263.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "华中师范大学2027年博士研究生招生报考须知",
+        "url": "https://gs.ccnu.edu.cn/info/1029/7263.htm"
+      }
+    },
+    "cn-448": {
+      "windows": [
+        {
+          "label": "申请考核与硕博连读网上报名",
+          "start": "2026-11-21",
+          "end": "2026-12-20",
+          "source": {
+            "title": "武汉体育学院2027年博士研究生招生章程",
+            "url": "https://yjsy.whsu.edu.cn/info/1062/29945.htm"
+          }
+        },
+        {
+          "label": "普通招考网上报名",
+          "start": "2027-01-04",
+          "end": "2027-01-24",
+          "source": {
+            "title": "武汉体育学院2027年博士研究生招生章程",
+            "url": "https://yjsy.whsu.edu.cn/info/1062/29945.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "武汉体育学院2027年博士研究生招生章程",
+        "url": "https://yjsy.whsu.edu.cn/info/1062/29945.htm"
+      }
     },
     "cn-463": {
       "notice": {
@@ -7416,6 +9490,42 @@
         }
       ],
       "departments": []
+    },
+    "cn-570": {
+      "windows": [
+        {
+          "label": "申请考核第一批研招网报名",
+          "start": "2026-12-02T09:00:00+08:00",
+          "end": "2026-12-22T22:00:00+08:00",
+          "source": {
+            "title": "北京工商大学2027年博士研究生第一批网上报名通知",
+            "url": "https://yzb.btbu.edu.cn/bszs/4c2b892736ff47d0815edff6812fdc1a.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "北京工商大学2027年博士研究生第一批网上报名通知",
+        "url": "https://yzb.btbu.edu.cn/bszs/4c2b892736ff47d0815edff6812fdc1a.htm"
+      }
+    },
+    "cn-573": {
+      "windows": [
+        {
+          "label": "申请考核网上报名、缴费及材料提交",
+          "start": "2026-11-10T10:00:00+08:00",
+          "end": "2026-12-10T10:00:00+08:00",
+          "source": {
+            "title": "北京协和医学院2027年申请考核博士研究生招生简章",
+            "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2301.htm"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "北京协和医学院2027年申请考核博士研究生招生简章",
+        "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2301.htm"
+      }
     },
     "cn-576": {
       "notice": {
@@ -8493,6 +10603,72 @@
           "windows": []
         }
       ]
+    },
+    "cn-3055": {
+      "windows": [
+        {
+          "label": "申请考核网上填写报考信息",
+          "start": "2026-11-19T09:00:00+08:00",
+          "end": "2026-11-26T12:00:00+08:00",
+          "source": {
+            "title": "河北中医药大学2027年申请考核制博士研究生招生章程",
+            "url": "https://yjsxy.hebcm.edu.cn/col/1628824122427/2026/11/18/1795000783511.html"
+          }
+        },
+        {
+          "label": "纸质材料提交截止",
+          "end": "2026-11-27T17:00:00+08:00",
+          "kind": "materials",
+          "note": "邮寄以邮戳日期为准。",
+          "source": {
+            "title": "河北中医药大学2027年申请考核制博士研究生招生章程",
+            "url": "https://yjsxy.hebcm.edu.cn/col/1628824122427/2026/11/18/1795000783511.html"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "河北中医药大学2027年申请考核制博士研究生招生章程",
+        "url": "https://yjsxy.hebcm.edu.cn/col/1628824122427/2026/11/18/1795000783511.html"
+      }
+    },
+    "cn-3145": {
+      "windows": [
+        {
+          "label": "秋季入学博士网上报名",
+          "start": "2026-12-07",
+          "end": "2027-01-08",
+          "note": "部分单位提前结束报名，具体以所报研究所或院系公告为准。",
+          "source": {
+            "title": "中国科学院大学2027年秋季入学博士研究生招生网上报名公告",
+            "url": "https://admission.ucas.ac.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/06333290-2fbe-4df7-8289-8458630d6b1d"
+          }
+        },
+        {
+          "label": "秋季入学博士报考材料提交",
+          "end": "2027-01-18",
+          "kind": "materials",
+          "note": "公告要求在 1 月 18 日前提交。研究所或院系提前截止的，以单位公告为准。",
+          "source": {
+            "title": "中国科学院大学2027年秋季入学博士研究生招生网上报名公告",
+            "url": "https://admission.ucas.ac.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/06333290-2fbe-4df7-8289-8458630d6b1d"
+          }
+        },
+        {
+          "label": "春季入学硕博连读转博网上报名",
+          "start": "2026-10-19",
+          "end": "2026-10-30",
+          "source": {
+            "title": "中国科学院大学2027年春季入学博士招生网上报名公告",
+            "url": "https://admission.ucas.ac.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/b388b486-e19b-4ec2-a112-ad351767032d"
+          }
+        }
+      ],
+      "departments": [],
+      "notice": {
+        "title": "中国科学院大学2027年秋季入学博士研究生招生网上报名公告",
+        "url": "https://admission.ucas.ac.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/06333290-2fbe-4df7-8289-8458630d6b1d"
+      }
     },
     "cn-3311": {
       "notice": {
