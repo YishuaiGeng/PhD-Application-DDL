@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 142,
     "schoolsWithCurrentDates": 128,
     "schoolsWithOfficialCandidates": 145,
-    "currentListedDepartments": 1698,
-    "currentDepartmentsWithDates": 1063,
-    "confirmedRegistrationDeadlines": 1264,
+    "currentListedDepartments": 1764,
+    "currentDepartmentsWithDates": 1111,
+    "confirmedRegistrationDeadlines": 1344,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -581,15 +581,55 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10055",
         "departmentCount": 37
       },
-      "siteCandidates": 7,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 38,
+      "sitesChecked": 73,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 35,
+      "departmentsWithDates": 35,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367949.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "http://www.riyan.nankai.edu.cn/2026/1104/c12921a605948/page.htm",
+        "https://aais.nankai.edu.cn/_upload/article/files/0e/fb/b39476e141b582fa211a60df591f/8ebf8a8e-51e4-49ba-9c71-0a9559b96077.pdf",
+        "https://ai.nankai.edu.cn/info/1024/6722.htm",
+        "https://bs.nankai.edu.cn/_upload/article/files/1c/70/715a135a434491a70c5c69c6f4d7/9bb3c763-39fa-492b-83a7-f41601e6c0dc.pdf",
+        "https://cc.nankai.edu.cn/2026/1104/c13297a605932/page.htm",
+        "https://cee.nankai.edu.cn/2026/1103/c37052a605849/page.htm",
+        "https://ceo.nankai.edu.cn/__local/6/E6/21/06FD8ACB03E0AA8692B6C57FA50_E7A6EA67_31BF3.pdf",
+        "https://chem.nankai.edu.cn/_upload/article/files/29/01/5d6cf7504685b82f11888fabed77/4f63cd7d-2895-4902-a86b-9297e49ff740.pdf",
+        "https://cias.nankai.edu.cn/__local/2/BB/6C/754146CCC37D384502ADF5C9FB2_E6699F20_3CA83.pdf",
+        "https://cs.nankai.edu.cn/__local/F/6E/DD/7F90C9B5B0C35F70444D2A08E20_1DD74D93_32BF5.pdf",
+        "https://cyber.nankai.edu.cn/2026/1104/c13348a605964/page.htm",
+        "https://cz.nankai.edu.cn/2026/1102/c22738a605791/page.htm",
+        "https://economics.nankai.edu.cn/_upload/article/files/a4/aa/db6636ea4346914212cbc95ceb4e/f45acc4d-ebe8-4704-b52b-b74412516a0f.pdf",
+        "https://env.nankai.edu.cn/_upload/article/files/91/c8/e6b72deb4ddba7e990d23d95a282/c7cbaddd-ef00-4028-b150-fba802f87137.pdf",
+        "https://esd.nankai.edu.cn/__local/0/4E/23/0AD4A6A4C6AEA57B144498407B3_6E9F958F_83DBC.pdf",
+        "https://finance.nankai.edu.cn/_upload/article/files/ef/f0/602140c84cdeaf8eea05c2af5ecd/6678a095-209f-43a8-90a4-765a82be9428.pdf",
+        "https://history.nankai.edu.cn/2026/1103/c16064a605893/page.htm",
+        "https://hyxy.nankai.edu.cn/__local/F/92/7D/925E18F7573FEEB775759CDF0FE_B767A871_1F05D.pdf",
+        "https://ic.nankai.edu.cn/_upload/article/files/b3/a3/845f88ad4615a27a00db80c92c7e/71ce51e4-f416-443d-8ba1-c896ba699ca9.pdf",
+        "https://inif.nankai.edu.cn/_upload/article/files/20/41/4a0b185d480cb7affa4dfd39027d/d96cebee-a1df-43de-ab5d-1c40a20e9941.pdf",
+        "https://law.nankai.edu.cn/_upload/article/files/b0/08/e724b15049efbe03d7dd37a22762/8cf23d53-1bb8-48eb-8001-a94e7aabc3ba.pdf",
+        "https://math.nankai.edu.cn/_upload/article/files/66/cb/29428ed641d3bb5054f56e1ed3f7/157aa4e1-3f23-4278-8cc6-e82b0051f566.pdf",
+        "https://medical.nankai.edu.cn/2026/1103/c28585a605886/page.htm",
+        "https://medical.nankai.edu.cn/2026/1103/c28585a605887/page.htm",
+        "https://mse.nankai.edu.cn/_upload/article/files/2b/63/05421d7f419fba6bbd89257a6ab3/2a906219-3e43-4607-b3f2-4e3bb342b6be.pdf",
+        "https://pharmacy.nankai.edu.cn/__local/2/AF/91/946CC36A71B35F572DEC053D97E_17C12874_31E77.pdf",
+        "https://phil.nankai.edu.cn/2026/1103/c30145a605891/page.htm",
+        "https://physics.nankai.edu.cn/2026/1102/c25821a605781/page.htm",
+        "https://sfs.nankai.edu.cn/_upload/article/files/d1/ec/996a236d40a0a1f619afd10a1c1d/87e25132-25ba-4fe4-a123-2ed6134d1a7c.pdf",
+        "https://shxy.nankai.edu.cn/__local/6/B4/09/ACC6AC33488785002A5552C60CB_C8F5C361_21F61.pdf",
+        "https://shxy.nankai.edu.cn/__local/F/7A/8A/BCC148267557D54FB3588E16977_B0E3C109_212B7.pdf",
+        "https://sky.nankai.edu.cn/2026/1103/c7809a605877/page.htm",
+        "https://stat.nankai.edu.cn/_upload/article/files/7c/98/129091714a96a7fc69f091457ce4/22a09aa0-ea58-401a-9854-8b226ed3158f.pdf",
+        "https://tas.nankai.edu.cn/__local/7/9F/82/C59ADFC8329CB3E2C05AADE759D_36A16B5E_41345.pdf",
+        "https://wxy.nankai.edu.cn/_upload/article/files/8e/92/f9110ffc4c88a5157896514f99d8/016f797b-23d7-4136-9ab9-cfb6927e9c04.pdf",
+        "https://yzb.nankai.edu.cn/2026/1029/c2561a605399/page.htm",
+        "https://yzb.nankai.edu.cn/2026/1125/c2561a607597/page.htm",
+        "https://zfxy.nankai.edu.cn/__local/8/91/39/82950080397685C4589C78D4EB8_4C716163_2D004.pdf"
+      ]
     },
     {
       "slug": "cn-60",
@@ -6795,14 +6835,20 @@
         "departmentCount": 18
       },
       "siteCandidates": 6,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
+      "sitesChecked": 76,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 18,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367876.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yz.cuc.edu.cn/2026/1130/c8549a276853/page.htm",
+        "https://yz.cuc.edu.cn/xsxwbsyjs_15061/list.htm",
+        "https://yz.cuc.edu.cn/zgcmdx2027nbsxwyjszszyml/list.htm",
+        "https://yz.cuc.edu.cn/zyxwbsyjs_15060/list.htm"
+      ]
     },
     {
       "slug": "cn-561",
@@ -7444,15 +7490,32 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11414",
         "departmentCount": 12
       },
-      "siteCandidates": 5,
-      "sitesChecked": 9,
+      "siteCandidates": 15,
+      "sitesChecked": 24,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 13,
+      "departmentsWithDates": 13,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367916.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://cup.edu.cn/pub/geosci/tzgg/c255ecd277cb4f34830ebcea5aa15720.htm",
+        "https://gmss.cup.edu.cn/zsml/bszsml/index/2027",
+        "https://grs.cup.edu.cn/zsbstzgg/91522.jhtml",
+        "https://www.cup.edu.cn/chem//yjsjy/zsxx/79b24e689d1544fbb1c03c98d77390ab.htm",
+        "https://www.cup.edu.cn/cnese/rcpy/zsxx/df4f46cca5154088a47ac65d09791f42.htm",
+        "https://www.cup.edu.cn/cupai/tzgg/06dcdef72a4a48d3839537e88527ea40.htm",
+        "https://www.cup.edu.cn/dfl/tzgg3/544236df3b974d01a53355a32bd9391a.htm",
+        "https://www.cup.edu.cn/geophysics//xytzgg/5edd55053c5140d6bbcef716362039d1.htm",
+        "https://www.cup.edu.cn/mse/tzgg/jyjx_31315a5c29474d17972560444567753e/a1ec5275a0e44efa82be3d631d800a69.htm",
+        "https://www.cup.edu.cn/mte/yjsjy/zsdt/ef312a5a99d14f16b90bf95a5b91d52a.htm",
+        "https://www.cup.edu.cn/oil/zsjy/bszs/983f8adecd4b46e6bbfcbba8443e0ca2.htm",
+        "https://www.cup.edu.cn/rwsk/talent/admission/69735f80c5e247e080b20b216443fa5e.htm",
+        "https://www.cup.edu.cn/safety/tzgg/f86779163f8c4419a3cf08555b40d9fb.htm",
+        "https://www.cup.edu.cn/sba/tzgg/6167b9d3ccd84785b9582ee105b6485f.htm",
+        "https://www.cup.edu.cn/science//yjsjy/bss/e7edabddf22348c68f34dbcdb7359c6b.htm"
+      ]
     },
     {
       "slug": "cn-833",
