@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 105,
-    "schoolsWithCurrentDates": 97,
-    "schoolsWithOfficialCandidates": 130,
-    "currentListedDepartments": 742,
-    "currentDepartmentsWithDates": 542,
-    "confirmedRegistrationDeadlines": 651
+    "schoolsWithCurrentRecords": 110,
+    "schoolsWithCurrentDates": 102,
+    "schoolsWithOfficialCandidates": 131,
+    "currentListedDepartments": 895,
+    "currentDepartmentsWithDates": 672,
+    "confirmedRegistrationDeadlines": 852
   },
   "checks": [
     {
@@ -425,8 +425,8 @@
       "siteCandidates": 2,
       "sitesChecked": 10,
       "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 30,
+      "departmentsWithDates": 30,
       "candidateSourceUrls": [
         "https://sie.tju.edu.cn/lxtd/bs/202609/t20260930_324732.html",
         "http://sie.tju.edu.cn/lxtd/bs/202609/t20260930_324732.html"
@@ -582,9 +582,9 @@
       },
       "siteCandidates": 2,
       "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 30,
+      "departmentsWithDates": 30,
       "candidateSourceUrls": [
         "https://yz.tongji.edu.cn/info/1011/4293.htm",
         "https://yz.tongji.edu.cn/info/1011/4294.htm"
@@ -612,9 +612,9 @@
       },
       "siteCandidates": 4,
       "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 18,
+      "departmentsWithDates": 18,
       "candidateSourceUrls": [
         "https://www.shsmu.edu.cn/yjsy/info/1068/8218.htm",
         "https://www.shsmu.edu.cn/yjsy/info/1068/8212.htm",
@@ -1031,9 +1031,9 @@
       },
       "siteCandidates": 34,
       "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 22,
+      "departmentsWithDates": 18,
       "candidateSourceUrls": [
         "http://yjsy.ncu.edu.cn/info/1191/47996.htm",
         "http://yjsy.ncu.edu.cn/info/1191/47976.htm",
@@ -1286,11 +1286,14 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10248",
         "departmentCount": 54
       },
-      "siteCandidates": 0,
+      "siteCandidates": 1,
       "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 38,
+      "departmentsWithDates": 34,
+      "candidateSourceUrls": [
+        "https://ga.sjtu.edu.cn/zsgl/bswb/yxsqbfcx.aspx"
+      ]
     },
     {
       "slug": "cn-126",
@@ -1417,8 +1420,8 @@
       },
       "siteCandidates": 3,
       "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 15,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "http://yz.neu.edu.cn/2026/1103/c5945a482143/page.htm",
