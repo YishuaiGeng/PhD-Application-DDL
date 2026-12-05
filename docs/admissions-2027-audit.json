@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 142,
-    "schoolsWithCurrentDates": 127,
-    "schoolsWithOfficialCandidates": 145,
-    "currentListedDepartments": 1471,
-    "currentDepartmentsWithDates": 971,
-    "confirmedRegistrationDeadlines": 1177,
+    "schoolsWithCurrentRecords": 143,
+    "schoolsWithCurrentDates": 128,
+    "schoolsWithOfficialCandidates": 146,
+    "currentListedDepartments": 1502,
+    "currentDepartmentsWithDates": 1002,
+    "confirmedRegistrationDeadlines": 1194,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1496,8 +1496,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10335",
         "departmentCount": 42
       },
-      "siteCandidates": 47,
-      "sitesChecked": 59,
+      "siteCandidates": 48,
+      "sitesChecked": 60,
       "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 43,
       "departmentsWithDates": 43,
@@ -1552,7 +1552,8 @@
         "https://mse.zju.edu.cn/2026/1015/c51670a3215270/page.htm",
         "https://physics.zju.edu.cn/2026/1019/c69706a3216693/page.htm",
         "https://polymer.zju.edu.cn/2026/1020/c38014a3216974/page.htm",
-        "https://zje.zju.edu.cn/2026/1022/c77408a3218020/page.htm"
+        "https://zje.zju.edu.cn/2026/1022/c77408a3218020/page.htm",
+        "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm"
       ]
     },
     {
@@ -7977,13 +7978,14 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 1,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 5,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 8,
+      "verifiedCurrentDepartments": 15,
+      "departmentsWithDates": 15,
       "candidateSourceUrls": [
-        "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm"
+        "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+        "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm"
       ],
       "chsiProfile": {
         "status": "notMatched"
@@ -8028,14 +8030,35 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 0,
-      "sitesChecked": 1,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 19,
+      "sitesChecked": 53,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 16,
+      "departmentsWithDates": 16,
       "chsiProfile": {
         "status": "notMatched"
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-003.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-034.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-036.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-038.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-041.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-042.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-043.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-045.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-047.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-048.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-051.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-669.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-675.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-685.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-687.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-689.html",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsyx.html",
+        "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5",
+        "https://yz.bnu.edu.cn/detail/4dc710e1-c723-4664-a4e6-a3cd813f6262"
+      ]
     }
   ],
   "chsiSchoolDirectory": "https://yz.chsi.com.cn/sch/"

@@ -25633,7 +25633,7 @@
     "cn-3429": {
       "windows": [
         {
-          "label": "符合条件的境外高校中国籍本科毕业生普通招考报名",
+          "label": "符合条件的境外高校中国籍本科毕业生直博报名",
           "source": {
             "title": "浙江大学医学院2027年博士研究生招生简章",
             "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm"
@@ -25662,13 +25662,15 @@
           "end": "2026-11-20T20:00:00+08:00"
         },
         {
-          "label": "秋季入学硕博连读网上报名预告",
+          "label": "秋季学术学位硕博连读网报及导师网上审核",
           "source": {
-            "title": "浙江大学医学院2027年博士研究生招生简章",
-            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm"
+            "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+            "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+            "publishedAt": "2026-11-25"
           },
-          "tentative": true,
-          "note": "医学院章程安排在 2026 年 12 月，详见后续通知。"
+          "start": "2026-11-25T10:00:00+08:00",
+          "end": "2026-12-01T12:00:00+08:00",
+          "note": "校内硕士在浙江大学博士报名系统选择第二批并上传申请材料。"
         },
         {
           "label": "第二次普通招考博士网报预告",
@@ -25678,12 +25680,362 @@
           },
           "tentative": true,
           "note": "医学院章程预计 2027 年 4 月上旬，非全日制公共卫生专业学位在该阶段报考。"
+        },
+        {
+          "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+          "source": {
+            "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+            "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+            "publishedAt": "2026-11-25"
+          },
+          "end": "2026-12-01T12:00:00+08:00",
+          "kind": "materials",
+          "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+        },
+        {
+          "label": "普通招考材料审核结果",
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          },
+          "kind": "review",
+          "note": "简章预告在 2026 年 12 月底左右公布，具体安排另行通知。",
+          "tentative": true
+        },
+        {
+          "label": "普通招考及硕博连读综合考核",
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          },
+          "kind": "review",
+          "note": "简章拟于 2027 年 1 月进行，具体时间、地点由二级招生单位通知。",
+          "tentative": true
         }
       ],
-      "departments": [],
+      "departments": [
+        {
+          "name": "基础医学院",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        },
+        {
+          "name": "脑科学与脑医学学院",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        },
+        {
+          "name": "公共卫生学院",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        },
+        {
+          "name": "第一临床医学院",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        },
+        {
+          "name": "第二临床医学院",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        },
+        {
+          "name": "第三临床医学院",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        },
+        {
+          "name": "第四临床医学院 / “一带一路”国际医学院（含遗传所）",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        },
+        {
+          "name": "妇产科学院",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        },
+        {
+          "name": "儿科学院",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        },
+        {
+          "name": "口腔医学院",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        },
+        {
+          "name": "护理系",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        },
+        {
+          "name": "良渚实验室",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        },
+        {
+          "name": "转化医学研究院",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        },
+        {
+          "name": "医学遗传与发育研究院",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        },
+        {
+          "name": "数智健康研究院",
+          "windows": [
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            }
+          ],
+          "source": {
+            "title": "浙江大学医学院2027年博士研究生招生简章",
+            "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+            "publishedAt": "2026-10-16"
+          }
+        }
+      ],
       "notice": {
         "title": "浙江大学医学院2027年博士研究生招生简章",
-        "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm"
+        "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm",
+        "publishedAt": "2026-10-16"
       }
     },
     "cn-433": {
@@ -30486,13 +30838,26 @@
               "end": "2026-11-20T20:00:00+08:00"
             },
             {
-              "label": "秋季入学硕博连读报名及材料提交",
+              "label": "秋季学术学位硕博连读网报及导师网上审核",
               "source": {
-                "title": "浙江大学医学院2027年博士研究生招生简章",
-                "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/page.htm"
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
               },
-              "note": "学院简章安排在 2026 年 12 月，日期见学院后续通知。",
-              "tentative": true
+              "start": "2026-11-25T10:00:00+08:00",
+              "end": "2026-12-01T12:00:00+08:00",
+              "note": "校内硕士在浙江大学博士报名系统选择第二批并上传申请材料。"
+            },
+            {
+              "label": "秋季学术学位硕博连读材料提交至二级招生单位",
+              "source": {
+                "title": "浙江大学医学院关于硕士研究生申请硕博连读（2027年秋季入学）选拔工作的通知",
+                "url": "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
             }
           ],
           "source": {
@@ -31704,6 +32069,609 @@
             "publishedAt": "2026-11-04"
           },
           "code": "052"
+        }
+      ]
+    },
+    "cn-3825": {
+      "notice": {
+        "title": "北京师范大学2027年博士研究生招生专业目录",
+        "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsyx.html"
+      },
+      "windows": [
+        {
+          "label": "章程所列网上报名",
+          "source": {
+            "title": "北京师范大学2027年博士研究生招生章程",
+            "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+          },
+          "start": "2026-11-10T10:00:00+08:00",
+          "end": "2026-12-01T16:00:00+08:00",
+          "note": "北京师范大学统一报名。请在院系专业目录中核对培养地点标为珠海的方向或导师。"
+        },
+        {
+          "label": "学校网上报名及缴费截止提醒",
+          "source": {
+            "title": "关于北京师范大学2027年博士研究生招生报名时间的提示",
+            "url": "https://yz.bnu.edu.cn/detail/4dc710e1-c723-4664-a4e6-a3cd813f6262",
+            "publishedAt": "2026-11-24"
+          },
+          "end": "2026-12-01T16:00:00+08:00",
+          "kind": "system"
+        }
+      ],
+      "departments": [
+        {
+          "name": "马克思主义学院",
+          "source": {
+            "title": "003马克思主义学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-003.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "003马克思主义学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-003.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            }
+          ],
+          "code": "003"
+        },
+        {
+          "name": "统计学院",
+          "source": {
+            "title": "034统计学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-034.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "034统计学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-034.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "034统计学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-034.html"
+              },
+              "end": "2026-12-10",
+              "kind": "materials",
+              "note": "原文写明 2026-12-10 前，以寄出日期为准。"
+            }
+          ],
+          "code": "034"
+        },
+        {
+          "name": "社会学院",
+          "source": {
+            "title": "036社会学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-036.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "036社会学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-036.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达时限",
+              "source": {
+                "title": "036社会学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-036.html"
+              },
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "原文写明 2026-12-11 前，以收到时间为准。"
+            }
+          ],
+          "code": "036"
+        },
+        {
+          "name": "心理学部",
+          "source": {
+            "title": "038心理学部",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-038.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "038心理学部",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-038.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "038心理学部",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-038.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            }
+          ],
+          "code": "038"
+        },
+        {
+          "name": "一带一路学院",
+          "source": {
+            "title": "041一带一路学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-041.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "041一带一路学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-041.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "041一带一路学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-041.html"
+              },
+              "end": "2026-12-10",
+              "kind": "materials",
+              "note": "原文写明 2026-12-10 前，以寄出日期为准。"
+            }
+          ],
+          "code": "041"
+        },
+        {
+          "name": "未来教育学院",
+          "source": {
+            "title": "042未来教育学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-042.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "042未来教育学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-042.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "042未来教育学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-042.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以寄出日期为准。"
+            }
+          ],
+          "code": "042"
+        },
+        {
+          "name": "未来设计学院",
+          "source": {
+            "title": "043未来设计学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-043.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "043未来设计学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-043.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "043未来设计学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-043.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以寄出日期为准。"
+            }
+          ],
+          "code": "043"
+        },
+        {
+          "name": "湾区国际商学院",
+          "source": {
+            "title": "045湾区国际商学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-045.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "045湾区国际商学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-045.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "045湾区国际商学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-045.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以寄出日期为准。"
+            }
+          ],
+          "code": "045"
+        },
+        {
+          "name": "国家安全与应急管理学院",
+          "source": {
+            "title": "047国家安全与应急管理学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-047.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "047国家安全与应急管理学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-047.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "047国家安全与应急管理学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-047.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以寄出日期为准。"
+            }
+          ],
+          "code": "047"
+        },
+        {
+          "name": "文理学院",
+          "source": {
+            "title": "048文理学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-048.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "048文理学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-048.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "048文理学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-048.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            }
+          ],
+          "code": "048"
+        },
+        {
+          "name": "未来技术学院",
+          "source": {
+            "title": "051未来技术学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-051.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "051未来技术学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-051.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "051未来技术学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-051.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "051"
+        },
+        {
+          "name": "未来教育学院（专业学位）",
+          "source": {
+            "title": "669未来教育学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-669.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "669未来教育学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-669.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "669未来教育学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-669.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            },
+            {
+              "label": "网上报名截止前提交电子材料",
+              "source": {
+                "title": "669未来教育学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-669.html"
+              },
+              "end": "2026-12-01T16:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
+          "code": "669"
+        },
+        {
+          "name": "未来技术学院（专业学位）",
+          "source": {
+            "title": "675未来技术学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-675.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "675未来技术学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-675.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "675未来技术学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-675.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "675"
+        },
+        {
+          "name": "法学院（专业学位）",
+          "source": {
+            "title": "685法学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-685.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "685法学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-685.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "685法学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-685.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "685"
+        },
+        {
+          "name": "社会学院（专业学位）",
+          "source": {
+            "title": "687社会学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-687.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "687社会学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-687.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达时限",
+              "source": {
+                "title": "687社会学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-687.html"
+              },
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "原文写明 2026-12-11 前，以收到时间为准。"
+            }
+          ],
+          "code": "687"
+        },
+        {
+          "name": "未来设计学院（专业学位）",
+          "source": {
+            "title": "689未来设计学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-689.html"
+          },
+          "windows": [
+            {
+              "label": "珠海培养方向及导师",
+              "source": {
+                "title": "689未来设计学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-689.html"
+              },
+              "note": "仅适用于该目录明确标为珠海培养的方向或导师。"
+            },
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "689未来设计学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-689.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以寄出日期为准。"
+            }
+          ],
+          "code": "689"
         }
       ]
     }
