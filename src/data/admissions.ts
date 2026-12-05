@@ -10,7 +10,7 @@ export interface AdmissionSource {
 
 export interface AdmissionWindow {
   label: string;
-  kind?: 'materials' | 'review';
+  kind?: 'materials' | 'review' | 'payment' | 'system';
   tentative?: boolean;
   start?: string;
   end?: string;

@@ -1071,345 +1071,6 @@
       ],
       "departments": []
     },
-    "cn-140": {
-      "notice": {
-        "title": "清华大学2027年各院系博士生招生简章",
-        "url": "https://yz.tsinghua.edu.cn/info/1010/3243.htm"
-      },
-      "windows": [],
-      "departments": [
-        {
-          "code": "000",
-          "name": "建筑学院",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "016",
-          "name": "工业工程系",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "022",
-          "name": "电机工程与应用电子技术系",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "024",
-          "name": "计算机科学与技术系",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "026",
-          "name": "集成电路学院",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "034",
-          "name": "化学工程系",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "042",
-          "name": "数学科学系",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "044",
-          "name": "化学系",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "045",
-          "name": "生命科学学院",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-12-08T12:00:00+08:00",
-              "end": "2027-03-10T16:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "046",
-          "name": "地球系统科学系",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "047",
-          "name": "交叉信息研究院",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "060",
-          "name": "五道口金融学院",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "088",
-          "name": "统计与数据科学系",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "092",
-          "name": "天文系",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "094",
-          "name": "人工智能学院",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "096",
-          "name": "万科公共卫生与健康学院",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "402",
-          "name": "药学院",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "405",
-          "name": "临床医学院",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "412",
-          "name": "网络科学与网络空间研究院",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "501",
-          "name": "基础医学院",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "502",
-          "name": "生物医学工程学院",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "599",
-          "name": "清华大学深圳国际研究生院",
-          "windows": [
-            {
-              "label": "冬季普通招考报名",
-              "source": {
-                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
-                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
-              },
-              "start": "2026-11-01T10:00:00+08:00",
-              "end": "2026-11-30T15:00:00+08:00"
-            }
-          ]
-        }
-      ]
-    },
     "cn-46": {
       "notice": {
         "title": "中国人民大学2027年博士研究生招生简章",
@@ -1449,6 +1110,25 @@
       ],
       "departments": []
     },
+    "cn-51": {
+      "notice": {
+        "title": "西南交通大学2027年博士研究生招生章程暨专业目录",
+        "url": "https://yz.swjtu.edu.cn/vatuu/WebAction?setAction=newsDetail&viewType=web&newsId=C86D9AE7D22C84A9"
+      },
+      "windows": [
+        {
+          "label": "普通招考网报",
+          "source": {
+            "title": "西南交通大学2027年博士研究生招生章程暨专业目录",
+            "url": "https://yz.swjtu.edu.cn/vatuu/WebAction?setAction=newsDetail&viewType=web&newsId=C86D9AE7D22C84A9"
+          },
+          "start": "2027-01-01T00:00:00+08:00",
+          "end": "2027-02-02T00:00:00+08:00",
+          "note": "原文章程写为 2 月 1 日 24 点截止。"
+        }
+      ],
+      "departments": []
+    },
     "cn-52": {
       "notice": {
         "title": "北京师范大学2027年博士研究生招生章程",
@@ -1463,6 +1143,1380 @@
           },
           "start": "2026-11-10T10:00:00+08:00",
           "end": "2026-12-01T16:00:00+08:00"
+        }
+      ],
+      "departments": [
+        {
+          "name": "哲学学院",
+          "source": {
+            "title": "001哲学学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-001.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "001哲学学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-001.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            }
+          ],
+          "code": "001"
+        },
+        {
+          "name": "经济与工商管理学院",
+          "source": {
+            "title": "002经济与工商管理学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-002.html"
+          },
+          "windows": [
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "002经济与工商管理学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-002.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            }
+          ],
+          "code": "002"
+        },
+        {
+          "name": "马克思主义学院",
+          "source": {
+            "title": "003马克思主义学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-003.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            }
+          ],
+          "code": "003"
+        },
+        {
+          "name": "教育学部",
+          "source": {
+            "title": "004教育学部",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-004.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            }
+          ],
+          "code": "004"
+        },
+        {
+          "name": "法学院",
+          "source": {
+            "title": "005法学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-005.html"
+          },
+          "windows": [],
+          "code": "005"
+        },
+        {
+          "name": "政府管理学院",
+          "source": {
+            "title": "006政府管理学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-006.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达时限",
+              "source": {
+                "title": "006政府管理学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-006.html"
+              },
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 17:00 前，以收到时间为准。"
+            }
+          ],
+          "code": "006"
+        },
+        {
+          "name": "体育与运动学院",
+          "source": {
+            "title": "009体育与运动学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-009.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达时限",
+              "source": {
+                "title": "009体育与运动学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-009.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以收到时间为准。"
+            }
+          ],
+          "code": "009"
+        },
+        {
+          "name": "文学院",
+          "source": {
+            "title": "010文学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-010.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达时限",
+              "source": {
+                "title": "010文学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-010.html"
+              },
+              "end": "2026-12-03T10:00:00+08:00",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 10:00 前，以收到时间为准。"
+            }
+          ],
+          "code": "010"
+        },
+        {
+          "name": "外国语言文学学院",
+          "source": {
+            "title": "011外国语言文学学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-011.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达时限",
+              "source": {
+                "title": "011外国语言文学学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-011.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以收到时间为准。"
+            }
+          ],
+          "code": "011"
+        },
+        {
+          "name": "历史学院",
+          "source": {
+            "title": "012历史学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-012.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "012历史学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-012.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以寄出日期为准。"
+            }
+          ],
+          "code": "012"
+        },
+        {
+          "name": "数学科学学院",
+          "source": {
+            "title": "015数学科学学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-015.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达时限",
+              "source": {
+                "title": "015数学科学学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-015.html"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "原文写明 2026-12-26 前，以收到时间为准。"
+            }
+          ],
+          "code": "015"
+        },
+        {
+          "name": "化学学院",
+          "source": {
+            "title": "019化学学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-019.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "019化学学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-019.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            }
+          ],
+          "code": "019"
+        },
+        {
+          "name": "环境学院",
+          "source": {
+            "title": "022环境学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-022.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "022环境学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-022.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以寄出日期为准。"
+            }
+          ],
+          "code": "022"
+        },
+        {
+          "name": "生命科学学院",
+          "source": {
+            "title": "023生命科学学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-023.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "023生命科学学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-023.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            }
+          ],
+          "code": "023"
+        },
+        {
+          "name": "系统科学学院",
+          "source": {
+            "title": "026系统科学学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-026.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "026系统科学学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-026.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "026"
+        },
+        {
+          "name": "艺术与传媒学院",
+          "source": {
+            "title": "029艺术与传媒学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-029.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "029艺术与传媒学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-029.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            }
+          ],
+          "code": "029"
+        },
+        {
+          "name": "水科学研究院",
+          "source": {
+            "title": "030水科学研究院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-030.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "030水科学研究院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-030.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "030"
+        },
+        {
+          "name": "统计学院",
+          "source": {
+            "title": "034统计学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-034.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "034统计学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-034.html"
+              },
+              "end": "2026-12-10",
+              "kind": "materials",
+              "note": "原文写明 2026-12-10 前，以寄出日期为准。"
+            }
+          ],
+          "code": "034"
+        },
+        {
+          "name": "中国基础教育质量监测协同创新中心",
+          "source": {
+            "title": "035中国基础教育质量监测协同创新中心",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-035.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "035中国基础教育质量监测协同创新中心",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-035.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "035"
+        },
+        {
+          "name": "社会学院",
+          "source": {
+            "title": "036社会学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-036.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达时限",
+              "source": {
+                "title": "036社会学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-036.html"
+              },
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "原文写明 2026-12-11 前，以收到时间为准。"
+            }
+          ],
+          "code": "036"
+        },
+        {
+          "name": "新闻传播学院",
+          "source": {
+            "title": "037新闻传播学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-037.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "037新闻传播学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-037.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "037"
+        },
+        {
+          "name": "心理学部",
+          "source": {
+            "title": "038心理学部",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-038.html"
+          },
+          "windows": [
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "038心理学部",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-038.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            }
+          ],
+          "code": "038"
+        },
+        {
+          "name": "地理科学学部",
+          "source": {
+            "title": "039地理科学学部",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-039.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "039地理科学学部",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-039.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "039"
+        },
+        {
+          "name": "人工智能学院",
+          "source": {
+            "title": "040人工智能学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-040.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "040人工智能学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-040.html"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "原文写明 2026-12-05 前，以寄出日期为准。"
+            }
+          ],
+          "code": "040"
+        },
+        {
+          "name": "一带一路学院",
+          "source": {
+            "title": "041一带一路学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-041.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "041一带一路学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-041.html"
+              },
+              "end": "2026-12-10",
+              "kind": "materials",
+              "note": "原文写明 2026-12-10 前，以寄出日期为准。"
+            }
+          ],
+          "code": "041"
+        },
+        {
+          "name": "未来教育学院",
+          "source": {
+            "title": "042未来教育学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-042.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "042未来教育学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-042.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以寄出日期为准。"
+            }
+          ],
+          "code": "042"
+        },
+        {
+          "name": "未来设计学院",
+          "source": {
+            "title": "043未来设计学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-043.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "043未来设计学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-043.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以寄出日期为准。"
+            }
+          ],
+          "code": "043"
+        },
+        {
+          "name": "中国教育与社会发展研究院",
+          "source": {
+            "title": "044中国教育与社会发展研究院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-044.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达时限",
+              "source": {
+                "title": "044中国教育与社会发展研究院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-044.html"
+              },
+              "end": "2026-12-04T17:00:00+08:00",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 17:00 前，以收到时间为准。"
+            }
+          ],
+          "code": "044"
+        },
+        {
+          "name": "湾区国际商学院",
+          "source": {
+            "title": "045湾区国际商学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-045.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "045湾区国际商学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-045.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以寄出日期为准。"
+            }
+          ],
+          "code": "045"
+        },
+        {
+          "name": "国际中文教育学院",
+          "source": {
+            "title": "046国际中文教育学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-046.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "046国际中文教育学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-046.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            }
+          ],
+          "code": "046"
+        },
+        {
+          "name": "国家安全与应急管理学院",
+          "source": {
+            "title": "047国家安全与应急管理学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-047.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "047国家安全与应急管理学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-047.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以寄出日期为准。"
+            }
+          ],
+          "code": "047"
+        },
+        {
+          "name": "文理学院",
+          "source": {
+            "title": "048文理学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-048.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "048文理学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-048.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            }
+          ],
+          "code": "048"
+        },
+        {
+          "name": "物理与天文学院",
+          "source": {
+            "title": "050物理与天文学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-050.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "050物理与天文学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-050.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "050"
+        },
+        {
+          "name": "未来技术学院",
+          "source": {
+            "title": "051未来技术学院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-051.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "051未来技术学院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-051.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "051"
+        },
+        {
+          "name": "中华文化研究院丨京师书院",
+          "source": {
+            "title": "052中华文化研究院丨京师书院",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-052.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达时限",
+              "source": {
+                "title": "052中华文化研究院丨京师书院",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-052.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以收到时间为准。"
+            }
+          ],
+          "code": "052"
+        },
+        {
+          "name": "教育学部（专业学位）",
+          "source": {
+            "title": "666教育学部（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-666.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "666教育学部（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-666.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "666"
+        },
+        {
+          "name": "未来教育学院（专业学位）",
+          "source": {
+            "title": "669未来教育学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-669.html"
+          },
+          "windows": [
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "669未来教育学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-669.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            }
+          ],
+          "code": "669"
+        },
+        {
+          "name": "环境学院（专业学位）",
+          "source": {
+            "title": "671环境学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-671.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "671环境学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-671.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以寄出日期为准。"
+            }
+          ],
+          "code": "671"
+        },
+        {
+          "name": "水科学研究院（专业学位）",
+          "source": {
+            "title": "672水科学研究院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-672.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "672水科学研究院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-672.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "672"
+        },
+        {
+          "name": "地理科学学部（专业学位）",
+          "source": {
+            "title": "673地理科学学部（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-673.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "673地理科学学部（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-673.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "673"
+        },
+        {
+          "name": "未来技术学院（专业学位）",
+          "source": {
+            "title": "675未来技术学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-675.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "675未来技术学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-675.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "675"
+        },
+        {
+          "name": "艺术与传媒学院（专业学位）",
+          "source": {
+            "title": "681艺术与传媒学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-681.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "681艺术与传媒学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-681.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            }
+          ],
+          "code": "681"
+        },
+        {
+          "name": "心理学部（专业学位）",
+          "source": {
+            "title": "682心理学部（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-682.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "682心理学部（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-682.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            }
+          ],
+          "code": "682"
+        },
+        {
+          "name": "体育与运动学院（专业学位）",
+          "source": {
+            "title": "683体育与运动学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-683.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达时限",
+              "source": {
+                "title": "683体育与运动学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-683.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以收到时间为准。"
+            }
+          ],
+          "code": "683"
+        },
+        {
+          "name": "人工智能学院（专业学位）",
+          "source": {
+            "title": "684人工智能学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-684.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "684人工智能学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-684.html"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "原文写明 2026-12-05 前，以寄出日期为准。"
+            }
+          ],
+          "code": "684"
+        },
+        {
+          "name": "法学院（专业学位）",
+          "source": {
+            "title": "685法学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-685.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "685法学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-685.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "原文写明 2026-12-03 前，以寄出日期为准。"
+            }
+          ],
+          "code": "685"
+        },
+        {
+          "name": "社会学院（专业学位）",
+          "source": {
+            "title": "687社会学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-687.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达时限",
+              "source": {
+                "title": "687社会学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-687.html"
+              },
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "原文写明 2026-12-11 前，以收到时间为准。"
+            }
+          ],
+          "code": "687"
+        },
+        {
+          "name": "国际中文教育学院（专业学位）",
+          "source": {
+            "title": "688国际中文教育学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-688.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "688国际中文教育学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-688.html"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            }
+          ],
+          "code": "688"
+        },
+        {
+          "name": "未来设计学院（专业学位）",
+          "source": {
+            "title": "689未来设计学院（专业学位）",
+            "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-689.html"
+          },
+          "windows": [
+            {
+              "label": "学校统一网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出时限",
+              "source": {
+                "title": "689未来设计学院（专业学位）",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-689.html"
+              },
+              "end": "2026-12-04",
+              "kind": "materials",
+              "note": "原文写明 2026-12-04 前，以寄出日期为准。"
+            }
+          ],
+          "code": "689"
+        }
+      ]
+    },
+    "cn-57": {
+      "notice": {
+        "title": "西安电子科技大学2027年第一批博士研究生招生报名通知",
+        "url": "https://gr.xidian.edu.cn/info/1075/21764.htm"
+      },
+      "windows": [
+        {
+          "label": "第一批学术学位博士网报",
+          "source": {
+            "title": "西安电子科技大学2027年第一批博士研究生招生报名通知",
+            "url": "https://gr.xidian.edu.cn/info/1075/21764.htm"
+          },
+          "start": "2026-12-01",
+          "end": "2026-12-25",
+          "note": "第一批含普通招考和硕博连读，工程类专业学位博士另列第二批。"
         }
       ],
       "departments": []
@@ -1498,285 +2552,392 @@
       ],
       "departments": []
     },
-    "cn-131": {
+    "cn-79": {
       "notice": {
-        "title": "华东师范大学2027年博士研究生招生简章",
-        "url": "https://yjszs.ecnu.edu.cn/18/c8/c43265a792776/page.htm"
+        "title": "天津师范大学2027年招收攻读博士学位研究生简章",
+        "url": "https://yjsy.tjnu.edu.cn/info/1096/4094.htm"
       },
       "windows": [
         {
-          "label": "章程所列网上报名",
+          "label": "第一批申请考核网报",
           "source": {
-            "title": "华东师范大学2027年博士研究生招生简章",
-            "url": "https://yjszs.ecnu.edu.cn/18/c8/c43265a792776/page.htm"
+            "title": "天津师范大学2027年招收攻读博士学位研究生简章",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4094.htm"
           },
-          "start": "2026-11-13T09:00:00+08:00",
-          "end": "2026-12-11T16:00:00+08:00"
-        }
-      ],
-      "departments": []
-    },
-    "cn-133": {
-      "notice": {
-        "title": "华东理工大学2027年招收优秀硕士生提前攻读博士学位研究生报名通知",
-        "url": "https://gschool.ecust.edu.cn/2026/1120/c12707a196082/page.htm",
-        "publishedAt": "2026-11-20"
-      },
-      "windows": [
-        {
-          "label": "优秀硕士生提前攻博网报",
-          "source": {
-            "title": "华东理工大学2027年招收优秀硕士生提前攻读博士学位研究生报名通知",
-            "url": "https://gschool.ecust.edu.cn/2026/1120/c12707a196082/page.htm",
-            "publishedAt": "2026-11-20"
-          },
-          "start": "2026-11-23",
-          "end": "2026-12-02"
-        }
-      ],
-      "departments": []
-    },
-    "cn-174": {
-      "notice": {
-        "title": "江西师范大学2027年面向港澳台地区招收博士研究生招生简章",
-        "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm",
-        "publishedAt": "2026-11-20"
-      },
-      "windows": [
-        {
-          "label": "港澳台地区博士网上报名",
-          "source": {
-            "title": "江西师范大学2027年面向港澳台地区招收博士研究生招生简章",
-            "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm",
-            "publishedAt": "2026-11-20"
-          },
-          "start": "2027-01-04",
-          "end": "2027-01-11"
-        }
-      ],
-      "departments": []
-    },
-    "cn-287": {
-      "notice": {
-        "title": "华南农业大学2027年博士研究生招生简章",
-        "url": "https://yzb.scau.edu.cn/2026/1106/c2132a450780/page.htm",
-        "publishedAt": "2026-11-06"
-      },
-      "windows": [
-        {
-          "label": "网上报名",
-          "source": {
-            "title": "华南农业大学2027年博士研究生招生简章",
-            "url": "https://yzb.scau.edu.cn/2026/1106/c2132a450780/page.htm",
-            "publishedAt": "2026-11-06"
-          },
-          "start": "2026-11-12",
-          "end": "2026-12-07"
-        }
-      ],
-      "departments": []
-    },
-    "cn-323": {
-      "notice": {
-        "title": "华东政法大学2027年法律博士专业学位研究生招生简章",
-        "url": "https://gs.ecupl.edu.cn/2026/1030/c13333a228817/page.htm",
-        "publishedAt": "2026-10-30"
-      },
-      "windows": [
-        {
-          "label": "法律博士专业学位网上报名",
-          "source": {
-            "title": "华东政法大学2027年法律博士专业学位研究生招生简章",
-            "url": "https://gs.ecupl.edu.cn/2026/1030/c13333a228817/page.htm",
-            "publishedAt": "2026-10-30"
-          },
-          "start": "2026-11-02",
-          "end": "2026-12-09T12:00:00+08:00"
-        }
-      ],
-      "departments": []
-    },
-    "cn-344": {
-      "notice": {
-        "title": "云南师范大学2027年博士研究生招生章程（第一批次）",
-        "url": "https://grs.ynnu.edu.cn/info/1036/1554.htm"
-      },
-      "windows": [
-        {
-          "label": "首批申请考核、硕博连读报名",
-          "source": {
-            "title": "云南师范大学2027年博士研究生招生章程（第一批次）",
-            "url": "https://grs.ynnu.edu.cn/info/1036/1554.htm"
-          },
-          "start": "2026-12-01T12:00:00+08:00",
-          "end": "2026-12-10T12:00:00+08:00"
-        }
-      ],
-      "departments": []
-    },
-    "cn-361": {
-      "notice": {
-        "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
-        "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
-      },
-      "windows": [
-        {
-          "label": "学术学位首轮报名",
-          "source": {
-            "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
-            "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
-          },
-          "start": "2026-11-25",
-          "end": "2026-12-28T12:00:00+08:00"
+          "start": "2026-10-23",
+          "end": "2026-11-27"
         },
         {
-          "label": "材料与化工专业学位首轮报名",
+          "label": "第一批材料提交",
           "source": {
-            "title": "西安工业大学2027年材料与化工专业学位博士研究生招生简章及专业目录",
-            "url": "https://grs.xatu.edu.cn/info/1024/5486.htm"
+            "title": "天津师范大学2027年招收攻读博士学位研究生简章",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4094.htm"
           },
-          "start": "2026-11-25",
-          "end": "2026-12-28T12:00:00+08:00"
+          "end": "2026-11-30",
+          "kind": "materials"
+        },
+        {
+          "label": "第一批综合考核",
+          "source": {
+            "title": "天津师范大学2027年招收攻读博士学位研究生简章",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4094.htm"
+          },
+          "start": "2026-12-10",
+          "end": "2026-12-20",
+          "kind": "review"
+        },
+        {
+          "label": "第二批申请考核网报",
+          "source": {
+            "title": "天津师范大学2027年招收攻读博士学位研究生简章",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4094.htm"
+          },
+          "start": "2027-01-12",
+          "end": "2027-02-24"
+        },
+        {
+          "label": "第二批材料提交",
+          "source": {
+            "title": "天津师范大学2027年招收攻读博士学位研究生简章",
+            "url": "https://yjsy.tjnu.edu.cn/info/1096/4094.htm"
+          },
+          "end": "2027-02-26",
+          "kind": "materials"
         }
       ],
       "departments": []
     },
-    "cn-389": {
+    "cn-84": {
       "notice": {
-        "title": "长沙理工大学2027年少数民族高层次骨干人才计划博士研究生招生简章",
-        "url": "https://www.csust.edu.cn/yjsy/info/1114/11916.htm"
+        "title": "天津财经大学2027年博士研究生招生申请考核制报考须知",
+        "url": "https://yjsy.tjufe.edu.cn/info/1044/3950.htm"
       },
       "windows": [
         {
-          "label": "少数民族高层次骨干人才计划网报",
+          "label": "申请考核网报及缴费",
           "source": {
-            "title": "长沙理工大学2027年少数民族高层次骨干人才计划博士研究生招生简章",
-            "url": "https://www.csust.edu.cn/yjsy/info/1114/11916.htm"
+            "title": "天津财经大学2027年博士研究生招生申请考核制报考须知",
+            "url": "https://yjsy.tjufe.edu.cn/info/1044/3950.htm"
           },
-          "start": "2026-11-20",
-          "end": "2026-12-10"
+          "start": "2026-11-27",
+          "end": "2026-12-18"
+        },
+        {
+          "label": "硕博连读网报及缴费",
+          "source": {
+            "title": "天津财经大学2027年博士研究生招生硕博连读报考须知",
+            "url": "https://yjsy.tjufe.edu.cn/info/1044/3949.htm"
+          },
+          "start": "2026-11-27",
+          "end": "2026-12-18"
         }
       ],
       "departments": []
     },
-    "cn-473": {
+    "cn-97": {
       "notice": {
-        "title": "福建师范大学2027年博士研究生招生简章",
-        "url": "https://yjsy.fjnu.edu.cn/f7/65/c4225a456549/page.htm"
+        "title": "兰州大学2027年博士研究生招生章程",
+        "url": "https://yz.lzu.edu.cn/boshishengzhaosheng/boshijianzhang/2026/1104/339720.html",
+        "publishedAt": "2026-11-04"
       },
       "windows": [
         {
-          "label": "第一批次网上报名",
+          "label": "申请考核首轮院系报名",
           "source": {
-            "title": "福建师范大学2027年博士研究生招生简章",
-            "url": "https://yjsy.fjnu.edu.cn/f7/65/c4225a456549/page.htm"
+            "title": "兰州大学2027年博士研究生招生章程",
+            "url": "https://yz.lzu.edu.cn/boshishengzhaosheng/boshijianzhang/2026/1104/339720.html",
+            "publishedAt": "2026-11-04"
           },
-          "start": "2026-11-24T10:00:00+08:00",
-          "end": "2026-12-15T17:00:00+08:00"
+          "note": "各学院应在 2026 年 12 月 31 日前完成初次报名。具体起止时间按学院实施方案。"
         }
       ],
       "departments": []
     },
-    "cn-551": {
+    "cn-98": {
       "notice": {
-        "title": "山东第一医科大学2027年招收攻读博士学位研究生报名通知",
-        "url": "https://yz.sdfmu.edu.cn/info/1034/6515.htm"
+        "title": "华南师范大学2027年申请考核制博士招生实施细则",
+        "url": "https://yz.scnu.edu.cn/a/20261116/694.html"
       },
       "windows": [
         {
-          "label": "秋季批次硕博连读报名",
+          "label": "申请考核网上报名",
           "source": {
-            "title": "山东第一医科大学2027年招收攻读博士学位研究生报名通知",
-            "url": "https://yz.sdfmu.edu.cn/info/1034/6515.htm"
+            "title": "华南师范大学2027年申请考核制博士招生实施细则",
+            "url": "https://yz.scnu.edu.cn/a/20261116/694.html"
           },
-          "start": "2026-11-12T09:00:00+08:00",
-          "end": "2026-11-24T23:59:00+08:00"
+          "start": "2026-12-01T09:00:00+08:00",
+          "end": "2026-12-20T17:00:00+08:00"
         }
       ],
-      "departments": []
-    },
-    "cn-556": {
-      "notice": {
-        "title": "北京化工大学2027年博士研究生招生章程",
-        "url": "https://graduate.buct.edu.cn/2026/1106/c1392a224183/page.htm",
-        "publishedAt": "2026-11-06"
-      },
-      "windows": [
+      "departments": [
         {
-          "label": "网上报名",
+          "name": "哲学与社会发展学院",
           "source": {
-            "title": "北京化工大学2027年博士研究生招生章程",
-            "url": "https://graduate.buct.edu.cn/2026/1106/c1392a224183/page.htm",
-            "publishedAt": "2026-11-06"
+            "title": "华南师范大学哲学与社会发展学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4nOFhhq41BF5SYqTFKzLx22h8EHeSyk1sin8Yi!If7zCF4lBrsd0w7WjU8zo3YAMtYFCwuynYQNxf1dszHIEWfTi7ofRw!s3y9IbMPQDYSQb1s-gq2kk23"
           },
-          "start": "2026-11-23T09:00:00+08:00",
-          "end": "2026-12-14T17:00:00+08:00"
-        }
-      ],
-      "departments": []
-    },
-    "cn-558": {
-      "notice": {
-        "title": "中国传媒大学2027年博士学位研究生招生简章",
-        "url": "https://yz.cuc.edu.cn/2026/1130/c8549a276854/page.htm",
-        "publishedAt": "2026-11-30"
-      },
-      "windows": [
+          "windows": []
+        },
         {
-          "label": "网上报名",
+          "name": "政治与公共管理学院",
           "source": {
-            "title": "中国传媒大学2027年博士学位研究生招生简章",
-            "url": "https://yz.cuc.edu.cn/2026/1130/c8549a276854/page.htm",
-            "publishedAt": "2026-11-30"
+            "title": "华南师范大学政治与公共管理学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS7OcoG4ndqqrdvtONDVSi0-x0POz5JqDhY!BRdGEKi4E-RSV4fYRzVFP20OUBChkCHZ5Hi2M1BHDM!YIHAZsOuL-UisN29wfdoL2h0V42zyeM7E3vHgtJzm"
           },
-          "start": "2026-12-03T10:00:00+08:00",
-          "end": "2027-01-05T20:00:00+08:00"
-        }
-      ],
-      "departments": []
-    },
-    "cn-594": {
-      "notice": {
-        "title": "国际关系学院2027年博士研究生招生简章",
-        "url": "https://yjszs.uir.cn/info/1431/8292.htm"
-      },
-      "windows": [
+          "windows": []
+        },
         {
-          "label": "线上报名",
+          "name": "经济与管理学院",
           "source": {
-            "title": "国际关系学院2027年博士研究生招生简章",
-            "url": "https://yjszs.uir.cn/info/1431/8292.htm"
+            "title": "华南师范大学经济与管理学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS6YTDGhDzY6On8rGrpL5rFpBkZF-r6NcN49Isj3s8Di5DROzpjDf!qMNS925wE0lGk7cxMQo1pmJ2zJPy5SYSNf7nwcgPVBWFJ6MvswokbxrSf-7A9weglg"
           },
-          "start": "2026-11-16T09:00:00+08:00",
-          "end": "2026-12-16T17:00:00+08:00"
-        }
-      ],
-      "departments": []
-    },
-    "cn-1006": {
-      "notice": {
-        "title": "中国矿业大学（北京）2027年博士研究生招生章程及专业目录",
-        "url": "https://yjs.cumtb.edu.cn/2027nianzhongguokuangyedaxuebeijingboshizhaoshengjianzhang11.27.pdf"
-      },
-      "windows": [
+          "windows": []
+        },
         {
-          "label": "网上报名",
+          "name": "教育科学学院",
           "source": {
-            "title": "中国矿业大学（北京）2027年博士研究生招生章程及专业目录",
-            "url": "https://yjs.cumtb.edu.cn/2027nianzhongguokuangyedaxuebeijingboshizhaoshengjianzhang11.27.pdf"
+            "title": "华南师范大学教育科学学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS7Du6QsEgCjsxe1qu8Saq!LP5iv4!BGnkrS2W5XaAQzHBihsseB9RtbWW7CsU-NABrm3p942h0ACf9nOCCrEsOkVjxtK-ofNjKMAFHXWacHMrUGZ9vBaV-5"
           },
-          "start": "2026-12-01T08:00:00+08:00",
-          "end": "2026-12-30T17:00:00+08:00"
+          "windows": []
+        },
+        {
+          "name": "教育信息技术学院",
+          "source": {
+            "title": "华南师范大学教育信息技术学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS5HSSsWIYU0R2vp41h!c-7LKtLJfWnq252ta3AGLss2NhGkh!BpKIh1ynWURhg8dyIGzRjO6KYJpVP2GrU6wHkk5U3qTH-4gUgWrmx!oYeoPNXS4UxnNOpy"
+          },
+          "windows": []
+        },
+        {
+          "name": "体育科学学院",
+          "source": {
+            "title": "华南师范大学体育科学学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS6W8WCn9!wsCRO8lT7SozAJIazNVOx0x8DMPXXDoXXK3qqNS-daILznJrNT8MTIm6VtcUXUqFcFwAWVuHhPbnRkHZE1H0maSHD-!d2w6cfK6XwRwuRbcady"
+          },
+          "windows": []
+        },
+        {
+          "name": "文学院",
+          "source": {
+            "title": "华南师范大学文学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS7nvdoE1z8UdgaJEid2deHnbUK5Fb0vaxkEee5IYw-SnRt2QnJwsDmUu9NnvNlhbZIqBCy2stum!7Kb5z6ozt5fD5rFWsLZZI6eNqqV-deVwhHyIGqata!7"
+          },
+          "windows": []
+        },
+        {
+          "name": "外国语言文化学院",
+          "source": {
+            "title": "华南师范大学外国语言文化学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS7EBuL6!vPF4QBpMj8crOdcCQdJKFtGc0OxXzWom0xWOD!X8WYxqNr76ydzVqGUQwyF4Y3tm1Uj8kEZdfyIfbF1JuR70FRd3t7!gVGHX4VAcLSYgX1Zyhul"
+          },
+          "windows": []
+        },
+        {
+          "name": "音乐学院",
+          "source": {
+            "title": "华南师范大学音乐学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4L54NvTCJcVvkORGWgNdi2AJ2j883c1mOj3CMIMQtHB4SwwYf4F0d9jC97e0IBut!8jKz-ZT8lV2FvP1XfvXGcSLuKaFIakVrWiB-YFzY!3EbD77ZKhpyZ"
+          },
+          "windows": []
+        },
+        {
+          "name": "美术学院",
+          "source": {
+            "title": "华南师范大学美术学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4mgipm5EzGggwSuQ5zh2ehGmsMk5j19nwFuYT3cJOHvnLFwqDkxro9gSw0pNOiLkiJ4rkxEeYuQaXHZe3sC8utbSJ8o-AfgHQhV!PlT2clYuz0KzW53pCs"
+          },
+          "windows": []
+        },
+        {
+          "name": "历史文化学院",
+          "source": {
+            "title": "华南师范大学历史文化学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4uLL5U-aNDo-7xUBlKWbgR80phCh5OwvR!PXn6gBGdBDTc2CtejmHJeTGusKTpU0ymU55ifQRzsiTQW!sDeP4xql6w7r8jqN5rELiWGKLPQqfs7zvqWqXf"
+          },
+          "windows": []
+        },
+        {
+          "name": "数学科学学院",
+          "source": {
+            "title": "华南师范大学数学科学学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS6qS8f6WouJD5B8mneYe2CMqtQzBCiF5LtSXQgrfN6iScDgnBsYCOy54R4!nomFvnKrF4wgBiaUUwWhwnz7y90IBFfHYxwhvFqukx!OKEuhugnqQBEDc09E"
+          },
+          "windows": []
+        },
+        {
+          "name": "物理学院",
+          "source": {
+            "title": "华南师范大学物理学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4piHb6oPnJ7h!zKObJ-eZ9I64xAis!u7Dt463Dr!dmamzKZrbSeunq!BWS5xmJKzUqsRTY1fZ4-SUma35uCSy2vWZDIVTZb9JpXMkepDMmSmLfB4DJUZ3x"
+          },
+          "windows": []
+        },
+        {
+          "name": "化学学院",
+          "source": {
+            "title": "华南师范大学化学学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4-zEhfWEwQ2!Et4F9!EafT9C4baf7uIn1V33w!wpZuj4G!rRl9XgUjnJfY7S4NVGXNAXwQZDKgM3G5H7Eq62jn3scAelWXF4OFVvr!ErUBg1t3ytHF5JLf"
+          },
+          "windows": []
+        },
+        {
+          "name": "地理科学学院",
+          "source": {
+            "title": "华南师范大学地理科学学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS58tK3jpvoVlHDv8-kepIqs8l6N3zlHSKA348DqRsDzcT1n42mVV!tfucUE8EQOkQyzHtkcUx7doPgaj8k62GexfeEu4IOFCIKPCXGjuckECg-e6eI9BwbH"
+          },
+          "windows": []
+        },
+        {
+          "name": "生命科学学院",
+          "source": {
+            "title": "华南师范大学生命科学学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS5WONTszhGjH8mvxO8GA9KwR6XwuHgXuzf3fv5!yBRA53jQvkIQmNIW7B2yCXJ9t5wA8mw75HFNcsIB6SlqNDiOJdfZ4MBUP1h9Ra-JECkK7Lip26ZiyIu3"
+          },
+          "windows": []
+        },
+        {
+          "name": "计算机学院",
+          "source": {
+            "title": "华南师范大学计算机学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS6Zpw4zDtlKQrdOk0pITpXLlIkkZ3sgTFYYhAlv2X3OWWZaay2njG9z0Bn9XvK!5Hcp8WNJcoI1Hov4sXbCL0UteUWO6yb3zaRUI4bkz93ZyUUpTHXrIkRs"
+          },
+          "windows": []
+        },
+        {
+          "name": "国际文化学院",
+          "source": {
+            "title": "华南师范大学国际文化学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS50ERIUAEi8sREkmcoNxPEQ4Is1A0x0!SckT4Jt720!pEuGymKaSxyFVYqv4i263rbxSLGrW5KFZBozZGK5iTzMU2ULcNv1!YJWKt!jRkXc!0!c7ucqx7fy"
+          },
+          "windows": []
+        },
+        {
+          "name": "心理学院",
+          "source": {
+            "title": "华南师范大学心理学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS6E-BsnVn01OA6bBkXJjvyxURxZhOi11qLfR5RggSD8yeRN2KRiLAcYOnz5keEubzT6wt8LFGogVQQyKacjlRjMFF606j6JW1ZSvpid-cTLhgvFO4a73tD8"
+          },
+          "windows": []
+        },
+        {
+          "name": "华南先进光电子研究院",
+          "source": {
+            "title": "华南师范大学华南先进光电子研究院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4TgtyTN1yvYPucv65Vkt8KrQUaAEnauvsSDIX7Y9WnwMMcYG947eoI68zV198lnp6qo6PdFvwKkGJIaMIVr2pGyLM532ejUtKLYJgOx3iR5!M6tIyvYot0"
+          },
+          "windows": []
+        },
+        {
+          "name": "国际商学院",
+          "source": {
+            "title": "华南师范大学国际商学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS7!k8UgSg8RJP!jtKgy7O9mUrHCY5ZkcdNDwOftqCwZuiWiuM3t84Uyk6EdJc7GrTCrT!LgJ9SikYCsN4Vz5c221rTxbv!ramJ4nrJArIjatQwaFsYNnGlm"
+          },
+          "windows": []
+        },
+        {
+          "name": "脑科学与康复医学研究院",
+          "source": {
+            "title": "华南师范大学脑科学与康复医学研究院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS48COrpzuD8l8EvXyrJGQJ8whv-MLNgMH5Mw-!XuEz-OJ!V9zSWBbQhWi1cr8lDCaZs5TAHpJq3wEZ1kG1SQ21!W6NfzzJASDMCF0lf-Z28v7M!PIFrWv5c"
+          },
+          "windows": []
+        },
+        {
+          "name": "马克思主义学院",
+          "source": {
+            "title": "华南师范大学马克思主义学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS6vVkP6FDYo8pAzDmAXy26LDE!7cYANr3AIuOt!tToUutJEQZOKCc-aiJ0wCltrZNp6HrYGElZDmwOi6kz9RZvjbE3reiO6SgWleSMjM9g8tE!DI9rsF5xS"
+          },
+          "windows": []
+        },
+        {
+          "name": "环境学院",
+          "source": {
+            "title": "华南师范大学环境学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS6Tna-Ndv2wHuABYzeOLXHAUuE!2zZNkIsdwDks06Rkx5WXCuazEm3ZcQIWR7e8zNNe5OVIUEzbY47G8!uwaDGBQjoqJH7z8FcrKmp-b3e5cezN7CHjHP2J"
+          },
+          "windows": []
+        },
+        {
+          "name": "教师教育学部",
+          "source": {
+            "title": "华南师范大学教师教育学部2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/DoctorKh/SsxzOpen.aspx?nd=2027"
+          },
+          "windows": []
+        },
+        {
+          "name": "量子物质研究院",
+          "source": {
+            "title": "华南师范大学量子物质研究院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4-XNCcPgrezf1-OIQ-OVnYyrgDbEFlxVyHA8kI-Jw33b0wDdhLNPVXAzc7Rv4h2QXUYvuICaUhn3qUMX445mjzmCeaGj8Zjs!gOtit0l1dUU-75TxtN5TO"
+          },
+          "windows": []
+        },
+        {
+          "name": "科学技术与社会研究院",
+          "source": {
+            "title": "华南师范大学科学技术与社会研究院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS5qgoPWJ-oCc6aXFAIZVceavNTA-zC55RCaviFJEp8brMb9!EYtbICdWxA7oIbLTCQGhauRo1FdJX5eHFr5ICxpm33KC-0sWRGZ8A0KUb9tM-YU!SNP5rZ5"
+          },
+          "windows": []
+        },
+        {
+          "name": "人工智能学院",
+          "source": {
+            "title": "华南师范大学人工智能学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS5nbqgtou2cMnAbOy3ja3txfRESMRVIPyMRUZ0!-3vlzPXovZ-1kRZ3TLdw0RkzSDj2W77YoAzB8v09X1x8MGj7nWcX5LrryrBxO!7MSsDp4tUnqRhZTF72"
+          },
+          "windows": []
+        },
+        {
+          "name": "光电科学与工程学院",
+          "source": {
+            "title": "华南师范大学光电科学与工程学院2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS5zgTFISVobXGpl!FKxKw6jq0NnWqvjtTXCIBcwn3WrRcIJmcWZcRvNTa!4YsikdcSP2RL4XY5GeM1HPjUYlog3xrdTm2vqkt4bLjns0j5NYHVVUBGPDe7R"
+          },
+          "windows": []
+        },
+        {
+          "name": "电子科学与工程学院（微电子学院）",
+          "source": {
+            "title": "华南师范大学电子科学与工程学院（微电子学院）2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS5uxtaeiHfdf22eUm5AtSjZHqOycXOhoRy0TBCLiesLLsJzvfvhA94pkczL2nd4Zdt5nOp8KK!QuU3SYh0dImJXtCVEjTHPGqz3DkdLJLigTK!6FfMaOxmd"
+          },
+          "windows": []
+        },
+        {
+          "name": "教育科学学院（汕尾）",
+          "source": {
+            "title": "华南师范大学教育科学学院（汕尾）2027年博士招生信息",
+            "url": "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS5c9OZVP46G30MMbpzEAqY8lZp0MS9S84pF8irDEhxpPKkdXxv-PeOaEadtAb-ox5IyySL-7c42d0rJsWripD-Se7KVRbIhWAOWdepqPtlG9Njm6LolLrOh"
+          },
+          "windows": []
         }
-      ],
-      "departments": []
+      ]
     },
     "cn-99": {
       "notice": {
         "title": "四川大学各博士招生院系所2027年博士研究生招生简章",
         "url": "https://yz.scu.edu.cn/zsxx/Details/3844758a-0cef-4908-ad5c-1968a89e97d8"
       },
-      "windows": [],
+      "windows": [
+        {
+          "label": "普通招考校级基本网报及缴费安排",
+          "source": {
+            "title": "四川大学2027年博士研究生招生章程",
+            "url": "https://yz.scu.edu.cn/zsxx/Details/5e211015-7f53-4c99-8f20-12c117723a24"
+          },
+          "start": "2026-11-20T09:00:00+08:00",
+          "end": "2026-12-10T22:00:00+08:00",
+          "kind": "system",
+          "note": "各院系的具体起止时间见相应招生简章。"
+        }
+      ],
       "departments": [
         {
           "code": "101",
@@ -2137,7 +3298,7 @@
         },
         {
           "code": "310",
-          "name": "生物医学工程学院/生物材料工程研究中心生物医学工程学院生物材料工程研究中心",
+          "name": "生物医学工程学院／生物材料工程研究中心",
           "source": {
             "title": "四川大学生物医学工程学院/国家生物医学材料工程技术研究中心2027年普通招考博士研究生招生简章",
             "url": "https://bme.scu.edu.cn/info/1011/3803.htm"
@@ -2278,25 +3439,6 @@
           ]
         },
         {
-          "code": "405",
-          "name": "药学院",
-          "source": {
-            "title": "四川大学华西药学院2027年普通招考博士研究生招生简章",
-            "url": "https://pharmacy.scu.edu.cn/info/1013/7954.htm"
-          },
-          "windows": [
-            {
-              "label": "普通招考网报及缴费",
-              "source": {
-                "title": "四川大学华西药学院2027年普通招考博士研究生招生简章",
-                "url": "https://pharmacy.scu.edu.cn/info/1013/7954.htm"
-              },
-              "start": "2026-11-20T09:00:00+08:00",
-              "end": "2026-12-10T22:00:00+08:00"
-            }
-          ]
-        },
-        {
           "code": "406",
           "name": "生物治疗全国重点实验室/国家综合性新药研究开发技术大平台/生物治疗协同创新中心",
           "source": {
@@ -2307,7 +3449,7 @@
         },
         {
           "code": "420",
-          "name": "医学前沿科学中心教育部疾病分子网络前沿科学中心卫健委移植工程与移植免疫重点实验室临床流行病学与循证医学中心",
+          "name": "医学前沿科学中心",
           "source": {
             "title": "四川大学医学前沿科学中心2027年普通招考博士研究生招生简章",
             "url": "https://yjs.cd120.com/contents/412/8419.html"
@@ -2345,33 +3487,14 @@
         },
         {
           "code": "502",
-          "name": "商学院商学院专业硕士（不含MBA）MBAEMBA",
+          "name": "商学院",
           "source": {
             "title": "四川大学商学院2027年普通招考学术学位博士研究生招生简章",
             "url": "https://bs.scu.edu.cn/zhaosheng/202611/11346.html"
           },
           "windows": [
             {
-              "label": "普通招考网报及缴费",
-              "source": {
-                "title": "四川大学商学院2027年普通招考学术学位博士研究生招生简章",
-                "url": "https://bs.scu.edu.cn/zhaosheng/202611/11346.html"
-              },
-              "start": "2026-11-20T12:00:00+08:00",
-              "end": "2026-12-10T22:00:00+08:00"
-            }
-          ]
-        },
-        {
-          "code": "502",
-          "name": "商学院商学院专业硕士（不含MBA）MBAEMBA",
-          "source": {
-            "title": "四川大学商学院2027年会计专业学位博士研究生招生简章",
-            "url": "https://bs.scu.edu.cn/zhaosheng/202611/11345.html"
-          },
-          "windows": [
-            {
-              "label": "普通招考网报及缴费",
+              "label": "学术学位普通招考网报及缴费",
               "source": {
                 "title": "四川大学商学院2027年普通招考学术学位博士研究生招生简章",
                 "url": "https://bs.scu.edu.cn/zhaosheng/202611/11346.html"
@@ -2506,7 +3629,7 @@
         },
         {
           "code": "624",
-          "name": "网络空间安全学院/网络空间安全研究院网络空间安全学院网络空间安全研究院",
+          "name": "网络空间安全学院／网络空间安全研究院",
           "source": {
             "title": "四川大学网络空间安全学院2027年普通招考博士研究生招生简章",
             "url": "https://ccs.scu.edu.cn/info/1013/2433.htm"
@@ -2571,40 +3694,20 @@
         }
       ]
     },
-    "cn-97": {
+    "cn-101": {
       "notice": {
-        "title": "兰州大学2027年博士研究生招生章程",
-        "url": "https://yz.lzu.edu.cn/boshishengzhaosheng/boshijianzhang/2026/1104/339720.html",
-        "publishedAt": "2026-11-04"
+        "title": "西南财经大学2027年普通招考博士研究生招生考试报名通知（第一批）",
+        "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
       },
       "windows": [
         {
-          "label": "申请考核首轮院系报名",
+          "label": "第一批普通招考网上报名",
           "source": {
-            "title": "兰州大学2027年博士研究生招生章程",
-            "url": "https://yz.lzu.edu.cn/boshishengzhaosheng/boshijianzhang/2026/1104/339720.html",
-            "publishedAt": "2026-11-04"
+            "title": "西南财经大学2027年普通招考博士研究生招生考试报名通知（第一批）",
+            "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
           },
-          "note": "各学院应在 2026 年 12 月 31 日前完成初次报名。具体起止时间按学院实施方案。"
-        }
-      ],
-      "departments": []
-    },
-    "cn-57": {
-      "notice": {
-        "title": "西安电子科技大学2027年第一批博士研究生招生报名通知",
-        "url": "https://gr.xidian.edu.cn/info/1075/21764.htm"
-      },
-      "windows": [
-        {
-          "label": "第一批学术学位博士网报",
-          "source": {
-            "title": "西安电子科技大学2027年第一批博士研究生招生报名通知",
-            "url": "https://gr.xidian.edu.cn/info/1075/21764.htm"
-          },
-          "start": "2026-12-01",
-          "end": "2026-12-25",
-          "note": "第一批含普通招考和硕博连读，工程类专业学位博士另列第二批。"
+          "start": "2026-12-04",
+          "end": "2026-12-11"
         }
       ],
       "departments": []
@@ -2636,6 +3739,894 @@
       ],
       "departments": []
     },
+    "cn-117": {
+      "notice": {
+        "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+        "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+      },
+      "windows": [
+        {
+          "label": "网上报名",
+          "source": {
+            "title": "关于中国药科大学2027年博士研究生网上报名及材料提交的通知",
+            "url": "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm"
+          },
+          "start": "2026-11-20",
+          "end": "2026-12-10T12:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-119": {
+      "notice": {
+        "title": "关于重庆大学2027年博士研究生网上报名的公告",
+        "url": "https://yz.cqu.edu.cn/news/2026-11/2613.html"
+      },
+      "windows": [
+        {
+          "label": "学校博士报名系统开放",
+          "source": {
+            "title": "关于重庆大学2027年博士研究生网上报名的公告",
+            "url": "https://yz.cqu.edu.cn/news/2026-11/2613.html"
+          },
+          "start": "2026-11-30",
+          "end": "2027-05-30",
+          "kind": "system",
+          "note": "各学院和专项的实际报名时间以对应通知为准。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-122": {
+      "notice": {
+        "title": "吉林大学各招生单位2027年全日制博士招生实施办法（细则）",
+        "url": "https://yzb.jlu.edu.cn/info/1050/3761.htm"
+      },
+      "windows": [],
+      "departments": [
+        {
+          "name": "哲学社会学院",
+          "source": {
+            "title": "吉林大学哲学社会学院2027年博士研究生招生实施细则",
+            "url": "http://zsy.jlu.edu.cn/info/1094/13983.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学哲学社会学院2027年博士研究生招生实施细则",
+                "url": "http://zsy.jlu.edu.cn/info/1094/13983.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "101"
+        },
+        {
+          "name": "文学院",
+          "source": {
+            "title": "吉林大学文学院2027年博士研究生招生实施细则",
+            "url": "https://wxy.jlu.edu.cn/info/1326/21476.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学文学院2027年博士研究生招生实施细则",
+                "url": "https://wxy.jlu.edu.cn/info/1326/21476.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "102"
+        },
+        {
+          "name": "考古学院",
+          "source": {
+            "title": "吉林大学考古学院2027年博士研究生（含“少数民族高层次骨干人才计划”）招生实施细则",
+            "url": "https://kgxy.jlu.edu.cn/info/1040/5763.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学考古学院2027年博士研究生（含“少数民族高层次骨干人才计划”）招生实施细则",
+                "url": "https://kgxy.jlu.edu.cn/info/1040/5763.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "106"
+        },
+        {
+          "name": "历史文化学院",
+          "source": {
+            "title": "吉林大学历史文化学院2027年 博士研究生“申请考核制”招生实施细则",
+            "url": "https://hac.jlu.edu.cn/info/1054/2042.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学历史文化学院2027年 博士研究生“申请考核制”招生实施细则",
+                "url": "https://hac.jlu.edu.cn/info/1054/2042.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "107"
+        },
+        {
+          "name": "外国语言文化学院",
+          "source": {
+            "title": "吉林大学外国语言文化学院2027年博士研究生招生实施细则",
+            "url": "https://sflc.jlu.edu.cn/info/1056/10392.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学外国语言文化学院2027年博士研究生招生实施细则",
+                "url": "https://sflc.jlu.edu.cn/info/1056/10392.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "108"
+        },
+        {
+          "name": "经济学院",
+          "source": {
+            "title": "吉林大学经济学院2027年博士研究生“申请考核制”招生实施细则",
+            "url": "http://jjxy.jlu.edu.cn/info/1060/18917.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学经济学院2027年博士研究生“申请考核制”招生实施细则",
+                "url": "http://jjxy.jlu.edu.cn/info/1060/18917.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "201"
+        },
+        {
+          "name": "法学院",
+          "source": {
+            "title": "吉林大学法学院2027年全日制博士研究生招生实施细则",
+            "url": "https://law.jlu.edu.cn/info/1046/25676.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学法学院2027年全日制博士研究生招生实施细则",
+                "url": "https://law.jlu.edu.cn/info/1046/25676.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "202"
+        },
+        {
+          "name": "行政学院",
+          "source": {
+            "title": "吉林大学行政学院2027年博士研究生招生实施细则",
+            "url": "https://adm.jlu.edu.cn/info/1109/30660.htm"
+          },
+          "windows": [],
+          "code": "203"
+        },
+        {
+          "name": "国家发展与安全研究院",
+          "source": {
+            "title": "吉林大学国家发展与安全研究院2027年博士研究生招生实施细则",
+            "url": "http://indss.jlu.edu.cn/info/1370/3132.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学国家发展与安全研究院2027年博士研究生招生实施细则",
+                "url": "http://indss.jlu.edu.cn/info/1370/3132.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "208"
+        },
+        {
+          "name": "商学与管理学院",
+          "source": {
+            "title": "吉林大学商学与管理学院2027年博士研究生招生实施细则",
+            "url": "http://sg.jlu.edu.cn/info/1081/22567.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学商学与管理学院2027年博士研究生招生实施细则",
+                "url": "http://sg.jlu.edu.cn/info/1081/22567.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "209"
+        },
+        {
+          "name": "数学学院",
+          "source": {
+            "title": "吉林大学数学学院2027年博士研究生“申请考核制”招生实施细则",
+            "url": "http://math.jlu.edu.cn/info/1080/17442.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学数学学院2027年博士研究生“申请考核制”招生实施细则",
+                "url": "http://math.jlu.edu.cn/info/1080/17442.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "301"
+        },
+        {
+          "name": "物理学院",
+          "source": {
+            "title": "吉林大学物理学院（含高压与超硬材料全国重点实验室）2027 年博士研究生招生实施细则",
+            "url": "http://phy.jlu.edu.cn/info/1052/7379.htm"
+          },
+          "windows": [],
+          "code": "302"
+        },
+        {
+          "name": "化学学院",
+          "source": {
+            "title": "化学学院2027年博士研究生申请考核制招生工作通知",
+            "url": "https://chem.jlu.edu.cn/info/1008/18670.htm"
+          },
+          "windows": [],
+          "code": "303"
+        },
+        {
+          "name": "生命科学学院",
+          "source": {
+            "title": "吉林大学生命科学学院2027年博士研究生招生实施细则",
+            "url": "https://life.jlu.edu.cn/info/1117/6396.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学生命科学学院2027年博士研究生招生实施细则",
+                "url": "https://life.jlu.edu.cn/info/1117/6396.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "304"
+        },
+        {
+          "name": "未来科学国际合作联合实验室",
+          "source": {
+            "title": "吉林大学未来科学国际合作联合实验室2027年博士研究生申请考核制招生工作通知（一）",
+            "url": "http://icfs.jlu.edu.cn/info/1008/3799.htm"
+          },
+          "windows": [],
+          "code": "305"
+        },
+        {
+          "name": "综合极端条件高压科学中心",
+          "source": {
+            "title": "吉林大学综合极端条件高压科学中心2027年博士研究生招生实施细则",
+            "url": "https://lvpecf.jlu.edu.cn/info/1020/1644.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学综合极端条件高压科学中心2027年博士研究生招生实施细则",
+                "url": "https://lvpecf.jlu.edu.cn/info/1020/1644.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "306"
+        },
+        {
+          "name": "白求恩医学转化与创新研究院",
+          "source": {
+            "title": "关于公布吉林大学白求恩第一临床医学院、白求恩医学转化与创新研究院2027年“申请考核制”博士招生计划及工作细则的通知",
+            "url": "https://www.jdyy.cn/index.php?m=home&c=View&a=index&aid=87489"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "关于公布吉林大学白求恩第一临床医学院、白求恩医学转化与创新研究院2027年“申请考核制”博士招生计划及工作细则的通知",
+                "url": "https://www.jdyy.cn/index.php?m=home&c=View&a=index&aid=87489"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "308"
+        },
+        {
+          "name": "机械与航空航天工程学院",
+          "source": {
+            "title": "机械与航空航天工程学院开展2027年博士研究生招生工作的通知",
+            "url": "https://mae.jlu.edu.cn/info/1010/25655.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "机械与航空航天工程学院开展2027年博士研究生招生工作的通知",
+                "url": "https://mae.jlu.edu.cn/info/1010/25655.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "401"
+        },
+        {
+          "name": "汽车工程学院",
+          "source": {
+            "title": "吉林大学汽车工程学院2027年博士研究生招生实施细则",
+            "url": "http://auto.jlu.edu.cn/info/1256/8888.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学汽车工程学院2027年博士研究生招生实施细则",
+                "url": "http://auto.jlu.edu.cn/info/1256/8888.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "402"
+        },
+        {
+          "name": "材料科学与工程学院",
+          "source": {
+            "title": "关于材料科学与工程学院开展2027年博士研究生招生申请考核制的通知",
+            "url": "http://dmse.jlu.edu.cn/info/1018/8019.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "关于材料科学与工程学院开展2027年博士研究生招生申请考核制的通知",
+                "url": "http://dmse.jlu.edu.cn/info/1018/8019.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "403"
+        },
+        {
+          "name": "交通学院",
+          "source": {
+            "title": "吉林大学交通学院2027年博士研究生“申请考核制” 招生实施细则",
+            "url": "http://jt.jlu.edu.cn/info/1066/7113.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学交通学院2027年博士研究生“申请考核制” 招生实施细则",
+                "url": "http://jt.jlu.edu.cn/info/1066/7113.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "404"
+        },
+        {
+          "name": "生物与农业工程学院",
+          "source": {
+            "title": "吉林大学生物与农业工程学院2027年博士研究生“申请考核制”招生实施细则",
+            "url": "http://cbae.jlu.edu.cn/info/1005/8757.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学生物与农业工程学院2027年博士研究生“申请考核制”招生实施细则",
+                "url": "http://cbae.jlu.edu.cn/info/1005/8757.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "405"
+        },
+        {
+          "name": "食品科学与工程学院",
+          "source": {
+            "title": "吉林大学食品科学与工程学院2027年“申请考核制”博士研究生招生实施细则",
+            "url": "https://spxy.jlu.edu.cn/info/1044/4249.htm"
+          },
+          "windows": [],
+          "code": "406"
+        },
+        {
+          "name": "卓越工程师学院",
+          "source": {
+            "title": "卓越工程师学院开展2027年博士研究生招生工作的通知",
+            "url": "https://ees.jlu.edu.cn/info/1004/1321.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "卓越工程师学院开展2027年博士研究生招生工作的通知",
+                "url": "https://ees.jlu.edu.cn/info/1004/1321.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "408"
+        },
+        {
+          "name": "卓越工程师学院（珠海）",
+          "source": {
+            "title": "吉林大学卓越工程师学院（珠海）2027年博士研究生“申请考核制”实施细则",
+            "url": "http://nfyjy.jlu.edu.cn/info/1008/1361.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学卓越工程师学院（珠海）2027年博士研究生“申请考核制”实施细则",
+                "url": "http://nfyjy.jlu.edu.cn/info/1008/1361.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "409"
+        },
+        {
+          "name": "电子科学与工程学院",
+          "source": {
+            "title": "吉林大学电子科学与工程学院、集成电路学院2027年博士研究生招生“申请考核制”实施细则",
+            "url": "http://ee.jlu.edu.cn/info/1038/9832.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学电子科学与工程学院、集成电路学院2027年博士研究生招生“申请考核制”实施细则",
+                "url": "http://ee.jlu.edu.cn/info/1038/9832.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "501"
+        },
+        {
+          "name": "通信工程学院",
+          "source": {
+            "title": "吉林大学通信工程学院2027年博士研究生招生实施细则",
+            "url": "https://dce.jlu.edu.cn/info/1032/11512.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学通信工程学院2027年博士研究生招生实施细则",
+                "url": "https://dce.jlu.edu.cn/info/1032/11512.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "502"
+        },
+        {
+          "name": "计算机科学与技术学院",
+          "source": {
+            "title": "吉林大学计算机科学与技术学院2027年博士研究生招生实施细则",
+            "url": "http://ccst.jlu.edu.cn/info/1229/21277.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学计算机科学与技术学院2027年博士研究生招生实施细则",
+                "url": "http://ccst.jlu.edu.cn/info/1229/21277.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "503"
+        },
+        {
+          "name": "仪器科学与电气工程学院",
+          "source": {
+            "title": "吉林大学仪器科学与电气工程学院2027年博士研究生“申请考核制”招生实施细则",
+            "url": "https://ciee.jlu.edu.cn/info/1082/15942.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学仪器科学与电气工程学院2027年博士研究生“申请考核制”招生实施细则",
+                "url": "https://ciee.jlu.edu.cn/info/1082/15942.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "505"
+        },
+        {
+          "name": "人工智能学院",
+          "source": {
+            "title": "吉林大学人工智能学院2027年博士研究生“申请考核制”招生实施细则",
+            "url": "https://sai.jlu.edu.cn/info/1033/5591.htm"
+          },
+          "windows": [],
+          "code": "506"
+        },
+        {
+          "name": "地球科学学院",
+          "source": {
+            "title": "吉林大学地球科学学院2027年博士研究生招生实施细则",
+            "url": "https://geo.jlu.edu.cn/info/1116/16400.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学地球科学学院2027年博士研究生招生实施细则",
+                "url": "https://geo.jlu.edu.cn/info/1116/16400.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "601"
+        },
+        {
+          "name": "地球探测科学与技术学院",
+          "source": {
+            "title": "吉林大学地球探测科学与技术学院2027年博士研究生“申请考核制”招生实施细则",
+            "url": "http://gest.jlu.edu.cn/info/1106/11073.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学地球探测科学与技术学院2027年博士研究生“申请考核制”招生实施细则",
+                "url": "http://gest.jlu.edu.cn/info/1106/11073.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "602"
+        },
+        {
+          "name": "建设工程学院",
+          "source": {
+            "title": "吉林大学建设工程学院2027年硕博连读研究生选拔工作实施细则",
+            "url": "https://const.jlu.edu.cn/info/1065/8757.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学建设工程学院2027年硕博连读研究生选拔工作实施细则",
+                "url": "https://const.jlu.edu.cn/info/1065/8757.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "603"
+        },
+        {
+          "name": "新能源与环境学院",
+          "source": {
+            "title": "吉林大学新能源与环境学院2027年博士研究生招生实施细则",
+            "url": "http://cer.jlu.edu.cn/info/1059/10112.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学新能源与环境学院2027年博士研究生招生实施细则",
+                "url": "http://cer.jlu.edu.cn/info/1059/10112.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "604"
+        },
+        {
+          "name": "基础医学院",
+          "source": {
+            "title": "吉林大学基础医学院2027年博士研究生招生实施细则",
+            "url": "http://medicine.jlu.edu.cn/info/1022/8471.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学基础医学院2027年博士研究生招生实施细则",
+                "url": "http://medicine.jlu.edu.cn/info/1022/8471.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "701"
+        },
+        {
+          "name": "公共卫生学院",
+          "source": {
+            "title": "吉林大学公共卫生学院2027年博士研究生招生实施细则",
+            "url": "http://sph.jlu.edu.cn/info/1146/9901.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学公共卫生学院2027年博士研究生招生实施细则",
+                "url": "http://sph.jlu.edu.cn/info/1146/9901.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "702"
+        },
+        {
+          "name": "白求恩第一临床医学院",
+          "source": {
+            "title": "关于公布吉林大学白求恩第一临床医学院、白求恩医学转化与创新研究院2027年“申请考核制”博士招生计划及工作细则的通知",
+            "url": "https://www.jdyy.cn/index.php?m=home&c=View&a=index&aid=87489"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "关于公布吉林大学白求恩第一临床医学院、白求恩医学转化与创新研究院2027年“申请考核制”博士招生计划及工作细则的通知",
+                "url": "https://www.jdyy.cn/index.php?m=home&c=View&a=index&aid=87489"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "703"
+        },
+        {
+          "name": "白求恩第二临床医学院",
+          "source": {
+            "title": "关于公布吉林大学白求恩第二临床医学院2027年博士研究生招生专业计划及实施细则的通知",
+            "url": "https://www.jdey.com.cn/xsb/yjsgl3/zsgz1/content_105856.html"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "关于公布吉林大学白求恩第二临床医学院2027年博士研究生招生专业计划及实施细则的通知",
+                "url": "https://www.jdey.com.cn/xsb/yjsgl3/zsgz1/content_105856.html"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "704"
+        },
+        {
+          "name": "白求恩第三临床医学院",
+          "source": {
+            "title": "关于公布2027年吉林大学白求恩第三临床医学院博士研究生“申请考核制”招生专业计划及实施细则的通知",
+            "url": "https://www.zrlyyy.com/chengguo/detail_g7yU_78/233808.html"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "关于公布2027年吉林大学白求恩第三临床医学院博士研究生“申请考核制”招生专业计划及实施细则的通知",
+                "url": "https://www.zrlyyy.com/chengguo/detail_g7yU_78/233808.html"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "705"
+        },
+        {
+          "name": "白求恩口腔医学院",
+          "source": {
+            "title": "吉林大学白求恩口腔医学院2027年博士研究生招生实施细则（含少数民族高层次骨干人才计划）",
+            "url": "https://jdkq.jlu.edu.cn/info/1008/5702.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学白求恩口腔医学院2027年博士研究生招生实施细则（含少数民族高层次骨干人才计划）",
+                "url": "https://jdkq.jlu.edu.cn/info/1008/5702.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "706"
+        },
+        {
+          "name": "药学院",
+          "source": {
+            "title": "吉林大学药学院2027年博士研究生“申请考核制” （含“少数民族高层次骨干人才计划”）招生实施细则",
+            "url": "https://yxy.jlu.edu.cn/info/1257/3935.htm"
+          },
+          "windows": [],
+          "code": "707"
+        },
+        {
+          "name": "护理学院",
+          "source": {
+            "title": "吉林大学护理学院2027年博士研究生“申请考核制”（含“少数民族高层次骨干人才计划”）招生实施细则",
+            "url": "https://hlxy.jlu.edu.cn/info/1035/3184.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学护理学院2027年博士研究生“申请考核制”（含“少数民族高层次骨干人才计划”）招生实施细则",
+                "url": "https://hlxy.jlu.edu.cn/info/1035/3184.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "708"
+        },
+        {
+          "name": "马克思主义学院",
+          "source": {
+            "title": "关于公布《马克思主义学院2027年博士研究生招生实施细则》的通知",
+            "url": "http://marx.jlu.edu.cn/info/1046/10209.htm"
+          },
+          "windows": [],
+          "code": "802"
+        },
+        {
+          "name": "动物医学学院",
+          "source": {
+            "title": "吉林大学动物医学学院2027年博士研究生招生实施细则",
+            "url": "https://dwyx.jlu.edu.cn/info/1028/4358.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学动物医学学院2027年博士研究生招生实施细则",
+                "url": "https://dwyx.jlu.edu.cn/info/1028/4358.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "805"
+        },
+        {
+          "name": "动物科学学院",
+          "source": {
+            "title": "关于吉林大学动物科学学院招收2027年 “申请审核制”博士研究生的通知",
+            "url": "http://dwkx.jlu.edu.cn/info/1072/8597.htm"
+          },
+          "windows": [],
+          "code": "808"
+        },
+        {
+          "name": "东北亚学院",
+          "source": {
+            "title": "吉林大学东北亚学院2027年博士研究生招生实施细则",
+            "url": "https://nasa.jlu.edu.cn/info/1056/6631.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学东北亚学院2027年博士研究生招生实施细则",
+                "url": "https://nasa.jlu.edu.cn/info/1056/6631.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "901"
+        },
+        {
+          "name": "古籍研究所",
+          "source": {
+            "title": "吉林大学古籍研究所2027年博士研究生“申请考核制”招生实施细则",
+            "url": "https://gujisuo.jlu.edu.cn/info/1028/3087.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学古籍研究所2027年博士研究生“申请考核制”招生实施细则",
+                "url": "https://gujisuo.jlu.edu.cn/info/1028/3087.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "902"
+        },
+        {
+          "name": "原子与分子物理研究所",
+          "source": {
+            "title": "吉林大学原子与分子物理研究所2027年博士研究生招生 实施细则（含“少数民族高层次骨干人才计划”）",
+            "url": "http://iamp.jlu.edu.cn/info/1029/10117.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学原子与分子物理研究所2027年博士研究生招生 实施细则（含“少数民族高层次骨干人才计划”）",
+                "url": "http://iamp.jlu.edu.cn/info/1029/10117.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "903"
+        },
+        {
+          "name": "东北与东北亚研究院",
+          "source": {
+            "title": "吉林大学东北与东北亚研究院2027年招收攻读博士学位研究生“申请考核制”招生实施细则（全日制）",
+            "url": "https://ncnas.jlu.edu.cn/info/1029/1525.htm"
+          },
+          "windows": [
+            {
+              "label": "全日制网上报名及缴费",
+              "source": {
+                "title": "吉林大学东北与东北亚研究院2027年招收攻读博士学位研究生“申请考核制”招生实施细则（全日制）",
+                "url": "https://ncnas.jlu.edu.cn/info/1029/1525.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25"
+            }
+          ],
+          "code": "910"
+        }
+      ]
+    },
     "cn-126": {
       "notice": {
         "title": "山东大学2027年博士研究生招生章程",
@@ -2643,6 +4634,660 @@
         "publishedAt": "2026-12-03"
       },
       "windows": [],
+      "departments": []
+    },
+    "cn-129": {
+      "notice": {
+        "title": "延边大学2027年博士研究生申请审核制报考公告",
+        "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+      },
+      "windows": [
+        {
+          "label": "申请审核制网上报名",
+          "source": {
+            "title": "延边大学2027年博士研究生申请审核制报考公告",
+            "url": "https://grad.ybu.edu.cn/info/1187/6838.htm"
+          },
+          "start": "2026-12-03",
+          "end": "2026-12-16"
+        }
+      ],
+      "departments": []
+    },
+    "cn-131": {
+      "notice": {
+        "title": "华东师范大学2027年博士研究生招生简章",
+        "url": "https://yjszs.ecnu.edu.cn/18/c8/c43265a792776/page.htm"
+      },
+      "windows": [
+        {
+          "label": "章程所列网上报名",
+          "source": {
+            "title": "华东师范大学2027年博士研究生招生简章",
+            "url": "https://yjszs.ecnu.edu.cn/18/c8/c43265a792776/page.htm"
+          },
+          "start": "2026-11-13T09:00:00+08:00",
+          "end": "2026-12-11T16:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-133": {
+      "notice": {
+        "title": "华东理工大学2027年招收优秀硕士生提前攻读博士学位研究生报名通知",
+        "url": "https://gschool.ecust.edu.cn/2026/1120/c12707a196082/page.htm",
+        "publishedAt": "2026-11-20"
+      },
+      "windows": [
+        {
+          "label": "优秀硕士生提前攻博网报",
+          "source": {
+            "title": "华东理工大学2027年招收优秀硕士生提前攻读博士学位研究生报名通知",
+            "url": "https://gschool.ecust.edu.cn/2026/1120/c12707a196082/page.htm",
+            "publishedAt": "2026-11-20"
+          },
+          "start": "2026-11-23",
+          "end": "2026-12-02"
+        }
+      ],
+      "departments": []
+    },
+    "cn-138": {
+      "notice": {
+        "title": "大连理工大学2027年博士研究生招生章程",
+        "url": "https://gs.dlut.edu.cn/info/1191/52082.htm"
+      },
+      "windows": [],
+      "departments": [
+        {
+          "name": "数学学院",
+          "source": {
+            "title": "大连理工大学数学学院2027年复试考核安排",
+            "url": "http://math.dlut.edu.cn/info/1026/108942.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "物理学院",
+          "source": {
+            "title": "大连理工大学物理学院2027年复试考核安排",
+            "url": "https://physics.dlut.edu.cn/info/1351/27191.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "机械工程学院",
+          "source": {
+            "title": "大连理工大学机械工程学院2027年复试考核安排",
+            "url": "https://me.dlut.edu.cn/info/1064/24177.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "材料科学与工程学院",
+          "source": {
+            "title": "大连理工大学材料科学与工程学院2027年复试考核安排",
+            "url": "https://mse.dlut.edu.cn/info/1037/13952.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "建设工程学院",
+          "source": {
+            "title": "大连理工大学建设工程学院2027年复试考核安排",
+            "url": "https://sche.dlut.edu.cn/info/1225/50301.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "能源与动力学院",
+          "source": {
+            "title": "大连理工大学能源与动力学院2027年复试考核安排",
+            "url": "https://power.dlut.edu.cn/info/4659/27699.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "经济管理学院",
+          "source": {
+            "title": "大连理工大学经济管理学院2027年复试考核安排",
+            "url": "https://sem.dlut.edu.cn/info/1006/30901.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "建筑与艺术学院",
+          "source": {
+            "title": "大连理工大学建筑与艺术学院2027年复试考核安排",
+            "url": "https://aaschool.dlut.edu.cn/info/1029/10469.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "软件学院",
+          "source": {
+            "title": "大连理工大学软件学院2027年复试考核安排",
+            "url": "https://ss.dlut.edu.cn/info/1321/36092.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "马克思主义学院",
+          "source": {
+            "title": "大连理工大学马克思主义学院2027年复试考核安排",
+            "url": "https://marx.dlut.edu.cn/info/1008/24522.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "集成电路学院",
+          "source": {
+            "title": "大连理工大学集成电路学院2027年复试考核安排",
+            "url": "https://ic.dlut.edu.cn/info/1034/12198.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "光电工程与仪器科学学院",
+          "source": {
+            "title": "大连理工大学光电工程与仪器科学学院2027年复试考核安排",
+            "url": "https://oeis.dlut.edu.cn/info/1045/10415.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "化工学院",
+          "source": {
+            "title": "大连理工大学化工学院2027年复试考核安排",
+            "url": "https://chemeng.dlut.edu.cn/info/1118/36694.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "环境学院",
+          "source": {
+            "title": "大连理工大学环境学院2027年复试考核安排",
+            "url": "https://est.dlut.edu.cn/info/1025/15950.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "生物工程学院",
+          "source": {
+            "title": "大连理工大学生物工程学院2027年复试考核安排",
+            "url": "https://biotech.dlut.edu.cn/info/1343/13643.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "大连理工大学白俄罗斯国立大学联合学院",
+          "source": {
+            "title": "大连理工大学大连理工大学白俄罗斯国立大学联合学院2027年复试考核安排",
+            "url": "https://dbji.dlut.edu.cn/info/1005/14781.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "医学部",
+          "source": {
+            "title": "大连理工大学医学部2027年复试考核安排",
+            "url": "https://med.dlut.edu.cn/info/1003/13129.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "化学学院",
+          "source": {
+            "title": "大连理工大学化学学院2027年复试考核安排",
+            "url": "https://chem.dlut.edu.cn/info/1010/14110.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "人文学院",
+          "source": {
+            "title": "大连理工大学人文学院2027年复试考核安排",
+            "url": "https://fhss.dlut.edu.cn/info/1491/38402.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "公共管理学院",
+          "source": {
+            "title": "大连理工大学公共管理学院2027年复试考核安排",
+            "url": "https://spap.dlut.edu.cn/info/1441/10971.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "高等教育研究院",
+          "source": {
+            "title": "大连理工大学高等教育研究院2027年复试考核安排",
+            "url": "https://gdjyyjzx.dlut.edu.cn/info/1053/7329.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "力学与航空航天学院",
+          "source": {
+            "title": "大连理工大学力学与航空航天学院2027年复试考核安排",
+            "url": "https://lihang.dlut.edu.cn/info/1050/32432.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "船舶工程学院",
+          "source": {
+            "title": "大连理工大学船舶工程学院2027年复试考核安排",
+            "url": "https://naoe.dlut.edu.cn/info/1711/22502.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "电气工程学院",
+          "source": {
+            "title": "大连理工大学电气工程学院2027年复试考核安排",
+            "url": "https://ee.dlut.edu.cn/info/1834/26364.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "控制科学与工程学院",
+          "source": {
+            "title": "大连理工大学控制科学与工程学院2027年复试考核安排",
+            "url": "http://scse.dlut.edu.cn/info/1181/16642.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "信息与通信工程学院",
+          "source": {
+            "title": "大连理工大学信息与通信工程学院2027年复试考核安排",
+            "url": "https://ice.dlut.edu.cn/info/1208/8677.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "计算机科学与技术学院",
+          "source": {
+            "title": "大连理工大学计算机科学与技术学院2027年复试考核安排",
+            "url": "https://cs.dlut.edu.cn/info/1256/6830.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "人工智能学院",
+          "source": {
+            "title": "大连理工大学人工智能学院2027年复试考核安排",
+            "url": "https://aihub.dlut.edu.cn/info/1024/5962.htm"
+          },
+          "windows": []
+        },
+        {
+          "name": "知识产权学院",
+          "source": {
+            "title": "大连理工大学知识产权学院2027年复试考核安排",
+            "url": "https://ip.dlut.edu.cn/info/1042/4932.htm"
+          },
+          "windows": []
+        }
+      ]
+    },
+    "cn-140": {
+      "notice": {
+        "title": "清华大学2027年各院系博士生招生简章",
+        "url": "https://yz.tsinghua.edu.cn/info/1010/3243.htm"
+      },
+      "windows": [],
+      "departments": [
+        {
+          "code": "000",
+          "name": "建筑学院",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "016",
+          "name": "工业工程系",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "022",
+          "name": "电机工程与应用电子技术系",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "024",
+          "name": "计算机科学与技术系",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "026",
+          "name": "集成电路学院",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "034",
+          "name": "化学工程系",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "042",
+          "name": "数学科学系",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "044",
+          "name": "化学系",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "045",
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-12-08T12:00:00+08:00",
+              "end": "2027-03-10T16:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "046",
+          "name": "地球系统科学系",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "047",
+          "name": "交叉信息研究院",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "060",
+          "name": "五道口金融学院",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "088",
+          "name": "统计与数据科学系",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "092",
+          "name": "天文系",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "094",
+          "name": "人工智能学院",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "096",
+          "name": "万科公共卫生与健康学院",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "402",
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "405",
+          "name": "临床医学院",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "412",
+          "name": "网络科学与网络空间研究院",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "501",
+          "name": "基础医学院",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "502",
+          "name": "生物医学工程学院",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "code": "599",
+          "name": "清华大学深圳国际研究生院",
+          "windows": [
+            {
+              "label": "冬季普通招考报名",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00"
+            }
+          ]
+        }
+      ]
+    },
+    "cn-144": {
+      "notice": {
+        "title": "北京科技大学2027年博士学位研究生招生章程",
+        "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm"
+      },
+      "windows": [
+        {
+          "label": "网上报名",
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生章程",
+            "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm"
+          },
+          "start": "2026-11-05T09:00:00+08:00",
+          "end": "2026-11-26T16:00:00+08:00"
+        }
+      ],
       "departments": []
     },
     "cn-162": {
@@ -2665,6 +5310,35 @@
       ],
       "departments": []
     },
+    "cn-168": {
+      "notice": {
+        "title": "南京医科大学2027年全日制博士招生申请考核制报考须知",
+        "url": "https://yjszs.njmu.edu.cn/2026/1123/c21036a311628/page.htm"
+      },
+      "windows": [
+        {
+          "label": "全日制第二阶段申请考核网报、上传材料及缴费",
+          "source": {
+            "title": "南京医科大学2027年全日制博士招生申请考核制报考须知",
+            "url": "https://yjszs.njmu.edu.cn/2026/1123/c21036a311628/page.htm"
+          },
+          "start": "2026-11-27T10:00:00+08:00",
+          "end": "2026-12-18T10:00:00+08:00"
+        },
+        {
+          "label": "院系资格初审、材料评审及综合考核",
+          "source": {
+            "title": "南京医科大学2027年全日制博士招生申请考核制报考须知",
+            "url": "https://yjszs.njmu.edu.cn/2026/1123/c21036a311628/page.htm"
+          },
+          "start": "2026-12-18",
+          "end": "2027-01-08",
+          "kind": "review",
+          "note": "具体考核形式由各学院安排。"
+        }
+      ],
+      "departments": []
+    },
     "cn-171": {
       "notice": {
         "title": "南京工业大学2027年博士研究生招生工作的通知（第一批次）",
@@ -2679,6 +5353,568 @@
           },
           "start": "2026-12-04T09:00:00+08:00",
           "end": "2026-12-13T17:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-174": {
+      "notice": {
+        "title": "江西师范大学2027年面向港澳台地区招收博士研究生招生简章",
+        "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm",
+        "publishedAt": "2026-11-20"
+      },
+      "windows": [
+        {
+          "label": "港澳台地区博士网上报名",
+          "source": {
+            "title": "江西师范大学2027年面向港澳台地区招收博士研究生招生简章",
+            "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm",
+            "publishedAt": "2026-11-20"
+          },
+          "start": "2027-01-04",
+          "end": "2027-01-11"
+        }
+      ],
+      "departments": []
+    },
+    "cn-205": {
+      "notice": {
+        "title": "辽宁中医药大学2027年申请考核及硕博连读博士研究生招生章程",
+        "url": "https://yjs.lnutcm.edu.cn/info/1193/13138.htm"
+      },
+      "windows": [
+        {
+          "label": "申请考核及硕博连读网上报名",
+          "source": {
+            "title": "辽宁中医药大学2027年申请考核及硕博连读博士研究生招生章程",
+            "url": "https://yjs.lnutcm.edu.cn/info/1193/13138.htm"
+          },
+          "start": "2026-11-06T12:00:00+08:00",
+          "end": "2026-11-13T12:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-220": {
+      "notice": {
+        "title": "大连交通大学2027年博士研究生招生章程",
+        "url": "https://gs.djtu.edu.cn/6/3354.html?tpid=47"
+      },
+      "windows": [
+        {
+          "label": "网上报名",
+          "source": {
+            "title": "大连交通大学2027年博士研究生招生章程",
+            "url": "https://gs.djtu.edu.cn/6/3354.html?tpid=47"
+          },
+          "start": "2027-04-06",
+          "end": "2027-04-24"
+        }
+      ],
+      "departments": []
+    },
+    "cn-270": {
+      "notice": {
+        "title": "成都信息工程大学2027年博士研究生招生网上报名公告（第一批硕博连读报考）",
+        "url": "https://gs.cuit.edu.cn/info/1017/2139.htm"
+      },
+      "windows": [
+        {
+          "label": "第一批硕博连读网上报名",
+          "source": {
+            "title": "成都信息工程大学2027年博士研究生招生网上报名公告（第一批硕博连读报考）",
+            "url": "https://gs.cuit.edu.cn/info/1017/2139.htm"
+          },
+          "start": "2026-11-17",
+          "end": "2026-11-30"
+        }
+      ],
+      "departments": []
+    },
+    "cn-287": {
+      "notice": {
+        "title": "华南农业大学2027年博士研究生招生简章",
+        "url": "https://yzb.scau.edu.cn/2026/1106/c2132a450780/page.htm",
+        "publishedAt": "2026-11-06"
+      },
+      "windows": [
+        {
+          "label": "网上报名",
+          "source": {
+            "title": "华南农业大学2027年博士研究生招生简章",
+            "url": "https://yzb.scau.edu.cn/2026/1106/c2132a450780/page.htm",
+            "publishedAt": "2026-11-06"
+          },
+          "start": "2026-11-12",
+          "end": "2026-12-07"
+        }
+      ],
+      "departments": []
+    },
+    "cn-323": {
+      "notice": {
+        "title": "华东政法大学2027年法律博士专业学位研究生招生简章",
+        "url": "https://gs.ecupl.edu.cn/2026/1030/c13333a228817/page.htm",
+        "publishedAt": "2026-10-30"
+      },
+      "windows": [
+        {
+          "label": "法律博士专业学位网上报名",
+          "source": {
+            "title": "华东政法大学2027年法律博士专业学位研究生招生简章",
+            "url": "https://gs.ecupl.edu.cn/2026/1030/c13333a228817/page.htm",
+            "publishedAt": "2026-10-30"
+          },
+          "start": "2026-11-02",
+          "end": "2026-12-09T12:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-344": {
+      "notice": {
+        "title": "云南师范大学2027年博士研究生招生章程（第一批次）",
+        "url": "https://grs.ynnu.edu.cn/info/1036/1554.htm"
+      },
+      "windows": [
+        {
+          "label": "首批申请考核、硕博连读报名",
+          "source": {
+            "title": "云南师范大学2027年博士研究生招生章程（第一批次）",
+            "url": "https://grs.ynnu.edu.cn/info/1036/1554.htm"
+          },
+          "start": "2026-12-01T12:00:00+08:00",
+          "end": "2026-12-10T12:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-361": {
+      "notice": {
+        "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+        "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+      },
+      "windows": [
+        {
+          "label": "学术学位首轮报名",
+          "source": {
+            "title": "西安工业大学2027年学术学位博士研究生招生简章及专业目录",
+            "url": "https://grs.xatu.edu.cn/info/1024/5481.htm"
+          },
+          "start": "2026-11-25",
+          "end": "2026-12-28T12:00:00+08:00"
+        },
+        {
+          "label": "材料与化工专业学位首轮报名",
+          "source": {
+            "title": "西安工业大学2027年材料与化工专业学位博士研究生招生简章及专业目录",
+            "url": "https://grs.xatu.edu.cn/info/1024/5486.htm"
+          },
+          "start": "2026-11-25",
+          "end": "2026-12-28T12:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-388": {
+      "notice": {
+        "title": "湖南科技大学2027年博士研究生招生章程",
+        "url": "https://graduate.hnust.edu.cn/docs/2026-11/5950eecd21a04b1f8cc0f0abe53ea7b6.pdf"
+      },
+      "windows": [
+        {
+          "label": "第一批硕博连读及申请考核",
+          "source": {
+            "title": "湖南科技大学2027年博士研究生招生章程",
+            "url": "https://graduate.hnust.edu.cn/docs/2026-11/5950eecd21a04b1f8cc0f0abe53ea7b6.pdf"
+          },
+          "start": "2026-11-06T09:00:00+08:00",
+          "end": "2026-11-30T22:00:00+08:00"
+        },
+        {
+          "label": "普通招考网报",
+          "source": {
+            "title": "湖南科技大学2027年博士研究生招生章程",
+            "url": "https://graduate.hnust.edu.cn/docs/2026-11/5950eecd21a04b1f8cc0f0abe53ea7b6.pdf"
+          },
+          "start": "2027-01-20T09:00:00+08:00",
+          "end": "2027-02-26T22:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-389": {
+      "notice": {
+        "title": "长沙理工大学2027年少数民族高层次骨干人才计划博士研究生招生简章",
+        "url": "https://www.csust.edu.cn/yjsy/info/1114/11916.htm"
+      },
+      "windows": [
+        {
+          "label": "少数民族高层次骨干人才计划网报",
+          "source": {
+            "title": "长沙理工大学2027年少数民族高层次骨干人才计划博士研究生招生简章",
+            "url": "https://www.csust.edu.cn/yjsy/info/1114/11916.htm"
+          },
+          "start": "2026-11-20",
+          "end": "2026-12-10"
+        }
+      ],
+      "departments": []
+    },
+    "cn-463": {
+      "notice": {
+        "title": "河南理工大学2027年学术型博士研究生招生章程（第一批）",
+        "url": "http://adge.hpu.edu.cn/info/1030/14587.htm"
+      },
+      "windows": [
+        {
+          "label": "第一批学术型博士网上报名和确认",
+          "source": {
+            "title": "河南理工大学2027年学术型博士研究生招生章程（第一批）",
+            "url": "http://adge.hpu.edu.cn/info/1030/14587.htm"
+          },
+          "start": "2026-11-20T08:00:00+08:00",
+          "end": "2026-12-14T23:59:00+08:00"
+        },
+        {
+          "label": "第一批提交电子材料",
+          "source": {
+            "title": "河南理工大学2027年学术型博士研究生招生章程（第一批）",
+            "url": "http://adge.hpu.edu.cn/info/1030/14587.htm"
+          },
+          "start": "2026-12-08",
+          "end": "2026-12-16T10:00:00+08:00",
+          "kind": "materials"
+        }
+      ],
+      "departments": []
+    },
+    "cn-466": {
+      "notice": {
+        "title": "河南工业大学2027年博士研究生招生简章",
+        "url": "https://yjszs.haut.edu.cn/info/1064/9125.htm"
+      },
+      "windows": [
+        {
+          "label": "硕博连读网报",
+          "source": {
+            "title": "河南工业大学2027年博士研究生招生简章",
+            "url": "https://yjszs.haut.edu.cn/info/1064/9125.htm"
+          },
+          "start": "2026-11-24T15:00:00+08:00",
+          "end": "2026-12-06T23:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-473": {
+      "notice": {
+        "title": "福建师范大学2027年博士研究生招生简章",
+        "url": "https://yjsy.fjnu.edu.cn/f7/65/c4225a456549/page.htm"
+      },
+      "windows": [
+        {
+          "label": "第一批次网上报名",
+          "source": {
+            "title": "福建师范大学2027年博士研究生招生简章",
+            "url": "https://yjsy.fjnu.edu.cn/f7/65/c4225a456549/page.htm"
+          },
+          "start": "2026-11-24T10:00:00+08:00",
+          "end": "2026-12-15T17:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-504": {
+      "notice": {
+        "title": "海南大学2027年博士研究生第一批次招生报名须知",
+        "url": "https://gs.hainanu.edu.cn/info/1023/9132.htm"
+      },
+      "windows": [
+        {
+          "label": "第一批网上报名",
+          "source": {
+            "title": "海南大学2027年博士研究生第一批次招生报名须知",
+            "url": "https://gs.hainanu.edu.cn/info/1023/9132.htm"
+          },
+          "start": "2026-11-10T20:00:00+08:00",
+          "end": "2026-12-31T20:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-530": {
+      "notice": {
+        "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+        "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+      },
+      "windows": [
+        {
+          "label": "硕博连读和申请审核网上报名",
+          "source": {
+            "title": "广西医科大学2027年硕博连读和申请审核制博士研究生招生报名通知",
+            "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
+          },
+          "start": "2026-11-01",
+          "end": "2026-11-14"
+        }
+      ],
+      "departments": []
+    },
+    "cn-551": {
+      "notice": {
+        "title": "山东第一医科大学2027年招收攻读博士学位研究生报名通知",
+        "url": "https://yz.sdfmu.edu.cn/info/1034/6515.htm"
+      },
+      "windows": [
+        {
+          "label": "秋季批次硕博连读报名",
+          "source": {
+            "title": "山东第一医科大学2027年招收攻读博士学位研究生报名通知",
+            "url": "https://yz.sdfmu.edu.cn/info/1034/6515.htm"
+          },
+          "start": "2026-11-12T09:00:00+08:00",
+          "end": "2026-11-24T23:59:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-556": {
+      "notice": {
+        "title": "北京化工大学2027年博士研究生招生章程",
+        "url": "https://graduate.buct.edu.cn/2026/1106/c1392a224183/page.htm",
+        "publishedAt": "2026-11-06"
+      },
+      "windows": [
+        {
+          "label": "网上报名",
+          "source": {
+            "title": "北京化工大学2027年博士研究生招生章程",
+            "url": "https://graduate.buct.edu.cn/2026/1106/c1392a224183/page.htm",
+            "publishedAt": "2026-11-06"
+          },
+          "start": "2026-11-23T09:00:00+08:00",
+          "end": "2026-12-14T17:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-557": {
+      "notice": {
+        "title": "中国农业大学2027年博士研究生招生章程",
+        "url": "https://yz.cau.edu.cn/art/2026/10/22/art_41740_1142142.html"
+      },
+      "windows": [
+        {
+          "label": "网上报名",
+          "source": {
+            "title": "中国农业大学2027年博士研究生招生章程",
+            "url": "https://yz.cau.edu.cn/art/2026/10/22/art_41740_1142142.html"
+          },
+          "start": "2026-10-22T09:00:00+08:00",
+          "end": "2026-12-15T18:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-558": {
+      "notice": {
+        "title": "中国传媒大学2027年博士学位研究生招生简章",
+        "url": "https://yz.cuc.edu.cn/2026/1130/c8549a276854/page.htm",
+        "publishedAt": "2026-11-30"
+      },
+      "windows": [
+        {
+          "label": "网上报名",
+          "source": {
+            "title": "中国传媒大学2027年博士学位研究生招生简章",
+            "url": "https://yz.cuc.edu.cn/2026/1130/c8549a276854/page.htm",
+            "publishedAt": "2026-11-30"
+          },
+          "start": "2026-12-03T10:00:00+08:00",
+          "end": "2027-01-05T20:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-576": {
+      "notice": {
+        "title": "中国人民公安大学2027年硕博连读、申请考核、本科直博博士研究生招生报名通知",
+        "url": "https://yzb.ppsuc.edu.cn/info/1004/5994.htm"
+      },
+      "windows": [
+        {
+          "label": "通知所列网上报名",
+          "source": {
+            "title": "中国人民公安大学2027年硕博连读、申请考核、本科直博博士研究生招生报名通知",
+            "url": "https://yzb.ppsuc.edu.cn/info/1004/5994.htm"
+          },
+          "start": "2026-08-05",
+          "end": "2026-08-25"
+        }
+      ],
+      "departments": []
+    },
+    "cn-584": {
+      "notice": {
+        "title": "首都医科大学2027年博士研究生申请考核制招生简章",
+        "url": "https://yjsh.ccmu.edu.cn/docs/2026-11/bc57c9a2eb234f13b61983f6f7bd12ae.pdf"
+      },
+      "windows": [
+        {
+          "label": "申请考核网上报名",
+          "source": {
+            "title": "首都医科大学2027年博士研究生申请考核制招生简章",
+            "url": "https://yjsh.ccmu.edu.cn/docs/2026-11/bc57c9a2eb234f13b61983f6f7bd12ae.pdf"
+          },
+          "start": "2026-11-06T10:00:00+08:00",
+          "end": "2026-11-23T10:00:00+08:00"
+        },
+        {
+          "label": "申请考核缴费",
+          "source": {
+            "title": "首都医科大学2027年博士研究生申请考核制招生简章",
+            "url": "https://yjsh.ccmu.edu.cn/docs/2026-11/bc57c9a2eb234f13b61983f6f7bd12ae.pdf"
+          },
+          "start": "2026-11-06T10:00:00+08:00",
+          "end": "2026-11-26T10:00:00+08:00",
+          "kind": "payment",
+          "note": "审核通过后在规定时间内缴费。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-594": {
+      "notice": {
+        "title": "国际关系学院2027年博士研究生招生简章",
+        "url": "https://yjszs.uir.cn/info/1431/8292.htm"
+      },
+      "windows": [
+        {
+          "label": "线上报名",
+          "source": {
+            "title": "国际关系学院2027年博士研究生招生简章",
+            "url": "https://yjszs.uir.cn/info/1431/8292.htm"
+          },
+          "start": "2026-11-16T09:00:00+08:00",
+          "end": "2026-12-16T17:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-599": {
+      "notice": {
+        "title": "燕山大学2027年博士学位研究生招生简章",
+        "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+      },
+      "windows": [
+        {
+          "label": "网上报名",
+          "source": {
+            "title": "燕山大学2027年博士学位研究生招生简章",
+            "url": "http://zsjyc.ysu.edu.cn/info/1257/7115.htm"
+          },
+          "start": "2026-11-13",
+          "end": "2027-01-03"
+        }
+      ],
+      "departments": []
+    },
+    "cn-832": {
+      "notice": {
+        "title": "中国石油大学（北京）2027年博士研究生招生章程",
+        "url": "https://grs.cup.edu.cn/zsbsjzml/91516.jhtml"
+      },
+      "windows": [
+        {
+          "label": "首批申请考核与硕博连读网报",
+          "source": {
+            "title": "中国石油大学（北京）2027年博士研究生招生章程",
+            "url": "https://grs.cup.edu.cn/zsbsjzml/91516.jhtml"
+          },
+          "start": "2026-11-19",
+          "end": "2026-12-08"
+        }
+      ],
+      "departments": []
+    },
+    "cn-934": {
+      "notice": {
+        "title": "西南大学2027年博士研究生网上报名有关事宜的通知",
+        "url": "http://yz.swu.edu.cn/info/1009/3605.htm"
+      },
+      "windows": [
+        {
+          "label": "秋季学期批次网上报名",
+          "source": {
+            "title": "西南大学2027年博士研究生网上报名有关事宜的通知",
+            "url": "http://yz.swu.edu.cn/info/1009/3605.htm"
+          },
+          "start": "2026-11-17",
+          "end": "2026-12-15"
+        }
+      ],
+      "departments": []
+    },
+    "cn-936": {
+      "notice": {
+        "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+        "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+      },
+      "windows": [
+        {
+          "label": "网上报名",
+          "source": {
+            "title": "海军军医大学2027年招收攻读博士学位研究生章程",
+            "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+          },
+          "start": "2026-11-20T08:30:00+08:00",
+          "end": "2026-12-10T16:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-1006": {
+      "notice": {
+        "title": "中国矿业大学（北京）2027年博士研究生招生章程及专业目录",
+        "url": "https://yjs.cumtb.edu.cn/2027nianzhongguokuangyedaxuebeijingboshizhaoshengjianzhang11.27.pdf"
+      },
+      "windows": [
+        {
+          "label": "网上报名",
+          "source": {
+            "title": "中国矿业大学（北京）2027年博士研究生招生章程及专业目录",
+            "url": "https://yjs.cumtb.edu.cn/2027nianzhongguokuangyedaxuebeijingboshizhaoshengjianzhang11.27.pdf"
+          },
+          "start": "2026-12-01T08:00:00+08:00",
+          "end": "2026-12-30T17:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-1020": {
+      "notice": {
+        "title": "福建医科大学2027年招收全日制博士研究生简章",
+        "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+      },
+      "windows": [
+        {
+          "label": "全日制网上报名",
+          "source": {
+            "title": "福建医科大学2027年招收全日制博士研究生简章",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+          },
+          "start": "2026-11-02",
+          "end": "2026-11-18"
+        },
+        {
+          "label": "在职医师专业学位网上报名",
+          "source": {
+            "title": "福建医科大学2027年招收在职医师攻读临床医学和口腔医学博士专业学位研究生简章",
+            "url": "https://yjsy.fjmu.edu.cn/2026/1126/c6983a222109/page.htm"
+          },
+          "start": "2026-12-01",
+          "end": "2027-01-04"
         }
       ],
       "departments": []

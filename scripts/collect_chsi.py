@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CHSI = "https://yz.chsi.com.cn/bsmlcx/cx/"
 CACHE = Path(tempfile.gettempdir()) / "phd-admissions-research" / "chsi"
 ALIASES = {
+    "华北电力大学（北京）": "华北电力大学",
     "中国人民解放军空军军医大学": "空军军医大学",
     "中国人民解放军国防科技大学": "国防科技大学",
     "中国人民解放军陆军军医大学": "陆军军医大学",
