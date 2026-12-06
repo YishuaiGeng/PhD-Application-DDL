@@ -7,11 +7,11 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 288,
-    "schoolsWithCurrentDates": 283,
-    "schoolsWithOfficialCandidates": 287,
-    "currentListedDepartments": 3173,
-    "currentDepartmentsWithDates": 2223,
+    "schoolsWithCurrentRecords": 290,
+    "schoolsWithCurrentDates": 284,
+    "schoolsWithOfficialCandidates": 289,
+    "currentListedDepartments": 3182,
+    "currentDepartmentsWithDates": 2225,
     "confirmedRegistrationDeadlines": 2456,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
@@ -5562,15 +5562,27 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10700",
         "departmentCount": 10
       },
-      "siteCandidates": 0,
-      "sitesChecked": 8,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 10,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 7,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368556.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://clxy.xaut.edu.cn/__local/1/A4/E7/C0C22F7A95115AEE8C4EC5A9F90_A5EF7C62_64CA6.pdf",
+        "https://clxy.xaut.edu.cn/__local/7/33/E4/A088D467F1C9CEACC1E1B92C7C3_CD71609C_7CA18.pdf",
+        "https://clxy.xaut.edu.cn/info/1089/5149.htm",
+        "https://gyxy.xaut.edu.cn/info/1118/1549.htm",
+        "https://hhxy.xaut.edu.cn/info/1003/1705.htm",
+        "https://marxism.xaut.edu.cn/__local/C/3D/F7/2A77A3D043D32680C6187556149_7878BAE1_4FAE8.pdf",
+        "https://sba.xaut.edu.cn/__local/C/1D/58/24E10BA6ABFAA59FC0FC56B1F5A_092AFC5C_3FBA2.pdf",
+        "https://tmjz.xaut.edu.cn/__local/9/E2/BF/E59CD75960900E1418CCCEDF939_FC1CB96D_2C0AF.pdf",
+        "https://whe.xaut.edu.cn/info/1428/7147.htm",
+        "https://yjsy.xaut.edu.cn/zsgz/bszs.htm"
+      ]
     },
     {
       "slug": "cn-351",
@@ -5785,15 +5797,24 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10743",
         "departmentCount": 11
       },
-      "siteCandidates": 0,
-      "sitesChecked": 4,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 7,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 2,
+      "departmentsWithDates": 2,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368600.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://stxy.qhu.edu.cn/info/1039/19107.htm",
+        "https://stxy.qhu.edu.cn/info/1046/19047.htm",
+        "https://yxy.qhu.edu.cn/info/1072/39714.htm",
+        "https://yxy.qhu.edu.cn/info/1072/39734.htm",
+        "https://yxy.qhu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1923023333&wbfileid=18087807",
+        "https://yxy.qhu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1923023333&wbfileid=18087809",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-370",
