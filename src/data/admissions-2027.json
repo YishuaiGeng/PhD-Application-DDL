@@ -17796,6 +17796,17 @@
           "end": "2026-12-31T17:00:00+08:00",
           "kind": "payment",
           "note": "材料初审通过后缴费。"
+        },
+        {
+          "label": "首批博士综合考核完成",
+          "source": {
+            "title": "华南师范大学2027年申请考核制博士招生实施细则及报考时间",
+            "url": "https://yz.scnu.edu.cn/a/20261116/694.html",
+            "publishedAt": "2026-11-16"
+          },
+          "end": "2027-01-30",
+          "kind": "review",
+          "note": "学校要求在 2027 年 1 月 30 日前完成首次综合考核。高校思想政治骨干专项计划另行安排，各院系公布具体场次。"
         }
       ],
       "departments": [
@@ -19187,6 +19198,26 @@
           "kind": "review",
           "note": "学术潜质测试及综合考核预计于 2026 年 12 月下旬进行。",
           "tentative": true
+        },
+        {
+          "label": "第一批普通招考网报材料上传",
+          "source": {
+            "title": "西南财经大学2027年普通招考博士研究生招生考试报名通知（第一批）",
+            "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+          },
+          "start": "2026-12-04",
+          "end": "2026-12-11",
+          "kind": "materials",
+          "note": "网上报名时按研招网报名系统要求上传并提交材料。"
+        },
+        {
+          "label": "第一批普通招考报名费缴纳",
+          "source": {
+            "title": "西南财经大学2027年普通招考博士研究生招生考试报名通知（第一批）",
+            "url": "https://yz.swufe.edu.cn/info/1091/13461.htm"
+          },
+          "kind": "payment",
+          "note": "报名费 180 元，网上支付。具体缴费安排在材料评议后另行通知。"
         }
       ],
       "departments": [
@@ -19518,7 +19549,7 @@
               "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
             },
             {
-              "label": "博士招生实施细则",
+              "label": "会计学院学术学位博士招生细则",
               "source": {
                 "title": "会计学院2027年博士研究生招生考试实施细则（学术学位）",
                 "url": "https://kj.swufe.edu.cn/info/1073/72902.htm"
@@ -19526,7 +19557,7 @@
               "kind": "review"
             },
             {
-              "label": "博士招生实施细则",
+              "label": "会计及审计专业博士招生细则（一）",
               "source": {
                 "title": "2027年会计、审计博士专业学位研究生招生考试实施细则（一）",
                 "url": "https://kj.swufe.edu.cn/info/1073/73092.htm"
@@ -19534,7 +19565,7 @@
               "kind": "review"
             },
             {
-              "label": "博士招生实施细则",
+              "label": "会计及审计专业博士招生细则（二）",
               "source": {
                 "title": "2027年会计、审计博士专业学位研究生招生考试实施细则（二）",
                 "url": "https://kj.swufe.edu.cn/info/1073/73112.htm"
@@ -19542,7 +19573,7 @@
               "kind": "review"
             },
             {
-              "label": "博士招生实施细则",
+              "label": "会计及审计专业博士招生细则（三）",
               "source": {
                 "title": "2027年会计、审计博士专业学位研究生招生考试实施细则（三）",
                 "url": "https://kj.swufe.edu.cn/info/1073/73102.htm"
@@ -19824,7 +19855,7 @@
               "note": "仅适用于年度专业目录备注所列第一批项目和研究方向。"
             },
             {
-              "label": "博士招生实施细则",
+              "label": "社会发展研究院学术学位博士招生细则",
               "source": {
                 "title": "社会发展研究院2027年博士研究生招生考试实施细则（学术学位）",
                 "url": "https://sfy.swufe.edu.cn/info/1078/10369.htm"
@@ -19832,7 +19863,7 @@
               "kind": "review"
             },
             {
-              "label": "博士招生实施细则",
+              "label": "社会工作专业博士 01 至 05 方向招生细则",
               "source": {
                 "title": "社会发展研究院2027年博士研究生招生考试实施细则 （专业学位01-05方向）",
                 "url": "https://sfy.swufe.edu.cn/info/1078/10439.htm"
@@ -19840,7 +19871,7 @@
               "kind": "review"
             },
             {
-              "label": "博士招生实施细则",
+              "label": "社会工作专业博士 06 方向招生细则",
               "source": {
                 "title": "2027年社会工作博士专业学位研究生招生考试实施细则  06金融社会工作（可持续金融）方向",
                 "url": "https://sfy.swufe.edu.cn/info/1078/10449.htm"
@@ -19848,7 +19879,7 @@
               "kind": "review"
             },
             {
-              "label": "博士招生实施细则",
+              "label": "社会工作专业博士 07 方向招生细则",
               "source": {
                 "title": "2027年社会工作博士专业学位研究生招生考试实施细则 07金融社会工作（可持续金融）方向",
                 "url": "https://sfy.swufe.edu.cn/info/1078/10459.htm"
@@ -31473,6 +31504,77 @@
           "end": "2026-12-23",
           "kind": "review",
           "note": "具体考核日期由学科确定并通知考生。"
+        },
+        {
+          "label": "硕博连读校内网上报名",
+          "source": {
+            "title": "延边大学2027年博士研究生硕博连读报考公告",
+            "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+            "publishedAt": "2026-12-03"
+          },
+          "start": "2026-12-03",
+          "end": "2026-12-16",
+          "note": "面向符合条件的校内在读全日制二年级非定向学术型硕士，须同一学科报考。"
+        },
+        {
+          "label": "硕博连读报名费缴纳",
+          "source": {
+            "title": "延边大学2027年博士研究生硕博连读报考公告",
+            "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+            "publishedAt": "2026-12-03"
+          },
+          "start": "2026-12-03",
+          "end": "2026-12-16",
+          "kind": "payment",
+          "note": "报名费为 180 元，在报名期间按校内报名系统要求办理。"
+        },
+        {
+          "label": "硕博连读纸质报考材料提交",
+          "source": {
+            "title": "延边大学2027年博士研究生硕博连读报考公告",
+            "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+            "publishedAt": "2026-12-03"
+          },
+          "start": "2026-12-03",
+          "end": "2026-12-16",
+          "kind": "materials",
+          "note": "在报名期间将纸质材料报送至学科所在学院。"
+        },
+        {
+          "label": "硕博连读网报材料上传",
+          "source": {
+            "title": "延边大学2027年博士研究生硕博连读报考公告",
+            "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+            "publishedAt": "2026-12-03"
+          },
+          "start": "2026-12-03",
+          "end": "2026-12-16",
+          "kind": "materials",
+          "note": "通知所列第 3 至 8 项材料在报名期间同步上传校内报名系统。"
+        },
+        {
+          "label": "硕博连读学院资格审核",
+          "source": {
+            "title": "延边大学2027年博士研究生硕博连读报考公告",
+            "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+            "publishedAt": "2026-12-03"
+          },
+          "start": "2026-12-17",
+          "end": "2026-12-23",
+          "kind": "review",
+          "note": "由学科所在学院审核申请材料，并将通过名单及材料转交相关学科。"
+        },
+        {
+          "label": "硕博连读学科面试",
+          "source": {
+            "title": "延边大学2027年博士研究生硕博连读报考公告",
+            "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+            "publishedAt": "2026-12-03"
+          },
+          "start": "2026-12-17",
+          "end": "2026-12-23",
+          "kind": "review",
+          "note": "具体考核日期由学科确定后通知考生。"
         }
       ],
       "departments": [
@@ -31534,6 +31636,53 @@
                 "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779152"
               },
               "kind": "review"
+            },
+            {
+              "label": "硕博连读校内网上报名",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "note": "该单位已核对可报学科包括物理学、化学，细分方向和申请资格见各学科条件。"
+            },
+            {
+              "label": "硕博连读纸质报考材料提交",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "kind": "materials",
+              "note": "在报名期间将纸质材料报送至学科所在学院。"
+            },
+            {
+              "label": "硕博连读网报材料上传",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "kind": "materials",
+              "note": "通知所列第 3 至 8 项材料在报名期间同步上传校内报名系统。"
+            },
+            {
+              "label": "硕博连读学科面试",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review",
+              "note": "具体考核日期由学科确定后通知考生。"
             }
           ],
           "source": {
@@ -31608,6 +31757,53 @@
                 "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779150"
               },
               "kind": "review"
+            },
+            {
+              "label": "硕博连读校内网上报名",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "note": "该单位已核对可报学科包括民族学、世界史，细分方向和申请资格见各学科条件。"
+            },
+            {
+              "label": "硕博连读纸质报考材料提交",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "kind": "materials",
+              "note": "在报名期间将纸质材料报送至学科所在学院。"
+            },
+            {
+              "label": "硕博连读网报材料上传",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "kind": "materials",
+              "note": "通知所列第 3 至 8 项材料在报名期间同步上传校内报名系统。"
+            },
+            {
+              "label": "硕博连读学科面试",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review",
+              "note": "具体考核日期由学科确定后通知考生。"
             }
           ],
           "source": {
@@ -31666,6 +31862,53 @@
                 "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779149"
               },
               "kind": "review"
+            },
+            {
+              "label": "硕博连读校内网上报名",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "note": "该单位已核对可报学科包括英语语言文学、日语语言文学、外国语言学及应用语言学、亚非语言文学等，细分方向和申请资格见各学科条件。"
+            },
+            {
+              "label": "硕博连读纸质报考材料提交",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "kind": "materials",
+              "note": "在报名期间将纸质材料报送至学科所在学院。"
+            },
+            {
+              "label": "硕博连读网报材料上传",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "kind": "materials",
+              "note": "通知所列第 3 至 8 项材料在报名期间同步上传校内报名系统。"
+            },
+            {
+              "label": "硕博连读学科面试",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review",
+              "note": "具体考核日期由学科确定后通知考生。"
             }
           ],
           "source": {
@@ -31740,6 +31983,53 @@
                 "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779156"
               },
               "kind": "review"
+            },
+            {
+              "label": "硕博连读校内网上报名",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "note": "该单位已核对可报学科包括生物学、基础医学、临床医学，细分方向和申请资格见各学科条件。"
+            },
+            {
+              "label": "硕博连读纸质报考材料提交",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "kind": "materials",
+              "note": "在报名期间将纸质材料报送至学科所在学院。"
+            },
+            {
+              "label": "硕博连读网报材料上传",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "kind": "materials",
+              "note": "通知所列第 3 至 8 项材料在报名期间同步上传校内报名系统。"
+            },
+            {
+              "label": "硕博连读学科面试",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review",
+              "note": "具体考核日期由学科确定后通知考生。"
             }
           ],
           "source": {
@@ -31798,6 +32088,53 @@
                 "url": "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779154"
               },
               "kind": "review"
+            },
+            {
+              "label": "硕博连读校内网上报名",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "note": "该单位已核对可报学科包括畜牧学，细分方向和申请资格见各学科条件。"
+            },
+            {
+              "label": "硕博连读纸质报考材料提交",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "kind": "materials",
+              "note": "在报名期间将纸质材料报送至学科所在学院。"
+            },
+            {
+              "label": "硕博连读网报材料上传",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-16",
+              "kind": "materials",
+              "note": "通知所列第 3 至 8 项材料在报名期间同步上传校内报名系统。"
+            },
+            {
+              "label": "硕博连读学科面试",
+              "source": {
+                "title": "延边大学2027年博士研究生硕博连读报考公告",
+                "url": "https://grad.ybu.edu.cn/info/1187/6839.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-17",
+              "end": "2026-12-23",
+              "kind": "review",
+              "note": "具体考核日期由学科确定后通知考生。"
             }
           ],
           "source": {
@@ -44592,6 +44929,27 @@
           },
           "start": "2026-12-07",
           "end": "2027-03-04"
+        },
+        {
+          "label": "申请考核及硕博连读网上缴费",
+          "source": {
+            "title": "上海师范大学2027年招收攻读博士学位研究生报考操作说明",
+            "url": "https://yjsc.shnu.edu.cn/_t346/2b/49/c17205a863049/page.htm"
+          },
+          "start": "2026-12-07",
+          "end": "2027-03-04",
+          "kind": "payment",
+          "note": "通过报名系统的报名状态查询菜单缴费。支付平台每日 23:00 至次日 07:00 清算。"
+        },
+        {
+          "label": "报名信息修改截止",
+          "source": {
+            "title": "上海师范大学2027年招收攻读博士学位研究生报考操作说明",
+            "url": "https://yjsc.shnu.edu.cn/_t346/2b/49/c17205a863049/page.htm"
+          },
+          "end": "2027-03-04",
+          "kind": "system",
+          "note": "网报截止后系统停止修改报名信息。"
         }
       ],
       "departments": [

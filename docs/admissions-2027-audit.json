@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 290,
     "currentListedDepartments": 3299,
     "currentDepartmentsWithDates": 2311,
-    "confirmedRegistrationDeadlines": 2520,
+    "confirmedRegistrationDeadlines": 2526,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1588,15 +1588,49 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10574",
         "departmentCount": 30
       },
-      "siteCandidates": 5,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 32,
+      "sitesChecked": 44,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 31,
       "departmentsWithDates": 30,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368422.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yanzhao.scnu.edu.cn/DoctorKh/SsxzOpen.aspx?nd=2027",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4-XNCcPgrezf1-OIQ-OVnYyrgDbEFlxVyHA8kI-Jw33b0wDdhLNPVXAzc7Rv4h2QXUYvuICaUhn3qUMX445mjzmCeaGj8Zjs!gOtit0l1dUU-75TxtN5TO",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4-zEhfWEwQ2!Et4F9!EafT9C4baf7uIn1V33w!wpZuj4G!rRl9XgUjnJfY7S4NVGXNAXwQZDKgM3G5H7Eq62jn3scAelWXF4OFVvr!ErUBg1t3ytHF5JLf",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS48COrpzuD8l8EvXyrJGQJ8whv-MLNgMH5Mw-!XuEz-OJ!V9zSWBbQhWi1cr8lDCaZs5TAHpJq3wEZ1kG1SQ21!W6NfzzJASDMCF0lf-Z28v7M!PIFrWv5c",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4L54NvTCJcVvkORGWgNdi2AJ2j883c1mOj3CMIMQtHB4SwwYf4F0d9jC97e0IBut!8jKz-ZT8lV2FvP1XfvXGcSLuKaFIakVrWiB-YFzY!3EbD77ZKhpyZ",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4TgtyTN1yvYPucv65Vkt8KrQUaAEnauvsSDIX7Y9WnwMMcYG947eoI68zV198lnp6qo6PdFvwKkGJIaMIVr2pGyLM532ejUtKLYJgOx3iR5!M6tIyvYot0",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4mgipm5EzGggwSuQ5zh2ehGmsMk5j19nwFuYT3cJOHvnLFwqDkxro9gSw0pNOiLkiJ4rkxEeYuQaXHZe3sC8utbSJ8o-AfgHQhV!PlT2clYuz0KzW53pCs",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4nOFhhq41BF5SYqTFKzLx22h8EHeSyk1sin8Yi!If7zCF4lBrsd0w7WjU8zo3YAMtYFCwuynYQNxf1dszHIEWfTi7ofRw!s3y9IbMPQDYSQb1s-gq2kk23",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4piHb6oPnJ7h!zKObJ-eZ9I64xAis!u7Dt463Dr!dmamzKZrbSeunq!BWS5xmJKzUqsRTY1fZ4-SUma35uCSy2vWZDIVTZb9JpXMkepDMmSmLfB4DJUZ3x",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS4uLL5U-aNDo-7xUBlKWbgR80phCh5OwvR!PXn6gBGdBDTc2CtejmHJeTGusKTpU0ymU55ifQRzsiTQW!sDeP4xql6w7r8jqN5rELiWGKLPQqfs7zvqWqXf",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS50ERIUAEi8sREkmcoNxPEQ4Is1A0x0!SckT4Jt720!pEuGymKaSxyFVYqv4i263rbxSLGrW5KFZBozZGK5iTzMU2ULcNv1!YJWKt!jRkXc!0!c7ucqx7fy",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS58tK3jpvoVlHDv8-kepIqs8l6N3zlHSKA348DqRsDzcT1n42mVV!tfucUE8EQOkQyzHtkcUx7doPgaj8k62GexfeEu4IOFCIKPCXGjuckECg-e6eI9BwbH",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS5HSSsWIYU0R2vp41h!c-7LKtLJfWnq252ta3AGLss2NhGkh!BpKIh1ynWURhg8dyIGzRjO6KYJpVP2GrU6wHkk5U3qTH-4gUgWrmx!oYeoPNXS4UxnNOpy",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS5WONTszhGjH8mvxO8GA9KwR6XwuHgXuzf3fv5!yBRA53jQvkIQmNIW7B2yCXJ9t5wA8mw75HFNcsIB6SlqNDiOJdfZ4MBUP1h9Ra-JECkK7Lip26ZiyIu3",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS5c9OZVP46G30MMbpzEAqY8lZp0MS9S84pF8irDEhxpPKkdXxv-PeOaEadtAb-ox5IyySL-7c42d0rJsWripD-Se7KVRbIhWAOWdepqPtlG9Njm6LolLrOh",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS5nbqgtou2cMnAbOy3ja3txfRESMRVIPyMRUZ0!-3vlzPXovZ-1kRZ3TLdw0RkzSDj2W77YoAzB8v09X1x8MGj7nWcX5LrryrBxO!7MSsDp4tUnqRhZTF72",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS5qgoPWJ-oCc6aXFAIZVceavNTA-zC55RCaviFJEp8brMb9!EYtbICdWxA7oIbLTCQGhauRo1FdJX5eHFr5ICxpm33KC-0sWRGZ8A0KUb9tM-YU!SNP5rZ5",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS5uxtaeiHfdf22eUm5AtSjZHqOycXOhoRy0TBCLiesLLsJzvfvhA94pkczL2nd4Zdt5nOp8KK!QuU3SYh0dImJXtCVEjTHPGqz3DkdLJLigTK!6FfMaOxmd",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS5zgTFISVobXGpl!FKxKw6jq0NnWqvjtTXCIBcwn3WrRcIJmcWZcRvNTa!4YsikdcSP2RL4XY5GeM1HPjUYlog3xrdTm2vqkt4bLjns0j5NYHVVUBGPDe7R",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS6E-BsnVn01OA6bBkXJjvyxURxZhOi11qLfR5RggSD8yeRN2KRiLAcYOnz5keEubzT6wt8LFGogVQQyKacjlRjMFF606j6JW1ZSvpid-cTLhgvFO4a73tD8",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS6Tna-Ndv2wHuABYzeOLXHAUuE!2zZNkIsdwDks06Rkx5WXCuazEm3ZcQIWR7e8zNNe5OVIUEzbY47G8!uwaDGBQjoqJH7z8FcrKmp-b3e5cezN7CHjHP2J",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS6W8WCn9!wsCRO8lT7SozAJIazNVOx0x8DMPXXDoXXK3qqNS-daILznJrNT8MTIm6VtcUXUqFcFwAWVuHhPbnRkHZE1H0maSHD-!d2w6cfK6XwRwuRbcady",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS6YTDGhDzY6On8rGrpL5rFpBkZF-r6NcN49Isj3s8Di5DROzpjDf!qMNS925wE0lGk7cxMQo1pmJ2zJPy5SYSNf7nwcgPVBWFJ6MvswokbxrSf-7A9weglg",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS6Zpw4zDtlKQrdOk0pITpXLlIkkZ3sgTFYYhAlv2X3OWWZaay2njG9z0Bn9XvK!5Hcp8WNJcoI1Hov4sXbCL0UteUWO6yb3zaRUI4bkz93ZyUUpTHXrIkRs",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS6qS8f6WouJD5B8mneYe2CMqtQzBCiF5LtSXQgrfN6iScDgnBsYCOy54R4!nomFvnKrF4wgBiaUUwWhwnz7y90IBFfHYxwhvFqukx!OKEuhugnqQBEDc09E",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS6vVkP6FDYo8pAzDmAXy26LDE!7cYANr3AIuOt!tToUutJEQZOKCc-aiJ0wCltrZNp6HrYGElZDmwOi6kz9RZvjbE3reiO6SgWleSMjM9g8tE!DI9rsF5xS",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS7!k8UgSg8RJP!jtKgy7O9mUrHCY5ZkcdNDwOftqCwZuiWiuM3t84Uyk6EdJc7GrTCrT!LgJ9SikYCsN4Vz5c221rTxbv!ramJ4nrJArIjatQwaFsYNnGlm",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS7Du6QsEgCjsxe1qu8Saq!LP5iv4!BGnkrS2W5XaAQzHBihsseB9RtbWW7CsU-NABrm3p942h0ACf9nOCCrEsOkVjxtK-ofNjKMAFHXWacHMrUGZ9vBaV-5",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS7EBuL6!vPF4QBpMj8crOdcCQdJKFtGc0OxXzWom0xWOD!X8WYxqNr76ydzVqGUQwyF4Y3tm1Uj8kEZdfyIfbF1JuR70FRd3t7!gVGHX4VAcLSYgX1Zyhul",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS7OcoG4ndqqrdvtONDVSi0-x0POz5JqDhY!BRdGEKi4E-RSV4fYRzVFP20OUBChkCHZ5Hi2M1BHDM!YIHAZsOuL-UisN29wfdoL2h0V42zyeM7E3vHgtJzm",
+        "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS7nvdoE1z8UdgaJEid2deHnbUK5Fb0vaxkEee5IYw-SnRt2QnJwsDmUu9NnvNlhbZIqBCy2stum!7Kb5z6ozt5fD5rFWsLZZI6eNqqV-deVwhHyIGqata!7",
+        "https://yz.scnu.edu.cn/a/20261116/694.html"
+      ]
     },
     {
       "slug": "cn-99",
@@ -1653,8 +1687,8 @@
         "departmentCount": 19
       },
       "siteCandidates": 32,
-      "sitesChecked": 45,
-      "verifiedSchoolTimeItems": 3,
+      "sitesChecked": 77,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 23,
       "departmentsWithDates": 18,
       "chsiProfile": {
@@ -2540,8 +2574,8 @@
         "departmentCount": 6
       },
       "siteCandidates": 15,
-      "sitesChecked": 25,
-      "verifiedSchoolTimeItems": 4,
+      "sitesChecked": 40,
+      "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 6,
       "departmentsWithDates": 6,
       "chsiProfile": {
@@ -2561,7 +2595,9 @@
         "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779154",
         "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779155",
         "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779156",
-        "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779157"
+        "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779157",
+        "https://grad.ybu.edu.cn/info/1187/6839.htm",
+        "https://grad.ybu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1254623853&wbfileid=4779126"
       ]
     },
     {
@@ -5153,13 +5189,14 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10270",
         "departmentCount": 12
       },
-      "siteCandidates": 1,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 2,
+      "siteCandidates": 2,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 12,
       "departmentsWithDates": 12,
       "candidateSourceUrls": [
-        "https://yjsc.shnu.edu.cn/2a/3c/c17243a862780/page.htm"
+        "https://yjsc.shnu.edu.cn/2a/3c/c17243a862780/page.htm",
+        "https://yjsc.shnu.edu.cn/_t346/2b/49/c17205a863049/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368138.dhtml",
