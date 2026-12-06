@@ -90540,7 +90540,41 @@
         },
         {
           "name": "国家空间科学中心",
-          "windows": [],
+          "windows": [
+            {
+              "label": "春季硕博连读转博国科大网上报名",
+              "source": {
+                "title": "国家空间科学中心2027年春季入学博士网上报名公告",
+                "url": "http://nssc.cas.cn/yjsb/zsxx/zsdt/202610/t20261020_8293995.html",
+                "publishedAt": "2026-10-20"
+              },
+              "start": "2026-10-19",
+              "end": "2026-10-30",
+              "note": "全天受理，适用于中心第五学期在读硕士生。"
+            },
+            {
+              "label": "春季硕博连读转博纸质材料提交",
+              "source": {
+                "title": "国家空间科学中心2027年春季入学博士网上报名公告",
+                "url": "http://nssc.cas.cn/yjsb/zsxx/zsdt/202610/t20261020_8293995.html",
+                "publishedAt": "2026-10-20"
+              },
+              "end": "2026-11-06",
+              "kind": "materials",
+              "note": "提交到研究生部中关村园区办公室。"
+            },
+            {
+              "label": "春季硕博连读转博考核",
+              "source": {
+                "title": "国家空间科学中心2027年春季入学博士网上报名公告",
+                "url": "http://nssc.cas.cn/yjsb/zsxx/zsdt/202610/t20261020_8293995.html",
+                "publishedAt": "2026-10-20"
+              },
+              "kind": "review",
+              "note": "拟于 2026 年 11 月中旬举行，具体安排另行通知。",
+              "tentative": true
+            }
+          ],
           "source": {
             "title": "中国科学院大学2027年博士招生专业目录·国家空间科学中心",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8007322027"
@@ -90798,6 +90832,39 @@
               "end": "2027-01-08",
               "kind": "payment",
               "note": "按通知在 1 月 8 日前通过银行转账缴纳 100 元。"
+            },
+            {
+              "label": "春季硕博连读转博国科大网上报名",
+              "source": {
+                "title": "昆明动物研究所2027年春季入学博士招生（硕转博）报名相关通知",
+                "url": "https://www.kiz.ac.cn/yjsjy/zsgz/bszs/202610/t20261019_8293729.html",
+                "publishedAt": "2026-10-19"
+              },
+              "start": "2026-10-19",
+              "end": "2026-10-30",
+              "note": "全天受理。"
+            },
+            {
+              "label": "春季硕博连读转博书面报名材料提交",
+              "source": {
+                "title": "昆明动物研究所2027年春季入学博士招生（硕转博）报名相关通知",
+                "url": "https://www.kiz.ac.cn/yjsjy/zsgz/bszs/202610/t20261019_8293729.html",
+                "publishedAt": "2026-10-19"
+              },
+              "end": "2026-11-09",
+              "kind": "materials",
+              "note": "将材料直接交至昆明动物研究所研究生处。"
+            },
+            {
+              "label": "春季硕博连读转博综述及工作报告提交",
+              "source": {
+                "title": "昆明动物研究所2027年春季入学博士招生（硕转博）报名相关通知",
+                "url": "https://www.kiz.ac.cn/yjsjy/zsgz/bszs/202610/t20261019_8293729.html",
+                "publishedAt": "2026-10-19"
+              },
+              "end": "2026-11-15",
+              "kind": "materials",
+              "note": "转博综述报告和工作报告各 1 份。"
             }
           ],
           "source": {
@@ -90979,7 +91046,94 @@
         },
         {
           "name": "水生生物研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士国科大网上报名",
+              "source": {
+                "title": "水生生物研究所2027年秋季入学博士生招生网上报名公告",
+                "url": "https://ihb.cas.cn/edu/zsgz/bszs/202612/t20261205_8321813.html",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "全天受理，适用于对外招考（含少数民族骨干计划）及本所符合条件的硕转博考生。"
+            },
+            {
+              "label": "秋季博士报考材料邮寄或提交",
+              "source": {
+                "title": "水生生物研究所2027年秋季入学博士生招生网上报名公告",
+                "url": "https://ihb.cas.cn/edu/zsgz/bszs/202612/t20261205_8321813.html",
+                "publishedAt": "2026-12-05"
+              },
+              "end": "2027-01-12",
+              "kind": "materials",
+              "note": "提交网报信息后打印报名表。邮寄须使用顺丰或 EMS。"
+            },
+            {
+              "label": "秋季对外招考报名费缴纳",
+              "source": {
+                "title": "水生生物研究所2027年秋季入学博士生招生网上报名公告",
+                "url": "https://ihb.cas.cn/edu/zsgz/bszs/202612/t20261205_8321813.html",
+                "publishedAt": "2026-12-05"
+              },
+              "kind": "payment",
+              "note": "资格审核通过后缴纳 200 元，转账信息由研究生部邮件通知。"
+            },
+            {
+              "label": "秋季申请考核笔试",
+              "source": {
+                "title": "水生生物研究所2027年秋季入学博士生招生网上报名公告",
+                "url": "https://ihb.cas.cn/edu/zsgz/bszs/202612/t20261205_8321813.html",
+                "publishedAt": "2026-12-05"
+              },
+              "kind": "review",
+              "note": "专业课、考试日期及时长由研究所另行通知。"
+            },
+            {
+              "label": "少数民族骨干计划专业课一考试",
+              "source": {
+                "title": "水生生物研究所2027年秋季入学博士生招生网上报名公告",
+                "url": "https://ihb.cas.cn/edu/zsgz/bszs/202612/t20261205_8321813.html",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2027-03-26T08:30:00+08:00",
+              "kind": "review",
+              "note": "时长另行通知，具体以准考证为准。"
+            },
+            {
+              "label": "少数民族骨干计划专业课二考试",
+              "source": {
+                "title": "水生生物研究所2027年秋季入学博士生招生网上报名公告",
+                "url": "https://ihb.cas.cn/edu/zsgz/bszs/202612/t20261205_8321813.html",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2027-03-26T14:00:00+08:00",
+              "kind": "review",
+              "note": "时长另行通知，具体以准考证为准。"
+            },
+            {
+              "label": "少数民族骨干计划外国语考试",
+              "source": {
+                "title": "水生生物研究所2027年秋季入学博士生招生网上报名公告",
+                "url": "https://ihb.cas.cn/edu/zsgz/bszs/202612/t20261205_8321813.html",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2027-03-27T08:30:00+08:00",
+              "end": "2027-03-27T11:30:00+08:00",
+              "kind": "review",
+              "note": "具体以准考证为准。"
+            },
+            {
+              "label": "秋季博士复试及体检",
+              "source": {
+                "title": "水生生物研究所2027年秋季入学博士生招生网上报名公告",
+                "url": "https://ihb.cas.cn/edu/zsgz/bszs/202612/t20261205_8321813.html",
+                "publishedAt": "2026-12-05"
+              },
+              "kind": "review",
+              "note": "研究所另行通知。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学2027年博士招生专业目录·水生生物研究所",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8011922027"
@@ -90988,7 +91142,52 @@
         },
         {
           "name": "遗传与发育生物学研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季申请考核国科大网上报名",
+              "source": {
+                "title": "遗传发育所2027年“申请-考核”制招收博士研究生章程",
+                "url": "http://genetics.cas.cn/edu/zsxx/bsszs_187557/202610/t20261026_8298576.html",
+                "publishedAt": "2026-10-26"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统选择普通招考。"
+            },
+            {
+              "label": "秋季申请考核电子报名材料提交",
+              "source": {
+                "title": "遗传发育所2027年“申请-考核”制招收博士研究生章程",
+                "url": "http://genetics.cas.cn/edu/zsxx/bsszs_187557/202610/t20261026_8298576.html",
+                "publishedAt": "2026-10-26"
+              },
+              "end": "2027-01-08",
+              "kind": "materials",
+              "note": "可在网报系统开放前提交，材料合并为一个 PDF 后按章程邮件提交。"
+            },
+            {
+              "label": "秋季申请考核纸质报名材料提交或邮寄",
+              "source": {
+                "title": "遗传发育所2027年“申请-考核”制招收博士研究生章程",
+                "url": "http://genetics.cas.cn/edu/zsxx/bsszs_187557/202610/t20261026_8298576.html",
+                "publishedAt": "2026-10-26"
+              },
+              "end": "2027-01-08",
+              "kind": "materials",
+              "note": "纸质材料按寄出日期计算，建议使用 EMS 或顺丰。"
+            },
+            {
+              "label": "秋季申请考核笔试和面试",
+              "source": {
+                "title": "遗传发育所2027年“申请-考核”制招收博士研究生章程",
+                "url": "http://genetics.cas.cn/edu/zsxx/bsszs_187557/202610/t20261026_8298576.html",
+                "publishedAt": "2026-10-26"
+              },
+              "kind": "review",
+              "note": "预计在 2027 年 1 月中下旬，具体日程另行通知。",
+              "tentative": true
+            }
+          ],
           "source": {
             "title": "中国科学院大学2027年博士招生专业目录·遗传与发育生物学研究所",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8012122027"

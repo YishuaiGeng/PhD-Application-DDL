@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 294,
     "schoolsWithOfficialCandidates": 298,
     "currentListedDepartments": 3406,
-    "currentDepartmentsWithDates": 2815,
-    "confirmedRegistrationDeadlines": 3142,
+    "currentDepartmentsWithDates": 2818,
+    "confirmedRegistrationDeadlines": 3146,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -10077,11 +10077,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=14430",
         "departmentCount": 138
       },
-      "siteCandidates": 178,
-      "sitesChecked": 193,
+      "siteCandidates": 182,
+      "sitesChecked": 267,
       "verifiedSchoolTimeItems": 11,
       "verifiedCurrentDepartments": 139,
-      "departmentsWithDates": 46,
+      "departmentsWithDates": 49,
       "candidateSourceUrls": [
         "https://www.ucas.edu.cn/tz/20b48af22ed54c7cb18fe3da7a01b4b9.htm",
         "https://admission.ucas.ac.cn/ShowArticle/Article/1beb211c-ea0d-4c97-b5ce-61efa7addfcd/1ce07edb-44cc-4973-a974-a5b84626e5e5",
@@ -10260,12 +10260,17 @@
         "https://www.iop.cas.cn/zszp/zs/202310/t20231019_6912580.html",
         "https://www.microsate.com/yajsjy/zsjz/202611/t20261102_8301562.html",
         "https://www.nigpas.cas.cn/rcjyu/bszs/202610/t20261019_8293412.html",
-        "https://www.sim.ac.cn/yjs/zsxx/yjs_bszs/202610/P020261026396952244164.pdf"
+        "https://www.sim.ac.cn/yjs/zsxx/yjs_bszs/202610/P020261026396952244164.pdf",
+        "http://genetics.cas.cn/edu/zsxx/bsszs_187557/202610/t20261026_8298576.html",
+        "http://nssc.cas.cn/yjsb/zsxx/zsdt/202610/t20261020_8293995.html",
+        "https://ihb.cas.cn/edu/zsgz/bszs/202612/t20261205_8321813.html",
+        "https://www.kiz.ac.cn/yjsjy/zsgz/bszs/202610/t20261019_8293729.html"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367929.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "复核培养单位官网，补录水生生物研究所及遗传与发育生物学研究所的秋季报名、材料和考核安排，以及国家空间科学中心和昆明动物研究所的春季硕转博日程。"
     },
     {
       "slug": "cn-3151",
