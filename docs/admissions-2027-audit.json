@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 290,
     "schoolsWithCurrentDates": 284,
     "schoolsWithOfficialCandidates": 289,
-    "currentListedDepartments": 3212,
-    "currentDepartmentsWithDates": 2254,
-    "confirmedRegistrationDeadlines": 2487,
+    "currentListedDepartments": 3238,
+    "currentDepartmentsWithDates": 2276,
+    "confirmedRegistrationDeadlines": 2489,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -121,15 +121,32 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10213",
         "departmentCount": 22
       },
-      "siteCandidates": 10,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 15,
+      "sitesChecked": 27,
+      "verifiedSchoolTimeItems": 10,
+      "verifiedCurrentDepartments": 8,
+      "departmentsWithDates": 5,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368087.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "http://arch.hit.edu.cn/2026/1021/c11953a403104/page.htm",
+        "http://env.hit.edu.cn/_upload/article/files/58/73/8fa7dec54a09bc29f24e9189f82c/6f8f5615-2ffa-4121-9b2a-07890572c3f4.pdf",
+        "http://hbs.hit.edu.cn/info/1016/4315.htm",
+        "http://jtxy.hit.edu.cn/2026/1020/c6085a403051/page.htm",
+        "http://marx.hit.edu.cn/2026/1023/c10001a403293/page.htm",
+        "http://med.hit.edu.cn/2026/1023/c12995a403280/page.htm",
+        "http://mse.hit.edu.cn/2026/1020/c20611a403071/page.htm",
+        "http://mse.hit.edu.cn/_upload/article/files/9e/6a/6004e2494f42a9d39f7ba398e93d/7f8b7d65-e1c2-4564-a82c-271f354df3be.docx",
+        "http://sme.hit.edu.cn/2026/0929/c18015a402190/page.htm",
+        "http://sme.hit.edu.cn/2026/0929/c18015a402191/page.htm",
+        "https://yzb.hit.edu.cn/2026/0908/c22278a401201/page.htm",
+        "https://yzb.hit.edu.cn/2026/0908/c22278a401203/page.htm",
+        "https://yzb.hit.edu.cn/2026/0908/c22282a401198/page.htm",
+        "https://yzb.hit.edu.cn/2026/0920/c22276a401841/page.htm",
+        "https://yzb.hit.edu.cn/2026/0923/c22278a401971/page.htm"
+      ]
     },
     {
       "slug": "cn-35",
@@ -1595,18 +1612,24 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10626",
         "departmentCount": 20
       },
-      "siteCandidates": 2,
-      "sitesChecked": 10,
+      "siteCandidates": 8,
+      "sitesChecked": 18,
       "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 5,
+      "departmentsWithDates": 5,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368486.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "https://yan.sicau.edu.cn/info/1025/18969.htm",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://dky.sicau.edu.cn/info/1096/15763.htm",
+        "https://dky.sicau.edu.cn/info/1096/15883.htm",
+        "https://hjxy.sicau.edu.cn/info/1281/16473.htm",
+        "https://maize.sicau.edu.cn/info/1004/4039.htm",
+        "https://rice.sicau.edu.cn/info/1130/6717.htm",
+        "https://yys.sicau.edu.cn/info/1030/10855.htm"
       ]
     },
     {
@@ -2081,11 +2104,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10294",
         "departmentCount": 29
       },
-      "siteCandidates": 4,
-      "sitesChecked": 11,
+      "siteCandidates": 17,
+      "sitesChecked": 26,
       "verifiedSchoolTimeItems": 6,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 13,
+      "departmentsWithDates": 12,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368177.dhtml",
         "pagesChecked": 3
@@ -2094,7 +2117,20 @@
         "https://gs.hhu.edu.cn/2026/0917/c17277a335052/page.htm",
         "https://gs.hhu.edu.cn/2026/0924/c17277a335395/page.htm",
         "https://yz.chsi.com.cn/tm/",
-        "https://gs.hhu.edu.cn/_upload/article/files/47/5c/9af8b397401d8ce19b389fdfec3e/cf875c71-1190-460a-bbdd-02256f1dd05a.pdf"
+        "https://gs.hhu.edu.cn/_upload/article/files/47/5c/9af8b397401d8ce19b389fdfec3e/cf875c71-1190-460a-bbdd-02256f1dd05a.pdf",
+        "http://cies.hhu.edu.cn/_upload/article/files/5c/a3/4f23fe574e5e828fd98ea10267f8/585406c3-3bcf-4b86-aa0c-981674943128.pdf",
+        "http://ggy.hhu.edu.cn/_upload/article/files/e3/44/488e415b48259c880450ef61dd80/64cb4c2f-1f7a-4259-a497-8c5bd8156e1a.pdf",
+        "http://ghxy.hhu.edu.cn/_upload/article/files/e3/73/b2deb12a4d6581e292cc37813c2b/4c8971dd-5691-409b-bb70-6c3a979f5e2c.pdf",
+        "http://hjxy.hhu.edu.cn/_upload/article/files/d2/f3/5dfa15f245cc949d8e474ccd5bf7/2c6f3095-cd37-42d9-a229-c2c276de9114.pdf",
+        "http://law.hhu.edu.cn/_upload/article/files/53/71/32ee68eb442a959a981fd15adc2d/35235705-12d5-41b3-ad8a-ce0732feed20.pdf",
+        "http://ngy.hhu.edu.cn/_upload/article/files/f1/f6/708ef716476faad129f5636dfe11/b81b021f-78e2-4a56-8998-d65f89517dd8.pdf",
+        "http://sdxy.hhu.edu.cn/_upload/article/files/0f/90/15f0e2d14910bf7f008b41dce54b/baf8ea52-dceb-42ec-99c3-16889269f992.pdf",
+        "https://ai.hhu.edu.cn/_upload/article/files/33/e4/472ed421408eb29ee5aef5a92100/fab09c72-716e-46df-a489-d55c2522a7ca.pdf",
+        "https://cmes.hhu.edu.cn/_upload/article/files/d9/e8/1099c024425e80165f8ea9d3393c/2ffa72d5-4d93-4c80-ba9b-dc5e317c97a9.pdf",
+        "https://dlxy.hhu.edu.cn/_upload/article/files/11/c4/d879383540f0bf2ca56186d3c65e/20d02a9d-7955-4923-ab63-923d79412f32.pdf",
+        "https://hhbs.hhu.edu.cn/_upload/article/files/ca/42/655c8769483892a6ac3c2f8aee4e/e7af6d62-8897-4fab-af4d-813033923f19.pdf",
+        "https://ise.hhu.edu.cn/_upload/article/files/53/23/790fd92446a8a85f453c12eea011/772f84a5-23bc-4da1-ac9e-b63abed30f0d.pdf",
+        "https://mse.hhu.edu.cn/_upload/article/files/be/54/0ac6b3ff467f8e512b7689379d10/190f161a-839f-4995-8b2c-28b63f68c451.pdf"
       ]
     },
     {
