@@ -35120,20 +35120,1433 @@
     "cn-144": {
       "notice": {
         "title": "北京科技大学2027年博士学位研究生招生章程",
-        "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm"
+        "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+        "publishedAt": "2026-11-04"
       },
       "windows": [
         {
-          "label": "网上报名",
+          "label": "普通招考及硕博连读网报",
           "source": {
             "title": "北京科技大学2027年博士学位研究生招生章程",
-            "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm"
+            "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+            "publishedAt": "2026-11-04"
           },
           "start": "2026-11-05T09:00:00+08:00",
-          "end": "2026-11-26T16:00:00+08:00"
+          "end": "2026-11-26T16:00:00+08:00",
+          "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+        },
+        {
+          "label": "普通招考及硕博连读报名费缴纳",
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生章程",
+            "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "start": "2026-11-05T09:00:00+08:00",
+          "end": "2026-11-26T16:00:00+08:00",
+          "kind": "payment",
+          "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+        },
+        {
+          "label": "普通招考及硕博连读报考材料上传",
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生章程",
+            "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "start": "2026-11-05T09:00:00+08:00",
+          "end": "2026-11-26T16:00:00+08:00",
+          "kind": "materials",
+          "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+        },
+        {
+          "label": "培养单位材料评议及综合考核",
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生章程",
+            "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "kind": "review",
+          "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "资源与安全工程学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "010"
+        },
+        {
+          "name": "未来城市学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "011"
+        },
+        {
+          "name": "能源与环境工程学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "015"
+        },
+        {
+          "name": "冶金与生态工程学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "020"
+        },
+        {
+          "name": "材料科学与工程学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "030"
+        },
+        {
+          "name": "机械工程学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "040"
+        },
+        {
+          "name": "自动化学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "050"
+        },
+        {
+          "name": "人工智能学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "055"
+        },
+        {
+          "name": "计算机与通信工程学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "060"
+        },
+        {
+          "name": "数理学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "070"
+        },
+        {
+          "name": "化学与生物工程学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "080"
+        },
+        {
+          "name": "经济管理学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "090"
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "105"
+        },
+        {
+          "name": "外国语学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "110"
+        },
+        {
+          "name": "国家材料服役安全科学中心",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "120"
+        },
+        {
+          "name": "新金属材料全国重点实验室",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "130"
+        },
+        {
+          "name": "工程技术研究院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "140"
+        },
+        {
+          "name": "钢铁共性技术协同创新中心",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "160"
+        },
+        {
+          "name": "绿色低碳钢铁冶金全国重点实验室",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "170"
+        },
+        {
+          "name": "新材料技术研究院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "180"
+        },
+        {
+          "name": "科技史与文化遗产研究院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "190"
+        },
+        {
+          "name": "高精尖学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "230"
+        },
+        {
+          "name": "碳中和研究院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "240"
+        },
+        {
+          "name": "前沿交叉科学技术研究院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "260"
+        },
+        {
+          "name": "现代农学院",
+          "windows": [
+            {
+              "label": "普通招考及硕博连读网报",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "note": "在北京科技大学报考服务系统填报。学士直博走推免程序。"
+            },
+            {
+              "label": "普通招考及硕博连读报名费缴纳",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "payment",
+              "note": "通过学校报考服务系统在报名时缴纳 200 元。"
+            },
+            {
+              "label": "普通招考及硕博连读报考材料上传",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-26T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时按学校报名须知及培养单位招生办法上传材料。"
+            },
+            {
+              "label": "培养单位材料评议及综合考核",
+              "source": {
+                "title": "北京科技大学2027年博士学位研究生招生章程",
+                "url": "https://yzxc.ustb.edu.cn/bssbkzn/bszszc/065847f39f0c46df849558420b12fa81.htm",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            }
+          ],
+          "source": {
+            "title": "北京科技大学2027年博士学位研究生招生专业目录",
+            "url": "https://yjsy.ustb.edu.cn/bszsml2027"
+          },
+          "code": "270"
+        }
+      ]
     },
     "cn-162": {
       "notice": {
@@ -37983,12 +39396,22 @@
           "label": "申请考核及硕博连读现场复试",
           "source": {
             "title": "辽宁中医药大学2027年申请考核及硕博连读博士复试日程",
-            "url": "https://yjs.lnutcm.edu.cn/info/1193/13178.htm"
+            "url": "https://yjs.lnutcm.edu.cn/info/1026/13188.htm"
           },
           "start": "2026-11-23",
           "end": "2026-11-23",
           "kind": "review",
-          "note": "分专业复试安排见学校公告附件。"
+          "note": "携带本人身份证参加现场复试。各专业具体场次见复试日程通知附件。"
+        },
+        {
+          "label": "申请考核及硕博连读复试成绩公布",
+          "source": {
+            "title": "辽宁中医药大学2027年申请考核及硕博连读博士研究生复试成绩公布",
+            "url": "https://yjs.lnutcm.edu.cn/info/1026/13248.htm",
+            "publishedAt": "2026-11-27"
+          },
+          "start": "2026-11-27",
+          "kind": "system"
         }
       ],
       "departments": []
@@ -45475,13 +46898,31 @@
     "cn-342": {
       "windows": [
         {
-          "label": "校级招生章程所列报名月份",
+          "label": "申请审核制博士报名",
           "source": {
             "title": "昆明理工大学2027年博士研究生招生章程",
             "url": "https://yjs.kmust.edu.cn/info/1253/4431.htm"
           },
-          "note": "“申请—审核”制预计当年 11 月底至 12 月初。学术学位普通招考和专业学位招考预计在 2027 年 3 月中下旬。具体日期以报名公告为准。",
+          "note": "章程所列时段为 2026 年 11 月底至 12 月初，具体日期以报名公告为准。",
           "tentative": true
+        },
+        {
+          "label": "学术学位普通招考及专业学位博士报名",
+          "source": {
+            "title": "昆明理工大学2027年博士研究生招生章程",
+            "url": "https://yjs.kmust.edu.cn/info/1253/4431.htm"
+          },
+          "note": "章程所列时段为 2027 年 3 月中下旬左右，具体日期以报名公告为准。",
+          "tentative": true
+        },
+        {
+          "label": "普通招考、申请审核及专业学位报考材料提交",
+          "source": {
+            "title": "昆明理工大学2027年博士研究生招生章程",
+            "url": "https://yjs.kmust.edu.cn/info/1253/4431.htm"
+          },
+          "kind": "materials",
+          "note": "须按报名通知上传报考材料并通过初审。具体日期以当年批次公告为准。"
         },
         {
           "label": "直博研招网全国志愿填报时段",
@@ -90753,7 +92194,255 @@
           "note": "招生单位组织复试。复试合格者在研招网推免服务系统按通知确认待录取。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "机械与车辆学院",
+          "windows": [
+            {
+              "label": "直博预报名",
+              "source": {
+                "title": "北京理工大学机械与车辆学院2027年推免及直博预报名通知",
+                "url": "http://me.bit.edu.cn/tzgg/f20da39c0bdf402297a3c978668fc2d7.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-10T17:00:00+08:00",
+              "note": "在北京理工大学研究生招生管理平台填报，上传申请材料原件的扫描件。"
+            },
+            {
+              "label": "直博预报名材料递交",
+              "source": {
+                "title": "北京理工大学机械与车辆学院2027年推免及直博预报名通知",
+                "url": "http://me.bit.edu.cn/tzgg/f20da39c0bdf402297a3c978668fc2d7.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-10T17:00:00+08:00",
+              "kind": "materials",
+              "note": "与预报名同时办理。直博申请须按通知提交两份专家推荐书。"
+            },
+            {
+              "label": "直博复试材料原件核验",
+              "source": {
+                "title": "北京理工大学机械与车辆学院2027年推免及直博预报名通知",
+                "url": "http://me.bit.edu.cn/tzgg/f20da39c0bdf402297a3c978668fc2d7.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "kind": "materials",
+              "note": "携带规定材料原件，复试时提交复试组。"
+            },
+            {
+              "label": "直博线下面试",
+              "source": {
+                "title": "北京理工大学机械与车辆学院2027年推免及直博预报名通知",
+                "url": "http://me.bit.edu.cn/tzgg/f20da39c0bdf402297a3c978668fc2d7.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "kind": "review",
+              "note": "具体场次和地点由各系通知。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学机械与车辆学院2027年推免及直博预报名通知",
+            "url": "http://me.bit.edu.cn/tzgg/f20da39c0bdf402297a3c978668fc2d7.htm",
+            "publishedAt": "2026-09-04"
+          }
+        },
+        {
+          "name": "医学科学与工程学院",
+          "windows": [
+            {
+              "label": "直博预报名",
+              "source": {
+                "title": "北京理工大学医学科学与工程学院2027年推免及直博预报名通知",
+                "url": "http://smt.bit.edu.cn/tzgg/16ee4b785ea44575a1866580ab48db60.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-10T17:00:00+08:00",
+              "note": "通过校内研究生招生管理平台完成预报名。"
+            },
+            {
+              "label": "直博预报名材料递交",
+              "source": {
+                "title": "北京理工大学医学科学与工程学院2027年推免及直博预报名通知",
+                "url": "http://smt.bit.edu.cn/tzgg/16ee4b785ea44575a1866580ab48db60.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-10T17:00:00+08:00",
+              "kind": "materials",
+              "note": "与预报名同时办理。直博申请须按通知提交两份专家推荐书。"
+            },
+            {
+              "label": "直博线下预推免复试完成",
+              "source": {
+                "title": "北京理工大学医学科学与工程学院2027年推免及直博预报名通知",
+                "url": "http://smt.bit.edu.cn/tzgg/16ee4b785ea44575a1866580ab48db60.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-19",
+              "kind": "review",
+              "note": "学院通知要求在 9 月 19 日前完成，各专业方向公布具体场次。"
+            },
+            {
+              "label": "直博复试提交纸质材料",
+              "source": {
+                "title": "北京理工大学医学科学与工程学院2027年推免及直博预报名通知",
+                "url": "http://smt.bit.edu.cn/tzgg/16ee4b785ea44575a1866580ab48db60.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "kind": "materials",
+              "note": "复试时向复试组提交，按通知密封专家推荐书。"
+            },
+            {
+              "label": "直博复试结果通知",
+              "source": {
+                "title": "北京理工大学医学科学与工程学院2027年推免及直博预报名通知",
+                "url": "http://smt.bit.edu.cn/tzgg/16ee4b785ea44575a1866580ab48db60.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-20T20:00:00+08:00",
+              "kind": "system",
+              "note": "各组秘书于该时点前向考生通知复试结果。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学医学科学与工程学院2027年推免及直博预报名通知",
+            "url": "http://smt.bit.edu.cn/tzgg/16ee4b785ea44575a1866580ab48db60.htm",
+            "publishedAt": "2026-09-04"
+          }
+        },
+        {
+          "name": "先进结构技术研究院",
+          "windows": [
+            {
+              "label": "直博预报名",
+              "source": {
+                "title": "北京理工大学先进结构技术研究院2027年推免及直博报名通知",
+                "url": "http://xjjg.bit.edu.cn/tzgg/c58236b474ee4313b82482267512b376.htm",
+                "publishedAt": "2026-09-03"
+              },
+              "end": "2026-09-10T12:00:00+08:00",
+              "note": "按研究院通知发送报名邮件，邮件注明本直博及拟报导师。"
+            },
+            {
+              "label": "直博预报名材料递交",
+              "source": {
+                "title": "北京理工大学先进结构技术研究院2027年推免及直博报名通知",
+                "url": "http://xjjg.bit.edu.cn/tzgg/c58236b474ee4313b82482267512b376.htm",
+                "publishedAt": "2026-09-03"
+              },
+              "end": "2026-09-10T12:00:00+08:00",
+              "kind": "materials",
+              "note": "与预报名同时办理。直博申请须按通知提交两份专家推荐书。"
+            },
+            {
+              "label": "直博线上资格审查完成",
+              "source": {
+                "title": "北京理工大学先进结构技术研究院2027年推免及直博面试安排",
+                "url": "http://xjjg.bit.edu.cn/tzgg/1270e6b727494e00a91baa6daa6b3ab5.htm"
+              },
+              "end": "2026-09-12T17:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博面试报到及身份核验",
+              "source": {
+                "title": "北京理工大学先进结构技术研究院2027年推免及直博面试安排",
+                "url": "http://xjjg.bit.edu.cn/tzgg/1270e6b727494e00a91baa6daa6b3ab5.htm"
+              },
+              "start": "2026-09-16T07:30:00+08:00",
+              "end": "2026-09-16T08:00:00+08:00",
+              "kind": "review",
+              "note": "中关村校区 3 号教学楼，7:30 到候考教室，按通知到 327 室核验身份。"
+            },
+            {
+              "label": "直博面试材料原件及汇报 PPT 提交",
+              "source": {
+                "title": "北京理工大学先进结构技术研究院2027年推免及直博面试安排",
+                "url": "http://xjjg.bit.edu.cn/tzgg/1270e6b727494e00a91baa6daa6b3ab5.htm"
+              },
+              "start": "2026-09-16",
+              "kind": "materials",
+              "note": "原件现场核验，考试当天将 PPT 交考务人员。"
+            },
+            {
+              "label": "直博外语测试及综合面试",
+              "source": {
+                "title": "北京理工大学先进结构技术研究院2027年推免及直博面试安排",
+                "url": "http://xjjg.bit.edu.cn/tzgg/1270e6b727494e00a91baa6daa6b3ab5.htm"
+              },
+              "start": "2026-09-16T08:00:00+08:00",
+              "kind": "review",
+              "note": "场次地点由考生当天查看。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学先进结构技术研究院2027年推免及直博报名通知",
+            "url": "http://xjjg.bit.edu.cn/tzgg/c58236b474ee4313b82482267512b376.htm",
+            "publishedAt": "2026-09-03"
+          }
+        },
+        {
+          "name": "网络空间安全学院",
+          "windows": [
+            {
+              "label": "直博推免申请材料递交",
+              "source": {
+                "title": "北京理工大学网络空间安全学院2027年推免及直博实施方案",
+                "url": "https://cst.bit.edu.cn/xxfw/tzgg/58a147115f154c439a0851311c8fc0d0.htm",
+                "publishedAt": "2026-09-03"
+              },
+              "end": "2026-09-13T17:00:00+08:00",
+              "kind": "materials",
+              "note": "按学院通知先联系报考方向，提交线上预报名表及申请材料。"
+            },
+            {
+              "label": "直博各方向线上复试",
+              "source": {
+                "title": "北京理工大学网络空间安全学院2027年推免及直博实施方案",
+                "url": "https://cst.bit.edu.cn/xxfw/tzgg/58a147115f154c439a0851311c8fc0d0.htm",
+                "publishedAt": "2026-09-03"
+              },
+              "start": "2026-09-15",
+              "kind": "review",
+              "note": "9 月 15 日起分方向组织，具体场次由各方向通知。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学网络空间安全学院2027年推免及直博实施方案",
+            "url": "https://cst.bit.edu.cn/xxfw/tzgg/58a147115f154c439a0851311c8fc0d0.htm",
+            "publishedAt": "2026-09-03"
+          }
+        },
+        {
+          "name": "集成电路与电子学院",
+          "windows": [
+            {
+              "label": "直博报名材料递交",
+              "source": {
+                "title": "北京理工大学集成电路与电子学院2027年推免及直博办法",
+                "url": "https://ice.bit.edu.cn/xxfw/tzgg1/d7694cd94f5c4ceea018f72e5dbec71e.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "kind": "materials",
+              "note": "按招生方向联系安排，复试时提交全部材料，直博申请须按通知提供两份专家推荐书。"
+            },
+            {
+              "label": "直博招生方向复试",
+              "source": {
+                "title": "北京理工大学集成电路与电子学院2027年推免及直博办法",
+                "url": "https://ice.bit.edu.cn/xxfw/tzgg1/d7694cd94f5c4ceea018f72e5dbec71e.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "kind": "review",
+              "note": "各研究所根据实际情况确定具体日期。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学集成电路与电子学院2027年推免及直博办法",
+            "url": "https://ice.bit.edu.cn/xxfw/tzgg1/d7694cd94f5c4ceea018f72e5dbec71e.htm",
+            "publishedAt": "2026-09-04"
+          }
+        }
+      ]
     },
     "cn-508": {
       "notice": {
