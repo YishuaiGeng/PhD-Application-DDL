@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 294,
     "schoolsWithOfficialCandidates": 298,
     "currentListedDepartments": 3405,
-    "currentDepartmentsWithDates": 2727,
-    "confirmedRegistrationDeadlines": 3052,
+    "currentDepartmentsWithDates": 2746,
+    "confirmedRegistrationDeadlines": 3085,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -655,11 +655,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10140",
         "departmentCount": 22
       },
-      "siteCandidates": 25,
-      "sitesChecked": 36,
-      "verifiedSchoolTimeItems": 5,
+      "siteCandidates": 31,
+      "sitesChecked": 48,
+      "verifiedSchoolTimeItems": 11,
       "verifiedCurrentDepartments": 22,
-      "departmentsWithDates": 2,
+      "departmentsWithDates": 5,
       "candidateSourceUrls": [
         "https://ceri.lnu.edu.cn/info/1123/3043.htm",
         "https://cfs.lnu.edu.cn/info/10384/71967.htm",
@@ -685,12 +685,19 @@
         "https://pm.lnu.edu.cn/info/14258/70405.htm",
         "https://sist.lnu.edu.cn/info/13544/2739.htm",
         "https://xwycb.lnu.edu.cn/info/14083/65263.htm",
-        "https://yxy.lnu.edu.cn/info/10694/77203.htm"
+        "https://yxy.lnu.edu.cn/info/10694/77203.htm",
+        "https://gjgx.lnu.edu.cn/__local/1/DC/D0/E5F677ED6AB7F18843478887FEB_F7FD028A_24A2.xlsx",
+        "https://gjgx.lnu.edu.cn/info/12685/71842.htm",
+        "https://grs.lnu.edu.cn/info/12168/71945.htm",
+        "https://grs.lnu.edu.cn/info/12168/71953.htm",
+        "https://grs.lnu.edu.cn/info/12168/71955.htm",
+        "https://phys.lnu.edu.cn/info/10301/67969.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368032.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "核实校级外语测试和硕博连读安排，补录国际经济政治学院、数学与统计学院及物理学院的考核场次，并按院系原文纠正生命科学院的专业名为环境生物学。其他学院的具体场次仍待核实。"
     },
     {
       "slug": "cn-51",
@@ -2514,10 +2521,10 @@
         "departmentCount": 16
       },
       "siteCandidates": 16,
-      "sitesChecked": 22,
-      "verifiedSchoolTimeItems": 7,
+      "sitesChecked": 27,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 16,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 16,
       "candidateSourceUrls": [
         "https://yzb.hrbeu.edu.cn/2026/1111/c3261a353779/page.htm",
         "https://yzb.hrbeu.edu.cn/2026/1111/c3261a353776/page.htm",
@@ -2533,7 +2540,8 @@
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368091.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "以 2027 年学术学位目录核实 16 个院系，并关联秋季申请考核和硕博连读的统一报名、材料及考核窗口。各单位独立复试场次仍待核实。"
     },
     {
       "slug": "cn-125",
