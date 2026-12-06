@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 226,
-    "schoolsWithCurrentDates": 212,
-    "schoolsWithOfficialCandidates": 225,
-    "currentListedDepartments": 2595,
-    "currentDepartmentsWithDates": 1851,
-    "confirmedRegistrationDeadlines": 2039,
+    "schoolsWithCurrentRecords": 229,
+    "schoolsWithCurrentDates": 215,
+    "schoolsWithOfficialCandidates": 228,
+    "currentListedDepartments": 2622,
+    "currentDepartmentsWithDates": 1856,
+    "confirmedRegistrationDeadlines": 2041,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -748,15 +748,24 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10423",
         "departmentCount": 18
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 7,
+      "sitesChecked": 17,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 3,
+      "departmentsWithDates": 3,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368290.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://cmg.ouc.edu.cn/2026/0914/c34916a537146/page.htm",
+        "https://cmg.ouc.edu.cn/_upload/article/files/1f/35/ba4d7e9148de86646a61e1f7d3da/a41965bc-1b57-470d-8097-7b6bc7783999.pdf",
+        "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+        "https://gcee.ouc.edu.cn/_upload/article/files/04/29/472c37ad4b27809f7ed19aceb59c/42ec908b-0d87-49f3-9b01-ec5370b5e755.pdf",
+        "https://scxy.ouc.edu.cn/2026/0916/c5838a537477/page.htm",
+        "https://scxy.ouc.edu.cn/_upload/article/files/6d/dc/cf2709074f95af93317bf6a32f48/50c9c3f6-6ed3-4ad9-ad60-b771a6e4e84c.docx",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-62",
@@ -4706,15 +4715,25 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10370",
         "departmentCount": 16
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 8,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 13,
+      "departmentsWithDates": 2,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368236.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://biology.ahnu.edu.cn/info/1060/31679.htm",
+        "https://future.ahnu.edu.cn/info/1261/3281.htm",
+        "https://geography.ahnu.edu.cn/info/1063/27720.htm",
+        "https://hfgyy.ahnu.edu.cn/info/1031/1801.htm",
+        "https://ty.ahnu.edu.cn/info/1292/66897.htm",
+        "https://yz.ahnu.edu.cn/info/1003/10236.htm",
+        "https://yz.ahnu.edu.cn/info/1003/10266.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-315",
@@ -6805,15 +6824,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11065",
         "departmentCount": 13
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 11,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368271.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://grad.qdu.edu.cn/info/1126/4584.htm",
+        "https://grad.qdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1918568246&wbfileid=15311839",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-500",
