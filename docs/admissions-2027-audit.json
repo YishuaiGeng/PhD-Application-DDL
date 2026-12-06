@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 250,
-    "schoolsWithCurrentDates": 236,
-    "schoolsWithOfficialCandidates": 248,
-    "currentListedDepartments": 2732,
-    "currentDepartmentsWithDates": 1918,
-    "confirmedRegistrationDeadlines": 2106,
+    "schoolsWithCurrentRecords": 254,
+    "schoolsWithCurrentDates": 240,
+    "schoolsWithOfficialCandidates": 252,
+    "currentListedDepartments": 2752,
+    "currentDepartmentsWithDates": 1923,
+    "confirmedRegistrationDeadlines": 2111,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2891,15 +2891,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10407",
         "departmentCount": 9
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 10,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368264.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yz.chsi.com.cn/tm/",
+        "https://yz.jxust.edu.cn/info/1013/2756.htm",
+        "https://yz.jxust.edu.cn/pdf/2027niantuimianshengzhaoshengzhuanyemulu.pdf"
+      ]
     },
     {
       "slug": "cn-166",
@@ -3555,15 +3560,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10165",
         "departmentCount": 13
       },
-      "siteCandidates": 0,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 4,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 6,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368043.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjszs.lnnu.edu.cn/2_gexueyuanjieshouzhiboshengdezhuanyedaoshijinizhaoshengjihua.xlsx",
+        "https://yjszs.lnnu.edu.cn/info/1011/1581.htm",
+        "https://yjszs.lnnu.edu.cn/info/1011/1583.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-226",
@@ -3637,15 +3648,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10173",
         "departmentCount": 16
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 4,
+      "departmentsWithDates": 4,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368015.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://graduate.dufe.edu.cn/content_101287.html",
+        "https://graduate.dufe.edu.cn/content_101295.html",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-230",
@@ -6516,15 +6532,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10475",
         "departmentCount": 0
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368325.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://grs.henu.edu.cn/info/1111/60782.htm",
+        "https://grs.henu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1541869135&wbfileid=9512F5A41BB20651D434019CA0A56F86",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-460",
