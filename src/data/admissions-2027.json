@@ -88537,6 +88537,58 @@
           "code": "001"
         }
       ]
+    },
+    "cn-173": {
+      "notice": {
+        "title": "扬州大学2027年接收推荐免试研究生（含直博生）预报名工作的通知",
+        "url": "https://yjszs.yzu.edu.cn/info/1018/2514.htm",
+        "publishedAt": "2026-09-05"
+      },
+      "windows": [
+        {
+          "label": "直博校内预报名",
+          "source": {
+            "title": "扬州大学2027年接收推荐免试研究生（含直博生）预报名工作的通知",
+            "url": "https://yjszs.yzu.edu.cn/info/1018/2514.htm",
+            "publishedAt": "2026-09-05"
+          },
+          "start": "2026-09-05",
+          "end": "2026-09-15",
+          "note": "校内系统开放时段。日期来自扬州大学研招平台发布的通知，已通过搜索索引核对。"
+        },
+        {
+          "label": "直博复试材料提交",
+          "source": {
+            "title": "扬州大学2027年接收推荐免试研究生（含直博生）预报名工作的通知",
+            "url": "https://yjszs.yzu.edu.cn/info/1018/2514.htm",
+            "publishedAt": "2026-09-05"
+          },
+          "kind": "materials",
+          "note": "复试时须提交报考攻读博士学位研究生登记表及校方要求的材料。"
+        },
+        {
+          "label": "直博院系面试",
+          "source": {
+            "title": "扬州大学2027年接收推荐免试研究生（含直博生）预报名工作的通知",
+            "url": "https://yjszs.yzu.edu.cn/info/1018/2514.htm",
+            "publishedAt": "2026-09-05"
+          },
+          "kind": "review",
+          "note": "拟接收单位联系考生，具体日期以院系通知为准。"
+        },
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "完成校内预报名的考生仍须在研招网推免服务系统填报志愿。"
+        }
+      ],
+      "departments": []
     }
   }
 }
