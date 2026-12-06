@@ -30576,9 +30576,601 @@
           "end": "2027-01-20",
           "tentative": true,
           "note": "校方列出预计开放期。各单位具体起止时间以研究生报考服务系统为准。"
+        },
+        {
+          "label": "工程专项直博校内报名",
+          "source": {
+            "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+            "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+            "publishedAt": "2026-08-31"
+          },
+          "start": "2026-09-01",
+          "end": "2026-09-07T16:00:00+08:00",
+          "note": "部分联培单位于 9 月 3 日 16:00 截止。申请时按所选联培单位的具体安排办理。"
+        },
+        {
+          "label": "工程专项直博材料上传",
+          "source": {
+            "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+            "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+            "publishedAt": "2026-08-31"
+          },
+          "start": "2026-09-01",
+          "end": "2026-09-07T16:00:00+08:00",
+          "kind": "materials",
+          "note": "须在相应联培单位截止前上传。部分联培单位的截止时点为 9 月 3 日 16:00。"
+        },
+        {
+          "label": "工程专项直博考核",
+          "source": {
+            "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+            "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+            "publishedAt": "2026-08-31"
+          },
+          "end": "2026-09-20",
+          "kind": "review",
+          "note": "校方暂定于 9 月 20 日前完成，场次见后续通知。",
+          "tentative": true
+        },
+        {
+          "label": "工程专项直博考核结果发布",
+          "source": {
+            "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+            "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+            "publishedAt": "2026-08-31"
+          },
+          "end": "2026-09-21",
+          "kind": "system"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "现代物理研究所",
+          "windows": [
+            {
+              "label": "工程专项直博校内报名",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "note": "部分联培单位于 9 月 3 日 16:00 截止。申请时按所选联培单位的具体安排办理。"
+            },
+            {
+              "label": "工程专项直博材料上传",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "kind": "materials",
+              "note": "须在相应联培单位截止前上传。部分联培单位的截止时点为 9 月 3 日 16:00。"
+            },
+            {
+              "label": "工程专项直博考核",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-20",
+              "kind": "review",
+              "note": "校方暂定于 9 月 20 日前完成，场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "工程专项直博考核结果发布",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-21",
+              "kind": "system"
+            },
+            {
+              "label": "物理学直博补报名",
+              "source": {
+                "title": "复旦大学现代物理研究所2027年推免生招生报名通知",
+                "url": "https://imp.fudan.edu.cn/17/be/c48959a792510/page.htm"
+              },
+              "end": "2026-09-27T12:00:00+08:00",
+              "note": "研究所本轮另招收学术学位物理学直博生。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+            "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+            "publishedAt": "2026-08-31"
+          },
+          "code": "020"
+        },
+        {
+          "name": "化学系",
+          "windows": [
+            {
+              "label": "工程专项直博校内报名",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "note": "部分联培单位于 9 月 3 日 16:00 截止。申请时按所选联培单位的具体安排办理。"
+            },
+            {
+              "label": "工程专项直博材料上传",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "kind": "materials",
+              "note": "须在相应联培单位截止前上传。部分联培单位的截止时点为 9 月 3 日 16:00。"
+            },
+            {
+              "label": "工程专项直博考核",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-20",
+              "kind": "review",
+              "note": "校方暂定于 9 月 20 日前完成，场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "工程专项直博考核结果发布",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-21",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+            "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+            "publishedAt": "2026-08-31"
+          },
+          "code": "022"
+        },
+        {
+          "name": "环境科学与工程系",
+          "windows": [
+            {
+              "label": "环境科学与工程直博报名",
+              "source": {
+                "title": "复旦大学环境科学与工程系2027年推免生招生报名通知",
+                "url": "https://environment.fudan.edu.cn/17/e5/c26255a792549/page.htm",
+                "publishedAt": "2026-09-24"
+              },
+              "start": "2026-09-24",
+              "end": "2026-09-28T16:00:00+08:00"
+            },
+            {
+              "label": "环境科学与工程直博复试",
+              "source": {
+                "title": "复旦大学环境科学与工程系2027年推免生招生报名通知",
+                "url": "https://environment.fudan.edu.cn/17/e5/c26255a792549/page.htm",
+                "publishedAt": "2026-09-24"
+              },
+              "start": "2026-09-30",
+              "kind": "review",
+              "note": "暂定场次，具体考核安排由本系通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "复旦大学环境科学与工程系2027年推免生招生报名通知",
+            "url": "https://environment.fudan.edu.cn/17/e5/c26255a792549/page.htm",
+            "publishedAt": "2026-09-24"
+          },
+          "code": "074"
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "工程专项直博校内报名",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "note": "部分联培单位于 9 月 3 日 16:00 截止。申请时按所选联培单位的具体安排办理。"
+            },
+            {
+              "label": "工程专项直博材料上传",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "kind": "materials",
+              "note": "须在相应联培单位截止前上传。部分联培单位的截止时点为 9 月 3 日 16:00。"
+            },
+            {
+              "label": "工程专项直博考核",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-20",
+              "kind": "review",
+              "note": "校方暂定于 9 月 20 日前完成，场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "工程专项直博考核结果发布",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-21",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+            "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+            "publishedAt": "2026-08-31"
+          },
+          "code": "103"
+        },
+        {
+          "name": "集成电路与微纳电子创新学院",
+          "windows": [
+            {
+              "label": "工程专项直博校内报名",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "note": "部分联培单位于 9 月 3 日 16:00 截止。申请时按所选联培单位的具体安排办理。"
+            },
+            {
+              "label": "工程专项直博材料上传",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "kind": "materials",
+              "note": "须在相应联培单位截止前上传。部分联培单位的截止时点为 9 月 3 日 16:00。"
+            },
+            {
+              "label": "工程专项直博考核",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-20",
+              "kind": "review",
+              "note": "校方暂定于 9 月 20 日前完成，场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "工程专项直博考核结果发布",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-21",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+            "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+            "publishedAt": "2026-08-31"
+          },
+          "code": "304"
+        },
+        {
+          "name": "计算与智能创新学院",
+          "windows": [
+            {
+              "label": "工程专项直博校内报名",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "note": "部分联培单位于 9 月 3 日 16:00 截止。申请时按所选联培单位的具体安排办理。"
+            },
+            {
+              "label": "工程专项直博材料上传",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "kind": "materials",
+              "note": "须在相应联培单位截止前上传。部分联培单位的截止时点为 9 月 3 日 16:00。"
+            },
+            {
+              "label": "工程专项直博考核",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-20",
+              "kind": "review",
+              "note": "校方暂定于 9 月 20 日前完成，场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "工程专项直博考核结果发布",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-21",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+            "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+            "publishedAt": "2026-08-31"
+          },
+          "code": "305"
+        },
+        {
+          "name": "生物医学工程与技术创新学院",
+          "windows": [
+            {
+              "label": "工程专项直博校内报名",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "note": "部分联培单位于 9 月 3 日 16:00 截止。申请时按所选联培单位的具体安排办理。"
+            },
+            {
+              "label": "工程专项直博材料上传",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "kind": "materials",
+              "note": "须在相应联培单位截止前上传。部分联培单位的截止时点为 9 月 3 日 16:00。"
+            },
+            {
+              "label": "工程专项直博考核",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-20",
+              "kind": "review",
+              "note": "校方暂定于 9 月 20 日前完成，场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "工程专项直博考核结果发布",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-21",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+            "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+            "publishedAt": "2026-08-31"
+          },
+          "code": "306"
+        },
+        {
+          "name": "智能机器人与先进制造创新学院",
+          "windows": [
+            {
+              "label": "工程专项直博校内报名",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "note": "部分联培单位于 9 月 3 日 16:00 截止。申请时按所选联培单位的具体安排办理。"
+            },
+            {
+              "label": "工程专项直博材料上传",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "kind": "materials",
+              "note": "须在相应联培单位截止前上传。部分联培单位的截止时点为 9 月 3 日 16:00。"
+            },
+            {
+              "label": "工程专项直博考核",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-20",
+              "kind": "review",
+              "note": "校方暂定于 9 月 20 日前完成，场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "工程专项直博考核结果发布",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-21",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+            "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+            "publishedAt": "2026-08-31"
+          },
+          "code": "307"
+        },
+        {
+          "name": "智能材料与未来能源创新学院",
+          "windows": [
+            {
+              "label": "工程专项直博校内报名",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "note": "部分联培单位于 9 月 3 日 16:00 截止。申请时按所选联培单位的具体安排办理。"
+            },
+            {
+              "label": "工程专项直博材料上传",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "kind": "materials",
+              "note": "须在相应联培单位截止前上传。部分联培单位的截止时点为 9 月 3 日 16:00。"
+            },
+            {
+              "label": "工程专项直博考核",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-20",
+              "kind": "review",
+              "note": "校方暂定于 9 月 20 日前完成，场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "工程专项直博考核结果发布",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-21",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+            "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+            "publishedAt": "2026-08-31"
+          },
+          "code": "308"
+        },
+        {
+          "name": "未来信息创新学院",
+          "windows": [
+            {
+              "label": "工程专项直博校内报名",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "note": "部分联培单位于 9 月 3 日 16:00 截止。申请时按所选联培单位的具体安排办理。"
+            },
+            {
+              "label": "工程专项直博材料上传",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "start": "2026-09-01",
+              "end": "2026-09-07T16:00:00+08:00",
+              "kind": "materials",
+              "note": "须在相应联培单位截止前上传。部分联培单位的截止时点为 9 月 3 日 16:00。"
+            },
+            {
+              "label": "工程专项直博考核",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-20",
+              "kind": "review",
+              "note": "校方暂定于 9 月 20 日前完成，场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "工程专项直博考核结果发布",
+              "source": {
+                "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+                "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+                "publishedAt": "2026-08-31"
+              },
+              "end": "2026-09-21",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年工程硕博士培养改革专项推免招生报名通知",
+            "url": "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+            "publishedAt": "2026-08-31"
+          },
+          "code": "309"
+        }
+      ]
     },
     "cn-133": {
       "notice": {

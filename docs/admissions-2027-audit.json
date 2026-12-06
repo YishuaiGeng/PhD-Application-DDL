@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 271,
     "schoolsWithCurrentDates": 259,
     "schoolsWithOfficialCandidates": 270,
-    "currentListedDepartments": 3080,
-    "currentDepartmentsWithDates": 2120,
-    "confirmedRegistrationDeadlines": 2357,
+    "currentListedDepartments": 3090,
+    "currentDepartmentsWithDates": 2130,
+    "confirmedRegistrationDeadlines": 2369,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2513,13 +2513,17 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10246",
         "departmentCount": 52
       },
-      "siteCandidates": 1,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 5,
+      "sitesChecked": 14,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 10,
+      "departmentsWithDates": 10,
       "candidateSourceUrls": [
-        "https://gsao.fudan.edu.cn/3e/79/c15014a802425/page.htm"
+        "https://gsao.fudan.edu.cn/3e/79/c15014a802425/page.htm",
+        "https://environment.fudan.edu.cn/17/e5/c26255a792549/page.htm",
+        "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
+        "https://gsao.fudan.edu.cn/16/1d/c15014a792093/page.htm",
+        "https://imp.fudan.edu.cn/17/be/c48959a792510/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368127.dhtml",
