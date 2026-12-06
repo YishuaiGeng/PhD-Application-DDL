@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 299,
     "schoolsWithCurrentDates": 294,
     "schoolsWithOfficialCandidates": 298,
-    "currentListedDepartments": 3405,
-    "currentDepartmentsWithDates": 2746,
-    "confirmedRegistrationDeadlines": 3085,
+    "currentListedDepartments": 3406,
+    "currentDepartmentsWithDates": 2762,
+    "confirmedRegistrationDeadlines": 3101,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1291,11 +1291,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10287",
         "departmentCount": 16
       },
-      "siteCandidates": 7,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 7,
-      "verifiedCurrentDepartments": 15,
-      "departmentsWithDates": 0,
+      "siteCandidates": 9,
+      "sitesChecked": 17,
+      "verifiedSchoolTimeItems": 9,
+      "verifiedCurrentDepartments": 16,
+      "departmentsWithDates": 16,
       "candidateSourceUrls": [
         "http://www.graduate.nuaa.edu.cn/2026/0907/c13502a409654/page.htm",
         "http://www.graduate.nuaa.edu.cn/2026/1130/c13488a419128/page.htm",
@@ -1303,12 +1303,15 @@
         "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
         "https://www.graduate.nuaa.edu.cn/2026/1130/c2145a419157/page.htm",
         "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
-        "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf"
+        "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+        "https://www.graduate.nuaa.edu.cn/2026/1130/c2145a419128/page.htm",
+        "https://yzsbm.nuaa.edu.cn/bszsml/index.html"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368181.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "年度博士目录页面的数据明确为 2027 年博士，核得 16 个院系，新增马克思主义学院。动力学院使用当年目录名称，能源与动力学院为章程所述拟录取信息上报名称。院系录入为适用校级日程，具体考核场次待各学院核实。"
     },
     {
       "slug": "cn-78",

@@ -14844,8 +14844,8 @@
         {
           "label": "硕博连读校内纸质材料提交",
           "source": {
-            "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
-            "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+            "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+            "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
             "publishedAt": "2026-11-30"
           },
           "end": "2026-12-26",
@@ -14861,10 +14861,10 @@
           },
           "end": "2026-12-26",
           "kind": "materials",
-          "note": "寄出邮戳日期不得晚于 12 月 26 日。"
+          "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
         },
         {
-          "label": "全日制非定向申请考核",
+          "label": "全日制非定向申请考核完成期限",
           "source": {
             "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
             "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
@@ -14903,157 +14903,1389 @@
           },
           "end": "2027-01-16",
           "kind": "review",
-          "note": "校级通知要求各学院在 1 月 16 日前完成选拔考核，具体场次以学院实施细则为准。"
+          "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+        },
+        {
+          "label": "定向在职人员及在职工程博士报考安排",
+          "source": {
+            "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+            "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+            "publishedAt": "2026-11-30"
+          },
+          "kind": "review",
+          "note": "定向招考在职人员考核安排在 2027 年春季学期。在职工程博士的报名及考核也安排在春季学期，具体日期另行通知。",
+          "tentative": true
+        },
+        {
+          "label": "本科直博招生专业目录",
+          "source": {
+            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
+            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "system",
+          "note": "本科直博的招生范围以学校推免直博专业目录为准。"
         }
       ],
       "departments": [
         {
           "name": "航空学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "001"
         },
         {
-          "name": "能源与动力学院",
-          "windows": [],
+          "name": "动力学院",
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "note": "招生章程说明拟录取博士信息按“能源与动力学院”名称上报。"
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。 招生章程说明拟录取博士信息按“能源与动力学院”名称上报。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。 招生章程说明拟录取博士信息按“能源与动力学院”名称上报。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。 招生章程说明拟录取博士信息按“能源与动力学院”名称上报。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。 招生章程说明拟录取博士信息按“能源与动力学院”名称上报。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。 招生章程说明拟录取博士信息按“能源与动力学院”名称上报。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。 招生章程说明拟录取博士信息按“能源与动力学院”名称上报。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "002"
         },
         {
           "name": "自动化学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "003"
         },
         {
           "name": "电子信息工程学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "004"
         },
         {
           "name": "机电学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "005"
         },
         {
           "name": "材料科学与技术学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "006"
         },
         {
           "name": "民航学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "007"
         },
         {
           "name": "数学学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "008"
         },
         {
           "name": "经济与管理学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "009"
         },
         {
           "name": "航天学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "015"
         },
         {
           "name": "计算机科学与技术学院/软件学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "016"
         },
         {
-          "name": "物理学院",
-          "windows": [],
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
+          },
+          "code": "017"
+        },
+        {
+          "name": "物理学院",
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
+          "source": {
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "021"
         },
         {
           "name": "集成电路学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "022"
         },
         {
           "name": "人工智能学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "024"
         },
         {
           "name": "直升机动力学全国重点实验室/直升机研究院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读及普通招考网上报名",
+              "start": "2026-11-30",
+              "end": "2026-12-25",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              }
+            },
+            {
+              "label": "硕博连读校内纸质材料提交",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "12 月 26 日前交至报考学院研究生教务员。"
+            },
+            {
+              "label": "校外考生纸质材料邮寄",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2026-12-26",
+              "kind": "materials",
+              "note": "邮戳日期不得晚于 12 月 26 日。报考院系对应的邮寄校区见招生章程。"
+            },
+            {
+              "label": "全日制非定向申请考核完成期限",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "招生学院在 1 月 16 日前完成考核，具体场次见各学院实施细则。"
+            },
+            {
+              "label": "网上报名申请材料上传",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "按博士研究生报考服务系统要求提交电子材料。"
+            },
+            {
+              "label": "资格审核通过后缴纳复试费",
+              "source": {
+                "title": "南京航空航天大学2027年博士研究生招生章程（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "payment",
+              "note": "进入综合考核的考生在网报系统缴纳 80 元。"
+            },
+            {
+              "label": "硕博连读院系考核",
+              "source": {
+                "title": "南京航空航天大学2027年硕博连读博士招生工作通知（正文）",
+                "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf",
+                "publishedAt": "2026-11-30"
+              },
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "各学院在 1 月 16 日前完成选拔考核并公示拟录取名单。具体场次见院系实施细则。"
+            }
+          ],
           "source": {
-            "title": "南京航空航天大学2027年推荐免试直博生专业目录",
-            "url": "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
-            "publishedAt": "2026-09-15"
+            "title": "南京航空航天大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yzsbm.nuaa.edu.cn/bszsml/index.html",
+            "publishedAt": "2026-11-30"
           },
           "code": "042"
         }
