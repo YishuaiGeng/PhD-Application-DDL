@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 266,
-    "schoolsWithCurrentDates": 255,
-    "schoolsWithOfficialCandidates": 264,
-    "currentListedDepartments": 2788,
+    "schoolsWithCurrentRecords": 269,
+    "schoolsWithCurrentDates": 258,
+    "schoolsWithOfficialCandidates": 267,
+    "currentListedDepartments": 2795,
     "currentDepartmentsWithDates": 1993,
-    "confirmedRegistrationDeadlines": 2205,
+    "confirmedRegistrationDeadlines": 2206,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -3647,15 +3647,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10157",
         "departmentCount": 12
       },
-      "siteCandidates": 0,
-      "sitesChecked": 8,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368050.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://grs.syau.edu.cn/info/1118/9084.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-229",
@@ -6274,15 +6278,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10214",
         "departmentCount": 7
       },
-      "siteCandidates": 0,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 7,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368079.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://graduate.hrbust.edu.cn/2026/0915/c3907a108622/page.htm",
+        "https://graduate.hrbust.edu.cn/_upload/article/files/0e/57/86442a634b289875e11dd9656ac0/b86ce852-ebbc-48c0-aefc-241d4e85fc22.pdf",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-427",
@@ -7991,15 +8000,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10018",
         "departmentCount": 1
       },
-      "siteCandidates": 0,
-      "sitesChecked": 5,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 7,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-302960684.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.besti.edu.cn/600.news.detail.dhtml?news_id=2754",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-566",
