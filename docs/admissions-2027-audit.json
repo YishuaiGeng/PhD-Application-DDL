@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 254,
-    "schoolsWithCurrentDates": 240,
-    "schoolsWithOfficialCandidates": 252,
-    "currentListedDepartments": 2752,
-    "currentDepartmentsWithDates": 1923,
-    "confirmedRegistrationDeadlines": 2111,
+    "schoolsWithCurrentRecords": 257,
+    "schoolsWithCurrentDates": 246,
+    "schoolsWithOfficialCandidates": 255,
+    "currentListedDepartments": 2765,
+    "currentDepartmentsWithDates": 1977,
+    "confirmedRegistrationDeadlines": 2186,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1617,18 +1617,22 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10699",
         "departmentCount": 28
       },
-      "siteCandidates": 2,
-      "sitesChecked": 8,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 6,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 18,
       "verifiedCurrentDepartments": 26,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 26,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368555.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "https://www.lingboyan.com/academicinfo-2-6546",
-        "https://yzb.nwpu.edu.cn/"
+        "https://yzb.nwpu.edu.cn/",
+        "https://yzb.nwpu.edu.cn/info/1179/10648.htm",
+        "https://yzb.nwpu.edu.cn/info/1179/10658.htm",
+        "https://yzb.nwpu.edu.cn/info/1179/10678.htm",
+        "https://yzb.nwpu.edu.cn/info/1179/10688.htm"
       ]
     },
     {
@@ -3810,13 +3814,23 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11646",
         "departmentCount": 12
       },
-      "siteCandidates": 1,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 11,
+      "sitesChecked": 22,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 12,
+      "departmentsWithDates": 12,
       "candidateSourceUrls": [
-        "https://yz.chsi.com.cn/sch/viewBulletin--schId-368207,infoId-3561194630,categoryId-479984,mindex-10.dhtml"
+        "https://yz.chsi.com.cn/sch/viewBulletin--schId-368207,infoId-3561194630,categoryId-479984,mindex-10.dhtml",
+        "https://eng.nbu.edu.cn/info/1329/59423.htm",
+        "https://geo.nbu.edu.cn/info/1431/12851.htm",
+        "https://graduate.nbu.edu.cn/info/1073/29201.htm",
+        "https://graduate.nbu.edu.cn/info/1073/29311.htm",
+        "https://graduate.nbu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1202972803&wbfileid=B303CC7F3BC02F1A4D800F35DF0680D9",
+        "https://haiyang.nbu.edu.cn/info/1484/24158.htm",
+        "https://hyxy.nbu.edu.cn/info/2322/63716.htm",
+        "https://me.nbu.edu.cn/info/1741/49363.htm",
+        "https://medicine.nbu.edu.cn/info/1502/63411.htm",
+        "https://phys.nbu.edu.cn/info/1702/31893.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368207.dhtml",
@@ -4362,15 +4376,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10560",
         "departmentCount": 4
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368428.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.gs.stu.edu.cn/list/11/post/b70c5001-c96f-45a4-8efc-cc1f015ed161",
+        "https://www.gs.stu.edu.cn/list/81/post/f01d4367-8904-4c4c-a856-c77ce45e4e86",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-284",
@@ -6059,18 +6078,49 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10225",
         "departmentCount": 13
       },
-      "siteCandidates": 36,
-      "sitesChecked": 14,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 37,
+      "sitesChecked": 50,
+      "verifiedSchoolTimeItems": 9,
       "verifiedCurrentDepartments": 15,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 15,
       "candidateSourceUrls": [
         "https://yz.nefu.edu.cn/info/1028/4816.htm",
         "https://yz.nefu.edu.cn/info/1028/4806.htm",
         "https://yz.nefu.edu.cn/info/1028/4796.htm",
         "https://yz.nefu.edu.cn/info/1028/4786.htm",
         "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=64CF00B269187335CB18EC3084B73E13",
-        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=0AC7BD91E1C6C58921216773075ECF25"
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=0AC7BD91E1C6C58921216773075ECF25",
+        "https://yz.nefu.edu.cn/info/1027/4516.htm",
+        "https://yz.nefu.edu.cn/info/1028/4726.htm",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=00306BA7F28180CC534E6EA81520ECFE",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=0740AFB464F0AE566CB3804EA3768765",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=0E3A55AA01A05E9FCCBB64939BAECCF4",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=12390A1361C821BABCA0C8DFCA619DA0",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=128E3425B46498E8D91400C5E31B6BE0",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=15420739FA7163A757447E9AA1152A46",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=1FFF1EBDD887BE4681C398C4FEAA2897",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=2DF3D68851702E9EFECA3BE179C87675",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=2E30FEE9C288583E076F0E8F4672E0FA",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=31323A8D5CEA5803D08902DFD6AB0789",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=38EC2B4971A16DF4F988D371FB527971",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=5957898DA4D0538C851AA069C0F7021C",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=5C4EC144BDC68EA928788250E1131EEE",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=64B7D20C5DB27AE8449E142C05F65116",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=68E692300D7C6C3B025CB267B5B1F412",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=701DF0BB2EC89C944AE15F8D5D7FD29B",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=708C2DCCDE1427B064E936298DA3DC5D",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=779A69920A4F8B46275B242C9C234728",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=83E6D73F002238010F87E71B39D4EA4F",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=8828F04808D410CED5F3477C530EBDD7",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=AA7322EC05177DFF8F76920A602DFA06",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=B13A5D4B76CF2F2631E675D4ACF66CD0",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=B94AAA3E71B687D5D3511EF214C8ABC3",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=C6E161E1FD161B033524825F54937C31",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=D8A966172C21BD0E8EAD5512F4DBE39F",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=DE4BF2F1E1F00C581983D7BFEBB007E9",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=E1E2047C8AEF45470E06876165761E1F",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=F1DFE869742195598E4F980E229DD50C",
+        "https://yz.nefu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1701911290&wbfileid=F8546EBB6209D93EA4C57B5BAB7F3409"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368097.dhtml",
@@ -9112,14 +9162,20 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 0,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 4,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "status": "notMatched"
-      }
+      },
+      "candidateSourceUrls": [
+        "http://yjsc.hitwh.edu.cn/2026/0720/c2084a216138/page.htm",
+        "http://yzb.hit.edu.cn/2026/0920/c22276a401841/page.htm",
+        "https://yzb.hit.edu.cn/2026/0908/c22278a401201/page.htm",
+        "https://yzb.hit.edu.cn/2026/0923/c22272a401971/page.htm"
+      ]
     },
     {
       "slug": "cn-2189",
@@ -9330,14 +9386,19 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "status": "notMatched"
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.gs.stu.edu.cn/list/11/post/b70c5001-c96f-45a4-8efc-cc1f015ed161",
+        "https://www.gs.stu.edu.cn/list/81/post/f01d4367-8904-4c4c-a856-c77ce45e4e86",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-3825",
