@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 288,
     "schoolsWithOfficialCandidates": 291,
     "currentListedDepartments": 3309,
-    "currentDepartmentsWithDates": 2322,
-    "confirmedRegistrationDeadlines": 2539,
+    "currentDepartmentsWithDates": 2335,
+    "confirmedRegistrationDeadlines": 2552,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2780,15 +2780,31 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10145",
         "departmentCount": 14
       },
-      "siteCandidates": 3,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 2,
+      "siteCandidates": 19,
+      "sitesChecked": 26,
+      "verifiedSchoolTimeItems": 9,
       "verifiedCurrentDepartments": 15,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 13,
       "candidateSourceUrls": [
         "http://yz.neu.edu.cn/2026/1103/c5945a482143/page.htm",
         "http://yz.neu.edu.cn/2026/1104/c5946a482160/page.htm",
-        "http://yz.neu.edu.cn/2026/1103/c5946a482142/page.htm"
+        "http://yz.neu.edu.cn/2026/1103/c5946a482142/page.htm",
+        "http://cos.neu.edu.cn/2026/1113/c11108a482897/page.htm",
+        "http://sba.neu.edu.cn/2026/1113/c11531a482878/page.htm",
+        "http://www.arts.neu.edu.cn/2026/1113/c9338a482886/page.htm",
+        "http://www.bmie.neu.edu.cn/2026/1114/c564a482924/page.htm",
+        "http://www.clhs.neu.edu.cn/2026/1113/c1950a482879/page.htm",
+        "http://www.cse.neu.edu.cn/2026/1117/c6274a483071/page.htm",
+        "http://www.ise.neu.edu.cn/2026/1113/c157a482883/page.htm",
+        "http://www.me.neu.edu.cn/2026/1113/c3402a482898/page.htm",
+        "http://www.mse.neu.edu.cn/2026/1113/c9489a482884/page.htm",
+        "http://www.rse.neu.edu.cn/2026/1113/c2147a482892/page.htm",
+        "http://www.som.neu.edu.cn/2026/1113/c10575a482906/page.htm",
+        "http://www.zitu.neu.edu.cn/2026/1113/c1036a482887/page.htm",
+        "https://yz.neu.edu.cn/2026/0721/c5945a458216/page.htm",
+        "https://yz.neu.edu.cn/2026/1103/c5945a482143/page.htm",
+        "https://yz.neu.edu.cn/2026/1103/c5945a482148/page.htm",
+        "https://yz.neu.edu.cn/_upload/article/files/4a/c1/a18ed9804069b36d460ba9896613/783007ed-0f94-4e02-a0e5-fcde2fc5f641.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368037.dhtml",
@@ -2847,14 +2863,15 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 13,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368098.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": []
     },
     {
       "slug": "cn-138",
@@ -8720,14 +8737,15 @@
         "departmentCount": 0
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367976.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": []
     },
     {
       "slug": "cn-592",
@@ -9079,13 +9097,16 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10054",
         "departmentCount": 12
       },
-      "siteCandidates": 1,
-      "sitesChecked": 2,
-      "verifiedSchoolTimeItems": 2,
+      "siteCandidates": 4,
+      "sitesChecked": 6,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 12,
       "departmentsWithDates": 12,
       "candidateSourceUrls": [
-        "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm"
+        "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm",
+        "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/0084ab76701c4a5aacfb8d6739798d9a.htm",
+        "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9ec73014b0ff497984400a736b142647.htm",
+        "https://yjsy.ncepu.edu.cn/zsxx/yjszsjz/fcc09a0f4ffa4940baf5a4d9b561976e.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367935.dhtml",
@@ -9685,13 +9706,14 @@
         "state": "unmatched"
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 12,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "status": "notMatched"
-      }
+      },
+      "candidateSourceUrls": []
     },
     {
       "slug": "cn-1457",
