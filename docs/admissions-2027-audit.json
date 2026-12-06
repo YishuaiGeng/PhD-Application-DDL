@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 290,
     "schoolsWithCurrentDates": 284,
     "schoolsWithOfficialCandidates": 289,
-    "currentListedDepartments": 3238,
-    "currentDepartmentsWithDates": 2276,
-    "confirmedRegistrationDeadlines": 2489,
+    "currentListedDepartments": 3254,
+    "currentDepartmentsWithDates": 2280,
+    "confirmedRegistrationDeadlines": 2490,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -121,11 +121,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10213",
         "departmentCount": 22
       },
-      "siteCandidates": 15,
-      "sitesChecked": 27,
+      "siteCandidates": 21,
+      "sitesChecked": 48,
       "verifiedSchoolTimeItems": 10,
-      "verifiedCurrentDepartments": 8,
-      "departmentsWithDates": 5,
+      "verifiedCurrentDepartments": 23,
+      "departmentsWithDates": 8,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368087.dhtml",
         "pagesChecked": 3
@@ -145,7 +145,13 @@
         "https://yzb.hit.edu.cn/2026/0908/c22278a401203/page.htm",
         "https://yzb.hit.edu.cn/2026/0908/c22282a401198/page.htm",
         "https://yzb.hit.edu.cn/2026/0920/c22276a401841/page.htm",
-        "https://yzb.hit.edu.cn/2026/0923/c22278a401971/page.htm"
+        "https://yzb.hit.edu.cn/2026/0923/c22278a401971/page.htm",
+        "http://hitee.hit.edu.cn/_upload/article/files/85/43/6c5445c04f11ac5490fa3e09bca4/266cd5f0-9fe3-4e7a-86a5-9613af7569c2.pdf",
+        "http://sa.hit.edu.cn/2026/1204/c6582a408826/page.htm",
+        "http://seie.hit.edu.cn/2026/1020/c17148a403070/page.htm",
+        "http://seie.hit.edu.cn/_upload/article/files/82/c3/344a414f4dba9b9cbc284744479c/1f1a089c-732b-4099-962a-f75671bafd0a.pdf",
+        "https://yzb.hit.edu.cn/2026/0820/c22282a399832/page.htm",
+        "https://yzb.hit.edu.cn/2026/0820/c22282a399833/page.htm"
       ]
     },
     {
@@ -2104,11 +2110,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10294",
         "departmentCount": 29
       },
-      "siteCandidates": 17,
-      "sitesChecked": 26,
+      "siteCandidates": 19,
+      "sitesChecked": 43,
       "verifiedSchoolTimeItems": 6,
-      "verifiedCurrentDepartments": 13,
-      "departmentsWithDates": 12,
+      "verifiedCurrentDepartments": 14,
+      "departmentsWithDates": 13,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368177.dhtml",
         "pagesChecked": 3
@@ -2130,7 +2136,9 @@
         "https://dlxy.hhu.edu.cn/_upload/article/files/11/c4/d879383540f0bf2ca56186d3c65e/20d02a9d-7955-4923-ab63-923d79412f32.pdf",
         "https://hhbs.hhu.edu.cn/_upload/article/files/ca/42/655c8769483892a6ac3c2f8aee4e/e7af6d62-8897-4fab-af4d-813033923f19.pdf",
         "https://ise.hhu.edu.cn/_upload/article/files/53/23/790fd92446a8a85f453c12eea011/772f84a5-23bc-4da1-ac9e-b63abed30f0d.pdf",
-        "https://mse.hhu.edu.cn/_upload/article/files/be/54/0ac6b3ff467f8e512b7689379d10/190f161a-839f-4995-8b2c-28b63f68c451.pdf"
+        "https://mse.hhu.edu.cn/_upload/article/files/be/54/0ac6b3ff467f8e512b7689379d10/190f161a-839f-4995-8b2c-28b63f68c451.pdf",
+        "https://xny.hhu.edu.cn/2026/0923/c17725a335340/page.htm",
+        "https://xny.hhu.edu.cn/_upload/article/files/a7/8a/c2bcad92494cbb8b5edcce07998a/e8031868-6427-4d38-bd80-fe25605639a3.pdf"
       ]
     },
     {
