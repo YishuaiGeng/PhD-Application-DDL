@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 210,
-    "schoolsWithCurrentDates": 196,
-    "schoolsWithOfficialCandidates": 209,
-    "currentListedDepartments": 2450,
-    "currentDepartmentsWithDates": 1706,
-    "confirmedRegistrationDeadlines": 1942,
+    "schoolsWithCurrentRecords": 214,
+    "schoolsWithCurrentDates": 200,
+    "schoolsWithOfficialCandidates": 213,
+    "currentListedDepartments": 2477,
+    "currentDepartmentsWithDates": 1733,
+    "confirmedRegistrationDeadlines": 1962,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -137,15 +137,41 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10710",
         "departmentCount": 20
       },
-      "siteCandidates": 0,
-      "sitesChecked": 8,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 24,
+      "sitesChecked": 32,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 16,
+      "departmentsWithDates": 16,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368566.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "http://qiche.chd.edu.cn/2026/0909/c8283a262572/page.htm",
+        "https://clxy.chd.edu.cn/info/1012/3082.htm",
+        "https://clxy.chd.edu.cn/info/1012/3083.htm",
+        "https://cmcs.chd.edu.cn/2026/0908/c8633a262563/page.htm",
+        "https://dcxy.chd.edu.cn/info/1053/8165.htm",
+        "https://dcxy.chd.edu.cn/info/1053/8177.htm",
+        "https://dsai.chd.edu.cn/info/1120/1538.htm",
+        "https://ec.chd.edu.cn/info/1043/2909.htm",
+        "https://esec.chd.edu.cn/info/1165/4035.htm",
+        "https://highway.chd.edu.cn/info/1014/24581.htm",
+        "https://highway.chd.edu.cn/info/1014/24585.htm",
+        "https://it.chd.edu.cn/info/1013/1932.htm",
+        "https://jzgc.chd.edu.cn/2026/0909/c7117a262573/page.htm",
+        "https://jzx.chd.edu.cn/2026/0909/c7743a262574/page.htm",
+        "https://ndxy.chd.edu.cn/info/1068/3554.htm",
+        "https://rwxy.chd.edu.cn/info/1061/3858.htm",
+        "https://wljtxy.chd.edu.cn/info/1076/2594.htm",
+        "https://ysxy.chd.edu.cn/2026/0908/c6228a262565/page.htm",
+        "https://ysxy.chd.edu.cn/2026/0920/c6228a262742/page.htm",
+        "https://yz.chsi.com.cn/tm/",
+        "https://yzb.chd.edu.cn/2026/0723/c2769a262101/page.htm",
+        "https://yzb.chd.edu.cn/2026/0908/c2769a262545/page.htm",
+        "https://yzb.chd.edu.cn/2026/0908/c2769a262562/page.htm",
+        "https://zyonline.chd.edu.cn/info/1111/93387.htm"
+      ]
     },
     {
       "slug": "cn-37",
@@ -942,15 +968,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10755",
         "departmentCount": 21
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368613.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://gs.xju.edu.cn/info/1102/4979.htm",
+        "https://gs.xju.edu.cn/info/1102/4981.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-75",
@@ -1850,15 +1881,28 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10285",
         "departmentCount": 30
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 11,
+      "sitesChecked": 21,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 5,
+      "departmentsWithDates": 5,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368179.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://chemistry.suda.edu.cn/df/8c/c16711a712588/page.htm",
+        "https://funsom.suda.edu.cn/ec/8f/c37015a715919/page.htm",
+        "https://funsom.suda.edu.cn/ec/90/c37015a715920/page.htm",
+        "https://future.suda.edu.cn/e0/25/c31968a712741/page.htm",
+        "https://physics.suda.edu.cn/da/e5/c32941a711397/page.htm",
+        "https://scst.suda.edu.cn/_upload/article/files/2b/4e/fe8db427462cabeccfce47c916a6/5f00df1d-87cb-46b0-817a-600236eff593.pdf",
+        "https://scst.suda.edu.cn/da/c4/c29557a711364/page.htm",
+        "https://yjs.suda.edu.cn/0e/73/c8386a724595/page.htm",
+        "https://yjs.suda.edu.cn/da/52/c8365a711250/page.htm",
+        "https://yjs.suda.edu.cn/e4/0c/c8365a713740/page.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-119",
@@ -4781,15 +4825,25 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10718",
         "departmentCount": 28
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 8,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 6,
+      "departmentsWithDates": 6,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368568.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "http://marxism.snnu.edu.cn/info/1062/16810.htm",
+        "http://maths.snnu.edu.cn/info/1041/19578.htm",
+        "http://www.wyxy.snnu.edu.cn/info/1140/16217.htm",
+        "https://edu.snnu.edu.cn/info/1070/18794.htm",
+        "https://geog.snnu.edu.cn/info/1054/15762.htm",
+        "https://wuli.snnu.edu.cn/info/1081/15270.htm",
+        "https://yz.chsi.com.cn/tm/",
+        "https://yz.snnu.edu.cn/info/1009/8261.htm"
+      ]
     },
     {
       "slug": "cn-335",
