@@ -51741,18 +51741,66 @@
     },
     "cn-270": {
       "notice": {
-        "title": "成都信息工程大学2027年博士研究生招生网上报名公告（第一批硕博连读报考）",
-        "url": "https://gs.cuit.edu.cn/info/1017/2139.htm"
+        "title": "成都信息工程大学2027年博士研究生招生简章",
+        "url": "https://gs.cuit.edu.cn/info/1018/2137.htm",
+        "publishedAt": "2026-11-13"
       },
       "windows": [
         {
-          "label": "第一批硕博连读网上报名",
+          "label": "第一批硕博连读研招网报名",
           "source": {
-            "title": "成都信息工程大学2027年博士研究生招生网上报名公告（第一批硕博连读报考）",
-            "url": "https://gs.cuit.edu.cn/info/1017/2139.htm"
+            "title": "成都信息工程大学2027年博士研究生第一批硕博连读报考公告",
+            "url": "https://gs.cuit.edu.cn/info/1017/2139.htm",
+            "publishedAt": "2026-11-16"
           },
           "start": "2026-11-17",
-          "end": "2026-11-30"
+          "end": "2026-11-30",
+          "note": "依次完成网上报名、缴费和材料上传。"
+        },
+        {
+          "label": "第一批硕博连读研招网缴费",
+          "source": {
+            "title": "成都信息工程大学2027年博士研究生第一批硕博连读报考公告",
+            "url": "https://gs.cuit.edu.cn/info/1017/2139.htm",
+            "publishedAt": "2026-11-16"
+          },
+          "start": "2026-11-17",
+          "end": "2026-11-30",
+          "kind": "payment",
+          "note": "通过研招网缴纳报名费 180 元。"
+        },
+        {
+          "label": "第一批硕博连读网报附加材料上传",
+          "source": {
+            "title": "成都信息工程大学2027年博士研究生第一批硕博连读报考公告",
+            "url": "https://gs.cuit.edu.cn/info/1017/2139.htm",
+            "publishedAt": "2026-11-16"
+          },
+          "start": "2026-11-17",
+          "end": "2026-11-30",
+          "kind": "materials",
+          "note": "按公告扫描材料，作为研招网附加材料上传。"
+        },
+        {
+          "label": "第一批硕博连读纸质材料寄送",
+          "source": {
+            "title": "成都信息工程大学2027年博士研究生第一批硕博连读报考公告",
+            "url": "https://gs.cuit.edu.cn/info/1017/2139.htm",
+            "publishedAt": "2026-11-16"
+          },
+          "end": "2026-12-10",
+          "kind": "materials",
+          "note": "公告要求在 12 月 10 日前将纸质材料寄送至报考学院。"
+        },
+        {
+          "label": "第二批学术学位博士报名预告",
+          "source": {
+            "title": "成都信息工程大学2027年博士研究生招生简章",
+            "url": "https://gs.cuit.edu.cn/info/1018/2137.htm",
+            "publishedAt": "2026-11-13"
+          },
+          "note": "简章安排在 2027 年 2 至 4 月，适用于硕博连读、申请考核和普通招考。具体日期以学校及学院通知为准。",
+          "tentative": true
         }
       ],
       "departments": []
@@ -59723,10 +59771,56 @@
           "label": "第一批硕博连读网上报名",
           "source": {
             "title": "西南林业大学2027年博士研究生招生章程",
-            "url": "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf"
+            "url": "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf",
+            "publishedAt": "2026-11-19"
           },
           "start": "2026-11-20T09:00:00+08:00",
-          "end": "2026-11-30T17:00:00+08:00"
+          "end": "2026-11-30T17:00:00+08:00",
+          "note": "在西南林业大学博士招生系统办理。"
+        },
+        {
+          "label": "第一批硕博连读网上缴费",
+          "source": {
+            "title": "西南林业大学2027年博士研究生招生章程",
+            "url": "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf",
+            "publishedAt": "2026-11-19"
+          },
+          "start": "2026-11-20T09:00:00+08:00",
+          "end": "2026-11-30T17:00:00+08:00",
+          "kind": "payment",
+          "note": "网上缴纳 135 元。"
+        },
+        {
+          "label": "第一批硕博连读材料上传",
+          "source": {
+            "title": "西南林业大学2027年博士研究生招生章程",
+            "url": "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf",
+            "publishedAt": "2026-11-19"
+          },
+          "start": "2026-11-20T09:00:00+08:00",
+          "end": "2026-11-30T17:00:00+08:00",
+          "kind": "materials",
+          "note": "在校内报名系统上传章程要求的电子材料。"
+        },
+        {
+          "label": "第一批硕博连读纸质材料递交",
+          "source": {
+            "title": "西南林业大学2027年博士研究生招生章程",
+            "url": "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf",
+            "publishedAt": "2026-11-19"
+          },
+          "kind": "materials",
+          "note": "四份纸质材料按章程交至报考学院，或通过中国邮政 EMS 邮寄。院系收件安排见实施细则。"
+        },
+        {
+          "label": "第一批硕博连读院系复试",
+          "source": {
+            "title": "西南林业大学2027年博士研究生招生章程",
+            "url": "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf",
+            "publishedAt": "2026-11-19"
+          },
+          "kind": "review",
+          "note": "由报考学院依各自实施细则组织复试和面试，具体场次见院系通知。"
         },
         {
           "label": "后续批次报名预告",
@@ -59741,7 +59835,8 @@
       "departments": [],
       "notice": {
         "title": "西南林业大学2027年博士研究生招生章程",
-        "url": "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf"
+        "url": "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf",
+        "publishedAt": "2026-11-19"
       }
     },
     "cn-351": {
@@ -76465,13 +76560,105 @@
     "cn-573": {
       "windows": [
         {
-          "label": "申请考核网上报名、缴费及材料提交",
+          "label": "申请考核校内系统网上报名",
+          "source": {
+            "title": "北京协和医学院2027年申请考核博士网上报名提示",
+            "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2306.htm"
+          },
           "start": "2026-11-10T10:00:00+08:00",
           "end": "2026-12-10T10:00:00+08:00",
+          "note": "在北京协和医学院研究生招生网办理，网报前核对招生专业及导师。"
+        },
+        {
+          "label": "申请考核网上缴费",
           "source": {
             "title": "北京协和医学院2027年申请考核博士研究生招生简章",
             "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2301.htm"
-          }
+          },
+          "start": "2026-11-10T10:00:00+08:00",
+          "end": "2026-12-10T10:00:00+08:00",
+          "kind": "payment",
+          "note": "须在网报结束前在线缴纳 200 元。"
+        },
+        {
+          "label": "申请考核报考材料电子版上传",
+          "source": {
+            "title": "北京协和医学院2027年申请考核博士网上报名提示",
+            "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2306.htm"
+          },
+          "start": "2026-11-10T10:00:00+08:00",
+          "end": "2026-12-10T10:00:00+08:00",
+          "kind": "materials",
+          "note": "在报名系统提交电子版或扫描件，须于 12 月 10 日 10:00 前完成。"
+        },
+        {
+          "label": "申请考核博士招生专业目录",
+          "source": {
+            "title": "北京协和医学院2027年申请考核博士研究生招生专业目录及导师",
+            "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2302.htm"
+          },
+          "kind": "system",
+          "note": "报考专业、方向和导师见正式目录。"
+        },
+        {
+          "label": "申请考核笔试及面试",
+          "source": {
+            "title": "北京协和医学院2027年申请考核博士研究生招生简章",
+            "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2301.htm"
+          },
+          "kind": "review",
+          "note": "学校按各学科专业和方向组织笔试与面试，具体日期和实施办法于复试前公布。"
+        },
+        {
+          "label": "协和医班博士网上报名",
+          "source": {
+            "title": "北京协和医学院2027年协和医班博士网上报名提示",
+            "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2309.htm"
+          },
+          "start": "2026-11-10T10:00:00+08:00",
+          "end": "2026-12-10T10:00:00+08:00",
+          "note": "临床医学培养模式改革试点班。按提示选择不区分院系所（000）、临床医学（105100）及相应研究方向。"
+        },
+        {
+          "label": "协和医班报名费网上缴纳",
+          "source": {
+            "title": "北京协和医学院2027年临床医学专业培养模式改革试点班招生简章",
+            "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2304.htm"
+          },
+          "start": "2026-11-10T10:00:00+08:00",
+          "end": "2026-12-10T10:00:00+08:00",
+          "kind": "payment",
+          "note": "报名期间在线缴纳 200 元。"
+        },
+        {
+          "label": "协和医班报考材料网上上传",
+          "source": {
+            "title": "北京协和医学院2027年协和医班博士网上报名提示",
+            "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2309.htm"
+          },
+          "start": "2026-11-10T10:00:00+08:00",
+          "end": "2026-12-10T10:00:00+08:00",
+          "kind": "materials",
+          "note": "按试点班报名提示提交电子材料，并在报名截止前完成系统流程。"
+        },
+        {
+          "label": "协和医班推荐书发送",
+          "source": {
+            "title": "北京协和医学院2027年临床医学专业培养模式改革试点班招生简章",
+            "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2304.htm"
+          },
+          "end": "2026-12-10T10:00:00+08:00",
+          "kind": "materials",
+          "note": "推荐人须在截止前将已签名的推荐书电子版或纸质版扫描件发送至试点班指定邮箱。"
+        },
+        {
+          "label": "协和医班博士复试",
+          "source": {
+            "title": "北京协和医学院2027年临床医学专业培养模式改革试点班招生简章",
+            "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2304.htm"
+          },
+          "kind": "review",
+          "note": "简章安排中文笔试、多站考试和专家组面试。以学校公布的复试日期及场次为准。"
         }
       ],
       "departments": [],
@@ -76539,30 +76726,88 @@
     "cn-581": {
       "windows": [
         {
-          "label": "普通招考研招网报名及缴费",
+          "label": "申请考核研招网报名",
           "source": {
             "title": "外交学院2027年博士研究生招生章程",
-            "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm"
+            "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
+            "publishedAt": "2026-11-23"
           },
           "start": "2026-11-25T00:00:00+08:00",
           "end": "2026-12-26T00:00:00+08:00",
-          "note": "章程所列截止时间为 12 月 25 日 24:00。"
+          "note": "章程所列截止时刻为北京时间 12 月 25 日 24:00。"
         },
         {
-          "label": "普通招考纸质材料寄达截止",
+          "label": "申请考核网上缴费",
           "source": {
             "title": "外交学院2027年博士研究生招生章程",
-            "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm"
+            "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
+            "publishedAt": "2026-11-23"
+          },
+          "start": "2026-11-25T00:00:00+08:00",
+          "end": "2026-12-26T00:00:00+08:00",
+          "kind": "payment",
+          "note": "在研招网缴纳 200 元后取得报名号。"
+        },
+        {
+          "label": "申请考核纸质材料寄达截止",
+          "source": {
+            "title": "外交学院2027年博士研究生招生章程",
+            "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
+            "publishedAt": "2026-11-23"
           },
           "end": "2026-12-31",
           "kind": "materials",
-          "note": "以签收时间为准。"
+          "note": "须用顺丰快递寄至外交学院研招办。含 12 月 31 日，以签收日期为准。"
+        },
+        {
+          "label": "申请考核材料审核结果",
+          "source": {
+            "title": "外交学院2027年博士研究生招生章程",
+            "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
+            "publishedAt": "2026-11-23"
+          },
+          "kind": "review",
+          "note": "合格名单预计于 2027 年 1 月下旬在研究生部网站公布。",
+          "tentative": true
+        },
+        {
+          "label": "申请考核线下初试",
+          "source": {
+            "title": "外交学院2027年博士研究生招生专业目录",
+            "url": "https://yjsb.cfau.edu.cn/docs/2026-11/3a7f7cc9164e40728195a03682e80f00.pdf",
+            "publishedAt": "2026-11-23"
+          },
+          "kind": "review",
+          "note": "章程拟于 2027 年 3 月中上旬进行，具体时间、地点另行通知。按目录核对外国语、政治学基础及专业课。",
+          "tentative": true
+        },
+        {
+          "label": "申请考核综合面试",
+          "source": {
+            "title": "外交学院2027年博士研究生招生章程",
+            "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
+            "publishedAt": "2026-11-23"
+          },
+          "kind": "review",
+          "note": "章程拟于 2027 年 4 月中下旬进行，包含外语口试及专业面试。日期和地点另行通知。",
+          "tentative": true
+        },
+        {
+          "label": "硕博连读院系选拔安排",
+          "source": {
+            "title": "外交学院2027年博士研究生招生章程",
+            "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
+            "publishedAt": "2026-11-23"
+          },
+          "kind": "system",
+          "note": "根据当年硕博连读选拔通知及院系所规定办理。"
         }
       ],
       "departments": [],
       "notice": {
         "title": "外交学院2027年博士研究生招生章程",
-        "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm"
+        "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
+        "publishedAt": "2026-11-23"
       }
     },
     "cn-584": {

@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 297,
     "currentListedDepartments": 3361,
     "currentDepartmentsWithDates": 2679,
-    "confirmedRegistrationDeadlines": 3031,
+    "confirmedRegistrationDeadlines": 3032,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -4683,15 +4683,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10621",
         "departmentCount": 1
       },
-      "siteCandidates": 3,
-      "sitesChecked": 6,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 2,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368483.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://gs.cuit.edu.cn/info/1017/2139.htm",
+        "https://gs.cuit.edu.cn/info/1018/2137.htm"
+      ]
     },
     {
       "slug": "cn-271",
@@ -5687,9 +5691,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10677",
         "departmentCount": 6
       },
-      "siteCandidates": 5,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 2,
+      "siteCandidates": 6,
+      "sitesChecked": 14,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -5697,7 +5701,8 @@
         "https://yjsy.swfu.edu.cn/info/1522/14386.htm",
         "https://yjsy.swfu.edu.cn/info/1171/14366.htm",
         "https://yjsy.swfu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146653252&wbfileid=DE993C8B4907FB3B22456ED806E3A1C5",
-        "https://yjsy.swfu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146653252&wbfileid=562ABEA64916555D5A048B704FC33567"
+        "https://yjsy.swfu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146653252&wbfileid=562ABEA64916555D5A048B704FC33567",
+        "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368516.dhtml",
@@ -8686,13 +8691,17 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10023",
         "departmentCount": 1
       },
-      "siteCandidates": 1,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 5,
+      "sitesChecked": 16,
+      "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
-        "https://graduate.pumc.edu.cn/zsw/info/1013/2301.htm"
+        "https://graduate.pumc.edu.cn/zsw/info/1013/2301.htm",
+        "https://graduate.pumc.edu.cn/zsw/info/1013/2302.htm",
+        "https://graduate.pumc.edu.cn/zsw/info/1013/2304.htm",
+        "https://graduate.pumc.edu.cn/zsw/info/1013/2306.htm",
+        "https://graduate.pumc.edu.cn/zsw/info/1013/2309.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367867.dhtml",
@@ -8749,18 +8758,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10040",
         "departmentCount": 3
       },
-      "siteCandidates": 1,
-      "sitesChecked": 4,
-      "verifiedSchoolTimeItems": 2,
+      "siteCandidates": 2,
+      "sitesChecked": 7,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
-        "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm"
+        "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
+        "https://yjsb.cfau.edu.cn/docs/2026-11/3a7f7cc9164e40728195a03682e80f00.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367887.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "当年招生章程将 11 月起报名的批次列在申请考核条下，已据此修正报名标签。目录按专业列出五组招生方向，没有院系代码栏。"
     },
     {
       "slug": "cn-584",
