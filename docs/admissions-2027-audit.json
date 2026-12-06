@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 292,
     "schoolsWithCurrentDates": 288,
     "schoolsWithOfficialCandidates": 291,
-    "currentListedDepartments": 3328,
-    "currentDepartmentsWithDates": 2630,
-    "confirmedRegistrationDeadlines": 2988,
+    "currentListedDepartments": 3342,
+    "currentDepartmentsWithDates": 2644,
+    "confirmedRegistrationDeadlines": 3001,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -106,13 +106,14 @@
         "departmentCount": 19
       },
       "siteCandidates": 4,
-      "sitesChecked": 10,
+      "sitesChecked": 15,
       "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "candidateSourceUrls": [
         "https://grs.dlmu.edu.cn/info/1103/34851.htm",
-        "https://grs.dlmu.edu.cn/info/1103/34861.htm"
+        "https://grs.dlmu.edu.cn/info/1103/34861.htm",
+        "https://nvc.dlmu.edu.cn/info/1049/13383.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368030.dhtml",
@@ -7161,15 +7162,23 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10460",
         "departmentCount": 11
       },
-      "siteCandidates": 3,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 6,
+      "sitesChecked": 17,
+      "verifiedSchoolTimeItems": 8,
+      "verifiedCurrentDepartments": 13,
+      "departmentsWithDates": 13,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368318.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "http://smpe.hpu.edu.cn/info/1122/8530.htm",
+        "http://www6.hpu.edu.cn/safe/info/1033/5085.htm",
+        "https://adge.hpu.edu.cn/info/1030/14587.htm",
+        "https://adge.hpu.edu.cn/info/1031/14531.htm",
+        "https://adge.hpu.edu.cn/info/1031/14557.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-464",
