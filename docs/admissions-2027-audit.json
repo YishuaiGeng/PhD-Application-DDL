@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 290,
     "schoolsWithCurrentDates": 284,
     "schoolsWithOfficialCandidates": 289,
-    "currentListedDepartments": 3182,
-    "currentDepartmentsWithDates": 2225,
-    "confirmedRegistrationDeadlines": 2456,
+    "currentListedDepartments": 3212,
+    "currentDepartmentsWithDates": 2254,
+    "confirmedRegistrationDeadlines": 2487,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -383,18 +383,35 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10532",
         "departmentCount": 28
       },
-      "siteCandidates": 2,
-      "sitesChecked": 12,
+      "siteCandidates": 19,
+      "sitesChecked": 31,
       "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 15,
+      "departmentsWithDates": 15,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368380.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "https://gra.hnu.edu.cn/info/1075/10560.htm",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "http://arch.hnu.edu.cn/__local/0/7D/3C/96DB86E5E77F31A40B4B49A3F78_FAD042DF_3B3F7.pdf",
+        "http://bio.hnu.edu.cn/info/1285/8201.htm",
+        "http://cet.hnu.edu.cn/info/1141/20264.htm",
+        "http://clxy.hnu.edu.cn/info/1047/7358.htm",
+        "http://csee.hnu.edu.cn/info/1037/14230.htm",
+        "http://edu.hnu.edu.cn/info/1151/5943.htm",
+        "http://ee.hnu.edu.cn/info/1083/75364.htm",
+        "http://jt.hnu.edu.cn/info/1089/9178.htm",
+        "http://law.hnu.edu.cn/info/1199/19861.htm",
+        "http://marx.hnu.edu.cn/info/1034/3728.htm",
+        "http://math.hnu.edu.cn/__local/F/E1/E8/4448A2619EC4D9E6D3A55EE4F5E_A5FD7491_2D2E4.pdf",
+        "http://robotics.hnu.edu.cn/info/1208/4169.htm",
+        "http://robotics.hnu.edu.cn/info/1208/4177.htm",
+        "http://wxy.hnu.edu.cn/info/1041/5900.htm",
+        "http://xinwen.hnu.edu.cn/info/1212/9061.htm",
+        "http://xinwen.hnu.edu.cn/info/1242/9053.htm",
+        "https://eeit.hnu.edu.cn/info/1184/11049.htm"
       ]
     },
     {
@@ -761,11 +778,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10701",
         "departmentCount": 15
       },
-      "siteCandidates": 8,
-      "sitesChecked": 20,
-      "verifiedSchoolTimeItems": 9,
-      "verifiedCurrentDepartments": 4,
-      "departmentsWithDates": 4,
+      "siteCandidates": 14,
+      "sitesChecked": 30,
+      "verifiedSchoolTimeItems": 16,
+      "verifiedCurrentDepartments": 16,
+      "departmentsWithDates": 16,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368557.dhtml",
         "pagesChecked": 3
@@ -778,7 +795,13 @@
         "https://gr.xidian.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1281831001&wbfileid=4C3AE26037E6E6D3AE0AFE2A47759B6E",
         "https://gr.xidian.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1281831001&wbfileid=7A3166DD4B47197DB05DC3C09C5DDD37",
         "https://gr.xidian.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1281831001&wbfileid=AB00FC8DD1F5C6A1BA73E37105C34CC1",
-        "https://gr.xidian.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1281831001&wbfileid=D97074B866729F22C0243BFA36708963"
+        "https://gr.xidian.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1281831001&wbfileid=D97074B866729F22C0243BFA36708963",
+        "http://math.xidian.edu.cn/info/1020/24272.htm",
+        "https://gr.xidian.edu.cn/info/1075/21754.htm",
+        "https://gr.xidian.edu.cn/info/1075/21774.htm",
+        "https://ncee.xidian.edu.cn/info/1111/4371.htm",
+        "https://ncee.xidian.edu.cn/info/1111/4401.htm",
+        "https://ncstatic.clewm.net/rsrc/2026/1203/16/7bab41f3a6dd4064985ccc67c0ef6d8f.pdf"
       ]
     },
     {
@@ -1862,11 +1885,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10290",
         "departmentCount": 18
       },
-      "siteCandidates": 1,
-      "sitesChecked": 14,
+      "siteCandidates": 4,
+      "sitesChecked": 18,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 3,
+      "departmentsWithDates": 2,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368184.dhtml",
         "pagesChecked": 3
@@ -1874,7 +1897,10 @@
       "reviewNote": "已核对研招网招生单位代码 10290 及徐州校本部博士招生栏目。北京校区 2027 年招生简章归招生单位代码 11413，徐州校本部 2027 年简章待核实。",
       "schoolAdmissionsIndex": "https://yz.cumt.edu.cn/index/bszs.htm",
       "candidateSourceUrls": [
-        "https://gs.cumt.edu.cn/info/1060/4370.htm"
+        "https://gs.cumt.edu.cn/info/1060/4370.htm",
+        "http://see.cumt.edu.cn/__local/E/88/65/9DA7E48CF0A76B897E034BC35B7_9387F82A_21382.pdf",
+        "https://energy.cumt.edu.cn/__local/6/02/AB/2B0FD2815BD74DFE20AC5A07D45_EADA0BD1_184EF.pdf",
+        "https://ncee.cumt.edu.cn/info/1016/1513.htm"
       ]
     },
     {
