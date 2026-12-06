@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 295,
-    "schoolsWithCurrentDates": 291,
-    "schoolsWithOfficialCandidates": 294,
-    "currentListedDepartments": 3349,
-    "currentDepartmentsWithDates": 2667,
-    "confirmedRegistrationDeadlines": 3019,
+    "schoolsWithCurrentRecords": 297,
+    "schoolsWithCurrentDates": 292,
+    "schoolsWithOfficialCandidates": 296,
+    "currentListedDepartments": 3353,
+    "currentDepartmentsWithDates": 2671,
+    "confirmedRegistrationDeadlines": 3024,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -5881,15 +5881,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10708",
         "departmentCount": 11
       },
-      "siteCandidates": 0,
-      "sitesChecked": 5,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 4,
+      "departmentsWithDates": 4,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368562.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.gaodun.com/shenbo/1799198.html",
+        "https://yjszs.sust.edu.cn/info/1007/4309.htm"
+      ],
+      "reviewNote": "研究生招生信息网原文已定位，请求返回 403。本次日期和四个专业学位招生院系来自转载全文及其明确列出的招生表。招生单位代码 10708 的研招网公开目录仍为上一年度。2027 年学术学位招生待核实。"
     },
     {
       "slug": "cn-358",
@@ -7434,15 +7439,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10731",
         "departmentCount": 9
       },
-      "siteCandidates": 0,
-      "sitesChecked": 2,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 8,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368588.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://3g.163.com/dy/article/LDDLD1EC0516ARVT.html"
+      ],
+      "reviewNote": "已查看招生单位代码 10731 的研招网公开目录及校级章程转载。保留章程公布的月份及公开招考条件，校方原文、分院系目录及准确报名日仍待核实。"
     },
     {
       "slug": "cn-488",
