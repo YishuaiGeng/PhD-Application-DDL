@@ -76183,6 +76183,1758 @@
         }
       ],
       "departments": []
+    },
+    "cn-76": {
+      "notice": {
+        "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+        "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+        "publishedAt": "2026-10-21"
+      },
+      "windows": [
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "学校公示核实 22 个有拟录取结果的直博招生院系，院系预报名和复试按各自通知办理。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "材料基因组工程研究院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+            "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+            "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "name": "材料科学与工程学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+            "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+            "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "name": "管理学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+            "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+            "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "name": "环境与化学工程学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            },
+            {
+              "label": "直博校内预报名及材料提交",
+              "source": {
+                "title": "上海大学环境与化学工程学院2027年推免招生及复试安排",
+                "url": "https://ece.shu.edu.cn/info/1147/89934.htm"
+              },
+              "end": "2026-09-20T16:00:00+08:00",
+              "note": "按院系要求在学校推免生预报名系统填报并提交材料。"
+            },
+            {
+              "label": "直博院系分批复试",
+              "source": {
+                "title": "上海大学环境与化学工程学院2027年推免招生及复试安排",
+                "url": "https://ece.shu.edu.cn/info/1147/89934.htm"
+              },
+              "start": "2026-09-23",
+              "kind": "review",
+              "note": "主要面向未参加校内预报名并在国家系统开放后报名的考生。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "上海大学环境与化学工程学院2027年推免招生及复试安排",
+            "url": "https://ece.shu.edu.cn/info/1147/89934.htm"
+          }
+        },
+        {
+          "name": "机电工程与自动化学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+            "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+            "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "name": "计算机工程与科学学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+            "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+            "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "name": "经济学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+            "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+            "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "name": "理学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+            "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+            "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "name": "力学与工程科学学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+            "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+            "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            },
+            {
+              "label": "直博校内预报名及材料提交",
+              "source": {
+                "title": "上海大学马克思主义学院2027年推免招生及复试安排",
+                "url": "https://mkszyxy.shu.edu.cn/info/1129/81494.htm"
+              },
+              "end": "2026-09-20T16:00:00+08:00",
+              "note": "按院系要求在学校推免生预报名系统填报并提交材料。"
+            },
+            {
+              "label": "直博院系分批复试",
+              "source": {
+                "title": "上海大学马克思主义学院2027年推免招生及复试安排",
+                "url": "https://mkszyxy.shu.edu.cn/info/1129/81494.htm"
+              },
+              "start": "2026-09-17",
+              "kind": "review",
+              "note": "分批进行，实际场次以学院通知为准。"
+            }
+          ],
+          "source": {
+            "title": "上海大学马克思主义学院2027年推免招生及复试安排",
+            "url": "https://mkszyxy.shu.edu.cn/info/1129/81494.htm"
+          }
+        },
+        {
+          "name": "上海电影学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            },
+            {
+              "label": "直博院系分批复试",
+              "source": {
+                "title": "上海大学上海电影学院2027年推免招生及复试安排",
+                "url": "https://sfa.shu.edu.cn/info/1212/44024.htm"
+              },
+              "start": "2026-09-20",
+              "end": "2026-09-23",
+              "kind": "review",
+              "note": "学院在此期间分批组织，按学院通知参加。"
+            }
+          ],
+          "source": {
+            "title": "上海大学上海电影学院2027年推免招生及复试安排",
+            "url": "https://sfa.shu.edu.cn/info/1212/44024.htm"
+          }
+        },
+        {
+          "name": "上海美术学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            },
+            {
+              "label": "直博院系分批复试",
+              "source": {
+                "title": "上海大学上海美术学院2027年推免招生及复试安排",
+                "url": "https://safa.shu.edu.cn/__local/A/98/5D/AC5EF0F62C5F0A04333EC471258_D8C115CB_17AF4.pdf"
+              },
+              "start": "2026-09-19",
+              "kind": "review",
+              "note": "按学院通知参加具体场次。"
+            }
+          ],
+          "source": {
+            "title": "上海大学上海美术学院2027年推免招生及复试安排",
+            "url": "https://safa.shu.edu.cn/__local/A/98/5D/AC5EF0F62C5F0A04333EC471258_D8C115CB_17AF4.pdf"
+          }
+        },
+        {
+          "name": "社会学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            },
+            {
+              "label": "直博院系分批复试",
+              "source": {
+                "title": "上海大学社会学院2027年推免招生及复试安排",
+                "url": "https://sociology.shu.edu.cn/info/1091/43648.htm"
+              },
+              "end": "2026-09-23",
+              "kind": "review",
+              "note": "校方表述为 9 月 23 日前，各专业的具体面试时间见学院通知。"
+            }
+          ],
+          "source": {
+            "title": "上海大学社会学院2027年推免招生及复试安排",
+            "url": "https://sociology.shu.edu.cn/info/1091/43648.htm"
+          }
+        },
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            },
+            {
+              "label": "直博校内预报名及材料提交",
+              "source": {
+                "title": "上海大学生命科学学院2027年推免招生及复试安排",
+                "url": "https://bio.shu.edu.cn/__local/6/4F/61/24F04D1AB14AA25BB33FB555ED0_A198BE87_2A007.pdf"
+              },
+              "end": "2026-09-20T16:00:00+08:00",
+              "note": "按院系要求在学校推免生预报名系统填报并提交材料。"
+            }
+          ],
+          "source": {
+            "title": "上海大学生命科学学院2027年推免招生及复试安排",
+            "url": "https://bio.shu.edu.cn/__local/6/4F/61/24F04D1AB14AA25BB33FB555ED0_A198BE87_2A007.pdf"
+          }
+        },
+        {
+          "name": "通信与信息工程学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+            "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+            "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "name": "外国语学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+            "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+            "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "name": "微电子学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+            "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+            "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "name": "未来技术学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            },
+            {
+              "label": "直博校内预报名及材料提交",
+              "source": {
+                "title": "上海大学未来技术学院2027年推免招生及复试安排",
+                "url": "https://ai.shu.edu.cn/__local/0/64/A1/83B00D6CA8890F535704B3698B2_AB9621FA_27D5C.pdf"
+              },
+              "end": "2026-09-17T00:00:00+08:00",
+              "note": "按院系要求在学校推免生预报名系统填报并提交材料。院系方案写明 9 月 16 日晚上 12 点前。"
+            }
+          ],
+          "source": {
+            "title": "上海大学未来技术学院2027年推免招生及复试安排",
+            "url": "https://ai.shu.edu.cn/__local/0/64/A1/83B00D6CA8890F535704B3698B2_AB9621FA_27D5C.pdf"
+          }
+        },
+        {
+          "name": "文化遗产与信息管理学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+            "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+            "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "name": "文学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+            "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+            "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "name": "新闻传播学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "上海大学2027年接收推荐免试攻读研究生拟录取公示",
+            "url": "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+            "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "name": "卓越工程师学院",
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            },
+            {
+              "label": "直博远程复试",
+              "source": {
+                "title": "上海大学卓越工程师学院2027年接收推免（含直博生）实施办法",
+                "url": "https://zhgy.shu.edu.cn/info/1361/2961.htm"
+              },
+              "kind": "review",
+              "note": "具体时间按学院通知。"
+            }
+          ],
+          "source": {
+            "title": "上海大学卓越工程师学院2027年接收推免（含直博生）实施办法",
+            "url": "https://zhgy.shu.edu.cn/info/1361/2961.htm"
+          }
+        }
+      ]
+    },
+    "cn-142": {
+      "notice": {
+        "title": "东北师范大学2027年博士研究生招生章程",
+        "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+      },
+      "windows": [
+        {
+          "label": "普通招考第一批网上报名",
+          "source": {
+            "title": "东北师范大学2027年博士研究生招生章程",
+            "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+          },
+          "start": "2026-11-06T09:00:00+08:00",
+          "end": "2026-11-26T15:00:00+08:00",
+          "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+        },
+        {
+          "label": "普通招考第一批报名费支付",
+          "source": {
+            "title": "东北师范大学2027年博士研究生招生章程",
+            "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+          },
+          "start": "2026-11-06T09:00:00+08:00",
+          "end": "2026-11-26T15:00:00+08:00",
+          "kind": "payment",
+          "note": "在学校报名系统缴费 200 元。"
+        },
+        {
+          "label": "普通招考第二批报名",
+          "source": {
+            "title": "东北师范大学2027年博士研究生招生章程",
+            "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+          },
+          "note": "学校章程安排在 2027 年春季学期，适用于教育学部教育博士、部分普通非专项计划和专项计划。"
+        },
+        {
+          "label": "硕博连读网上完善信息",
+          "source": {
+            "title": "东北师范大学2027年博士研究生招生章程",
+            "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+          },
+          "note": "具体时间等学校通知。"
+        },
+        {
+          "label": "直博校内系统报名及上传材料开始",
+          "source": {
+            "title": "东北师范大学2027年推荐免试攻读研究生招生录取工作办法",
+            "url": "https://yjsy.nenu.edu.cn/info/1211/10827.htm"
+          },
+          "start": "2026-09-08",
+          "note": "各院系分别设置开放和截止时间。按校方要求上传专家推荐信、个人陈述等材料。"
+        },
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "学校办法要求在本校工作时限内完成相关手续。"
+        },
+        {
+          "label": "学校完成接收直博工作",
+          "source": {
+            "title": "东北师范大学2027年推荐免试攻读研究生招生录取工作办法",
+            "url": "https://yjsy.nenu.edu.cn/info/1211/10827.htm"
+          },
+          "end": "2026-10-09",
+          "kind": "system",
+          "note": "学校须在 10 月 9 日之前完成接收工作。考生确认时限按系统通知。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "教育学部",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考第一批申请材料提交",
+              "source": {
+                "title": "东北师范大学教育学部学术型博士2027年博士研究生申请考核实施细则",
+                "url": "https://edu.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1287844595&wbfileid=8A12266D956EE19A165FC310B4FE303B"
+              },
+              "end": "2026-11-27",
+              "kind": "materials",
+              "note": "将装订好的纸质材料寄送学部，学校章程内教育博士属下一批次。"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "东北师范大学教育学部学术型博士2027年博士研究生申请考核实施细则",
+                "url": "https://edu.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1287844595&wbfileid=8A12266D956EE19A165FC310B4FE303B"
+              },
+              "kind": "review",
+              "note": "以学院的具体考核通知为准。"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学教育学部学术型博士2027年博士研究生申请考核实施细则",
+            "url": "https://edu.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1287844595&wbfileid=8A12266D956EE19A165FC310B4FE303B"
+          },
+          "code": "101"
+        },
+        {
+          "name": "政法学院",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考第一批申请材料提交",
+              "source": {
+                "title": "东北师范大学政法学院2027年博士研究生申请考核实施细则",
+                "url": "https://zf.nenu.edu.cn/info/1063/10218.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "按学院要求寄送或现场提交纸质材料。"
+            },
+            {
+              "label": "普通招考报到及身份核验",
+              "source": {
+                "title": "东北师范大学政法学院2027年博士研究生综合考核流程",
+                "url": "https://zf.nenu.edu.cn/info/1063/10698.htm"
+              },
+              "start": "2026-12-16T08:30:00+08:00",
+              "end": "2026-12-16T08:50:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考专业素质考核（笔试）",
+              "source": {
+                "title": "东北师范大学政法学院2027年博士研究生综合考核流程",
+                "url": "https://zf.nenu.edu.cn/info/1063/10698.htm"
+              },
+              "start": "2026-12-16T09:00:00+08:00",
+              "end": "2026-12-16T11:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考综合素质面试",
+              "source": {
+                "title": "东北师范大学政法学院2027年博士研究生综合考核流程",
+                "url": "https://zf.nenu.edu.cn/info/1063/10698.htm"
+              },
+              "start": "2026-12-16T13:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学政法学院2027年博士研究生申请考核实施细则",
+            "url": "https://zf.nenu.edu.cn/info/1063/10218.htm"
+          },
+          "code": "102"
+        },
+        {
+          "name": "经济与管理学院",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考第一批申请材料提交",
+              "source": {
+                "title": "东北师范大学经济与管理学院2027年博士研究生申请考核实施细则",
+                "url": "https://bs.nenu.edu.cn/info/1383/8793.htm"
+              },
+              "end": "2026-12-03T17:00:00+08:00",
+              "kind": "materials",
+              "note": "寄送纸质申请材料，同时将 PDF 版按要求发送至学院邮箱。"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "东北师范大学经济与管理学院2027年博士研究生申请考核实施细则",
+                "url": "https://bs.nenu.edu.cn/info/1383/8793.htm"
+              },
+              "kind": "review",
+              "note": "以学院的具体考核通知为准。"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学经济与管理学院2027年博士研究生申请考核实施细则",
+            "url": "https://bs.nenu.edu.cn/info/1383/8793.htm"
+          },
+          "code": "103"
+        },
+        {
+          "name": "外国语学院",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考第一批申请材料提交",
+              "source": {
+                "title": "东北师范大学外国语学院2027年博士研究生申请考核实施细则",
+                "url": "https://wy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1496403175&wbfileid=93682713136E244855390B010646DBB6"
+              },
+              "end": "2026-12-03T10:00:00+08:00",
+              "kind": "materials",
+              "note": "按学院通知将材料合并为一个 PDF 提交。"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "东北师范大学外国语学院2027年博士研究生申请考核实施细则",
+                "url": "https://wy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1496403175&wbfileid=93682713136E244855390B010646DBB6"
+              },
+              "kind": "review",
+              "note": "以学院的具体考核通知为准。"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学外国语学院2027年博士研究生申请考核实施细则",
+            "url": "https://wy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1496403175&wbfileid=93682713136E244855390B010646DBB6"
+          },
+          "code": "106"
+        },
+        {
+          "name": "美术学院",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考第一批申请材料提交",
+              "source": {
+                "title": "东北师范大学美术学院美术与书法专业博士2027年博士研究生申请考核实施细则",
+                "url": "https://fineart.nenu.edu.cn/info/1127/7744.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "按要求装订并寄送纸质申请材料。"
+            },
+            {
+              "label": "普通招考报到及身份核验",
+              "source": {
+                "title": "东北师范大学美术学院2027年博士研究生综合考核流程",
+                "url": "https://fineart.nenu.edu.cn/info/1127/7784.htm"
+              },
+              "start": "2026-12-13T07:30:00+08:00",
+              "end": "2026-12-13T08:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考专业素质考核",
+              "source": {
+                "title": "东北师范大学美术学院2027年博士研究生综合考核流程",
+                "url": "https://fineart.nenu.edu.cn/info/1127/7784.htm"
+              },
+              "start": "2026-12-13T08:30:00+08:00",
+              "end": "2026-12-13T11:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考综合素质考核",
+              "source": {
+                "title": "东北师范大学美术学院2027年博士研究生综合考核流程",
+                "url": "https://fineart.nenu.edu.cn/info/1127/7784.htm"
+              },
+              "start": "2026-12-13T13:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学美术学院美术与书法专业博士2027年博士研究生申请考核实施细则",
+            "url": "https://fineart.nenu.edu.cn/info/1127/7744.htm"
+          },
+          "code": "108"
+        },
+        {
+          "name": "马克思主义学部",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考第一批申请材料提交",
+              "source": {
+                "title": "东北师范大学马克思主义学部2027年博士研究生申请考核实施细则",
+                "url": "https://marxism.nenu.edu.cn/info/1079/7844.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "按要求装订并寄送纸质申请材料。"
+            },
+            {
+              "label": "普通招考报到及交验材料",
+              "source": {
+                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程",
+                "url": "https://marxism.nenu.edu.cn/info/1079/7894.htm"
+              },
+              "start": "2026-12-15T08:00:00+08:00",
+              "end": "2026-12-15T09:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考跨学科加试",
+              "source": {
+                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程",
+                "url": "https://marxism.nenu.edu.cn/info/1079/7894.htm"
+              },
+              "start": "2026-12-15T09:15:00+08:00",
+              "end": "2026-12-15T12:15:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考专业素质笔试",
+              "source": {
+                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程",
+                "url": "https://marxism.nenu.edu.cn/info/1079/7894.htm"
+              },
+              "start": "2026-12-15T13:30:00+08:00",
+              "end": "2026-12-15T15:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考综合素质考核（按学科分场）",
+              "source": {
+                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程",
+                "url": "https://marxism.nenu.edu.cn/info/1079/7894.htm"
+              },
+              "start": "2026-12-16",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学马克思主义学部2027年博士研究生申请考核实施细则",
+            "url": "https://marxism.nenu.edu.cn/info/1079/7844.htm"
+          },
+          "code": "110"
+        },
+        {
+          "name": "心理学院",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考第一批申请材料提交",
+              "source": {
+                "title": "东北师范大学心理学院2027年博士研究生申请考核实施细则",
+                "url": "https://psy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1750989343&wbfileid=540254CAC5C4432B77118489B9BF0F1C"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "提交电子版材料至规定邮箱。"
+            },
+            {
+              "label": "普通招考报到及身份核验",
+              "source": {
+                "title": "东北师范大学心理学院2027年博士研究生综合考核流程",
+                "url": "https://psy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1750989343&wbfileid=35487816DE79F0324E1A9FF00FEF52B6"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-14T09:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考专业素质考核",
+              "source": {
+                "title": "东北师范大学心理学院2027年博士研究生综合考核流程",
+                "url": "https://psy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1750989343&wbfileid=35487816DE79F0324E1A9FF00FEF52B6"
+              },
+              "start": "2026-12-14T09:10:00+08:00",
+              "end": "2026-12-14T11:10:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考综合素质考核（各专业时段见原文）",
+              "source": {
+                "title": "东北师范大学心理学院2027年博士研究生综合考核流程",
+                "url": "https://psy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1750989343&wbfileid=35487816DE79F0324E1A9FF00FEF52B6"
+              },
+              "start": "2026-12-14T13:30:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学心理学院2027年博士研究生申请考核实施细则",
+            "url": "https://psy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1750989343&wbfileid=540254CAC5C4432B77118489B9BF0F1C"
+          },
+          "code": "111"
+        },
+        {
+          "name": "数学与统计学院",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考第一批申请材料提交",
+              "source": {
+                "title": "东北师范大学数学与统计学院2027年博士研究生申请考核实施细则",
+                "url": "https://math.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1545700818&wbfileid=471260624608286D2DF70BC6490ED61A"
+              },
+              "end": "2026-11-27T10:00:00+08:00",
+              "kind": "materials",
+              "note": "按要求装订并寄送纸质申请材料。"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "东北师范大学数学与统计学院2027年博士研究生申请考核实施细则",
+                "url": "https://math.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1545700818&wbfileid=471260624608286D2DF70BC6490ED61A"
+              },
+              "kind": "review",
+              "note": "以学院的具体考核通知为准。"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学数学与统计学院2027年博士研究生申请考核实施细则",
+            "url": "https://math.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1545700818&wbfileid=471260624608286D2DF70BC6490ED61A"
+          },
+          "code": "121"
+        },
+        {
+          "name": "物理学院",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考第一批申请材料提交",
+              "source": {
+                "title": "东北师范大学物理学院2027年博士研究生申请考核实施细则",
+                "url": "https://www.phy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2063942455&wbfileid=90C0CF1922CDEE1C5D7308B02F97CDC7"
+              },
+              "end": "2026-11-30T10:00:00+08:00",
+              "kind": "materials",
+              "note": "将材料按要求整理成 PDF 并在线上传。"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "东北师范大学物理学院2027年博士研究生申请考核实施细则",
+                "url": "https://www.phy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2063942455&wbfileid=90C0CF1922CDEE1C5D7308B02F97CDC7"
+              },
+              "kind": "review",
+              "note": "以学院的具体考核通知为准。"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学物理学院2027年博士研究生申请考核实施细则",
+            "url": "https://www.phy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2063942455&wbfileid=90C0CF1922CDEE1C5D7308B02F97CDC7"
+          },
+          "code": "122"
+        },
+        {
+          "name": "化学学院",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考第一批申请材料提交",
+              "source": {
+                "title": "东北师范大学化学学院2027年博士研究生申请考核实施细则",
+                "url": "https://chem.nenu.edu.cn/info/1042/7753.htm"
+              },
+              "end": "2026-11-27T12:00:00+08:00",
+              "kind": "materials",
+              "note": "将材料按要求整理成 PDF 并发送至学院邮箱。"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "东北师范大学化学学院2027年博士研究生申请考核实施细则",
+                "url": "https://chem.nenu.edu.cn/info/1042/7753.htm"
+              },
+              "kind": "review",
+              "note": "以学院的具体考核通知为准。"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学化学学院2027年博士研究生申请考核实施细则",
+            "url": "https://chem.nenu.edu.cn/info/1042/7753.htm"
+          },
+          "code": "123"
+        },
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考第一批申请材料提交",
+              "source": {
+                "title": "东北师范大学生命科学学院2027年博士研究生申请考核实施细则",
+                "url": "https://sky.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827731540&wbfileid=A7D4FC084FC63F355A0EC527EEE5C00F"
+              },
+              "end": "2026-12-01",
+              "kind": "materials",
+              "note": "将材料合并成一个 PDF 并在线上传。"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "东北师范大学生命科学学院2027年博士研究生申请考核实施细则",
+                "url": "https://sky.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827731540&wbfileid=A7D4FC084FC63F355A0EC527EEE5C00F"
+              },
+              "kind": "review",
+              "note": "以学院的具体考核通知为准。"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学生命科学学院2027年博士研究生申请考核实施细则",
+            "url": "https://sky.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827731540&wbfileid=A7D4FC084FC63F355A0EC527EEE5C00F"
+          },
+          "code": "124"
+        },
+        {
+          "name": "地理科学学院",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考第一批申请材料提交",
+              "source": {
+                "title": "东北师范大学地理科学学院2027年博士研究生申请考核实施细则",
+                "url": "https://geo.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1297912256&wbfileid=B745B7AB963D544C625825B6CFF88741"
+              },
+              "end": "2026-11-29T23:59:00+08:00",
+              "kind": "materials",
+              "note": "将材料按要求整理成 PDF 并发送至学院邮箱。"
+            },
+            {
+              "label": "普通招考综合考核拟定时段",
+              "source": {
+                "title": "东北师范大学地理科学学院2027年博士研究生申请考核实施细则",
+                "url": "https://geo.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1297912256&wbfileid=B745B7AB963D544C625825B6CFF88741"
+              },
+              "start": "2026-12-14",
+              "end": "2026-12-18",
+              "kind": "review",
+              "note": "具体安排随材料审核结果公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "东北师范大学地理科学学院2027年博士研究生申请考核实施细则",
+            "url": "https://geo.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1297912256&wbfileid=B745B7AB963D544C625825B6CFF88741"
+          },
+          "code": "125"
+        },
+        {
+          "name": "信息科学与技术学院",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考教育技术学报到及身份核验",
+              "source": {
+                "title": "东北师范大学信息科学与技术学院2027年博士研究生综合考核流程",
+                "url": "https://ist.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2041965226&wbfileid=C131FAF6502C18143E14FB9892F816CA"
+              },
+              "start": "2026-12-05T13:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考教育技术学专业素质考核",
+              "source": {
+                "title": "东北师范大学信息科学与技术学院2027年博士研究生综合考核流程",
+                "url": "https://ist.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2041965226&wbfileid=C131FAF6502C18143E14FB9892F816CA"
+              },
+              "start": "2026-12-05T14:00:00+08:00",
+              "end": "2026-12-05T17:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考教育技术学综合素质考核",
+              "source": {
+                "title": "东北师范大学信息科学与技术学院2027年博士研究生综合考核流程",
+                "url": "https://ist.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2041965226&wbfileid=C131FAF6502C18143E14FB9892F816CA"
+              },
+              "start": "2026-12-06T08:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考计算机应用技术及人工智能报到",
+              "source": {
+                "title": "东北师范大学信息科学与技术学院2027年博士研究生综合考核流程",
+                "url": "https://ist.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2041965226&wbfileid=C131FAF6502C18143E14FB9892F816CA"
+              },
+              "start": "2026-12-06T08:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考计算机应用技术及人工智能专业素质考核",
+              "source": {
+                "title": "东北师范大学信息科学与技术学院2027年博士研究生综合考核流程",
+                "url": "https://ist.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2041965226&wbfileid=C131FAF6502C18143E14FB9892F816CA"
+              },
+              "start": "2026-12-06T09:00:00+08:00",
+              "end": "2026-12-06T11:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考计算机应用技术综合素质考核",
+              "source": {
+                "title": "东北师范大学信息科学与技术学院2027年博士研究生综合考核流程",
+                "url": "https://ist.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2041965226&wbfileid=C131FAF6502C18143E14FB9892F816CA"
+              },
+              "start": "2026-12-06T13:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考人工智能综合素质考核",
+              "source": {
+                "title": "东北师范大学信息科学与技术学院2027年博士研究生综合考核流程",
+                "url": "https://ist.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2041965226&wbfileid=C131FAF6502C18143E14FB9892F816CA"
+              },
+              "start": "2026-12-06T13:30:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学信息科学与技术学院2027年博士研究生综合考核流程",
+            "url": "https://ist.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2041965226&wbfileid=C131FAF6502C18143E14FB9892F816CA"
+          },
+          "code": "127"
+        },
+        {
+          "name": "传媒科学学院（新闻学院）",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "艺术学学术博士材料提交",
+              "source": {
+                "title": "东北师范大学传媒科学学院2027年艺术学学术博士申请考核实施细则",
+                "url": "https://chuanmei.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1511770816&wbfileid=2E4B511F3C58FA9ABDB28B408652128B"
+              },
+              "end": "2026-11-29T17:00:00+08:00",
+              "kind": "materials",
+              "note": "以纸质材料到达学院为准。"
+            },
+            {
+              "label": "戏剧与影视专业博士材料提交",
+              "source": {
+                "title": "东北师范大学传媒科学学院2027年戏剧与影视专业博士申请考核实施细则",
+                "url": "https://chuanmei.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1511770816&wbfileid=61B1B7F87282217FC3DBD75504BFE3A1"
+              },
+              "end": "2026-11-27T17:00:00+08:00",
+              "kind": "materials",
+              "note": "按学院要求发送电子材料。"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "东北师范大学2027年各招生学院（部）博士研究生申请考核实施细则",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11367.htm"
+              },
+              "kind": "review",
+              "note": "以学院的具体考核通知为准。"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学2027年各招生学院（部）博士研究生申请考核实施细则",
+            "url": "https://yjsy.nenu.edu.cn/info/1211/11367.htm"
+          },
+          "code": "128"
+        },
+        {
+          "name": "环境学院",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考第一批申请材料提交",
+              "source": {
+                "title": "东北师范大学环境学院2027年博士研究生申请考核实施细则",
+                "url": "https://hjxy.nenu.edu.cn/__local/E/C0/5B/2B78009092F93F8CAC5B1BC5443_9A9028DF_333F8.pdf"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "按学院要求装订并寄送纸质材料。"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "东北师范大学环境学院2027年博士研究生申请考核实施细则",
+                "url": "https://hjxy.nenu.edu.cn/__local/E/C0/5B/2B78009092F93F8CAC5B1BC5443_9A9028DF_333F8.pdf"
+              },
+              "kind": "review",
+              "note": "以学院的具体考核通知为准。"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学环境学院2027年博士研究生申请考核实施细则",
+            "url": "https://hjxy.nenu.edu.cn/__local/E/C0/5B/2B78009092F93F8CAC5B1BC5443_9A9028DF_333F8.pdf"
+          },
+          "code": "129"
+        },
+        {
+          "name": "思想政治教育研究中心",
+          "windows": [
+            {
+              "label": "普通招考第一批网上报名",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "note": "限第一批普通非专项计划。具体院系和专业见学校招生专业目录。"
+            },
+            {
+              "label": "普通招考第一批报名费支付",
+              "source": {
+                "title": "东北师范大学2027年博士研究生招生章程",
+                "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm"
+              },
+              "start": "2026-11-06T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00",
+              "kind": "payment",
+              "note": "在学校报名系统缴费 200 元。"
+            },
+            {
+              "label": "普通招考第一批申请材料提交",
+              "source": {
+                "title": "东北师范大学思想政治教育研究中心2027年博士研究生申请考核实施细则",
+                "url": "https://sjzx.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1349827792&wbfileid=231F70BF7F6412B109D68FA578103401"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "按中心要求装订并寄送纸质材料。"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "东北师范大学思想政治教育研究中心2027年博士研究生申请考核实施细则",
+                "url": "https://sjzx.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1349827792&wbfileid=231F70BF7F6412B109D68FA578103401"
+              },
+              "kind": "review",
+              "note": "以学院的具体考核通知为准。"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学思想政治教育研究中心2027年博士研究生申请考核实施细则",
+            "url": "https://sjzx.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1349827792&wbfileid=231F70BF7F6412B109D68FA578103401"
+          },
+          "code": "221"
+        }
+      ]
+    },
+    "cn-2941": {
+      "notice": {
+        "title": "南方科技大学2027级博士研究生招生优秀生源快响计划",
+        "url": "https://gs.sustech.edu.cn/#/admission/detail?current_child_id=86&id=96&article_id=3574"
+      },
+      "windows": [
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "接受直博申请的院系另行公布校内预报名时间。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "第一批博士网上报名",
+              "source": {
+                "title": "南方科技大学生命科学学院2027级博士研究生招生报考通知",
+                "url": "https://bio.sustech.edu.cn/notice/detail/2718.html",
+                "publishedAt": "2026-11-16"
+              },
+              "start": "2026-11-12T00:00:00+08:00",
+              "end": "2026-12-02T00:00:00+08:00",
+              "note": "选择招生服务系统中的“第一批博士报名”。"
+            },
+            {
+              "label": "第一批博士在线提交报名材料",
+              "source": {
+                "title": "南方科技大学生命科学学院2027级博士研究生招生报考通知",
+                "url": "https://bio.sustech.edu.cn/notice/detail/2718.html",
+                "publishedAt": "2026-11-16"
+              },
+              "start": "2026-11-12T00:00:00+08:00",
+              "end": "2026-12-02T00:00:00+08:00",
+              "kind": "materials",
+              "note": "按报名公告在系统上传材料及专家推荐信。"
+            },
+            {
+              "label": "博士快响计划第二轮报名",
+              "source": {
+                "title": "南方科技大学生命科学学院2027级博士招生快响计划第二轮截止时间",
+                "url": "https://bio.sustech.edu.cn/notice/detail/2717.html",
+                "publishedAt": "2026-11-16"
+              },
+              "end": "2026-12-02T12:00:00+08:00",
+              "note": "本条为生命科学学院优秀生源快响计划第二轮安排。"
+            }
+          ],
+          "source": {
+            "title": "南方科技大学生命科学学院2027级博士研究生招生报考通知",
+            "url": "https://bio.sustech.edu.cn/notice/detail/2718.html",
+            "publishedAt": "2026-11-16"
+          }
+        },
+        {
+          "name": "创新创意设计学院",
+          "windows": [
+            {
+              "label": "直博校内预报名",
+              "source": {
+                "title": "南方科技大学创新创意设计学院2027级推免（含直博生）预报名通知",
+                "url": "https://designschool.sustech.edu.cn/cn/admission/masters-admissions/877.html"
+              },
+              "start": "2026-08-05",
+              "end": "2026-09-04T23:59:00+08:00"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            },
+            {
+              "label": "博士快响计划报名开始",
+              "source": {
+                "title": "南方科技大学创新创意设计学院2027级博士招生快响计划报考通知",
+                "url": "https://designschool.sustech.edu.cn/cn/admission/masters-admissions/914.html"
+              },
+              "start": "2026-09-23T09:00:00+08:00",
+              "note": "学院公告称通道长期开启。"
+            },
+            {
+              "label": "博士综合考核资格审查",
+              "source": {
+                "title": "南方科技大学创新创意设计学院2027级博士生综合考核方案",
+                "url": "https://designschool.sustech.edu.cn/cn/admission/masters-admissions/921.html"
+              },
+              "start": "2026-11-26T14:45:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士综合考核现场面试",
+              "source": {
+                "title": "南方科技大学创新创意设计学院2027级博士生综合考核方案",
+                "url": "https://designschool.sustech.edu.cn/cn/admission/masters-admissions/921.html"
+              },
+              "start": "2026-11-26T15:05:00+08:00",
+              "end": "2026-11-26T15:25:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "南方科技大学创新创意设计学院2027级博士招生快响计划报考通知",
+            "url": "https://designschool.sustech.edu.cn/cn/admission/masters-admissions/914.html"
+          }
+        },
+        {
+          "name": "深港微电子学院",
+          "windows": [
+            {
+              "label": "直博预报名",
+              "source": {
+                "title": "南方科技大学深港微电子学院2027级推免（含直博生）预报名通知",
+                "url": "https://sme.sustech.edu.cn/index/news/neiye/id/907.html"
+              },
+              "end": "2026-08-31T23:59:00+08:00"
+            },
+            {
+              "label": "直博预推免线下面试",
+              "source": {
+                "title": "南方科技大学深港微电子学院2027级预推免考核方案",
+                "url": "https://sme.sustech.edu.cn/uploads/file/20260914/1789353497806685.pdf"
+              },
+              "start": "2026-09-15",
+              "kind": "review",
+              "note": "按院系通知参加具体场次。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "南方科技大学深港微电子学院2027级推免（含直博生）预报名通知",
+            "url": "https://sme.sustech.edu.cn/index/news/neiye/id/907.html"
+          }
+        },
+        {
+          "name": "自动化与智能制造学院",
+          "windows": [
+            {
+              "label": "博士快响计划综合考核",
+              "source": {
+                "title": "南方科技大学自动化与智能制造学院2027级博士招生快响计划复试公示",
+                "url": "https://aim.sustech.edu.cn/ueditor/php/upload/file/20261105/1793861711652028.pdf"
+              },
+              "kind": "review",
+              "note": "官方附件确认本批推荐复试，具体考核场次待核实。"
+            }
+          ],
+          "source": {
+            "title": "南方科技大学自动化与智能制造学院2027级博士招生快响计划复试公示",
+            "url": "https://aim.sustech.edu.cn/ueditor/php/upload/file/20261105/1793861711652028.pdf"
+          }
+        }
+      ]
     }
   }
 }

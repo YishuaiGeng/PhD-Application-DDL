@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 214,
-    "schoolsWithCurrentDates": 200,
-    "schoolsWithOfficialCandidates": 213,
-    "currentListedDepartments": 2477,
-    "currentDepartmentsWithDates": 1733,
-    "confirmedRegistrationDeadlines": 1962,
+    "schoolsWithCurrentRecords": 217,
+    "schoolsWithCurrentDates": 203,
+    "schoolsWithOfficialCandidates": 216,
+    "currentListedDepartments": 2519,
+    "currentDepartmentsWithDates": 1774,
+    "confirmedRegistrationDeadlines": 1987,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1012,15 +1012,27 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10280",
         "departmentCount": 22
       },
-      "siteCandidates": 0,
-      "sitesChecked": 5,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 10,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 22,
+      "departmentsWithDates": 22,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368146.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://ai.shu.edu.cn/__local/0/64/A1/83B00D6CA8890F535704B3698B2_AB9621FA_27D5C.pdf",
+        "https://bio.shu.edu.cn/__local/6/4F/61/24F04D1AB14AA25BB33FB555ED0_A198BE87_2A007.pdf",
+        "https://ece.shu.edu.cn/info/1147/89934.htm",
+        "https://mkszyxy.shu.edu.cn/info/1129/81494.htm",
+        "https://safa.shu.edu.cn/__local/A/98/5D/AC5EF0F62C5F0A04333EC471258_D8C115CB_17AF4.pdf",
+        "https://sfa.shu.edu.cn/info/1212/44024.htm",
+        "https://sociology.shu.edu.cn/info/1091/43648.htm",
+        "https://yjszs.shu.edu.cn/info/1004/9004.htm",
+        "https://yz.chsi.com.cn/tm/",
+        "https://zhgy.shu.edu.cn/info/1361/2961.htm"
+      ]
     },
     {
       "slug": "cn-77",
@@ -2488,15 +2500,43 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10200",
         "departmentCount": 20
       },
-      "siteCandidates": 0,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 26,
+      "sitesChecked": 35,
+      "verifiedSchoolTimeItems": 7,
+      "verifiedCurrentDepartments": 16,
+      "departmentsWithDates": 16,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368059.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://bs.nenu.edu.cn/info/1383/8793.htm",
+        "https://chem.nenu.edu.cn/info/1042/7753.htm",
+        "https://chuanmei.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1511770816&wbfileid=2E4B511F3C58FA9ABDB28B408652128B",
+        "https://chuanmei.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1511770816&wbfileid=61B1B7F87282217FC3DBD75504BFE3A1",
+        "https://edu.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1287844595&wbfileid=8A12266D956EE19A165FC310B4FE303B",
+        "https://fineart.nenu.edu.cn/info/1127/7744.htm",
+        "https://fineart.nenu.edu.cn/info/1127/7784.htm",
+        "https://geo.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1297912256&wbfileid=B745B7AB963D544C625825B6CFF88741",
+        "https://hjxy.nenu.edu.cn/__local/E/C0/5B/2B78009092F93F8CAC5B1BC5443_9A9028DF_333F8.pdf",
+        "https://ist.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2041965226&wbfileid=C131FAF6502C18143E14FB9892F816CA",
+        "https://marxism.nenu.edu.cn/info/1079/7844.htm",
+        "https://marxism.nenu.edu.cn/info/1079/7894.htm",
+        "https://math.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1545700818&wbfileid=471260624608286D2DF70BC6490ED61A",
+        "https://psy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1750989343&wbfileid=35487816DE79F0324E1A9FF00FEF52B6",
+        "https://psy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1750989343&wbfileid=540254CAC5C4432B77118489B9BF0F1C",
+        "https://sjzx.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1349827792&wbfileid=231F70BF7F6412B109D68FA578103401",
+        "https://sky.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827731540&wbfileid=A7D4FC084FC63F355A0EC527EEE5C00F",
+        "https://www.phy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2063942455&wbfileid=90C0CF1922CDEE1C5D7308B02F97CDC7",
+        "https://wy.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1496403175&wbfileid=93682713136E244855390B010646DBB6",
+        "https://yjsy.nenu.edu.cn/info/1211/10827.htm",
+        "https://yjsy.nenu.edu.cn/info/1211/11367.htm",
+        "https://yjsy.nenu.edu.cn/info/1211/11397.htm",
+        "https://yz.chsi.com.cn/tm/",
+        "https://yz.nenu.edu.cn/bsmlZsmlSb/enterViewGsBsmlZsml?nd=2027",
+        "https://zf.nenu.edu.cn/info/1063/10218.htm",
+        "https://zf.nenu.edu.cn/info/1063/10698.htm"
+      ]
     },
     {
       "slug": "cn-143",
@@ -8792,15 +8832,27 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=14325",
         "departmentCount": 23
       },
-      "siteCandidates": 0,
-      "sitesChecked": 2,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 10,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 4,
+      "departmentsWithDates": 3,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-1865236958.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://aim.sustech.edu.cn/ueditor/php/upload/file/20261105/1793861711652028.pdf",
+        "https://bio.sustech.edu.cn/notice/detail/2717.html",
+        "https://bio.sustech.edu.cn/notice/detail/2718.html",
+        "https://designschool.sustech.edu.cn/cn/admission/masters-admissions/877.html",
+        "https://designschool.sustech.edu.cn/cn/admission/masters-admissions/914.html",
+        "https://designschool.sustech.edu.cn/cn/admission/masters-admissions/921.html",
+        "https://gs.sustech.edu.cn/#/admission/detail?current_child_id=86&id=96&article_id=3574",
+        "https://sme.sustech.edu.cn/index/news/neiye/id/907.html",
+        "https://sme.sustech.edu.cn/uploads/file/20260914/1789353497806685.pdf",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-3055",
