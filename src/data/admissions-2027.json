@@ -70808,6 +70808,956 @@
         }
       ],
       "departments": []
+    },
+    "cn-508": {
+      "notice": {
+        "title": "内蒙古工业大学2027年接收推荐免试研究生和直博生的办法",
+        "url": "http://yjsch.imut.edu.cn/info/1171/1802.htm"
+      },
+      "windows": [
+        {
+          "label": "直博研招网志愿填报及申请材料提交",
+          "source": {
+            "title": "内蒙古工业大学2027年接收推荐免试研究生和直博生的办法",
+            "url": "http://yjsch.imut.edu.cn/info/1171/1802.htm"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-10",
+          "note": "学校按规定在全国推免系统接收报名。"
+        },
+        {
+          "label": "直博学院分批复试",
+          "source": {
+            "title": "内蒙古工业大学2027年接收推荐免试研究生和直博生的办法",
+            "url": "http://yjsch.imut.edu.cn/info/1171/1802.htm"
+          },
+          "kind": "review",
+          "note": "具体面试时间、地点由各学院通知。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-519": {
+      "notice": {
+        "title": "内蒙古师范大学2027年接收优秀应届本科毕业生免试攻读研究生通知",
+        "url": "https://yjsc.imnu.edu.cn/info/1004/6318.htm"
+      },
+      "windows": [
+        {
+          "label": "直博研招网志愿填报及提交材料",
+          "source": {
+            "title": "内蒙古师范大学2027年接收优秀应届本科毕业生免试攻读研究生通知",
+            "url": "https://yjsc.imnu.edu.cn/info/1004/6318.htm"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-10"
+        },
+        {
+          "label": "直博院系完成复试",
+          "source": {
+            "title": "内蒙古师范大学2027年接收优秀应届本科毕业生免试攻读研究生通知",
+            "url": "https://yjsc.imnu.edu.cn/info/1004/6318.htm"
+          },
+          "end": "2026-10-12",
+          "kind": "review",
+          "note": "学校规定的复试工作节点，实际场次由学院通知。"
+        },
+        {
+          "label": "直博接收工作结束",
+          "source": {
+            "title": "内蒙古师范大学2027年接收优秀应届本科毕业生免试攻读研究生通知",
+            "url": "https://yjsc.imnu.edu.cn/info/1004/6318.htm"
+          },
+          "end": "2026-10-18",
+          "kind": "review"
+        }
+      ],
+      "departments": []
+    },
+    "cn-193": {
+      "notice": {
+        "title": "四川外国语大学2027年推荐免试攻读研究生招生录取工作办法",
+        "url": "https://graduate.sisu.edu.cn/zsxx/sszs/742499927f694f179aba3c133ec47912.htm"
+      },
+      "windows": [
+        {
+          "label": "直博校内系统预报名",
+          "source": {
+            "title": "四川外国语大学2027年推荐免试攻读研究生招生录取工作办法",
+            "url": "https://graduate.sisu.edu.cn/zsxx/sszs/742499927f694f179aba3c133ec47912.htm"
+          },
+          "start": "2026-09-10",
+          "end": "2026-09-18",
+          "note": "各学院的具体接收时间见川外研招系统或学院公告。"
+        },
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "直博招生专业为外国语言文学，具体二级学科及本科语种要求见学校简章。"
+        },
+        {
+          "label": "直博申请材料提交及综合考核",
+          "source": {
+            "title": "四川外国语大学2027年推荐免试攻读研究生招生录取工作办法",
+            "url": "https://graduate.sisu.edu.cn/zsxx/sszs/742499927f694f179aba3c133ec47912.htm"
+          },
+          "kind": "review",
+          "note": "按院系推免实施细则提交材料并参加综合考核。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-462": {
+      "notice": {
+        "title": "河南农业大学2027年推荐免试研究生（含直博生）接收办法",
+        "url": "https://gra.henau.edu.cn/a/zhaoshenggongzuo/20260916/7010.html"
+      },
+      "windows": [
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system"
+        },
+        {
+          "label": "直博申请材料审核与复试",
+          "source": {
+            "title": "河南农业大学2027年推荐免试研究生（含直博生）接收办法",
+            "url": "https://gra.henau.edu.cn/a/zhaoshenggongzuo/20260916/7010.html"
+          },
+          "kind": "review",
+          "note": "由各招生学院分批组织，申请人按学院通知提交材料并参加复试。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "农学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            },
+            {
+              "label": "作物学直博材料审核与复试",
+              "source": {
+                "title": "河南农业大学农学院2027年推免直博接收办法",
+                "url": "https://nongxue.henau.edu.cn/a/xinxizhongxin/yuanwugongkai/20260917/7861.html"
+              },
+              "kind": "review",
+              "note": "具体时间、地点及分组由学院另行通知。"
+            }
+          ],
+          "source": {
+            "title": "河南农业大学2027年推荐免试研究生（含直博生）招生专业目录",
+            "url": "https://gra.henau.edu.cn/uploads/soft/260916/1-260916163053.pdf"
+          },
+          "code": "001"
+        },
+        {
+          "name": "园艺学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system"
+            },
+            {
+              "label": "园艺学直博材料审核与复试",
+              "source": {
+                "title": "河南农业大学园艺学院2027年推免直博接收办法",
+                "url": "https://yuanyi.henau.edu.cn/info/1016/4932.htm"
+              },
+              "kind": "review",
+              "note": "按学院通知提交审核材料并参加线上或线下考核。"
+            }
+          ],
+          "source": {
+            "title": "河南农业大学2027年推荐免试研究生（含直博生）招生专业目录",
+            "url": "https://gra.henau.edu.cn/uploads/soft/260916/1-260916163053.pdf"
+          },
+          "code": "019"
+        }
+      ]
+    },
+    "cn-544": {
+      "notice": {
+        "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+        "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm"
+      },
+      "windows": [
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "学校开放给具备条件的考生报考，招生专业与计划见研招网推免服务系统。"
+        },
+        {
+          "label": "直博复试材料提交",
+          "source": {
+            "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm"
+          },
+          "kind": "materials",
+          "note": "考生按院系要求提供当年直博报名登记表、专家推荐意见及相关材料。"
+        },
+        {
+          "label": "直博系统待录取确认",
+          "source": {
+            "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm"
+          },
+          "end": "2026-10-20",
+          "kind": "review",
+          "note": "接到待录取通知后按院系规定时限确认。"
+        },
+        {
+          "label": "拟录取名单公示",
+          "source": {
+            "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm"
+          },
+          "kind": "review",
+          "note": "学校安排于 2026 年 10 月 25 日前后公示。",
+          "tentative": true
+        }
+      ],
+      "departments": []
+    },
+    "cn-160": {
+      "notice": {
+        "title": "南京邮电大学2027年接收推荐免试攻读研究生工作办法",
+        "url": "http://yzb.njupt.edu.cn/2026/0914/c7800a308448/page.htm"
+      },
+      "windows": [
+        {
+          "label": "直博研招网志愿填报",
+          "source": {
+            "title": "南京邮电大学2027年接收推荐免试攻读研究生工作办法",
+            "url": "http://yzb.njupt.edu.cn/2026/0914/c7800a308448/page.htm"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18"
+        },
+        {
+          "label": "直博复试通知发放",
+          "source": {
+            "title": "南京邮电大学2027年接收推荐免试攻读研究生工作办法",
+            "url": "http://yzb.njupt.edu.cn/2026/0914/c7800a308448/page.htm"
+          },
+          "start": "2026-09-22T08:00:00+08:00",
+          "kind": "review"
+        },
+        {
+          "label": "直博待录取通知发放",
+          "source": {
+            "title": "南京邮电大学2027年接收推荐免试攻读研究生工作办法",
+            "url": "http://yzb.njupt.edu.cn/2026/0914/c7800a308448/page.htm"
+          },
+          "start": "2026-09-24T09:00:00+08:00",
+          "end": "2026-10-20",
+          "kind": "review",
+          "note": "按研招网通知确认。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "通信与信息工程学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "南京邮电大学2027年接收推荐免试攻读研究生工作办法",
+                "url": "http://yzb.njupt.edu.cn/2026/0914/c7800a308448/page.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "第一批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第一批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0917/c7797a308625/page.htm"
+              },
+              "start": "2026-09-23",
+              "end": "2026-09-23",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "南京邮电大学2027年推荐免试直接攻读博士研究生专业一览表",
+            "url": "https://yzb.njupt.edu.cn/_upload/article/files/19/0b/5a7858504fa7a0325f565d29d3c1/694f11de-8773-4e2a-85d3-2fc1d2cb9c17.pdf"
+          },
+          "code": "001"
+        },
+        {
+          "name": "电子与光学工程学院／柔性电子（未来技术）学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "南京邮电大学2027年接收推荐免试攻读研究生工作办法",
+                "url": "http://yzb.njupt.edu.cn/2026/0914/c7800a308448/page.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "第一批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第一批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0917/c7797a308625/page.htm"
+              },
+              "start": "2026-09-23",
+              "end": "2026-09-23",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "南京邮电大学2027年推荐免试直接攻读博士研究生专业一览表",
+            "url": "https://yzb.njupt.edu.cn/_upload/article/files/19/0b/5a7858504fa7a0325f565d29d3c1/694f11de-8773-4e2a-85d3-2fc1d2cb9c17.pdf"
+          },
+          "code": "002"
+        },
+        {
+          "name": "集成电路科学与工程学院（产教融合学院）",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "南京邮电大学2027年接收推荐免试攻读研究生工作办法",
+                "url": "http://yzb.njupt.edu.cn/2026/0914/c7800a308448/page.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "第一批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第一批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0917/c7797a308625/page.htm"
+              },
+              "start": "2026-09-23",
+              "end": "2026-09-23",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            },
+            {
+              "label": "第二批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第二批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0925/c7797a309195/page.htm"
+              },
+              "start": "2026-10-12",
+              "end": "2026-10-12",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "南京邮电大学2027年推荐免试直接攻读博士研究生专业一览表",
+            "url": "https://yzb.njupt.edu.cn/_upload/article/files/19/0b/5a7858504fa7a0325f565d29d3c1/694f11de-8773-4e2a-85d3-2fc1d2cb9c17.pdf"
+          },
+          "code": "003"
+        },
+        {
+          "name": "计算机学院／软件学院／网络空间安全学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "南京邮电大学2027年接收推荐免试攻读研究生工作办法",
+                "url": "http://yzb.njupt.edu.cn/2026/0914/c7800a308448/page.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "第一批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第一批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0917/c7797a308625/page.htm"
+              },
+              "start": "2026-09-23",
+              "end": "2026-09-23",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "南京邮电大学2027年推荐免试直接攻读博士研究生专业一览表",
+            "url": "https://yzb.njupt.edu.cn/_upload/article/files/19/0b/5a7858504fa7a0325f565d29d3c1/694f11de-8773-4e2a-85d3-2fc1d2cb9c17.pdf"
+          },
+          "code": "004"
+        },
+        {
+          "name": "自动化学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "南京邮电大学2027年接收推荐免试攻读研究生工作办法",
+                "url": "http://yzb.njupt.edu.cn/2026/0914/c7800a308448/page.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "第一批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第一批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0917/c7797a308625/page.htm"
+              },
+              "start": "2026-09-23",
+              "end": "2026-09-23",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "南京邮电大学2027年推荐免试直接攻读博士研究生专业一览表",
+            "url": "https://yzb.njupt.edu.cn/_upload/article/files/19/0b/5a7858504fa7a0325f565d29d3c1/694f11de-8773-4e2a-85d3-2fc1d2cb9c17.pdf"
+          },
+          "code": "005"
+        },
+        {
+          "name": "材料科学与工程学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "南京邮电大学2027年接收推荐免试攻读研究生工作办法",
+                "url": "http://yzb.njupt.edu.cn/2026/0914/c7800a308448/page.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "第一批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第一批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0917/c7797a308625/page.htm"
+              },
+              "start": "2026-09-24",
+              "end": "2026-09-24",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            },
+            {
+              "label": "第二批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第二批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0925/c7797a309195/page.htm"
+              },
+              "start": "2026-09-30",
+              "end": "2026-09-30",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "南京邮电大学2027年推荐免试直接攻读博士研究生专业一览表",
+            "url": "https://yzb.njupt.edu.cn/_upload/article/files/19/0b/5a7858504fa7a0325f565d29d3c1/694f11de-8773-4e2a-85d3-2fc1d2cb9c17.pdf"
+          },
+          "code": "007"
+        },
+        {
+          "name": "化学与生命科学学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "南京邮电大学2027年接收推荐免试攻读研究生工作办法",
+                "url": "http://yzb.njupt.edu.cn/2026/0914/c7800a308448/page.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "第一批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第一批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0917/c7797a308625/page.htm"
+              },
+              "start": "2026-09-23",
+              "end": "2026-09-23",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "南京邮电大学2027年推荐免试直接攻读博士研究生专业一览表",
+            "url": "https://yzb.njupt.edu.cn/_upload/article/files/19/0b/5a7858504fa7a0325f565d29d3c1/694f11de-8773-4e2a-85d3-2fc1d2cb9c17.pdf"
+          },
+          "code": "008"
+        },
+        {
+          "name": "物联网学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "南京邮电大学2027年接收推荐免试攻读研究生工作办法",
+                "url": "http://yzb.njupt.edu.cn/2026/0914/c7800a308448/page.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "第一批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第一批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0917/c7797a308625/page.htm"
+              },
+              "start": "2026-09-23",
+              "end": "2026-09-23",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            },
+            {
+              "label": "第二批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第二批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0925/c7797a309195/page.htm"
+              },
+              "start": "2026-09-29",
+              "end": "2026-09-29",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "南京邮电大学2027年推荐免试直接攻读博士研究生专业一览表",
+            "url": "https://yzb.njupt.edu.cn/_upload/article/files/19/0b/5a7858504fa7a0325f565d29d3c1/694f11de-8773-4e2a-85d3-2fc1d2cb9c17.pdf"
+          },
+          "code": "009"
+        },
+        {
+          "name": "理学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "南京邮电大学2027年接收推荐免试攻读研究生工作办法",
+                "url": "http://yzb.njupt.edu.cn/2026/0914/c7800a308448/page.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "第一批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第一批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0917/c7797a308625/page.htm"
+              },
+              "start": "2026-09-23",
+              "end": "2026-09-23",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            },
+            {
+              "label": "第二批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第二批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0925/c7797a309195/page.htm"
+              },
+              "start": "2026-10-14",
+              "end": "2026-10-14",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "南京邮电大学2027年推荐免试直接攻读博士研究生专业一览表",
+            "url": "https://yzb.njupt.edu.cn/_upload/article/files/19/0b/5a7858504fa7a0325f565d29d3c1/694f11de-8773-4e2a-85d3-2fc1d2cb9c17.pdf"
+          },
+          "code": "010"
+        },
+        {
+          "name": "管理学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "南京邮电大学2027年接收推荐免试攻读研究生工作办法",
+                "url": "http://yzb.njupt.edu.cn/2026/0914/c7800a308448/page.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "第一批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第一批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0917/c7797a308625/page.htm"
+              },
+              "start": "2026-09-23",
+              "end": "2026-09-23",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            },
+            {
+              "label": "第二批直博综合考核",
+              "source": {
+                "title": "南京邮电大学2027年第二批推免研究生（含直博生）综合考核安排",
+                "url": "http://yzb.njupt.edu.cn/2026/0925/c7797a309195/page.htm"
+              },
+              "start": "2026-09-28",
+              "end": "2026-09-28",
+              "kind": "review",
+              "note": "学校批次总表列出该院系考核日期，具体直博专业及专项计划以各院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "南京邮电大学2027年推荐免试直接攻读博士研究生专业一览表",
+            "url": "https://yzb.njupt.edu.cn/_upload/article/files/19/0b/5a7858504fa7a0325f565d29d3c1/694f11de-8773-4e2a-85d3-2fc1d2cb9c17.pdf"
+          },
+          "code": "013"
+        }
+      ]
+    },
+    "cn-401": {
+      "notice": {
+        "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+        "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+      },
+      "windows": [
+        {
+          "label": "直博研招网报名及缴费",
+          "source": {
+            "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+            "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18"
+        },
+        {
+          "label": "直博分批审核申请",
+          "source": {
+            "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+            "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+          },
+          "start": "2026-09-22",
+          "end": "2026-10-18",
+          "kind": "review"
+        },
+        {
+          "label": "直博复试及待录取确认完成",
+          "source": {
+            "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+            "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+          },
+          "end": "2026-10-20",
+          "kind": "review",
+          "note": "按各学院实际通知参加复试并完成确认。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "林学院",
+          "windows": [
+            {
+              "label": "直博研招网报名及缴费",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "直博院系分批审核申请",
+              "source": {
+                "title": "中南林业科技大学林学院2027年接收推荐免试研究生工作方案",
+                "url": "https://yjsy.csuft.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146793819&wbfileid=659F7A54353C5FAE935387B853FC0BC1"
+              },
+              "start": "2026-09-22",
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "各批次实际复试日期见学院安排。"
+            },
+            {
+              "label": "直博复试及待录取确认完成",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "按各学院实际通知参加复试并完成确认。"
+            }
+          ],
+          "source": {
+            "title": "中南林业科技大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+            "url": "https://yjsy.csuft.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146793819&wbfileid=6DCB8B60DEDFDAF5D21255096C62232D"
+          },
+          "code": "001"
+        },
+        {
+          "name": "材料与能源学院",
+          "windows": [
+            {
+              "label": "直博研招网报名及缴费",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "直博院系分批审核申请",
+              "source": {
+                "title": "中南林业科技大学材料与能源学院2027年接收推荐免试研究生工作方案",
+                "url": "https://yjsy.csuft.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146793819&wbfileid=128ADA1AEFD1A150064C7819BA2D6151"
+              },
+              "start": "2026-09-22",
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "各批次实际复试日期见学院安排。"
+            },
+            {
+              "label": "直博复试及待录取确认完成",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "按各学院实际通知参加复试并完成确认。"
+            }
+          ],
+          "source": {
+            "title": "中南林业科技大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+            "url": "https://yjsy.csuft.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146793819&wbfileid=6DCB8B60DEDFDAF5D21255096C62232D"
+          },
+          "code": "002"
+        },
+        {
+          "name": "生态环境学院",
+          "windows": [
+            {
+              "label": "直博研招网报名及缴费",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "直博分批审核申请",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "start": "2026-09-22",
+              "end": "2026-10-18",
+              "kind": "review"
+            },
+            {
+              "label": "直博复试及待录取确认完成",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "按各学院实际通知参加复试并完成确认。"
+            }
+          ],
+          "source": {
+            "title": "中南林业科技大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+            "url": "https://yjsy.csuft.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146793819&wbfileid=6DCB8B60DEDFDAF5D21255096C62232D"
+          },
+          "code": "003"
+        },
+        {
+          "name": "生命科学与技术学院",
+          "windows": [
+            {
+              "label": "直博研招网报名及缴费",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "直博分批审核申请",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "start": "2026-09-22",
+              "end": "2026-10-18",
+              "kind": "review"
+            },
+            {
+              "label": "直博复试及待录取确认完成",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "按各学院实际通知参加复试并完成确认。"
+            }
+          ],
+          "source": {
+            "title": "中南林业科技大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+            "url": "https://yjsy.csuft.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146793819&wbfileid=6DCB8B60DEDFDAF5D21255096C62232D"
+          },
+          "code": "004"
+        },
+        {
+          "name": "食品科学与工程学院",
+          "windows": [
+            {
+              "label": "直博研招网报名及缴费",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "直博院系分批审核申请",
+              "source": {
+                "title": "中南林业科技大学食品科学与工程学院2027年接收推荐免试研究生工作方案",
+                "url": "https://yjsy.csuft.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146793819&wbfileid=FF162FC7164F3C12698140FA630B7B17"
+              },
+              "start": "2026-09-22",
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "各批次实际复试日期见学院安排。"
+            },
+            {
+              "label": "直博复试及待录取确认完成",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "按各学院实际通知参加复试并完成确认。"
+            }
+          ],
+          "source": {
+            "title": "中南林业科技大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+            "url": "https://yjsy.csuft.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146793819&wbfileid=6DCB8B60DEDFDAF5D21255096C62232D"
+          },
+          "code": "006"
+        },
+        {
+          "name": "水土保持学院",
+          "windows": [
+            {
+              "label": "直博研招网报名及缴费",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "直博分批审核申请",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "start": "2026-09-22",
+              "end": "2026-10-18",
+              "kind": "review"
+            },
+            {
+              "label": "直博复试及待录取确认完成",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "按各学院实际通知参加复试并完成确认。"
+            }
+          ],
+          "source": {
+            "title": "中南林业科技大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+            "url": "https://yjsy.csuft.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146793819&wbfileid=6DCB8B60DEDFDAF5D21255096C62232D"
+          },
+          "code": "007"
+        },
+        {
+          "name": "经济管理学院",
+          "windows": [
+            {
+              "label": "直博研招网报名及缴费",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18"
+            },
+            {
+              "label": "直博院系分批审核申请",
+              "source": {
+                "title": "中南林业科技大学经济管理学院2027年接收推荐免试研究生工作方案",
+                "url": "https://yjsy.csuft.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146793819&wbfileid=8C707BB85DE1905D9C8FB3BE38716D0F"
+              },
+              "start": "2026-09-22",
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "各批次实际复试日期见学院安排。"
+            },
+            {
+              "label": "直博复试及待录取确认完成",
+              "source": {
+                "title": "中南林业科技大学2027年接收推荐免试攻读研究生（含硕士生、直博生）章程",
+                "url": "https://yjsy.csuft.edu.cn/info/1201/29451.htm"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "按各学院实际通知参加复试并完成确认。"
+            }
+          ],
+          "source": {
+            "title": "中南林业科技大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+            "url": "https://yjsy.csuft.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146793819&wbfileid=6DCB8B60DEDFDAF5D21255096C62232D"
+          },
+          "code": "015"
+        }
+      ]
     }
   }
 }
