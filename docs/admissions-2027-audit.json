@@ -7,11 +7,11 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 269,
-    "schoolsWithCurrentDates": 258,
-    "schoolsWithOfficialCandidates": 267,
-    "currentListedDepartments": 2795,
-    "currentDepartmentsWithDates": 1993,
+    "schoolsWithCurrentRecords": 271,
+    "schoolsWithCurrentDates": 259,
+    "schoolsWithOfficialCandidates": 269,
+    "currentListedDepartments": 2798,
+    "currentDepartmentsWithDates": 1995,
     "confirmedRegistrationDeadlines": 2206,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
@@ -5305,15 +5305,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10680",
         "departmentCount": 2
       },
-      "siteCandidates": 0,
-      "sitesChecked": 4,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 7,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 2,
+      "departmentsWithDates": 2,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368513.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjs.ynucm.edu.cn/info/1023/11134.htm",
+        "https://yjs.ynucm.edu.cn/info/1023/12194.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-349",
@@ -6059,15 +6064,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10207",
         "departmentCount": 0
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368057.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjsy.jlufe.edu.cn/info/1008/1744.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-414",
