@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 294,
-    "schoolsWithCurrentDates": 290,
-    "schoolsWithOfficialCandidates": 293,
+    "schoolsWithCurrentRecords": 295,
+    "schoolsWithCurrentDates": 291,
+    "schoolsWithOfficialCandidates": 294,
     "currentListedDepartments": 3349,
-    "currentDepartmentsWithDates": 2671,
-    "confirmedRegistrationDeadlines": 3022,
+    "currentDepartmentsWithDates": 2667,
+    "confirmedRegistrationDeadlines": 3019,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -5803,20 +5803,30 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10704",
         "departmentCount": 12
       },
-      "siteCandidates": 3,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 3,
+      "siteCandidates": 12,
+      "sitesChecked": 24,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 12,
-      "departmentsWithDates": 12,
+      "departmentsWithDates": 8,
       "candidateSourceUrls": [
         "https://yjs.xust.edu.cn/info/1153/7776.htm",
         "https://yjs.xust.edu.cn/info/1153/7767.htm",
-        "https://yjs.xust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1220127338&wbfileid=17837502"
+        "https://yjs.xust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1220127338&wbfileid=17837502",
+        "http://aqxy.xust.edu.cn/info/1087/3775.htm",
+        "http://chxy.xust.edu.cn/info/1095/3061.htm",
+        "http://dhxy.xust.edu.cn/info/1262/18854.htm",
+        "http://jxxy.xust.edu.cn/info/1056/9904.htm",
+        "http://nyxy.xust.edu.cn/info/1207/10048.htm",
+        "http://nyxy.xust.edu.cn/info/1207/10081.htm",
+        "http://txxy.xust.edu.cn/1795052351.html",
+        "https://marx.xust.edu.cn/info/1002/7478.htm",
+        "https://marx.xust.edu.cn/info/1005/7473.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368560.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "已按校级通知列出的八个负责学院和当年目录核对第一批适用范围。四个同一级学科另列的目录单位未确认独立承办本批。地质与环境学院材料年份及马克思主义学院两份通知的具体时刻存在冲突，站内原样注明。"
     },
     {
       "slug": "cn-354",
@@ -6536,15 +6546,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10520",
         "departmentCount": 16
       },
-      "siteCandidates": 0,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368376.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://3g.163.com/dy/article/LC9UMBRT0516ARVT.html"
+      ],
+      "reviewNote": "网报日期、涉外法治专业例外及试点专项材料日期来自网易号转载全文。已查看研招网招生单位代码 10520 的公开目录，目录页面仍显示 2026 年。校方公告原文与 2027 培养单位名单待复核。"
     },
     {
       "slug": "cn-417",
