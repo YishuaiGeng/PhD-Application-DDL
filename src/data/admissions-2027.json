@@ -41050,6 +41050,36 @@
           },
           "kind": "materials",
           "note": "按学校及报考单位要求准备个人报告、成绩单、外语证明及其他材料。"
+        },
+        {
+          "label": "申请考核报名材料上传",
+          "source": {
+            "title": "山东大学2027年博士研究生招生章程",
+            "url": "https://www.yz.sdu.edu.cn/info/1022/1508.htm",
+            "publishedAt": "2026-12-03"
+          },
+          "kind": "materials",
+          "note": "在网上报名时同步上传报名材料电子版。"
+        },
+        {
+          "label": "申请考核考核费缴纳",
+          "source": {
+            "title": "山东大学2027年博士研究生招生章程",
+            "url": "https://www.yz.sdu.edu.cn/info/1022/1508.htm",
+            "publishedAt": "2026-12-03"
+          },
+          "kind": "payment",
+          "note": "参加校内招生单位考核时缴纳。"
+        },
+        {
+          "label": "申请考核院系综合考核",
+          "source": {
+            "title": "山东大学2027年博士研究生招生章程",
+            "url": "https://www.yz.sdu.edu.cn/info/1022/1508.htm",
+            "publishedAt": "2026-12-03"
+          },
+          "kind": "review",
+          "note": "具体时间、地点、内容和方式见各招生单位公告。"
         }
       ],
       "departments": [
@@ -41409,7 +41439,83 @@
         },
         {
           "name": "计算机科学与技术学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "山东大学计算机科学与技术学院2027年本科直博预报名通知",
+                "url": "https://www.cs.sdu.edu.cn/info/1068/6891.htm"
+              },
+              "start": "2026-09-01T09:00:00+08:00",
+              "end": "2026-09-11T17:00:00+08:00"
+            },
+            {
+              "label": "本科直博复试现场资格审查",
+              "source": {
+                "title": "山东大学计算机科学与技术学院2027年预推免复试日程",
+                "url": "https://www.cs.sdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1470795559&wbfileid=18218345",
+                "publishedAt": "2026-09-13"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-17",
+              "kind": "materials",
+              "note": "9 月 16 日下午至 9 月 17 日上午，在第周苑 C 区 206 室核验原件。"
+            },
+            {
+              "label": "本科直博复试上机考试",
+              "source": {
+                "title": "山东大学计算机科学与技术学院2027年预推免复试日程",
+                "url": "https://www.cs.sdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1470795559&wbfileid=18218345",
+                "publishedAt": "2026-09-13"
+              },
+              "start": "2026-09-17T14:30:00+08:00",
+              "end": "2026-09-17T16:30:00+08:00",
+              "kind": "review",
+              "note": "14:00 前到第周苑 C 区一层查看考场。"
+            },
+            {
+              "label": "本科直博复试面试",
+              "source": {
+                "title": "山东大学计算机科学与技术学院2027年预推免复试日程",
+                "url": "https://www.cs.sdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1470795559&wbfileid=18218345",
+                "publishedAt": "2026-09-13"
+              },
+              "start": "2026-09-18",
+              "end": "2026-09-19",
+              "kind": "review",
+              "note": "公告列出 08:30 至 18:30，实际场次和顺序以学院公布的分组为准。"
+            },
+            {
+              "label": "本科直博研招网正式志愿填报",
+              "source": {
+                "title": "山东大学计算机科学与技术学院2027年预推免复试日程",
+                "url": "https://www.cs.sdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1470795559&wbfileid=18218345",
+                "publishedAt": "2026-09-13"
+              },
+              "start": "2026-09-21",
+              "end": "2026-09-21"
+            },
+            {
+              "label": "本科直博研招网复试通知发送",
+              "source": {
+                "title": "山东大学计算机科学与技术学院2027年预推免复试日程",
+                "url": "https://www.cs.sdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1470795559&wbfileid=18218345",
+                "publishedAt": "2026-09-13"
+              },
+              "start": "2026-09-22",
+              "kind": "system"
+            },
+            {
+              "label": "本科直博研招网待录取通知发送",
+              "source": {
+                "title": "山东大学计算机科学与技术学院2027年预推免复试日程",
+                "url": "https://www.cs.sdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1470795559&wbfileid=18218345",
+                "publishedAt": "2026-09-13"
+              },
+              "start": "2026-09-24",
+              "kind": "system"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -41555,7 +41661,42 @@
         },
         {
           "name": "公共卫生学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "本科直博预报名及电子材料提交",
+              "source": {
+                "title": "山东大学公共卫生学院2027年本科直博及推免工作安排",
+                "url": "https://www.sph.sdu.edu.cn/info/1668/19993.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "start": "2026-09-09T13:00:00+08:00",
+              "end": "2026-09-14T10:00:00+08:00",
+              "note": "暂缺材料可上传情况说明，在复试时补验。"
+            },
+            {
+              "label": "本科直博及推免复试资格公示",
+              "source": {
+                "title": "山东大学公共卫生学院2027年本科直博及推免工作安排",
+                "url": "https://www.sph.sdu.edu.cn/info/1668/19993.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "start": "2026-09-16",
+              "kind": "system"
+            },
+            {
+              "label": "本科直博线下复试",
+              "source": {
+                "title": "山东大学公共卫生学院2027年本科直博及推免工作安排",
+                "url": "https://www.sph.sdu.edu.cn/info/1668/19993.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "start": "2026-09-18",
+              "end": "2026-09-21",
+              "kind": "review",
+              "note": "复试以面试为主。参加复试时向招生单位提出直博申请，具体场次见后续通知。",
+              "tentative": true
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -41573,7 +41714,51 @@
         },
         {
           "name": "护理与康复学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "本科直博预报名及电子材料上传",
+              "source": {
+                "title": "山东大学护理与康复学院2027年本科直博及推免复试通知",
+                "url": "https://www.nursing.sdu.edu.cn/info/1064/5915.htm",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-01T09:00:00+08:00",
+              "end": "2026-09-11T12:00:00+08:00"
+            },
+            {
+              "label": "本科直博退回材料重新提交",
+              "source": {
+                "title": "山东大学护理与康复学院2027年本科直博及推免复试通知",
+                "url": "https://www.nursing.sdu.edu.cn/info/1064/5915.htm",
+                "publishedAt": "2026-09-08"
+              },
+              "end": "2026-09-11T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博复试报到及纸质材料提交",
+              "source": {
+                "title": "山东大学护理与康复学院2027年本科直博及推免复试通知",
+                "url": "https://www.nursing.sdu.edu.cn/info/1064/5915.htm",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-18T14:00:00+08:00",
+              "end": "2026-09-18T17:00:00+08:00",
+              "kind": "materials",
+              "note": "报到时提交纸质材料并抽取面试场次。"
+            },
+            {
+              "label": "本科直博现场面试",
+              "source": {
+                "title": "山东大学护理与康复学院2027年本科直博及推免复试通知",
+                "url": "https://www.nursing.sdu.edu.cn/info/1064/5915.htm",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-19T08:00:00+08:00",
+              "kind": "review",
+              "note": "按抽取的场次和面试顺序参加考核。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
