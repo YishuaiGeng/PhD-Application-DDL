@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 294,
     "schoolsWithOfficialCandidates": 298,
     "currentListedDepartments": 3406,
-    "currentDepartmentsWithDates": 2762,
-    "confirmedRegistrationDeadlines": 3101,
+    "currentDepartmentsWithDates": 2790,
+    "confirmedRegistrationDeadlines": 3130,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -64,14 +64,36 @@
         "departmentCount": 65
       },
       "siteCandidates": 30,
-      "sitesChecked": 12,
+      "sitesChecked": 42,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 36,
-      "departmentsWithDates": 16,
+      "departmentsWithDates": 32,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367878.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://admission.pkusz.edu.cn/info/1020/1389.htm",
+        "https://amr.pku.edu.cn/rcpy/yjsjy/yjszs/zsxx1/3d497613a1254558b3eb503ed07a49fb.htm",
+        "https://econ.pku.edu.cn/jxxm/zsxxfb_20211202144549787517/d02ef1cd86e94a6b9e07e3f4f76adf82.htm",
+        "https://hanyu.pku.edu.cn/docs/2026-10/8fabea665c234a5b9e6d07cdc6a44310.pdf",
+        "https://hanyu.pku.edu.cn/docs/2026-10/fd20292f71c648fa92a2fa7cfd17bd49.pdf",
+        "https://mech.pku.edu.cn/docs/2026-10/e69f6b0e5471433e83010a2f9ce12bfc.pdf",
+        "https://sfl.pku.edu.cn/docs/2026-10/a418c8b0e1ef43a29c6b007cb2d13379.pdf",
+        "https://sjc.pku.edu.cn/info/1038/15313.htm",
+        "https://snm.pku.edu.cn/beijingdaxuexinmeitiyanjiuyuan2027nianshenqingkaohezhiboshiyanjiushengzhaoshengshuoming.pdf",
+        "https://ss.pku.edu.cn/zsxx/zsjz/338e37723ea24a9e88b361387904693b.htm",
+        "https://ss.pku.edu.cn/zsxx/zsjz/3b3a2a3833334abeaa6295b3407b6540.htm",
+        "https://ss.pku.edu.cn/zsxx/zsjz/6ef1d7aef13c41db93e9eb95fc411379.htm",
+        "https://www.art.pku.edu.cn/rcpyjxxm/bssjy/yjs_tzgg/71c40d01c8a34825bc5e906236fb058d.htm",
+        "https://www.chem.pku.edu.cn/tzgg11/f4a2227edf664f2d969cb2c73d2aff52.htm",
+        "https://www.history.pku.edu.cn/zsjx/sss/0f7e6f8044774c33b0bfeff3801b8e95.htm",
+        "https://www.law.pku.edu.cn/xwzx/ggtz/zsjx/68af2d3bcefc4ff7b014929d64364379.htm",
+        "https://www.psy.pku.edu.cn/xwzx/tzgg/91792b5f682646e78f8fd89a84f88304.htm",
+        "https://www.sg.pku.edu.cn/wzsy/syzsxx/a24957f5100c4dfaa3a9abc45b283f23.htm",
+        "https://www.sis.pku.edu.cn/docs/2026-10/6143c77590034d05a96ef2703bbe6e48.pdf"
+      ],
+      "reviewNote": "依据 16 个院系独立简章补录报名和材料截止，单独核实法学院、历史学系、新闻与传播学院、先进制造与机器人学院及新媒体研究院的提前网报截止。软件与微电子学院按项目列出材料寄达日期和有明示的时刻。"
     },
     {
       "slug": "cn-32",
@@ -370,23 +392,36 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10486",
         "departmentCount": 41
       },
-      "siteCandidates": 6,
-      "sitesChecked": 15,
+      "siteCandidates": 18,
+      "sitesChecked": 37,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 42,
-      "departmentsWithDates": 25,
+      "departmentsWithDates": 37,
       "candidateSourceUrls": [
         "https://wdyz.whu.edu.cn/info/1008/8163.htm",
         "https://wdyz.whu.edu.cn/info/1008/8153.htm",
         "https://golaw.whu.edu.cn/info/1004/14837.htm",
         "https://golaw.whu.edu.cn/info/1004/14937.htm",
         "https://golaw.whu.edu.cn/info/1004/15047.htm",
-        "https://sim.whu.edu.cn/info/6011/117252.htm"
+        "https://sim.whu.edu.cn/info/6011/117252.htm",
+        "https://aais.whu.edu.cn/info/1321/22461.htm",
+        "https://bio.whu.edu.cn/info/1577/119966.htm",
+        "https://chinese.whu.edu.cn/info/1060/34651.htm",
+        "https://cse.whu.edu.cn/__local/3/3C/30/7BF0FE3EA20DC3D537CC29A6A7E_F71B1A6F_33E75.pdf",
+        "https://eis.whu.edu.cn/info/1921/71611.htm",
+        "https://esst.whu.edu.cn/info/1481/18581.htm",
+        "https://fls.whu.edu.cn/info/1008/59291.htm",
+        "https://history.whu.edu.cn/info/1053/36901.htm",
+        "https://sud.whu.edu.cn/info/1521/52251.htm",
+        "https://swrh.whu.edu.cn/info/1041/117271.htm",
+        "https://www.sgg.whu.edu.cn/info/1380/46701.htm",
+        "https://www.whuss.com/article/13689"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368357.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "依据院系实施细则补录 12 个院系的普通招考报名及材料时间。水利水电学院同一公告对纸质材料有收件日和寄件邮戳两种表述，已在时间条目内标出。"
     },
     {
       "slug": "cn-43",

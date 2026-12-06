@@ -75,7 +75,45 @@
         },
         {
           "name": "对外汉语教育学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学对外汉语教育学院2027年博士研究生招生公告",
+                "url": "https://hanyu.pku.edu.cn/docs/2026-10/8fabea665c234a5b9e6d07cdc6a44310.pdf"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质申请材料送达",
+              "source": {
+                "title": "北京大学对外汉语教育学院2027年博士研究生招生公告",
+                "url": "https://hanyu.pku.edu.cn/docs/2026-10/8fabea665c234a5b9e6d07cdc6a44310.pdf"
+              },
+              "end": "2026-12-28T12:00:00+08:00",
+              "kind": "materials",
+              "note": "全日制申请考核。另有汉语国际教育方向教育博士专项说明。"
+            },
+            {
+              "label": "汉语国际教育方向教育博士网上报名",
+              "source": {
+                "title": "北京大学对外汉语教育学院2027年汉语国际教育方向教育博士招生说明",
+                "url": "https://hanyu.pku.edu.cn/docs/2026-10/fd20292f71c648fa92a2fa7cfd17bd49.pdf"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "汉语国际教育方向教育博士纸质材料送达",
+              "source": {
+                "title": "北京大学对外汉语教育学院2027年汉语国际教育方向教育博士招生说明",
+                "url": "https://hanyu.pku.edu.cn/docs/2026-10/fd20292f71c648fa92a2fa7cfd17bd49.pdf"
+              },
+              "end": "2026-12-28T12:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
           "source": {
             "title": "北京大学对外汉语教育学院2027年博士研究生招生说明",
             "url": "https://hanyu.pku.edu.cn/xwgg/tzgg/894af487a69e491493b3317a616d0190.htm",
@@ -85,7 +123,26 @@
         },
         {
           "name": "艺术学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学艺术学院2027年博士研究生招生公告",
+                "url": "https://www.art.pku.edu.cn/rcpyjxxm/bssjy/yjs_tzgg/71c40d01c8a34825bc5e906236fb058d.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质申请材料送达",
+              "source": {
+                "title": "北京大学艺术学院2027年博士研究生招生公告",
+                "url": "https://www.art.pku.edu.cn/rcpyjxxm/bssjy/yjs_tzgg/71c40d01c8a34825bc5e906236fb058d.htm"
+              },
+              "end": "2026-12-25T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
           "source": {
             "title": "北京大学艺术学院2027年“申请-考核制”博士研究生招生说明",
             "url": "https://www.art.pku.edu.cn/rcpyjxxm/bssjy/yjs_tzgg/71c40d01c8a34825bc5e906236fb058d.htm",
@@ -95,7 +152,27 @@
         },
         {
           "name": "经济学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学经济学院2027年博士研究生招生公告",
+                "url": "https://econ.pku.edu.cn/jxxm/zsxxfb_20211202144549787517/d02ef1cd86e94a6b9e07e3f4f76adf82.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核电子申请材料邮件提交",
+              "source": {
+                "title": "北京大学经济学院2027年博士研究生招生公告",
+                "url": "https://econ.pku.edu.cn/jxxm/zsxxfb_20211202144549787517/d02ef1cd86e94a6b9e07e3f4f76adf82.htm"
+              },
+              "end": "2027-01-04T16:00:00+08:00",
+              "kind": "materials",
+              "note": "申请材料按要求合并 PDF 后发至学院邮箱，推荐信另按通知提交。"
+            }
+          ],
           "source": {
             "title": "北京大学经济学院2027年“申请-考核制”博士研究生招生说明",
             "url": "https://econ.pku.edu.cn/jxxm/zsxxfb_20211202144549787517/d02ef1cd86e94a6b9e07e3f4f76adf82.htm",
@@ -241,7 +318,26 @@
         },
         {
           "name": "深圳研究生院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学深圳研究生院2027年博士研究生招生公告",
+                "url": "https://admission.pkusz.edu.cn/info/1020/1389.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核网报系统上传材料",
+              "source": {
+                "title": "北京大学深圳研究生院2027年博士研究生招生公告",
+                "url": "https://admission.pkusz.edu.cn/info/1020/1389.htm"
+              },
+              "end": "2026-12-25T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
           "source": {
             "title": "北京大学深圳研究生院2027年“申请-考核制”博士研究生招生说明",
             "url": "https://admission.pkusz.edu.cn/info/1020/1389.htm",
@@ -272,7 +368,62 @@
         },
         {
           "name": "软件与微电子学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "软件工程学术博士申请考核网上报名",
+              "source": {
+                "title": "北京大学软件与微电子学院2027年软件工程学术博士招生说明",
+                "url": "https://ss.pku.edu.cn/zsxx/zsjz/6ef1d7aef13c41db93e9eb95fc411379.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "软件工程学术博士申请材料送达",
+              "source": {
+                "title": "北京大学软件与微电子学院2027年软件工程学术博士招生说明",
+                "url": "https://ss.pku.edu.cn/zsxx/zsjz/6ef1d7aef13c41db93e9eb95fc411379.htm"
+              },
+              "end": "2026-12-28T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "全日制电子信息专业博士申请考核网上报名",
+              "source": {
+                "title": "北京大学软件与微电子学院2027年全日制电子信息专业博士招生说明",
+                "url": "https://ss.pku.edu.cn/zsxx/zsjz/338e37723ea24a9e88b361387904693b.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "全日制电子信息专业博士申请材料送达",
+              "source": {
+                "title": "北京大学软件与微电子学院2027年全日制电子信息专业博士招生说明",
+                "url": "https://ss.pku.edu.cn/zsxx/zsjz/338e37723ea24a9e88b361387904693b.htm"
+              },
+              "end": "2026-12-28T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "前沿工程博士电子信息项目申请考核网上报名",
+              "source": {
+                "title": "北京大学软件与微电子学院2027年前沿工程博士电子信息项目招生说明",
+                "url": "https://ss.pku.edu.cn/zsxx/zsjz/3b3a2a3833334abeaa6295b3407b6540.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "前沿工程博士电子信息项目申请材料送达",
+              "source": {
+                "title": "北京大学软件与微电子学院2027年前沿工程博士电子信息项目招生说明",
+                "url": "https://ss.pku.edu.cn/zsxx/zsjz/3b3a2a3833334abeaa6295b3407b6540.htm"
+              },
+              "end": "2026-12-28",
+              "kind": "materials"
+            }
+          ],
           "source": {
             "title": "北京大学软件与微电子学院2027年“申请-考核制”博士研究生招生说明",
             "url": "https://ss.pku.edu.cn/zsxx/zsjz/index.htm",
@@ -282,7 +433,26 @@
         },
         {
           "name": "化学与分子工程学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学化学与分子工程学院2027年博士研究生招生公告",
+                "url": "https://www.chem.pku.edu.cn/tzgg11/f4a2227edf664f2d969cb2c73d2aff52.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质申请材料送达",
+              "source": {
+                "title": "北京大学化学与分子工程学院2027年博士研究生招生公告",
+                "url": "https://www.chem.pku.edu.cn/tzgg11/f4a2227edf664f2d969cb2c73d2aff52.htm"
+              },
+              "end": "2026-12-28T12:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
           "source": {
             "title": "北京大学化学与分子工程学院2027年“申请-考核制”博士研究生招生说明",
             "url": "https://www.chem.pku.edu.cn/tzgg11/f4a2227edf664f2d969cb2c73d2aff52.htm",
@@ -292,7 +462,26 @@
         },
         {
           "name": "历史学系",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学历史学系2027年博士研究生招生公告",
+                "url": "https://www.history.pku.edu.cn/zsjx/sss/0f7e6f8044774c33b0bfeff3801b8e95.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-11-29T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质申请材料送达",
+              "source": {
+                "title": "北京大学历史学系2027年博士研究生招生公告",
+                "url": "https://www.history.pku.edu.cn/zsjx/sss/0f7e6f8044774c33b0bfeff3801b8e95.htm"
+              },
+              "end": "2026-11-30T12:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
           "source": {
             "title": "北京大学历史学系2027年“申请-考核制”博士研究生招生说明",
             "url": "https://www.history.pku.edu.cn/zsjx/sss/0f7e6f8044774c33b0bfeff3801b8e95.htm",
@@ -302,7 +491,26 @@
         },
         {
           "name": "心理与认知科学学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学心理与认知科学学院2027年博士研究生招生公告",
+                "url": "https://www.psy.pku.edu.cn/xwzx/tzgg/91792b5f682646e78f8fd89a84f88304.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质申请材料送达",
+              "source": {
+                "title": "北京大学心理与认知科学学院2027年博士研究生招生公告",
+                "url": "https://www.psy.pku.edu.cn/xwzx/tzgg/91792b5f682646e78f8fd89a84f88304.htm"
+              },
+              "end": "2026-12-25T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
           "source": {
             "title": "北京大学心理与认知科学学院2027年“申请-考核制”博士研究生招生说明",
             "url": "https://www.psy.pku.edu.cn/xwzx/tzgg/91792b5f682646e78f8fd89a84f88304.htm",
@@ -353,7 +561,27 @@
         },
         {
           "name": "新媒体研究院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学新媒体研究院2027年博士研究生招生公告",
+                "url": "https://snm.pku.edu.cn/beijingdaxuexinmeitiyanjiuyuan2027nianshenqingkaohezhiboshiyanjiushengzhaoshengshuoming.pdf"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-11-26T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质申请材料及推荐信送达",
+              "source": {
+                "title": "北京大学新媒体研究院2027年博士研究生招生公告",
+                "url": "https://snm.pku.edu.cn/beijingdaxuexinmeitiyanjiuyuan2027nianshenqingkaohezhiboshiyanjiushengzhaoshengshuoming.pdf"
+              },
+              "end": "2026-11-26T17:00:00+08:00",
+              "kind": "materials",
+              "note": "包括推荐信原件，按学院要求使用顺丰或 EMS。"
+            }
+          ],
           "source": {
             "title": "北京大学新媒体研究院2027年“申请-考核制”博士研究生招生说明",
             "url": "https://snm.pku.edu.cn/info/1029/2944.htm",
@@ -415,7 +643,27 @@
         },
         {
           "name": "先进制造与机器人学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学先进制造与机器人学院2027年博士研究生招生公告",
+                "url": "https://amr.pku.edu.cn/rcpy/yjsjy/yjszs/zsxx1/3d497613a1254558b3eb503ed07a49fb.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-01T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核电子申请材料提交",
+              "source": {
+                "title": "北京大学先进制造与机器人学院2027年博士研究生招生公告",
+                "url": "https://amr.pku.edu.cn/rcpy/yjsjy/yjszs/zsxx1/3d497613a1254558b3eb503ed07a49fb.htm"
+              },
+              "end": "2026-12-01T12:00:00+08:00",
+              "kind": "materials",
+              "note": "材料按院系通知合并为 PDF，推荐信另按要求提交。"
+            }
+          ],
           "source": {
             "title": "北京大学先进制造与机器人学院2027年“申请-考核制”博士研究生招生说明",
             "url": "https://amr.pku.edu.cn/rcpy/yjsjy/yjszs/zsxx1/3d497613a1254558b3eb503ed07a49fb.htm",
@@ -425,7 +673,26 @@
         },
         {
           "name": "国际关系学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学国际关系学院2027年博士研究生招生公告",
+                "url": "https://www.sis.pku.edu.cn/docs/2026-10/6143c77590034d05a96ef2703bbe6e48.pdf"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质申请材料送达",
+              "source": {
+                "title": "北京大学国际关系学院2027年博士研究生招生公告",
+                "url": "https://www.sis.pku.edu.cn/docs/2026-10/6143c77590034d05a96ef2703bbe6e48.pdf"
+              },
+              "end": "2026-12-28",
+              "kind": "materials"
+            }
+          ],
           "source": {
             "title": "北京大学国际关系学院 2027 年“申请-考核制”博士研究生招生说明",
             "url": "https://www.sis.pku.edu.cn/docs/2026-10/6143c77590034d05a96ef2703bbe6e48.pdf",
@@ -456,7 +723,26 @@
         },
         {
           "name": "外国语学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学外国语学院2027年博士研究生招生公告",
+                "url": "https://sfl.pku.edu.cn/docs/2026-10/a418c8b0e1ef43a29c6b007cb2d13379.pdf"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质申请材料送达",
+              "source": {
+                "title": "北京大学外国语学院2027年博士研究生招生公告",
+                "url": "https://sfl.pku.edu.cn/docs/2026-10/a418c8b0e1ef43a29c6b007cb2d13379.pdf"
+              },
+              "end": "2026-12-25T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
           "source": {
             "title": "北京大学外国语学院2027年“申请-考核制”博士研究生招生说明",
             "url": "https://sfl.pku.edu.cn/jxgl/yjs/zsy/241c7c91b5e14050ab87ff5b0623e9a0.htm",
@@ -508,7 +794,26 @@
         },
         {
           "name": "新闻与传播学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学新闻与传播学院2027年博士研究生招生公告",
+                "url": "https://sjc.pku.edu.cn/info/1038/15313.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-11-25T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质申请材料送达",
+              "source": {
+                "title": "北京大学新闻与传播学院2027年博士研究生招生公告",
+                "url": "https://sjc.pku.edu.cn/info/1038/15313.htm"
+              },
+              "end": "2026-11-27T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
           "source": {
             "title": "北京大学新闻与传播学院2027年“申请-考核制”博士研究生招生说明",
             "url": "https://sjc.pku.edu.cn/info/1038/15313.htm",
@@ -518,7 +823,26 @@
         },
         {
           "name": "政府管理学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学政府管理学院2027年博士研究生招生公告",
+                "url": "https://www.sg.pku.edu.cn/wzsy/syzsxx/a24957f5100c4dfaa3a9abc45b283f23.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核提交纸质申请材料",
+              "source": {
+                "title": "北京大学政府管理学院2027年博士研究生招生公告",
+                "url": "https://www.sg.pku.edu.cn/wzsy/syzsxx/a24957f5100c4dfaa3a9abc45b283f23.htm"
+              },
+              "end": "2026-12-28T10:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
           "source": {
             "title": "北京大学政府管理学院2027“申请-考核制”博士研究生招生说明",
             "url": "https://www.sg.pku.edu.cn/wzsy/syzsxx/a24957f5100c4dfaa3a9abc45b283f23.htm",
@@ -528,7 +852,26 @@
         },
         {
           "name": "法学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学法学院2027年博士研究生招生公告",
+                "url": "https://www.law.pku.edu.cn/xwzx/ggtz/zsjx/68af2d3bcefc4ff7b014929d64364379.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-11-26T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质申请材料送达",
+              "source": {
+                "title": "北京大学法学院2027年博士研究生招生公告",
+                "url": "https://www.law.pku.edu.cn/xwzx/ggtz/zsjx/68af2d3bcefc4ff7b014929d64364379.htm"
+              },
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ],
           "source": {
             "title": "北京大学法学院2027年“申请-考核制”法学博士研究生招生说明",
             "url": "https://www.law.pku.edu.cn/xwzx/ggtz/zsjx/68af2d3bcefc4ff7b014929d64364379.htm",
@@ -559,7 +902,27 @@
         },
         {
           "name": "力学与工程科学学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "北京大学力学与工程科学学院2027年博士研究生招生公告",
+                "url": "https://mech.pku.edu.cn/docs/2026-10/e69f6b0e5471433e83010a2f9ce12bfc.pdf"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "学术学位申请考核电子材料邮件提交",
+              "source": {
+                "title": "北京大学力学与工程科学学院2027年博士研究生招生公告",
+                "url": "https://mech.pku.edu.cn/docs/2026-10/e69f6b0e5471433e83010a2f9ce12bfc.pdf"
+              },
+              "end": "2026-12-28T08:30:00+08:00",
+              "kind": "materials",
+              "note": "按通知合并为一个 PDF 并发送至指定邮箱。"
+            }
+          ],
           "source": {
             "title": "北京大学力学与工程科学学院2027年“申请-考核制”博士研究生（学术型）招生说明",
             "url": "https://mech.pku.edu.cn/jyjx/yjsjy/tzgg1/c5f6f5a2784c4655be85a4eb1180e08c.htm",
@@ -2364,7 +2727,28 @@
             "title": "外国语言文学学院2027年普通招考博士研究生实施细则",
             "url": "https://fls.whu.edu.cn/info/1008/59291.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "普通招考外语免试材料寄送",
+              "source": {
+                "title": "武汉大学外国语言文学学院2027年博士研究生招生公告",
+                "url": "https://fls.whu.edu.cn/info/1008/59291.htm"
+              },
+              "end": "2026-12-07",
+              "kind": "materials",
+              "note": "以寄出邮戳计算，适用于申请外语免试的考生。"
+            },
+            {
+              "label": "普通招考纸质申请材料寄送",
+              "source": {
+                "title": "武汉大学外国语言文学学院2027年博士研究生招生公告",
+                "url": "https://fls.whu.edu.cn/info/1008/59291.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "以寄出邮戳计算。"
+            }
+          ]
         },
         {
           "code": "103",
@@ -2557,7 +2941,36 @@
             "title": "文学院2027年普通招考博士研究生实施细则",
             "url": "https://chinese.whu.edu.cn/info/1060/34651.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "start": "2026-10-27T09:00:00+08:00",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "武汉大学2027年普通招考招收攻读博士学位研究生报名公告",
+                "url": "https://wdyz.whu.edu.cn/info/1008/8163.htm"
+              }
+            },
+            {
+              "label": "普通招考提交或寄送纸质申请材料",
+              "source": {
+                "title": "武汉大学文学院2027年博士研究生招生公告",
+                "url": "https://chinese.whu.edu.cn/info/1060/34651.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "按发件日邮戳计算。"
+            },
+            {
+              "label": "普通招考在线提交外语免试申请",
+              "source": {
+                "title": "武汉大学文学院2027年博士研究生招生公告",
+                "url": "https://chinese.whu.edu.cn/info/1060/34651.htm"
+              },
+              "end": "2026-11-25",
+              "kind": "materials"
+            }
+          ]
         },
         {
           "code": "112",
@@ -2566,7 +2979,27 @@
             "title": "历史学院2027年普通招考博士研究生实施细则",
             "url": "https://history.whu.edu.cn/info/1053/36901.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "start": "2026-10-27T09:00:00+08:00",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "武汉大学2027年普通招考招收攻读博士学位研究生报名公告",
+                "url": "https://wdyz.whu.edu.cn/info/1008/8163.htm"
+              }
+            },
+            {
+              "label": "普通招考提交或寄送纸质申请材料",
+              "source": {
+                "title": "武汉大学历史学院2027年博士研究生招生公告",
+                "url": "https://history.whu.edu.cn/info/1053/36901.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "以提交或寄出时间为准。"
+            }
+          ]
         },
         {
           "code": "113",
@@ -2720,7 +3153,27 @@
             "title": "生命科学学院2027年普通招考博士研究生实施细则",
             "url": "https://bio.whu.edu.cn/info/1577/119966.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "start": "2026-10-27T09:00:00+08:00",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "武汉大学2027年普通招考招收攻读博士学位研究生报名公告",
+                "url": "https://wdyz.whu.edu.cn/info/1008/8163.htm"
+              }
+            },
+            {
+              "label": "普通招考提交或寄送纸质申请材料",
+              "source": {
+                "title": "武汉大学生命科学学院2027年博士研究生招生公告",
+                "url": "https://bio.whu.edu.cn/info/1577/119966.htm"
+              },
+              "end": "2026-11-28",
+              "kind": "materials",
+              "note": "按寄件日邮戳计算。"
+            }
+          ]
         },
         {
           "code": "205",
@@ -2738,7 +3191,27 @@
             "title": "水利水电学院2027年普通招考博士研究生实施细则",
             "url": "https://swrh.whu.edu.cn/info/1041/117271.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "普通招考院系报名时段",
+              "source": {
+                "title": "武汉大学水利水电学院2027年博士研究生招生公告",
+                "url": "https://swrh.whu.edu.cn/info/1041/117271.htm"
+              },
+              "start": "2026-11-05",
+              "end": "2026-11-25"
+            },
+            {
+              "label": "普通招考纸质申请材料提交",
+              "source": {
+                "title": "武汉大学水利水电学院2027年博士研究生招生公告",
+                "url": "https://swrh.whu.edu.cn/info/1041/117271.htm"
+              },
+              "end": "2026-11-27",
+              "kind": "materials",
+              "note": "同一细则分别提到收件日和寄件邮戳，纸质材料的认定口径待学院澄清。"
+            }
+          ]
         },
         {
           "code": "207",
@@ -2786,7 +3259,28 @@
             "title": "城市设计学院2027年普通招考博士研究生实施细则",
             "url": "https://sud.whu.edu.cn/info/1521/52251.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "start": "2026-10-27T09:00:00+08:00",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "武汉大学2027年普通招考招收攻读博士学位研究生报名公告",
+                "url": "https://wdyz.whu.edu.cn/info/1008/8163.htm"
+              }
+            },
+            {
+              "label": "普通招考纸质申请材料送达",
+              "source": {
+                "title": "武汉大学城市设计学院2027年博士研究生招生公告",
+                "url": "https://sud.whu.edu.cn/info/1521/52251.htm"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-25",
+              "kind": "materials",
+              "note": "以寄到时间为准，使用顺丰或 EMS。"
+            }
+          ]
         },
         {
           "code": "210",
@@ -2833,7 +3327,27 @@
             "title": "电子信息学院2027年普通招考博士研究生实施细则",
             "url": "https://eis.whu.edu.cn/info/1921/71611.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "start": "2026-10-27T09:00:00+08:00",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "武汉大学2027年普通招考招收攻读博士学位研究生报名公告",
+                "url": "https://wdyz.whu.edu.cn/info/1008/8163.htm"
+              }
+            },
+            {
+              "label": "普通招考提交或寄送纸质申请材料",
+              "source": {
+                "title": "武汉大学电子信息学院2027年博士研究生招生公告",
+                "url": "https://eis.whu.edu.cn/info/1921/71611.htm"
+              },
+              "end": "2026-11-25T17:00:00+08:00",
+              "kind": "materials",
+              "note": "按寄出邮戳计算。"
+            }
+          ]
         },
         {
           "code": "213",
@@ -2862,7 +3376,36 @@
             "title": "测绘学院2027年普通招考博士研究生实施细则",
             "url": "https://www.sgg.whu.edu.cn/info/1380/46701.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "start": "2026-10-27T09:00:00+08:00",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "武汉大学2027年普通招考招收攻读博士学位研究生报名公告",
+                "url": "https://wdyz.whu.edu.cn/info/1008/8163.htm"
+              }
+            },
+            {
+              "label": "普通招考提交或寄送纸质申请材料",
+              "source": {
+                "title": "武汉大学测绘学院2027年博士研究生招生公告",
+                "url": "https://www.sgg.whu.edu.cn/info/1380/46701.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "纸质材料按发件日邮戳计算，同日前须向学院邮箱发送博士报名信息汇总表。"
+            },
+            {
+              "label": "普通招考报名信息汇总表邮件提交",
+              "source": {
+                "title": "武汉大学测绘学院2027年博士研究生招生公告",
+                "url": "https://www.sgg.whu.edu.cn/info/1380/46701.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            }
+          ]
         },
         {
           "code": "221",
@@ -2871,7 +3414,27 @@
             "title": "国家网络安全学院2027年普通招考博士研究生实施细则",
             "url": "https://cse.whu.edu.cn/info/2501/50901.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "start": "2026-10-27T09:00:00+08:00",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "武汉大学2027年普通招考招收攻读博士学位研究生报名公告",
+                "url": "https://wdyz.whu.edu.cn/info/1008/8163.htm"
+              }
+            },
+            {
+              "label": "普通招考电子申请材料邮件提交",
+              "source": {
+                "title": "武汉大学国家网络安全学院2027年博士研究生招生公告",
+                "url": "https://cse.whu.edu.cn/__local/3/3C/30/7BF0FE3EA20DC3D537CC29A6A7E_F71B1A6F_33E75.pdf"
+              },
+              "end": "2026-11-25T17:00:00+08:00",
+              "kind": "materials",
+              "note": "报名阶段按院系细则邮件提交，纸质材料要求以院系后续通知为准。"
+            }
+          ]
         },
         {
           "code": "222",
@@ -2920,7 +3483,18 @@
             "title": "地球与空间科学技术学院2027年普通招考博士研究生实施细则",
             "url": "https://esst.whu.edu.cn/info/1481/18581.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "普通招考纸质申请材料送达",
+              "source": {
+                "title": "武汉大学地球与空间科学技术学院2027年博士研究生招生公告",
+                "url": "https://esst.whu.edu.cn/info/1481/18581.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "以寄达或现场送达时间为准。"
+            }
+          ]
         },
         {
           "code": "226",
@@ -3006,7 +3580,38 @@
             "title": "口腔医学院2027年普通招考博士研究生实施细则",
             "url": "https://www.whuss.com/article/13689"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "start": "2026-10-27T09:00:00+08:00",
+              "end": "2026-11-25T17:00:00+08:00",
+              "source": {
+                "title": "武汉大学2027年普通招考招收攻读博士学位研究生报名公告",
+                "url": "https://wdyz.whu.edu.cn/info/1008/8163.htm"
+              }
+            },
+            {
+              "label": "普通招考纸质申请材料邮寄送达",
+              "source": {
+                "title": "武汉大学口腔医学院2027年博士研究生招生公告",
+                "url": "https://www.whuss.com/article/13689"
+              },
+              "end": "2026-11-25",
+              "kind": "materials",
+              "note": "按寄达时间计算，与现场提交方式择一。"
+            },
+            {
+              "label": "普通招考现场提交纸质申请材料",
+              "source": {
+                "title": "武汉大学口腔医学院2027年博士研究生招生公告",
+                "url": "https://www.whuss.com/article/13689"
+              },
+              "start": "2026-11-25T14:30:00+08:00",
+              "end": "2026-11-25T16:30:00+08:00",
+              "kind": "materials",
+              "note": "与邮寄送达方式择一。"
+            }
+          ]
         },
         {
           "code": "305",
@@ -3095,7 +3700,27 @@
             "title": "前沿交叉学科研究院2027年普通招考博士研究生实施细则",
             "url": "https://aais.whu.edu.cn/info/1321/22461.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "普通招考院系报名时段",
+              "source": {
+                "title": "武汉大学前沿交叉学科研究院2027年博士研究生招生公告",
+                "url": "https://aais.whu.edu.cn/info/1321/22461.htm"
+              },
+              "start": "2026-10-28",
+              "end": "2026-11-25"
+            },
+            {
+              "label": "普通招考纸质申请材料送达",
+              "source": {
+                "title": "武汉大学前沿交叉学科研究院2027年博士研究生招生公告",
+                "url": "https://aais.whu.edu.cn/info/1321/22461.htm"
+              },
+              "end": "2026-11-27",
+              "kind": "materials",
+              "note": "以寄达或现场送达时间为准。"
+            }
+          ]
         },
         {
           "code": "670",
