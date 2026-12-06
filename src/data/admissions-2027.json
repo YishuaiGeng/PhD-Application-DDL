@@ -92524,6 +92524,880 @@
         }
       ],
       "departments": []
+    },
+    "cn-96": {
+      "notice": {
+        "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+        "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+        "publishedAt": "2026-07-18"
+      },
+      "windows": [
+        {
+          "label": "本科直博校内预报名",
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "start": "2026-07-20",
+          "end": "2026-08-30",
+          "note": "登录广西大学研究生招生服务系统，选择相应学院及专业填报。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "公共管理学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为公共管理学。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "001"
+        },
+        {
+          "name": "数学学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为数学。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "006"
+        },
+        {
+          "name": "物理科学与工程技术学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为物理学。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "007"
+        },
+        {
+          "name": "生命科学与技术学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为生物学。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "008"
+        },
+        {
+          "name": "林学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为生态学。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "009"
+        },
+        {
+          "name": "土木建筑工程学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为土木工程、水利工程。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "010"
+        },
+        {
+          "name": "机械工程学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为机械工程。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "011"
+        },
+        {
+          "name": "电气工程学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为电气工程。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "012"
+        },
+        {
+          "name": "化学化工学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为化学、化学工程与技术。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "014"
+        },
+        {
+          "name": "轻工与食品工程学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为轻工技术与工程。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "016"
+        },
+        {
+          "name": "农学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为作物学、植物保护。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "017"
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为马克思主义理论。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "020"
+        },
+        {
+          "name": "海洋学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为生物学。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "027"
+        },
+        {
+          "name": "医学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为生物学。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "028"
+        },
+        {
+          "name": "工商管理学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为工商管理学。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "029"
+        },
+        {
+          "name": "经济学院",
+          "windows": [
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+                "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+                "publishedAt": "2026-07-18"
+              },
+              "start": "2026-07-20",
+              "end": "2026-08-30",
+              "note": "该院公布的直博专业为应用经济学。"
+            }
+          ],
+          "source": {
+            "title": "广西大学2027年接收推免生（含直博生）预报名通知",
+            "url": "https://yjsc.gxu.edu.cn/info/1021/4680.htm",
+            "publishedAt": "2026-07-18"
+          },
+          "code": "030"
+        }
+      ]
+    },
+    "cn-163": {
+      "notice": {
+        "title": "苏州科技大学2027年接收推荐免试研究生（含直博生）招生章程",
+        "url": "https://yjsb.usts.edu.cn/info/1048/4706.htm",
+        "publishedAt": "2026-09-16"
+      },
+      "windows": [
+        {
+          "label": "本科直博校内预报名",
+          "source": {
+            "title": "苏州科技大学2027年接收推荐免试研究生（含直博生）预报名通知",
+            "url": "https://yjsb.usts.edu.cn/info/1048/4694.htm",
+            "publishedAt": "2026-09-03"
+          },
+          "start": "2026-09-03",
+          "end": "2026-09-17T16:00:00+08:00"
+        },
+        {
+          "label": "本科直博预报名材料上传",
+          "source": {
+            "title": "苏州科技大学2027年接收推荐免试研究生（含直博生）预报名通知",
+            "url": "https://yjsb.usts.edu.cn/info/1048/4694.htm",
+            "publishedAt": "2026-09-03"
+          },
+          "start": "2026-09-03",
+          "end": "2026-09-17T16:00:00+08:00",
+          "kind": "materials",
+          "note": "在校内系统上传签章后的申请表及附件。"
+        },
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "考生须在推免服务系统正式填报，校内预报名后仍需完成此步骤。"
+        },
+        {
+          "label": "本科直博院系复试",
+          "source": {
+            "title": "苏州科技大学2027年接收推荐免试研究生（含直博生）招生章程",
+            "url": "https://yjsb.usts.edu.cn/info/1048/4706.htm",
+            "publishedAt": "2026-09-16"
+          },
+          "end": "2026-10-20",
+          "kind": "review",
+          "note": "学校原则上要求在该日前完成，各学院通知实际场次。",
+          "tentative": true
+        }
+      ],
+      "departments": []
+    },
+    "cn-354": {
+      "notice": {
+        "title": "西安石油大学2027年接收推免研究生（含直博生）的通知",
+        "url": "https://yjszs.xsyu.edu.cn/info/1024/1601.htm",
+        "publishedAt": "2026-09-17"
+      },
+      "windows": [
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "通过研招网推免服务系统完成正式报名。"
+        },
+        {
+          "label": "本科直博申请材料提交",
+          "source": {
+            "title": "西安石油大学2027年接收推免研究生（含直博生）的通知",
+            "url": "https://yjszs.xsyu.edu.cn/info/1024/1601.htm",
+            "publishedAt": "2026-09-17"
+          },
+          "kind": "materials",
+          "note": "发送 PDF 至报考院系指定邮箱，材料原件在复试时核验。"
+        },
+        {
+          "label": "本科直博院系综合考核",
+          "source": {
+            "title": "西安石油大学2027年接收推免研究生（含直博生）的通知",
+            "url": "https://yjszs.xsyu.edu.cn/info/1024/1601.htm",
+            "publishedAt": "2026-09-17"
+          },
+          "kind": "review",
+          "note": "各院系通知考核场次。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "石油工程学院",
+          "windows": [
+            {
+              "label": "本科直博申请材料提交",
+              "source": {
+                "title": "西安石油大学2027年接收推免研究生（含直博生）的通知",
+                "url": "https://yjszs.xsyu.edu.cn/info/1024/1601.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "materials",
+              "note": "发送 PDF 至报考院系指定邮箱，材料原件在复试时核验。"
+            },
+            {
+              "label": "本科直博院系综合考核",
+              "source": {
+                "title": "西安石油大学2027年接收推免研究生（含直博生）的通知",
+                "url": "https://yjszs.xsyu.edu.cn/info/1024/1601.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "review",
+              "note": "各院系通知考核场次。"
+            }
+          ],
+          "source": {
+            "title": "西安石油大学2027年接收直博生招生专业目录",
+            "url": "http://yjszs.xsyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2074804384&wbfileid=5734990"
+          }
+        },
+        {
+          "name": "地球科学与工程学院",
+          "windows": [
+            {
+              "label": "本科直博申请材料提交",
+              "source": {
+                "title": "西安石油大学2027年接收推免研究生（含直博生）的通知",
+                "url": "https://yjszs.xsyu.edu.cn/info/1024/1601.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "materials",
+              "note": "发送 PDF 至报考院系指定邮箱，材料原件在复试时核验。"
+            },
+            {
+              "label": "本科直博院系综合考核",
+              "source": {
+                "title": "西安石油大学2027年接收推免研究生（含直博生）的通知",
+                "url": "https://yjszs.xsyu.edu.cn/info/1024/1601.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "review",
+              "note": "各院系通知考核场次。"
+            }
+          ],
+          "source": {
+            "title": "西安石油大学2027年接收直博生招生专业目录",
+            "url": "http://yjszs.xsyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2074804384&wbfileid=5734990"
+          }
+        },
+        {
+          "name": "机械工程学院",
+          "windows": [
+            {
+              "label": "本科直博申请材料提交",
+              "source": {
+                "title": "西安石油大学2027年接收推免研究生（含直博生）的通知",
+                "url": "https://yjszs.xsyu.edu.cn/info/1024/1601.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "materials",
+              "note": "发送 PDF 至报考院系指定邮箱，材料原件在复试时核验。"
+            },
+            {
+              "label": "本科直博院系综合考核",
+              "source": {
+                "title": "西安石油大学2027年接收推免研究生（含直博生）的通知",
+                "url": "https://yjszs.xsyu.edu.cn/info/1024/1601.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "review",
+              "note": "各院系通知考核场次。"
+            }
+          ],
+          "source": {
+            "title": "西安石油大学2027年接收直博生招生专业目录",
+            "url": "http://yjszs.xsyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2074804384&wbfileid=5734990"
+          }
+        }
+      ]
+    },
+    "cn-407": {
+      "notice": {
+        "title": "湖南工商大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+        "url": "https://admi.hutb.edu.cn/zkdt/yjszkdt/content_100907",
+        "publishedAt": "2026-09-15"
+      },
+      "windows": [
+        {
+          "label": "本科直博研招网报名开始",
+          "source": {
+            "title": "湖南工商大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+            "url": "https://admi.hutb.edu.cn/zkdt/yjszkdt/content_100907",
+            "publishedAt": "2026-09-15"
+          },
+          "start": "2026-09-21",
+          "note": "直博招生学科为管理科学与工程（1201）。学校按提交顺序分批审核。"
+        },
+        {
+          "label": "本科直博申请材料提交",
+          "source": {
+            "title": "湖南工商大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+            "url": "https://admi.hutb.edu.cn/zkdt/yjszkdt/content_100907",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "materials",
+          "note": "按招生学院要求提交相关证明材料。"
+        },
+        {
+          "label": "本科直博院系复试",
+          "source": {
+            "title": "湖南工商大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+            "url": "https://admi.hutb.edu.cn/zkdt/yjszkdt/content_100907",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "review",
+          "note": "以报考学院通知为准。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-515": {
+      "notice": {
+        "title": "贵州医科大学2027年推免生（含直博生）招生专业目录",
+        "url": "https://yjsxy.gmc.edu.cn/info/1118/2572.htm",
+        "publishedAt": "2026-09-20"
+      },
+      "windows": [
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "此处记录研招网统一填报时段，学校目录列出可报考的直博招生单位。"
+        },
+        {
+          "label": "推免拟录取公示期（含直博）",
+          "source": {
+            "title": "贵州医科大学2027年推免生（含直博生）拟录取公示",
+            "url": "https://yjsxy.gmc.edu.cn/info/1118/2586.htm",
+            "publishedAt": "2026-10-20"
+          },
+          "start": "2026-10-20",
+          "end": "2026-10-26",
+          "kind": "system"
+        }
+      ],
+      "departments": [
+        {
+          "name": "基础医学院",
+          "windows": [],
+          "source": {
+            "title": "贵州医科大学2027年推免生招生专业目录（直博部分）",
+            "url": "https://yjsxy.gmc.edu.cn/__local/8/BB/E6/7E343D4C991C9FF764FE0D45A54_435F1BA4_19A23.pdf"
+          },
+          "code": "001"
+        },
+        {
+          "name": "临床医学院",
+          "windows": [],
+          "source": {
+            "title": "贵州医科大学2027年推免生招生专业目录（直博部分）",
+            "url": "https://yjsxy.gmc.edu.cn/__local/8/BB/E6/7E343D4C991C9FF764FE0D45A54_435F1BA4_19A23.pdf"
+          },
+          "code": "002"
+        },
+        {
+          "name": "药学院",
+          "windows": [],
+          "source": {
+            "title": "贵州医科大学2027年推免生招生专业目录（直博部分）",
+            "url": "https://yjsxy.gmc.edu.cn/__local/8/BB/E6/7E343D4C991C9FF764FE0D45A54_435F1BA4_19A23.pdf"
+          },
+          "code": "003"
+        },
+        {
+          "name": "公共卫生与健康学院",
+          "windows": [],
+          "source": {
+            "title": "贵州医科大学2027年推免生招生专业目录（直博部分）",
+            "url": "https://yjsxy.gmc.edu.cn/__local/8/BB/E6/7E343D4C991C9FF764FE0D45A54_435F1BA4_19A23.pdf"
+          },
+          "code": "004"
+        }
+      ]
+    },
+    "cn-176": {
+      "notice": {
+        "title": "东华理工大学2027年接收推荐免试攻读研究生招生录取工作办法",
+        "url": "https://yjsy.ecut.edu.cn/31/d8/c427a143832/page.htm"
+      },
+      "windows": [
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "工作办法要求在国家规定时间内登录推免服务系统填报志愿。"
+        },
+        {
+          "label": "本科直博申请材料提交",
+          "source": {
+            "title": "东华理工大学2027年接收推荐免试攻读研究生招生录取工作办法",
+            "url": "https://yjsy.ecut.edu.cn/31/d8/c427a143832/page.htm"
+          },
+          "kind": "materials",
+          "note": "按报考学院公布的时间提交电子版及纸质原件，直博生须提交两份专家推荐书。"
+        },
+        {
+          "label": "本科直博院系综合考核",
+          "source": {
+            "title": "东华理工大学2027年接收推荐免试攻读研究生招生录取工作办法",
+            "url": "https://yjsy.ecut.edu.cn/31/d8/c427a143832/page.htm"
+          },
+          "kind": "review",
+          "note": "各学院公布面试日期，并通过研招网发送复试通知。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-243": {
+      "notice": {
+        "title": "浙江理工大学2027年接收推免攻读博士、硕士学位研究生简章",
+        "url": "https://gradadmission.zstu.edu.cn/info/1012/3389.htm"
+      },
+      "windows": [
+        {
+          "label": "直博研招网信息注册开始",
+          "source": {
+            "title": "浙江理工大学2027年接收推免攻读博士、硕士学位研究生简章",
+            "url": "https://gradadmission.zstu.edu.cn/info/1012/3389.htm"
+          },
+          "start": "2026-09-18",
+          "kind": "system"
+        },
+        {
+          "label": "直博研招网填报开始",
+          "source": {
+            "title": "浙江理工大学2027年接收推免攻读博士、硕士学位研究生简章",
+            "url": "https://gradadmission.zstu.edu.cn/info/1012/3389.htm"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "note": "全日制博士招生各专业均接收直博申请。"
+        },
+        {
+          "label": "本科直博申请材料提交",
+          "source": {
+            "title": "浙江理工大学2027年接收推免攻读博士、硕士学位研究生简章",
+            "url": "https://gradadmission.zstu.edu.cn/info/1012/3389.htm"
+          },
+          "kind": "materials",
+          "note": "按招生学院要求提交材料，可提前联系招生学院。"
+        },
+        {
+          "label": "本科直博院系复试",
+          "source": {
+            "title": "浙江理工大学2027年接收推免攻读博士、硕士学位研究生简章",
+            "url": "https://gradadmission.zstu.edu.cn/info/1012/3389.htm"
+          },
+          "kind": "review",
+          "note": "各学院分批组织。须在复试通知规定的时间内确认。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-309": {
+      "notice": {
+        "title": "上海海洋大学2027年接收推免攻读研究生（含直博生）工作办法",
+        "url": "https://yjs.shou.edu.cn/2026/0916/c18604a355417/page.htm",
+        "publishedAt": "2026-09-16"
+      },
+      "windows": [
+        {
+          "label": "本科直博研招网报名",
+          "source": {
+            "title": "上海海洋大学2027年接收推免攻读研究生（含直博生）工作办法",
+            "url": "https://yjs.shou.edu.cn/2026/0916/c18604a355417/page.htm",
+            "publishedAt": "2026-09-16"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18"
+        },
+        {
+          "label": "本科直博申请材料提交",
+          "source": {
+            "title": "上海海洋大学2027年接收推免攻读研究生（含直博生）工作办法",
+            "url": "https://yjs.shou.edu.cn/2026/0916/c18604a355417/page.htm",
+            "publishedAt": "2026-09-16"
+          },
+          "kind": "materials",
+          "note": "按学院实施细则提交，申请直博须另交两封专家推荐信。"
+        },
+        {
+          "label": "本科直博院系复试",
+          "source": {
+            "title": "上海海洋大学2027年接收推免攻读研究生（含直博生）工作办法",
+            "url": "https://yjs.shou.edu.cn/2026/0916/c18604a355417/page.htm",
+            "publishedAt": "2026-09-16"
+          },
+          "kind": "review",
+          "note": "各学院发布场次，并通过推免服务系统发出复试通知。"
+        },
+        {
+          "label": "推免拟录取公示期（含直博）",
+          "source": {
+            "title": "上海海洋大学2027年推免研究生（含直博生）拟录取公示",
+            "url": "https://yjs.shou.edu.cn/2026/1127/c18604a357888/page.htm",
+            "publishedAt": "2026-11-27"
+          },
+          "start": "2026-11-27",
+          "end": "2026-12-02",
+          "kind": "system"
+        }
+      ],
+      "departments": []
+    },
+    "cn-875": {
+      "notice": {
+        "title": "首都经济贸易大学2026—2027学年第一学期硕博连读研究生选拔通知",
+        "url": "https://yjs.cueb.edu.cn/pygz/tzgg/a7d1f26bf5364e5abf6a75d532650d82.htm",
+        "publishedAt": "2026-11-26"
+      },
+      "windows": [
+        {
+          "label": "硕博连读申请表及材料提交",
+          "source": {
+            "title": "首都经济贸易大学2026—2027学年第一学期硕博连读研究生选拔通知",
+            "url": "https://yjs.cueb.edu.cn/pygz/tzgg/a7d1f26bf5364e5abf6a75d532650d82.htm",
+            "publishedAt": "2026-11-26"
+          },
+          "end": "2026-12-03",
+          "kind": "materials",
+          "note": "面向符合资格的本校 2025 级在读硕士生，于 12 月 3 日前向报考学院提交。"
+        },
+        {
+          "label": "学院初审通过材料报送",
+          "source": {
+            "title": "首都经济贸易大学2026—2027学年第一学期硕博连读研究生选拔通知",
+            "url": "https://yjs.cueb.edu.cn/pygz/tzgg/a7d1f26bf5364e5abf6a75d532650d82.htm",
+            "publishedAt": "2026-11-26"
+          },
+          "end": "2026-12-09",
+          "kind": "review",
+          "note": "由学院于 12 月 9 日前将材料报研究生院学位培养办公室。"
+        },
+        {
+          "label": "硕博连读院系复试",
+          "source": {
+            "title": "首都经济贸易大学2026—2027学年第一学期硕博连读研究生选拔通知",
+            "url": "https://yjs.cueb.edu.cn/pygz/tzgg/a7d1f26bf5364e5abf6a75d532650d82.htm",
+            "publishedAt": "2026-11-26"
+          },
+          "kind": "review",
+          "note": "学院初审通过后组织复试，具体时间由学院通知。"
+        },
+        {
+          "label": "学院拟录取名单报送",
+          "source": {
+            "title": "首都经济贸易大学2026—2027学年第一学期硕博连读研究生选拔通知",
+            "url": "https://yjs.cueb.edu.cn/pygz/tzgg/a7d1f26bf5364e5abf6a75d532650d82.htm",
+            "publishedAt": "2026-11-26"
+          },
+          "start": "2026-12-22",
+          "end": "2026-12-25",
+          "kind": "review",
+          "note": "由学院报研究生院招生办公室。"
+        },
+        {
+          "label": "拟录取考生研招网博士报名",
+          "source": {
+            "title": "首都经济贸易大学2026—2027学年第一学期硕博连读研究生选拔通知",
+            "url": "https://yjs.cueb.edu.cn/pygz/tzgg/a7d1f26bf5364e5abf6a75d532650d82.htm",
+            "publishedAt": "2026-11-26"
+          },
+          "note": "研招网博士报名系统开通后，按学校规定时段办理。"
+        },
+        {
+          "label": "拟录取考生研招网报名缴费",
+          "source": {
+            "title": "首都经济贸易大学2026—2027学年第一学期硕博连读研究生选拔通知",
+            "url": "https://yjs.cueb.edu.cn/pygz/tzgg/a7d1f26bf5364e5abf6a75d532650d82.htm",
+            "publishedAt": "2026-11-26"
+          },
+          "kind": "payment",
+          "note": "通过研招网报名后按规定缴费。"
+        }
+      ],
+      "departments": []
     }
   }
 }
