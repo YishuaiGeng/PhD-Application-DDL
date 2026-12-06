@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 281,
-    "schoolsWithCurrentDates": 274,
-    "schoolsWithOfficialCandidates": 280,
-    "currentListedDepartments": 3134,
-    "currentDepartmentsWithDates": 2201,
-    "confirmedRegistrationDeadlines": 2434,
+    "schoolsWithCurrentRecords": 282,
+    "schoolsWithCurrentDates": 276,
+    "schoolsWithOfficialCandidates": 281,
+    "currentListedDepartments": 3149,
+    "currentDepartmentsWithDates": 2216,
+    "confirmedRegistrationDeadlines": 2449,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -25,15 +25,35 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10005",
         "departmentCount": 13
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 18,
+      "sitesChecked": 28,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 14,
+      "departmentsWithDates": 14,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367882.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yanzhao.bjut.edu.cn/copy_1_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1739&wbnewsid=18154",
+        "https://yanzhao.bjut.edu.cn/info/1723/18152.htm",
+        "https://yanzhao.bjut.edu.cn/info/1723/18158.htm",
+        "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=002B51796C2100A1AA922CF2408E3079",
+        "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=17B62B857A23699A04246B6B1B2D12ED",
+        "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=2CB8EB18D860E8D1D2A283F17FFF2CA2",
+        "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=379CF44F45695AEABF91B6BCC532BF4C",
+        "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=435249416E3B0DADC99F8E77C66C6CBC",
+        "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=570FCEC025C3C203D154895DCBD3A5CE",
+        "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=A7EE4C85DED1FFFB6E041FAF647A9D89",
+        "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=A972B3DC4EEC37E7AB12ACFDC72A5732",
+        "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=AB9B03E352A42B5804B4395B4D0DEF84",
+        "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=B106DF4B13C013FD0A5757D1D26F2634",
+        "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=E01F2069BD18301A1B0D6882C9344B7D",
+        "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=EC4FD873770E93A4F7884F3886703ADA",
+        "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=F623679780C616D7F42BE058ED3B0DDF",
+        "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=FF97ED5C419F92DEE2930DAE3661AE94",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-31",
@@ -3605,13 +3625,18 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10153",
         "departmentCount": 4
       },
-      "siteCandidates": 1,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 6,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "candidateSourceUrls": [
-        "http://grs.sjzu.edu.cn/info/1184/20519.htm"
+        "http://grs.sjzu.edu.cn/info/1184/20519.htm",
+        "https://grs.sjzu.edu.cn/info/1184/20519.htm",
+        "https://grs.sjzu.edu.cn/info/1184/20539.htm",
+        "https://jixie.sjzu.edu.cn/__local/E/54/B0/01FDFBC488BA12A7BFAB0FC63FE_FF5BF7CA_2B45D.pdf",
+        "https://jixie.sjzu.edu.cn/info/1002/14041.htm",
+        "https://yz.chsi.com.cn/tm/"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368053.dhtml",
