@@ -7360,6 +7360,18 @@
           "start": "2026-11-20",
           "kind": "system",
           "note": "公告载明公示期为 10 个工作日。"
+        },
+        {
+          "label": "普通招考准考证开始打印",
+          "source": {
+            "title": "辽宁大学2027年博士研究生招生章程",
+            "url": "https://grs.lnu.edu.cn/info/12168/71944.htm",
+            "publishedAt": "2026-11-07"
+          },
+          "start": "2027-04-16",
+          "kind": "system",
+          "note": "章程拟定日期，具体打印时间和入口见研究生院通知。",
+          "tentative": true
         }
       ],
       "departments": [
@@ -7621,7 +7633,40 @@
         {
           "code": "020",
           "name": "药学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核专业外语笔试",
+              "source": {
+                "title": "辽宁大学药学院2027年博士申请考核制招生实施方案",
+                "url": "https://yxy.lnu.edu.cn/info/10694/77207.htm"
+              },
+              "start": "2026-12-08T08:30:00+08:00",
+              "end": "2026-12-08T10:30:00+08:00",
+              "kind": "review",
+              "note": "机关楼 417。"
+            },
+            {
+              "label": "申请考核专业知识笔试",
+              "source": {
+                "title": "辽宁大学药学院2027年博士申请考核制招生实施方案",
+                "url": "https://yxy.lnu.edu.cn/info/10694/77207.htm"
+              },
+              "start": "2026-12-08T10:40:00+08:00",
+              "end": "2026-12-08T12:40:00+08:00",
+              "kind": "review",
+              "note": "机关楼 417。"
+            },
+            {
+              "label": "申请考核综合能力面试",
+              "source": {
+                "title": "辽宁大学药学院2027年博士申请考核制招生实施方案",
+                "url": "https://yxy.lnu.edu.cn/info/10694/77207.htm"
+              },
+              "start": "2026-12-08T13:30:00+08:00",
+              "kind": "review",
+              "note": "机关楼 419。"
+            }
+          ],
           "source": {
             "title": "辽宁大学药学院2027年博士研究生申请考核制招生实施方案",
             "url": "https://yxy.lnu.edu.cn/info/10694/77203.htm"
@@ -7648,7 +7693,40 @@
         {
           "code": "034",
           "name": "李安民经济研究院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核研招网报名",
+              "source": {
+                "title": "辽宁大学李安民经济研究院、中国经济研究院2027年博士申请考核制招生简章",
+                "url": "https://lier.lnu.edu.cn/info/1043/2152.htm",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-21T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内网上确认及材料上传",
+              "source": {
+                "title": "辽宁大学2027年博士申请考核制招生报考信息确认通知",
+                "url": "https://grs.lnu.edu.cn/info/12168/71954.htm"
+              },
+              "start": "2026-11-27T09:00:00+08:00",
+              "end": "2026-11-29T15:00:00+08:00",
+              "kind": "materials",
+              "note": "学校公告注明 11 月 27 日 09:00 为预计开通时刻。"
+            },
+            {
+              "label": "使用用稿证明的考生补交正式期刊",
+              "source": {
+                "title": "辽宁大学李安民经济研究院、中国经济研究院2027年博士申请考核制招生简章",
+                "url": "https://lier.lnu.edu.cn/info/1043/2152.htm",
+                "publishedAt": "2026-11-24"
+              },
+              "end": "2027-04-15",
+              "kind": "materials",
+              "note": "仅适用于以用稿证明暂予确认资格的申请人。"
+            }
+          ],
           "source": {
             "title": "辽宁大学李安民经济研究院 2027年博士研究生申请考核制招生实施方案",
             "url": "https://lier.lnu.edu.cn/info/1043/2157.htm"
@@ -7657,7 +7735,40 @@
         {
           "code": "035",
           "name": "中国经济研究院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "申请考核研招网报名",
+              "source": {
+                "title": "辽宁大学李安民经济研究院、中国经济研究院2027年博士申请考核制招生简章",
+                "url": "https://lier.lnu.edu.cn/info/1043/2152.htm",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-21T09:00:00+08:00",
+              "end": "2026-11-26T15:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内网上确认及材料上传",
+              "source": {
+                "title": "辽宁大学2027年博士申请考核制招生报考信息确认通知",
+                "url": "https://grs.lnu.edu.cn/info/12168/71954.htm"
+              },
+              "start": "2026-11-27T09:00:00+08:00",
+              "end": "2026-11-29T15:00:00+08:00",
+              "kind": "materials",
+              "note": "学校公告注明 11 月 27 日 09:00 为预计开通时刻。"
+            },
+            {
+              "label": "使用用稿证明的考生补交正式期刊",
+              "source": {
+                "title": "辽宁大学李安民经济研究院、中国经济研究院2027年博士申请考核制招生简章",
+                "url": "https://lier.lnu.edu.cn/info/1043/2152.htm",
+                "publishedAt": "2026-11-24"
+              },
+              "end": "2027-04-15",
+              "kind": "materials",
+              "note": "仅适用于以用稿证明暂予确认资格的申请人。"
+            }
+          ],
           "source": {
             "title": "辽宁大学中国经济研究院2027年博士研究生申请考核制招生实施方案",
             "url": "https://ceri.lnu.edu.cn/info/1123/3043.htm"
@@ -142275,7 +142386,19 @@
         },
         {
           "name": "动物科学技术学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读遴选考核",
+              "source": {
+                "title": "甘肃农业大学动物科学技术学院2027年硕博连读遴选实施细则",
+                "url": "http://dk.gsau.edu.cn/info/1042/24942.htm",
+                "publishedAt": "2026-10-22"
+              },
+              "start": "2026-10-22T16:00:00+08:00",
+              "kind": "review",
+              "note": "如有调整由学院另行通知。"
+            }
+          ],
           "source": {
             "title": "甘肃农业大学2027年全日制学术学位直博生招生专业目录",
             "url": "https://yjsy.gsau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1071745039&wbfileid=777B69E0030F26E48BC9FFB6D1FBB6EF"
@@ -142293,7 +142416,30 @@
         },
         {
           "name": "农学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "作物学硕博连读申请及材料提交",
+              "source": {
+                "title": "甘肃农业大学农学院2027年作物学硕博连读遴选实施细则",
+                "url": "http://nxy.gsau.edu.cn/info/1980/16942.htm",
+                "publishedAt": "2026-10-21"
+              },
+              "end": "2026-10-21",
+              "kind": "materials",
+              "note": "向农学院提出个人申请并提交遴选材料。"
+            },
+            {
+              "label": "作物学硕博连读遴选考核",
+              "source": {
+                "title": "甘肃农业大学农学院2027年作物学硕博连读遴选实施细则",
+                "url": "http://nxy.gsau.edu.cn/info/1980/16942.htm",
+                "publishedAt": "2026-10-21"
+              },
+              "end": "2026-10-23",
+              "kind": "review",
+              "note": "细则规定考核小组在该日前完成考核，考生具体场次以学院通知为准。"
+            }
+          ],
           "source": {
             "title": "甘肃农业大学2027年全日制学术学位直博生招生专业目录",
             "url": "https://yjsy.gsau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1071745039&wbfileid=777B69E0030F26E48BC9FFB6D1FBB6EF"
@@ -149862,6 +150008,17 @@
           "name": "民族学与社会学学院",
           "windows": [
             {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学院工作细则确认民族学本科直博按学校办法办理。具体复试时间见学院通知。"
+            },
+            {
               "label": "直博申请材料发送至院系",
               "source": {
                 "title": "内蒙古大学2027年接收推免硕士及直博生实施办法",
@@ -149881,8 +150038,8 @@
             }
           ],
           "source": {
-            "title": "内蒙古大学2027年接收推免生专业目录",
-            "url": "https://gs.imu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1246019856&wbfileid=A206F0D3F7382B0D1E1424E5E6C179FD"
+            "title": "内蒙古大学民族学与社会学学院2027年本科直博及推免工作细则",
+            "url": "https://zhmzgttyjzx.imu.edu.cn/info/1011/1582.htm"
           },
           "code": "013"
         },
@@ -153143,6 +153300,666 @@
             "publishedAt": "2026-11-04"
           },
           "code": "017"
+        }
+      ]
+    },
+    "cn-234": {
+      "notice": {
+        "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+        "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+        "publishedAt": "2026-09-17"
+      },
+      "windows": [
+        {
+          "label": "本科直博研招网报名",
+          "source": {
+            "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+            "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+            "publishedAt": "2026-09-17"
+          },
+          "start": "2026-09-21",
+          "end": "2026-10-07"
+        },
+        {
+          "label": "本科直博申请材料邮件提交",
+          "source": {
+            "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+            "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+            "publishedAt": "2026-09-17"
+          },
+          "start": "2026-09-21",
+          "end": "2026-10-07",
+          "kind": "materials",
+          "note": "报名同时将材料制成 PDF，压缩后发至报考学院指定邮箱。"
+        },
+        {
+          "label": "本科直博研招网复试通知发送",
+          "source": {
+            "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+            "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+            "publishedAt": "2026-09-17"
+          },
+          "start": "2026-10-08",
+          "kind": "system",
+          "note": "收到通知后须按系统所示时限回复。"
+        },
+        {
+          "label": "本科直博院系材料审核与复试",
+          "source": {
+            "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+            "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+            "publishedAt": "2026-09-17"
+          },
+          "start": "2026-10-09",
+          "end": "2026-10-11",
+          "kind": "review",
+          "note": "学校统一安排的时段，具体场次和方式见报考学院通知。"
+        },
+        {
+          "label": "本科直博研招网待录取通知确认",
+          "source": {
+            "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+            "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+            "publishedAt": "2026-09-17"
+          },
+          "kind": "system",
+          "note": "收到通知后须按研招网所示时限确认。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "基础医学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博申请材料邮件提交",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "materials",
+              "note": "报名同时将材料制成 PDF，压缩后发至报考学院指定邮箱。"
+            },
+            {
+              "label": "本科直博研招网复试通知发送",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-08",
+              "kind": "system",
+              "note": "收到通知后须按系统所示时限回复。"
+            },
+            {
+              "label": "本科直博院系材料审核与复试",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-09",
+              "end": "2026-10-11",
+              "kind": "review",
+              "note": "学校统一安排的时段，具体场次和方式见报考学院通知。"
+            },
+            {
+              "label": "本科直博研招网待录取通知确认",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "system",
+              "note": "收到通知后须按研招网所示时限确认。"
+            }
+          ],
+          "source": {
+            "title": "新疆医科大学2027年直接攻读博士学位研究生专业目录",
+            "url": "https://yjsxy.xjmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1692066621&wbfileid=18168695",
+            "publishedAt": "2026-09-17"
+          },
+          "code": "001"
+        },
+        {
+          "name": "公共卫生学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博申请材料邮件提交",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "materials",
+              "note": "报名同时将材料制成 PDF，压缩后发至报考学院指定邮箱。"
+            },
+            {
+              "label": "本科直博研招网复试通知发送",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-08",
+              "kind": "system",
+              "note": "收到通知后须按系统所示时限回复。"
+            },
+            {
+              "label": "本科直博院系材料审核与复试",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-09",
+              "end": "2026-10-11",
+              "kind": "review",
+              "note": "学校统一安排的时段，具体场次和方式见报考学院通知。"
+            },
+            {
+              "label": "本科直博研招网待录取通知确认",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "system",
+              "note": "收到通知后须按研招网所示时限确认。"
+            }
+          ],
+          "source": {
+            "title": "新疆医科大学2027年直接攻读博士学位研究生专业目录",
+            "url": "https://yjsxy.xjmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1692066621&wbfileid=18168695",
+            "publishedAt": "2026-09-17"
+          },
+          "code": "002"
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博申请材料邮件提交",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "materials",
+              "note": "报名同时将材料制成 PDF，压缩后发至报考学院指定邮箱。"
+            },
+            {
+              "label": "本科直博研招网复试通知发送",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-08",
+              "kind": "system",
+              "note": "收到通知后须按系统所示时限回复。"
+            },
+            {
+              "label": "本科直博院系材料审核与复试",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-09",
+              "end": "2026-10-11",
+              "kind": "review",
+              "note": "学校统一安排的时段，具体场次和方式见报考学院通知。"
+            },
+            {
+              "label": "本科直博研招网待录取通知确认",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "system",
+              "note": "收到通知后须按研招网所示时限确认。"
+            }
+          ],
+          "source": {
+            "title": "新疆医科大学2027年直接攻读博士学位研究生专业目录",
+            "url": "https://yjsxy.xjmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1692066621&wbfileid=18168695",
+            "publishedAt": "2026-09-17"
+          },
+          "code": "003"
+        },
+        {
+          "name": "中医学院（含附属中医医院）",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博申请材料邮件提交",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "materials",
+              "note": "报名同时将材料制成 PDF，压缩后发至报考学院指定邮箱。"
+            },
+            {
+              "label": "本科直博研招网复试通知发送",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-08",
+              "kind": "system",
+              "note": "收到通知后须按系统所示时限回复。"
+            },
+            {
+              "label": "本科直博院系材料审核与复试",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-09",
+              "end": "2026-10-11",
+              "kind": "review",
+              "note": "学校统一安排的时段，具体场次和方式见报考学院通知。"
+            },
+            {
+              "label": "本科直博研招网待录取通知确认",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "system",
+              "note": "收到通知后须按研招网所示时限确认。"
+            }
+          ],
+          "source": {
+            "title": "新疆医科大学2027年直接攻读博士学位研究生专业目录",
+            "url": "https://yjsxy.xjmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1692066621&wbfileid=18168695",
+            "publishedAt": "2026-09-17"
+          },
+          "code": "004"
+        },
+        {
+          "name": "第一临床医学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博申请材料邮件提交",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "materials",
+              "note": "报名同时将材料制成 PDF，压缩后发至报考学院指定邮箱。"
+            },
+            {
+              "label": "本科直博研招网复试通知发送",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-08",
+              "kind": "system",
+              "note": "收到通知后须按系统所示时限回复。"
+            },
+            {
+              "label": "本科直博院系材料审核与复试",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-09",
+              "end": "2026-10-11",
+              "kind": "review",
+              "note": "学校统一安排的时段，具体场次和方式见报考学院通知。"
+            },
+            {
+              "label": "本科直博研招网待录取通知确认",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "system",
+              "note": "收到通知后须按研招网所示时限确认。"
+            }
+          ],
+          "source": {
+            "title": "新疆医科大学2027年直接攻读博士学位研究生专业目录",
+            "url": "https://yjsxy.xjmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1692066621&wbfileid=18168695",
+            "publishedAt": "2026-09-17"
+          },
+          "code": "013"
+        },
+        {
+          "name": "第二临床医学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博申请材料邮件提交",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "materials",
+              "note": "报名同时将材料制成 PDF，压缩后发至报考学院指定邮箱。"
+            },
+            {
+              "label": "本科直博研招网复试通知发送",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-08",
+              "kind": "system",
+              "note": "收到通知后须按系统所示时限回复。"
+            },
+            {
+              "label": "本科直博院系材料审核与复试",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-09",
+              "end": "2026-10-11",
+              "kind": "review",
+              "note": "学校统一安排的时段，具体场次和方式见报考学院通知。"
+            },
+            {
+              "label": "本科直博研招网待录取通知确认",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "system",
+              "note": "收到通知后须按研招网所示时限确认。"
+            }
+          ],
+          "source": {
+            "title": "新疆医科大学2027年直接攻读博士学位研究生专业目录",
+            "url": "https://yjsxy.xjmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1692066621&wbfileid=18168695",
+            "publishedAt": "2026-09-17"
+          },
+          "code": "014"
+        },
+        {
+          "name": "第三临床医学院（医学技术学院）",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博申请材料邮件提交",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "materials",
+              "note": "报名同时将材料制成 PDF，压缩后发至报考学院指定邮箱。"
+            },
+            {
+              "label": "本科直博研招网复试通知发送",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-08",
+              "kind": "system",
+              "note": "收到通知后须按系统所示时限回复。"
+            },
+            {
+              "label": "本科直博院系材料审核与复试",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-09",
+              "end": "2026-10-11",
+              "kind": "review",
+              "note": "学校统一安排的时段，具体场次和方式见报考学院通知。"
+            },
+            {
+              "label": "本科直博研招网待录取通知确认",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "system",
+              "note": "收到通知后须按研招网所示时限确认。"
+            }
+          ],
+          "source": {
+            "title": "新疆医科大学2027年直接攻读博士学位研究生专业目录",
+            "url": "https://yjsxy.xjmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1692066621&wbfileid=18168695",
+            "publishedAt": "2026-09-17"
+          },
+          "code": "015"
+        },
+        {
+          "name": "第五临床医学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博申请材料邮件提交",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "materials",
+              "note": "报名同时将材料制成 PDF，压缩后发至报考学院指定邮箱。"
+            },
+            {
+              "label": "本科直博研招网复试通知发送",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-08",
+              "kind": "system",
+              "note": "收到通知后须按系统所示时限回复。"
+            },
+            {
+              "label": "本科直博院系材料审核与复试",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-09",
+              "end": "2026-10-11",
+              "kind": "review",
+              "note": "学校统一安排的时段，具体场次和方式见报考学院通知。"
+            },
+            {
+              "label": "本科直博研招网待录取通知确认",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "system",
+              "note": "收到通知后须按研招网所示时限确认。"
+            }
+          ],
+          "source": {
+            "title": "新疆医科大学2027年直接攻读博士学位研究生专业目录",
+            "url": "https://yjsxy.xjmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1692066621&wbfileid=18168695",
+            "publishedAt": "2026-09-17"
+          },
+          "code": "016"
+        },
+        {
+          "name": "新疆维吾尔自治区人民医院（非隶属医院）",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博申请材料邮件提交",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "materials",
+              "note": "报名同时将材料制成 PDF，压缩后发至报考学院指定邮箱。"
+            },
+            {
+              "label": "本科直博研招网复试通知发送",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-08",
+              "kind": "system",
+              "note": "收到通知后须按系统所示时限回复。"
+            },
+            {
+              "label": "本科直博院系材料审核与复试",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-10-09",
+              "end": "2026-10-11",
+              "kind": "review",
+              "note": "学校统一安排的时段，具体场次和方式见报考学院通知。"
+            },
+            {
+              "label": "本科直博研招网待录取通知确认",
+              "source": {
+                "title": "新疆医科大学2027年接收推免研究生（含直博生）章程",
+                "url": "https://yjsxy.xjmu.edu.cn/info/1113/2835.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "system",
+              "note": "收到通知后须按研招网所示时限确认。"
+            }
+          ],
+          "source": {
+            "title": "新疆医科大学2027年直接攻读博士学位研究生专业目录",
+            "url": "https://yjsxy.xjmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1692066621&wbfileid=18168695",
+            "publishedAt": "2026-09-17"
+          },
+          "code": "020"
         }
       ]
     }
