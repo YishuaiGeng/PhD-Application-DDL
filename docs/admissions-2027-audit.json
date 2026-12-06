@@ -7,11 +7,11 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 167,
-    "schoolsWithCurrentDates": 154,
-    "schoolsWithOfficialCandidates": 167,
-    "currentListedDepartments": 2245,
-    "currentDepartmentsWithDates": 1559,
+    "schoolsWithCurrentRecords": 174,
+    "schoolsWithCurrentDates": 159,
+    "schoolsWithOfficialCandidates": 173,
+    "currentListedDepartments": 2338,
+    "currentDepartmentsWithDates": 1582,
     "confirmedRegistrationDeadlines": 1884,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
@@ -522,15 +522,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10036",
         "departmentCount": 17
       },
-      "siteCandidates": 0,
-      "sitesChecked": 4,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 6,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 18,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367897.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.lingboyan.com/academicinfo-2-6724",
+        "https://yjsy.uibe.edu.cn/"
+      ]
     },
     {
       "slug": "cn-54",
@@ -1503,15 +1507,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10699",
         "departmentCount": 28
       },
-      "siteCandidates": 0,
-      "sitesChecked": 6,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 8,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 26,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368555.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.lingboyan.com/academicinfo-2-6546",
+        "https://yzb.nwpu.edu.cn/"
+      ]
     },
     {
       "slug": "cn-108",
@@ -1736,15 +1744,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10319",
         "departmentCount": 23
       },
-      "siteCandidates": 0,
-      "sitesChecked": 5,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 7,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 27,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368202.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.lingboyan.com/academicinfo-2-6553",
+        "https://yz.njnu.edu.cn/bswb"
+      ]
     },
     {
       "slug": "cn-116",
@@ -2966,14 +2978,15 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10617",
         "departmentCount": 9
       },
-      "siteCandidates": 2,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 14,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "http://yjs.cqupt.edu.cn/info/1179/15814.htm",
-        "https://yjs.cqupt.edu.cn/info/1179/15814.htm"
+        "https://yjs.cqupt.edu.cn/info/1179/15814.htm",
+        "https://yjs.cqupt.edu.cn/"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368454.dhtml",
@@ -4563,15 +4576,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10277",
         "departmentCount": 8
       },
-      "siteCandidates": 0,
-      "sitesChecked": 2,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 4,
+      "verifiedSchoolTimeItems": 8,
+      "verifiedCurrentDepartments": 9,
+      "departmentsWithDates": 9,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368149.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.lingboyan.com/academicinfo-2-6649",
+        "https://yjsc.sus.edu.cn/"
+      ]
     },
     {
       "slug": "cn-326",
@@ -7292,15 +7309,22 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10050",
         "departmentCount": 13
       },
-      "siteCandidates": 0,
-      "sitesChecked": 3,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 5,
+      "sitesChecked": 8,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 13,
+      "departmentsWithDates": 13,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367924.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.bfa.edu.cn/yx/yjsb/index.htm",
+        "https://www.lingboyan.com/academicinfo-2-6710",
+        "https://www.lingboyan.com/academicinfo-2-6712",
+        "https://www.lingboyan.com/academicinfo-3-6711",
+        "https://www.lingboyan.com/academicinfo-3-6713"
+      ]
     },
     {
       "slug": "cn-564",
@@ -8497,15 +8521,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10242",
         "departmentCount": 1
       },
-      "siteCandidates": 0,
-      "sitesChecked": 1,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 3,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-677844.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.hrbipe.edu.cn/zsjyx/yjsxx.htm",
+        "https://www.lingboyan.com/academicinfo-2-6632"
+      ]
     },
     {
       "slug": "cn-2941",
