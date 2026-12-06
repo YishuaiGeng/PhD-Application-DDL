@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 163,
-    "schoolsWithCurrentDates": 150,
-    "schoolsWithOfficialCandidates": 164,
-    "currentListedDepartments": 2228,
-    "currentDepartmentsWithDates": 1542,
-    "confirmedRegistrationDeadlines": 1865,
+    "schoolsWithCurrentRecords": 167,
+    "schoolsWithCurrentDates": 154,
+    "schoolsWithOfficialCandidates": 167,
+    "currentListedDepartments": 2245,
+    "currentDepartmentsWithDates": 1559,
+    "confirmedRegistrationDeadlines": 1884,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -397,15 +397,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10013",
         "departmentCount": 12
       },
-      "siteCandidates": 0,
-      "sitesChecked": 4,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 6,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367890.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.lingboyan.com/academicinfo-2-6638",
+        "https://yzfs.bupt.edu.cn/DoctorKh/SigninQj.aspx"
+      ]
     },
     {
       "slug": "cn-49",
@@ -1750,9 +1754,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10294",
         "departmentCount": 29
       },
-      "siteCandidates": 3,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 4,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -1762,7 +1766,8 @@
       "candidateSourceUrls": [
         "https://gs.hhu.edu.cn/2026/0917/c17277a335052/page.htm",
         "https://gs.hhu.edu.cn/2026/0924/c17277a335395/page.htm",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://gs.hhu.edu.cn/_upload/article/files/47/5c/9af8b397401d8ce19b389fdfec3e/cf875c71-1190-460a-bbdd-02256f1dd05a.pdf"
       ]
     },
     {
@@ -2500,15 +2505,17 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10336",
         "departmentCount": 9
       },
-      "siteCandidates": 3,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 5,
+      "sitesChecked": 14,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "https://grs.hdu.edu.cn/2026/1026/c13269a302275/page.htm",
         "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
-        "https://grs.hdu.edu.cn/_upload/article/files/b4/c9/e2174f0d464d9f6e48e0fdb4e066/07c032b6-ddd7-4064-b582-e18bcf7c0d2b.xlsx"
+        "https://grs.hdu.edu.cn/_upload/article/files/b4/c9/e2174f0d464d9f6e48e0fdb4e066/07c032b6-ddd7-4064-b582-e18bcf7c0d2b.xlsx",
+        "https://www.lingboyan.com/academicinfo-2-6459",
+        "https://yz.chsi.com.cn/tm/"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368219.dhtml",
@@ -3266,15 +3273,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10163",
         "departmentCount": 9
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368044.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://grs.syphu.edu.cn/info/1016/13493.htm",
+        "https://grs.syphu.edu.cn/info/1016/13513.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-227",
@@ -7963,15 +7975,41 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10043",
         "departmentCount": 1
       },
-      "siteCandidates": 0,
-      "sitesChecked": 5,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 24,
+      "sitesChecked": 29,
+      "verifiedSchoolTimeItems": 8,
+      "verifiedCurrentDepartments": 17,
+      "departmentsWithDates": 17,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367872.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://zs.bsu.edu.cn/docs/2026-11/08a398e395ce47aeaa856266d525c21b.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/14c2a3db544540719927651743250bdb.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/16cae31a9eba4b28a4cb12986db12add.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/27f46d352ab74d02973812ae1adddc24.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/37d078b14ea841ceadcc85d115be522c.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/3986d3f1494b45139ce6ac0a4e660926.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/460ec37367754ab79eb69f0c7c7ddac3.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/64e77af640324a1183b47838152d2ee1.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/6e9bb8b5bbc94156b8fd0dd67de347cc.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/877ed7cc32ec441b83bf2979ddf9b92c.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/b0f578dd6edb40bdb4d5be1c29799977.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/b532f566581c4094b448ead12a42a56a.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/bbaaa544aaea4d929d265ed12e995670.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/bcb62d57724b45f8a417f0f2528447b1.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/bde51ed33a2e4a25818e5eda2507807b.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/c10ee690a7a44b6ab971f37d90a5f1cf.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/c7c53184370e4009b259f0974a28bcd0.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/c9507d3a3bb648cab23bf86bd2960aca.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/cd06871952d34e7e9ba5da1d0141bc93.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/d232b6009d8542e7952435a4e7a1a354.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-11/f2248cab7bf14817bfa63abc5169feba.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-12/15570473cff74c96a9b91f5d82a909a8.pdf",
+        "https://zs.bsu.edu.cn/docs/2026-12/d1d937606bb44ee89af7e77af57c7c7b.pdf",
+        "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm"
+      ]
     },
     {
       "slug": "cn-873",

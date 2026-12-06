@@ -61204,6 +61204,23 @@
       },
       "windows": [
         {
+          "label": "直博校内系统预报名",
+          "source": {
+            "title": "河海大学2027年接收校内外推免生预报名公告",
+            "url": "https://gs.hhu.edu.cn/_upload/article/files/47/5c/9af8b397401d8ce19b389fdfec3e/cf875c71-1190-460a-bbdd-02256f1dd05a.pdf"
+          },
+          "note": "各招生单位陆续开放系统，开始和截止时间以单位通知为准。"
+        },
+        {
+          "label": "直博向报考单位提交预报名材料",
+          "source": {
+            "title": "河海大学2027年接收校内外推免生预报名公告",
+            "url": "https://gs.hhu.edu.cn/_upload/article/files/47/5c/9af8b397401d8ce19b389fdfec3e/cf875c71-1190-460a-bbdd-02256f1dd05a.pdf"
+          },
+          "kind": "materials",
+          "note": "按报考单位系统要求提交。直博须附两份相关学科领域正高级职称专家签名的推荐书。"
+        },
+        {
           "label": "直博研招网志愿填报",
           "source": {
             "title": "河海大学2027年接收推荐免试研究生（含直博生）网上报名及复试录取有关事项的通知",
@@ -62597,6 +62614,918 @@
           },
           "kind": "review",
           "note": "学院按通知组织线上或现场复试。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-866": {
+      "notice": {
+        "title": "北京体育大学2027年博士研究生招生简章",
+        "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+        "publishedAt": "2026-11-25"
+      },
+      "windows": [
+        {
+          "label": "申请考核研招网报名及缴费",
+          "source": {
+            "title": "北京体育大学2027年博士研究生招生简章",
+            "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+            "publishedAt": "2026-11-25"
+          },
+          "start": "2026-11-30T12:00:00+08:00",
+          "end": "2026-12-10T12:00:00+08:00"
+        },
+        {
+          "label": "申请考核校内系统上传电子材料",
+          "source": {
+            "title": "北京体育大学2027年博士研究生招生简章",
+            "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+            "publishedAt": "2026-11-25"
+          },
+          "start": "2026-12-14T08:00:00+08:00",
+          "end": "2026-12-20T20:00:00+08:00",
+          "kind": "materials",
+          "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+        },
+        {
+          "label": "申请考核资格审核及综合考核",
+          "source": {
+            "title": "北京体育大学2027年博士研究生招生简章",
+            "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+            "publishedAt": "2026-11-25"
+          },
+          "kind": "review",
+          "note": "考核方式、时间等见学校及各招生单位后续通知。"
+        },
+        {
+          "label": "体育专业学位博士招生实施细则（体育教育教学）",
+          "source": {
+            "title": "北京体育大学2027年体育专业学位博士招生实施细则（体育教育教学）",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/b532f566581c4094b448ead12a42a56a.pdf"
+          },
+          "kind": "review",
+          "note": "报考条件、资格审核及综合考核要求见该专业领域细则。"
+        },
+        {
+          "label": "体育专业学位博士招生实施细则（运动训练与竞赛）",
+          "source": {
+            "title": "北京体育大学2027年体育专业学位博士招生实施细则（运动训练与竞赛）",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/877ed7cc32ec441b83bf2979ddf9b92c.pdf"
+          },
+          "kind": "review",
+          "note": "报考条件、资格审核及综合考核要求见该专业领域细则。"
+        },
+        {
+          "label": "体育专业学位博士招生实施细则（体育管理与体育产业）",
+          "source": {
+            "title": "北京体育大学2027年体育专业学位博士招生实施细则（体育管理与体育产业）",
+            "url": "https://zs.bsu.edu.cn/docs/2026-12/d1d937606bb44ee89af7e77af57c7c7b.pdf"
+          },
+          "kind": "review",
+          "note": "报考条件、资格审核及综合考核要求见该专业领域细则。"
+        },
+        {
+          "label": "体育专业学位博士招生实施细则（运动康复与健康管理）",
+          "source": {
+            "title": "北京体育大学2027年体育专业学位博士招生实施细则（运动康复与健康管理）",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/64e77af640324a1183b47838152d2ee1.pdf"
+          },
+          "kind": "review",
+          "note": "报考条件、资格审核及综合考核要求见该专业领域细则。"
+        },
+        {
+          "label": "体育专业学位博士招生实施细则（体育工程与数字技术）",
+          "source": {
+            "title": "北京体育大学2027年体育专业学位博士招生实施细则（体育工程与数字技术）",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/c7c53184370e4009b259f0974a28bcd0.pdf"
+          },
+          "kind": "review",
+          "note": "报考条件、资格审核及综合考核要求见该专业领域细则。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "管理学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学管理学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/27f46d352ab74d02973812ae1adddc24.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学管理学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/27f46d352ab74d02973812ae1adddc24.pdf"
+          }
+        },
+        {
+          "name": "竞技体育学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学竞技体育学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/f2248cab7bf14817bfa63abc5169feba.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学竞技体育学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/f2248cab7bf14817bfa63abc5169feba.pdf"
+          }
+        },
+        {
+          "name": "运动人体科学学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学运动人体科学学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/37d078b14ea841ceadcc85d115be522c.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学运动人体科学学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/37d078b14ea841ceadcc85d115be522c.pdf"
+          }
+        },
+        {
+          "name": "人文学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学人文学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/cd06871952d34e7e9ba5da1d0141bc93.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学人文学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/cd06871952d34e7e9ba5da1d0141bc93.pdf"
+          }
+        },
+        {
+          "name": "体能训练学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学体能训练学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/6e9bb8b5bbc94156b8fd0dd67de347cc.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学体能训练学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/6e9bb8b5bbc94156b8fd0dd67de347cc.pdf"
+          }
+        },
+        {
+          "name": "运动医学与康复学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学运动医学与康复学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/16cae31a9eba4b28a4cb12986db12add.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学运动医学与康复学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/16cae31a9eba4b28a4cb12986db12add.pdf"
+          }
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学马克思主义学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/bde51ed33a2e4a25818e5eda2507807b.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学马克思主义学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/bde51ed33a2e4a25818e5eda2507807b.pdf"
+          }
+        },
+        {
+          "name": "体育休闲与旅游学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学体育休闲与旅游学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/460ec37367754ab79eb69f0c7c7ddac3.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学体育休闲与旅游学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/460ec37367754ab79eb69f0c7c7ddac3.pdf"
+          }
+        },
+        {
+          "name": "心理学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学心理学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/bbaaa544aaea4d929d265ed12e995670.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学心理学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/bbaaa544aaea4d929d265ed12e995670.pdf"
+          }
+        },
+        {
+          "name": "新闻与传播学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学新闻与传播学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/b0f578dd6edb40bdb4d5be1c29799977.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学新闻与传播学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/b0f578dd6edb40bdb4d5be1c29799977.pdf"
+          }
+        },
+        {
+          "name": "中国足球运动学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学中国足球运动学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-12/15570473cff74c96a9b91f5d82a909a8.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学中国足球运动学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-12/15570473cff74c96a9b91f5d82a909a8.pdf"
+          }
+        },
+        {
+          "name": "教育学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学教育学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/3986d3f1494b45139ce6ac0a4e660926.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学教育学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/3986d3f1494b45139ce6ac0a4e660926.pdf"
+          }
+        },
+        {
+          "name": "中国体育发展研究院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学中国体育发展研究院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/c10ee690a7a44b6ab971f37d90a5f1cf.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学中国体育发展研究院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/c10ee690a7a44b6ab971f37d90a5f1cf.pdf"
+          }
+        },
+        {
+          "name": "中国篮球运动学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学中国篮球运动学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/c9507d3a3bb648cab23bf86bd2960aca.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学中国篮球运动学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/c9507d3a3bb648cab23bf86bd2960aca.pdf"
+          }
+        },
+        {
+          "name": "艺术学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学艺术学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/08a398e395ce47aeaa856266d525c21b.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学艺术学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/08a398e395ce47aeaa856266d525c21b.pdf"
+          }
+        },
+        {
+          "name": "中国排球运动学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学中国排球运动学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/14c2a3db544540719927651743250bdb.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学中国排球运动学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/14c2a3db544540719927651743250bdb.pdf"
+          }
+        },
+        {
+          "name": "中国武术学院",
+          "windows": [
+            {
+              "label": "申请考核研招网报名及缴费",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-30T12:00:00+08:00",
+              "end": "2026-12-10T12:00:00+08:00"
+            },
+            {
+              "label": "申请考核校内系统上传电子材料",
+              "source": {
+                "title": "北京体育大学2027年博士研究生招生简章",
+                "url": "https://zs.bsu.edu.cn/yjszsw/bszs/bszsjz/a4a33d0f7739419b94647b443120deef.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-14T08:00:00+08:00",
+              "end": "2026-12-20T20:00:00+08:00",
+              "kind": "materials",
+              "note": "材料采集系统在窗口内每天 08:00 至 20:00 开放。"
+            },
+            {
+              "label": "学术学位博士院系综合考核",
+              "source": {
+                "title": "北京体育大学中国武术学院2027年博士研究生招生实施细则",
+                "url": "https://zs.bsu.edu.cn/docs/2026-11/bcb62d57724b45f8a417f0f2528447b1.pdf"
+              },
+              "kind": "review",
+              "note": "考核时间及具体安排以报考单位或学校后续通知为准。"
+            }
+          ],
+          "source": {
+            "title": "北京体育大学中国武术学院2027年博士研究生招生实施细则",
+            "url": "https://zs.bsu.edu.cn/docs/2026-11/bcb62d57724b45f8a417f0f2528447b1.pdf"
+          }
+        }
+      ]
+    },
+    "cn-226": {
+      "notice": {
+        "title": "沈阳药科大学2027年接收推荐免试研究生（含直博生）章程",
+        "url": "https://grs.syphu.edu.cn/info/1016/13493.htm",
+        "publishedAt": "2026-09-10"
+      },
+      "windows": [
+        {
+          "label": "直博校内预报名",
+          "source": {
+            "title": "沈阳药科大学2027年接收推免生预报名通知",
+            "url": "https://grs.syphu.edu.cn/info/1016/13513.htm",
+            "publishedAt": "2026-09-10"
+          },
+          "start": "2026-09-10T20:00:00+08:00",
+          "end": "2026-10-15",
+          "note": "适用于药学、中药学一级学科博士点及其下设二级学科的直博选拔。"
+        },
+        {
+          "label": "直博校内预报名系统提交电子材料",
+          "source": {
+            "title": "沈阳药科大学2027年接收推免生预报名通知",
+            "url": "https://grs.syphu.edu.cn/info/1016/13513.htm",
+            "publishedAt": "2026-09-10"
+          },
+          "start": "2026-09-10T20:00:00+08:00",
+          "end": "2026-10-15",
+          "kind": "materials",
+          "note": "博士报考登记表和专家推荐书可按公告说明在确定录取后补交。"
+        },
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网 2027 年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "研招网从 9 月 18 日开放注册，复试和待录取通知确认按系统要求办理。"
+        },
+        {
+          "label": "直博院系复试",
+          "source": {
+            "title": "沈阳药科大学2027年接收推荐免试研究生（含直博生）章程",
+            "url": "https://grs.syphu.edu.cn/info/1016/13493.htm",
+            "publishedAt": "2026-09-10"
+          },
+          "kind": "review",
+          "note": "各招生学院通知材料审核合格考生复试时间及具体流程。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-48": {
+      "notice": {
+        "title": "北京邮电大学2027年博士申请考核秋季报名系统",
+        "url": "https://yzfs.bupt.edu.cn/DoctorKh/SigninQj.aspx"
+      },
+      "windows": [
+        {
+          "label": "申请考核秋季批校内系统网报（章程预告）",
+          "source": {
+            "title": "北京邮电大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6638"
+          },
+          "start": "2026-11-25",
+          "end": "2026-12-10",
+          "tentative": true
+        },
+        {
+          "label": "申请考核秋季批纸质材料提交（章程转载）",
+          "source": {
+            "title": "北京邮电大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6638"
+          },
+          "end": "2026-12-11",
+          "kind": "materials",
+          "note": "按转载章程邮寄或送至报考学院教务科。",
+          "tentative": true
+        },
+        {
+          "label": "申请考核春季批校内系统网报（章程预告）",
+          "source": {
+            "title": "北京邮电大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6638"
+          },
+          "start": "2027-04-30",
+          "end": "2027-05-15",
+          "tentative": true
+        },
+        {
+          "label": "申请考核春季批纸质材料提交（章程转载）",
+          "source": {
+            "title": "北京邮电大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6638"
+          },
+          "end": "2027-05-17",
+          "kind": "materials",
+          "note": "按转载章程邮寄或送至报考学院教务科。",
+          "tentative": true
+        }
+      ],
+      "departments": []
+    },
+    "cn-159": {
+      "notice": {
+        "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程（转载）",
+        "url": "https://www.lingboyan.com/academicinfo-2-6459"
+      },
+      "windows": [
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网 2027 年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system"
+        },
+        {
+          "label": "直博向报考单位提交书面材料",
+          "source": {
+            "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6459"
+          },
+          "kind": "materials",
+          "note": "直博申请还需提交两份相关学科专家推荐信，提交方式以报考学院公布为准。"
+        },
+        {
+          "label": "直博院系复试原则上完成（章程转载）",
+          "source": {
+            "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6459"
+          },
+          "end": "2026-10-16",
+          "kind": "review",
+          "note": "此为转载章程所列的院系工作节点，各学院可分批组织。",
+          "tentative": true
         }
       ],
       "departments": []
