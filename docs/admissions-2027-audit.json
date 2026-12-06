@@ -8,11 +8,11 @@
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
     "schoolsWithCurrentRecords": 292,
-    "schoolsWithCurrentDates": 287,
+    "schoolsWithCurrentDates": 288,
     "schoolsWithOfficialCandidates": 291,
-    "currentListedDepartments": 3299,
-    "currentDepartmentsWithDates": 2312,
-    "confirmedRegistrationDeadlines": 2528,
+    "currentListedDepartments": 3309,
+    "currentDepartmentsWithDates": 2322,
+    "confirmedRegistrationDeadlines": 2539,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1024,13 +1024,16 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10358",
         "departmentCount": 32
       },
-      "siteCandidates": 1,
-      "sitesChecked": 13,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 9,
-      "departmentsWithDates": 0,
+      "siteCandidates": 4,
+      "sitesChecked": 16,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 19,
+      "departmentsWithDates": 10,
       "candidateSourceUrls": [
-        "https://yz.ustc.edu.cn/article/2862/177?num=-1"
+        "https://yz.ustc.edu.cn/article/2862/177?num=-1",
+        "https://www.eitech.edu.cn/2026/0717/c457a6518/page.htm",
+        "https://www.eitech.edu.cn/2026/0831/c457a9443/page.htm",
+        "https://yz.ustc.edu.cn/column/177?sourceType=0&navigationId=143&num=1"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368237.dhtml",
@@ -2482,15 +2485,18 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10248",
         "departmentCount": 54
       },
-      "siteCandidates": 3,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 6,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 38,
       "departmentsWithDates": 34,
       "candidateSourceUrls": [
         "https://ga.sjtu.edu.cn/zsgl/bswb/yxsqbfcx.aspx",
         "https://life.sjtu.edu.cn/Data/View/8960",
-        "https://scsb.sjtu.edu.cn/EnrolmentInformation/13029.html"
+        "https://scsb.sjtu.edu.cn/EnrolmentInformation/13029.html",
+        "https://www.eitech.edu.cn/2026/0824/c457a8952/page.htm",
+        "https://www.eitech.edu.cn/2026/0907/c457a9683/page.htm",
+        "https://www.eitech.edu.cn/2026/1125/c457a12588/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368129.dhtml",
