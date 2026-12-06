@@ -34543,11 +34543,53 @@
     },
     "cn-174": {
       "notice": {
-        "title": "江西师范大学2027年面向港澳台地区招收博士研究生招生简章",
-        "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm",
-        "publishedAt": "2026-11-20"
+        "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+        "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+        "publishedAt": "2026-11-19"
       },
       "windows": [
+        {
+          "label": "首批申请考核研招网报名",
+          "source": {
+            "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+            "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+            "publishedAt": "2026-11-19"
+          },
+          "start": "2026-12-01T09:00:00+08:00",
+          "end": "2026-12-20T17:00:00+08:00",
+          "note": "该批仅面向地理学、中国语言文学、中国史、化学、生物学、智能药学。校级简章说明报名阶段暂不收取报名费。"
+        },
+        {
+          "label": "首批学院申报材料提交",
+          "source": {
+            "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+            "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+            "publishedAt": "2026-11-19"
+          },
+          "kind": "materials",
+          "note": "各学院日期不同，见院系详情。"
+        },
+        {
+          "label": "首批学院材料审核及综合考核",
+          "source": {
+            "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+            "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+            "publishedAt": "2026-11-19"
+          },
+          "kind": "review",
+          "note": "学校原则上要求在 2027 年 1 月中旬前完成。各学院公布场次。",
+          "tentative": true
+        },
+        {
+          "label": "其他专业研招网报名",
+          "source": {
+            "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+            "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+            "publishedAt": "2026-11-19"
+          },
+          "note": "校方计划于 2027 年 4 月启动，确切日期另行公布。",
+          "tentative": true
+        },
         {
           "label": "港澳台地区博士网上报名",
           "source": {
@@ -34559,7 +34601,341 @@
           "end": "2027-01-11"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "地理与环境学院",
+          "windows": [
+            {
+              "label": "首批申请考核研招网报名",
+              "source": {
+                "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+                "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-12-01T09:00:00+08:00",
+              "end": "2026-12-20T17:00:00+08:00",
+              "note": "该批仅面向地理学、中国语言文学、中国史、化学、生物学、智能药学。校级简章说明报名阶段暂不收取报名费。"
+            },
+            {
+              "label": "首批学院材料提交",
+              "source": {
+                "title": "江西师范大学地理与环境学院2027年博士研究生招生简章",
+                "url": "https://dlxy.jxnu.edu.cn/_upload/article/files/92/47/1050fd9c4184b2bfa69892a097ee/e48abb26-10ea-4dd8-b062-68abaf537b50.pdf"
+              },
+              "end": "2026-12-22",
+              "kind": "materials",
+              "note": "材料须在公告规定日期前寄达或送达。"
+            },
+            {
+              "label": "首批学院材料审核及综合考核",
+              "source": {
+                "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+                "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "kind": "review",
+              "note": "学校原则上要求在 2027 年 1 月中旬前完成。各学院公布场次。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "江西师范大学地理与环境学院2027年博士研究生招生简章",
+            "url": "https://dlxy.jxnu.edu.cn/_upload/article/files/92/47/1050fd9c4184b2bfa69892a097ee/e48abb26-10ea-4dd8-b062-68abaf537b50.pdf"
+          },
+          "code": "003"
+        },
+        {
+          "name": "教育学院",
+          "windows": [],
+          "source": {
+            "title": "江西师范大学2027年博士研究生招生专业目录",
+            "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
+          },
+          "code": "004"
+        },
+        {
+          "name": "新闻与传播学院",
+          "windows": [],
+          "source": {
+            "title": "江西师范大学2027年博士研究生招生专业目录",
+            "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
+          },
+          "code": "008"
+        },
+        {
+          "name": "心理学院",
+          "windows": [],
+          "source": {
+            "title": "江西师范大学2027年博士研究生招生专业目录",
+            "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
+          },
+          "code": "009"
+        },
+        {
+          "name": "体育学院",
+          "windows": [],
+          "source": {
+            "title": "江西师范大学2027年博士研究生招生专业目录",
+            "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
+          },
+          "code": "010"
+        },
+        {
+          "name": "文学院",
+          "windows": [
+            {
+              "label": "首批申请考核研招网报名",
+              "source": {
+                "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+                "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-12-01T09:00:00+08:00",
+              "end": "2026-12-20T17:00:00+08:00",
+              "note": "该批仅面向地理学、中国语言文学、中国史、化学、生物学、智能药学。校级简章说明报名阶段暂不收取报名费。"
+            },
+            {
+              "label": "首批学院材料提交",
+              "source": {
+                "title": "江西师范大学文学院2027年博士研究生招生简章",
+                "url": "https://wxy.jxnu.edu.cn/_upload/article/files/ac/76/a46e8a3746af8bc22fe8ca413b27/3a3563c4-01b1-4a20-8c34-e18e3563d863.pdf"
+              },
+              "end": "2026-12-28",
+              "kind": "materials",
+              "note": "材料须在公告规定日期前寄达或送达。 页面院系代码来自年度专业目录，首批通知表中代码有差异。报考时以研招网系统实际显示为准。"
+            },
+            {
+              "label": "首批学院材料审核及综合考核",
+              "source": {
+                "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+                "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "kind": "review",
+              "note": "学校原则上要求在 2027 年 1 月中旬前完成。各学院公布场次。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "江西师范大学文学院2027年博士研究生招生简章",
+            "url": "https://wxy.jxnu.edu.cn/_upload/article/files/ac/76/a46e8a3746af8bc22fe8ca413b27/3a3563c4-01b1-4a20-8c34-e18e3563d863.pdf"
+          },
+          "code": "011"
+        },
+        {
+          "name": "外国语学院",
+          "windows": [],
+          "source": {
+            "title": "江西师范大学2027年博士研究生招生专业目录",
+            "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
+          },
+          "code": "012"
+        },
+        {
+          "name": "历史文化与旅游学院",
+          "windows": [
+            {
+              "label": "首批申请考核研招网报名",
+              "source": {
+                "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+                "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-12-01T09:00:00+08:00",
+              "end": "2026-12-20T17:00:00+08:00",
+              "note": "该批仅面向地理学、中国语言文学、中国史、化学、生物学、智能药学。校级简章说明报名阶段暂不收取报名费。"
+            },
+            {
+              "label": "首批学院材料提交",
+              "source": {
+                "title": "江西师范大学历史文化与旅游学院2027年博士研究生招生简章",
+                "url": "https://wlxy.jxnu.edu.cn/_upload/article/files/0e/00/543647734c0ab754b90fcd864eb1/b65dca31-362a-4586-86d4-4e95c2c4d629.pdf"
+              },
+              "end": "2026-12-28",
+              "kind": "materials",
+              "note": "材料须在公告规定日期前寄达或送达。"
+            },
+            {
+              "label": "首批学院材料审核及综合考核",
+              "source": {
+                "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+                "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "kind": "review",
+              "note": "学校原则上要求在 2027 年 1 月中旬前完成。各学院公布场次。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "江西师范大学历史文化与旅游学院2027年博士研究生招生简章",
+            "url": "https://wlxy.jxnu.edu.cn/_upload/article/files/0e/00/543647734c0ab754b90fcd864eb1/b65dca31-362a-4586-86d4-4e95c2c4d629.pdf"
+          },
+          "code": "015"
+        },
+        {
+          "name": "数学与统计学院",
+          "windows": [],
+          "source": {
+            "title": "江西师范大学2027年博士研究生招生专业目录",
+            "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
+          },
+          "code": "016"
+        },
+        {
+          "name": "物理学院",
+          "windows": [],
+          "source": {
+            "title": "江西师范大学2027年博士研究生招生专业目录",
+            "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
+          },
+          "code": "017"
+        },
+        {
+          "name": "化学与材料学院",
+          "windows": [
+            {
+              "label": "首批申请考核研招网报名",
+              "source": {
+                "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+                "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-12-01T09:00:00+08:00",
+              "end": "2026-12-20T17:00:00+08:00",
+              "note": "该批仅面向地理学、中国语言文学、中国史、化学、生物学、智能药学。校级简章说明报名阶段暂不收取报名费。"
+            },
+            {
+              "label": "首批学院材料提交",
+              "source": {
+                "title": "江西师范大学化学与材料学院2027年博士研究生招生简章",
+                "url": "https://chem.jxnu.edu.cn/2026/1124/c13077a299841/page.htm"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "材料寄送时间以快递单上的时间为准，按学院公告提交电子版。"
+            },
+            {
+              "label": "首批学院材料审核及综合考核",
+              "source": {
+                "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+                "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "kind": "review",
+              "note": "学校原则上要求在 2027 年 1 月中旬前完成。各学院公布场次。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "江西师范大学化学与材料学院2027年博士研究生招生简章",
+            "url": "https://chem.jxnu.edu.cn/2026/1124/c13077a299841/page.htm"
+          },
+          "code": "018"
+        },
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "首批申请考核研招网报名",
+              "source": {
+                "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+                "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-12-01T09:00:00+08:00",
+              "end": "2026-12-20T17:00:00+08:00",
+              "note": "该批仅面向地理学、中国语言文学、中国史、化学、生物学、智能药学。校级简章说明报名阶段暂不收取报名费。"
+            },
+            {
+              "label": "首批学院材料提交",
+              "source": {
+                "title": "江西师范大学生命科学学院2027年博士研究生招生简章",
+                "url": "https://yar.jxnu.edu.cn/_upload/article/files/0e/81/30e457cc46d986b934737d65aa54/af7c862b-8d36-401d-909f-fe817284e448.pdf"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "材料须在公告规定日期前寄达或送达。"
+            },
+            {
+              "label": "首批学院材料审核及综合考核",
+              "source": {
+                "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+                "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "kind": "review",
+              "note": "学校原则上要求在 2027 年 1 月中旬前完成。各学院公布场次。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "江西师范大学生命科学学院2027年博士研究生招生简章",
+            "url": "https://yar.jxnu.edu.cn/_upload/article/files/0e/81/30e457cc46d986b934737d65aa54/af7c862b-8d36-401d-909f-fe817284e448.pdf"
+          },
+          "code": "019"
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [],
+          "source": {
+            "title": "江西师范大学2027年博士研究生招生专业目录",
+            "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
+          },
+          "code": "026"
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "首批申请考核研招网报名",
+              "source": {
+                "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+                "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-12-01T09:00:00+08:00",
+              "end": "2026-12-20T17:00:00+08:00",
+              "note": "该批仅面向地理学、中国语言文学、中国史、化学、生物学、智能药学。校级简章说明报名阶段暂不收取报名费。"
+            },
+            {
+              "label": "首批学院材料提交",
+              "source": {
+                "title": "江西师范大学药学院2027年博士研究生招生简章",
+                "url": "https://pharm.jxnu.edu.cn/_upload/article/files/81/3c/ee18acf14020a8698db2873116f9/a5a22875-c276-4238-92d0-a5f226ba132e.pdf"
+              },
+              "end": "2026-12-24T17:00:00+08:00",
+              "kind": "materials",
+              "note": "在截止时点前按学院要求用顺丰寄送纸质版并发送电子版。 页面院系代码来自年度专业目录，首批通知表中代码有差异。报考时以研招网系统实际显示为准。"
+            },
+            {
+              "label": "首批学院材料审核及综合考核",
+              "source": {
+                "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+                "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "kind": "review",
+              "note": "学校原则上要求在 2027 年 1 月中旬前完成。各学院公布场次。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "江西师范大学药学院2027年博士研究生招生简章",
+            "url": "https://pharm.jxnu.edu.cn/_upload/article/files/81/3c/ee18acf14020a8698db2873116f9/a5a22875-c276-4238-92d0-a5f226ba132e.pdf"
+          },
+          "code": "027"
+        },
+        {
+          "name": "管理科学与工程研究中心",
+          "windows": [],
+          "source": {
+            "title": "江西师范大学2027年博士研究生招生专业目录",
+            "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
+          },
+          "code": "032"
+        }
+      ]
     },
     "cn-175": {
       "windows": [
@@ -60488,6 +60864,10 @@
       }
     },
     "cn-3145": {
+      "notice": {
+        "title": "中国科学院大学2027年秋季入学博士研究生招生网上报名公告",
+        "url": "https://admission.ucas.ac.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/06333290-2fbe-4df7-8289-8458630d6b1d"
+      },
       "windows": [
         {
           "label": "秋季入学博士网上报名",
@@ -60517,13 +60897,1143 @@
             "title": "中国科学院大学2027年春季入学博士招生网上报名公告",
             "url": "https://admission.ucas.ac.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/b388b486-e19b-4ec2-a112-ad351767032d"
           }
+        },
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "在研招网推荐免试服务系统选择培养单位和专业。各培养单位另行公布本单位的流程与节点。"
+        },
+        {
+          "label": "春季硕博连读转博书面材料提交",
+          "source": {
+            "title": "中国科学院大学2027年春季入学博士招生网上报名公告",
+            "url": "https://admission.ucas.ac.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/b388b486-e19b-4ec2-a112-ad351767032d",
+            "publishedAt": "2026-10-16"
+          },
+          "end": "2026-11-06",
+          "kind": "materials",
+          "note": "在公告要求日期前提交至报考培养单位。"
+        },
+        {
+          "label": "秋季普通招考报名缴费",
+          "source": {
+            "title": "中国科学院大学2027年秋季入学博士研究生招生网上报名公告",
+            "url": "https://admission.ucas.ac.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/06333290-2fbe-4df7-8289-8458630d6b1d"
+          },
+          "kind": "payment",
+          "note": "按网报提示和报考培养单位要求缴费。"
+        },
+        {
+          "label": "秋季普通招考统一外国语考试",
+          "source": {
+            "title": "中国科学院大学2027年秋季入学博士研究生招生网上报名公告",
+            "url": "https://admission.ucas.ac.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/06333290-2fbe-4df7-8289-8458630d6b1d"
+          },
+          "start": "2027-03-27T08:30:00+08:00",
+          "end": "2027-03-27T11:30:00+08:00",
+          "kind": "review",
+          "note": "仅适用于参加全校统一考试的考生，申请考核的考核科目和日期见培养单位公告。"
+        },
+        {
+          "label": "秋季普通招考同等学力政治理论加试",
+          "source": {
+            "title": "中国科学院大学2027年秋季入学博士研究生招生网上报名公告",
+            "url": "https://admission.ucas.ac.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/06333290-2fbe-4df7-8289-8458630d6b1d"
+          },
+          "start": "2027-03-28T14:00:00+08:00",
+          "end": "2027-03-28T17:00:00+08:00",
+          "kind": "review",
+          "note": "适用于参加全校统一考试且须加试政治理论的同等学力考生。"
         }
       ],
-      "departments": [],
-      "notice": {
-        "title": "中国科学院大学2027年秋季入学博士研究生招生网上报名公告",
-        "url": "https://admission.ucas.ac.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/06333290-2fbe-4df7-8289-8458630d6b1d"
-      }
+      "departments": [
+        {
+          "name": "数学与系统科学研究院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学数学与系统科学研究院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8000242027"
+          },
+          "code": "800024"
+        },
+        {
+          "name": "武汉岩土力学研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学武汉岩土力学研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8000542027"
+          },
+          "code": "800054"
+        },
+        {
+          "name": "物理研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学物理研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8000842027"
+          },
+          "code": "800084"
+        },
+        {
+          "name": "高能物理研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学高能物理研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8000942027"
+          },
+          "code": "800094"
+        },
+        {
+          "name": "声学研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学声学研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8001042027"
+          },
+          "code": "800104"
+        },
+        {
+          "name": "上海应用物理研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学上海应用物理研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8001442027"
+          },
+          "code": "800144"
+        },
+        {
+          "name": "近代物理研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学近代物理研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8001742027"
+          },
+          "code": "800174"
+        },
+        {
+          "name": "云南天文台",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学云南天文台2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8002342027"
+          },
+          "code": "800234"
+        },
+        {
+          "name": "国家授时中心",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学国家授时中心2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8002442027"
+          },
+          "code": "800244"
+        },
+        {
+          "name": "国家天文台",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学国家天文台2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8002542027"
+          },
+          "code": "800254"
+        },
+        {
+          "name": "新疆理化技术研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学新疆理化技术研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8002842027"
+          },
+          "code": "800284"
+        },
+        {
+          "name": "理化技术研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学理化技术研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8003042027"
+          },
+          "code": "800304"
+        },
+        {
+          "name": "化学研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学化学研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8003242027"
+          },
+          "code": "800324"
+        },
+        {
+          "name": "广州化学研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学广州化学研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8003342027"
+          },
+          "code": "800334"
+        },
+        {
+          "name": "上海有机化学研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学上海有机化学研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8003542027"
+          },
+          "code": "800354"
+        },
+        {
+          "name": "成都有机化学研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学成都有机化学研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8003642027"
+          },
+          "code": "800364"
+        },
+        {
+          "name": "兰州化学物理研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学兰州化学物理研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8003942027"
+          },
+          "code": "800394"
+        },
+        {
+          "name": "上海硅酸盐研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学上海硅酸盐研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8004042027"
+          },
+          "code": "800404"
+        },
+        {
+          "name": "过程工程研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学过程工程研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8004142027"
+          },
+          "code": "800414"
+        },
+        {
+          "name": "生态环境研究中心",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学生态环境研究中心2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8004242027"
+          },
+          "code": "800424"
+        },
+        {
+          "name": "山西煤炭化学研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学山西煤炭化学研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8004342027"
+          },
+          "code": "800434"
+        },
+        {
+          "name": "福建物质结构研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学福建物质结构研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8004542027"
+          },
+          "code": "800454"
+        },
+        {
+          "name": "古脊椎动物与古人类研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学古脊椎动物与古人类研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8005442027"
+          },
+          "code": "800544"
+        },
+        {
+          "name": "南京地质古生物研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学南京地质古生物研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8005542027"
+          },
+          "code": "800554"
+        },
+        {
+          "name": "大气物理研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学大气物理研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8005842027"
+          },
+          "code": "800584"
+        },
+        {
+          "name": "地理科学与资源研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学地理科学与资源研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8006042027"
+          },
+          "code": "800604"
+        },
+        {
+          "name": "南京地理与湖泊研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学南京地理与湖泊研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8006142027"
+          },
+          "code": "800614"
+        },
+        {
+          "name": "东北地理与农业生态研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学东北地理与农业生态研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8006242027"
+          },
+          "code": "800624"
+        },
+        {
+          "name": "成都山地灾害与环境研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学成都山地灾害与环境研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8006342027"
+          },
+          "code": "800634"
+        },
+        {
+          "name": "地球化学研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学地球化学研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8006542027"
+          },
+          "code": "800654"
+        },
+        {
+          "name": "海洋研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学海洋研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8006842027"
+          },
+          "code": "800684"
+        },
+        {
+          "name": "南海海洋研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学南海海洋研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8006942027"
+          },
+          "code": "800694"
+        },
+        {
+          "name": "国家空间科学中心",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学国家空间科学中心2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8007342027"
+          },
+          "code": "800734"
+        },
+        {
+          "name": "地质与地球物理研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学地质与地球物理研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8007542027"
+          },
+          "code": "800754"
+        },
+        {
+          "name": "西北生态环境资源研究院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学西北生态环境资源研究院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8007642027"
+          },
+          "code": "800764"
+        },
+        {
+          "name": "数学科学学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学数学科学学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8008042027"
+          },
+          "code": "800804"
+        },
+        {
+          "name": "物理科学学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学物理科学学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8008142027"
+          },
+          "code": "800814"
+        },
+        {
+          "name": "化学科学学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学化学科学学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8008242027"
+          },
+          "code": "800824"
+        },
+        {
+          "name": "地球与行星科学学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学地球与行星科学学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8008342027"
+          },
+          "code": "800834"
+        },
+        {
+          "name": "资源与环境学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学资源与环境学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8008442027"
+          },
+          "code": "800844"
+        },
+        {
+          "name": "计算机科学与技术学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学计算机科学与技术学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8008642027"
+          },
+          "code": "800864"
+        },
+        {
+          "name": "经济与管理学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学经济与管理学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8008742027"
+          },
+          "code": "800874"
+        },
+        {
+          "name": "人文学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学人文学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8008842027"
+          },
+          "code": "800884"
+        },
+        {
+          "name": "工程科学学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学工程科学学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8009042027"
+          },
+          "code": "800904"
+        },
+        {
+          "name": "材料科学与光电技术学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学材料科学与光电技术学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8009242027"
+          },
+          "code": "800924"
+        },
+        {
+          "name": "电子电气与通信工程学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学电子电气与通信工程学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8009342027"
+          },
+          "code": "800934"
+        },
+        {
+          "name": "公共政策与管理学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学公共政策与管理学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8009642027"
+          },
+          "code": "800964"
+        },
+        {
+          "name": "新疆生态与地理研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学新疆生态与地理研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8010242027"
+          },
+          "code": "801024"
+        },
+        {
+          "name": "动物研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学动物研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8010342027"
+          },
+          "code": "801034"
+        },
+        {
+          "name": "昆明动物研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学昆明动物研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8010442027"
+          },
+          "code": "801044"
+        },
+        {
+          "name": "植物研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学植物研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8010542027"
+          },
+          "code": "801054"
+        },
+        {
+          "name": "昆明植物研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学昆明植物研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8010642027"
+          },
+          "code": "801064"
+        },
+        {
+          "name": "华南植物园",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学华南植物园2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8010742027"
+          },
+          "code": "801074"
+        },
+        {
+          "name": "武汉植物园",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学武汉植物园2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8010842027"
+          },
+          "code": "801084"
+        },
+        {
+          "name": "成都生物研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学成都生物研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8011042027"
+          },
+          "code": "801104"
+        },
+        {
+          "name": "生物物理研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学生物物理研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8011242027"
+          },
+          "code": "801124"
+        },
+        {
+          "name": "微生物研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学微生物研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8011342027"
+          },
+          "code": "801134"
+        },
+        {
+          "name": "水生生物研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学水生生物研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8011942027"
+          },
+          "code": "801194"
+        },
+        {
+          "name": "遗传与发育生物学研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学遗传与发育生物学研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8012142027"
+          },
+          "code": "801214"
+        },
+        {
+          "name": "西北高原生物研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学西北高原生物研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8012242027"
+          },
+          "code": "801224"
+        },
+        {
+          "name": "上海药物研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学上海药物研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8012342027"
+          },
+          "code": "801234"
+        },
+        {
+          "name": "武汉病毒研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学武汉病毒研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8012442027"
+          },
+          "code": "801244"
+        },
+        {
+          "name": "心理研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学心理研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8012542027"
+          },
+          "code": "801254"
+        },
+        {
+          "name": "南京土壤研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学南京土壤研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8012642027"
+          },
+          "code": "801264"
+        },
+        {
+          "name": "西双版纳热带植物园",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学西双版纳热带植物园2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8012842027"
+          },
+          "code": "801284"
+        },
+        {
+          "name": "计算技术研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学计算技术研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8013242027"
+          },
+          "code": "801324"
+        },
+        {
+          "name": "工程热物理研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学工程热物理研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8013542027"
+          },
+          "code": "801354"
+        },
+        {
+          "name": "半导体研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学半导体研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8013642027"
+          },
+          "code": "801364"
+        },
+        {
+          "name": "上海微系统与信息技术研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学上海微系统与信息技术研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8013842027"
+          },
+          "code": "801384"
+        },
+        {
+          "name": "长春光学精密机械与物理研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学长春光学精密机械与物理研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8013942027"
+          },
+          "code": "801394"
+        },
+        {
+          "name": "上海光学精密机械研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学上海光学精密机械研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8014042027"
+          },
+          "code": "801404"
+        },
+        {
+          "name": "西安光学精密机械研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学西安光学精密机械研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8014242027"
+          },
+          "code": "801424"
+        },
+        {
+          "name": "上海技术物理研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学上海技术物理研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8014342027"
+          },
+          "code": "801434"
+        },
+        {
+          "name": "自动化研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学自动化研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8014642027"
+          },
+          "code": "801464"
+        },
+        {
+          "name": "沈阳自动化研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学沈阳自动化研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8014742027"
+          },
+          "code": "801474"
+        },
+        {
+          "name": "电工研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学电工研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8014842027"
+          },
+          "code": "801484"
+        },
+        {
+          "name": "软件研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学软件研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8015042027"
+          },
+          "code": "801504"
+        },
+        {
+          "name": "光电技术研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学光电技术研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8015142027"
+          },
+          "code": "801514"
+        },
+        {
+          "name": "文献情报中心",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学文献情报中心2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8015542027"
+          },
+          "code": "801554"
+        },
+        {
+          "name": "遗传与发育生物学研究所农业资源研究中心",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学遗传与发育生物学研究所农业资源研究中心2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8015642027"
+          },
+          "code": "801564"
+        },
+        {
+          "name": "地球环境研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学地球环境研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8015842027"
+          },
+          "code": "801584"
+        },
+        {
+          "name": "微电子研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学微电子研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8015942027"
+          },
+          "code": "801594"
+        },
+        {
+          "name": "计算机网络信息中心",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学计算机网络信息中心2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8016042027"
+          },
+          "code": "801604"
+        },
+        {
+          "name": "亚热带农业生态研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学亚热带农业生态研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8016242027"
+          },
+          "code": "801624"
+        },
+        {
+          "name": "科技战略咨询研究院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学科技战略咨询研究院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8016442027"
+          },
+          "code": "801644"
+        },
+        {
+          "name": "广州地球化学研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学广州地球化学研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8016542027"
+          },
+          "code": "801654"
+        },
+        {
+          "name": "新疆天文台",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学新疆天文台2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanwei/0498302B-8BDB-4F34-B4F8-48740BAD4FC3?page=5"
+          },
+          "code": "801664"
+        },
+        {
+          "name": "北京基因组研究所（国家生物信息中心）",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学北京基因组研究所（国家生物信息中心）2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8016742027"
+          },
+          "code": "801674"
+        },
+        {
+          "name": "青藏高原研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学青藏高原研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8017142027"
+          },
+          "code": "801714"
+        },
+        {
+          "name": "国家纳米科学中心",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学国家纳米科学中心2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8017342027"
+          },
+          "code": "801734"
+        },
+        {
+          "name": "宁波材料技术与工程研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学宁波材料技术与工程研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8017442027"
+          },
+          "code": "801744"
+        },
+        {
+          "name": "深圳先进技术研究院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学深圳先进技术研究院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8017742027"
+          },
+          "code": "801774"
+        },
+        {
+          "name": "青岛生物能源与过程研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学青岛生物能源与过程研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8017942027"
+          },
+          "code": "801794"
+        },
+        {
+          "name": "烟台海岸带研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学烟台海岸带研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8018042027"
+          },
+          "code": "801804"
+        },
+        {
+          "name": "城市环境研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学城市环境研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8018142027"
+          },
+          "code": "801814"
+        },
+        {
+          "name": "天津工业生物技术研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学天津工业生物技术研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8018242027"
+          },
+          "code": "801824"
+        },
+        {
+          "name": "上海高等研究院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学上海高等研究院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8018442027"
+          },
+          "code": "801844"
+        },
+        {
+          "name": "重庆绿色智能技术研究院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学重庆绿色智能技术研究院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8018542027"
+          },
+          "code": "801854"
+        },
+        {
+          "name": "信息工程研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学信息工程研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8018642027"
+          },
+          "code": "801864"
+        },
+        {
+          "name": "空间应用工程与技术中心",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学空间应用工程与技术中心2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8018742027"
+          },
+          "code": "801874"
+        },
+        {
+          "name": "深海科学与工程研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学深海科学与工程研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8018842027"
+          },
+          "code": "801884"
+        },
+        {
+          "name": "分子细胞科学卓越创新中心",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学分子细胞科学卓越创新中心2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8018942027"
+          },
+          "code": "801894"
+        },
+        {
+          "name": "脑科学与智能技术卓越创新中心",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学脑科学与智能技术卓越创新中心2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8019042027"
+          },
+          "code": "801904"
+        },
+        {
+          "name": "分子植物科学卓越创新中心",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学分子植物科学卓越创新中心2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8019142027"
+          },
+          "code": "801914"
+        },
+        {
+          "name": "上海营养与健康研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学上海营养与健康研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8019242027"
+          },
+          "code": "801924"
+        },
+        {
+          "name": "微小卫星创新研究院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学微小卫星创新研究院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8019342027"
+          },
+          "code": "801934"
+        },
+        {
+          "name": "空天信息创新研究院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学空天信息创新研究院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8019442027"
+          },
+          "code": "801944"
+        },
+        {
+          "name": "精密测量科学与技术创新研究院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学精密测量科学与技术创新研究院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8019542027"
+          },
+          "code": "801954"
+        },
+        {
+          "name": "杭州医学研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学杭州医学研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8019642027"
+          },
+          "code": "801964"
+        },
+        {
+          "name": "工业人工智能研究所",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学工业人工智能研究所2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8019742027"
+          },
+          "code": "801974"
+        },
+        {
+          "name": "医学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学医学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8020042027"
+          },
+          "code": "802004"
+        },
+        {
+          "name": "天文与空间科学学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学天文与空间科学学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8020142027"
+          },
+          "code": "802014"
+        },
+        {
+          "name": "未来技术学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学未来技术学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8020442027"
+          },
+          "code": "802044"
+        },
+        {
+          "name": "人工智能学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学人工智能学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8020642027"
+          },
+          "code": "802064"
+        },
+        {
+          "name": "核科学与技术学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学核科学与技术学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8020842027"
+          },
+          "code": "802084"
+        },
+        {
+          "name": "纳米科学与工程学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学纳米科学与工程学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8021242027"
+          },
+          "code": "802124"
+        },
+        {
+          "name": "密码学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学密码学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8022942027"
+          },
+          "code": "802294"
+        },
+        {
+          "name": "现代产业学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学现代产业学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8023242027"
+          },
+          "code": "802324"
+        },
+        {
+          "name": "人居科学学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学人居科学学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8023342027"
+          },
+          "code": "802334"
+        },
+        {
+          "name": "前沿交叉科学学院",
+          "windows": [],
+          "source": {
+            "title": "中国科学院大学前沿交叉科学学院2027年本科直博招生目录",
+            "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8023442027"
+          },
+          "code": "802344"
+        }
+      ]
     },
     "cn-3151": {
       "windows": [
