@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 294,
     "schoolsWithOfficialCandidates": 298,
     "currentListedDepartments": 3406,
-    "currentDepartmentsWithDates": 2813,
-    "confirmedRegistrationDeadlines": 3137,
+    "currentDepartmentsWithDates": 2815,
+    "confirmedRegistrationDeadlines": 3142,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -588,11 +588,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10006",
         "departmentCount": 31
       },
-      "siteCandidates": 25,
-      "sitesChecked": 53,
+      "siteCandidates": 31,
+      "sitesChecked": 65,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 32,
-      "departmentsWithDates": 17,
+      "departmentsWithDates": 19,
       "candidateSourceUrls": [
         "https://yzb.buaa.edu.cn/info/1036/3677.htm",
         "https://iai.buaa.edu.cn/info/1168/2032.htm",
@@ -618,7 +618,13 @@
         "https://sem.buaa.edu.cn/__local/8/6B/9B/4809E01C20D1B230281BA05CCC2_0BEB92CA_3A21B.pdf",
         "https://sem.buaa.edu.cn/__local/9/EB/81/2289C0F995E02BDA4B4F54164CB_231C9C18_35190.pdf",
         "https://sem.buaa.edu.cn/__local/F/16/D1/B63F5779FC6D961B3E1B6C2FD59_0C759173_364F1.pdf",
-        "https://sem.buaa.edu.cn/info/1095/22060.htm"
+        "https://sem.buaa.edu.cn/info/1095/22060.htm",
+        "https://cst.buaa.edu.cn/info/1137/2765.htm",
+        "https://cst.buaa.edu.cn/info/1137/3058.htm",
+        "https://ee.buaa.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2055928809&wbfileid=FEF6401A3701864B721BCE7A0C4E1574",
+        "https://fxy.buaa.edu.cn/info/1093/3732.htm",
+        "https://iai.buaa.edu.cn/info/1168/1797.htm",
+        "https://sse.buaa.edu.cn/info/1078/2557.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367883.dhtml",
@@ -637,7 +643,8 @@
             "title": "北航接收推荐免试攻读2027年研究生（含博士）相关要求"
           }
         ]
-      }
+      },
+      "reviewNote": "补录网络空间安全学院申请考核和硕博连读的独立报名与材料时窗，以及法、人工智能、空间与地球科学、电子信息工程四院系本科直博日程。暂定复试及待公布场次按院系公告标注。"
     },
     {
       "slug": "cn-48",

@@ -5886,6 +5886,38 @@
               "kind": "review",
               "note": "拟于 12 月底举行，场次以学院后续通知为准。",
               "tentative": true
+            },
+            {
+              "label": "本科直博复试报到",
+              "source": {
+                "title": "北航电子信息工程学院2027年推免生（含直博）复试细则",
+                "url": "https://ee.buaa.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2055928809&wbfileid=FEF6401A3701864B721BCE7A0C4E1574",
+                "publishedAt": "2026-09-13"
+              },
+              "start": "2026-09-18T15:00:00+08:00",
+              "kind": "review",
+              "note": "地点为主 201 教室。"
+            },
+            {
+              "label": "本科直博复试缴费",
+              "source": {
+                "title": "北航电子信息工程学院2027年推免生（含直博）复试细则",
+                "url": "https://ee.buaa.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2055928809&wbfileid=FEF6401A3701864B721BCE7A0C4E1574",
+                "publishedAt": "2026-09-13"
+              },
+              "end": "2026-09-19T08:00:00+08:00",
+              "kind": "payment"
+            },
+            {
+              "label": "本科直博分组面试",
+              "source": {
+                "title": "北航电子信息工程学院2027年推免生（含直博）复试细则",
+                "url": "https://ee.buaa.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2055928809&wbfileid=FEF6401A3701864B721BCE7A0C4E1574",
+                "publishedAt": "2026-09-13"
+              },
+              "start": "2026-09-19T08:30:00+08:00",
+              "kind": "review",
+              "note": "分组及地点见学院当天公布的安排。"
             }
           ],
           "source": {
@@ -6673,7 +6705,41 @@
         {
           "code": "020",
           "name": "法学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "本科直博院系预报名及电子材料提交",
+              "source": {
+                "title": "北航法学院2027年推免生（含直博）工作方案",
+                "url": "https://fxy.buaa.edu.cn/info/1093/3732.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-15T12:00:00+08:00",
+              "note": "适用于法学理论和诉讼法学的直博申请。"
+            },
+            {
+              "label": "本科直博现场复试",
+              "source": {
+                "title": "北航法学院2027年推免生（含直博）工作方案",
+                "url": "https://fxy.buaa.edu.cn/info/1093/3732.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-20",
+              "end": "2026-09-22",
+              "kind": "review",
+              "note": "含现场报到和问卷填答，分场次以院系通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "本科直博复试缴费",
+              "source": {
+                "title": "北航法学院2027年推免生（含直博）工作方案",
+                "url": "https://fxy.buaa.edu.cn/info/1093/3732.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "kind": "payment",
+              "note": "复试费 100 元，具体办法按学院通知办理。"
+            }
+          ],
           "source": {
             "title": "北航招收2027年博士研究生专业目录查询（不含直博）",
             "url": "https://yzb.buaa.edu.cn/xlbs/zymlcx.htm"
@@ -6840,6 +6906,55 @@
               },
               "kind": "payment",
               "note": "通过材料审核后缴纳 200 元，具体操作见学院后续通知。"
+            },
+            {
+              "label": "本科直博复试缴费",
+              "source": {
+                "title": "北航空间与地球科学学院2027年推免生（含直博）复试时间安排",
+                "url": "https://sse.buaa.edu.cn/info/1078/2557.htm"
+              },
+              "end": "2026-09-21T00:00:00+08:00",
+              "kind": "payment",
+              "note": "公告原文为 9 月 20 日 24:00 前。"
+            },
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "北航空间与地球科学学院2027年推免生（含直博）复试时间安排",
+                "url": "https://sse.buaa.edu.cn/info/1078/2557.htm"
+              },
+              "end": "2026-09-22T00:00:00+08:00",
+              "note": "公告原文为 9 月 21 日 24:00 前。"
+            },
+            {
+              "label": "本科直博现场提交纸质材料",
+              "source": {
+                "title": "北航空间与地球科学学院2027年推免生（含直博）复试时间安排",
+                "url": "https://sse.buaa.edu.cn/info/1078/2557.htm"
+              },
+              "start": "2026-09-21T12:45:00+08:00",
+              "end": "2026-09-21T14:00:00+08:00",
+              "kind": "materials",
+              "note": "到沙河校区实验 4 号楼 404 室。"
+            },
+            {
+              "label": "本科直博复试基本情况问卷填答",
+              "source": {
+                "title": "北航空间与地球科学学院2027年推免生（含直博）复试时间安排",
+                "url": "https://sse.buaa.edu.cn/info/1078/2557.htm"
+              },
+              "start": "2026-09-21T13:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博专业考核",
+              "source": {
+                "title": "北航空间与地球科学学院2027年推免生（含直博）复试时间安排",
+                "url": "https://sse.buaa.edu.cn/info/1078/2557.htm"
+              },
+              "start": "2026-09-21T15:00:00+08:00",
+              "kind": "review",
+              "note": "博士层次考生在沙河主楼 D 座 1025 室考核。"
             }
           ],
           "source": {
@@ -6935,7 +7050,49 @@
         {
           "code": "039",
           "name": "网络空间安全学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读及申请考核研招网报名",
+              "source": {
+                "title": "北航网络空间安全学院2027年博士研究生招生工作方案",
+                "url": "https://cst.buaa.edu.cn/info/1137/3058.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-05T12:00:00+08:00",
+              "end": "2026-12-24T14:00:00+08:00",
+              "note": "包含公告所列非全日制定向申请考核项目。"
+            },
+            {
+              "label": "硕博连读及申请考核电子材料邮件提交",
+              "source": {
+                "title": "北航网络空间安全学院2027年博士研究生招生工作方案",
+                "url": "https://cst.buaa.edu.cn/info/1137/3058.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2026-12-05T12:00:00+08:00",
+              "end": "2026-12-24T18:00:00+08:00"
+            },
+            {
+              "label": "硕博连读及申请考核综合考核",
+              "source": {
+                "title": "北航网络空间安全学院2027年博士研究生招生工作方案",
+                "url": "https://cst.buaa.edu.cn/info/1137/3058.htm",
+                "publishedAt": "2026-12-05"
+              },
+              "kind": "review",
+              "note": "具体时间及地点另由学院通知。"
+            },
+            {
+              "label": "推免拟录取公示（含直博）",
+              "source": {
+                "title": "北航网络空间安全学院2027年推免生（含直博）拟录取公示",
+                "url": "https://cst.buaa.edu.cn/info/1137/2765.htm"
+              },
+              "start": "2026-09-22",
+              "end": "2026-09-28",
+              "kind": "system"
+            }
+          ],
           "source": {
             "title": "北航招收2027年博士研究生专业目录查询（不含直博）",
             "url": "https://yzb.buaa.edu.cn/xlbs/zymlcx.htm"
@@ -6984,6 +7141,45 @@
               },
               "kind": "payment",
               "note": "通过材料审核后缴纳 200 元，具体操作见学院后续通知。"
+            },
+            {
+              "label": "本科直博院系预报名及电子材料提交",
+              "source": {
+                "title": "北航人工智能学院（人工智能研究院）2027年推免生（含直博）工作方案",
+                "url": "https://iai.buaa.edu.cn/info/1168/1797.htm"
+              },
+              "end": "2026-09-14T09:00:00+08:00"
+            },
+            {
+              "label": "本科直博复试基本情况问卷填报",
+              "source": {
+                "title": "北航人工智能学院（人工智能研究院）2027年推免生（含直博）工作方案",
+                "url": "https://iai.buaa.edu.cn/info/1168/1797.htm"
+              },
+              "start": "2026-09-20T08:30:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博现场提交纸质材料",
+              "source": {
+                "title": "北航人工智能学院（人工智能研究院）2027年推免生（含直博）工作方案",
+                "url": "https://iai.buaa.edu.cn/info/1168/1797.htm"
+              },
+              "start": "2026-09-20T09:00:00+08:00",
+              "end": "2026-09-20T11:00:00+08:00",
+              "kind": "materials",
+              "note": "携带身份证原件，到学院路校区新主楼 C1015 提交。"
+            },
+            {
+              "label": "本科直博现场综合面试",
+              "source": {
+                "title": "北航人工智能学院（人工智能研究院）2027年推免生（含直博）工作方案",
+                "url": "https://iai.buaa.edu.cn/info/1168/1797.htm"
+              },
+              "start": "2026-09-20",
+              "end": "2026-09-20",
+              "kind": "review",
+              "tentative": true
             }
           ],
           "source": {
