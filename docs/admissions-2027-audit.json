@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 299,
     "currentListedDepartments": 3415,
     "currentDepartmentsWithDates": 2853,
-    "confirmedRegistrationDeadlines": 3192,
+    "confirmedRegistrationDeadlines": 3196,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2420,8 +2420,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10316",
         "departmentCount": 13
       },
-      "siteCandidates": 5,
-      "sitesChecked": 15,
+      "siteCandidates": 6,
+      "sitesChecked": 111,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 12,
       "departmentsWithDates": 12,
@@ -2431,8 +2431,13 @@
       },
       "candidateSourceUrls": [
         "http://yjszs.cpu.edu.cn/c9/29/c10917a248105/page.htm",
-        "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf"
-      ]
+        "https://yjszs.cpu.edu.cn/_upload/article/files/00/46/e53c51e14792a788d42547935d65/e561ce36-d8a4-4f23-92a7-1df10356a8d2.pdf",
+        "http://bmcp.cpu.edu.cn/b3/8b/c469a242571/page.htm",
+        "http://bmcp.cpu.edu.cn/b5/da/c469a243162/page.htm",
+        "http://gxy.cpu.edu.cn/b8/bc/c12276a243900/page.htm",
+        "http://sklnm.cpu.edu.cn/b5/b8/c13422a243128/page.htm"
+      ],
+      "reviewNote": "补录工学院、基础医学与临床药学学院及多靶标天然药物全国重点实验室的本科直博时间。基础医学与临床药学学院考核时点采用更新后的分组安排。"
     },
     {
       "slug": "cn-118",
@@ -3576,8 +3581,8 @@
         "departmentCount": 26
       },
       "siteCandidates": 9,
-      "sitesChecked": 23,
-      "verifiedSchoolTimeItems": 17,
+      "sitesChecked": 45,
+      "verifiedSchoolTimeItems": 18,
       "verifiedCurrentDepartments": 30,
       "departmentsWithDates": 30,
       "chsiProfile": {
@@ -3590,8 +3595,10 @@
         "https://yjszs.njmu.edu.cn/_upload/article/files/73/93/328e04d2412786942579f6b3bf19/b26ffc1a-59c7-4656-9425-e0376e3b7f85.pdf",
         "https://yjszs.njmu.edu.cn/2026/1014/c21036a311629/page.htm",
         "https://yjszs.njmu.edu.cn/2026/1014/c21036a311630/page.htm",
-        "https://yjszs.njmu.edu.cn/2026/1123/c21036a311628/page.htm"
-      ]
+        "https://yjszs.njmu.edu.cn/2026/1123/c21036a311628/page.htm",
+        "https://yjszs.njmu.edu.cn/_upload/article/files/98/bb/9e1fa89b49a085a91c4d2e5cb3d7/b9e2fcbb-6115-4ea4-8313-daf751cde40b.pdf"
+      ],
+      "reviewNote": "补录公共卫生学院（一）定向就业专业学位博士批次的报名、材料和考核方式。"
     },
     {
       "slug": "cn-169",
@@ -6577,9 +6584,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10536",
         "departmentCount": 12
       },
-      "siteCandidates": 28,
-      "sitesChecked": 41,
-      "verifiedSchoolTimeItems": 7,
+      "siteCandidates": 30,
+      "sitesChecked": 98,
+      "verifiedSchoolTimeItems": 11,
       "verifiedCurrentDepartments": 12,
       "departmentsWithDates": 12,
       "chsiProfile": {
@@ -6614,8 +6621,11 @@
         "https://www.csust.edu.cn/yjsy/info/1114/11917.htm",
         "https://www.csust.edu.cn/yjsy/info/1114/11918.htm",
         "https://www.csust.edu.cn/yjsy/info/1114/11921.htm",
-        "https://www.csust.edu.cn/yjsy/info/1114/11935.htm"
-      ]
+        "https://www.csust.edu.cn/yjsy/info/1114/11935.htm",
+        "https://www.csust.edu.cn/yjsy/info/1121/11920.htm",
+        "https://www.csust.edu.cn/yjsy/info/1121/11923.htm"
+      ],
+      "reviewNote": "复核第一批实施方案汇总，补充申请考核和硕博连读的网上材料和拟录取公示节点，并区分人工智能学院报送汇总表的时段和考生现场资格审查。"
     },
     {
       "slug": "cn-390",
