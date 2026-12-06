@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 288,
     "schoolsWithOfficialCandidates": 291,
     "currentListedDepartments": 3328,
-    "currentDepartmentsWithDates": 2515,
-    "confirmedRegistrationDeadlines": 2797,
+    "currentDepartmentsWithDates": 2566,
+    "confirmedRegistrationDeadlines": 2838,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1273,9 +1273,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10287",
         "departmentCount": 16
       },
-      "siteCandidates": 6,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 7,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 15,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -1284,7 +1284,8 @@
         "http://www.graduate.nuaa.edu.cn/2026/0907/c13488a409654/page.htm",
         "https://www.graduate.nuaa.edu.cn/2026/0915/c13502a410575/page.htm",
         "https://www.graduate.nuaa.edu.cn/2026/1130/c2145a419157/page.htm",
-        "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf"
+        "https://www.graduate.nuaa.edu.cn/_upload/article/files/2a/67/33ce329d48bcab58672fe78b9870/6a5e3a4e-c727-4f12-950d-32f2edb936b6.pdf",
+        "https://www.graduate.nuaa.edu.cn/_upload/article/files/53/ea/5ce91634421c8252bd9b9bd19b55/51773ef0-66fb-4246-864f-10b2bfed2bac.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368181.dhtml",
@@ -2824,17 +2825,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10255",
         "departmentCount": 14
       },
-      "siteCandidates": 5,
-      "sitesChecked": 14,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 8,
+      "sitesChecked": 19,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 14,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 14,
       "candidateSourceUrls": [
         "https://yjszs.dhu.edu.cn/2027nbsyjszszyml/list.htm",
         "https://yjszs.dhu.edu.cn/2026/1203/c7126a386120/page.htm",
         "https://yjszs.dhu.edu.cn/2026/1203/c7126a386099/page.htm",
         "https://yjszs.dhu.edu.cn/2026/1203/c8891a386099/page.htm",
-        "https://yzbm.dhu.edu.cn/zsml/bszsml/index/2027"
+        "https://yzbm.dhu.edu.cn/zsml/bszsml/index/2027",
+        "http://cmse.dhu.edu.cn/2026/0813/c14327a379720/page.htm",
+        "https://maths.dhu.edu.cn/2026/0811/c23088a379698/page.htm",
+        "https://yjszs.dhu.edu.cn/2026/0729/c7127a379339/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368133.dhtml",
@@ -5004,17 +5008,19 @@
         "departmentCount": 15
       },
       "siteCandidates": 8,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 2,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 14,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 14,
       "candidateSourceUrls": [
         "https://yz.gdufs.edu.cn/info/1009/3386.htm",
         "https://yz.gdufs.edu.cn/info/1009/3346.htm",
         "https://yz.gdufs.edu.cn/info/1009/3316.htm",
         "https://gwyjs.gdufs.edu.cn/info/1052/19263.htm",
         "http://yz.gdufs.edu.cn/info/1009/3386.htm",
-        "http://yz.gdufs.edu.cn/info/1009/3346.htm"
+        "http://yz.gdufs.edu.cn/info/1009/3346.htm",
+        "https://yanzhao.gdufs.edu.cn/glht/MISPackWeb/dr2027/index.htm",
+        "https://yz.gdufs.edu.cn/info/1009/3366.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368415.dhtml",
@@ -7577,16 +7583,20 @@
         "departmentCount": 22
       },
       "siteCandidates": 30,
-      "sitesChecked": 15,
-      "verifiedSchoolTimeItems": 1,
+      "sitesChecked": 20,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 23,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 23,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368439.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
-        "https://gs.hainanu.edu.cn/info/1023/9182.htm"
+        "https://gs.hainanu.edu.cn/info/1023/9182.htm",
+        "https://gs.hainanu.edu.cn/info/1023/9132.htm",
+        "https://gs.hainanu.edu.cn/info/1024/8972.htm",
+        "https://gs.hainanu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1640731366&wbfileid=0AD3BDA4461FB5D56EF56BEC8D1DF77B",
+        "https://gs.hainanu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1640731366&wbfileid=8C74AE61A510CC45E52A20937AA5A83B"
       ]
     },
     {
