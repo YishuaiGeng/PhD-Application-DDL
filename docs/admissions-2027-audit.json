@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 281,
     "currentListedDepartments": 3149,
     "currentDepartmentsWithDates": 2216,
-    "confirmedRegistrationDeadlines": 2449,
+    "confirmedRegistrationDeadlines": 2450,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -478,8 +478,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10006",
         "departmentCount": 31
       },
-      "siteCandidates": 23,
-      "sitesChecked": 51,
+      "siteCandidates": 25,
+      "sitesChecked": 53,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 32,
       "departmentsWithDates": 17,
@@ -506,7 +506,9 @@
         "https://ipth.buaa.edu.cn/info/1014/2122.htm",
         "https://rse.buaa.edu.cn/info/1078/5054.htm",
         "https://sem.buaa.edu.cn/__local/8/6B/9B/4809E01C20D1B230281BA05CCC2_0BEB92CA_3A21B.pdf",
-        "https://sem.buaa.edu.cn/__local/9/EB/81/2289C0F995E02BDA4B4F54164CB_231C9C18_35190.pdf"
+        "https://sem.buaa.edu.cn/__local/9/EB/81/2289C0F995E02BDA4B4F54164CB_231C9C18_35190.pdf",
+        "https://sem.buaa.edu.cn/__local/F/16/D1/B63F5779FC6D961B3E1B6C2FD59_0C759173_364F1.pdf",
+        "https://sem.buaa.edu.cn/info/1095/22060.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367883.dhtml",
@@ -4749,9 +4751,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10572",
         "departmentCount": 37
       },
-      "siteCandidates": 6,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 12,
+      "siteCandidates": 7,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 14,
       "verifiedCurrentDepartments": 35,
       "departmentsWithDates": 22,
       "candidateSourceUrls": [
@@ -4760,7 +4762,8 @@
         "https://yjsy.gzucm.edu.cn/info/1005/20046.htm",
         "https://yjsy.gzucm.edu.cn/info/1005/20076.htm",
         "https://yjsy.gzucm.edu.cn/info/1005/20096.htm",
-        "https://yjsy.gzucm.edu.cn/info/1005/20136.htm"
+        "https://yjsy.gzucm.edu.cn/info/1005/20136.htm",
+        "https://yjsy.gzucm.edu.cn/info/1005/20026.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368421.dhtml",
@@ -6941,8 +6944,8 @@
         "departmentCount": 13
       },
       "siteCandidates": 7,
-      "sitesChecked": 19,
-      "verifiedSchoolTimeItems": 6,
+      "sitesChecked": 20,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 14,
       "departmentsWithDates": 14,
       "candidateSourceUrls": [
@@ -9549,9 +9552,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=14430",
         "departmentCount": 138
       },
-      "siteCandidates": 125,
-      "sitesChecked": 134,
-      "verifiedSchoolTimeItems": 8,
+      "siteCandidates": 127,
+      "sitesChecked": 136,
+      "verifiedSchoolTimeItems": 9,
       "verifiedCurrentDepartments": 120,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -9679,7 +9682,9 @@
         "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8023242027",
         "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8023342027",
         "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8023442027",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://admission.ucas.ac.cn/ShowArticle/Article/047420c8-14ba-442f-b09c-ee3b2f2c29f3/3f25c8c9-9f7f-44a0-91a4-9ac933bc8534",
+        "https://admission.ucas.ac.cn/showarticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/06333290-2fbe-4df7-8289-8458630d6b1d"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367929.dhtml",
