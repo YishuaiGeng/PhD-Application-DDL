@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 297,
-    "schoolsWithCurrentDates": 292,
-    "schoolsWithOfficialCandidates": 296,
-    "currentListedDepartments": 3353,
-    "currentDepartmentsWithDates": 2671,
-    "confirmedRegistrationDeadlines": 3024,
+    "schoolsWithCurrentRecords": 298,
+    "schoolsWithCurrentDates": 293,
+    "schoolsWithOfficialCandidates": 297,
+    "currentListedDepartments": 3359,
+    "currentDepartmentsWithDates": 2677,
+    "confirmedRegistrationDeadlines": 3031,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -8657,15 +8657,23 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10016",
         "departmentCount": 5
       },
-      "siteCandidates": 0,
-      "sitesChecked": 4,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 5,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 7,
+      "verifiedCurrentDepartments": 6,
+      "departmentsWithDates": 6,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367892.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjsy.bucea.edu.cn/docs/2026-09/b6dd9e2911254839a4a93f7994d4f16f.pdf",
+        "https://yjsy.bucea.edu.cn/tzgg0/5e1cd4cac66e4e018529a35ec6b7c405.htm",
+        "https://yjsy.bucea.edu.cn/tzgg0/7f635993b6a749c69217cf9094bd3219.htm",
+        "https://yjsy.bucea.edu.cn/tzgg0/9aff1ff5698d40dab07aceaf9eb8b646.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ],
+      "reviewNote": "已查看招生单位代码 10016 的研招网公开目录，并以学校 2027 年推免直博 PDF 核对六个招生单位。校级工作阶段和研招网志愿填报以各自公告记录。普通招考及硕博连读的当年安排待核实。"
     },
     {
       "slug": "cn-573",
