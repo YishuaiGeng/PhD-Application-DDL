@@ -78473,7 +78473,30 @@
         },
         {
           "name": "国家授时中心",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院国家授时中心2027年博士研究生招生章程",
+                "url": "https://www.ntsc.ac.cn/xwzx_/zsxx/202610/t20261030_8300960.html",
+                "publishedAt": "2026-10-30"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统办理，适用于本单位本批普通招考与硕博连读转博。"
+            },
+            {
+              "label": "秋季博士纸质报考材料",
+              "source": {
+                "title": "中国科学院国家授时中心2027年博士研究生招生章程",
+                "url": "https://www.ntsc.ac.cn/xwzx_/zsxx/202610/t20261030_8300960.html",
+                "publishedAt": "2026-10-30"
+              },
+              "end": "2027-01-12",
+              "kind": "materials",
+              "note": "工作时间内提交。邮寄限 EMS 或顺丰，须在 1 月 12 日前寄达。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学国家授时中心2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8002442027"
@@ -78527,7 +78550,54 @@
         },
         {
           "name": "上海有机化学研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "上海有机化学研究所2027年秋季入学博士研究生招生网上报名公告",
+                "url": "http://www.sioc.ac.cn/zs/202612/t20261202_8319440.html",
+                "publishedAt": "2026-12-02"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统办理，适用于本单位本批普通招考与硕博连读转博。"
+            },
+            {
+              "label": "秋季博士纸质报考材料",
+              "source": {
+                "title": "上海有机化学研究所2027年秋季入学博士研究生招生网上报名公告",
+                "url": "http://www.sioc.ac.cn/zs/202612/t20261202_8319440.html",
+                "publishedAt": "2026-12-02"
+              },
+              "end": "2027-01-10",
+              "kind": "materials",
+              "note": "送交研究生部，或按发件邮戳或快递发出时间寄送。"
+            },
+            {
+              "label": "申请考核制外国语初试",
+              "source": {
+                "title": "上海有机化学研究所2027年秋季入学博士研究生招生网上报名公告",
+                "url": "http://www.sioc.ac.cn/zs/202612/t20261202_8319440.html",
+                "publishedAt": "2026-12-02"
+              },
+              "start": "2027-03-18",
+              "kind": "review",
+              "note": "暂定 3 月 18 日下午，具体时刻和地点另行公布。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核制业务课初试",
+              "source": {
+                "title": "上海有机化学研究所2027年秋季入学博士研究生招生网上报名公告",
+                "url": "http://www.sioc.ac.cn/zs/202612/t20261202_8319440.html",
+                "publishedAt": "2026-12-02"
+              },
+              "start": "2027-03-19",
+              "kind": "review",
+              "note": "暂定 3 月 19 日上午考业务课一，下午考业务课二。具体时刻和地点另行公布。",
+              "tentative": true
+            }
+          ],
           "source": {
             "title": "中国科学院大学上海有机化学研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8003542027"
@@ -78581,7 +78651,52 @@
         },
         {
           "name": "山西煤炭化学研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院山西煤炭化学研究所2027年秋季入学博士招生网上报名公告",
+                "url": "http://edu.sxicc.ac.cn/zsgl/bszs/202612/t20261202_867500.html",
+                "publishedAt": "2026-12-02"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统办理，分普通招考与硕博连读转博。"
+            },
+            {
+              "label": "秋季博士纸质报考材料",
+              "source": {
+                "title": "中国科学院山西煤炭化学研究所2027年秋季入学博士招生网上报名公告",
+                "url": "http://edu.sxicc.ac.cn/zsgl/bszs/202612/t20261202_867500.html",
+                "publishedAt": "2026-12-02"
+              },
+              "end": "2027-01-18",
+              "kind": "materials",
+              "note": "1 月 18 日前送交或寄出。邮寄须使用顺丰，以邮戳或快递发出时间为准。"
+            },
+            {
+              "label": "秋季博士电子报考材料",
+              "source": {
+                "title": "中国科学院山西煤炭化学研究所2027年秋季入学博士招生网上报名公告",
+                "url": "http://edu.sxicc.ac.cn/zsgl/bszs/202612/t20261202_867500.html",
+                "publishedAt": "2026-12-02"
+              },
+              "end": "2027-01-18",
+              "kind": "materials",
+              "note": "按公告要求发送扫描件，以发送邮件时间为准。"
+            },
+            {
+              "label": "秋季博士考试考核",
+              "source": {
+                "title": "中国科学院山西煤炭化学研究所2027年秋季入学博士招生网上报名公告",
+                "url": "http://edu.sxicc.ac.cn/zsgl/bszs/202612/t20261202_867500.html",
+                "publishedAt": "2026-12-02"
+              },
+              "kind": "review",
+              "note": "公告预计 2027 年 3 月，具体时间另行通知。",
+              "tentative": true
+            }
+          ],
           "source": {
             "title": "中国科学院大学山西煤炭化学研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8004342027"
@@ -78590,7 +78705,38 @@
         },
         {
           "name": "福建物质结构研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院福建物质结构研究所2027年博士研究生招生章程",
+                "url": "http://www.fjirsm.ac.cn/zsxx/202610/t20261021_8296544.html"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统办理，适用于本单位本批普通招考与硕博连读转博。"
+            },
+            {
+              "label": "普通招考纸质材料提交",
+              "source": {
+                "title": "中国科学院福建物质结构研究所2027年博士研究生招生章程",
+                "url": "http://www.fjirsm.ac.cn/zsxx/202610/t20261021_8296544.html"
+              },
+              "end": "2027-01-09",
+              "kind": "materials",
+              "note": "按章程在 1 月 9 日前提交。邮寄限 EMS，以发件邮戳为准。"
+            },
+            {
+              "label": "申请考核制综合考核",
+              "source": {
+                "title": "中国科学院福建物质结构研究所2027年博士研究生招生章程",
+                "url": "http://www.fjirsm.ac.cn/zsxx/202610/t20261021_8296544.html"
+              },
+              "kind": "review",
+              "note": "章程预计 2027 年 3 月中旬完成，以实际通知为准。",
+              "tentative": true
+            }
+          ],
           "source": {
             "title": "中国科学院大学福建物质结构研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8004542027"
@@ -78635,7 +78781,53 @@
         },
         {
           "name": "南京地理与湖泊研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院南京地理与湖泊研究所2027年博士研究生招生章程",
+                "url": "http://www.niglas.ac.cn/yjsjy_165790/zs/bszs/202611/t20261105_8303367.html",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统办理，适用于本单位本批普通招考与硕博连读转博。"
+            },
+            {
+              "label": "秋季博士纸质报考材料",
+              "source": {
+                "title": "中国科学院南京地理与湖泊研究所2027年博士研究生招生章程",
+                "url": "http://www.niglas.ac.cn/yjsjy_165790/zs/bszs/202611/t20261105_8303367.html",
+                "publishedAt": "2026-11-06"
+              },
+              "end": "2027-01-08",
+              "kind": "materials",
+              "note": "按章程在 1 月 8 日前通过 EMS 寄出，以邮戳为准。"
+            },
+            {
+              "label": "秋季博士电子报考材料",
+              "source": {
+                "title": "中国科学院南京地理与湖泊研究所2027年博士研究生招生章程",
+                "url": "http://www.niglas.ac.cn/yjsjy_165790/zs/bszs/202611/t20261105_8303367.html",
+                "publishedAt": "2026-11-06"
+              },
+              "end": "2027-01-08",
+              "kind": "materials",
+              "note": "将纸质材料扫描合并为 PDF，按章程在 1 月 8 日前发至指定邮箱。"
+            },
+            {
+              "label": "秋季博士报名费缴纳",
+              "source": {
+                "title": "中国科学院南京地理与湖泊研究所2027年博士研究生招生章程",
+                "url": "http://www.niglas.ac.cn/yjsjy_165790/zs/bszs/202611/t20261105_8303367.html",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "kind": "payment",
+              "note": "报名期间银行转账 200 元。打印缴费回执并随报考材料提交。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学南京地理与湖泊研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8006142027"
@@ -78644,7 +78836,36 @@
         },
         {
           "name": "东北地理与农业生态研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院东北地理与农业生态研究所2027年博士研究生招生章程",
+                "url": "http://www.iga.ac.cn/yjs/zs/bsjz/202610/t20261021_8294314.html"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统办理，适用于本单位本批普通招考与硕博连读转博。"
+            },
+            {
+              "label": "秋季博士纸质报考材料",
+              "source": {
+                "title": "中国科学院东北地理与农业生态研究所2027年博士研究生招生章程",
+                "url": "http://www.iga.ac.cn/yjs/zs/bsjz/202610/t20261021_8294314.html"
+              },
+              "kind": "materials",
+              "note": "网报成功后，按所方规定时间提交纸件。邮寄使用 EMS 或顺丰。"
+            },
+            {
+              "label": "秋季博士电子报考材料",
+              "source": {
+                "title": "中国科学院东北地理与农业生态研究所2027年博士研究生招生章程",
+                "url": "http://www.iga.ac.cn/yjs/zs/bsjz/202610/t20261021_8294314.html"
+              },
+              "kind": "materials",
+              "note": "网报后按章程合并为一个 PDF，发送至研究所指定邮箱。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学东北地理与农业生态研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8006242027"
@@ -78815,7 +79036,48 @@
         },
         {
           "name": "公共政策与管理学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院大学公共政策与管理学院2027年博士研究生招生章程",
+                "url": "http://sppm.ucas.ac.cn/index.php/zh-CN/zsgl/zsxx/3437-2027-31"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统办理，适用于本单位本批普通招考与硕博连读转博。"
+            },
+            {
+              "label": "普通招考纸质材料寄送",
+              "source": {
+                "title": "中国科学院大学公共政策与管理学院2027年博士研究生招生章程",
+                "url": "http://sppm.ucas.ac.cn/index.php/zh-CN/zsgl/zsxx/3437-2027-31"
+              },
+              "end": "2027-01-11",
+              "kind": "materials",
+              "note": "签字版原件须在 1 月 11 日前寄送，使用 EMS 或顺丰。"
+            },
+            {
+              "label": "普通招考电子材料提交",
+              "source": {
+                "title": "中国科学院大学公共政策与管理学院2027年博士研究生招生章程",
+                "url": "http://sppm.ucas.ac.cn/index.php/zh-CN/zsgl/zsxx/3437-2027-31"
+              },
+              "end": "2027-01-11",
+              "kind": "materials",
+              "note": "按章程在 1 月 11 日前将扫描件发至学院指定邮箱。"
+            },
+            {
+              "label": "普通招考专家推荐信提交",
+              "source": {
+                "title": "中国科学院大学公共政策与管理学院2027年博士研究生招生章程",
+                "url": "http://sppm.ucas.ac.cn/index.php/zh-CN/zsgl/zsxx/3437-2027-31"
+              },
+              "end": "2027-01-11",
+              "kind": "materials",
+              "note": "由推荐专家直接在 1 月 11 日前发送电子版推荐信。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学公共政策与管理学院2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8009642027"
@@ -78842,7 +79104,41 @@
         },
         {
           "name": "昆明动物研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院昆明动物研究所2027年秋季入学博士研究生招生网上报名公告",
+                "url": "http://www.kiz.ac.cn/yjsjy/zsgz/bszs/202612/t20261203_8319961.html",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统办理，报考范围和材料按所方公告。"
+            },
+            {
+              "label": "秋季博士纸质报考材料",
+              "source": {
+                "title": "中国科学院昆明动物研究所2027年秋季入学博士研究生招生网上报名公告",
+                "url": "http://www.kiz.ac.cn/yjsjy/zsgz/bszs/202612/t20261203_8319961.html",
+                "publishedAt": "2026-12-03"
+              },
+              "end": "2027-01-18",
+              "kind": "materials",
+              "note": "不得晚于 1 月 18 日寄出或送交。以发件邮戳、快递发出时间或现场送交时间为准。"
+            },
+            {
+              "label": "秋季博士报名费缴纳",
+              "source": {
+                "title": "中国科学院昆明动物研究所2027年秋季入学博士研究生招生网上报名公告",
+                "url": "http://www.kiz.ac.cn/yjsjy/zsgz/bszs/202612/t20261203_8319961.html",
+                "publishedAt": "2026-12-03"
+              },
+              "end": "2027-01-08",
+              "kind": "payment",
+              "note": "按通知在 1 月 8 日前通过银行转账缴纳 100 元。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学昆明动物研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8010442027"
@@ -78860,7 +79156,52 @@
         },
         {
           "name": "昆明植物研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院昆明植物研究所2027年博士研究生招生简章及专业目录",
+                "url": "http://www.kib.ac.cn/yjsjy/zs/bszs/202610/t20261019_8293659.html",
+                "publishedAt": "2026-10-19"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统办理，适用于本单位本批普通招考与硕博连读转博。"
+            },
+            {
+              "label": "秋季博士报名费转账",
+              "source": {
+                "title": "中国科学院昆明植物研究所2027年博士研究生招生简章及专业目录",
+                "url": "http://www.kib.ac.cn/yjsjy/zs/bszs/202610/t20261019_8293659.html",
+                "publishedAt": "2026-10-19"
+              },
+              "end": "2027-01-08",
+              "kind": "payment",
+              "note": "网报成功后按章程通过银行转账缴纳 100 元。"
+            },
+            {
+              "label": "普通招考申请考核报名信息表提交",
+              "source": {
+                "title": "中国科学院昆明植物研究所2027年博士研究生招生简章及专业目录",
+                "url": "http://www.kib.ac.cn/yjsjy/zs/bszs/202610/t20261019_8293659.html",
+                "publishedAt": "2026-10-19"
+              },
+              "end": "2027-01-08",
+              "kind": "materials",
+              "note": "在网报成功后填写所方报名信息一览表。"
+            },
+            {
+              "label": "秋季博士纸质报考材料",
+              "source": {
+                "title": "中国科学院昆明植物研究所2027年博士研究生招生简章及专业目录",
+                "url": "http://www.kib.ac.cn/yjsjy/zs/bszs/202610/t20261019_8293659.html",
+                "publishedAt": "2026-10-19"
+              },
+              "end": "2027-01-08",
+              "kind": "materials",
+              "note": "邮寄以发件邮戳日期为准。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学昆明植物研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8010642027"
@@ -78887,7 +79228,27 @@
         },
         {
           "name": "成都生物研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院成都生物研究所2027年博士研究生招生章程",
+                "url": "http://www.cib.ac.cn/yjsjy/zspy/bszs/202611/t20261111_8308072.html"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统办理，适用于本单位本批普通招考与硕博连读转博。"
+            },
+            {
+              "label": "普通招考纸质报考材料提交",
+              "source": {
+                "title": "中国科学院成都生物研究所2027年博士研究生招生章程",
+                "url": "http://www.cib.ac.cn/yjsjy/zspy/bszs/202611/t20261111_8308072.html"
+              },
+              "kind": "materials",
+              "note": "网报成功后，在所方规定期限内向招生部门提交。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学成都生物研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8011042027"
@@ -78959,7 +79320,66 @@
         },
         {
           "name": "心理研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院心理研究所2027年招收攻读博士学位研究生简章",
+                "url": "http://www.psych.ac.cn/edu/zsxx/bszs/202611/t20261113_8309038.html",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统办理，适用于本单位本批普通招考与硕博连读转博。"
+            },
+            {
+              "label": "普通招考报名信息问卷提交",
+              "source": {
+                "title": "中国科学院心理研究所2027年招收攻读博士学位研究生简章",
+                "url": "http://www.psych.ac.cn/edu/zsxx/bszs/202611/t20261113_8309038.html",
+                "publishedAt": "2026-11-13"
+              },
+              "end": "2027-01-08",
+              "kind": "materials",
+              "note": "按简章在 1 月 8 日前填写所方指定问卷。"
+            },
+            {
+              "label": "普通招考报名费转账",
+              "source": {
+                "title": "中国科学院心理研究所2027年招收攻读博士学位研究生简章",
+                "url": "http://www.psych.ac.cn/edu/zsxx/bszs/202611/t20261113_8309038.html",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-03",
+              "end": "2027-01-07",
+              "kind": "payment",
+              "note": "仅接收公告所列时段内的转账。"
+            },
+            {
+              "label": "普通招考纸质材料寄送",
+              "source": {
+                "title": "中国科学院心理研究所2027年招收攻读博士学位研究生简章",
+                "url": "http://www.psych.ac.cn/edu/zsxx/bszs/202611/t20261113_8309038.html",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-03",
+              "end": "2027-01-08",
+              "kind": "materials",
+              "note": "按简章寄给教育处和拟报考导师，以邮戳为准。推荐信只寄教育处。"
+            },
+            {
+              "label": "普通招考电子申请表发送",
+              "source": {
+                "title": "中国科学院心理研究所2027年招收攻读博士学位研究生简章",
+                "url": "http://www.psych.ac.cn/edu/zsxx/bszs/202611/t20261113_8309038.html",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-03",
+              "end": "2027-01-08",
+              "kind": "materials",
+              "note": "按简章发给拟报考导师及教育处。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学心理研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8012542027"
@@ -78977,7 +79397,53 @@
         },
         {
           "name": "西双版纳热带植物园",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院西双版纳热带植物园2027年招收攻读博士学位研究生简章及招生专业目录",
+                "url": "http://www.xtbg.ac.cn/2022/yjsjy/yjszsxx/bszs/202610/t20261026_8297317.html",
+                "publishedAt": "2026-10-26"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "秋季该批仅普通招考，含少数民族高层次骨干人才计划。"
+            },
+            {
+              "label": "普通招考书面申请材料寄送",
+              "source": {
+                "title": "中国科学院西双版纳热带植物园2027年招收攻读博士学位研究生简章及招生专业目录",
+                "url": "http://www.xtbg.ac.cn/2022/yjsjy/yjszsxx/bszs/202610/t20261026_8297317.html",
+                "publishedAt": "2026-10-26"
+              },
+              "end": "2027-01-15",
+              "kind": "materials",
+              "note": "按简章于 1 月 15 日前寄向研究生处。"
+            },
+            {
+              "label": "春季硕博连读转博报名",
+              "source": {
+                "title": "中国科学院西双版纳热带植物园2027年招收攻读博士学位研究生简章及招生专业目录",
+                "url": "http://www.xtbg.ac.cn/2022/yjsjy/yjszsxx/bszs/202610/t20261026_8297317.html",
+                "publishedAt": "2026-10-26"
+              },
+              "start": "2026-10-19",
+              "end": "2026-10-30",
+              "kind": "system",
+              "note": "春季仅面向符合条件的在学硕士。"
+            },
+            {
+              "label": "春季硕博连读转博材料提交",
+              "source": {
+                "title": "中国科学院西双版纳热带植物园2027年招收攻读博士学位研究生简章及招生专业目录",
+                "url": "http://www.xtbg.ac.cn/2022/yjsjy/yjszsxx/bszs/202610/t20261026_8297317.html",
+                "publishedAt": "2026-10-26"
+              },
+              "end": "2026-11-04",
+              "kind": "materials",
+              "note": "按简章于 11 月 4 日前向研究生处提交。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学西双版纳热带植物园2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8012842027"
@@ -78995,7 +79461,30 @@
         },
         {
           "name": "工程热物理研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院工程热物理研究所2027年博士研究生招生章程",
+                "url": "http://www.etp.ac.cn/edu/xwzx/zsdt/202610/t20261021_8296507.html",
+                "publishedAt": "2026-10-21"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统办理，适用于本单位本批普通招考与硕博连读转博。"
+            },
+            {
+              "label": "普通招考纸质申请材料提交",
+              "source": {
+                "title": "中国科学院工程热物理研究所2027年博士研究生招生章程",
+                "url": "http://www.etp.ac.cn/edu/xwzx/zsdt/202610/t20261021_8296507.html",
+                "publishedAt": "2026-10-21"
+              },
+              "end": "2027-01-15",
+              "kind": "materials",
+              "note": "按章程在 1 月 15 日前向研究所教育处提交。所方免收博士报名费。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学工程热物理研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8013542027"
@@ -79004,7 +79493,28 @@
         },
         {
           "name": "半导体研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院半导体研究所2027年秋季入学博士研究生招生报名通知",
+                "url": "https://bdt.semi.ac.cn/yanjiusheng/contents/691/5070.html"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统报名，适用范围以研究所通知为准。"
+            },
+            {
+              "label": "秋季博士纸质报考材料",
+              "source": {
+                "title": "中国科学院半导体研究所2027年秋季入学博士研究生招生报名通知",
+                "url": "https://bdt.semi.ac.cn/yanjiusheng/contents/691/5070.html"
+              },
+              "end": "2027-01-11",
+              "kind": "materials",
+              "note": "按通知在 1 月 11 日前通过顺丰寄出或送交，邮寄以寄出时间为准。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学半导体研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8013642027"
@@ -79094,7 +79604,28 @@
         },
         {
           "name": "光电技术研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院光电技术研究所2027年博士研究生招生章程",
+                "url": "https://yjsb.ioe.ac.cn/zs/bszs/info/2026/51612.html"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "研究所章程明确本次网报仅面向硕博连读。"
+            },
+            {
+              "label": "硕博连读纸质申请材料寄送或送交",
+              "source": {
+                "title": "中国科学院光电技术研究所2027年博士研究生招生章程",
+                "url": "https://yjsb.ioe.ac.cn/zs/bszs/info/2026/51612.html"
+              },
+              "end": "2027-01-11",
+              "kind": "materials",
+              "note": "在 1 月 11 日前寄出或送交。邮寄以邮戳为准。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学光电技术研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8015142027"
@@ -79148,7 +79679,41 @@
         },
         {
           "name": "亚热带农业生态研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院亚热带农业生态研究所2027年申请考核制博士研究生招生章程",
+                "url": "http://www.isa.ac.cn/yjsb/zsxx/zsjzyml/202612/t20261203_8319629.html",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "报考本单位普通招考的考生按公告在国科大系统办理。"
+            },
+            {
+              "label": "秋季博士纸质报考材料",
+              "source": {
+                "title": "中国科学院亚热带农业生态研究所2027年申请考核制博士研究生招生章程",
+                "url": "http://www.isa.ac.cn/yjsb/zsxx/zsjzyml/202612/t20261203_8319629.html",
+                "publishedAt": "2026-12-03"
+              },
+              "end": "2027-01-08",
+              "kind": "materials",
+              "note": "可直接递交或邮寄，邮寄以寄出日期为准。报名费为 200 元，缴纳方式见章程。"
+            },
+            {
+              "label": "秋季博士电子报考材料",
+              "source": {
+                "title": "中国科学院亚热带农业生态研究所2027年申请考核制博士研究生招生章程",
+                "url": "http://www.isa.ac.cn/yjsb/zsxx/zsjzyml/202612/t20261203_8319629.html",
+                "publishedAt": "2026-12-03"
+              },
+              "end": "2027-01-08",
+              "kind": "materials",
+              "note": "按章程将材料合并为一个 PDF 后发至指定邮箱。公告要求在 1 月 9 日前发送。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学亚热带农业生态研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8016242027"
@@ -79184,7 +79749,41 @@
         },
         {
           "name": "北京基因组研究所（国家生物信息中心）",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "国家生物信息中心2027年秋季入学博士招生网上报名公告",
+                "url": "http://www.big.ac.cn/yjs/zsxx/bszs/202612/t20261204_8320407.html",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "本时间适用于申请考核。硕博连读考生按研究生转博报名通知办理。"
+            },
+            {
+              "label": "申请考核纸质材料寄送",
+              "source": {
+                "title": "国家生物信息中心2027年秋季入学博士招生网上报名公告",
+                "url": "http://www.big.ac.cn/yjs/zsxx/bszs/202612/t20261204_8320407.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2027-01-08",
+              "kind": "materials",
+              "note": "寄至研究生处，以发件邮戳为准。"
+            },
+            {
+              "label": "申请考核电子材料提交",
+              "source": {
+                "title": "国家生物信息中心2027年秋季入学博士招生网上报名公告",
+                "url": "http://www.big.ac.cn/yjs/zsxx/bszs/202612/t20261204_8320407.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2027-01-09T00:00:00+08:00",
+              "kind": "materials",
+              "note": "公告表述为 1 月 8 日 24:00 前，发至研究生处并抄送第一志愿导师。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学北京基因组研究所（国家生物信息中心）2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8016742027"
@@ -79211,7 +79810,40 @@
         },
         {
           "name": "宁波材料技术与工程研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院宁波材料技术与工程研究所2027年攻读博士学位研究生招生章程",
+                "url": "https://ncmte.nimte.ac.cn/view-34237.html",
+                "publishedAt": "2026-10-22"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "按章程在国科大系统报名。普通招考包括申请考核和少数民族高层次骨干人才计划。"
+            },
+            {
+              "label": "秋季博士纸质报考材料",
+              "source": {
+                "title": "中国科学院宁波材料技术与工程研究所2027年攻读博士学位研究生招生章程",
+                "url": "https://ncmte.nimte.ac.cn/view-34237.html",
+                "publishedAt": "2026-10-22"
+              },
+              "end": "2027-01-08",
+              "kind": "materials",
+              "note": "依章程通过顺丰邮寄，以寄出邮戳日期为准。"
+            },
+            {
+              "label": "复试报到缴费",
+              "source": {
+                "title": "中国科学院宁波材料技术与工程研究所2027年攻读博士学位研究生招生章程",
+                "url": "https://ncmte.nimte.ac.cn/view-34237.html",
+                "publishedAt": "2026-10-22"
+              },
+              "kind": "payment",
+              "note": "进入复试考核的考生报到时缴纳 150 元。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学宁波材料技术与工程研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8017442027"
@@ -79337,7 +79969,50 @@
         },
         {
           "name": "上海营养与健康研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院上海营养与健康研究所2027年秋季入学博士研究生招生网上报名公告",
+                "url": "http://www.sinh.ac.cn/zszp/zsxi/202611/t20261111_8308140.html"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在国科大系统办理，适用于本单位本批普通招考与硕博连读转博。"
+            },
+            {
+              "label": "博士招生预报名",
+              "source": {
+                "title": "中国科学院上海营养与健康研究所2027年秋季入学博士研究生招生网上报名公告",
+                "url": "http://www.sinh.ac.cn/zszp/zsxi/202611/t20261111_8308140.html"
+              },
+              "start": "2026-10-20",
+              "end": "2026-11-20",
+              "kind": "system",
+              "note": "适用范围及预报条件见所方公告。"
+            },
+            {
+              "label": "博士招生预报名材料上传",
+              "source": {
+                "title": "中国科学院上海营养与健康研究所2027年秋季入学博士研究生招生网上报名公告",
+                "url": "http://www.sinh.ac.cn/zszp/zsxi/202611/t20261111_8308140.html"
+              },
+              "start": "2026-10-20",
+              "end": "2026-11-20",
+              "kind": "materials",
+              "note": "随预报名按公告要求上传。"
+            },
+            {
+              "label": "普通招考纸质申请材料提交",
+              "source": {
+                "title": "中国科学院上海营养与健康研究所2027年秋季入学博士研究生招生网上报名公告",
+                "url": "http://www.sinh.ac.cn/zszp/zsxi/202611/t20261111_8308140.html"
+              },
+              "end": "2027-01-20",
+              "kind": "materials",
+              "note": "按所方要求于 1 月 20 日前提交至研究生处。所方免收报名费。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学上海营养与健康研究所2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8019242027"
@@ -79355,7 +80030,50 @@
         },
         {
           "name": "空天信息创新研究院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士网上报名",
+              "source": {
+                "title": "中国科学院大学2027年秋季入学博士研究生招生网上报名公告",
+                "url": "https://admission.ucas.ac.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/06333290-2fbe-4df7-8289-8458630d6b1d"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "空天院招生简章明确报名时间及方式按国科大秋季报名公告办理。"
+            },
+            {
+              "label": "普通招考纸质材料寄送",
+              "source": {
+                "title": "中国科学院空天信息创新研究院2027年招收攻读博士学位研究生简章",
+                "url": "http://www.aircas.ac.cn/kjrh/rhtzgg/202612/t20261204_8321714.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2027-01-15",
+              "kind": "materials",
+              "note": "使用 EMS 递交。以寄出邮戳或寄出时间为准。"
+            },
+            {
+              "label": "普通招考电子材料提交",
+              "source": {
+                "title": "中国科学院空天信息创新研究院2027年招收攻读博士学位研究生简章",
+                "url": "http://www.aircas.ac.cn/kjrh/rhtzgg/202612/t20261204_8321714.html",
+                "publishedAt": "2026-12-04"
+              },
+              "kind": "materials",
+              "note": "依简章将纸质材料扫描为 PDF，发送至联系邮箱。"
+            },
+            {
+              "label": "普通招考申请考核",
+              "source": {
+                "title": "中国科学院空天信息创新研究院2027年招收攻读博士学位研究生简章",
+                "url": "http://www.aircas.ac.cn/kjrh/rhtzgg/202612/t20261204_8321714.html",
+                "publishedAt": "2026-12-04"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月，具体时间另行通知。",
+              "tentative": true
+            }
+          ],
           "source": {
             "title": "中国科学院大学空天信息创新研究院2027年本科直博招生目录",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/0498302B-8BDB-4F34-B4F8-48740BAD4FC3/8019442027"
