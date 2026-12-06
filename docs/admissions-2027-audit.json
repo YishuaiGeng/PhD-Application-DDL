@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 292,
-    "schoolsWithCurrentDates": 288,
-    "schoolsWithOfficialCandidates": 291,
-    "currentListedDepartments": 3342,
-    "currentDepartmentsWithDates": 2664,
-    "confirmedRegistrationDeadlines": 3021,
+    "schoolsWithCurrentRecords": 294,
+    "schoolsWithCurrentDates": 290,
+    "schoolsWithOfficialCandidates": 293,
+    "currentListedDepartments": 3349,
+    "currentDepartmentsWithDates": 2671,
+    "confirmedRegistrationDeadlines": 3022,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1850,8 +1850,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10559",
         "departmentCount": 23
       },
-      "siteCandidates": 5,
-      "sitesChecked": 21,
+      "siteCandidates": 6,
+      "sitesChecked": 23,
       "verifiedSchoolTimeItems": 16,
       "verifiedCurrentDepartments": 22,
       "departmentsWithDates": 22,
@@ -1860,7 +1860,8 @@
         "https://yz.jnu.edu.cn/2026/1103/c33031a865958/page.htm",
         "https://yz.jnu.edu.cn/2026/1103/c33045a865959/page.htm",
         "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
-        "https://yz.jnu.edu.cn/_upload/article/files/09/e7/7b0c69144df5ae09c1cefb5da0f9/3b27e2b0-910d-4ba4-843b-b4d10ca988fc.pdf"
+        "https://yz.jnu.edu.cn/_upload/article/files/09/e7/7b0c69144df5ae09c1cefb5da0f9/3b27e2b0-910d-4ba4-843b-b4d10ca988fc.pdf",
+        "https://ms.jnu.edu.cn/2026/0812/c13218a861680/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368414.dhtml",
@@ -2276,9 +2277,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10611",
         "departmentCount": 30
       },
-      "siteCandidates": 36,
-      "sitesChecked": 47,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 37,
+      "sitesChecked": 80,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 31,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -2321,7 +2322,8 @@
         "https://yz.cqu.edu.cn/news/2026-11/2609.html",
         "https://yz.cqu.edu.cn/news/2026-11/2622.html",
         "https://yz.cqu.edu.cn/news/2026-12/2623.html",
-        "https://yz.cqu.edu.cn/news/2026-12/2624.html"
+        "https://yz.cqu.edu.cn/news/2026-12/2624.html",
+        "https://yz.cqu.edu.cn/news/2026-11/2613.html"
       ]
     },
     {
@@ -6552,18 +6554,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10504",
         "departmentCount": 13
       },
-      "siteCandidates": 2,
-      "sitesChecked": 12,
+      "siteCandidates": 3,
+      "sitesChecked": 15,
       "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368365.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "https://yjs.hzau.edu.cn/2027sgjz.pdf",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://cet.hzau.edu.cn/info/1008/12175.htm"
       ]
     },
     {
@@ -8565,15 +8568,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10053",
         "departmentCount": 22
       },
-      "siteCandidates": 0,
-      "sitesChecked": 5,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 9,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367921.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.educity.cn/kbyy/5537892.html",
+        "https://yjsy.cupl.edu.cn/info/1026/17072.htm"
+      ],
+      "reviewNote": "已核对希赛网转载全文及其标注的中国政法大学研招办原文地址。校方原文在本轮未能访问，直博专业目录及普通招考日程待核实。"
     },
     {
       "slug": "cn-570",
@@ -8751,15 +8759,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10028",
         "departmentCount": 21
       },
-      "siteCandidates": 0,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 6,
+      "departmentsWithDates": 6,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367860.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.gaodun.com/shenbo/1800149.html",
+        "https://yz.chsi.com.cn/tm/"
+      ],
+      "reviewNote": "已核对高顿转载的本科直博工作办法及研招网推免服务系统时段。已列的六个院系为办法点名开展预报名的单位，完整招生专业目录待核实。"
     },
     {
       "slug": "cn-591",
