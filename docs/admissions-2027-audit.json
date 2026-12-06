@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 298,
-    "schoolsWithCurrentDates": 293,
-    "schoolsWithOfficialCandidates": 297,
-    "currentListedDepartments": 3379,
-    "currentDepartmentsWithDates": 2697,
-    "confirmedRegistrationDeadlines": 3032,
+    "schoolsWithCurrentRecords": 299,
+    "schoolsWithCurrentDates": 294,
+    "schoolsWithOfficialCandidates": 298,
+    "currentListedDepartments": 3393,
+    "currentDepartmentsWithDates": 2715,
+    "confirmedRegistrationDeadlines": 3038,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -3801,8 +3801,8 @@
         "departmentCount": 12
       },
       "siteCandidates": 17,
-      "sitesChecked": 17,
-      "verifiedSchoolTimeItems": 4,
+      "sitesChecked": 21,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -3813,8 +3813,11 @@
         "https://yjs.lnutcm.edu.cn/info/1193/13138.htm",
         "https://yjs.lnutcm.edu.cn/info/1193/13178.htm",
         "https://yjs.lnutcm.edu.cn/info/1026/13188.htm",
-        "https://yjs.lnutcm.edu.cn/info/1026/13248.htm"
-      ]
+        "https://yjs.lnutcm.edu.cn/info/1026/13248.htm",
+        "https://yjs.lnutcm.edu.cn/info/1025/12998.htm",
+        "https://yjs.lnutcm.edu.cn/info/1025/13018.htm"
+      ],
+      "reviewNote": "直博报名、心理测试和综合复试日期已由校方通知确认。直博专业目录和分场次日程附件需验证码，院系范围及场次仍待核实。"
     },
     {
       "slug": "cn-209",
@@ -3848,15 +3851,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10152",
         "departmentCount": 4
       },
-      "siteCandidates": 0,
-      "sitesChecked": 1,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 6,
+      "verifiedSchoolTimeItems": 13,
+      "verifiedCurrentDepartments": 4,
+      "departmentsWithDates": 4,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368049.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+        "http://yjs.dep.dlpu.edu.cn/Upload/file/20261104/eb2e8498-7d10-4c3d-94fd-3ae143e34221.xlsx"
+      ],
+      "reviewNote": "2027 年章程及专业目录确认三批申请考核和硕博连读安排。章程按四个学科方向列接收材料点，结合研招网 2026 年目录对应到四个学院，2027 年院系代码待研招网目录更新后复核。"
     },
     {
       "slug": "cn-212",
@@ -7838,10 +7846,10 @@
         "departmentCount": 11
       },
       "siteCandidates": 4,
-      "sitesChecked": 11,
+      "sitesChecked": 14,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 4,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 4,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368500.dhtml",
         "pagesChecked": 3
@@ -7851,7 +7859,8 @@
         "https://yjsxy.gmc.edu.cn/info/1118/2572.htm",
         "https://yjsxy.gmc.edu.cn/info/1118/2586.htm",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "当年目录核实 4 个直博招生学院，院系条目同步标注研招网统一志愿填报时段和校级拟录取公示期。院系独立复试日期仍待核实。"
     },
     {
       "slug": "cn-516",
@@ -8222,19 +8231,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10749",
         "departmentCount": 12
       },
-      "siteCandidates": 2,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 10,
+      "departmentsWithDates": 10,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368602.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "https://graduate.nxu.edu.cn/info/1054/8611.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://graduate.nxu.edu.cn/info/1054/8617.htm"
+      ],
+      "reviewNote": "学校拟录取公示附件确认实际接收直博生的 10 个学院。各院系独立复试日期和当年完整招生目录仍待核实。"
     },
     {
       "slug": "cn-545",
@@ -8854,8 +8865,8 @@
         "departmentCount": 11
       },
       "siteCandidates": 7,
-      "sitesChecked": 17,
-      "verifiedSchoolTimeItems": 6,
+      "sitesChecked": 20,
+      "verifiedSchoolTimeItems": 9,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -8870,7 +8881,8 @@
         "http://yjsy.blcu.edu.cn/info/1071/9489.htm",
         "http://yjsy.blcu.edu.cn/virtual_attach_file.vsb?afc=8UNUibUllDol-DMDNL8M7n7oRGaMRGssMmNDn7nkol7sLmN0gihFp2hmCIa0Lky8nkyiMkyZnRQfMNLYnRLin7QfUmGiUzT7MRQkoRvZU4TFMmG4MR78L46FL4vDLm9Jv2nto4OeosT/vYhXptQ0g47aM4G0ozUYoSbw62Z8c&oid=2070671048&tid=1070&nid=9429&e=.pdf",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "核验官网工作办法附件和直博目录。目录含 19 个专业，院系归属和复试场次仍待核实。"
     },
     {
       "slug": "cn-594",

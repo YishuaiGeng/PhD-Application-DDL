@@ -50200,6 +50200,36 @@
           },
           "start": "2026-11-27",
           "kind": "system"
+        },
+        {
+          "label": "本科直博研招网推免志愿填报",
+          "source": {
+            "title": "辽宁中医药大学2027年推免生（含直博生）接收通知",
+            "url": "https://yjs.lnutcm.edu.cn/info/1025/12998.htm"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-09-23T14:00:00+08:00",
+          "note": "仅接收学术学位直博生。在研招网推免服务系统填写报名信息和报考志愿。"
+        },
+        {
+          "label": "本科直博心理测评",
+          "source": {
+            "title": "辽宁中医药大学2027年推免生（含直博生）复试工作通知",
+            "url": "https://yjs.lnutcm.edu.cn/info/1025/13018.htm"
+          },
+          "end": "2026-09-27T11:00:00+08:00",
+          "kind": "review"
+        },
+        {
+          "label": "本科直博综合复试",
+          "source": {
+            "title": "辽宁中医药大学2027年推免生（含直博生）复试工作通知",
+            "url": "https://yjs.lnutcm.edu.cn/info/1025/13018.htm"
+          },
+          "start": "2026-09-28",
+          "end": "2026-09-28",
+          "kind": "review",
+          "note": "院系组织外语听说测试、专业素质测评及思想政治素质和品德考核。携带身份证、学籍在线验证报告及《考生诚信考试承诺书》。具体场次见院系通知。"
         }
       ],
       "departments": []
@@ -119665,7 +119695,8 @@
     "cn-544": {
       "notice": {
         "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
-        "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm"
+        "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+        "publishedAt": "2026-09-18"
       },
       "windows": [
         {
@@ -119683,33 +119714,677 @@
           "label": "直博复试材料提交",
           "source": {
             "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
-            "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm"
+            "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+            "publishedAt": "2026-09-18"
           },
           "kind": "materials",
           "note": "考生按院系要求提供当年直博报名登记表、专家推荐意见及相关材料。"
         },
         {
+          "label": "本科直博分批复试",
+          "source": {
+            "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+            "publishedAt": "2026-09-18"
+          },
+          "kind": "review",
+          "note": "具体时间、地点和方式见各学院实施细则。"
+        },
+        {
           "label": "直博系统待录取确认",
           "source": {
             "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
-            "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm"
+            "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+            "publishedAt": "2026-09-18"
           },
           "end": "2026-10-20",
           "kind": "review",
-          "note": "接到待录取通知后按院系规定时限确认。"
+          "note": "收到待录取通知后须在 12 小时内确认。研招网推免服务系统于 10 月 20 日关闭。"
         },
         {
-          "label": "拟录取名单公示",
+          "label": "推免拟录取公示期（含直博）",
           "source": {
-            "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
-            "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm"
+            "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+            "publishedAt": "2026-10-28"
           },
-          "kind": "review",
-          "note": "学校安排于 2026 年 10 月 25 日前后公示。",
-          "tentative": true
+          "start": "2026-10-28",
+          "end": "2026-11-03",
+          "kind": "system"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "文学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学校开放给具备条件的考生报考，招生专业与计划见研招网推免服务系统。"
+            },
+            {
+              "label": "直博复试材料提交",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "materials",
+              "note": "考生按院系要求提供当年直博报名登记表、专家推荐意见及相关材料。"
+            },
+            {
+              "label": "本科直博分批复试",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "具体时间、地点和方式见各学院实施细则。"
+            },
+            {
+              "label": "直博系统待录取确认",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "收到待录取通知后须在 12 小时内确认。研招网推免服务系统于 10 月 20 日关闭。"
+            },
+            {
+              "label": "推免拟录取公示期（含直博）",
+              "source": {
+                "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "start": "2026-10-28",
+              "end": "2026-11-03",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+            "publishedAt": "2026-10-28"
+          }
+        },
+        {
+          "name": "民族与历史学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学校开放给具备条件的考生报考，招生专业与计划见研招网推免服务系统。"
+            },
+            {
+              "label": "直博复试材料提交",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "materials",
+              "note": "考生按院系要求提供当年直博报名登记表、专家推荐意见及相关材料。"
+            },
+            {
+              "label": "本科直博分批复试",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "具体时间、地点和方式见各学院实施细则。"
+            },
+            {
+              "label": "直博系统待录取确认",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "收到待录取通知后须在 12 小时内确认。研招网推免服务系统于 10 月 20 日关闭。"
+            },
+            {
+              "label": "推免拟录取公示期（含直博）",
+              "source": {
+                "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "start": "2026-10-28",
+              "end": "2026-11-03",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+            "publishedAt": "2026-10-28"
+          }
+        },
+        {
+          "name": "数学统计学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学校开放给具备条件的考生报考，招生专业与计划见研招网推免服务系统。"
+            },
+            {
+              "label": "直博复试材料提交",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "materials",
+              "note": "考生按院系要求提供当年直博报名登记表、专家推荐意见及相关材料。"
+            },
+            {
+              "label": "本科直博分批复试",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "具体时间、地点和方式见各学院实施细则。"
+            },
+            {
+              "label": "直博系统待录取确认",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "收到待录取通知后须在 12 小时内确认。研招网推免服务系统于 10 月 20 日关闭。"
+            },
+            {
+              "label": "推免拟录取公示期（含直博）",
+              "source": {
+                "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "start": "2026-10-28",
+              "end": "2026-11-03",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+            "publishedAt": "2026-10-28"
+          }
+        },
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学校开放给具备条件的考生报考，招生专业与计划见研招网推免服务系统。"
+            },
+            {
+              "label": "直博复试材料提交",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "materials",
+              "note": "考生按院系要求提供当年直博报名登记表、专家推荐意见及相关材料。"
+            },
+            {
+              "label": "本科直博分批复试",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "具体时间、地点和方式见各学院实施细则。"
+            },
+            {
+              "label": "直博系统待录取确认",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "收到待录取通知后须在 12 小时内确认。研招网推免服务系统于 10 月 20 日关闭。"
+            },
+            {
+              "label": "推免拟录取公示期（含直博）",
+              "source": {
+                "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "start": "2026-10-28",
+              "end": "2026-11-03",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+            "publishedAt": "2026-10-28"
+          }
+        },
+        {
+          "name": "土木与水利工程学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学校开放给具备条件的考生报考，招生专业与计划见研招网推免服务系统。"
+            },
+            {
+              "label": "直博复试材料提交",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "materials",
+              "note": "考生按院系要求提供当年直博报名登记表、专家推荐意见及相关材料。"
+            },
+            {
+              "label": "本科直博分批复试",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "具体时间、地点和方式见各学院实施细则。"
+            },
+            {
+              "label": "直博系统待录取确认",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "收到待录取通知后须在 12 小时内确认。研招网推免服务系统于 10 月 20 日关闭。"
+            },
+            {
+              "label": "推免拟录取公示期（含直博）",
+              "source": {
+                "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "start": "2026-10-28",
+              "end": "2026-11-03",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+            "publishedAt": "2026-10-28"
+          }
+        },
+        {
+          "name": "地理科学与规划学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学校开放给具备条件的考生报考，招生专业与计划见研招网推免服务系统。"
+            },
+            {
+              "label": "直博复试材料提交",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "materials",
+              "note": "考生按院系要求提供当年直博报名登记表、专家推荐意见及相关材料。"
+            },
+            {
+              "label": "本科直博分批复试",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "具体时间、地点和方式见各学院实施细则。"
+            },
+            {
+              "label": "直博系统待录取确认",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "收到待录取通知后须在 12 小时内确认。研招网推免服务系统于 10 月 20 日关闭。"
+            },
+            {
+              "label": "推免拟录取公示期（含直博）",
+              "source": {
+                "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "start": "2026-10-28",
+              "end": "2026-11-03",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+            "publishedAt": "2026-10-28"
+          }
+        },
+        {
+          "name": "林业与草业学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学校开放给具备条件的考生报考，招生专业与计划见研招网推免服务系统。"
+            },
+            {
+              "label": "直博复试材料提交",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "materials",
+              "note": "考生按院系要求提供当年直博报名登记表、专家推荐意见及相关材料。"
+            },
+            {
+              "label": "本科直博分批复试",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "具体时间、地点和方式见各学院实施细则。"
+            },
+            {
+              "label": "直博系统待录取确认",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "收到待录取通知后须在 12 小时内确认。研招网推免服务系统于 10 月 20 日关闭。"
+            },
+            {
+              "label": "推免拟录取公示期（含直博）",
+              "source": {
+                "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "start": "2026-10-28",
+              "end": "2026-11-03",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+            "publishedAt": "2026-10-28"
+          }
+        },
+        {
+          "name": "生态环境学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学校开放给具备条件的考生报考，招生专业与计划见研招网推免服务系统。"
+            },
+            {
+              "label": "直博复试材料提交",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "materials",
+              "note": "考生按院系要求提供当年直博报名登记表、专家推荐意见及相关材料。"
+            },
+            {
+              "label": "本科直博分批复试",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "具体时间、地点和方式见各学院实施细则。"
+            },
+            {
+              "label": "直博系统待录取确认",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "收到待录取通知后须在 12 小时内确认。研招网推免服务系统于 10 月 20 日关闭。"
+            },
+            {
+              "label": "推免拟录取公示期（含直博）",
+              "source": {
+                "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "start": "2026-10-28",
+              "end": "2026-11-03",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+            "publishedAt": "2026-10-28"
+          }
+        },
+        {
+          "name": "机械工程学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学校开放给具备条件的考生报考，招生专业与计划见研招网推免服务系统。"
+            },
+            {
+              "label": "直博复试材料提交",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "materials",
+              "note": "考生按院系要求提供当年直博报名登记表、专家推荐意见及相关材料。"
+            },
+            {
+              "label": "本科直博分批复试",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "具体时间、地点和方式见各学院实施细则。"
+            },
+            {
+              "label": "直博系统待录取确认",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "收到待录取通知后须在 12 小时内确认。研招网推免服务系统于 10 月 20 日关闭。"
+            },
+            {
+              "label": "推免拟录取公示期（含直博）",
+              "source": {
+                "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "start": "2026-10-28",
+              "end": "2026-11-03",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+            "publishedAt": "2026-10-28"
+          }
+        },
+        {
+          "name": "化学化工学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学校开放给具备条件的考生报考，招生专业与计划见研招网推免服务系统。"
+            },
+            {
+              "label": "直博复试材料提交",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "materials",
+              "note": "考生按院系要求提供当年直博报名登记表、专家推荐意见及相关材料。"
+            },
+            {
+              "label": "本科直博分批复试",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "具体时间、地点和方式见各学院实施细则。"
+            },
+            {
+              "label": "直博系统待录取确认",
+              "source": {
+                "title": "宁夏大学2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作安排",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8611.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "收到待录取通知后须在 12 小时内确认。研招网推免服务系统于 10 月 20 日关闭。"
+            },
+            {
+              "label": "推免拟录取公示期（含直博）",
+              "source": {
+                "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+                "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "start": "2026-10-28",
+              "end": "2026-11-03",
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "宁夏大学2027年推免生（含直博生）拟录取名单公示",
+            "url": "https://graduate.nxu.edu.cn/info/1054/8617.htm",
+            "publishedAt": "2026-10-28"
+          }
+        }
+      ]
     },
     "cn-160": {
       "notice": {
@@ -135504,7 +136179,8 @@
           "label": "直博复试前缴费",
           "source": {
             "title": "北京语言大学2027年本科直博生工作办法 PDF",
-            "url": "http://yjsy.blcu.edu.cn/virtual_attach_file.vsb?afc=8UNUibUllDol-DMDNL8M7n7oRGaMRGssMmNDn7nkol7sLmN0gihFp2hmCIa0Lky8nkyiMkyZnRQfMNLYnRLin7QfUmGiUzT7MRQkoRvZU4TFMmG4MR78L46FL4vDLm9Jv2nto4OeosT/vYhXptQ0g47aM4G0ozUYoSbw62Z8c&oid=2070671048&tid=1070&nid=9429&e=.pdf"
+            "url": "http://yjsy.blcu.edu.cn/virtual_attach_file.vsb?afc=8UNUibUllDol-DMDNL8M7n7oRGaMRGssMmNDn7nkol7sLmN0gihFp2hmCIa0Lky8nkyiMkyZnRQfMNLYnRLin7QfUmGiUzT7MRQkoRvZU4TFMmG4MR78L46FL4vDLm9Jv2nto4OeosT/vYhXptQ0g47aM4G0ozUYoSbw62Z8c&oid=2070671048&tid=1070&nid=9429&e=.pdf",
+            "publishedAt": "2026-09-15"
           },
           "kind": "payment",
           "note": "复试前按学院要求缴纳复试费 100 元。"
@@ -135537,6 +136213,35 @@
           "start": "2026-09-24T14:00:00+08:00",
           "kind": "system",
           "note": "本校通知要求在各待录取通知指定时间内确认。"
+        },
+        {
+          "label": "本科直博复试前提交诚信复试承诺书",
+          "source": {
+            "title": "北京语言大学2027年本科直博生工作办法 PDF",
+            "url": "http://yjsy.blcu.edu.cn/virtual_attach_file.vsb?afc=8UNUibUllDol-DMDNL8M7n7oRGaMRGssMmNDn7nkol7sLmN0gihFp2hmCIa0Lky8nkyiMkyZnRQfMNLYnRLin7QfUmGiUzT7MRQkoRvZU4TFMmG4MR78L46FL4vDLm9Jv2nto4OeosT/vYhXptQ0g47aM4G0ozUYoSbw62Z8c&oid=2070671048&tid=1070&nid=9429&e=.pdf",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "materials",
+          "note": "考生在复试前将本人手写签字的《诚信复试承诺书》交给学院工作人员。"
+        },
+        {
+          "label": "本科直博复试",
+          "source": {
+            "title": "北京语言大学2027年本科直博生工作办法 PDF",
+            "url": "http://yjsy.blcu.edu.cn/virtual_attach_file.vsb?afc=8UNUibUllDol-DMDNL8M7n7oRGaMRGssMmNDn7nkol7sLmN0gihFp2hmCIa0Lky8nkyiMkyZnRQfMNLYnRLin7QfUmGiUzT7MRQkoRvZU4TFMmG4MR78L46FL4vDLm9Jv2nto4OeosT/vYhXptQ0g47aM4G0ozUYoSbw62Z8c&oid=2070671048&tid=1070&nid=9429&e=.pdf",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "review",
+          "note": "一般采用面试，含专业综合能力测试和外语听说能力测试。日期及方式见研究生院和院系通知。"
+        },
+        {
+          "label": "本科直博招生专业目录",
+          "source": {
+            "title": "北京语言大学2027年接收推荐免试直博生专业目录",
+            "url": "http://yjsy.blcu.edu.cn/info/1070/9469.htm"
+          },
+          "kind": "system",
+          "note": "目录列出 18 个学术学位专业和 1 个专业学位专业。报考专业和代码以研招网推免服务系统为准。"
         }
       ],
       "departments": []
@@ -138816,7 +139521,30 @@
       "departments": [
         {
           "name": "基础医学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "此处记录研招网统一填报时段，学校目录列出可报考的直博招生单位。"
+            },
+            {
+              "label": "推免拟录取公示期（含直博）",
+              "source": {
+                "title": "贵州医科大学2027年推免生（含直博生）拟录取公示",
+                "url": "https://yjsxy.gmc.edu.cn/info/1118/2586.htm",
+                "publishedAt": "2026-10-20"
+              },
+              "start": "2026-10-20",
+              "end": "2026-10-26",
+              "kind": "system"
+            }
+          ],
           "source": {
             "title": "贵州医科大学2027年推免生招生专业目录（直博部分）",
             "url": "https://yjsxy.gmc.edu.cn/__local/8/BB/E6/7E343D4C991C9FF764FE0D45A54_435F1BA4_19A23.pdf"
@@ -138825,7 +139553,30 @@
         },
         {
           "name": "临床医学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "此处记录研招网统一填报时段，学校目录列出可报考的直博招生单位。"
+            },
+            {
+              "label": "推免拟录取公示期（含直博）",
+              "source": {
+                "title": "贵州医科大学2027年推免生（含直博生）拟录取公示",
+                "url": "https://yjsxy.gmc.edu.cn/info/1118/2586.htm",
+                "publishedAt": "2026-10-20"
+              },
+              "start": "2026-10-20",
+              "end": "2026-10-26",
+              "kind": "system"
+            }
+          ],
           "source": {
             "title": "贵州医科大学2027年推免生招生专业目录（直博部分）",
             "url": "https://yjsxy.gmc.edu.cn/__local/8/BB/E6/7E343D4C991C9FF764FE0D45A54_435F1BA4_19A23.pdf"
@@ -138834,7 +139585,30 @@
         },
         {
           "name": "药学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "此处记录研招网统一填报时段，学校目录列出可报考的直博招生单位。"
+            },
+            {
+              "label": "推免拟录取公示期（含直博）",
+              "source": {
+                "title": "贵州医科大学2027年推免生（含直博生）拟录取公示",
+                "url": "https://yjsxy.gmc.edu.cn/info/1118/2586.htm",
+                "publishedAt": "2026-10-20"
+              },
+              "start": "2026-10-20",
+              "end": "2026-10-26",
+              "kind": "system"
+            }
+          ],
           "source": {
             "title": "贵州医科大学2027年推免生招生专业目录（直博部分）",
             "url": "https://yjsxy.gmc.edu.cn/__local/8/BB/E6/7E343D4C991C9FF764FE0D45A54_435F1BA4_19A23.pdf"
@@ -138843,7 +139617,30 @@
         },
         {
           "name": "公共卫生与健康学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "此处记录研招网统一填报时段，学校目录列出可报考的直博招生单位。"
+            },
+            {
+              "label": "推免拟录取公示期（含直博）",
+              "source": {
+                "title": "贵州医科大学2027年推免生（含直博生）拟录取公示",
+                "url": "https://yjsxy.gmc.edu.cn/info/1118/2586.htm",
+                "publishedAt": "2026-10-20"
+              },
+              "start": "2026-10-20",
+              "end": "2026-10-26",
+              "kind": "system"
+            }
+          ],
           "source": {
             "title": "贵州医科大学2027年推免生招生专业目录（直博部分）",
             "url": "https://yjsxy.gmc.edu.cn/__local/8/BB/E6/7E343D4C991C9FF764FE0D45A54_435F1BA4_19A23.pdf"
@@ -145617,6 +146414,736 @@
             "publishedAt": "2026-09-18"
           },
           "code": "011"
+        }
+      ]
+    },
+    "cn-211": {
+      "notice": {
+        "title": "大连工业大学2027年全日制博士研究生招生章程",
+        "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+        "publishedAt": "2026-11-04"
+      },
+      "windows": [
+        {
+          "label": "第一批申请考核及硕博连读研招网报名",
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "start": "2026-11-13",
+          "end": "2026-12-11"
+        },
+        {
+          "label": "第一批研招网缴费",
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "end": "2026-12-11",
+          "kind": "payment",
+          "note": "在研招网缴纳报名费 150 元。逾期未缴费，报名无效。"
+        },
+        {
+          "label": "第一批申请材料送达",
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "end": "2026-12-11",
+          "kind": "materials",
+          "note": "将报名材料送达对应博士点学科教学秘书处。邮寄使用顺丰，地址见招生章程。"
+        },
+        {
+          "label": "第一批综合考核",
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "kind": "review",
+          "note": "章程安排于 2026 年 12 月中下旬面试，具体场次见后续通知。",
+          "tentative": true
+        },
+        {
+          "label": "第二批申请考核及硕博连读研招网报名",
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "start": "2027-02-24",
+          "end": "2027-03-16",
+          "note": "暂定时段，以研究生学院后续通知为准。",
+          "tentative": true
+        },
+        {
+          "label": "第二批研招网缴费",
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "end": "2027-03-16",
+          "kind": "payment",
+          "note": "在研招网缴纳报名费 150 元。逾期未缴费，报名无效。",
+          "tentative": true
+        },
+        {
+          "label": "第二批申请材料送达",
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "end": "2027-03-16",
+          "kind": "materials",
+          "note": "将报名材料送达对应博士点学科教学秘书处。邮寄使用顺丰，地址见招生章程。",
+          "tentative": true
+        },
+        {
+          "label": "第二批综合考核",
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "kind": "review",
+          "note": "章程安排于 2027 年 3 月中下旬面试，具体场次见后续通知。",
+          "tentative": true
+        },
+        {
+          "label": "第三批申请考核及硕博连读研招网报名",
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "note": "2027 年 4 月中下旬，具体日期见学校后续通知。",
+          "tentative": true
+        },
+        {
+          "label": "第三批研招网缴费",
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "kind": "payment",
+          "note": "2027 年 4 月中下旬通过研招网缴纳报名费 150 元。",
+          "tentative": true
+        },
+        {
+          "label": "第三批申请材料送达",
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "kind": "materials",
+          "note": "2027 年 4 月中下旬将材料送达博士点学科教学秘书处。",
+          "tentative": true
+        },
+        {
+          "label": "第三批综合考核",
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "kind": "review",
+          "note": "章程安排于 2027 年 4 月下旬面试，具体场次见后续通知。",
+          "tentative": true
+        },
+        {
+          "label": "博士招生专业目录",
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生专业目录",
+            "url": "http://yjs.dep.dlpu.edu.cn/Upload/file/20261104/eb2e8498-7d10-4c3d-94fd-3ae143e34221.xlsx",
+            "publishedAt": "2026-11-04"
+          },
+          "kind": "system",
+          "note": "查阅附件的 2027 年工作表。章程按学科方向列出三批报名和纸质材料寄送安排。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "轻工与化学工程学院",
+          "windows": [
+            {
+              "label": "第一批申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11"
+            },
+            {
+              "label": "第一批研招网缴费",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2026-12-11",
+              "kind": "payment",
+              "note": "在研招网缴纳报名费 150 元。逾期未缴费，报名无效。"
+            },
+            {
+              "label": "第一批申请材料送达",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "将报名材料送达对应博士点学科教学秘书处。邮寄使用顺丰，地址见招生章程。"
+            },
+            {
+              "label": "第一批综合考核",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "章程安排于 2026 年 12 月中下旬面试，具体场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "第二批申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2027-02-24",
+              "end": "2027-03-16",
+              "note": "暂定时段，以研究生学院后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "第二批研招网缴费",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2027-03-16",
+              "kind": "payment",
+              "note": "在研招网缴纳报名费 150 元。逾期未缴费，报名无效。",
+              "tentative": true
+            },
+            {
+              "label": "第二批申请材料送达",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2027-03-16",
+              "kind": "materials",
+              "note": "将报名材料送达对应博士点学科教学秘书处。邮寄使用顺丰，地址见招生章程。",
+              "tentative": true
+            },
+            {
+              "label": "第二批综合考核",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "章程安排于 2027 年 3 月中下旬面试，具体场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "第三批申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "note": "2027 年 4 月中下旬，具体日期见学校后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "第三批研招网缴费",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "payment",
+              "note": "2027 年 4 月中下旬通过研招网缴纳报名费 150 元。",
+              "tentative": true
+            },
+            {
+              "label": "第三批申请材料送达",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "materials",
+              "note": "2027 年 4 月中下旬将材料送达博士点学科教学秘书处。",
+              "tentative": true
+            },
+            {
+              "label": "第三批综合考核",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "章程安排于 2027 年 4 月下旬面试，具体场次见后续通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "001"
+        },
+        {
+          "name": "生物工程学院",
+          "windows": [
+            {
+              "label": "第一批申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11"
+            },
+            {
+              "label": "第一批研招网缴费",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2026-12-11",
+              "kind": "payment",
+              "note": "在研招网缴纳报名费 150 元。逾期未缴费，报名无效。"
+            },
+            {
+              "label": "第一批申请材料送达",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "将报名材料送达对应博士点学科教学秘书处。邮寄使用顺丰，地址见招生章程。"
+            },
+            {
+              "label": "第一批综合考核",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "章程安排于 2026 年 12 月中下旬面试，具体场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "第二批申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2027-02-24",
+              "end": "2027-03-16",
+              "note": "暂定时段，以研究生学院后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "第二批研招网缴费",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2027-03-16",
+              "kind": "payment",
+              "note": "在研招网缴纳报名费 150 元。逾期未缴费，报名无效。",
+              "tentative": true
+            },
+            {
+              "label": "第二批申请材料送达",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2027-03-16",
+              "kind": "materials",
+              "note": "将报名材料送达对应博士点学科教学秘书处。邮寄使用顺丰，地址见招生章程。",
+              "tentative": true
+            },
+            {
+              "label": "第二批综合考核",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "章程安排于 2027 年 3 月中下旬面试，具体场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "第三批申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "note": "2027 年 4 月中下旬，具体日期见学校后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "第三批研招网缴费",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "payment",
+              "note": "2027 年 4 月中下旬通过研招网缴纳报名费 150 元。",
+              "tentative": true
+            },
+            {
+              "label": "第三批申请材料送达",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "materials",
+              "note": "2027 年 4 月中下旬将材料送达博士点学科教学秘书处。",
+              "tentative": true
+            },
+            {
+              "label": "第三批综合考核",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "章程安排于 2027 年 4 月下旬面试，具体场次见后续通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "002"
+        },
+        {
+          "name": "纺织与材料工程学院",
+          "windows": [
+            {
+              "label": "第一批申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11"
+            },
+            {
+              "label": "第一批研招网缴费",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2026-12-11",
+              "kind": "payment",
+              "note": "在研招网缴纳报名费 150 元。逾期未缴费，报名无效。"
+            },
+            {
+              "label": "第一批申请材料送达",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "将报名材料送达对应博士点学科教学秘书处。邮寄使用顺丰，地址见招生章程。"
+            },
+            {
+              "label": "第一批综合考核",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "章程安排于 2026 年 12 月中下旬面试，具体场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "第二批申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2027-02-24",
+              "end": "2027-03-16",
+              "note": "暂定时段，以研究生学院后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "第二批研招网缴费",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2027-03-16",
+              "kind": "payment",
+              "note": "在研招网缴纳报名费 150 元。逾期未缴费，报名无效。",
+              "tentative": true
+            },
+            {
+              "label": "第二批申请材料送达",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2027-03-16",
+              "kind": "materials",
+              "note": "将报名材料送达对应博士点学科教学秘书处。邮寄使用顺丰，地址见招生章程。",
+              "tentative": true
+            },
+            {
+              "label": "第二批综合考核",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "章程安排于 2027 年 3 月中下旬面试，具体场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "第三批申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "note": "2027 年 4 月中下旬，具体日期见学校后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "第三批研招网缴费",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "payment",
+              "note": "2027 年 4 月中下旬通过研招网缴纳报名费 150 元。",
+              "tentative": true
+            },
+            {
+              "label": "第三批申请材料送达",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "materials",
+              "note": "2027 年 4 月中下旬将材料送达博士点学科教学秘书处。",
+              "tentative": true
+            },
+            {
+              "label": "第三批综合考核",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "章程安排于 2027 年 4 月下旬面试，具体场次见后续通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "003"
+        },
+        {
+          "name": "食品学院",
+          "windows": [
+            {
+              "label": "第一批申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11"
+            },
+            {
+              "label": "第一批研招网缴费",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2026-12-11",
+              "kind": "payment",
+              "note": "在研招网缴纳报名费 150 元。逾期未缴费，报名无效。"
+            },
+            {
+              "label": "第一批申请材料送达",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "将报名材料送达对应博士点学科教学秘书处。邮寄使用顺丰，地址见招生章程。"
+            },
+            {
+              "label": "第一批综合考核",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "章程安排于 2026 年 12 月中下旬面试，具体场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "第二批申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2027-02-24",
+              "end": "2027-03-16",
+              "note": "暂定时段，以研究生学院后续通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "第二批研招网缴费",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2027-03-16",
+              "kind": "payment",
+              "note": "在研招网缴纳报名费 150 元。逾期未缴费，报名无效。",
+              "tentative": true
+            },
+            {
+              "label": "第二批申请材料送达",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2027-03-16",
+              "kind": "materials",
+              "note": "将报名材料送达对应博士点学科教学秘书处。邮寄使用顺丰，地址见招生章程。",
+              "tentative": true
+            },
+            {
+              "label": "第二批综合考核",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "章程安排于 2027 年 3 月中下旬面试，具体场次见后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "第三批申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "note": "2027 年 4 月中下旬，具体日期见学校后续通知。",
+              "tentative": true
+            },
+            {
+              "label": "第三批研招网缴费",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "payment",
+              "note": "2027 年 4 月中下旬通过研招网缴纳报名费 150 元。",
+              "tentative": true
+            },
+            {
+              "label": "第三批申请材料送达",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "materials",
+              "note": "2027 年 4 月中下旬将材料送达博士点学科教学秘书处。",
+              "tentative": true
+            },
+            {
+              "label": "第三批综合考核",
+              "source": {
+                "title": "大连工业大学2027年全日制博士研究生招生章程",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "章程安排于 2027 年 4 月下旬面试，具体场次见后续通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "大连工业大学2027年全日制博士研究生招生章程",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2429.html",
+            "publishedAt": "2026-11-04"
+          },
+          "code": "017"
         }
       ]
     }
