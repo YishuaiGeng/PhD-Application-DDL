@@ -105634,6 +105634,904 @@
           }
         }
       ]
+    },
+    "cn-43": {
+      "notice": {
+        "title": "北京林业大学2027年接收优秀应届本科毕业生推荐免试攻读研究生实施办法",
+        "url": "https://graduate.bjfu.edu.cn/zsgl/sszs/096fb51b51e44aef9089c25454c2f7aa.html",
+        "publishedAt": "2026-09-06"
+      },
+      "windows": [
+        {
+          "label": "直博预报名",
+          "source": {
+            "title": "北京林业大学2027年接收优秀应届本科毕业生推荐免试攻读研究生实施办法",
+            "url": "https://graduate.bjfu.edu.cn/zsgl/sszs/096fb51b51e44aef9089c25454c2f7aa.html",
+            "publishedAt": "2026-09-06"
+          },
+          "note": "通过校内预推免系统或学院指定渠道报名，具体起止时间见学院公告。"
+        },
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "复试通过后须在研招网正式报名，并确认拟录取。"
+        },
+        {
+          "label": "直博复试材料提交",
+          "source": {
+            "title": "北京林业大学2027年接收优秀应届本科毕业生推荐免试攻读研究生实施办法",
+            "url": "https://graduate.bjfu.edu.cn/zsgl/sszs/096fb51b51e44aef9089c25454c2f7aa.html",
+            "publishedAt": "2026-09-06"
+          },
+          "kind": "materials",
+          "note": "复试时提交，两封专家推荐信和一份个人陈述见校方要求。"
+        },
+        {
+          "label": "直博复试缴费",
+          "source": {
+            "title": "北京林业大学2027年接收优秀应届本科毕业生推荐免试攻读研究生实施办法",
+            "url": "https://graduate.bjfu.edu.cn/zsgl/sszs/096fb51b51e44aef9089c25454c2f7aa.html",
+            "publishedAt": "2026-09-06"
+          },
+          "kind": "payment",
+          "note": "通过资格审查后在学校结算平台缴纳复试费 100 元。"
+        },
+        {
+          "label": "直博院系复试",
+          "source": {
+            "title": "北京林业大学2027年接收优秀应届本科毕业生推荐免试攻读研究生实施办法",
+            "url": "https://graduate.bjfu.edu.cn/zsgl/sszs/096fb51b51e44aef9089c25454c2f7aa.html",
+            "publishedAt": "2026-09-06"
+          },
+          "kind": "review",
+          "note": "由各学院公布场次。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-219": {
+      "notice": {
+        "title": "大连医科大学2027年接收推荐免试攻读研究生工作章程",
+        "url": "https://yjs.dmu.edu.cn/info/1017/9463.htm",
+        "publishedAt": "2026-09-18"
+      },
+      "windows": [
+        {
+          "label": "本科直博研招网报名截止",
+          "source": {
+            "title": "大连医科大学2027年接收推荐免试攻读研究生工作章程",
+            "url": "https://yjs.dmu.edu.cn/info/1017/9463.htm",
+            "publishedAt": "2026-09-18"
+          },
+          "end": "2026-10-18",
+          "note": "在研招网推免服务系统填报对应专业。"
+        },
+        {
+          "label": "本科直博院系复试",
+          "source": {
+            "title": "大连医科大学2027年接收推荐免试攻读研究生工作章程",
+            "url": "https://yjs.dmu.edu.cn/info/1017/9463.htm",
+            "publishedAt": "2026-09-18"
+          },
+          "kind": "review",
+          "note": "考生及时在研招网确认复试，各学院通知时间和方式。"
+        },
+        {
+          "label": "推免生拟录取公示开始",
+          "source": {
+            "title": "大连医科大学2027年推荐免试研究生拟录取公示",
+            "url": "https://yjs.dmu.edu.cn/info/1017/9477.htm",
+            "publishedAt": "2026-10-20"
+          },
+          "start": "2026-10-20",
+          "kind": "system",
+          "note": "学校公告列明公示期为 7 日。"
+        },
+        {
+          "label": "拟录取考生体检及师生双选材料提交",
+          "source": {
+            "title": "大连医科大学2027年推荐免试研究生拟录取公示",
+            "url": "https://yjs.dmu.edu.cn/info/1017/9477.htm",
+            "publishedAt": "2026-10-20"
+          },
+          "kind": "materials",
+          "note": "按公示要求于 2 周内向报考院系提交。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "基础医学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名截止",
+              "source": {
+                "title": "大连医科大学2027年接收推荐免试攻读研究生工作章程",
+                "url": "https://yjs.dmu.edu.cn/info/1017/9463.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-18",
+              "note": "在研招网推免服务系统填报对应专业。"
+            },
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "大连医科大学2027年接收推荐免试攻读研究生工作章程",
+                "url": "https://yjs.dmu.edu.cn/info/1017/9463.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "考生及时在研招网确认复试，各学院通知时间和方式。"
+            }
+          ],
+          "source": {
+            "title": "大连医科大学2027年本科直博招生专业目录",
+            "url": "https://yjs.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1383548158&wbfileid=14781846"
+          },
+          "code": "002"
+        },
+        {
+          "name": "附属第一医院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名截止",
+              "source": {
+                "title": "大连医科大学2027年接收推荐免试攻读研究生工作章程",
+                "url": "https://yjs.dmu.edu.cn/info/1017/9463.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-18",
+              "note": "在研招网推免服务系统填报对应专业。"
+            },
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "大连医科大学2027年接收推荐免试攻读研究生工作章程",
+                "url": "https://yjs.dmu.edu.cn/info/1017/9463.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "考生及时在研招网确认复试，各学院通知时间和方式。"
+            }
+          ],
+          "source": {
+            "title": "大连医科大学2027年本科直博招生专业目录",
+            "url": "https://yjs.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1383548158&wbfileid=14781846"
+          },
+          "code": "003"
+        },
+        {
+          "name": "附属第二医院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名截止",
+              "source": {
+                "title": "大连医科大学2027年接收推荐免试攻读研究生工作章程",
+                "url": "https://yjs.dmu.edu.cn/info/1017/9463.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-18",
+              "note": "在研招网推免服务系统填报对应专业。"
+            },
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "大连医科大学2027年接收推荐免试攻读研究生工作章程",
+                "url": "https://yjs.dmu.edu.cn/info/1017/9463.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "考生及时在研招网确认复试，各学院通知时间和方式。"
+            }
+          ],
+          "source": {
+            "title": "大连医科大学2027年本科直博招生专业目录",
+            "url": "https://yjs.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1383548158&wbfileid=14781846"
+          },
+          "code": "004"
+        },
+        {
+          "name": "口腔医学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名截止",
+              "source": {
+                "title": "大连医科大学2027年接收推荐免试攻读研究生工作章程",
+                "url": "https://yjs.dmu.edu.cn/info/1017/9463.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-18",
+              "note": "在研招网推免服务系统填报对应专业。"
+            },
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "大连医科大学2027年接收推荐免试攻读研究生工作章程",
+                "url": "https://yjs.dmu.edu.cn/info/1017/9463.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "考生及时在研招网确认复试，各学院通知时间和方式。"
+            }
+          ],
+          "source": {
+            "title": "大连医科大学2027年本科直博招生专业目录",
+            "url": "https://yjs.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1383548158&wbfileid=14781846"
+          },
+          "code": "005"
+        },
+        {
+          "name": "肿瘤干细胞研究院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名截止",
+              "source": {
+                "title": "大连医科大学2027年接收推荐免试攻读研究生工作章程",
+                "url": "https://yjs.dmu.edu.cn/info/1017/9463.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-18",
+              "note": "在研招网推免服务系统填报对应专业。"
+            },
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "大连医科大学2027年接收推荐免试攻读研究生工作章程",
+                "url": "https://yjs.dmu.edu.cn/info/1017/9463.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "review",
+              "note": "考生及时在研招网确认复试，各学院通知时间和方式。"
+            }
+          ],
+          "source": {
+            "title": "大连医科大学2027年本科直博招生专业目录",
+            "url": "https://yjs.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1383548158&wbfileid=14781846"
+          },
+          "code": "011"
+        }
+      ]
+    },
+    "cn-230": {
+      "notice": {
+        "title": "中国医科大学2027年优秀应届本科毕业生直接攻博报名通知",
+        "url": "https://www.cmu.edu.cn/cmuyjs/info/1905/9884.htm"
+      },
+      "windows": [
+        {
+          "label": "本科直博研招网报名",
+          "source": {
+            "title": "中国医科大学2027年优秀应届本科毕业生直接攻博报名通知",
+            "url": "https://www.cmu.edu.cn/cmuyjs/info/1905/9884.htm"
+          },
+          "start": "2026-09-21",
+          "end": "2026-10-18",
+          "note": "在推免服务系统选择本直博类别。"
+        },
+        {
+          "label": "直博电子申请材料上传",
+          "source": {
+            "title": "中国医科大学2027年优秀应届本科毕业生直接攻博报名通知",
+            "url": "https://www.cmu.edu.cn/cmuyjs/info/1905/9884.htm"
+          },
+          "start": "2026-09-21",
+          "end": "2026-10-18",
+          "kind": "materials",
+          "note": "随报名上传 PDF。"
+        },
+        {
+          "label": "直博纸质申请材料提交",
+          "source": {
+            "title": "中国医科大学2027年优秀应届本科毕业生直接攻博报名通知",
+            "url": "https://www.cmu.edu.cn/cmuyjs/info/1905/9884.htm"
+          },
+          "kind": "materials",
+          "note": "综合考核时现场交考核专家组。"
+        },
+        {
+          "label": "本科直博科室笔试及面试",
+          "source": {
+            "title": "中国医科大学2027年优秀应届本科毕业生直接攻博报名通知",
+            "url": "https://www.cmu.edu.cn/cmuyjs/info/1905/9884.htm"
+          },
+          "kind": "review",
+          "note": "实际场次以推免服务系统通知和科室公告为准。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-404": {
+      "notice": {
+        "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+        "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+      },
+      "windows": [
+        {
+          "label": "本科直博研招网报名",
+          "source": {
+            "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+            "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+          },
+          "start": "2026-09-21",
+          "end": "2026-10-07"
+        },
+        {
+          "label": "本科直博报名缴费",
+          "source": {
+            "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+            "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+          },
+          "start": "2026-09-21",
+          "end": "2026-10-07",
+          "kind": "payment",
+          "note": "报名时在研招网支付。"
+        },
+        {
+          "label": "本科直博资格审核及复试通知",
+          "source": {
+            "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+            "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+          },
+          "start": "2026-10-09",
+          "kind": "system",
+          "note": "收到通知后 24 小时内在研招网确认是否参加复试。"
+        },
+        {
+          "label": "本科直博院系复试和体检",
+          "source": {
+            "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+            "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+          },
+          "kind": "review",
+          "note": "具体场次见复试通知。"
+        },
+        {
+          "label": "本科直博待录取确认",
+          "source": {
+            "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+            "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+          },
+          "start": "2026-10-10",
+          "end": "2026-10-16",
+          "kind": "system",
+          "note": "收到待录取通知后 24 小时内确认。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "基础医学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博报名缴费",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "payment",
+              "note": "报名时在研招网支付。"
+            },
+            {
+              "label": "本科直博资格审核及复试通知",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-10-09",
+              "kind": "system",
+              "note": "收到通知后 24 小时内在研招网确认是否参加复试。"
+            },
+            {
+              "label": "本科直博院系复试和体检",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "kind": "review",
+              "note": "具体场次见复试通知。"
+            }
+          ],
+          "source": {
+            "title": "长春中医药大学2027年接收推免研究生及直博生专业目录",
+            "url": "https://y.ccucm.edu.cn/__local/8/D5/08/57656EEE8259AA0D5F99E1A824D_BECF1A46_31D6B.pdf"
+          },
+          "code": "001"
+        },
+        {
+          "name": "中医学院(附属医院)",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博报名缴费",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "payment",
+              "note": "报名时在研招网支付。"
+            },
+            {
+              "label": "本科直博资格审核及复试通知",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-10-09",
+              "kind": "system",
+              "note": "收到通知后 24 小时内在研招网确认是否参加复试。"
+            },
+            {
+              "label": "本科直博院系复试和体检",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "kind": "review",
+              "note": "具体场次见复试通知。"
+            }
+          ],
+          "source": {
+            "title": "长春中医药大学2027年接收推免研究生及直博生专业目录",
+            "url": "https://y.ccucm.edu.cn/__local/8/D5/08/57656EEE8259AA0D5F99E1A824D_BECF1A46_31D6B.pdf"
+          },
+          "code": "002"
+        },
+        {
+          "name": "针灸推拿学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博报名缴费",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "payment",
+              "note": "报名时在研招网支付。"
+            },
+            {
+              "label": "本科直博资格审核及复试通知",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-10-09",
+              "kind": "system",
+              "note": "收到通知后 24 小时内在研招网确认是否参加复试。"
+            },
+            {
+              "label": "本科直博院系复试和体检",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "kind": "review",
+              "note": "具体场次见复试通知。"
+            }
+          ],
+          "source": {
+            "title": "长春中医药大学2027年接收推免研究生及直博生专业目录",
+            "url": "https://y.ccucm.edu.cn/__local/8/D5/08/57656EEE8259AA0D5F99E1A824D_BECF1A46_31D6B.pdf"
+          },
+          "code": "003"
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博报名缴费",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "payment",
+              "note": "报名时在研招网支付。"
+            },
+            {
+              "label": "本科直博资格审核及复试通知",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-10-09",
+              "kind": "system",
+              "note": "收到通知后 24 小时内在研招网确认是否参加复试。"
+            },
+            {
+              "label": "本科直博院系复试和体检",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "kind": "review",
+              "note": "具体场次见复试通知。"
+            }
+          ],
+          "source": {
+            "title": "长春中医药大学2027年接收推免研究生及直博生专业目录",
+            "url": "https://y.ccucm.edu.cn/__local/8/D5/08/57656EEE8259AA0D5F99E1A824D_BECF1A46_31D6B.pdf"
+          },
+          "code": "004"
+        },
+        {
+          "name": "护理学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博报名缴费",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "payment",
+              "note": "报名时在研招网支付。"
+            },
+            {
+              "label": "本科直博资格审核及复试通知",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-10-09",
+              "kind": "system",
+              "note": "收到通知后 24 小时内在研招网确认是否参加复试。"
+            },
+            {
+              "label": "本科直博院系复试和体检",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "kind": "review",
+              "note": "具体场次见复试通知。"
+            }
+          ],
+          "source": {
+            "title": "长春中医药大学2027年接收推免研究生及直博生专业目录",
+            "url": "https://y.ccucm.edu.cn/__local/8/D5/08/57656EEE8259AA0D5F99E1A824D_BECF1A46_31D6B.pdf"
+          },
+          "code": "005"
+        },
+        {
+          "name": "管理学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博报名缴费",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "payment",
+              "note": "报名时在研招网支付。"
+            },
+            {
+              "label": "本科直博资格审核及复试通知",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-10-09",
+              "kind": "system",
+              "note": "收到通知后 24 小时内在研招网确认是否参加复试。"
+            },
+            {
+              "label": "本科直博院系复试和体检",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "kind": "review",
+              "note": "具体场次见复试通知。"
+            }
+          ],
+          "source": {
+            "title": "长春中医药大学2027年接收推免研究生及直博生专业目录",
+            "url": "https://y.ccucm.edu.cn/__local/8/D5/08/57656EEE8259AA0D5F99E1A824D_BECF1A46_31D6B.pdf"
+          },
+          "code": "006"
+        },
+        {
+          "name": "中西医结合学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博报名缴费",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "payment",
+              "note": "报名时在研招网支付。"
+            },
+            {
+              "label": "本科直博资格审核及复试通知",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-10-09",
+              "kind": "system",
+              "note": "收到通知后 24 小时内在研招网确认是否参加复试。"
+            },
+            {
+              "label": "本科直博院系复试和体检",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "kind": "review",
+              "note": "具体场次见复试通知。"
+            }
+          ],
+          "source": {
+            "title": "长春中医药大学2027年接收推免研究生及直博生专业目录",
+            "url": "https://y.ccucm.edu.cn/__local/8/D5/08/57656EEE8259AA0D5F99E1A824D_BECF1A46_31D6B.pdf"
+          },
+          "code": "007"
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博报名缴费",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "payment",
+              "note": "报名时在研招网支付。"
+            },
+            {
+              "label": "本科直博资格审核及复试通知",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-10-09",
+              "kind": "system",
+              "note": "收到通知后 24 小时内在研招网确认是否参加复试。"
+            },
+            {
+              "label": "本科直博院系复试和体检",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "kind": "review",
+              "note": "具体场次见复试通知。"
+            }
+          ],
+          "source": {
+            "title": "长春中医药大学2027年接收推免研究生及直博生专业目录",
+            "url": "https://y.ccucm.edu.cn/__local/8/D5/08/57656EEE8259AA0D5F99E1A824D_BECF1A46_31D6B.pdf"
+          },
+          "code": "008"
+        },
+        {
+          "name": "中西医结合学院",
+          "windows": [
+            {
+              "label": "本科直博研招网报名",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07"
+            },
+            {
+              "label": "本科直博报名缴费",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-07",
+              "kind": "payment",
+              "note": "报名时在研招网支付。"
+            },
+            {
+              "label": "本科直博资格审核及复试通知",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "start": "2026-10-09",
+              "kind": "system",
+              "note": "收到通知后 24 小时内在研招网确认是否参加复试。"
+            },
+            {
+              "label": "本科直博院系复试和体检",
+              "source": {
+                "title": "长春中医药大学2027年接收推免硕士及直博生章程",
+                "url": "https://y.ccucm.edu.cn/info/1087/18646.htm"
+              },
+              "kind": "review",
+              "note": "具体场次见复试通知。"
+            }
+          ],
+          "source": {
+            "title": "长春中医药大学2027年接收推免研究生及直博生专业目录",
+            "url": "https://y.ccucm.edu.cn/__local/8/D5/08/57656EEE8259AA0D5F99E1A824D_BECF1A46_31D6B.pdf"
+          },
+          "code": "011"
+        }
+      ]
+    },
+    "cn-509": {
+      "notice": {
+        "title": "青岛理工大学2027年接收推免生章程",
+        "url": "https://yjsh.qut.edu.cn/info/1377/3421.htm"
+      },
+      "windows": [
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "按校方章程在推免服务系统提交本校志愿。"
+        },
+        {
+          "label": "本科直博院系复试",
+          "source": {
+            "title": "青岛理工大学2027年接收推免生章程",
+            "url": "https://yjsh.qut.edu.cn/info/1377/3421.htm"
+          },
+          "kind": "review",
+          "note": "审核通过后通过研招网通知，具体场次另行公布。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "土木工程学院",
+          "windows": [
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "青岛理工大学2027年接收推免生章程",
+                "url": "https://yjsh.qut.edu.cn/info/1377/3421.htm"
+              },
+              "kind": "review",
+              "note": "审核通过后通过研招网通知，具体场次另行公布。"
+            }
+          ],
+          "source": {
+            "title": "青岛理工大学2027年接收推免生章程",
+            "url": "https://yjsh.qut.edu.cn/info/1377/3421.htm"
+          },
+          "code": "001"
+        },
+        {
+          "name": "机械与汽车工程学院",
+          "windows": [
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "青岛理工大学2027年接收推免生章程",
+                "url": "https://yjsh.qut.edu.cn/info/1377/3421.htm"
+              },
+              "kind": "review",
+              "note": "审核通过后通过研招网通知，具体场次另行公布。"
+            }
+          ],
+          "source": {
+            "title": "青岛理工大学2027年接收推免生章程",
+            "url": "https://yjsh.qut.edu.cn/info/1377/3421.htm"
+          },
+          "code": "002"
+        },
+        {
+          "name": "环境与市政工程学院",
+          "windows": [
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "青岛理工大学2027年接收推免生章程",
+                "url": "https://yjsh.qut.edu.cn/info/1377/3421.htm"
+              },
+              "kind": "review",
+              "note": "审核通过后通过研招网通知，具体场次另行公布。"
+            }
+          ],
+          "source": {
+            "title": "青岛理工大学2027年接收推免生章程",
+            "url": "https://yjsh.qut.edu.cn/info/1377/3421.htm"
+          },
+          "code": "004"
+        }
+      ]
     }
   }
 }
