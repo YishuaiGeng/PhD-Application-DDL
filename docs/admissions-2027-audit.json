@@ -9,10 +9,10 @@
     "chsiListedDepartments": 5321,
     "schoolsWithCurrentRecords": 292,
     "schoolsWithCurrentDates": 287,
-    "schoolsWithOfficialCandidates": 290,
+    "schoolsWithOfficialCandidates": 291,
     "currentListedDepartments": 3299,
     "currentDepartmentsWithDates": 2311,
-    "confirmedRegistrationDeadlines": 2526,
+    "confirmedRegistrationDeadlines": 2527,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -479,8 +479,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10002",
         "departmentCount": 37
       },
-      "siteCandidates": 44,
-      "sitesChecked": 56,
+      "siteCandidates": 47,
+      "sitesChecked": 59,
       "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 40,
       "departmentsWithDates": 40,
@@ -532,7 +532,10 @@
         "https://ssr.ruc.edu.cn/tzgg/21205044d7c448a99f7d202f9a4bc1e5.htm",
         "https://ssr.ruc.edu.cn/tzgg/fae9a1e56a6d4400b1b43f3f1194e1ba.htm",
         "https://www.rmbs.ruc.edu.cn/jxxm/sb/sbxxgg/43139f94e0534749ab4eec510fe79642.htm",
-        "https://www.rmbs.ruc.edu.cn/xwzx/zsxx/e5e045eebdc54fd3a8c34e379b89f578.htm"
+        "https://www.rmbs.ruc.edu.cn/xwzx/zsxx/e5e045eebdc54fd3a8c34e379b89f578.htm",
+        "http://rdcy.ruc.edu.cn/zw/jszy/rdcy/grzl_rdcy/ced1f5b4a0084a58b5cf0d7e60983447.htm",
+        "http://www.law.ruc.edu.cn/home/t/?id=61738",
+        "https://jcr.ruc.edu.cn/jxxm/bs/bs_xxgg/0f5529a9d7ae466cbe7e4828627091a6.htm"
       ]
     },
     {
@@ -1038,15 +1041,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10357",
         "departmentCount": 25
       },
-      "siteCandidates": 0,
-      "sitesChecked": 5,
+      "siteCandidates": 4,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368224.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://cs.ahu.edu.cn/2026/0920/c10987a401125/page.htm",
+        "https://graschool.ahu.edu.cn/2026/0916/c9537a400683/page.htm",
+        "https://wlxy.ahu.edu.cn/2026/0918/c22533a400955/page.htm",
+        "https://zhxy.ahu.edu.cn/_t1174/2026/0921/c11422a401290/page.htm"
+      ]
     },
     {
       "slug": "cn-68",
@@ -1982,7 +1991,7 @@
         "departmentCount": 48
       },
       "siteCandidates": 6,
-      "sitesChecked": 16,
+      "sitesChecked": 17,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 50,
       "departmentsWithDates": 50,
@@ -1994,7 +2003,8 @@
         "https://arch.nju.edu.cn/rcpy/yjs/pyfa/20261125/i432815.html",
         "https://yzb.nju.edu.cn/_upload/article/files/76/ab/3a58cac9473f98457fdf0fad7aeb/33a36975-6ae3-4508-91e4-265703d2f931.xlsx",
         "https://yzb.nju.edu.cn/f7/95/c47864a849813/page.htm",
-        "https://yzb.nju.edu.cn/f7/98/c47865a849816/page.htm"
+        "https://yzb.nju.edu.cn/f7/98/c47865a849816/page.htm",
+        "https://sme.nju.edu.cn/f8/ef/c2040a850159/page.htm"
       ]
     },
     {
@@ -2467,13 +2477,15 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10248",
         "departmentCount": 54
       },
-      "siteCandidates": 1,
-      "sitesChecked": 10,
+      "siteCandidates": 3,
+      "sitesChecked": 12,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 38,
       "departmentsWithDates": 34,
       "candidateSourceUrls": [
-        "https://ga.sjtu.edu.cn/zsgl/bswb/yxsqbfcx.aspx"
+        "https://ga.sjtu.edu.cn/zsgl/bswb/yxsqbfcx.aspx",
+        "https://life.sjtu.edu.cn/Data/View/8960",
+        "https://scsb.sjtu.edu.cn/EnrolmentInformation/13029.html"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368129.dhtml",
@@ -6225,8 +6237,8 @@
         "departmentCount": 12
       },
       "siteCandidates": 28,
-      "sitesChecked": 40,
-      "verifiedSchoolTimeItems": 5,
+      "sitesChecked": 41,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 12,
       "departmentsWithDates": 12,
       "chsiProfile": {
