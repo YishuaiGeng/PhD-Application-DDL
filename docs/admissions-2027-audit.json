@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 299,
     "schoolsWithCurrentDates": 294,
     "schoolsWithOfficialCandidates": 298,
-    "currentListedDepartments": 3393,
-    "currentDepartmentsWithDates": 2715,
-    "confirmedRegistrationDeadlines": 3038,
+    "currentListedDepartments": 3404,
+    "currentDepartmentsWithDates": 2726,
+    "confirmedRegistrationDeadlines": 3046,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1392,9 +1392,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10060",
         "departmentCount": 9
       },
-      "siteCandidates": 1,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 2,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -1402,8 +1402,10 @@
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
-        "https://yjs.tjut.edu.cn/info/1012/3581.htm"
-      ]
+        "https://yjs.tjut.edu.cn/info/1012/3581.htm",
+        "https://yjs.tjut.edu.cn/info/1012/3582.htm"
+      ],
+      "reviewNote": "校级推免简章明确正式报名、材料、考核和待录取通知时间。推免目录附件需验证码，院系范围和具体复试场次待核实。"
     },
     {
       "slug": "cn-82",
@@ -3440,18 +3442,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10410",
         "departmentCount": 7
       },
-      "siteCandidates": 1,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 7,
+      "departmentsWithDates": 7,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368269.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
-        "https://yzb.jxau.edu.cn/info/1031/4321.htm"
-      ]
+        "https://yzb.jxau.edu.cn/info/1031/4321.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ],
+      "reviewNote": "通知列明 7 个直博招生联系学院和校级材料、考核、审核节点。研招网全国志愿时段单列。各学院独立场次及当年专业目录待核实。"
     },
     {
       "slug": "cn-173",
@@ -4504,18 +4508,29 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11482",
         "departmentCount": 9
       },
-      "siteCandidates": 1,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 11,
+      "sitesChecked": 30,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 4,
+      "departmentsWithDates": 4,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368206.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
-        "https://gs.zufe.edu.cn/info/1019/10609.htm"
-      ]
+        "https://gs.zufe.edu.cn/info/1019/10609.htm",
+        "https://cz.zufe.edu.cn/info/1052/10301.htm",
+        "https://cz.zufe.edu.cn/info/1052/10331.htm",
+        "https://ds.zufe.edu.cn/info/1237/15570.htm",
+        "https://ds.zufe.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1445295585&wbfileid=18220737",
+        "https://gs.zufe.edu.cn/info/1019/10612.htm",
+        "https://jrxy.zufe.edu.cn/info/1075/13683.htm",
+        "https://jrxy.zufe.edu.cn/info/1075/13716.htm",
+        "https://som.zufe.edu.cn/info/1043/18508.htm",
+        "https://som.zufe.edu.cn/info/1395/18425.htm",
+        "https://som.zufe.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2055067670&wbfileid=18221333"
+      ],
+      "reviewNote": "财政税务、金融、管理学院的拟录取公告和数据科学学院的直博招生专业直接确认院系范围。管理和数据科学学院核实到小时分钟。完整直博目录和其他学院仍待核实。"
     },
     {
       "slug": "cn-259",
@@ -4789,8 +4804,8 @@
         "departmentCount": 11
       },
       "siteCandidates": 3,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 2,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -4801,7 +4816,8 @@
         "https://grs.nuc.edu.cn/info/1015/9795.htm",
         "https://grs.nuc.edu.cn/info/1076/9975.htm",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "新增中北大学 2027 级本科直博拟录取公示发布日期。公示名单附件需验证码，院系范围和具体复试日期待核实。"
     },
     {
       "slug": "cn-278",
@@ -8705,9 +8721,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10023",
         "departmentCount": 1
       },
-      "siteCandidates": 5,
-      "sitesChecked": 16,
-      "verifiedSchoolTimeItems": 10,
+      "siteCandidates": 6,
+      "sitesChecked": 20,
+      "verifiedSchoolTimeItems": 14,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -8715,12 +8731,14 @@
         "https://graduate.pumc.edu.cn/zsw/info/1013/2302.htm",
         "https://graduate.pumc.edu.cn/zsw/info/1013/2304.htm",
         "https://graduate.pumc.edu.cn/zsw/info/1013/2306.htm",
-        "https://graduate.pumc.edu.cn/zsw/info/1013/2309.htm"
+        "https://graduate.pumc.edu.cn/zsw/info/1013/2309.htm",
+        "https://graduate.pumc.edu.cn/zsw/info/1005/2277.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367867.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "核对校级本科直博简章和研招网报名日期。推免直博及申请考核目录附件需验证码，完整培养单位名单和独立场次仍待核实。"
     },
     {
       "slug": "cn-575",
