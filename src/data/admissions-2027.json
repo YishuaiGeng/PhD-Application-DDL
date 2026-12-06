@@ -2354,6 +2354,42 @@
           },
           "start": "2026-12-10",
           "end": "2026-12-31"
+        },
+        {
+          "label": "申请考核电子材料上传",
+          "source": {
+            "title": "北京交通大学2027年博士研究生申请考核制报考说明",
+            "url": "https://yzb.bjtu.edu.cn/bszs/68b3730a7ab047e2bd476fc70a1f17b4.htm",
+            "publishedAt": "2026-12-04"
+          },
+          "start": "2026-12-10",
+          "end": "2026-12-31",
+          "kind": "materials",
+          "note": "在校内博士报名系统按报考说明上传附件。"
+        },
+        {
+          "label": "申请考核纸质材料邮寄或递交",
+          "source": {
+            "title": "北京交通大学2027年博士研究生申请考核制报考说明",
+            "url": "https://yzb.bjtu.edu.cn/bszs/68b3730a7ab047e2bd476fc70a1f17b4.htm",
+            "publishedAt": "2026-12-04"
+          },
+          "end": "2026-12-31",
+          "kind": "materials",
+          "note": "按报考说明于报考截止日前邮寄或递交，具体地址和收件要求见报考学院通知。"
+        },
+        {
+          "label": "指定院系定向考生基本能力笔试",
+          "source": {
+            "title": "北京交通大学2027年博士研究生招生章程",
+            "url": "https://yzb.bjtu.edu.cn/bszs/6ddc31a8f5da4eee87bc403341ee90ec.htm",
+            "publishedAt": "2026-12-02"
+          },
+          "start": "2027-03-12",
+          "end": "2027-03-12",
+          "kind": "review",
+          "note": "适用于经济管理学院全日制及非全日制定向就业考生、马克思主义学院全日制定向考生。",
+          "tentative": true
         }
       ],
       "departments": [
@@ -2376,6 +2412,26 @@
               "start": "2026-12-10",
               "end": "2026-12-31",
               "note": "纸质材料邮寄和院系考核见各招生单位安排。"
+            },
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "北京交通大学自动化与智能学院2027年本科直博及推免预报名通知",
+                "url": "http://ai.bjtu.edu.cn/tzgg/rcpytzgg/2aaa5099540f446691a13d975c941bf1.htm"
+              },
+              "start": "2026-09-08T00:01:00+08:00",
+              "end": "2026-09-11T23:59:00+08:00"
+            },
+            {
+              "label": "本科直博分组复试",
+              "source": {
+                "title": "北京交通大学自动化与智能学院2027年本科直博及推免预报名通知",
+                "url": "http://ai.bjtu.edu.cn/tzgg/rcpytzgg/2aaa5099540f446691a13d975c941bf1.htm"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-19",
+              "kind": "review",
+              "note": "各小组单独通知考生实际时间和方式。"
             }
           ]
         },
@@ -2398,6 +2454,26 @@
               "start": "2026-12-10",
               "end": "2026-12-31",
               "note": "纸质材料邮寄和院系考核见各招生单位安排。"
+            },
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "北京交通大学电子信息工程学院2027年本科直博及推免预报名通知",
+                "url": "http://eie.bjtu.edu.cn/cms/item/6455.html"
+              },
+              "start": "2026-09-08T00:00:00+08:00",
+              "end": "2026-09-11T23:59:00+08:00"
+            },
+            {
+              "label": "本科直博分批复试",
+              "source": {
+                "title": "北京交通大学电子信息工程学院2027年本科直博及推免预报名通知",
+                "url": "http://eie.bjtu.edu.cn/cms/item/6455.html"
+              },
+              "start": "2026-09-12",
+              "end": "2026-09-19",
+              "kind": "review",
+              "note": "复试小组通知具体时间和方式。"
             }
           ]
         },
@@ -2420,6 +2496,47 @@
               "start": "2026-12-10",
               "end": "2026-12-31",
               "note": "纸质材料邮寄和院系考核见各招生单位安排。"
+            },
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "北京交通大学计算机科学与技术学院2027年本科直博及推免预报名通知",
+                "url": "http://cs.bjtu.edu.cn/zsjy/yjszs3/yjszs_sszs/8ce8fda50ff4483fbac2176c12a33b2b.htm",
+                "publishedAt": "2026-09-07"
+              },
+              "start": "2026-09-08T00:00:00+08:00",
+              "end": "2026-09-11T23:59:00+08:00"
+            },
+            {
+              "label": "本科直博上机考试",
+              "source": {
+                "title": "北京交通大学计算机科学与技术学院2027年本科直博面试安排",
+                "url": "http://cs.bjtu.edu.cn/zsjy/yjszs3/yjszs_sszs/20ecc413aa854846aaa12f4e682ab62d.htm"
+              },
+              "start": "2026-09-17",
+              "end": "2026-09-17",
+              "kind": "review",
+              "note": "具体安排见机试通知邮件。"
+            },
+            {
+              "label": "本科直博面试报到及证件核验",
+              "source": {
+                "title": "北京交通大学计算机科学与技术学院2027年本科直博面试安排",
+                "url": "http://cs.bjtu.edu.cn/zsjy/yjszs3/yjszs_sszs/20ecc413aa854846aaa12f4e682ab62d.htm"
+              },
+              "start": "2026-09-18T08:30:00+08:00",
+              "end": "2026-09-18T08:50:00+08:00",
+              "kind": "review",
+              "note": "到 9 教北 111 室拷贝 PPT，并携带身份证原件。"
+            },
+            {
+              "label": "本科直博面试",
+              "source": {
+                "title": "北京交通大学计算机科学与技术学院2027年本科直博面试安排",
+                "url": "http://cs.bjtu.edu.cn/zsjy/yjszs3/yjszs_sszs/20ecc413aa854846aaa12f4e682ab62d.htm"
+              },
+              "start": "2026-09-18T09:00:00+08:00",
+              "kind": "review"
             }
           ]
         },
@@ -2442,6 +2559,19 @@
               "start": "2026-12-10",
               "end": "2026-12-31",
               "note": "纸质材料邮寄和院系考核见各招生单位安排。"
+            },
+            {
+              "label": "定向就业考生基本能力笔试",
+              "source": {
+                "title": "北京交通大学2027年博士研究生招生章程",
+                "url": "https://yzb.bjtu.edu.cn/bszs/6ddc31a8f5da4eee87bc403341ee90ec.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "start": "2027-03-12",
+              "end": "2027-03-12",
+              "kind": "review",
+              "note": "适用于全日制及非全日制定向就业考生。",
+              "tentative": true
             }
           ]
         },
@@ -2552,6 +2682,19 @@
               "start": "2026-12-10",
               "end": "2026-12-31",
               "note": "纸质材料邮寄和院系考核见各招生单位安排。"
+            },
+            {
+              "label": "定向就业考生基本能力笔试",
+              "source": {
+                "title": "北京交通大学2027年博士研究生招生章程",
+                "url": "https://yzb.bjtu.edu.cn/bszs/6ddc31a8f5da4eee87bc403341ee90ec.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "start": "2027-03-12",
+              "end": "2027-03-12",
+              "kind": "review",
+              "note": "适用于全日制定向就业考生。",
+              "tentative": true
             }
           ]
         },
@@ -2596,6 +2739,28 @@
               "start": "2026-12-10",
               "end": "2026-12-31",
               "note": "纸质材料邮寄和院系考核见各招生单位安排。"
+            },
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "北京交通大学数学与统计学院2027年本科直博及推免预报名通知",
+                "url": "http://soms.bjtu.edu.cn/tzgg/99a0e1a17f064de991c8f6116eac7639.htm",
+                "publishedAt": "2026-09-07"
+              },
+              "start": "2026-09-08T00:01:00+08:00",
+              "end": "2026-09-11T23:59:00+08:00"
+            },
+            {
+              "label": "本科直博复试",
+              "source": {
+                "title": "北京交通大学数学与统计学院2027年本科直博及推免预报名通知",
+                "url": "http://soms.bjtu.edu.cn/tzgg/99a0e1a17f064de991c8f6116eac7639.htm",
+                "publishedAt": "2026-09-07"
+              },
+              "start": "2026-09-12",
+              "end": "2026-09-19",
+              "kind": "review",
+              "note": "第一阶段预计 9 月 15 日下午，具体场次由院系通知。"
             }
           ]
         },
@@ -2640,6 +2805,37 @@
               "start": "2026-12-10",
               "end": "2026-12-31",
               "note": "纸质材料邮寄和院系考核见各招生单位安排。"
+            },
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "北京交通大学碳中和与环境学院2027年本科直博及推免预报名通知",
+                "url": "http://env.bjtu.edu.cn/cms/item/2330.html",
+                "publishedAt": "2026-09-07"
+              },
+              "start": "2026-09-08T00:00:00+08:00",
+              "end": "2026-09-11T23:59:00+08:00"
+            },
+            {
+              "label": "本科直博线上复试",
+              "source": {
+                "title": "北京交通大学碳中和与环境学院2027年本科直博及推免预报名通知",
+                "url": "http://env.bjtu.edu.cn/cms/item/2330.html",
+                "publishedAt": "2026-09-07"
+              },
+              "start": "2026-09-17",
+              "end": "2026-09-17",
+              "kind": "review",
+              "note": "以考生实际收到通知的时间为准。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "北京交通大学碳中和与环境学院2027年本科直博及推免预报名通知",
+                "url": "http://env.bjtu.edu.cn/cms/item/2330.html",
+                "publishedAt": "2026-09-07"
+              },
+              "end": "2026-09-21T12:00:00+08:00"
             }
           ]
         },
@@ -2684,6 +2880,55 @@
               "start": "2026-12-10",
               "end": "2026-12-31",
               "note": "纸质材料邮寄和院系考核见各招生单位安排。"
+            },
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "北京交通大学网络空间安全学院2027年本科直博及推免预报名通知",
+                "url": "https://cst.bjtu.edu.cn/tzgg/142bd7f332e94c90941341b777e807a2.htm"
+              },
+              "start": "2026-09-08T00:01:00+08:00",
+              "end": "2026-09-11T23:59:00+08:00"
+            },
+            {
+              "label": "本科直博意向导师报送推荐",
+              "source": {
+                "title": "北京交通大学网络空间安全学院2027年本科直博及推免预报名通知",
+                "url": "https://cst.bjtu.edu.cn/tzgg/142bd7f332e94c90941341b777e807a2.htm"
+              },
+              "end": "2026-09-14T17:00:00+08:00",
+              "kind": "materials",
+              "note": "由完成初审的意向导师报送招生单位。"
+            },
+            {
+              "label": "本科直博校内复试确认",
+              "source": {
+                "title": "北京交通大学网络空间安全学院2027年本科直博及推免预报名通知",
+                "url": "https://cst.bjtu.edu.cn/tzgg/142bd7f332e94c90941341b777e807a2.htm"
+              },
+              "start": "2026-09-15T09:00:00+08:00",
+              "end": "2026-09-15T17:00:00+08:00",
+              "kind": "system"
+            },
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "北京交通大学网络空间安全学院2027年本科直博及推免预报名通知",
+                "url": "https://cst.bjtu.edu.cn/tzgg/142bd7f332e94c90941341b777e807a2.htm"
+              },
+              "start": "2026-09-17T13:00:00+08:00",
+              "end": "2026-09-17T21:00:00+08:00",
+              "kind": "review",
+              "note": "导师团队另安排导师面试。",
+              "tentative": true
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "北京交通大学网络空间安全学院2027年本科直博及推免预报名通知",
+                "url": "https://cst.bjtu.edu.cn/tzgg/142bd7f332e94c90941341b777e807a2.htm"
+              },
+              "end": "2026-09-21T17:00:00+08:00"
             }
           ]
         },
@@ -2728,6 +2973,60 @@
               "start": "2026-12-10",
               "end": "2026-12-31",
               "note": "纸质材料邮寄和院系考核见各招生单位安排。"
+            },
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "北京交通大学国家卓越工程师学院2027年本科直博及推免预报名通知",
+                "url": "https://nee.bjtu.edu.cn/tzgg/f6d923b1fa524d1f9b785493cb9d3f35.htm",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-08T00:01:00+08:00",
+              "end": "2026-09-11T23:59:00+08:00"
+            },
+            {
+              "label": "本科直博分组复试",
+              "source": {
+                "title": "北京交通大学国家卓越工程师学院2027年本科直博及推免预报名通知",
+                "url": "https://nee.bjtu.edu.cn/tzgg/f6d923b1fa524d1f9b785493cb9d3f35.htm",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-12",
+              "end": "2026-09-19",
+              "kind": "review",
+              "note": "现场材料要求与实际场次见复试组通知。"
+            },
+            {
+              "label": "工程博士专项推免补充报名及材料提交",
+              "source": {
+                "title": "北京交通大学2027年工程硕博士专项推免补充报名通知",
+                "url": "https://nee.bjtu.edu.cn/tzgg/04d587aac0a64331be704e96d146d66c.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "end": "2026-09-17T14:00:00+08:00"
+            },
+            {
+              "label": "工程博士专项推免面试材料发送",
+              "source": {
+                "title": "北京交通大学2027年工程硕博士专项推免补充报名通知",
+                "url": "https://nee.bjtu.edu.cn/tzgg/04d587aac0a64331be704e96d146d66c.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "end": "2026-09-18T17:00:00+08:00",
+              "kind": "materials",
+              "note": "按公告向指定邮箱发送 PPT。"
+            },
+            {
+              "label": "工程博士专项推免校企联合面试",
+              "source": {
+                "title": "北京交通大学2027年工程硕博士专项推免补充报名通知",
+                "url": "https://nee.bjtu.edu.cn/tzgg/04d587aac0a64331be704e96d146d66c.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "start": "2026-09-19",
+              "end": "2026-09-19",
+              "kind": "review",
+              "tentative": true
             }
           ]
         }
@@ -47138,6 +47437,53 @@
           "end": "2026-12-05T12:00:00+08:00",
           "kind": "review",
           "note": "适用于校方公布的加试考生。"
+        },
+        {
+          "label": "少数民族骨干计划思想政治与综合文化素质考核表上传",
+          "source": {
+            "title": "大连理工大学2027年少数民族高层次骨干人才计划博士复试考核通知",
+            "url": "http://gs.dlut.edu.cn/info/1173/52262.htm",
+            "publishedAt": "2026-12-01"
+          },
+          "end": "2026-12-05T12:00:00+08:00",
+          "kind": "materials",
+          "note": "在网报系统的上传复试材料模块提交。"
+        },
+        {
+          "label": "少数民族骨干计划外语加试",
+          "source": {
+            "title": "大连理工大学2027年少数民族高层次骨干人才计划博士复试考核通知",
+            "url": "http://gs.dlut.edu.cn/info/1173/52262.htm",
+            "publishedAt": "2026-12-01"
+          },
+          "start": "2026-12-05T09:00:00+08:00",
+          "end": "2026-12-05T12:00:00+08:00",
+          "kind": "review",
+          "note": "适用于未达到外语免试条件的考生。"
+        },
+        {
+          "label": "少数民族骨干计划面试抽号",
+          "source": {
+            "title": "大连理工大学2027年少数民族高层次骨干人才计划博士复试考核通知",
+            "url": "http://gs.dlut.edu.cn/info/1173/52262.htm",
+            "publishedAt": "2026-12-01"
+          },
+          "start": "2026-12-05T14:00:00+08:00",
+          "end": "2026-12-05T17:00:00+08:00",
+          "kind": "system",
+          "note": "按通知进群抽号。"
+        },
+        {
+          "label": "少数民族骨干计划综合面试",
+          "source": {
+            "title": "大连理工大学2027年少数民族高层次骨干人才计划博士复试考核通知",
+            "url": "http://gs.dlut.edu.cn/info/1173/52262.htm",
+            "publishedAt": "2026-12-01"
+          },
+          "start": "2026-12-06",
+          "end": "2026-12-06",
+          "kind": "review",
+          "note": "文管组上午，理工医组全天。考核地点为学校主楼东侧楼。"
         }
       ],
       "departments": [
@@ -89866,7 +90212,8 @@
             "url": "https://yjsb.taru.edu.cn/__local/7/C9/20/59698F23D257BAEC0334523DE57_F205C121_32302.pdf"
           },
           "end": "2026-12-25",
-          "kind": "materials"
+          "kind": "materials",
+          "note": "可邮寄或递交至新校区研究生楼 126-1 室。按两项选拔通知分别准备材料。"
         },
         {
           "label": "硕博连读与申请考核材料审核",
@@ -89895,6 +90242,74 @@
           },
           "kind": "materials",
           "note": "校方章程要求在 2027 年 4 月 30 日前交至学校研招办。"
+        },
+        {
+          "label": "硕博连读线上缴纳报名费",
+          "source": {
+            "title": "塔里木大学2027年硕博连读研究生选拔通知",
+            "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+            "publishedAt": "2026-12-05"
+          },
+          "kind": "payment",
+          "note": "在塔里木大学研究生招生管理系统缴纳 120 元，通知要求完成缴费后方可安排复试。"
+        },
+        {
+          "label": "硕博连读院系审核结果报送",
+          "source": {
+            "title": "塔里木大学2027年硕博连读研究生选拔通知",
+            "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+            "publishedAt": "2026-12-05"
+          },
+          "end": "2027-01-05",
+          "kind": "system",
+          "note": "由招生学院报送研究生招生办公室。"
+        },
+        {
+          "label": "硕博连读综合考核",
+          "source": {
+            "title": "塔里木大学2027年硕博连读研究生选拔通知",
+            "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+            "publishedAt": "2026-12-05"
+          },
+          "start": "2027-01-06",
+          "end": "2027-01-13",
+          "kind": "review",
+          "note": "学校拟定时段，具体场次另行通知。",
+          "tentative": true
+        },
+        {
+          "label": "申请考核线上缴纳报名费",
+          "source": {
+            "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+            "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+            "publishedAt": "2026-12-05"
+          },
+          "kind": "payment",
+          "note": "在塔里木大学研究生招生管理系统缴纳 120 元，通知要求完成缴费后方可安排复试。"
+        },
+        {
+          "label": "申请考核院系审核结果报送",
+          "source": {
+            "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+            "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+            "publishedAt": "2026-12-05"
+          },
+          "end": "2027-01-05",
+          "kind": "system",
+          "note": "由招生学院报送研究生招生办公室。"
+        },
+        {
+          "label": "申请考核综合考核",
+          "source": {
+            "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+            "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+            "publishedAt": "2026-12-05"
+          },
+          "start": "2027-01-06",
+          "end": "2027-01-13",
+          "kind": "review",
+          "note": "学校拟定时段，具体场次另行通知。",
+          "tentative": true
         }
       ],
       "departments": [
@@ -89917,7 +90332,8 @@
                 "url": "https://yjsb.taru.edu.cn/__local/7/C9/20/59698F23D257BAEC0334523DE57_F205C121_32302.pdf"
               },
               "end": "2026-12-25",
-              "kind": "materials"
+              "kind": "materials",
+              "note": "可邮寄或递交至新校区研究生楼 126-1 室。按两项选拔通知分别准备材料。"
             },
             {
               "label": "硕博连读与申请考核材料审核",
@@ -89946,6 +90362,74 @@
               },
               "kind": "materials",
               "note": "校方章程要求在 2027 年 4 月 30 日前交至学校研招办。"
+            },
+            {
+              "label": "硕博连读线上缴纳报名费",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "kind": "payment",
+              "note": "在塔里木大学研究生招生管理系统缴纳 120 元，通知要求完成缴费后方可安排复试。"
+            },
+            {
+              "label": "硕博连读院系审核结果报送",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "end": "2027-01-05",
+              "kind": "system",
+              "note": "由招生学院报送研究生招生办公室。"
+            },
+            {
+              "label": "硕博连读综合考核",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2027-01-06",
+              "end": "2027-01-13",
+              "kind": "review",
+              "note": "学校拟定时段，具体场次另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核线上缴纳报名费",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "kind": "payment",
+              "note": "在塔里木大学研究生招生管理系统缴纳 120 元，通知要求完成缴费后方可安排复试。"
+            },
+            {
+              "label": "申请考核院系审核结果报送",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "end": "2027-01-05",
+              "kind": "system",
+              "note": "由招生学院报送研究生招生办公室。"
+            },
+            {
+              "label": "申请考核综合考核",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2027-01-06",
+              "end": "2027-01-13",
+              "kind": "review",
+              "note": "学校拟定时段，具体场次另行通知。",
+              "tentative": true
             }
           ],
           "source": {
@@ -89973,7 +90457,8 @@
                 "url": "https://yjsb.taru.edu.cn/__local/7/C9/20/59698F23D257BAEC0334523DE57_F205C121_32302.pdf"
               },
               "end": "2026-12-25",
-              "kind": "materials"
+              "kind": "materials",
+              "note": "可邮寄或递交至新校区研究生楼 126-1 室。按两项选拔通知分别准备材料。"
             },
             {
               "label": "硕博连读与申请考核材料审核",
@@ -90002,6 +90487,74 @@
               },
               "kind": "materials",
               "note": "校方章程要求在 2027 年 4 月 30 日前交至学校研招办。"
+            },
+            {
+              "label": "硕博连读线上缴纳报名费",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "kind": "payment",
+              "note": "在塔里木大学研究生招生管理系统缴纳 120 元，通知要求完成缴费后方可安排复试。"
+            },
+            {
+              "label": "硕博连读院系审核结果报送",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "end": "2027-01-05",
+              "kind": "system",
+              "note": "由招生学院报送研究生招生办公室。"
+            },
+            {
+              "label": "硕博连读综合考核",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2027-01-06",
+              "end": "2027-01-13",
+              "kind": "review",
+              "note": "学校拟定时段，具体场次另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核线上缴纳报名费",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "kind": "payment",
+              "note": "在塔里木大学研究生招生管理系统缴纳 120 元，通知要求完成缴费后方可安排复试。"
+            },
+            {
+              "label": "申请考核院系审核结果报送",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "end": "2027-01-05",
+              "kind": "system",
+              "note": "由招生学院报送研究生招生办公室。"
+            },
+            {
+              "label": "申请考核综合考核",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2027-01-06",
+              "end": "2027-01-13",
+              "kind": "review",
+              "note": "学校拟定时段，具体场次另行通知。",
+              "tentative": true
             }
           ],
           "source": {
@@ -90029,7 +90582,8 @@
                 "url": "https://yjsb.taru.edu.cn/__local/7/C9/20/59698F23D257BAEC0334523DE57_F205C121_32302.pdf"
               },
               "end": "2026-12-25",
-              "kind": "materials"
+              "kind": "materials",
+              "note": "可邮寄或递交至新校区研究生楼 126-1 室。按两项选拔通知分别准备材料。"
             },
             {
               "label": "硕博连读与申请考核材料审核",
@@ -90058,6 +90612,74 @@
               },
               "kind": "materials",
               "note": "校方章程要求在 2027 年 4 月 30 日前交至学校研招办。"
+            },
+            {
+              "label": "硕博连读线上缴纳报名费",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "kind": "payment",
+              "note": "在塔里木大学研究生招生管理系统缴纳 120 元，通知要求完成缴费后方可安排复试。"
+            },
+            {
+              "label": "硕博连读院系审核结果报送",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "end": "2027-01-05",
+              "kind": "system",
+              "note": "由招生学院报送研究生招生办公室。"
+            },
+            {
+              "label": "硕博连读综合考核",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2027-01-06",
+              "end": "2027-01-13",
+              "kind": "review",
+              "note": "学校拟定时段，具体场次另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核线上缴纳报名费",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "kind": "payment",
+              "note": "在塔里木大学研究生招生管理系统缴纳 120 元，通知要求完成缴费后方可安排复试。"
+            },
+            {
+              "label": "申请考核院系审核结果报送",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "end": "2027-01-05",
+              "kind": "system",
+              "note": "由招生学院报送研究生招生办公室。"
+            },
+            {
+              "label": "申请考核综合考核",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2027-01-06",
+              "end": "2027-01-13",
+              "kind": "review",
+              "note": "学校拟定时段，具体场次另行通知。",
+              "tentative": true
             }
           ],
           "source": {
@@ -90085,7 +90707,8 @@
                 "url": "https://yjsb.taru.edu.cn/__local/7/C9/20/59698F23D257BAEC0334523DE57_F205C121_32302.pdf"
               },
               "end": "2026-12-25",
-              "kind": "materials"
+              "kind": "materials",
+              "note": "可邮寄或递交至新校区研究生楼 126-1 室。按两项选拔通知分别准备材料。"
             },
             {
               "label": "硕博连读与申请考核材料审核",
@@ -90114,6 +90737,74 @@
               },
               "kind": "materials",
               "note": "校方章程要求在 2027 年 4 月 30 日前交至学校研招办。"
+            },
+            {
+              "label": "硕博连读线上缴纳报名费",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "kind": "payment",
+              "note": "在塔里木大学研究生招生管理系统缴纳 120 元，通知要求完成缴费后方可安排复试。"
+            },
+            {
+              "label": "硕博连读院系审核结果报送",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "end": "2027-01-05",
+              "kind": "system",
+              "note": "由招生学院报送研究生招生办公室。"
+            },
+            {
+              "label": "硕博连读综合考核",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2027-01-06",
+              "end": "2027-01-13",
+              "kind": "review",
+              "note": "学校拟定时段，具体场次另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核线上缴纳报名费",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "kind": "payment",
+              "note": "在塔里木大学研究生招生管理系统缴纳 120 元，通知要求完成缴费后方可安排复试。"
+            },
+            {
+              "label": "申请考核院系审核结果报送",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "end": "2027-01-05",
+              "kind": "system",
+              "note": "由招生学院报送研究生招生办公室。"
+            },
+            {
+              "label": "申请考核综合考核",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2027-01-06",
+              "end": "2027-01-13",
+              "kind": "review",
+              "note": "学校拟定时段，具体场次另行通知。",
+              "tentative": true
             }
           ],
           "source": {
@@ -90141,7 +90832,8 @@
                 "url": "https://yjsb.taru.edu.cn/__local/7/C9/20/59698F23D257BAEC0334523DE57_F205C121_32302.pdf"
               },
               "end": "2026-12-25",
-              "kind": "materials"
+              "kind": "materials",
+              "note": "可邮寄或递交至新校区研究生楼 126-1 室。按两项选拔通知分别准备材料。"
             },
             {
               "label": "硕博连读与申请考核材料审核",
@@ -90170,6 +90862,74 @@
               },
               "kind": "materials",
               "note": "校方章程要求在 2027 年 4 月 30 日前交至学校研招办。"
+            },
+            {
+              "label": "硕博连读线上缴纳报名费",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "kind": "payment",
+              "note": "在塔里木大学研究生招生管理系统缴纳 120 元，通知要求完成缴费后方可安排复试。"
+            },
+            {
+              "label": "硕博连读院系审核结果报送",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "end": "2027-01-05",
+              "kind": "system",
+              "note": "由招生学院报送研究生招生办公室。"
+            },
+            {
+              "label": "硕博连读综合考核",
+              "source": {
+                "title": "塔里木大学2027年硕博连读研究生选拔通知",
+                "url": "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2027-01-06",
+              "end": "2027-01-13",
+              "kind": "review",
+              "note": "学校拟定时段，具体场次另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核线上缴纳报名费",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "kind": "payment",
+              "note": "在塔里木大学研究生招生管理系统缴纳 120 元，通知要求完成缴费后方可安排复试。"
+            },
+            {
+              "label": "申请考核院系审核结果报送",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "end": "2027-01-05",
+              "kind": "system",
+              "note": "由招生学院报送研究生招生办公室。"
+            },
+            {
+              "label": "申请考核综合考核",
+              "source": {
+                "title": "塔里木大学2027年申请考核制博士研究生招生通知",
+                "url": "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf",
+                "publishedAt": "2026-12-05"
+              },
+              "start": "2027-01-06",
+              "end": "2027-01-13",
+              "kind": "review",
+              "note": "学校拟定时段，具体场次另行通知。",
+              "tentative": true
             }
           ],
           "source": {
@@ -140958,6 +141718,40 @@
           "start": "2026-09-21T09:00:00+08:00",
           "end": "2026-10-18",
           "kind": "system"
+        },
+        {
+          "label": "硕博连读校内网上报名",
+          "source": {
+            "title": "广州医科大学2027年硕博连读研究生选拔通知",
+            "url": "https://yjs.gzhmu.edu.cn/info/1003/44592.htm",
+            "publishedAt": "2026-11-27"
+          },
+          "start": "2026-11-27",
+          "end": "2026-12-06",
+          "note": "按通知二维码在线填写。"
+        },
+        {
+          "label": "硕博连读提交电子申请材料",
+          "source": {
+            "title": "广州医科大学2027年硕博连读研究生选拔通知",
+            "url": "https://yjs.gzhmu.edu.cn/info/1003/44592.htm",
+            "publishedAt": "2026-11-27"
+          },
+          "start": "2026-11-27",
+          "end": "2026-12-06",
+          "kind": "materials",
+          "note": "按导师所在单位要求发至指定邮箱或网址。"
+        },
+        {
+          "label": "硕博连读院系答辩考核",
+          "source": {
+            "title": "广州医科大学2027年硕博连读研究生选拔通知",
+            "url": "https://yjs.gzhmu.edu.cn/info/1003/44592.htm",
+            "publishedAt": "2026-11-27"
+          },
+          "kind": "review",
+          "note": "预计报名结束后 3 个工作日内进行。实际时间、PPT 提交和答辩方式由各医院或学院通知。",
+          "tentative": true
         }
       ],
       "departments": [

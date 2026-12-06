@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 299,
     "currentListedDepartments": 3415,
     "currentDepartmentsWithDates": 2853,
-    "confirmedRegistrationDeadlines": 3181,
+    "confirmedRegistrationDeadlines": 3192,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -299,14 +299,28 @@
         "departmentCount": 16
       },
       "siteCandidates": 12,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
+      "sitesChecked": 161,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 17,
       "departmentsWithDates": 17,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367881.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "http://ai.bjtu.edu.cn/tzgg/rcpytzgg/2aaa5099540f446691a13d975c941bf1.htm",
+        "http://cs.bjtu.edu.cn/zsjy/yjszs3/yjszs_sszs/20ecc413aa854846aaa12f4e682ab62d.htm",
+        "http://cs.bjtu.edu.cn/zsjy/yjszs3/yjszs_sszs/8ce8fda50ff4483fbac2176c12a33b2b.htm",
+        "http://eie.bjtu.edu.cn/cms/item/6455.html",
+        "http://env.bjtu.edu.cn/cms/item/2330.html",
+        "http://soms.bjtu.edu.cn/tzgg/99a0e1a17f064de991c8f6116eac7639.htm",
+        "https://cst.bjtu.edu.cn/tzgg/142bd7f332e94c90941341b777e807a2.htm",
+        "https://nee.bjtu.edu.cn/tzgg/04d587aac0a64331be704e96d146d66c.htm",
+        "https://nee.bjtu.edu.cn/tzgg/f6d923b1fa524d1f9b785493cb9d3f35.htm",
+        "https://yzb.bjtu.edu.cn/bszs/68b3730a7ab047e2bd476fc70a1f17b4.htm",
+        "https://yzb.bjtu.edu.cn/bszs/6ddc31a8f5da4eee87bc403341ee90ec.htm"
+      ],
+      "reviewNote": "补录七个单位的直博预报名、复试和研招网节点，并核实申请考核校级材料及经管学院、马克思主义学院定向就业笔试。各院系本轮申请考核独立日程仍待核实。"
     },
     {
       "slug": "cn-39",
@@ -3106,14 +3120,18 @@
         "departmentCount": 27
       },
       "siteCandidates": 7,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 4,
+      "sitesChecked": 24,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 29,
       "departmentsWithDates": 29,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368033.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "http://gs.dlut.edu.cn/info/1173/52262.htm"
+      ],
+      "reviewNote": "补录少数民族骨干计划博士的复试材料截止、外语加试、抽号与文管、理工医分组面试。"
     },
     {
       "slug": "cn-139",
@@ -5314,21 +5332,23 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10570",
         "departmentCount": 1
       },
-      "siteCandidates": 4,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 5,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "candidateSourceUrls": [
         "https://yjs.gzhmu.edu.cn/info/1003/39582.htm",
         "https://www.gzlab.ac.cn/recruit/52.html",
         "https://yjs.gzhmu.edu.cn/info/1003/39532.htm",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://yjs.gzhmu.edu.cn/info/1003/44592.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368419.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "补录硕博连读网报、电子材料及答辩安排。具体招生导师及院系范围仍待核实附件。"
     },
     {
       "slug": "cn-296",
@@ -9980,21 +10000,24 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10757",
         "departmentCount": 5
       },
-      "siteCandidates": 4,
-      "sitesChecked": 8,
-      "verifiedSchoolTimeItems": 5,
+      "siteCandidates": 6,
+      "sitesChecked": 17,
+      "verifiedSchoolTimeItems": 11,
       "verifiedCurrentDepartments": 5,
       "departmentsWithDates": 5,
       "candidateSourceUrls": [
         "https://yjsb.taru.edu.cn/info/13151/274609.htm",
         "https://yjsb.taru.edu.cn/info/13151/274606.htm",
         "https://yjsb.taru.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=880475542&wbfileid=18248797",
-        "https://yjsb.taru.edu.cn/__local/7/C9/20/59698F23D257BAEC0334523DE57_F205C121_32302.pdf"
+        "https://yjsb.taru.edu.cn/__local/7/C9/20/59698F23D257BAEC0334523DE57_F205C121_32302.pdf",
+        "https://yjsb.taru.edu.cn/__local/9/3C/AA/29DFA3F560416283C2A5031073A_3189C1B7_208BB.pdf",
+        "https://yjsb.taru.edu.cn/__local/F/AF/52/915725420AE14B5A505EABAE531_71244644_20023.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368612.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "按硕博连读和申请考核两份正式通知核实五个招生学院的线上缴费、审核结果报送、拟定综合考核日程，并补充纸质材料可邮寄。"
     },
     {
       "slug": "cn-1142",
