@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 288,
     "schoolsWithOfficialCandidates": 291,
     "currentListedDepartments": 3342,
-    "currentDepartmentsWithDates": 2644,
-    "confirmedRegistrationDeadlines": 3001,
+    "currentDepartmentsWithDates": 2664,
+    "confirmedRegistrationDeadlines": 3021,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -106,14 +106,15 @@
         "departmentCount": 19
       },
       "siteCandidates": 4,
-      "sitesChecked": 15,
-      "verifiedSchoolTimeItems": 4,
+      "sitesChecked": 17,
+      "verifiedSchoolTimeItems": 9,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "candidateSourceUrls": [
         "https://grs.dlmu.edu.cn/info/1103/34851.htm",
         "https://grs.dlmu.edu.cn/info/1103/34861.htm",
-        "https://nvc.dlmu.edu.cn/info/1049/13383.htm"
+        "https://nvc.dlmu.edu.cn/info/1049/13383.htm",
+        "https://grs.dlmu.edu.cn/info/1139/34691.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368030.dhtml",
@@ -8348,11 +8349,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10019",
         "departmentCount": 19
       },
-      "siteCandidates": 22,
-      "sitesChecked": 30,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 24,
+      "sitesChecked": 37,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 20,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 20,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367893.dhtml",
         "pagesChecked": 3
@@ -8379,7 +8380,9 @@
         "https://yyxy.cau.edu.cn/art/2026/10/23/art_3227_1142611.html",
         "https://yz.cau.edu.cn/art/2026/10/23/art_41742_1142665.html",
         "https://yz.cau.edu.cn/module/download/downfile.jsp?classid=0&filename=a720fdf9c55d406f8a54c256729ec5b8.xlsx",
-        "https://zihuan.cau.edu.cn/art/2026/11/2/art_49053_1143910.html"
+        "https://zihuan.cau.edu.cn/art/2026/11/2/art_49053_1143910.html",
+        "https://cem.cau.edu.cn/art/2026/10/28/art_56975_1143365.html",
+        "https://yz.cau.edu.cn/art/2026/10/22/art_41740_1142142.html"
       ]
     },
     {
