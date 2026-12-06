@@ -78525,6 +78525,27 @@
             "url": "http://see.cumt.edu.cn/__local/E/88/65/9DA7E48CF0A76B897E034BC35B7_9387F82A_21382.pdf",
             "publishedAt": "2026-09-29"
           }
+        },
+        {
+          "name": "矿业工程学院",
+          "windows": [
+            {
+              "label": "本研贯通项目含直博第三批复试成绩公布",
+              "source": {
+                "title": "中国矿业大学矿业工程学院2027年本研贯通项目含直博第三批次复试成绩公布",
+                "url": "http://dm.cumt.edu.cn/info/1019/1528.htm",
+                "publishedAt": "2026-09-16"
+              },
+              "start": "2026-09-16",
+              "kind": "system",
+              "note": "适用于矿业工程学院本研贯通项目第三批次，公告同时覆盖本硕博和直博。"
+            }
+          ],
+          "source": {
+            "title": "中国矿业大学矿业工程学院2027年本研贯通项目含直博第三批次复试成绩公布",
+            "url": "http://dm.cumt.edu.cn/info/1019/1528.htm",
+            "publishedAt": "2026-09-16"
+          }
         }
       ]
     },
@@ -115079,6 +115100,69 @@
             "url": "https://yjsy.xaut.edu.cn/zsgz/bszs.htm"
           },
           "note": "现有院系细则要求按学校发布的博士招生通知完成网报及材料提交。具体日期待校级报名公告核实。"
+        },
+        {
+          "label": "直博校内预报名",
+          "source": {
+            "title": "西安理工大学2027年接收推荐免试攻读研究生通知",
+            "url": "https://yjsy.xaut.edu.cn/info/1064/5044.htm",
+            "publishedAt": "2026-09-10"
+          },
+          "end": "2026-09-21T09:00:00+08:00",
+          "note": "须在研招网推免服务系统开放前，通过西安理工大学招生服务平台预报名。"
+        },
+        {
+          "label": "直博校内预报名材料上传",
+          "source": {
+            "title": "西安理工大学2027年接收推荐免试攻读研究生通知",
+            "url": "https://yjsy.xaut.edu.cn/info/1064/5044.htm",
+            "publishedAt": "2026-09-10"
+          },
+          "end": "2026-09-21T09:00:00+08:00",
+          "kind": "materials",
+          "note": "校内预报名时按系统要求上传报名材料。"
+        },
+        {
+          "label": "直博研招网正式报名开放",
+          "source": {
+            "title": "西安理工大学2027年接收推荐免试攻读研究生通知",
+            "url": "https://yjsy.xaut.edu.cn/info/1064/5044.htm",
+            "publishedAt": "2026-09-10"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "kind": "system",
+          "note": "系统开放后应尽早正式报名。学校按照先申请先审核的原则择优选拔，额满为止。"
+        },
+        {
+          "label": "直博研招网报名缴费",
+          "source": {
+            "title": "西安理工大学2027年接收推荐免试攻读研究生通知",
+            "url": "https://yjsy.xaut.edu.cn/info/1064/5044.htm",
+            "publishedAt": "2026-09-10"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "kind": "payment",
+          "note": "在研招网正式报名时在线缴费。"
+        },
+        {
+          "label": "直博复试材料提交及原件核验",
+          "source": {
+            "title": "西安理工大学2027年接收推荐免试攻读研究生通知",
+            "url": "https://yjsy.xaut.edu.cn/info/1064/5044.htm",
+            "publishedAt": "2026-09-10"
+          },
+          "kind": "materials",
+          "note": "参加院系复试时按要求提交材料，携带原件核验。"
+        },
+        {
+          "label": "直博分批复试",
+          "source": {
+            "title": "西安理工大学2027年接收推荐免试攻读研究生通知",
+            "url": "https://yjsy.xaut.edu.cn/info/1064/5044.htm",
+            "publishedAt": "2026-09-10"
+          },
+          "kind": "review",
+          "note": "学校分批审核并通过研招网发出复试通知，具体场次由报考院系安排。"
         }
       ],
       "departments": [
@@ -115264,7 +115348,8 @@
             "title": "西安理工大学光电科学与智能仪器学院2027年博士研究生申请考核制招生选拔实施办法",
             "url": "https://gyxy.xaut.edu.cn/info/1118/1549.htm",
             "publishedAt": "2026-12-04"
-          }
+          },
+          "code": "127"
         },
         {
           "name": "生态环境与化工学院",
@@ -115294,7 +115379,8 @@
             "title": "西安理工大学生态环境与化工学院2027年博士研究生申请考核制招生选拔实施细则",
             "url": "https://hhxy.xaut.edu.cn/info/1003/1705.htm",
             "publishedAt": "2026-12-04"
-          }
+          },
+          "code": "126"
         }
       ]
     }

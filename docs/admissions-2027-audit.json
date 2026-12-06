@@ -8,11 +8,11 @@
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
     "schoolsWithCurrentRecords": 290,
-    "schoolsWithCurrentDates": 284,
+    "schoolsWithCurrentDates": 285,
     "schoolsWithOfficialCandidates": 288,
-    "currentListedDepartments": 3284,
-    "currentDepartmentsWithDates": 2309,
-    "confirmedRegistrationDeadlines": 2518,
+    "currentListedDepartments": 3285,
+    "currentDepartmentsWithDates": 2310,
+    "confirmedRegistrationDeadlines": 2519,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1914,11 +1914,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10290",
         "departmentCount": 18
       },
-      "siteCandidates": 4,
-      "sitesChecked": 18,
+      "siteCandidates": 5,
+      "sitesChecked": 23,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 3,
-      "departmentsWithDates": 2,
+      "verifiedCurrentDepartments": 4,
+      "departmentsWithDates": 3,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368184.dhtml",
         "pagesChecked": 3
@@ -1929,7 +1929,8 @@
         "https://gs.cumt.edu.cn/info/1060/4370.htm",
         "http://see.cumt.edu.cn/__local/E/88/65/9DA7E48CF0A76B897E034BC35B7_9387F82A_21382.pdf",
         "https://energy.cumt.edu.cn/__local/6/02/AB/2B0FD2815BD74DFE20AC5A07D45_EADA0BD1_184EF.pdf",
-        "https://ncee.cumt.edu.cn/info/1016/1513.htm"
+        "https://ncee.cumt.edu.cn/info/1016/1513.htm",
+        "http://dm.cumt.edu.cn/info/1019/1528.htm"
       ]
     },
     {
@@ -5640,9 +5641,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10700",
         "departmentCount": 10
       },
-      "siteCandidates": 10,
-      "sitesChecked": 18,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 11,
+      "sitesChecked": 28,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 7,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -5659,7 +5660,8 @@
         "https://sba.xaut.edu.cn/__local/C/1D/58/24E10BA6ABFAA59FC0FC56B1F5A_092AFC5C_3FBA2.pdf",
         "https://tmjz.xaut.edu.cn/__local/9/E2/BF/E59CD75960900E1418CCCEDF939_FC1CB96D_2C0AF.pdf",
         "https://whe.xaut.edu.cn/info/1428/7147.htm",
-        "https://yjsy.xaut.edu.cn/zsgz/bszs.htm"
+        "https://yjsy.xaut.edu.cn/zsgz/bszs.htm",
+        "https://yjsy.xaut.edu.cn/info/1064/5044.htm"
       ]
     },
     {
