@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 229,
-    "schoolsWithCurrentDates": 215,
-    "schoolsWithOfficialCandidates": 228,
-    "currentListedDepartments": 2622,
-    "currentDepartmentsWithDates": 1856,
-    "confirmedRegistrationDeadlines": 2041,
+    "schoolsWithCurrentRecords": 232,
+    "schoolsWithCurrentDates": 218,
+    "schoolsWithOfficialCandidates": 230,
+    "currentListedDepartments": 2646,
+    "currentDepartmentsWithDates": 1879,
+    "confirmedRegistrationDeadlines": 2065,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2200,15 +2200,36 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10487",
         "departmentCount": 42
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 19,
+      "sitesChecked": 29,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 17,
+      "departmentsWithDates": 16,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368358.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://gszs.hust.edu.cn/info/1106/4142.htm",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645480",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645554",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645555",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645558",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645559",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645610",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645618",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645707",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645742",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645780",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645781",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645994",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646093",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646170",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646242",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646372",
+        "https://www.gzlab.ac.cn/recruit/52.html",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-128",
@@ -4499,13 +4520,16 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10570",
         "departmentCount": 1
       },
-      "siteCandidates": 1,
-      "sitesChecked": 8,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 4,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "candidateSourceUrls": [
-        "https://yjs.gzhmu.edu.cn/info/1003/39582.htm"
+        "https://yjs.gzhmu.edu.cn/info/1003/39582.htm",
+        "https://www.gzlab.ac.cn/recruit/52.html",
+        "https://yjs.gzhmu.edu.cn/info/1003/39532.htm",
+        "https://yz.chsi.com.cn/tm/"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368419.dhtml",
@@ -6553,15 +6577,31 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10389",
         "departmentCount": 19
       },
-      "siteCandidates": 0,
-      "sitesChecked": 2,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 14,
+      "sitesChecked": 16,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 6,
+      "departmentsWithDates": 6,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368253.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://clxy.fafu.edu.cn/b9/c4/c666a440772/page.htm",
+        "https://hyxy.fafu.edu.cn/b9/a2/c11459a440738/page.htm",
+        "https://net.fafu.edu.cn/hist/b9/db/c13577a440795/page.htm",
+        "https://net.fafu.edu.cn/hist/bf/7e/c13577a442238/page.htm",
+        "https://yjsy.fafu.edu.cn/_upload/article/files/4f/23/546852ba41649774b4cbc872f9d3/b0c69df0-32cd-4a9e-b648-469c71f676b0.xls",
+        "https://yjsy.fafu.edu.cn/b8/64/c3605a440420/page.htm",
+        "https://yyxy.fafu.edu.cn/ac/f9/c1014a437497/page.htm",
+        "https://yyxy.fafu.edu.cn/b9/b4/c1014a440756/page.htm",
+        "https://yz.chsi.com.cn/tm/",
+        "https://zbxy.fafu.edu.cn/b9/90/c805a440720/page.htm",
+        "https://zbxy.fafu.edu.cn/bf/a6/c805a442278/page.htm",
+        "https://zhxy.fafu.edu.cn/ac/69/c13530a437353/page.htm",
+        "https://zhxy.fafu.edu.cn/ba/1d/c13530a440861/page.htm",
+        "https://zhxy.fafu.edu.cn/c0/1d/c13530a442397/page.htm"
+      ]
     },
     {
       "slug": "cn-470",
