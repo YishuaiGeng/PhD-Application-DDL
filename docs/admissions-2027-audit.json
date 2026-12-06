@@ -10,8 +10,8 @@
     "schoolsWithCurrentRecords": 298,
     "schoolsWithCurrentDates": 293,
     "schoolsWithOfficialCandidates": 297,
-    "currentListedDepartments": 3361,
-    "currentDepartmentsWithDates": 2679,
+    "currentListedDepartments": 3379,
+    "currentDepartmentsWithDates": 2697,
     "confirmedRegistrationDeadlines": 3032,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
@@ -2916,19 +2916,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10112",
         "departmentCount": 19
       },
-      "siteCandidates": 2,
-      "sitesChecked": 12,
+      "siteCandidates": 3,
+      "sitesChecked": 16,
       "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 9,
+      "departmentsWithDates": 9,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367994.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "http://www.gs.tyut.edu.cn/info/1261/16579.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "http://www.gs.tyut.edu.cn/info/1261/16789.htm"
+      ],
+      "reviewNote": "按学校公示附件的招生类型核对 9 个实际接收直博生的单位，校级通知的考核、材料要求和全国系统时段适用于这些单位。其余当年招生单位仍需按正式招生目录核实。"
     },
     {
       "slug": "cn-140",
@@ -3365,9 +3367,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10298",
         "departmentCount": 16
       },
-      "siteCandidates": 3,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 3,
+      "siteCandidates": 4,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -3377,7 +3379,8 @@
       "candidateSourceUrls": [
         "http://yz.njfu.edu.cn//sszs/20260915/i364165.html",
         "http://yz.njfu.edu.cn//tzgg/20260825/i363155.html",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "http://yz.njfu.edu.cn//tzgg/20260630/i360674.html"
       ]
     },
     {
@@ -8804,20 +8807,23 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10028",
         "departmentCount": 21
       },
-      "siteCandidates": 2,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 6,
-      "verifiedCurrentDepartments": 6,
-      "departmentsWithDates": 6,
+      "siteCandidates": 5,
+      "sitesChecked": 16,
+      "verifiedSchoolTimeItems": 7,
+      "verifiedCurrentDepartments": 15,
+      "departmentsWithDates": 15,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367860.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "https://www.gaodun.com/shenbo/1800149.html",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://grad.cnu.edu.cn/docs/2026-09/b4214fbdbcab4a888416e6a31192c693.pdf",
+        "https://grad.cnu.edu.cn/zs1/bszs/5dfd5ccc66b0462a96dcdfabe1ca2458.htm",
+        "https://grad.cnu.edu.cn/zs1/bszs/cf98c355636e4b67acfe74d03a4da439.htm"
       ],
-      "reviewNote": "已核对高顿转载的本科直博工作办法及研招网推免服务系统时段。已列的六个院系为办法点名开展预报名的单位，完整招生专业目录待核实。"
+      "reviewNote": "已由研究生院原文及附件 4 确认全部 15 个本科直博招生单位。9 月 14 日材料截止仅适用于工作办法点名开展预报名的六个院系。"
     },
     {
       "slug": "cn-591",
