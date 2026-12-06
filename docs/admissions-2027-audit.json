@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 299,
     "schoolsWithCurrentDates": 294,
     "schoolsWithOfficialCandidates": 298,
-    "currentListedDepartments": 3404,
-    "currentDepartmentsWithDates": 2726,
-    "confirmedRegistrationDeadlines": 3046,
+    "currentListedDepartments": 3405,
+    "currentDepartmentsWithDates": 2727,
+    "confirmedRegistrationDeadlines": 3052,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -873,11 +873,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10055",
         "departmentCount": 37
       },
-      "siteCandidates": 38,
-      "sitesChecked": 73,
+      "siteCandidates": 43,
+      "sitesChecked": 81,
       "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 35,
-      "departmentsWithDates": 35,
+      "verifiedCurrentDepartments": 36,
+      "departmentsWithDates": 36,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367949.dhtml",
         "pagesChecked": 3
@@ -920,8 +920,14 @@
         "https://wxy.nankai.edu.cn/_upload/article/files/8e/92/f9110ffc4c88a5157896514f99d8/016f797b-23d7-4136-9ab9-cfb6927e9c04.pdf",
         "https://yzb.nankai.edu.cn/2026/1029/c2561a605399/page.htm",
         "https://yzb.nankai.edu.cn/2026/1125/c2561a607597/page.htm",
-        "https://zfxy.nankai.edu.cn/__local/8/91/39/82950080397685C4589C78D4EB8_4C716163_2D004.pdf"
-      ]
+        "https://zfxy.nankai.edu.cn/__local/8/91/39/82950080397685C4589C78D4EB8_4C716163_2D004.pdf",
+        "https://bs.nankai.edu.cn/_upload/article/files/44/fd/bcd09b9d47748115fcca4f98c786/7c7e7d11-db68-4875-8e62-02f5eaa3e4b1.pdf",
+        "https://bs.nankai.edu.cn/_upload/article/files/d4/97/9be926524e84949559053d9fe35e/87ef17b0-9b42-417b-bd63-156cffe9608e.pdf",
+        "https://tedabio.nankai.edu.cn/2026/1104/c4701a606022/page.htm",
+        "https://tedabio.nankai.edu.cn/2026/1124/c4701a607427/page.htm",
+        "https://tedabio.nankai.edu.cn/2026/1201/c4701a607992/page.htm"
+      ],
+      "reviewNote": "商学院直博及硕博连读日期来自院系原文附件。泰达生物技术研究院按两类选拔细则补录；入围通知注明具体复试场次待通知，当年院系代码待复核。"
     },
     {
       "slug": "cn-60",
@@ -1667,14 +1673,19 @@
         "departmentCount": 45
       },
       "siteCandidates": 47,
-      "sitesChecked": 12,
+      "sitesChecked": 15,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 47,
       "departmentsWithDates": 33,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368479.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://acem.scu.edu.cn/info/1003/14303.htm",
+        "https://acem.scu.edu.cn/info/1003/14361.htm"
+      ],
+      "reviewNote": "建筑与环境学院单独公布普通招考材料寄达及上传要求，硕博连读独立报名、缴费和纸质材料截止时间另见院系选拔通知。"
     },
     {
       "slug": "cn-100",
@@ -3211,8 +3222,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10315",
         "departmentCount": 24
       },
-      "siteCandidates": 3,
-      "sitesChecked": 11,
+      "siteCandidates": 4,
+      "sitesChecked": 14,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 22,
       "departmentsWithDates": 22,
@@ -3222,8 +3233,11 @@
       },
       "candidateSourceUrls": [
         "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
-        "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf"
-      ]
+        "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
+        "http://yswx.njucm.edu.cn/2026/1130/c4231a174369/page.htm",
+        "http://yswx.njucm.edu.cn/2026/1202/c4231a174482/page.htm"
+      ],
+      "reviewNote": "中医药文献研究院实施细则确认 12 月 8 日的报到、面试准确时间，适用于本院全日制申请考核综合考核。"
     },
     {
       "slug": "cn-163",
