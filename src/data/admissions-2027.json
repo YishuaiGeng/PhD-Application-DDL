@@ -77827,6 +77827,29 @@
           "name": "创新创意设计学院",
           "windows": [
             {
+              "label": "第一批博士网上报名",
+              "source": {
+                "title": "南方科技大学创新创意设计学院招收2027级博士研究生",
+                "url": "https://designschool.sustech.edu.cn/cn/admission/masters-admissions/925.html",
+                "publishedAt": "2026-11-12"
+              },
+              "start": "2026-11-12T00:00:00+08:00",
+              "end": "2026-12-02T00:00:00+08:00",
+              "note": "在学校研究生招生服务系统选择“第一批博士报名”。"
+            },
+            {
+              "label": "第一批博士在线提交报名材料",
+              "source": {
+                "title": "南方科技大学创新创意设计学院招收2027级博士研究生",
+                "url": "https://designschool.sustech.edu.cn/cn/admission/masters-admissions/925.html",
+                "publishedAt": "2026-11-12"
+              },
+              "start": "2026-11-12T00:00:00+08:00",
+              "end": "2026-12-02T00:00:00+08:00",
+              "kind": "materials",
+              "note": "按学院简章填写报名信息并上传申请材料。"
+            },
+            {
               "label": "直博校内预报名",
               "source": {
                 "title": "南方科技大学创新创意设计学院2027级推免（含直博生）预报名通知",
@@ -77875,8 +77898,9 @@
             }
           ],
           "source": {
-            "title": "南方科技大学创新创意设计学院2027级博士招生快响计划报考通知",
-            "url": "https://designschool.sustech.edu.cn/cn/admission/masters-admissions/914.html"
+            "title": "南方科技大学创新创意设计学院招收2027级博士研究生",
+            "url": "https://designschool.sustech.edu.cn/cn/admission/masters-admissions/925.html",
+            "publishedAt": "2026-11-12"
           }
         },
         {
@@ -77920,19 +77944,2882 @@
           "name": "自动化与智能制造学院",
           "windows": [
             {
+              "label": "第一批博士网上报名",
+              "source": {
+                "title": "南方科技大学自动化与智能制造学院2027级博士研究生招生简章",
+                "url": "https://aim.sustech.edu.cn/Article-detail-id-1034-typeid-7.html",
+                "publishedAt": "2026-11-16"
+              },
+              "start": "2026-11-12T00:00:00+08:00",
+              "end": "2026-12-02T00:00:00+08:00",
+              "note": "在学校研究生招生服务系统选择“第一批博士报名”。"
+            },
+            {
+              "label": "第一批博士在线提交报名材料",
+              "source": {
+                "title": "南方科技大学自动化与智能制造学院2027级博士研究生招生简章",
+                "url": "https://aim.sustech.edu.cn/Article-detail-id-1034-typeid-7.html",
+                "publishedAt": "2026-11-16"
+              },
+              "start": "2026-11-12T00:00:00+08:00",
+              "end": "2026-12-02T00:00:00+08:00",
+              "kind": "materials",
+              "note": "按学院简章填写报名信息并上传申请材料。"
+            },
+            {
+              "label": "博士快响计划报名开始",
+              "source": {
+                "title": "南方科技大学自动化与智能制造学院2027级博士招生快响计划报考通知",
+                "url": "https://aim.sustech.edu.cn/Article-detail-id-1014-typeid-7.html",
+                "publishedAt": "2026-09-28"
+              },
+              "start": "2026-09-23T09:00:00+08:00",
+              "note": "考生可随时提交报名，学院视报名情况组织复试。"
+            },
+            {
               "label": "博士快响计划综合考核",
               "source": {
-                "title": "南方科技大学自动化与智能制造学院2027级博士招生快响计划复试公示",
-                "url": "https://aim.sustech.edu.cn/ueditor/php/upload/file/20261105/1793861711652028.pdf"
+                "title": "南方科技大学自动化与智能制造学院2027级博士招生综合考核工作方案",
+                "url": "https://aim.sustech.edu.cn/Article-detail-id-1032-typeid-7.html",
+                "publishedAt": "2026-11-05"
               },
               "kind": "review",
-              "note": "官方附件确认本批推荐复试，具体考核场次待核实。"
+              "note": "报到时间、复试日期和场次由学院通过邮件通知。"
             }
           ],
           "source": {
-            "title": "南方科技大学自动化与智能制造学院2027级博士招生快响计划复试公示",
-            "url": "https://aim.sustech.edu.cn/ueditor/php/upload/file/20261105/1793861711652028.pdf"
+            "title": "南方科技大学自动化与智能制造学院2027级博士研究生招生简章",
+            "url": "https://aim.sustech.edu.cn/Article-detail-id-1034-typeid-7.html",
+            "publishedAt": "2026-11-16"
           }
+        }
+      ]
+    },
+    "cn-121": {
+      "notice": {
+        "title": "中国地质大学（武汉）2027年招收攻读博士学位研究生招生章程及专业目录",
+        "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/892/66325",
+        "publishedAt": "2026-10-29"
+      },
+      "windows": [
+        {
+          "label": "博士校内报名及信息确认",
+          "source": {
+            "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+            "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+            "publishedAt": "2026-11-25"
+          },
+          "start": "2026-11-02",
+          "end": "2026-11-30T17:00:00+08:00",
+          "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+        },
+        {
+          "label": "博士报名材料在线上传",
+          "source": {
+            "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+            "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+            "publishedAt": "2026-11-25"
+          },
+          "start": "2026-11-02",
+          "end": "2026-11-30T17:00:00+08:00",
+          "kind": "materials"
+        },
+        {
+          "label": "博士纸质申请材料寄送",
+          "source": {
+            "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+            "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+            "publishedAt": "2026-11-25"
+          },
+          "end": "2026-12-05",
+          "kind": "materials",
+          "note": "寄往报考院系，以寄件邮戳日期为准。"
+        },
+        {
+          "label": "申请考核、硕博连读及提前攻博报名费支付",
+          "source": {
+            "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+            "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+            "publishedAt": "2026-11-25"
+          },
+          "start": "2026-11-02",
+          "end": "2026-11-30T17:00:00+08:00",
+          "kind": "payment",
+          "note": "上述方式缴纳 155 元。"
+        },
+        {
+          "label": "申请考核院系复试",
+          "source": {
+            "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+            "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+          },
+          "kind": "review",
+          "note": "由招生院系发布复试录取工作办法和具体日程。"
+        },
+        {
+          "label": "直博校内预报名",
+          "source": {
+            "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+            "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+          },
+          "start": "2026-08-31",
+          "note": "预报名开放日见各招生院系接收推免工作办法。"
+        },
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+        },
+        {
+          "label": "直博复试时提交材料",
+          "source": {
+            "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+            "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+            "publishedAt": "2026-09-14"
+          },
+          "kind": "materials",
+          "note": "直博申请须提交两份专家书面推荐意见。"
+        },
+        {
+          "label": "直博院系复试",
+          "source": {
+            "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+            "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+          },
+          "kind": "review",
+          "note": "学校通知安排在 2026 年 9 月中下旬，具体日期以招生院系通知为准。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "地球与行星科学学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）地球与行星科学学院2027年接收推免生招生录取工作办法",
+                "url": "https://dxy.cug.edu.cn/info/1035/9326.htm"
+              },
+              "end": "2026-09-20T12:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博第一批复试",
+              "source": {
+                "title": "中国地质大学（武汉）地球与行星科学学院2027年第一批推免复试安排",
+                "url": "https://dxy.cug.edu.cn/info/1035/9326.htm"
+              },
+              "start": "2026-09-22T08:30:00+08:00",
+              "kind": "review",
+              "note": "预计安排，具体场次按院系邮件。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）地球与行星科学学院2027年接收推免生招生录取工作办法",
+            "url": "https://dxy.cug.edu.cn/info/1035/9326.htm"
+          },
+          "code": "101"
+        },
+        {
+          "name": "资源学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。材料格式和邮寄要求见院系通知。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+              },
+              "kind": "review",
+              "note": "学校通知安排在 2026 年 9 月中下旬，具体日期以招生院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）资源学院2027年博士报名申请材料提交须知",
+            "url": "https://zyxy.cug.edu.cn/info/1035/21179.htm"
+          },
+          "code": "102"
+        },
+        {
+          "name": "工程学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。材料格式和邮寄要求见院系通知。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+              },
+              "kind": "review",
+              "note": "学校通知安排在 2026 年 9 月中下旬，具体日期以招生院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）工程学院2027年博士研究生报名材料提交通知",
+            "url": "https://gcxy.cug.edu.cn/info/1063/20032.htm"
+          },
+          "code": "103"
+        },
+        {
+          "name": "地球物理与空间信息学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。材料格式和邮寄要求见院系通知。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）地球物理与空间信息学院2027年接收推免生招生录取工作办法",
+                "url": "https://dkxy.cug.edu.cn/info/1037/8523.htm"
+              },
+              "end": "2026-09-17T17:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博第一批复试",
+              "source": {
+                "title": "中国地质大学（武汉）地球物理与空间信息学院2027年第一批推免复试安排",
+                "url": "https://dkxy.cug.edu.cn/info/1037/8523.htm"
+              },
+              "start": "2026-09-20",
+              "kind": "review",
+              "note": "具体场次按学院通知。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）地球物理与空间信息学院2027年博士研究生报名须知",
+            "url": "https://dkxy.cug.edu.cn/info/1037/8693.htm"
+          },
+          "code": "104"
+        },
+        {
+          "name": "环境学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）环境学院2027年接收推免生招生录取工作办法",
+                "url": "https://ses.cug.edu.cn/info/1121/16304.htm"
+              },
+              "end": "2026-09-21",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。公告表述为该日期之前。"
+            },
+            {
+              "label": "直博第一批复试",
+              "source": {
+                "title": "中国地质大学（武汉）环境学院2027年第一批推免复试安排",
+                "url": "https://ses.cug.edu.cn/info/1121/16304.htm"
+              },
+              "start": "2026-09-22T08:30:00+08:00",
+              "kind": "review",
+              "note": "预计安排，具体场次按院系邮件。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）环境学院2027年接收推免生招生录取工作办法",
+            "url": "https://ses.cug.edu.cn/info/1121/16304.htm"
+          },
+          "code": "105"
+        },
+        {
+          "name": "珠宝学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）珠宝学院2027年接收推免生招生录取工作办法",
+                "url": "http://zbxy.cug.edu.cn/syxw/show-881220.html"
+              },
+              "end": "2026-09-17T12:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博第一批复试",
+              "source": {
+                "title": "中国地质大学（武汉）珠宝学院2027年第一批推免复试安排",
+                "url": "http://zbxy.cug.edu.cn/syxw/show-881220.html"
+              },
+              "start": "2026-09-20",
+              "kind": "review",
+              "note": "学院计划线下考核，具体场次按通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）珠宝学院2027年接收推免生招生录取工作办法",
+            "url": "http://zbxy.cug.edu.cn/syxw/show-881220.html"
+          },
+          "code": "106"
+        },
+        {
+          "name": "材料与化学学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）材料与化学学院2027年接收推免生招生录取工作办法",
+                "url": "https://chxy.cug.edu.cn/info/1060/37491.htm"
+              },
+              "end": "2026-09-19T12:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+              },
+              "kind": "review",
+              "note": "学校通知安排在 2026 年 9 月中下旬，具体日期以招生院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）材料与化学学院2027年接收推免生招生录取工作办法",
+            "url": "https://chxy.cug.edu.cn/info/1060/37491.htm"
+          },
+          "code": "107"
+        },
+        {
+          "name": "海洋学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。材料格式和邮寄要求见院系通知。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）海洋学院2027年接收推免生招生录取工作办法",
+                "url": "https://cmst.cug.edu.cn/info/1025/20181.htm"
+              },
+              "end": "2026-09-18T17:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博第一批复试",
+              "source": {
+                "title": "中国地质大学（武汉）海洋学院2027年第一批推免复试安排",
+                "url": "https://cmst.cug.edu.cn/info/1025/20181.htm"
+              },
+              "start": "2026-09-21T15:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）海洋学院2027年博士招生网上报名须知",
+            "url": "https://cmst.cug.edu.cn/info/1049/20751.htm"
+          },
+          "code": "108"
+        },
+        {
+          "name": "地理与信息工程学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）地理与信息工程学院2027年接收推免生招生录取工作办法",
+                "url": "https://xgxy.cug.edu.cn/info/1030/41660.htm"
+              },
+              "end": "2026-09-21",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。公告表述为该日期之前。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+              },
+              "kind": "review",
+              "note": "学校通知安排在 2026 年 9 月中下旬，具体日期以招生院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）地理与信息工程学院2027年接收推免生招生录取工作办法",
+            "url": "https://xgxy.cug.edu.cn/info/1030/41660.htm"
+          },
+          "code": "201"
+        },
+        {
+          "name": "机械与电子信息学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博第一批复试",
+              "source": {
+                "title": "中国地质大学（武汉）机械与电子信息学院2027年第一批推免复试安排",
+                "url": "https://jidian.cug.edu.cn/info/1046/37411.htm"
+              },
+              "start": "2026-09-21T14:30:00+08:00",
+              "end": "2026-09-22",
+              "kind": "review",
+              "note": "各考生具体时段按学院复试通知。"
+            },
+            {
+              "label": "直博第一批材料提交开始",
+              "source": {
+                "title": "中国地质大学（武汉）机械与电子信息学院2027年接收推免生招生录取工作办法",
+                "url": "https://jidian.cug.edu.cn/info/1046/37411.htm"
+              },
+              "start": "2026-09-18",
+              "kind": "materials"
+            },
+            {
+              "label": "直博第二批提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）机械与电子信息学院2027年第二批接收推免生复试公告",
+                "url": "https://jidian.cug.edu.cn/info/1046/37531.htm"
+              },
+              "end": "2026-09-25T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "直博第二批复试",
+              "source": {
+                "title": "中国地质大学（武汉）机械与电子信息学院2027年第二批接收推免生复试公告",
+                "url": "https://jidian.cug.edu.cn/info/1046/37531.htm"
+              },
+              "start": "2026-09-26T09:00:00+08:00",
+              "end": "2026-09-26T12:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）机械与电子信息学院2027年接收推免生招生录取工作办法",
+            "url": "https://jidian.cug.edu.cn/info/1046/37411.htm"
+          },
+          "code": "202"
+        },
+        {
+          "name": "计算机学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）计算机学院2027年接收推免生招生录取工作办法",
+                "url": "https://cs.cug.edu.cn/info/1021/12611.htm"
+              },
+              "end": "2026-09-20T12:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+              },
+              "kind": "review",
+              "note": "学校通知安排在 2026 年 9 月中下旬，具体日期以招生院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）计算机学院2027年接收推免生招生录取工作办法",
+            "url": "https://cs.cug.edu.cn/info/1021/12611.htm"
+          },
+          "code": "203"
+        },
+        {
+          "name": "人工智能与自动化学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）人工智能与自动化学院2027年接收推免生招生录取工作办法",
+                "url": "https://au.cug.edu.cn/info/1057/15734.htm"
+              },
+              "end": "2026-09-19T12:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博第一批复试",
+              "source": {
+                "title": "中国地质大学（武汉）人工智能与自动化学院2027年第一批推免复试安排",
+                "url": "https://au.cug.edu.cn/info/1057/15734.htm"
+              },
+              "start": "2026-09-22",
+              "kind": "review",
+              "note": "预计下午组织，安排见院系邮件。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）人工智能与自动化学院2027年接收推免生招生录取工作办法",
+            "url": "https://au.cug.edu.cn/info/1057/15734.htm"
+          },
+          "code": "204"
+        },
+        {
+          "name": "经济管理学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核复试笔试",
+              "source": {
+                "title": "中国地质大学（武汉）经济管理学院2027年博士研究生招生复试笔试通知",
+                "url": "https://jgxy.cug.edu.cn/info/1133/20754.htm"
+              },
+              "kind": "review",
+              "note": "学院公布各专业笔试内容，考试日期以复试安排为准。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）经济管理学院2027年接收推免生招生录取工作办法",
+                "url": "https://jgxy.cug.edu.cn/info/1137/19794.htm"
+              },
+              "end": "2026-09-18T00:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。原文为 9 月 17 日 24:00 前。"
+            },
+            {
+              "label": "直博第一批复试",
+              "source": {
+                "title": "中国地质大学（武汉）经济管理学院2027年第一批推免复试安排",
+                "url": "https://jgxy.cug.edu.cn/info/1137/19794.htm"
+              },
+              "start": "2026-09-22",
+              "kind": "review",
+              "note": "线上考核的场次和平台由学院通知。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）经济管理学院2027年博士研究生招生复试笔试通知",
+            "url": "https://jgxy.cug.edu.cn/info/1133/20754.htm"
+          },
+          "code": "301"
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "硕博连读、提前攻博及本科直博校内报名",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "申请考核校内报名",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-06",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "院系实施细则写明 11 月 6 日开始，截止时间执行学校延期公告。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。材料格式和邮寄要求见院系通知。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+              },
+              "kind": "review",
+              "note": "学校通知安排在 2026 年 9 月中下旬，具体日期以招生院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）马克思主义学院2027年申请考核制博士研究生招生选拔工作实施细则",
+            "url": "https://mkszyxy.cug.edu.cn/info/1029/11228.htm"
+          },
+          "code": "302"
+        },
+        {
+          "name": "公共管理学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）公共管理学院2027年接收推免生招生录取工作办法",
+                "url": "https://ggxy.cug.edu.cn/info/1020/10713.htm"
+              },
+              "end": "2026-09-18T10:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博第一批复试",
+              "source": {
+                "title": "中国地质大学（武汉）公共管理学院2027年第一批推免复试安排",
+                "url": "https://ggxy.cug.edu.cn/info/1020/10713.htm"
+              },
+              "start": "2026-09-20",
+              "kind": "review",
+              "note": "学院预估日期，具体安排以通知为准。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）公共管理学院2027年接收推免生招生录取工作办法",
+            "url": "https://ggxy.cug.edu.cn/info/1020/10713.htm"
+          },
+          "code": "303"
+        },
+        {
+          "name": "艺术与传媒学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）艺术与传媒学院2027年接收推免生招生录取工作办法",
+                "url": "https://sac.cug.edu.cn/info/1004/14644.htm"
+              },
+              "end": "2026-09-19T18:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+              },
+              "kind": "review",
+              "note": "学校通知安排在 2026 年 9 月中下旬，具体日期以招生院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）艺术与传媒学院2027年接收推免生招生录取工作办法",
+            "url": "https://sac.cug.edu.cn/info/1004/14644.htm"
+          },
+          "code": "304"
+        },
+        {
+          "name": "数学与物理学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。材料格式和邮寄要求见院系通知。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）数学与物理学院2027年接收推免生招生录取工作办法",
+                "url": "https://slxy.cug.edu.cn/info/1017/13519.htm"
+              },
+              "end": "2026-09-18T12:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+              },
+              "kind": "review",
+              "note": "学校通知安排在 2026 年 9 月中下旬，具体日期以招生院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）数学与物理学院2027年博士报名申请材料提交须知",
+            "url": "https://slxy.cug.edu.cn/info/1017/14069.htm"
+          },
+          "code": "402"
+        },
+        {
+          "name": "地质过程与成矿预测全国重点实验室",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）地质过程与成矿预测全国重点实验室2027年接收推免生招生录取工作办法",
+                "url": "https://gpmr.cug.edu.cn/info/1017/4123.htm"
+              },
+              "end": "2026-09-18T12:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博第一批复试",
+              "source": {
+                "title": "中国地质大学（武汉）地质过程与成矿预测全国重点实验室2027年第一批推免复试安排",
+                "url": "https://gpmr.cug.edu.cn/info/1017/4123.htm"
+              },
+              "start": "2026-09-21",
+              "kind": "review",
+              "note": "具体场次按实验室邮件。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）地质过程与成矿预测全国重点实验室2027年接收推免生招生录取工作办法",
+            "url": "https://gpmr.cug.edu.cn/info/1017/4123.htm"
+          },
+          "code": "601"
+        },
+        {
+          "name": "地质微生物与环境全国重点实验室",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+              },
+              "kind": "review",
+              "note": "学校通知安排在 2026 年 9 月中下旬，具体日期以招生院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+            "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+          },
+          "code": "602"
+        },
+        {
+          "name": "湖北巴东地质灾害国家野外科学观测研究站",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。材料格式和邮寄要求见院系通知。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）湖北巴东地质灾害国家野外科学观测研究站2027年接收推免生招生录取工作办法",
+                "url": "https://tgrc.cug.edu.cn/info/1035/3570.htm"
+              },
+              "end": "2026-09-18T12:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博第一批复试",
+              "source": {
+                "title": "中国地质大学（武汉）湖北巴东地质灾害国家野外科学观测研究站2027年第一批推免复试安排",
+                "url": "https://tgrc.cug.edu.cn/info/1035/3570.htm"
+              },
+              "start": "2026-09-21",
+              "kind": "review",
+              "note": "预计下午组织，具体场次按研究站邮件。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）湖北巴东地质灾害国家野外科学观测研究站2027年博士研究生报名材料提交通知",
+            "url": "https://tgrc.cug.edu.cn/info/1055/3770.htm"
+          },
+          "code": "603"
+        },
+        {
+          "name": "先进技术研究院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）先进技术研究院2027年接收推免生招生录取工作办法",
+                "url": "https://xjjsyjy.cug.edu.cn/info/1013/3371.htm"
+              },
+              "end": "2026-09-20",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。公告表述为该日期之前。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+              },
+              "kind": "review",
+              "note": "学校通知安排在 2026 年 9 月中下旬，具体日期以招生院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）先进技术研究院2027年接收推免生招生录取工作办法",
+            "url": "https://xjjsyjy.cug.edu.cn/info/1013/3371.htm"
+          },
+          "code": "604"
+        },
+        {
+          "name": "国家地理信息系统工程技术研究中心",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）国家地理信息系统工程技术研究中心2027年接收推免生招生录取工作办法",
+                "url": "https://gis.cug.edu.cn/info/1019/2788.htm"
+              },
+              "end": "2026-09-18",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。公告表述为该日期之前。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+              },
+              "kind": "review",
+              "note": "学校通知安排在 2026 年 9 月中下旬，具体日期以招生院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）国家地理信息系统工程技术研究中心2027年接收推免生招生录取工作办法",
+            "url": "https://gis.cug.edu.cn/info/1019/2788.htm"
+          },
+          "code": "605"
+        },
+        {
+          "name": "自然资源调查研究院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）自然资源调查研究院2027年接收推免生招生录取工作办法",
+                "url": "https://ddy.cug.edu.cn/info/1040/6715.htm"
+              },
+              "end": "2026-09-19",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。公告表述为该日期之前。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+              },
+              "kind": "review",
+              "note": "学校通知安排在 2026 年 9 月中下旬，具体日期以招生院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）自然资源调查研究院2027年接收推免生招生录取工作办法",
+            "url": "https://ddy.cug.edu.cn/info/1040/6715.htm"
+          },
+          "code": "801"
+        },
+        {
+          "name": "未来技术学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）未来技术学院2027年接收推免生招生录取工作办法",
+                "url": "https://sft.cug.edu.cn/info/1161/11939.htm"
+              },
+              "end": "2026-09-18T17:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博第一批复试",
+              "source": {
+                "title": "中国地质大学（武汉）未来技术学院2027年第一批推免复试安排",
+                "url": "https://sft.cug.edu.cn/info/1025/11969.htm"
+              },
+              "start": "2026-09-20",
+              "kind": "review",
+              "note": "学院调整为当天下午，具体场次按邮件。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）未来技术学院2027年接收推免生招生录取工作办法",
+            "url": "https://sft.cug.edu.cn/info/1161/11939.htm"
+          },
+          "code": "804"
+        },
+        {
+          "name": "新能源学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）新能源学院2027年接收推免生招生录取工作办法",
+                "url": "https://energy.cug.edu.cn/info/1014/6809.htm"
+              },
+              "end": "2026-09-20T12:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生预报名通知",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66238"
+              },
+              "kind": "review",
+              "note": "学校通知安排在 2026 年 9 月中下旬，具体日期以招生院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）新能源学院2027年接收推免生招生录取工作办法",
+            "url": "https://energy.cug.edu.cn/info/1014/6809.htm"
+          },
+          "code": "806"
+        },
+        {
+          "name": "国家卓越工程师学院",
+          "windows": [
+            {
+              "label": "博士校内报名及信息确认",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "note": "适用于申请考核、硕博连读、提前攻博、本科直博。起始日见原报名公告，截止时间以学校延期公告为准。"
+            },
+            {
+              "label": "博士报名材料在线上传",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "博士纸质申请材料寄送",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "寄往报考院系，以寄件邮戳日期为准。"
+            },
+            {
+              "label": "申请考核、硕博连读及提前攻博报名费支付",
+              "source": {
+                "title": "中国地质大学（武汉）关于延长2027年博士研究生报考时间的公告",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66374",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-02",
+              "end": "2026-11-30T17:00:00+08:00",
+              "kind": "payment",
+              "note": "上述方式缴纳 155 元。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "须在研招网完成正式志愿填报并按招生单位通知确认。"
+            },
+            {
+              "label": "直博复试时提交材料",
+              "source": {
+                "title": "中国地质大学（武汉）2027年接收推免生招生章程",
+                "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/697/66268",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "materials",
+              "note": "直博申请须提交两份专家书面推荐意见。"
+            },
+            {
+              "label": "申请考核院系复试",
+              "source": {
+                "title": "中国地质大学（武汉）2027年博士招生章程及专业目录 PDF",
+                "url": "https://img.zhinengdayi.com/imgServer/VFREIL/2026-11-30/1k8llml88.pdf"
+              },
+              "kind": "review",
+              "note": "由招生院系发布复试录取工作办法和具体日程。"
+            },
+            {
+              "label": "直博向院系提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）国家卓越工程师学院2027年接收推免生招生录取工作办法",
+                "url": "https://zhuoy.cug.edu.cn/info/1018/4622.htm"
+              },
+              "end": "2026-09-19T12:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系规定提交申请材料。"
+            },
+            {
+              "label": "直博第一批复试",
+              "source": {
+                "title": "中国地质大学（武汉）国家卓越工程师学院2027年第一批推免复试安排",
+                "url": "https://zhuoy.cug.edu.cn/info/1018/4622.htm"
+              },
+              "start": "2026-09-21",
+              "kind": "review",
+              "note": "预计下午组织，具体场次按院系邮件。",
+              "tentative": true
+            },
+            {
+              "label": "第二轮推免提交申请材料",
+              "source": {
+                "title": "中国地质大学（武汉）国家卓越工程师学院2027年第二轮推免报名通知",
+                "url": "https://zhuoy.cug.edu.cn/info/1018/4652.htm"
+              },
+              "end": "2026-09-25T12:00:00+08:00",
+              "kind": "materials",
+              "note": "该轮次通知适用于学院接收推免申请，复试安排另行通知。"
+            }
+          ],
+          "source": {
+            "title": "中国地质大学（武汉）国家卓越工程师学院2027年接收推免生招生录取工作办法",
+            "url": "https://zhuoy.cug.edu.cn/info/1018/4622.htm"
+          },
+          "code": "808"
         }
       ]
     }
