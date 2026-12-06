@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 287,
     "schoolsWithOfficialCandidates": 291,
     "currentListedDepartments": 3299,
-    "currentDepartmentsWithDates": 2311,
-    "confirmedRegistrationDeadlines": 2527,
+    "currentDepartmentsWithDates": 2312,
+    "confirmedRegistrationDeadlines": 2528,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -368,14 +368,18 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10486",
         "departmentCount": 41
       },
-      "siteCandidates": 2,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 3,
+      "siteCandidates": 6,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 42,
       "departmentsWithDates": 25,
       "candidateSourceUrls": [
         "https://wdyz.whu.edu.cn/info/1008/8163.htm",
-        "https://wdyz.whu.edu.cn/info/1008/8153.htm"
+        "https://wdyz.whu.edu.cn/info/1008/8153.htm",
+        "https://golaw.whu.edu.cn/info/1004/14837.htm",
+        "https://golaw.whu.edu.cn/info/1004/14937.htm",
+        "https://golaw.whu.edu.cn/info/1004/15047.htm",
+        "https://sim.whu.edu.cn/info/6011/117252.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368357.dhtml",
@@ -1169,14 +1173,15 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10247",
         "departmentCount": 27
       },
-      "siteCandidates": 2,
-      "sitesChecked": 10,
+      "siteCandidates": 3,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 30,
       "departmentsWithDates": 30,
       "candidateSourceUrls": [
         "https://yz.tongji.edu.cn/info/1011/4293.htm",
-        "https://yz.tongji.edu.cn/info/1011/4294.htm"
+        "https://yz.tongji.edu.cn/info/1011/4294.htm",
+        "https://tjjt.tongji.edu.cn/info/1561/12034.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368128.dhtml",
@@ -3860,14 +3865,15 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 3,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368016.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": []
     },
     {
       "slug": "cn-219",
@@ -6027,14 +6033,15 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368575.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": []
     },
     {
       "slug": "cn-379",
@@ -8520,16 +8527,17 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10011",
         "departmentCount": 7
       },
-      "siteCandidates": 4,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 5,
+      "siteCandidates": 5,
+      "sitesChecked": 14,
+      "verifiedSchoolTimeItems": 9,
       "verifiedCurrentDepartments": 7,
       "departmentsWithDates": 7,
       "candidateSourceUrls": [
         "https://yzb.btbu.edu.cn/bszs/4c2b892736ff47d0815edff6812fdc1a.htm",
         "https://yzb.btbu.edu.cn/3ba74a7792454d90a38cbb63339659b0.htm",
         "https://yzb.btbu.edu.cn/bszs/07f84851e83b4395ad467d6da3504b8b.htm",
-        "https://yzb.btbu.edu.cn/docs/2026-11/fbc43122e7014fdd88a0cf2dcd3d8d76.pdf"
+        "https://yzb.btbu.edu.cn/docs/2026-11/fbc43122e7014fdd88a0cf2dcd3d8d76.pdf",
+        "https://yjs.btbu.edu.cn/zsgz/3ba74a7792454d90a38cbb63339659b0.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367888.dhtml",
@@ -8986,11 +8994,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10304",
         "departmentCount": 6
       },
-      "siteCandidates": 8,
-      "sitesChecked": 18,
+      "siteCandidates": 21,
+      "sitesChecked": 37,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 6,
-      "departmentsWithDates": 5,
+      "departmentsWithDates": 6,
       "candidateSourceUrls": [
         "https://yjszs.ntu.edu.cn/2026/1110/c7624a302461/page.htm",
         "https://dqxy.ntu.edu.cn/2026/1127/c1570a303542/page.htm",
@@ -8999,7 +9007,20 @@
         "https://tzyx.ntu.edu.cn/2026/1127/c2277a303576/page.htm",
         "https://yjszs.ntu.edu.cn/2026/1127/c7624a303574/page.htm",
         "https://yjszs.ntu.edu.cn/_upload/article/files/33/05/361181f44226bd8ed8ca944246c9/747528a4-3a65-489b-98f8-3fe6ee17c364.pdf",
-        "https://yxyyjs.ntu.edu.cn/2026/1130/c6295a303742/page.htm"
+        "https://yxyyjs.ntu.edu.cn/2026/1130/c6295a303742/page.htm",
+        "https://dqxy.ntu.edu.cn/2026/1127/c1570a303539/page.htm",
+        "https://dqxy.ntu.edu.cn/2026/1127/c1570a303540/page.htm",
+        "https://gw.ntu.edu.cn/2026/1127/c784a303524/page.htm",
+        "https://gw.ntu.edu.cn/2026/1127/c784a303571/page.htm",
+        "https://nrl.ntu.edu.cn/2026/1127/c10861a303556/page.htm",
+        "https://nrl.ntu.edu.cn/2026/1127/c10861a303557/page.htm",
+        "https://sist.ntu.edu.cn/2026/1127/c5029a303550/page.htm",
+        "https://sist.ntu.edu.cn/2026/1127/c5029a303552/page.htm",
+        "https://sist.ntu.edu.cn/2026/1128/c5029a303591/page.htm",
+        "https://tzyx.ntu.edu.cn/2026/1127/c2277a303572/page.htm",
+        "https://tzyx.ntu.edu.cn/2026/1127/c2277a303575/page.htm",
+        "https://yxyyjs.ntu.edu.cn/2026/1130/c6295a303739/page.htm",
+        "https://yxyyjs.ntu.edu.cn/2026/1130/c6295a303740/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368197.dhtml",
