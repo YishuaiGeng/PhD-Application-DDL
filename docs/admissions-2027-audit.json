@@ -10,8 +10,8 @@
     "schoolsWithCurrentRecords": 298,
     "schoolsWithCurrentDates": 293,
     "schoolsWithOfficialCandidates": 297,
-    "currentListedDepartments": 3359,
-    "currentDepartmentsWithDates": 2677,
+    "currentListedDepartments": 3361,
+    "currentDepartmentsWithDates": 2679,
     "confirmedRegistrationDeadlines": 3031,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
@@ -980,11 +980,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10459",
         "departmentCount": 38
       },
-      "siteCandidates": 3,
-      "sitesChecked": 13,
+      "siteCandidates": 5,
+      "sitesChecked": 19,
       "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 2,
+      "departmentsWithDates": 2,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368317.dhtml",
         "pagesChecked": 3
@@ -992,8 +992,11 @@
       "candidateSourceUrls": [
         "https://yz.chsi.com.cn/tm/",
         "https://yz.zzu.edu.cn/info/1070/2429.htm",
-        "https://yz.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1876580606&wbfileid=18208140"
-      ]
+        "https://yz.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1876580606&wbfileid=18208140",
+        "https://agri-biomanu.zzu.edu.cn/info/1013/3962.htm",
+        "https://www5.zzu.edu.cn/yxkxy/info/1210/3285.htm"
+      ],
+      "reviewNote": "已核对郑州大学校级推免安排和两份院系公告，录入招生专业及材料截止日期。校级全量附件及其他院系尚待核实。"
     },
     {
       "slug": "cn-63",
