@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 246,
-    "schoolsWithCurrentDates": 232,
-    "schoolsWithOfficialCandidates": 244,
-    "currentListedDepartments": 2721,
-    "currentDepartmentsWithDates": 1913,
-    "confirmedRegistrationDeadlines": 2089,
+    "schoolsWithCurrentRecords": 249,
+    "schoolsWithCurrentDates": 235,
+    "schoolsWithOfficialCandidates": 247,
+    "currentListedDepartments": 2732,
+    "currentDepartmentsWithDates": 1918,
+    "confirmedRegistrationDeadlines": 2105,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -4862,15 +4862,25 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10273",
         "departmentCount": 4
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 8,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 4,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368151.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.suibe.edu.cn/_upload/article/files/12/cf/bddb8ef4448d95aa7e1f83c240e8/0ac10d9b-7b44-4e52-86e4-c6b346559e51.pdf",
+        "https://www.suibe.edu.cn/_upload/article/files/28/59/09e5fab147aa94219e6d82504cbd/2194fc7f-7553-4aff-ab80-d50b219655de.pdf",
+        "https://www.suibe.edu.cn/_upload/article/files/50/de/98aa9a56493883b79435d64ce285/9ee1f748-e64c-4bba-9138-9b71fb588646.pdf",
+        "https://www.suibe.edu.cn/_upload/article/files/6d/44/9f26353f4aa884b9e731cdcc6ef1/beb773fd-4881-4e9b-9a18-ff79d981f9b3.pdf",
+        "https://www.suibe.edu.cn/_upload/article/files/cd/c1/2e3d9f32492eb31144cd0fe20935/e0e7b0bb-d44e-4c5c-8cba-6ea6e6b4fac2.pdf",
+        "https://www.suibe.edu.cn/_upload/article/files/ce/ed/3dc15a5843b7a62f287dd8461871/7259a3fb-9698-4296-93d7-a2cd4b227c2c.pdf",
+        "https://www.suibe.edu.cn/yjsy/2026/0911/c24377a199522/page.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-322",
@@ -6095,15 +6105,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10222",
         "departmentCount": 2
       },
-      "siteCandidates": 0,
-      "sitesChecked": 3,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 4,
+      "sitesChecked": 7,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368095.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjs.jmsu.edu.cn/info/1061/4058.htm",
+        "https://yjs.jmsu.edu.cn/info/1061/4098.htm",
+        "https://yjs.jmsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1843095195&wbfileid=94B62E11AE784259E999232A79CF73A1",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-423",
@@ -9261,15 +9277,25 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=14626",
         "departmentCount": 5
       },
-      "siteCandidates": 0,
-      "sitesChecked": 1,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 8,
+      "sitesChecked": 9,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 6,
+      "departmentsWithDates": 4,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-2615441003.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://engineering.westlake.edu.cn/Admission/GraduateProgram/zszx_2623/202610/t20261016_70469.shtml",
+        "https://physics.westlake.edu.cn/news/202610/t20261016_70441.shtml",
+        "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202608/t20260813_68957.html",
+        "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202610/t20261010_70269.html",
+        "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202610/t20261010_70283.html",
+        "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202610/t20261016_70454.html",
+        "https://www.westlake.edu.cn/admissions/graduate/brochure/recommended/202608/t20260803_68690.html",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-3817",

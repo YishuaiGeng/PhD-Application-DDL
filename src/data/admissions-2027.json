@@ -87981,6 +87981,562 @@
           }
         }
       ]
+    },
+    "cn-3462": {
+      "notice": {
+        "title": "西湖大学2027年博士研究生招生简章",
+        "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202610/t20261010_70269.html",
+        "publishedAt": "2026-10-10"
+      },
+      "windows": [
+        {
+          "label": "推免直博校内报名",
+          "source": {
+            "title": "西湖大学2027年接收推荐免试直博生报名通知",
+            "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/recommended/202608/t20260803_68690.html",
+            "publishedAt": "2026-08-03"
+          },
+          "start": "2026-08-03",
+          "end": "2026-08-31T10:00:00+08:00"
+        },
+        {
+          "label": "推免直博上传材料及提交推荐信",
+          "source": {
+            "title": "西湖大学2027年接收推荐免试直博生报名通知",
+            "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/recommended/202608/t20260803_68690.html",
+            "publishedAt": "2026-08-03"
+          },
+          "end": "2026-08-31T10:00:00+08:00",
+          "kind": "materials",
+          "note": "专家推荐信须在申请截止前提交，具体材料以系统提示为准。"
+        },
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "收到拟录取通知的直博考生须按要求完成志愿填报、复试与待录取确认。"
+        },
+        {
+          "label": "普博第一批报名",
+          "source": {
+            "title": "西湖大学2027年普博生第一批报名通知",
+            "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202608/t20260813_68957.html"
+          },
+          "end": "2026-08-31T10:00:00+08:00",
+          "note": "各学科首轮适用范围以该批报名通知为准。"
+        },
+        {
+          "label": "普博提交申请材料",
+          "source": {
+            "title": "西湖大学2027年博士研究生招生简章",
+            "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202610/t20261010_70269.html",
+            "publishedAt": "2026-10-10"
+          },
+          "kind": "materials",
+          "note": "在各学科报名时段内通过学校申请系统在线提交。"
+        },
+        {
+          "label": "博士各学科综合考核",
+          "source": {
+            "title": "西湖大学2027年博士研究生招生简章",
+            "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202610/t20261010_70269.html",
+            "publishedAt": "2026-10-10"
+          },
+          "kind": "review",
+          "note": "具体安排见各学院学科简章及后续通知。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "理学院",
+          "windows": [
+            {
+              "label": "推免直博校内报名",
+              "source": {
+                "title": "西湖大学2027年接收推荐免试直博生报名通知",
+                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/recommended/202608/t20260803_68690.html",
+                "publishedAt": "2026-08-03"
+              },
+              "start": "2026-08-03",
+              "end": "2026-08-31T10:00:00+08:00"
+            },
+            {
+              "label": "推免直博上传材料及提交推荐信",
+              "source": {
+                "title": "西湖大学2027年接收推荐免试直博生报名通知",
+                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/recommended/202608/t20260803_68690.html",
+                "publishedAt": "2026-08-03"
+              },
+              "end": "2026-08-31T10:00:00+08:00",
+              "kind": "materials",
+              "note": "专家推荐信须在申请截止前提交，具体材料以系统提示为准。"
+            },
+            {
+              "label": "物理学第一轮推免直博及普博报名",
+              "source": {
+                "title": "西湖大学2027年物理学学科博士研究生招生简章",
+                "url": "https://physics.westlake.edu.cn/news/202610/t20261016_70441.shtml"
+              },
+              "start": "2026-08-01T10:00:00+08:00",
+              "end": "2026-08-31T10:00:00+08:00",
+              "note": "面试安排在 9 月中下旬。"
+            },
+            {
+              "label": "物理学普博第二轮报名",
+              "source": {
+                "title": "西湖大学2027年物理学学科博士研究生招生简章",
+                "url": "https://physics.westlake.edu.cn/news/202610/t20261016_70441.shtml"
+              },
+              "start": "2026-10-10T10:00:00+08:00",
+              "end": "2026-11-16T10:00:00+08:00",
+              "note": "面试安排在 2026 年 11 月底。"
+            },
+            {
+              "label": "物理学普博第三轮报名",
+              "source": {
+                "title": "西湖大学2027年物理学学科博士研究生招生简章",
+                "url": "https://physics.westlake.edu.cn/news/202610/t20261016_70441.shtml"
+              },
+              "start": "2027-01-04T10:00:00+08:00",
+              "end": "2027-03-31T10:00:00+08:00",
+              "note": "面试安排在 2027 年 4 月初。"
+            }
+          ],
+          "source": {
+            "title": "西湖大学2027年各学院学科招生简章汇总",
+            "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202610/t20261016_70454.html"
+          }
+        },
+        {
+          "name": "工学院",
+          "windows": [
+            {
+              "label": "推免直博校内报名",
+              "source": {
+                "title": "西湖大学2027年接收推荐免试直博生报名通知",
+                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/recommended/202608/t20260803_68690.html",
+                "publishedAt": "2026-08-03"
+              },
+              "start": "2026-08-03",
+              "end": "2026-08-31T10:00:00+08:00"
+            },
+            {
+              "label": "推免直博上传材料及提交推荐信",
+              "source": {
+                "title": "西湖大学2027年接收推荐免试直博生报名通知",
+                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/recommended/202608/t20260803_68690.html",
+                "publishedAt": "2026-08-03"
+              },
+              "end": "2026-08-31T10:00:00+08:00",
+              "kind": "materials",
+              "note": "专家推荐信须在申请截止前提交，具体材料以系统提示为准。"
+            },
+            {
+              "label": "普博第一批报名",
+              "source": {
+                "title": "西湖大学2027年普博生第一批报名通知",
+                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202608/t20260813_68957.html"
+              },
+              "end": "2026-08-31T10:00:00+08:00",
+              "note": "各学科首轮适用范围以该批报名通知为准。"
+            },
+            {
+              "label": "工学院普博第二轮报名",
+              "source": {
+                "title": "西湖大学工学院2027年博士研究生招生简章",
+                "url": "https://engineering.westlake.edu.cn/Admission/GraduateProgram/zszx_2623/202610/t20261016_70469.shtml"
+              },
+              "start": "2026-10-10T10:00:00+08:00",
+              "end": "2026-11-02T10:00:00+08:00",
+              "note": "面试拟安排在 2026 年 11 月中旬。"
+            },
+            {
+              "label": "工学院普博第三轮报名",
+              "source": {
+                "title": "西湖大学工学院2027年博士研究生招生简章",
+                "url": "https://engineering.westlake.edu.cn/Admission/GraduateProgram/zszx_2623/202610/t20261016_70469.shtml"
+              },
+              "start": "2026-12-07T10:00:00+08:00",
+              "end": "2026-12-28T10:00:00+08:00",
+              "note": "本轮面向该院除智能信息技术外的招生学科，面试拟安排在 2027 年 1 月下旬。"
+            },
+            {
+              "label": "工学院普博第四轮报名",
+              "source": {
+                "title": "西湖大学工学院2027年博士研究生招生简章",
+                "url": "https://engineering.westlake.edu.cn/Admission/GraduateProgram/zszx_2623/202610/t20261016_70469.shtml"
+              },
+              "start": "2027-01-25T10:00:00+08:00",
+              "end": "2027-03-22T10:00:00+08:00",
+              "note": "面试拟安排在 2027 年 4 月中旬。"
+            }
+          ],
+          "source": {
+            "title": "西湖大学工学院2027年博士研究生招生简章",
+            "url": "https://engineering.westlake.edu.cn/Admission/GraduateProgram/zszx_2623/202610/t20261016_70469.shtml"
+          }
+        },
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "推免直博校内报名",
+              "source": {
+                "title": "西湖大学2027年接收推荐免试直博生报名通知",
+                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/recommended/202608/t20260803_68690.html",
+                "publishedAt": "2026-08-03"
+              },
+              "start": "2026-08-03",
+              "end": "2026-08-31T10:00:00+08:00"
+            },
+            {
+              "label": "推免直博上传材料及提交推荐信",
+              "source": {
+                "title": "西湖大学2027年接收推荐免试直博生报名通知",
+                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/recommended/202608/t20260803_68690.html",
+                "publishedAt": "2026-08-03"
+              },
+              "end": "2026-08-31T10:00:00+08:00",
+              "kind": "materials",
+              "note": "专家推荐信须在申请截止前提交，具体材料以系统提示为准。"
+            },
+            {
+              "label": "普博第一批报名",
+              "source": {
+                "title": "西湖大学2027年普博生第一批报名通知",
+                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202608/t20260813_68957.html"
+              },
+              "end": "2026-08-31T10:00:00+08:00",
+              "note": "各学科首轮适用范围以该批报名通知为准。"
+            },
+            {
+              "label": "生命科学学院普博第二轮报名",
+              "source": {
+                "title": "西湖大学生命科学学院2027年博士研究生招生简章",
+                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202610/t20261010_70283.html",
+                "publishedAt": "2026-10-10"
+              },
+              "start": "2026-10-10T10:00:00+08:00",
+              "end": "2026-11-23T10:00:00+08:00",
+              "note": "面试预计在 12 月 12 日左右。"
+            },
+            {
+              "label": "生命科学学院普博第三轮报名",
+              "source": {
+                "title": "西湖大学生命科学学院2027年博士研究生招生简章",
+                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202610/t20261010_70283.html",
+                "publishedAt": "2026-10-10"
+              },
+              "start": "2027-01-01T10:00:00+08:00",
+              "end": "2027-03-31T10:00:00+08:00",
+              "note": "面试安排在 4 月下旬。"
+            }
+          ],
+          "source": {
+            "title": "西湖大学生命科学学院2027年博士研究生招生简章",
+            "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202610/t20261010_70283.html",
+            "publishedAt": "2026-10-10"
+          }
+        },
+        {
+          "name": "医学院",
+          "windows": [
+            {
+              "label": "推免直博校内报名",
+              "source": {
+                "title": "西湖大学2027年接收推荐免试直博生报名通知",
+                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/recommended/202608/t20260803_68690.html",
+                "publishedAt": "2026-08-03"
+              },
+              "start": "2026-08-03",
+              "end": "2026-08-31T10:00:00+08:00"
+            },
+            {
+              "label": "推免直博上传材料及提交推荐信",
+              "source": {
+                "title": "西湖大学2027年接收推荐免试直博生报名通知",
+                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/recommended/202608/t20260803_68690.html",
+                "publishedAt": "2026-08-03"
+              },
+              "end": "2026-08-31T10:00:00+08:00",
+              "kind": "materials",
+              "note": "专家推荐信须在申请截止前提交，具体材料以系统提示为准。"
+            }
+          ],
+          "source": {
+            "title": "西湖大学2027年各学院学科招生简章汇总",
+            "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202610/t20261016_70454.html"
+          }
+        },
+        {
+          "name": "未来生物医药学院",
+          "windows": [
+            {
+              "label": "生物医药领军人才专项报名安排",
+              "source": {
+                "title": "西湖大学2027年接收推荐免试直博生报名通知",
+                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/recommended/202608/t20260803_68690.html",
+                "publishedAt": "2026-08-03"
+              },
+              "note": "专项挂靠医学院，按专项招生通知执行。"
+            }
+          ],
+          "source": {
+            "title": "西湖大学2027年各学院学科招生简章汇总",
+            "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202610/t20261016_70454.html"
+          }
+        },
+        {
+          "name": "西湖大学与深圳医学科学院联培项目",
+          "windows": [
+            {
+              "label": "联合培养项目报名及考核",
+              "source": {
+                "title": "西湖大学2027年接收推荐免试直博生报名通知",
+                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/recommended/202608/t20260803_68690.html",
+                "publishedAt": "2026-08-03"
+              },
+              "note": "由深圳医学科学院组织，具体安排以联合培养项目通知为准。"
+            }
+          ],
+          "source": {
+            "title": "西湖大学2027年各学院学科招生简章汇总",
+            "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202610/t20261016_70454.html"
+          }
+        }
+      ]
+    },
+    "cn-318": {
+      "notice": {
+        "title": "上海对外经贸大学2027年推免生招生合集",
+        "url": "https://www.suibe.edu.cn/yjsy/2026/0911/c24377a199522/page.htm"
+      },
+      "windows": [
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system"
+        },
+        {
+          "label": "直博院系复试及材料提交",
+          "source": {
+            "title": "上海对外经贸大学2027年推免生招生合集",
+            "url": "https://www.suibe.edu.cn/yjsy/2026/0911/c24377a199522/page.htm"
+          },
+          "kind": "review",
+          "note": "招生学院分别组织，详见各学院实施细则。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "国际经贸学院",
+          "windows": [
+            {
+              "label": "直博申请材料提交",
+              "source": {
+                "title": "上海对外经贸大学国际经贸学院2027年推免（含直博）工作实施细则",
+                "url": "https://www.suibe.edu.cn/_upload/article/files/6d/44/9f26353f4aa884b9e731cdcc6ef1/beb773fd-4881-4e9b-9a18-ff79d981f9b3.pdf"
+              },
+              "kind": "materials",
+              "note": "收到复试通知后提交材料，含专家推荐意见和研修计划书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海对外经贸大学国际经贸学院2027年推免（含直博）工作实施细则",
+                "url": "https://www.suibe.edu.cn/_upload/article/files/6d/44/9f26353f4aa884b9e731cdcc6ef1/beb773fd-4881-4e9b-9a18-ff79d981f9b3.pdf"
+              },
+              "kind": "review",
+              "note": "复试场次以学院通知为准。"
+            }
+          ],
+          "source": {
+            "title": "上海对外经贸大学国际经贸学院2027年推免（含直博）工作实施细则",
+            "url": "https://www.suibe.edu.cn/_upload/article/files/6d/44/9f26353f4aa884b9e731cdcc6ef1/beb773fd-4881-4e9b-9a18-ff79d981f9b3.pdf"
+          }
+        },
+        {
+          "name": "国际组织学院（贸易谈判学院）",
+          "windows": [
+            {
+              "label": "直博申请材料提交",
+              "source": {
+                "title": "上海对外经贸大学国际组织学院（贸易谈判学院）2027年推免（含直博）工作实施细则",
+                "url": "https://www.suibe.edu.cn/_upload/article/files/12/cf/bddb8ef4448d95aa7e1f83c240e8/0ac10d9b-7b44-4e52-86e4-c6b346559e51.pdf"
+              },
+              "kind": "materials",
+              "note": "收到复试通知后提交材料，含专家推荐意见和研修计划书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海对外经贸大学国际组织学院（贸易谈判学院）2027年推免（含直博）工作实施细则",
+                "url": "https://www.suibe.edu.cn/_upload/article/files/12/cf/bddb8ef4448d95aa7e1f83c240e8/0ac10d9b-7b44-4e52-86e4-c6b346559e51.pdf"
+              },
+              "kind": "review",
+              "note": "复试场次以学院通知为准。"
+            }
+          ],
+          "source": {
+            "title": "上海对外经贸大学国际组织学院（贸易谈判学院）2027年推免（含直博）工作实施细则",
+            "url": "https://www.suibe.edu.cn/_upload/article/files/12/cf/bddb8ef4448d95aa7e1f83c240e8/0ac10d9b-7b44-4e52-86e4-c6b346559e51.pdf"
+          }
+        },
+        {
+          "name": "统计与数据科学学院",
+          "windows": [
+            {
+              "label": "直博申请材料提交",
+              "source": {
+                "title": "上海对外经贸大学统计与数据科学学院2027年推免（含直博）工作实施细则",
+                "url": "https://www.suibe.edu.cn/_upload/article/files/28/59/09e5fab147aa94219e6d82504cbd/2194fc7f-7553-4aff-ab80-d50b219655de.pdf"
+              },
+              "kind": "materials",
+              "note": "收到复试通知后提交材料，含专家推荐意见和研修计划书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海对外经贸大学统计与数据科学学院2027年推免（含直博）工作实施细则",
+                "url": "https://www.suibe.edu.cn/_upload/article/files/28/59/09e5fab147aa94219e6d82504cbd/2194fc7f-7553-4aff-ab80-d50b219655de.pdf"
+              },
+              "kind": "review",
+              "note": "复试场次以学院通知为准。"
+            }
+          ],
+          "source": {
+            "title": "上海对外经贸大学统计与数据科学学院2027年推免（含直博）工作实施细则",
+            "url": "https://www.suibe.edu.cn/_upload/article/files/28/59/09e5fab147aa94219e6d82504cbd/2194fc7f-7553-4aff-ab80-d50b219655de.pdf"
+          }
+        },
+        {
+          "name": "金融管理学院",
+          "windows": [
+            {
+              "label": "直博申请材料提交",
+              "source": {
+                "title": "上海对外经贸大学金融管理学院2027年推免（含直博）工作实施细则",
+                "url": "https://www.suibe.edu.cn/_upload/article/files/cd/c1/2e3d9f32492eb31144cd0fe20935/e0e7b0bb-d44e-4c5c-8cba-6ea6e6b4fac2.pdf"
+              },
+              "kind": "materials",
+              "note": "收到复试通知后提交材料，含专家推荐意见和研修计划书。"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "上海对外经贸大学金融管理学院2027年推免（含直博）工作实施细则",
+                "url": "https://www.suibe.edu.cn/_upload/article/files/cd/c1/2e3d9f32492eb31144cd0fe20935/e0e7b0bb-d44e-4c5c-8cba-6ea6e6b4fac2.pdf"
+              },
+              "kind": "review",
+              "note": "复试场次以学院通知为准。"
+            }
+          ],
+          "source": {
+            "title": "上海对外经贸大学金融管理学院2027年推免（含直博）工作实施细则",
+            "url": "https://www.suibe.edu.cn/_upload/article/files/cd/c1/2e3d9f32492eb31144cd0fe20935/e0e7b0bb-d44e-4c5c-8cba-6ea6e6b4fac2.pdf"
+          }
+        }
+      ]
+    },
+    "cn-422": {
+      "notice": {
+        "title": "佳木斯大学2027年接收推荐免试研究生工作办法",
+        "url": "https://yjs.jmsu.edu.cn/info/1061/4058.htm",
+        "publishedAt": "2026-09-04"
+      },
+      "windows": [
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "直博只面向该校取得学术型推免资格的优秀应届本科生。"
+        },
+        {
+          "label": "直博报名费缴纳",
+          "source": {
+            "title": "佳木斯大学2027年接收推荐免试研究生工作办法",
+            "url": "https://yjs.jmsu.edu.cn/info/1061/4058.htm",
+            "publishedAt": "2026-09-04"
+          },
+          "kind": "payment",
+          "note": "在研招网推免服务系统按要求报名并缴费。"
+        },
+        {
+          "label": "直博申请材料及导师同意",
+          "source": {
+            "title": "佳木斯大学2027年接收推荐免试研究生工作办法",
+            "url": "https://yjs.jmsu.edu.cn/info/1061/4058.htm",
+            "publishedAt": "2026-09-04"
+          },
+          "kind": "materials",
+          "note": "经报考学院及导师同意，填写直攻博申请表并按学院要求提交相关材料。"
+        },
+        {
+          "label": "直博院系复试",
+          "source": {
+            "title": "佳木斯大学2027年接收推荐免试研究生工作办法",
+            "url": "https://yjs.jmsu.edu.cn/info/1061/4058.htm",
+            "publishedAt": "2026-09-04"
+          },
+          "kind": "review",
+          "note": "以招生学院的复试通知为准。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "基础医学院",
+          "windows": [
+            {
+              "label": "直博复试材料提交",
+              "source": {
+                "title": "佳木斯大学基础医学院2027年推免（含直博）复试工作方案",
+                "url": "https://yjs.jmsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1843095195&wbfileid=94B62E11AE784259E999232A79CF73A1"
+              },
+              "kind": "materials",
+              "note": "复试前按学院要求提交材料。"
+            },
+            {
+              "label": "直博线下复试",
+              "source": {
+                "title": "佳木斯大学基础医学院2027年推免（含直博）复试工作方案",
+                "url": "https://yjs.jmsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1843095195&wbfileid=94B62E11AE784259E999232A79CF73A1"
+              },
+              "kind": "review",
+              "note": "即报名即安排，具体场次由学院联系考生。"
+            },
+            {
+              "label": "学院报送复试工作材料",
+              "source": {
+                "title": "佳木斯大学基础医学院2027年推免（含直博）复试工作方案",
+                "url": "https://yjs.jmsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1843095195&wbfileid=94B62E11AE784259E999232A79CF73A1"
+              },
+              "start": "2026-10-16",
+              "kind": "materials",
+              "note": "该日期为学院向学校报送材料的工作安排。"
+            }
+          ],
+          "source": {
+            "title": "佳木斯大学基础医学院2027年推免（含直博）复试工作方案",
+            "url": "https://yjs.jmsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1843095195&wbfileid=94B62E11AE784259E999232A79CF73A1"
+          },
+          "code": "001"
+        }
+      ]
     }
   }
 }
