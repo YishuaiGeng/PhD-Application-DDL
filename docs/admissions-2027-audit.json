@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 174,
-    "schoolsWithCurrentDates": 159,
-    "schoolsWithOfficialCandidates": 173,
-    "currentListedDepartments": 2338,
-    "currentDepartmentsWithDates": 1582,
-    "confirmedRegistrationDeadlines": 1884,
+    "schoolsWithCurrentRecords": 178,
+    "schoolsWithCurrentDates": 163,
+    "schoolsWithOfficialCandidates": 177,
+    "currentListedDepartments": 2384,
+    "currentDepartmentsWithDates": 1627,
+    "confirmedRegistrationDeadlines": 1886,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -294,15 +294,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10532",
         "departmentCount": 28
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368380.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://gra.hnu.edu.cn/info/1075/10560.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-45",
@@ -312,15 +316,25 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10052",
         "departmentCount": 17
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 8,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 2,
+      "departmentsWithDates": 2,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367920.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://grs.muc.edu.cn/yjsyzsw/info/1063/5989.htm",
+        "https://grs.muc.edu.cn/yjsyzsw/info/1063/6039.htm",
+        "https://grs.muc.edu.cn/yjsyzsw/info/1063/6089.htm",
+        "https://grs.muc.edu.cn/yjsyzsw/info/1063/6109.htm",
+        "https://history.muc.edu.cn/info/1458/21792.htm",
+        "https://history.muc.edu.cn/info/1458/21842.htm",
+        "https://phil.muc.edu.cn/info/1103/9151.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-46",
@@ -1947,15 +1961,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10533",
         "departmentCount": 38
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 38,
+      "departmentsWithDates": 37,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368393.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yz.chsi.com.cn/tm/",
+        "https://yz.csu.edu.cn/info/1012/1539.htm",
+        "https://yz.csu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2037374327&wbfileid=18186729"
+      ]
     },
     {
       "slug": "cn-124",
@@ -3810,15 +3829,27 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10636",
         "departmentCount": 8
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 10,
+      "sitesChecked": 20,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 6,
+      "departmentsWithDates": 6,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368489.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjsc.sicnu.edu.cn/files/yjs/news/639252390796560022_d.xlsx",
+        "https://yjsc.sicnu.edu.cn/files/yjs/news/639253539724835635_d.docx",
+        "https://yjsc.sicnu.edu.cn/files/yjs/news/639253539812797235_d.docx",
+        "https://yjsc.sicnu.edu.cn/files/yjs/news/639253540033713238_d.docx",
+        "https://yjsc.sicnu.edu.cn/files/yjs/news/639253540433287715_d.docx",
+        "https://yjsc.sicnu.edu.cn/files/yjs/news/639254999944963927_d.docx",
+        "https://yjsc.sicnu.edu.cn/files/yjs/news/639255778700101006_d.docx",
+        "https://yjsc.sicnu.edu.cn/p/0/?StId=st_app_news_i_x639251465430903364",
+        "https://yjsc.sicnu.edu.cn/p/0/?StId=st_app_news_i_x639253515923031333",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-266",
