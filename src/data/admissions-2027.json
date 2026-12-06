@@ -70053,6 +70053,761 @@
         }
       ],
       "departments": []
+    },
+    "cn-1007": {
+      "notice": {
+        "title": "武汉科技大学2027年接收推荐免试研究生（含直博生）招生简章",
+        "url": "https://ysxy.wust.edu.cn/info/1831/50482.htm",
+        "publishedAt": "2026-09-15"
+      },
+      "windows": [
+        {
+          "label": "直博研招网志愿填报开放",
+          "source": {
+            "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+            "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "note": "考生在推免服务系统完成注册和缴费后填报志愿。"
+        },
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "材料与化工专业学位仅接收校企联合全日制工程硕博士培养改革专项直博生。"
+        },
+        {
+          "label": "直博报名后上传电子材料",
+          "source": {
+            "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+            "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+          },
+          "kind": "materials",
+          "note": "通过学校招生管理系统提交，包括直博登记表和专家推荐材料。"
+        },
+        {
+          "label": "直博培养单位分批复试",
+          "source": {
+            "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+            "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+          },
+          "kind": "review",
+          "note": "由培养单位按院系细则组织，并通过研招网发出复试通知。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "机械工程学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报开放",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "note": "考生在推免服务系统完成注册和缴费后填报志愿。"
+            },
+            {
+              "label": "直博报名后上传电子材料",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "kind": "materials",
+              "note": "通过学校招生管理系统提交，包括直博登记表和专家推荐材料。"
+            },
+            {
+              "label": "直博招生学科与考核安排",
+              "source": {
+                "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+                "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+              },
+              "kind": "review",
+              "note": "简章列出的直博学科与培养单位表对应到机械工程。该单位具体计划及复试日程见研招网当年目录和院系通知。"
+            }
+          ],
+          "source": {
+            "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+            "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+          },
+          "code": "001"
+        },
+        {
+          "name": "材料科学与工程学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报开放",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "note": "考生在推免服务系统完成注册和缴费后填报志愿。"
+            },
+            {
+              "label": "直博报名后上传电子材料",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "kind": "materials",
+              "note": "通过学校招生管理系统提交，包括直博登记表和专家推荐材料。"
+            },
+            {
+              "label": "直博招生学科与考核安排",
+              "source": {
+                "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+                "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+              },
+              "kind": "review",
+              "note": "简章列出的直博学科与培养单位表对应到材料科学与工程。该单位具体计划及复试日程见研招网当年目录和院系通知。"
+            }
+          ],
+          "source": {
+            "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+            "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+          },
+          "code": "002"
+        },
+        {
+          "name": "化学与化工学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报开放",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "note": "考生在推免服务系统完成注册和缴费后填报志愿。"
+            },
+            {
+              "label": "直博报名后上传电子材料",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "kind": "materials",
+              "note": "通过学校招生管理系统提交，包括直博登记表和专家推荐材料。"
+            },
+            {
+              "label": "直博招生学科与考核安排",
+              "source": {
+                "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+                "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+              },
+              "kind": "review",
+              "note": "简章列出的直博学科与培养单位表对应到化学工程与技术。该单位具体计划及复试日程见研招网当年目录和院系通知。"
+            }
+          ],
+          "source": {
+            "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+            "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+          },
+          "code": "003"
+        },
+        {
+          "name": "人工智能与自动化学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报开放",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "note": "考生在推免服务系统完成注册和缴费后填报志愿。"
+            },
+            {
+              "label": "直博报名后上传电子材料",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "kind": "materials",
+              "note": "通过学校招生管理系统提交，包括直博登记表和专家推荐材料。"
+            },
+            {
+              "label": "直博招生学科与考核安排",
+              "source": {
+                "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+                "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+              },
+              "kind": "review",
+              "note": "简章列出的直博学科与培养单位表对应到控制科学与工程。该单位具体计划及复试日程见研招网当年目录和院系通知。"
+            }
+          ],
+          "source": {
+            "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+            "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+          },
+          "code": "004"
+        },
+        {
+          "name": "管理学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报开放",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "note": "考生在推免服务系统完成注册和缴费后填报志愿。"
+            },
+            {
+              "label": "直博报名后上传电子材料",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "kind": "materials",
+              "note": "通过学校招生管理系统提交，包括直博登记表和专家推荐材料。"
+            },
+            {
+              "label": "直博招生学科与考核安排",
+              "source": {
+                "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+                "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+              },
+              "kind": "review",
+              "note": "简章列出的直博学科与培养单位表对应到管理科学与工程。该单位具体计划及复试日程见研招网当年目录和院系通知。"
+            }
+          ],
+          "source": {
+            "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+            "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+          },
+          "code": "006"
+        },
+        {
+          "name": "数学与系统科学学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报开放",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "note": "考生在推免服务系统完成注册和缴费后填报志愿。"
+            },
+            {
+              "label": "直博报名后上传电子材料",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "kind": "materials",
+              "note": "通过学校招生管理系统提交，包括直博登记表和专家推荐材料。"
+            },
+            {
+              "label": "直博招生学科与考核安排",
+              "source": {
+                "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+                "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+              },
+              "kind": "review",
+              "note": "简章列出的直博学科与培养单位表对应到系统科学。该单位具体计划及复试日程见研招网当年目录和院系通知。"
+            }
+          ],
+          "source": {
+            "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+            "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+          },
+          "code": "009"
+        },
+        {
+          "name": "冶金与能源学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报开放",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "note": "考生在推免服务系统完成注册和缴费后填报志愿。"
+            },
+            {
+              "label": "直博报名后上传电子材料",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "kind": "materials",
+              "note": "通过学校招生管理系统提交，包括直博登记表和专家推荐材料。"
+            },
+            {
+              "label": "直博招生学科与考核安排",
+              "source": {
+                "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+                "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+              },
+              "kind": "review",
+              "note": "简章列出的直博学科与培养单位表对应到冶金工程。该单位具体计划及复试日程见研招网当年目录和院系通知。"
+            }
+          ],
+          "source": {
+            "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+            "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+          },
+          "code": "010"
+        },
+        {
+          "name": "资源与环境工程学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报开放",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "note": "考生在推免服务系统完成注册和缴费后填报志愿。"
+            },
+            {
+              "label": "直博报名后上传电子材料",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "kind": "materials",
+              "note": "通过学校招生管理系统提交，包括直博登记表和专家推荐材料。"
+            },
+            {
+              "label": "直博招生学科与考核安排",
+              "source": {
+                "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+                "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+              },
+              "kind": "review",
+              "note": "简章列出的直博学科与培养单位表对应到矿业工程、安全科学与工程。该单位具体计划及复试日程见研招网当年目录和院系通知。"
+            }
+          ],
+          "source": {
+            "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+            "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+          },
+          "code": "013"
+        },
+        {
+          "name": "先进耐火材料全国重点实验室",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报开放",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "note": "考生在推免服务系统完成注册和缴费后填报志愿。"
+            },
+            {
+              "label": "直博报名后上传电子材料",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "kind": "materials",
+              "note": "通过学校招生管理系统提交，包括直博登记表和专家推荐材料。"
+            },
+            {
+              "label": "直博招生学科与考核安排",
+              "source": {
+                "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+                "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+              },
+              "kind": "review",
+              "note": "简章列出的直博学科与培养单位表对应到材料科学与工程。该单位具体计划及复试日程见研招网当年目录和院系通知。"
+            }
+          ],
+          "source": {
+            "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+            "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+          },
+          "code": "024"
+        },
+        {
+          "name": "高技术研究院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报开放",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "note": "考生在推免服务系统完成注册和缴费后填报志愿。"
+            },
+            {
+              "label": "直博报名后上传电子材料",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "kind": "materials",
+              "note": "通过学校招生管理系统提交，包括直博登记表和专家推荐材料。"
+            },
+            {
+              "label": "直博招生学科与考核安排",
+              "source": {
+                "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+                "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+              },
+              "kind": "review",
+              "note": "简章列出的直博学科与培养单位表对应到材料科学与工程、冶金工程、矿业工程。该单位具体计划及复试日程见研招网当年目录和院系通知。"
+            }
+          ],
+          "source": {
+            "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+            "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+          },
+          "code": "025"
+        },
+        {
+          "name": "前沿交叉研究院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报开放",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "note": "考生在推免服务系统完成注册和缴费后填报志愿。"
+            },
+            {
+              "label": "直博报名后上传电子材料",
+              "source": {
+                "title": "武汉科技大学2027年接收优秀应届本科毕业生免试攻读研究生工作办法",
+                "url": "https://ysxy.wust.edu.cn/__local/9/42/4D/667BF5B301458E397B33B725DD1_1E55AC30_34AF2.pdf"
+              },
+              "kind": "materials",
+              "note": "通过学校招生管理系统提交，包括直博登记表和专家推荐材料。"
+            },
+            {
+              "label": "直博招生学科与考核安排",
+              "source": {
+                "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+                "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+              },
+              "kind": "review",
+              "note": "简章列出的直博学科与培养单位表对应到化学工程与技术。该单位具体计划及复试日程见研招网当年目录和院系通知。"
+            }
+          ],
+          "source": {
+            "title": "武汉科技大学2027年推免直博招生简章和培养单位表",
+            "url": "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf"
+          },
+          "code": "026"
+        }
+      ]
+    },
+    "cn-63": {
+      "notice": {
+        "title": "合肥工业大学2027年推荐免试研究生接收工作办法",
+        "url": "http://yjszs.hfut.edu.cn/2026/0915/c13524a323292/page.htm",
+        "publishedAt": "2026-09-17"
+      },
+      "windows": [
+        {
+          "label": "直博校内预报名",
+          "source": {
+            "title": "合肥工业大学2027年接收推荐免试研究生（含直博生）预报名通知",
+            "url": "http://yjszs.hfut.edu.cn/2026/0819/c13524a322884/page.htm",
+            "publishedAt": "2026-08-26"
+          },
+          "start": "2026-08-26T09:00:00+08:00",
+          "end": "2026-09-15T17:00:00+08:00"
+        },
+        {
+          "label": "直博预报名系统上传材料",
+          "source": {
+            "title": "合肥工业大学2027年接收推荐免试研究生（含直博生）预报名通知",
+            "url": "http://yjszs.hfut.edu.cn/2026/0819/c13524a322884/page.htm",
+            "publishedAt": "2026-08-26"
+          },
+          "start": "2026-08-26T09:00:00+08:00",
+          "end": "2026-09-15T17:00:00+08:00",
+          "kind": "materials",
+          "note": "在线提交申请及材料。优秀营员按学校通知办理。"
+        },
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "接收直博的专业以当年招生目录为准，学校要求申请人提前联系报考导师。"
+        },
+        {
+          "label": "直博招生学院复试",
+          "source": {
+            "title": "合肥工业大学2027年推荐免试研究生接收工作办法",
+            "url": "http://yjszs.hfut.edu.cn/2026/0915/c13524a323292/page.htm",
+            "publishedAt": "2026-09-17"
+          },
+          "kind": "review",
+          "note": "学院审核报名并根据直博接收计划组织考核，具体时点以院系通知为准。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-120": {
+      "notice": {
+        "title": "中国石油大学（华东）2027年推荐免试研究生招生录取工作办法",
+        "url": "https://yz.upc.edu.cn/_upload/article/files/03/c6/8caaa1534f6faff78e7d8e96801f/61555889-dbe3-4b34-af34-ab70a603d04f.pdf",
+        "publishedAt": "2026-09-20"
+      },
+      "windows": [
+        {
+          "label": "直博校内预报名及上传材料",
+          "source": {
+            "title": "中国石油大学（华东）2027年接收推荐免试研究生预报名通知",
+            "url": "https://yz.upc.edu.cn/2026/0905/c25697a283954/page.htm",
+            "publishedAt": "2026-09-04"
+          },
+          "end": "2026-09-16",
+          "note": "一级学科博士点及专业学位博士点可接收本科直博生。"
+        },
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system"
+        },
+        {
+          "label": "直博正式报名申请材料提交",
+          "source": {
+            "title": "中国石油大学（华东）2027年推荐免试研究生招生录取工作办法",
+            "url": "https://yz.upc.edu.cn/_upload/article/files/03/c6/8caaa1534f6faff78e7d8e96801f/61555889-dbe3-4b34-af34-ab70a603d04f.pdf",
+            "publishedAt": "2026-09-20"
+          },
+          "kind": "materials",
+          "note": "在研招网推免服务系统填报志愿时提交。"
+        },
+        {
+          "label": "直博院系分批综合考核",
+          "source": {
+            "title": "中国石油大学（华东）2027年推荐免试研究生招生录取工作办法",
+            "url": "https://yz.upc.edu.cn/_upload/article/files/03/c6/8caaa1534f6faff78e7d8e96801f/61555889-dbe3-4b34-af34-ab70a603d04f.pdf",
+            "publishedAt": "2026-09-20"
+          },
+          "kind": "review",
+          "note": "组织方式和具体时间由招生院部通知。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-62": {
+      "notice": {
+        "title": "郑州大学2027年接收推荐免试研究生（含直博生）工作办法",
+        "url": "https://yz.zzu.edu.cn/info/1070/2429.htm",
+        "publishedAt": "2026-09-15"
+      },
+      "windows": [
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "学校要求在国家规定时段填报，各二级招生单位按各自通知安排复试。"
+        },
+        {
+          "label": "直博材料审核及复试",
+          "source": {
+            "title": "郑州大学2027年接收推荐免试研究生（含直博生）工作办法",
+            "url": "https://yz.zzu.edu.cn/info/1070/2429.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "review",
+          "note": "学校在招生章程中要求二级招生单位公布复试办法及实际考核安排。"
+        },
+        {
+          "label": "拟录取名单公示",
+          "source": {
+            "title": "郑州大学2027年接收推荐免试研究生（含直博生）工作办法",
+            "url": "https://yz.zzu.edu.cn/info/1070/2429.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "review",
+          "note": "学校工作办法安排在 2026 年 10 月下旬，具体日期见公告。",
+          "tentative": true
+        }
+      ],
+      "departments": []
+    },
+    "cn-100": {
+      "notice": {
+        "title": "四川农业大学关于2027年接收推免研究生（含直博生）工作的通知",
+        "url": "https://yan.sicau.edu.cn/info/1025/18969.htm",
+        "publishedAt": "2026-09-17"
+      },
+      "windows": [
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "学校当年公告明确由研招网推免服务系统填报，直博招生专业在该系统查询。"
+        },
+        {
+          "label": "直博复试通知确认开放",
+          "source": {
+            "title": "四川农业大学关于2027年接收推免研究生（含直博生）工作的通知",
+            "url": "https://yan.sicau.edu.cn/info/1025/18969.htm",
+            "publishedAt": "2026-09-17"
+          },
+          "start": "2026-09-22T08:00:00+08:00",
+          "kind": "review",
+          "note": "实际复试日期和要求见各招生单位通知。"
+        },
+        {
+          "label": "直博待录取通知确认开放",
+          "source": {
+            "title": "四川农业大学关于2027年接收推免研究生（含直博生）工作的通知",
+            "url": "https://yan.sicau.edu.cn/info/1025/18969.htm",
+            "publishedAt": "2026-09-17"
+          },
+          "start": "2026-09-24T14:00:00+08:00",
+          "kind": "review"
+        },
+        {
+          "label": "直博复试费缴纳",
+          "source": {
+            "title": "四川农业大学关于2027年接收推免研究生（含直博生）工作的通知",
+            "url": "https://yan.sicau.edu.cn/info/1025/18969.htm",
+            "publishedAt": "2026-09-17"
+          },
+          "kind": "payment",
+          "note": "接受复试通知后按院系安排缴纳复试费。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-128": {
+      "notice": {
+        "title": "武汉理工大学2027年推荐免试攻读硕士学位和直接攻读博士学位研究生招生简章",
+        "url": "http://gd.whut.edu.cn/zs/tzgg/202609/t20260916_625224.shtml",
+        "publishedAt": "2026-09-16"
+      },
+      "windows": [
+        {
+          "label": "直博按院系通知预报名",
+          "source": {
+            "title": "武汉理工大学2027年接收推荐免试研究生预报名通知",
+            "url": "http://gd.whut.edu.cn/zs/tzgg/202609/t20260916_625225.shtml",
+            "publishedAt": "2026-09-16"
+          },
+          "note": "预报名时间和方式见各招生学院的当年通知。"
+        },
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system"
+        },
+        {
+          "label": "直博研招网提交正式报名材料",
+          "source": {
+            "title": "武汉理工大学2027年推荐免试攻读硕士学位和直接攻读博士学位研究生招生简章",
+            "url": "http://gd.whut.edu.cn/zs/tzgg/202609/t20260916_625224.shtml",
+            "publishedAt": "2026-09-16"
+          },
+          "kind": "materials",
+          "note": "按各招生学院的推免招生简章提交。"
+        },
+        {
+          "label": "直博复试",
+          "source": {
+            "title": "武汉理工大学2027年推荐免试攻读硕士学位和直接攻读博士学位研究生招生简章",
+            "url": "http://gd.whut.edu.cn/zs/tzgg/202609/t20260916_625224.shtml",
+            "publishedAt": "2026-09-16"
+          },
+          "kind": "review",
+          "note": "按报考学院公布的时间及考核方式参加。"
+        },
+        {
+          "label": "直博拟开始发放待录取通知",
+          "source": {
+            "title": "武汉理工大学2027年推荐免试攻读硕士学位和直接攻读博士学位研究生招生简章",
+            "url": "http://gd.whut.edu.cn/zs/tzgg/202609/t20260916_625224.shtml",
+            "publishedAt": "2026-09-16"
+          },
+          "start": "2026-09-24T08:00:00+08:00",
+          "kind": "review",
+          "note": "以研招网推免服务系统实际开放时间为准。",
+          "tentative": true
+        }
+      ],
+      "departments": []
+    },
+    "cn-143": {
+      "notice": {
+        "title": "北京理工大学2027年接收推荐免试研究生（含本直博生）办法",
+        "url": "https://grd.bit.edu.cn:443/zsgz/ssyjs/gzzd_ss/6b1d8fd351f842058342d4d25e9c04cb.htm",
+        "publishedAt": "2026-09-01"
+      },
+      "windows": [
+        {
+          "label": "直博志愿填报的全国系统时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "全国填报志愿截至 10 月 18 日。学校通知所列的 10 月 20 日对应推免系统复试和待录取确认等后续操作时段。"
+        },
+        {
+          "label": "直博报考学院审查申请材料",
+          "source": {
+            "title": "北京理工大学2027年接收推荐免试研究生（含本直博生）办法",
+            "url": "https://grd.bit.edu.cn:443/zsgz/ssyjs/gzzd_ss/6b1d8fd351f842058342d4d25e9c04cb.htm",
+            "publishedAt": "2026-09-01"
+          },
+          "kind": "materials",
+          "note": "本直博另需两份专家推荐书，材料提交方式和日期以报考单位通知为准。"
+        },
+        {
+          "label": "直博院系复试及待录取确认",
+          "source": {
+            "title": "北京理工大学2027年接收推荐免试研究生（含本直博生）办法",
+            "url": "https://grd.bit.edu.cn:443/zsgz/ssyjs/gzzd_ss/6b1d8fd351f842058342d4d25e9c04cb.htm",
+            "publishedAt": "2026-09-01"
+          },
+          "kind": "review",
+          "note": "招生单位组织复试。复试合格者在研招网推免服务系统按通知确认待录取。"
+        }
+      ],
+      "departments": []
     }
   }
 }
