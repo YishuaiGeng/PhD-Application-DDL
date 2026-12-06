@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 294,
     "schoolsWithOfficialCandidates": 298,
     "currentListedDepartments": 3406,
-    "currentDepartmentsWithDates": 2806,
-    "confirmedRegistrationDeadlines": 3131,
+    "currentDepartmentsWithDates": 2813,
+    "confirmedRegistrationDeadlines": 3137,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1648,15 +1648,23 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10730",
         "departmentCount": 29
       },
-      "siteCandidates": 4,
-      "sitesChecked": 10,
+      "siteCandidates": 5,
+      "sitesChecked": 17,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 32,
-      "departmentsWithDates": 18,
+      "departmentsWithDates": 23,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368587.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shouye/tongzhigg/2122222791649517570.html",
+        "https://jchyxy.lzu.edu.cn/jcyxy/upload/files/20261111/accaf1b02c9c4e4096b7bf7f02634490.pdf",
+        "https://phy.lzu.edu.cn/info/1065/16825.htm",
+        "https://sph.lzu.edu.cn/tongzhigonggao/2026/1112/340142.html",
+        "https://vet.lzu.edu.cn/dongwuyixue/upload/files/20261113/8bd2510ce6e94041a704bfd06de12fac.pdf"
+      ],
+      "reviewNote": "新增物理、大气、基础医学院、动物医学与生物安全学院及公共卫生学院的首批独立网报时间。电子材料上传和硕博连读书面申请节点按院系方案补录。补充批次及具体考核日期待核实。"
     },
     {
       "slug": "cn-98",
@@ -1897,18 +1905,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10558",
         "departmentCount": 76
       },
-      "siteCandidates": 1,
-      "sitesChecked": 4,
+      "siteCandidates": 3,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 76,
-      "departmentsWithDates": 62,
+      "departmentsWithDates": 64,
       "candidateSourceUrls": [
-        "https://graduate.sysu.edu.cn/zsw/article/548"
+        "https://graduate.sysu.edu.cn/zsw/article/548",
+        "https://chinesezh.sysu.edu.cn/zh-hans/node/2478",
+        "https://mst.sysu.edu.cn/article/1413"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368411.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "核实中国语言文学系（珠海）及微电子科学与技术学院的网上办理和纸质材料寄达要求。微电子学院公告明确网报在 12 月 20 日 24:00 关闭。"
     },
     {
       "slug": "cn-105",
