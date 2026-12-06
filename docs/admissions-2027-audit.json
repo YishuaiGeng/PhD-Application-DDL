@@ -3253,8 +3253,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10315",
         "departmentCount": 24
       },
-      "siteCandidates": 4,
-      "sitesChecked": 14,
+      "siteCandidates": 10,
+      "sitesChecked": 23,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 22,
       "departmentsWithDates": 22,
@@ -3266,9 +3266,15 @@
         "https://gra.njucm.edu.cn/2026/1106/c2902a173406/page.htm",
         "https://gra.njucm.edu.cn/_upload/article/files/8c/db/04ee8d664160ad7725f75bbfd230/de7acb09-fe7f-4e34-ad4b-486bf521f6f9.pdf",
         "http://yswx.njucm.edu.cn/2026/1130/c4231a174369/page.htm",
-        "http://yswx.njucm.edu.cn/2026/1202/c4231a174482/page.htm"
+        "http://yswx.njucm.edu.cn/2026/1202/c4231a174482/page.htm",
+        "https://el.njucm.edu.cn/2026/1124/c5976a174194/page.htm",
+        "https://el.njucm.edu.cn/2026/1130/c5976a174387/page.htm",
+        "https://huli.njucm.edu.cn/2026/1130/c5251a174375/page.htm",
+        "https://huli.njucm.edu.cn/2026/1202/c5251a174476/page.htm",
+        "https://ylc.njucm.edu.cn/2026/1120/c6956a173904/page.htm",
+        "https://ylc.njucm.edu.cn/2026/1205/c6956a174596/page.htm"
       ],
-      "reviewNote": "中医药文献研究院实施细则确认 12 月 8 日的报到、面试准确时间，适用于本院全日制申请考核综合考核。"
+      "reviewNote": "已核实中医药文献研究院、针灸推拿学院和护理学院的综合考核日期，以及第一临床医学院首批考核成绩公示期。第一临床医学院具体考核场次仍待核实。"
     },
     {
       "slug": "cn-163",
@@ -4754,9 +4760,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10621",
         "departmentCount": 1
       },
-      "siteCandidates": 2,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 5,
+      "siteCandidates": 4,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -4765,8 +4771,11 @@
       },
       "candidateSourceUrls": [
         "https://gs.cuit.edu.cn/info/1017/2139.htm",
-        "https://gs.cuit.edu.cn/info/1018/2137.htm"
-      ]
+        "https://gs.cuit.edu.cn/info/1018/2137.htm",
+        "https://gs.cuit.edu.cn/info/1017/2058.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ],
+      "reviewNote": "新增本科直博校级通知中的报名渠道、材料要求和复试方式。研招网全国时段已单列，当年直博目录附件需验证码，院系范围及独立日期待核实。"
     },
     {
       "slug": "cn-271",
