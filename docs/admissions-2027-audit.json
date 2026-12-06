@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 278,
-    "schoolsWithCurrentDates": 269,
-    "schoolsWithOfficialCandidates": 277,
+    "schoolsWithCurrentRecords": 281,
+    "schoolsWithCurrentDates": 274,
+    "schoolsWithOfficialCandidates": 280,
     "currentListedDepartments": 3134,
     "currentDepartmentsWithDates": 2201,
-    "confirmedRegistrationDeadlines": 2432,
+    "confirmedRegistrationDeadlines": 2434,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1022,15 +1022,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10427",
         "departmentCount": 9
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368278.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "http://yz.ujn.edu.cn/info/1011/4534.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-72",
@@ -5336,13 +5340,15 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10674",
         "departmentCount": 18
       },
-      "siteCandidates": 1,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 3,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
-        "https://www.kmust.edu.cn/info/1167/58152.htm"
+        "https://www.kmust.edu.cn/info/1167/58152.htm",
+        "https://www.kmust.edu.cn/info/1166/57590.htm",
+        "https://yz.chsi.com.cn/tm/"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368512.dhtml",
@@ -6264,15 +6270,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10504",
         "departmentCount": 13
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368365.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjs.hzau.edu.cn/2027sgjz.pdf",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-419",
@@ -7536,15 +7546,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10129",
         "departmentCount": 15
       },
-      "siteCandidates": 0,
-      "sitesChecked": 8,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368003.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjsy.imau.edu.cn/__local/E/77/E0/9B3845FB0F8CEB26CEDA75E5E23_E79BF5A7_1E5D0.pdf",
+        "https://yjsy.imau.edu.cn/info/1029/8625.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-518",
@@ -8845,14 +8860,15 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10476",
         "departmentCount": 14
       },
-      "siteCandidates": 2,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 3,
+      "sitesChecked": 14,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 8,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "https://www.htu.edu.cn/_upload/article/files/b7/d0/272941774e56a9463f2a4e8ee5d9/63c467cf-d73d-4115-aa82-f3b5ae663406.pdf",
-        "https://www.htu.edu.cn/yjszsw/2026/0915/c22968a404324/page.htm"
+        "https://www.htu.edu.cn/yjszsw/2026/0915/c22968a404324/page.htm",
+        "https://yz.chsi.com.cn/tm/"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368327.dhtml",

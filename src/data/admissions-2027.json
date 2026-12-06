@@ -43677,6 +43677,44 @@
           },
           "note": "“申请—审核”制预计当年 11 月底至 12 月初。学术学位普通招考和专业学位招考预计在 2027 年 3 月中下旬。具体日期以报名公告为准。",
           "tentative": true
+        },
+        {
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "根据学校章程，通过研招网推免服务系统填报志愿。学校对直博生另要求提交申请材料和办理相关缴费。"
+        },
+        {
+          "label": "本科直博电子材料上传",
+          "source": {
+            "title": "昆明理工大学2027年接收推荐免试研究生（含直博生）章程",
+            "url": "https://www.kmust.edu.cn/info/1166/57590.htm"
+          },
+          "kind": "materials",
+          "note": "收到研招网复试通知后，在学校研究生招生管理平台提交。"
+        },
+        {
+          "label": "本科直博复试费缴纳",
+          "source": {
+            "title": "昆明理工大学2027年接收推荐免试研究生（含直博生）章程",
+            "url": "https://www.kmust.edu.cn/info/1166/57590.htm"
+          },
+          "kind": "payment",
+          "note": "按学校后续通知缴费，材料中须附缴费凭证。"
+        },
+        {
+          "label": "本科直博院系面试及验原件",
+          "source": {
+            "title": "昆明理工大学2027年接收推荐免试研究生（含直博生）章程",
+            "url": "https://www.kmust.edu.cn/info/1166/57590.htm"
+          },
+          "kind": "review",
+          "note": "面试时将材料原件交报考学院核查并存档，具体场次见复试通知。"
         }
       ],
       "departments": [],
@@ -71767,13 +71805,45 @@
       },
       "windows": [
         {
-          "label": "本科直博推免报名及材料寄送",
+          "label": "直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "校方要求在教育部规定的时段内填报直博类型。报考单位可能按招生情况提前截止。"
+        },
+        {
+          "label": "本科直博网上缴费",
           "source": {
             "title": "2027年河南师范大学接收推荐免试研究生（含直博生）招生简章",
             "url": "https://www.htu.edu.cn/yjszsw/2026/0915/c22968a404324/page.htm",
             "publishedAt": "2026-09-15"
           },
-          "note": "通过研招网推免服务系统报名及缴费。材料截止时间由招生培养单位另行通知。"
+          "kind": "payment",
+          "note": "在研招网填报时按简章缴费。"
+        },
+        {
+          "label": "本科直博申请材料寄送",
+          "source": {
+            "title": "2027年河南师范大学接收推荐免试研究生（含直博生）招生简章",
+            "url": "https://www.htu.edu.cn/yjszsw/2026/0915/c22968a404324/page.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "materials",
+          "note": "打印报名信息后连同申请材料寄送报考单位研究生办公室。材料截止日期由各单位公布。"
+        },
+        {
+          "label": "本科直博院系复试",
+          "source": {
+            "title": "2027年河南师范大学接收推荐免试研究生（含直博生）招生简章",
+            "url": "https://www.htu.edu.cn/yjszsw/2026/0915/c22968a404324/page.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "review",
+          "note": "通过申请材料审核后，以报考单位发出的复试通知为准。"
         }
       ],
       "departments": [
@@ -107658,6 +107728,135 @@
             "publishedAt": "2026-06-15"
           },
           "note": "学校已公布本年度博士研究生导师资格。考生报名、材料及考核日期待招生简章核实。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-517": {
+      "notice": {
+        "title": "内蒙古农业大学2027年接收推荐免试研究生工作办法",
+        "url": "https://yjsy.imau.edu.cn/info/1029/8625.htm"
+      },
+      "windows": [
+        {
+          "label": "本科直博研招网填报志愿",
+          "source": {
+            "title": "内蒙古农业大学2027年接收推荐免试研究生工作办法（正文）",
+            "url": "https://yjsy.imau.edu.cn/__local/E/77/E0/9B3845FB0F8CEB26CEDA75E5E23_E79BF5A7_1E5D0.pdf"
+          },
+          "end": "2026-10-15",
+          "note": "工作办法要求 10 月 15 日前完成填报。"
+        },
+        {
+          "label": "本科直博复试材料提交",
+          "source": {
+            "title": "内蒙古农业大学2027年接收推荐免试研究生工作办法（正文）",
+            "url": "https://yjsy.imau.edu.cn/__local/E/77/E0/9B3845FB0F8CEB26CEDA75E5E23_E79BF5A7_1E5D0.pdf"
+          },
+          "kind": "materials",
+          "note": "按复试通知规定时间携带原件和相关申请材料。"
+        },
+        {
+          "label": "本科直博学院综合面试",
+          "source": {
+            "title": "内蒙古农业大学2027年接收推荐免试研究生工作办法（正文）",
+            "url": "https://yjsy.imau.edu.cn/__local/E/77/E0/9B3845FB0F8CEB26CEDA75E5E23_E79BF5A7_1E5D0.pdf"
+          },
+          "kind": "review",
+          "note": "包括外语水平、专业知识、综合素质与科研能力考核，按学院通知参加。"
+        },
+        {
+          "label": "全校推免接收工作结束",
+          "source": {
+            "title": "内蒙古农业大学2027年接收推荐免试研究生工作办法（正文）",
+            "url": "https://yjsy.imau.edu.cn/__local/E/77/E0/9B3845FB0F8CEB26CEDA75E5E23_E79BF5A7_1E5D0.pdf"
+          },
+          "end": "2026-10-20",
+          "kind": "system",
+          "note": "以校方工作办法为据，系统操作应按研招网实际开放时段办理。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-71": {
+      "notice": {
+        "title": "济南大学2027年接收推免生工作章程",
+        "url": "http://yz.ujn.edu.cn/info/1011/4534.htm"
+      },
+      "windows": [
+        {
+          "label": "应届生推免硕博连读申请",
+          "source": {
+            "title": "济南大学2027年接收推免生工作章程",
+            "url": "http://yz.ujn.edu.cn/info/1011/4534.htm"
+          },
+          "end": "2026-10-18",
+          "note": "这是章程列明的校级推免接收截止日。适用于从本科推免申请该培养方式的考生。"
+        },
+        {
+          "label": "推免硕博连读资格材料提交",
+          "source": {
+            "title": "济南大学2027年接收推免生工作章程",
+            "url": "http://yz.ujn.edu.cn/info/1011/4534.htm"
+          },
+          "kind": "materials",
+          "note": "通过研招网填报后在学校招生管理系统依报考单位要求提交，复试时交书面材料。"
+        },
+        {
+          "label": "推免硕博连读复试通知确认",
+          "source": {
+            "title": "济南大学2027年接收推免生工作章程",
+            "url": "http://yz.ujn.edu.cn/info/1011/4534.htm"
+          },
+          "kind": "system",
+          "note": "收到复试通知后须在 24 小时内确认。"
+        },
+        {
+          "label": "推免硕博连读学院复试",
+          "source": {
+            "title": "济南大学2027年接收推免生工作章程",
+            "url": "http://yz.ujn.edu.cn/info/1011/4534.htm"
+          },
+          "kind": "review",
+          "note": "各学院另行公布复试场次。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-417": {
+      "notice": {
+        "title": "华中农业大学2027年少数民族高层次骨干人才计划研究生招生简章",
+        "url": "https://yjs.hzau.edu.cn/2027sgjz.pdf"
+      },
+      "windows": [
+        {
+          "label": "骨干计划资格平台通常开放时段",
+          "source": {
+            "title": "华中农业大学2027年少数民族高层次骨干人才计划研究生招生简章",
+            "url": "https://yjs.hzau.edu.cn/2027sgjz.pdf"
+          },
+          "start": "2026-10-08",
+          "end": "2026-10-21",
+          "kind": "system",
+          "note": "简章列示的通用时段为每日 09:00 至 22:00。实际日期由生源地省级部门公布，博士资格申请时段将按本校博士招生进度延长。",
+          "tentative": true
+        },
+        {
+          "label": "骨干计划博士网上报名",
+          "source": {
+            "title": "华中农业大学2027年少数民族高层次骨干人才计划研究生招生简章",
+            "url": "https://yjs.hzau.edu.cn/2027sgjz.pdf"
+          },
+          "note": "须先通过生源地省级教育行政部门审核。博士报名时段待招生公告确认。"
+        },
+        {
+          "label": "骨干计划博士资格复核",
+          "source": {
+            "title": "华中农业大学2027年少数民族高层次骨干人才计划研究生招生简章",
+            "url": "https://yjs.hzau.edu.cn/2027sgjz.pdf"
+          },
+          "kind": "review",
+          "note": "学校在复试时复核，具体场次以报考单位通知为准。"
         }
       ],
       "departments": []
