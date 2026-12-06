@@ -8,9 +8,9 @@
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
     "schoolsWithCurrentRecords": 282,
-    "schoolsWithCurrentDates": 276,
+    "schoolsWithCurrentDates": 277,
     "schoolsWithOfficialCandidates": 281,
-    "currentListedDepartments": 3149,
+    "currentListedDepartments": 3164,
     "currentDepartmentsWithDates": 2216,
     "confirmedRegistrationDeadlines": 2450,
     "chsiProfilesMatched": 401,
@@ -139,15 +139,34 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10673",
         "departmentCount": 22
       },
-      "siteCandidates": 1,
-      "sitesChecked": 8,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 17,
+      "sitesChecked": 25,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 15,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368520.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "http://www.chem.ynu.edu.cn/__local/1/76/03/DB29C3699ABA08BCF9713A2AEC0_10261DD7_4823B.pdf",
+        "http://www.eco.ynu.edu.cn/info/1043/6077.htm",
+        "http://www.gjgxxy.ynu.edu.cn/info/1019/2207.htm",
+        "http://www.grs.ynu.edu.cn/info/1008/5354.htm",
+        "http://www.ha.ynu.edu.cn/info/1011/3224.htm",
+        "http://www.ires.ynu.edu.cn/info/1082/3998.htm",
+        "http://www.law.ynu.edu.cn/__local/D/1F/6D/69D2B21DE7302CCC56FD837436B_40992822_5C1B1.pdf",
+        "http://www.medicine.ynu.edu.cn/info/1047/1952.htm",
+        "http://www.mlb.ynu.edu.cn/info/1046/2321.htm",
+        "http://www.msxy.ynu.edu.cn/info/1079/2553.htm",
+        "http://www.nxy.ynu.edu.cn/__local/0/3B/AF/FE29914C4AEF277DD0FF754DE5E_4FA74A50_67122.pdf",
+        "http://www.science.ynu.edu.cn/info/1033/2393.htm",
+        "http://www.sj.ynu.edu.cn/info/1052/3583.htm",
+        "http://www.srees.ynu.edu.cn/info/1935/6961.htm",
+        "http://www.ynusky.ynu.edu.cn/info/1007/2315.htm",
+        "https://sme.ynu.edu.cn/info/1024/1438.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-36",
