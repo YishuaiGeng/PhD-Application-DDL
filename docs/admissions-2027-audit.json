@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 288,
     "schoolsWithOfficialCandidates": 291,
     "currentListedDepartments": 3328,
-    "currentDepartmentsWithDates": 2566,
-    "confirmedRegistrationDeadlines": 2838,
+    "currentDepartmentsWithDates": 2630,
+    "confirmedRegistrationDeadlines": 2988,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1848,16 +1848,17 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10559",
         "departmentCount": 23
       },
-      "siteCandidates": 4,
-      "sitesChecked": 18,
-      "verifiedSchoolTimeItems": 8,
+      "siteCandidates": 5,
+      "sitesChecked": 21,
+      "verifiedSchoolTimeItems": 16,
       "verifiedCurrentDepartments": 22,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 22,
       "candidateSourceUrls": [
         "http://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
         "https://yz.jnu.edu.cn/2026/1103/c33031a865958/page.htm",
         "https://yz.jnu.edu.cn/2026/1103/c33045a865959/page.htm",
-        "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm"
+        "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
+        "https://yz.jnu.edu.cn/_upload/article/files/09/e7/7b0c69144df5ae09c1cefb5da0f9/3b27e2b0-910d-4ba4-843b-b4d10ca988fc.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368414.dhtml",
@@ -6651,13 +6652,14 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10212",
         "departmentCount": 17
       },
-      "siteCandidates": 1,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 2,
+      "siteCandidates": 2,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 17,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 17,
       "candidateSourceUrls": [
-        "https://yjsy.hlju.edu.cn/info/1007/10282.htm"
+        "https://yjsy.hlju.edu.cn/info/1007/10282.htm",
+        "https://yjsy.hlju.edu.cn/__local/C/B7/C8/E2022F986F68C2EC02882587CE2_F98953FB_103973.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368090.dhtml",
@@ -9463,10 +9465,10 @@
         "departmentCount": 11
       },
       "siteCandidates": 5,
-      "sitesChecked": 14,
-      "verifiedSchoolTimeItems": 4,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 11,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 11,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367923.dhtml",
         "pagesChecked": 3
@@ -9584,10 +9586,10 @@
         "departmentCount": 13
       },
       "siteCandidates": 3,
-      "sitesChecked": 8,
-      "verifiedSchoolTimeItems": 4,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 14,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 14,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368437.dhtml",
         "pagesChecked": 3
