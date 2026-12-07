@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 295,
     "schoolsWithOfficialCandidates": 299,
     "currentListedDepartments": 3415,
-    "currentDepartmentsWithDates": 2859,
-    "confirmedRegistrationDeadlines": 3202,
+    "currentDepartmentsWithDates": 2863,
+    "confirmedRegistrationDeadlines": 3206,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1699,8 +1699,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10574",
         "departmentCount": 30
       },
-      "siteCandidates": 32,
-      "sitesChecked": 44,
+      "siteCandidates": 33,
+      "sitesChecked": 45,
       "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 31,
       "departmentsWithDates": 30,
@@ -1740,8 +1740,10 @@
         "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS7EBuL6!vPF4QBpMj8crOdcCQdJKFtGc0OxXzWom0xWOD!X8WYxqNr76ydzVqGUQwyF4Y3tm1Uj8kEZdfyIfbF1JuR70FRd3t7!gVGHX4VAcLSYgX1Zyhul",
         "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS7OcoG4ndqqrdvtONDVSi0-x0POz5JqDhY!BRdGEKi4E-RSV4fYRzVFP20OUBChkCHZ5Hi2M1BHDM!YIHAZsOuL-UisN29wfdoL2h0V42zyeM7E3vHgtJzm",
         "https://yanzhao.scnu.edu.cn/Public/ReadPdf.aspx?EID=huuOHJe7LS7nvdoE1z8UdgaJEid2deHnbUK5Fb0vaxkEee5IYw-SnRt2QnJwsDmUu9NnvNlhbZIqBCy2stum!7Kb5z6ozt5fD5rFWsLZZI6eNqqV-deVwhHyIGqata!7",
-        "https://yz.scnu.edu.cn/a/20261116/694.html"
-      ]
+        "https://yz.scnu.edu.cn/a/20261116/694.html",
+        "http://maths.scnu.edu.cn/a/20261116/8900.html"
+      ],
+      "reviewNote": "补录数学科学学院首批申请考核面试的拟定时段。"
     },
     {
       "slug": "cn-99",
@@ -2099,22 +2101,43 @@
         "departmentCount": 22
       },
       "siteCandidates": 34,
-      "sitesChecked": 12,
+      "sitesChecked": 191,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 22,
-      "departmentsWithDates": 18,
+      "departmentsWithDates": 22,
       "candidateSourceUrls": [
         "http://yjsy.ncu.edu.cn/info/1191/47996.htm",
         "http://yjsy.ncu.edu.cn/info/1191/47976.htm",
         "http://yjsy.ncu.edu.cn/info/1191/47966.htm",
         "https://yjsy.ncu.edu.cn/info/1191/47996.htm",
         "https://yjsy.ncu.edu.cn/info/1191/47976.htm",
-        "https://yjsy.ncu.edu.cn/info/1191/47966.htm"
+        "https://yjsy.ncu.edu.cn/info/1191/47966.htm",
+        "http://spm.ncu.edu.cn/xydt/tzgg/5496f2ceea8d4a9fbdc263ef09750868.htm",
+        "https://bio.ncu.edu.cn/__local/A/07/72/27F9836999DB2071C1A40A57566_2CEE9413_3429A.pdf",
+        "https://chem.ncu.edu.cn/article.jsp?urltype=news.NewsContentUrl&wbtreeid=1311&wbnewsid=13841",
+        "https://gcjs.ncu.edu.cn/article.jsp?urltype=news.NewsContentUrl&wbtreeid=14571&wbnewsid=28311",
+        "https://gia.cas.cn/rcjy/bszs/202611/t20261112_8308738.html",
+        "https://hlx.ncu.edu.cn/__local/D/BB/0C/19E927AAA2D1482D82075DF9D42_3F826A09_21FAD.pdf",
+        "https://ie.ncu.edu.cn/info/1028/22311.htm",
+        "https://jdgcxy.ncu.edu.cn/xwzx/tzgg/11f9f4fcb5f84bcfbd74ebd7df0e7e5d.htm",
+        "https://jxmu.ncu.edu.cn/article.jsp?urltype=news.NewsContentUrl&wbtreeid=1521&wbnewsid=21781",
+        "https://law.ncu.edu.cn/tzgg/ee05a697b70a40e2b25e3b337d6228a1.htm",
+        "https://sbms.ncu.edu.cn/tzgg/f53de03853b146a09b6050e400200b68.htm",
+        "https://sem.ncu.edu.cn/info/1011/56181.htm",
+        "https://sfst.ncu.edu.cn/__local/8/4D/0F/1C14073CF1FA3BCDAB0784471B2_7808F3AA_25B74.pdf",
+        "https://smcs.ncu.edu.cn/xydt/tzgg/59d611f7a57646a181e42e045a57efdd.htm",
+        "https://sph.ncu.edu.cn/info/1105/19612.htm",
+        "https://spms.ncu.edu.cn/__local/1/E9/21/C0F62018B3D51A75316891D9D6E_ECA5C66C_4225C.pdf",
+        "https://www.jxskqyy.com/info/10330.html",
+        "https://xwycb.ncu.edu.cn/tzgg/379520266c80417fa88e7bdad555925b.htm",
+        "https://yxy.ncu.edu.cn/info/1050/20861.htm",
+        "https://zhxy.ncu.edu.cn/xtzgg/0d724a55f03e48b288213b98171162c6.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368259.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "复核南昌大学首批 22 个已列单位的公开入口，其中 20 个单位补录校内报名、纸质材料、分场次资格审查及考核时间。按各院公告区分邮戳、寄达及现场提交。"
     },
     {
       "slug": "cn-109",
