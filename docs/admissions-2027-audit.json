@@ -10,8 +10,8 @@
     "schoolsWithCurrentRecords": 303,
     "schoolsWithCurrentDates": 300,
     "schoolsWithOfficialCandidates": 305,
-    "currentListedDepartments": 3420,
-    "currentDepartmentsWithDates": 3191,
+    "currentListedDepartments": 3428,
+    "currentDepartmentsWithDates": 3199,
     "confirmedRegistrationDeadlines": 3387,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
@@ -3550,10 +3550,10 @@
         "departmentCount": 9
       },
       "siteCandidates": 5,
-      "sitesChecked": 14,
-      "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "sitesChecked": 16,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 8,
+      "departmentsWithDates": 8,
       "candidateSourceUrls": [
         "https://grs.hdu.edu.cn/2026/1026/c13269a302275/page.htm",
         "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
@@ -3564,7 +3564,8 @@
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368219.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "学校官网章程与当年直博专业目录确认 8 个本科直博招生单位。已录入研招网注册、全国志愿填报时段及校级复试工作节点。学院独立复试日程及普通招考日程待核查。"
     },
     {
       "slug": "cn-160",
@@ -5947,8 +5948,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10277",
         "departmentCount": 8
       },
-      "siteCandidates": 2,
-      "sitesChecked": 4,
+      "siteCandidates": 4,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 9,
       "departmentsWithDates": 9,
@@ -5958,8 +5959,11 @@
       },
       "candidateSourceUrls": [
         "https://www.lingboyan.com/academicinfo-2-6649",
-        "https://yjsc.sus.edu.cn/"
-      ]
+        "https://yjsc.sus.edu.cn/",
+        "https://sise.sus.edu.cn/info/1032/1363.htm",
+        "https://sise.sus.edu.cn/info/1032/1364.htm"
+      ],
+      "reviewNote": "智慧体育工程学院两份官网方案确认申请考核的纸质寄出和电子提交截止，以及学术学位普通招考、硕博连读电子材料截止。资格审核和选拔的月份安排按计划标注。校级网报时段仍据转载，待核对学校官网。"
     },
     {
       "slug": "cn-326",

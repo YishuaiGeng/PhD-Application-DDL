@@ -130366,42 +130366,321 @@
     },
     "cn-159": {
       "notice": {
-        "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程（转载）",
-        "url": "https://www.lingboyan.com/academicinfo-2-6459"
+        "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程",
+        "url": "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
+        "publishedAt": "2026-09-14"
       },
       "windows": [
         {
-          "label": "直博志愿填报的全国系统时段",
+          "label": "本科直博研招网账号注册",
+          "source": {
+            "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程",
+            "url": "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
+            "publishedAt": "2026-09-14"
+          },
+          "start": "2026-09-18",
+          "kind": "system"
+        },
+        {
+          "label": "本科直博研招网志愿填报",
           "source": {
             "title": "研招网 2027 年推免服务系统说明",
             "url": "https://yz.chsi.com.cn/tm/"
           },
           "start": "2026-09-21T09:00:00+08:00",
           "end": "2026-10-18",
-          "kind": "system"
+          "kind": "system",
+          "note": "全国推免服务系统开放时段。报考学院分批审核并发出复试通知，须按通知时限确认。"
         },
         {
-          "label": "直博向报考单位提交书面材料",
+          "label": "本科直博向报考学院提交书面材料",
           "source": {
-            "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6459"
+            "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程",
+            "url": "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
+            "publishedAt": "2026-09-14"
           },
           "kind": "materials",
-          "note": "直博申请还需提交两份相关学科专家推荐信，提交方式以报考学院公布为准。"
+          "note": "包含两份相关学科专家推荐信。提交方式和时限见报考学院通知。"
         },
         {
-          "label": "直博院系复试原则上完成（章程转载）",
+          "label": "本科直博复试原则上完成",
           "source": {
-            "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6459"
+            "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程",
+            "url": "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
+            "publishedAt": "2026-09-14"
           },
           "end": "2026-10-16",
           "kind": "review",
-          "note": "此为转载章程所列的院系工作节点，各学院可分批组织。",
+          "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
           "tentative": true
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "机械工程学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国推免服务系统开放时段。报考学院分批审核并发出复试通知，须按通知时限确认。"
+            },
+            {
+              "label": "本科直博复试原则上完成",
+              "source": {
+                "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程",
+                "url": "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "杭州电子科技大学2027年接收推免生攻读博士学位专业目录",
+            "url": "https://grs.hdu.edu.cn/_upload/article/files/b4/c9/e2174f0d464d9f6e48e0fdb4e066/07c032b6-ddd7-4064-b582-e18bcf7c0d2b.xlsx"
+          },
+          "code": "010"
+        },
+        {
+          "name": "电子信息学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国推免服务系统开放时段。报考学院分批审核并发出复试通知，须按通知时限确认。"
+            },
+            {
+              "label": "本科直博复试原则上完成",
+              "source": {
+                "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程",
+                "url": "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "杭州电子科技大学2027年接收推免生攻读博士学位专业目录",
+            "url": "https://grs.hdu.edu.cn/_upload/article/files/b4/c9/e2174f0d464d9f6e48e0fdb4e066/07c032b6-ddd7-4064-b582-e18bcf7c0d2b.xlsx"
+          },
+          "code": "020"
+        },
+        {
+          "name": "通信工程学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国推免服务系统开放时段。报考学院分批审核并发出复试通知，须按通知时限确认。"
+            },
+            {
+              "label": "本科直博复试原则上完成",
+              "source": {
+                "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程",
+                "url": "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "杭州电子科技大学2027年接收推免生攻读博士学位专业目录",
+            "url": "https://grs.hdu.edu.cn/_upload/article/files/b4/c9/e2174f0d464d9f6e48e0fdb4e066/07c032b6-ddd7-4064-b582-e18bcf7c0d2b.xlsx"
+          },
+          "code": "030"
+        },
+        {
+          "name": "自动化学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国推免服务系统开放时段。报考学院分批审核并发出复试通知，须按通知时限确认。"
+            },
+            {
+              "label": "本科直博复试原则上完成",
+              "source": {
+                "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程",
+                "url": "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "杭州电子科技大学2027年接收推免生攻读博士学位专业目录",
+            "url": "https://grs.hdu.edu.cn/_upload/article/files/b4/c9/e2174f0d464d9f6e48e0fdb4e066/07c032b6-ddd7-4064-b582-e18bcf7c0d2b.xlsx"
+          },
+          "code": "040"
+        },
+        {
+          "name": "计算机学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国推免服务系统开放时段。报考学院分批审核并发出复试通知，须按通知时限确认。"
+            },
+            {
+              "label": "本科直博复试原则上完成",
+              "source": {
+                "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程",
+                "url": "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "杭州电子科技大学2027年接收推免生攻读博士学位专业目录",
+            "url": "https://grs.hdu.edu.cn/_upload/article/files/b4/c9/e2174f0d464d9f6e48e0fdb4e066/07c032b6-ddd7-4064-b582-e18bcf7c0d2b.xlsx"
+          },
+          "code": "050"
+        },
+        {
+          "name": "数学科学学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国推免服务系统开放时段。报考学院分批审核并发出复试通知，须按通知时限确认。"
+            },
+            {
+              "label": "本科直博复试原则上完成",
+              "source": {
+                "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程",
+                "url": "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "杭州电子科技大学2027年接收推免生攻读博士学位专业目录",
+            "url": "https://grs.hdu.edu.cn/_upload/article/files/b4/c9/e2174f0d464d9f6e48e0fdb4e066/07c032b6-ddd7-4064-b582-e18bcf7c0d2b.xlsx"
+          },
+          "code": "070"
+        },
+        {
+          "name": "管理学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国推免服务系统开放时段。报考学院分批审核并发出复试通知，须按通知时限确认。"
+            },
+            {
+              "label": "本科直博复试原则上完成",
+              "source": {
+                "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程",
+                "url": "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "杭州电子科技大学2027年接收推免生攻读博士学位专业目录",
+            "url": "https://grs.hdu.edu.cn/_upload/article/files/b4/c9/e2174f0d464d9f6e48e0fdb4e066/07c032b6-ddd7-4064-b582-e18bcf7c0d2b.xlsx"
+          },
+          "code": "090"
+        },
+        {
+          "name": "网络空间安全学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国推免服务系统开放时段。报考学院分批审核并发出复试通知，须按通知时限确认。"
+            },
+            {
+              "label": "本科直博复试原则上完成",
+              "source": {
+                "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程",
+                "url": "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "end": "2026-10-16",
+              "kind": "review",
+              "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "杭州电子科技大学2027年接收推免生攻读博士学位专业目录",
+            "url": "https://grs.hdu.edu.cn/_upload/article/files/b4/c9/e2174f0d464d9f6e48e0fdb4e066/07c032b6-ddd7-4064-b582-e18bcf7c0d2b.xlsx"
+          },
+          "code": "150"
+        }
+      ]
     },
     "cn-563": {
       "notice": {
@@ -132120,11 +132399,108 @@
               "end": "2026-12-14",
               "note": "日期见转载公告，待学校官网复核。",
               "tentative": true
+            },
+            {
+              "label": "学术学位申请考核纸质材料寄出",
+              "source": {
+                "title": "上海体育大学智慧体育工程学院2027年学术学位博士研究生招考资格审核方案",
+                "url": "https://sise.sus.edu.cn/info/1032/1363.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "end": "2026-12-15",
+              "kind": "materials",
+              "note": "以寄出日期为准。"
+            },
+            {
+              "label": "学术学位申请考核电子材料提交",
+              "source": {
+                "title": "上海体育大学智慧体育工程学院2027年学术学位博士研究生招考资格审核方案",
+                "url": "https://sise.sus.edu.cn/info/1032/1363.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "end": "2026-12-15T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "体育专业学位申请考核纸质材料寄出",
+              "source": {
+                "title": "上海体育大学智慧体育工程学院2027年体育专业学位博士研究生招考资格审核方案",
+                "url": "https://sise.sus.edu.cn/info/1032/1364.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "end": "2026-12-15",
+              "kind": "materials",
+              "note": "以寄出日期为准。"
+            },
+            {
+              "label": "体育专业学位申请考核电子材料提交",
+              "source": {
+                "title": "上海体育大学智慧体育工程学院2027年体育专业学位博士研究生招考资格审核方案",
+                "url": "https://sise.sus.edu.cn/info/1032/1364.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "end": "2026-12-15T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位普通招考及硕博连读电子材料提交",
+              "source": {
+                "title": "上海体育大学智慧体育工程学院2027年学术学位博士研究生招考资格审核方案",
+                "url": "https://sise.sus.edu.cn/info/1032/1363.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "end": "2027-02-18T12:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "学术学位申请考核资格审核结果公布",
+              "source": {
+                "title": "上海体育大学智慧体育工程学院2027年学术学位博士研究生招考资格审核方案",
+                "url": "https://sise.sus.edu.cn/info/1032/1363.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 1 月上旬在学院官网公布。",
+              "tentative": true
+            },
+            {
+              "label": "学术学位普通招考及硕博连读资格审核结果公布",
+              "source": {
+                "title": "上海体育大学智慧体育工程学院2027年学术学位博士研究生招考资格审核方案",
+                "url": "https://sise.sus.edu.cn/info/1032/1363.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 3 月在学院官网公布。",
+              "tentative": true
+            },
+            {
+              "label": "体育专业学位申请考核资格审核结果公布",
+              "source": {
+                "title": "上海体育大学智慧体育工程学院2027年体育专业学位博士研究生招考资格审核方案",
+                "url": "https://sise.sus.edu.cn/info/1032/1364.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "kind": "review",
+              "note": "学院计划于 2027 年 1 月上旬公布。",
+              "tentative": true
+            },
+            {
+              "label": "体育专业学位申请考核选拔",
+              "source": {
+                "title": "上海体育大学智慧体育工程学院2027年体育专业学位博士研究生招考资格审核方案",
+                "url": "https://sise.sus.edu.cn/info/1032/1364.htm",
+                "publishedAt": "2026-11-19"
+              },
+              "kind": "review",
+              "note": "学院方案安排一般在 2027 年 1 月下旬完成。",
+              "tentative": true
             }
           ],
           "source": {
-            "title": "上海体育大学2027年博士研究生招生章程及专业目录（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6649"
+            "title": "上海体育大学智慧体育工程学院2027年学术学位博士研究生招考资格审核方案",
+            "url": "https://sise.sus.edu.cn/info/1032/1363.htm",
+            "publishedAt": "2026-11-19"
           }
         },
         {
