@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 307,
     "currentListedDepartments": 3519,
     "currentDepartmentsWithDates": 3282,
-    "confirmedRegistrationDeadlines": 3512,
+    "confirmedRegistrationDeadlines": 3518,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1390,20 +1390,26 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 4,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 9,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 17,
       "verifiedCurrentDepartments": 18,
       "departmentsWithDates": 18,
       "candidateSourceUrls": [
         "https://www.shsmu.edu.cn/yjsy/info/1068/8218.htm",
         "https://www.shsmu.edu.cn/yjsy/info/1068/8212.htm",
         "https://www.shsmu.edu.cn/yjsy/info/1068/8209.htm",
-        "https://www.shsmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1507374392&wbfileid=18113346"
+        "https://www.shsmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1507374392&wbfileid=18113346",
+        "https://ga.sjtu.edu.cn/zsgl/bswb/yxsqbfcx.aspx",
+        "https://ga.sjtu.edu.cn/zsgl/zsmlgl/zsml_bs.aspx",
+        "https://www.shsmu.edu.cn/yjsy/info/1052/8210.htm",
+        "https://www.shsmu.edu.cn/yjsy/info/1055/2553.htm",
+        "https://www.shsmu.edu.cn/yjsy/info/1059/8106.htm"
       ],
       "chsiProfile": {
         "status": "notMatched"
-      }
+      },
+      "reviewNote": "改用医学院招生简章正式入口，按上交大当年在线目录与医学院联系表核实 18 个培养单位。补录网报材料与缴费、复试、海南专项、中以双学位和致远荣誉计划。各单位实际复试日期和海南专项附件院系范围待核实。"
     },
     {
       "slug": "cn-76",
@@ -2069,21 +2075,46 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10386",
         "departmentCount": 15
       },
-      "siteCandidates": 4,
-      "sitesChecked": 14,
-      "verifiedSchoolTimeItems": 6,
+      "siteCandidates": 28,
+      "sitesChecked": 41,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 15,
       "departmentsWithDates": 15,
       "candidateSourceUrls": [
         "https://yjsy.fzu.edu.cn/info/1070/6218.htm",
         "https://yjsy.fzu.edu.cn/info/1070/6219.htm",
         "https://yjsy.fzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1744984943&wbfileid=18566195",
-        "https://yjsy.fzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1744984943&wbfileid=18566199"
+        "https://yjsy.fzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1744984943&wbfileid=18566199",
+        "https://bio.fzu.edu.cn/info/1042/4913.htm",
+        "https://bio.fzu.edu.cn/info/1042/5003.htm",
+        "https://bio.fzu.edu.cn/info/1042/5011.htm",
+        "https://ccds.fzu.edu.cn/info/1138/12052.htm",
+        "https://che.fzu.edu.cn/info/1092/9921.htm",
+        "https://chem.fzu.edu.cn/info/1136/15944.htm",
+        "https://chem.fzu.edu.cn/info/1136/15967.htm",
+        "https://chem.fzu.edu.cn/info/1136/16119.htm",
+        "https://chem.fzu.edu.cn/info/1136/16223.htm",
+        "https://civil.fzu.edu.cn/info/1706/17391.htm",
+        "https://civil.fzu.edu.cn/info/1706/17467.htm",
+        "https://cl.fzu.edu.cn/info/1072/19824.htm",
+        "https://dqxy.fzu.edu.cn/info/1034/10214.htm",
+        "https://es.fzu.edu.cn/info/1114/10060.htm",
+        "https://es.fzu.edu.cn/info/1114/9949.htm",
+        "https://jgxy.fzu.edu.cn/info/1924/25409.htm",
+        "https://jxxy.fzu.edu.cn/info/1065/12526.htm",
+        "https://jxxy.fzu.edu.cn/info/1065/12648.htm",
+        "https://jzxy.fzu.edu.cn/info/1014/3999.htm",
+        "https://law.fzu.edu.cn/info/1033/13357.htm",
+        "https://math.fzu.edu.cn/info/1087/9735.htm",
+        "https://med.fzu.edu.cn/info/1102/2150.htm",
+        "https://wx.fzu.edu.cn/info/1077/5179.htm",
+        "https://wx.fzu.edu.cn/info/1077/5313.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368254.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "复核学术学位章程列出的 15 个学院要求。机械、生工、化学三院以材料寄达日为准并需同步发送科研电子表。已补录土木、物信、化学、环安、生工五院直博复试和材料时点。秋季申请考核的学院具体场次待后续通知。"
     },
     {
       "slug": "cn-104",
@@ -7903,9 +7934,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10460",
         "departmentCount": 11
       },
-      "siteCandidates": 6,
-      "sitesChecked": 17,
-      "verifiedSchoolTimeItems": 8,
+      "siteCandidates": 7,
+      "sitesChecked": 19,
+      "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 13,
       "departmentsWithDates": 13,
       "chsiProfile": {
@@ -7918,8 +7949,11 @@
         "https://adge.hpu.edu.cn/info/1030/14587.htm",
         "https://adge.hpu.edu.cn/info/1031/14531.htm",
         "https://adge.hpu.edu.cn/info/1031/14557.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://adge.hpu.edu.cn/zsgz2/bszs.htm"
+      ],
+      "schoolAdmissionsIndex": "https://adge.hpu.edu.cn/zsgz2/bszs.htm",
+      "reviewNote": "确认第一批学术型 12 个院系的复试报到须携带原件及准考证，校级拟录取公示不少于 7 个工作日。校方招生栏目目前列首批章程，具体学院复试场次待公告。"
     },
     {
       "slug": "cn-464",
