@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 302,
     "schoolsWithOfficialCandidates": 308,
     "currentListedDepartments": 3527,
-    "currentDepartmentsWithDates": 3290,
-    "confirmedRegistrationDeadlines": 3542,
+    "currentDepartmentsWithDates": 3291,
+    "confirmedRegistrationDeadlines": 3549,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -569,8 +569,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10002",
         "departmentCount": 37
       },
-      "siteCandidates": 47,
-      "sitesChecked": 59,
+      "siteCandidates": 51,
+      "sitesChecked": 66,
       "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 40,
       "departmentsWithDates": 40,
@@ -625,8 +625,13 @@
         "https://www.rmbs.ruc.edu.cn/xwzx/zsxx/e5e045eebdc54fd3a8c34e379b89f578.htm",
         "http://rdcy.ruc.edu.cn/zw/jszy/rdcy/grzl_rdcy/ced1f5b4a0084a58b5cf0d7e60983447.htm",
         "http://www.law.ruc.edu.cn/home/t/?id=61738",
-        "https://jcr.ruc.edu.cn/jxxm/bs/bs_xxgg/0f5529a9d7ae466cbe7e4828627091a6.htm"
-      ]
+        "https://jcr.ruc.edu.cn/jxxm/bs/bs_xxgg/0f5529a9d7ae466cbe7e4828627091a6.htm",
+        "https://ai.ruc.edu.cn/xwgg/xygg/20261116008.html",
+        "https://pgs.ruc.edu.cn/info/1044/3673.htm",
+        "https://pgs.ruc.edu.cn/info/1044/3674.htm",
+        "https://www.rmbs.ruc.edu.cn/xwzx/zsxx/be7c897b26524773a2653ccf9576bb10.htm"
+      ],
+      "reviewNote": "复核信息学院电子信息专业博士的纸质材料与考核名单，高瓴人工智能学院非全日制电子信息博士、商学院会计和学术学位报名材料，以及马克思主义学院三项专项。"
     },
     {
       "slug": "cn-47",
@@ -2129,11 +2134,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10558",
         "departmentCount": 76
       },
-      "siteCandidates": 70,
-      "sitesChecked": 87,
+      "siteCandidates": 76,
+      "sitesChecked": 94,
       "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 76,
-      "departmentsWithDates": 72,
+      "departmentsWithDates": 73,
       "candidateSourceUrls": [
         "https://graduate.sysu.edu.cn/zsw/article/548",
         "https://chinesezh.sysu.edu.cn/zh-hans/node/2478",
@@ -2204,13 +2209,19 @@
         "https://szmed.sysu.edu.cn/zh-hans/article/3777",
         "https://ygafz.sysu.edu.cn/article/2246",
         "https://yxysz.sysu.edu.cn/zh-hans/article/1698",
-        "https://zssom.sysu.edu.cn/article/12390"
+        "https://zssom.sysu.edu.cn/article/12390",
+        "https://graduate.sysu.edu.cn/zsw/article/550",
+        "https://lingnan.sysu.edu.cn/doctorprogram/article/549",
+        "https://mse.sysu.edu.cn/article/3834",
+        "https://sph.sysu.edu.cn/article/3222",
+        "https://www.sysu8h.com.cn/article/11507",
+        "https://www.sysush.com/content/b59467e9-f5ef-4594-bf5b-a81f8f842297"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368411.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "按研招办汇总复核 63 个招生单位的当年纸质材料节点，保留邮寄或送达口径、专业范围和精确时刻。修订大气科学学院网报起始时刻，并补录鹏城国家实验室、大湾区大学、广州国家实验室三项联培专项。"
+      "reviewNote": "按研招办汇总复核 63 个招生单位的当年纸质材料节点，保留邮寄或送达口径、专业范围和精确时刻。修订大气科学学院网报起始时刻，并补录鹏城国家实验室、大湾区大学、广州国家实验室三项联培专项。 复核岭南学院考核日程和材料学院实施办法，补录公共卫生学院学术学位以及思政骨干在职专项。逐份核对代码 590 的校区和医院简章，深圳校区原件为 12 月 23 日前提交，第七和第八医院纸质材料均为 12 月 20 日前提交。"
     },
     {
       "slug": "cn-105",

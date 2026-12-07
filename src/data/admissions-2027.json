@@ -7628,7 +7628,8 @@
                 "url": "https://info.ruc.edu.cn/xwgg/xygg/ebf1afff44084ee4850894f8260e0798.htm"
               },
               "end": "2026-12-25T17:00:00+08:00",
-              "kind": "materials"
+              "kind": "materials",
+              "note": "现场交至信息楼 249 室或用普通顺丰寄送。简章要求 12 月 25 日 17:00 前提交。"
             },
             {
               "label": "报名材料提交",
@@ -7638,6 +7639,16 @@
               },
               "kind": "materials",
               "note": "按报名专业与学院方案上传材料，部分学院另要求寄送纸质材料。"
+            },
+            {
+              "label": "电子信息专业博士综合考核名单公布",
+              "source": {
+                "title": "中国人民大学信息学院（专业学位）2027年博士研究生招生工作方案",
+                "url": "https://info.ruc.edu.cn/xwgg/xygg/ebf1afff44084ee4850894f8260e0798.htm"
+              },
+              "kind": "review",
+              "note": "一般于 2027 年 1 月中下旬在信息学院官网公布。",
+              "tentative": true
             }
           ],
           "source": {
@@ -7883,6 +7894,36 @@
               },
               "kind": "materials",
               "note": "按报名专业与学院方案上传材料，部分学院另要求寄送纸质材料。"
+            },
+            {
+              "label": "非全日制电子信息博士网报及缴费",
+              "source": {
+                "title": "中国人民大学高瓴人工智能学院2027年非全日制电子信息博士专业学位研究生招生简章",
+                "url": "https://ai.ruc.edu.cn/xwgg/xygg/20261116008.html"
+              },
+              "start": "2026-11-18T10:00:00+08:00",
+              "end": "2026-12-18T17:00:00+08:00"
+            },
+            {
+              "label": "非全日制电子信息博士电子申请材料上传",
+              "source": {
+                "title": "中国人民大学高瓴人工智能学院2027年非全日制电子信息博士专业学位研究生招生简章",
+                "url": "https://ai.ruc.edu.cn/xwgg/xygg/20261116008.html"
+              },
+              "start": "2026-11-18T10:00:00+08:00",
+              "end": "2026-12-18T17:00:00+08:00",
+              "kind": "materials",
+              "note": "在智慧研招系统提交，指定材料的原件在综合考核报到时核验。"
+            },
+            {
+              "label": "非全日制电子信息博士综合考核",
+              "source": {
+                "title": "中国人民大学高瓴人工智能学院2027年非全日制电子信息博士专业学位研究生招生简章",
+                "url": "https://ai.ruc.edu.cn/xwgg/xygg/20261116008.html"
+              },
+              "kind": "review",
+              "note": "一般为 2027 年 4 月初，具体时间及地点见学院后续通知。",
+              "tentative": true
             }
           ],
           "source": {
@@ -7954,13 +7995,25 @@
               "kind": "payment"
             },
             {
-              "label": "报名材料提交",
+              "label": "会计专业博士电子申请材料上传",
               "source": {
                 "title": "中国人民大学商学院（会计）2027年博士研究生招生工作方案",
                 "url": "https://www.rmbs.ruc.edu.cn/xwzx/zsxx/e5e045eebdc54fd3a8c34e379b89f578.htm"
               },
               "kind": "materials",
-              "note": "按报名专业与学院方案上传材料，部分学院另要求寄送纸质材料。"
+              "note": "在智慧研招系统按方案提交。",
+              "start": "2026-11-18T10:00:00+08:00",
+              "end": "2026-12-18T17:00:00+08:00"
+            },
+            {
+              "label": "会计专业博士综合考核及名单公布",
+              "source": {
+                "title": "中国人民大学商学院2027年非全日制会计博士专业学位研究生招生简章",
+                "url": "https://www.rmbs.ruc.edu.cn/xwzx/zsxx/be7c897b26524773a2653ccf9576bb10.htm"
+              },
+              "kind": "review",
+              "note": "学院预计于 2027 年 1 月公布名单和综合考核安排，并在当月组织综合考核。",
+              "tentative": true
             }
           ],
           "source": {
@@ -8003,13 +8056,15 @@
               "tentative": true
             },
             {
-              "label": "报名材料提交",
+              "label": "学术学位博士电子申请材料上传",
               "source": {
                 "title": "中国人民大学商学院2027年博士研究生招生工作方案",
                 "url": "https://www.rmbs.ruc.edu.cn/jxxm/sb/sbxxgg/43139f94e0534749ab4eec510fe79642.htm"
               },
               "kind": "materials",
-              "note": "按报名专业与学院方案上传材料，部分学院另要求寄送纸质材料。"
+              "note": "在智慧研招系统提交，纸质原件在综合考核环节递交。",
+              "start": "2026-11-18T10:00:00+08:00",
+              "end": "2026-12-18T17:00:00+08:00"
             }
           ],
           "source": {
@@ -8137,6 +8192,27 @@
               },
               "kind": "materials",
               "note": "按报名专业与学院方案上传材料，部分学院另要求寄送纸质材料。"
+            },
+            {
+              "label": "高校思政理论课教师队伍后备人才专项网报",
+              "source": {
+                "title": "中国人民大学2027年高校思政理论课教师队伍后备人才培养专项招生简章",
+                "url": "https://pgs.ruc.edu.cn/info/1044/3673.htm"
+              },
+              "start": "2026-11-18T10:00:00+08:00",
+              "end": "2026-12-18T17:00:00+08:00",
+              "note": "网上报名须选择“T-特需人才专项”。网报时段见马克思主义学院方案，名额以教育部下达计划为准。"
+            },
+            {
+              "label": "高校思政课教师及思政骨干在职专项材料提交",
+              "source": {
+                "title": "中国人民大学2027年高校思政理论课教师和思政工作骨干在职攻读博士专项招生简章",
+                "url": "https://pgs.ruc.edu.cn/info/1044/3674.htm"
+              },
+              "start": "2026-11-18T10:00:00+08:00",
+              "end": "2026-12-18T17:00:00+08:00",
+              "kind": "materials",
+              "note": "按马克思主义学院方案提交材料，加交工作单位盖章的相应登记表或资格审查表。招生政策及计划以教育部文件为准。"
             }
           ],
           "source": {
@@ -34348,6 +34424,75 @@
               },
               "end": "2026-12-22",
               "kind": "materials"
+            },
+            {
+              "label": "综合考核入围名单公示",
+              "source": {
+                "title": "中山大学岭南学院2027年博士研究生综合考核办法",
+                "url": "https://lingnan.sysu.edu.cn/doctorprogram/article/549"
+              },
+              "end": "2027-01-01",
+              "kind": "review",
+              "note": "学院于 1 月 1 日前公布，公示不少于 5 个工作日。"
+            },
+            {
+              "label": "综合考核笔试报到及资格复审",
+              "source": {
+                "title": "中山大学岭南学院2027年博士研究生综合考核办法",
+                "url": "https://lingnan.sysu.edu.cn/doctorprogram/article/549"
+              },
+              "start": "2027-01-06T07:30:00+08:00",
+              "end": "2027-01-06T08:00:00+08:00",
+              "kind": "review",
+              "note": "现场核验材料，提交《研究计划》一式 6 份，内容可更新。"
+            },
+            {
+              "label": "综合考核笔试",
+              "source": {
+                "title": "中山大学岭南学院2027年博士研究生综合考核办法",
+                "url": "https://lingnan.sysu.edu.cn/doctorprogram/article/549"
+              },
+              "start": "2027-01-06T08:30:00+08:00",
+              "end": "2027-01-06T12:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "综合考核面试名单公布",
+              "source": {
+                "title": "中山大学岭南学院2027年博士研究生综合考核办法",
+                "url": "https://lingnan.sysu.edu.cn/doctorprogram/article/549"
+              },
+              "start": "2027-01-06",
+              "kind": "review",
+              "note": "学院于当晚在网上公布。"
+            },
+            {
+              "label": "综合考核面试报到",
+              "source": {
+                "title": "中山大学岭南学院2027年博士研究生综合考核办法",
+                "url": "https://lingnan.sysu.edu.cn/doctorprogram/article/549"
+              },
+              "start": "2027-01-07T08:00:00+08:00",
+              "kind": "review",
+              "note": "携带身份证，到岭南堂三楼大厅报到。"
+            },
+            {
+              "label": "综合考核面试",
+              "source": {
+                "title": "中山大学岭南学院2027年博士研究生综合考核办法",
+                "url": "https://lingnan.sysu.edu.cn/doctorprogram/article/549"
+              },
+              "start": "2027-01-07T08:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "综合考核结果公示",
+              "source": {
+                "title": "中山大学岭南学院2027年博士研究生综合考核办法",
+                "url": "https://lingnan.sysu.edu.cn/doctorprogram/article/549"
+              },
+              "kind": "review",
+              "note": "经学校研究生招生办公室审核后在学院官网公示不少于 10 个工作日。"
             }
           ]
         },
@@ -34496,6 +34641,35 @@
               "end": "2026-12-24",
               "kind": "materials",
               "note": "请使用顺丰或京东快递。"
+            },
+            {
+              "label": "高校思政骨干在职专项网报及缴费",
+              "source": {
+                "title": "中山大学2027年高校思想政治工作骨干在职攻读博士学位专项计划研究生招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/550"
+              },
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "专项简章原文为 12 月 20 日 24:00 截止。最终招生计划以教育部下达文件为准。"
+            },
+            {
+              "label": "高校思政骨干在职专项报考材料提交",
+              "source": {
+                "title": "中山大学2027年高校思想政治工作骨干在职攻读博士学位专项计划研究生招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/550"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "按报考单位简章所列期限，送交专项简章要求的资格审查表及其余材料。院系简章注明具体提交方式。"
+            },
+            {
+              "label": "高校思政骨干在职专项考核",
+              "source": {
+                "title": "中山大学2027年高校思想政治工作骨干在职攻读博士学位专项计划研究生招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/550"
+              },
+              "kind": "review",
+              "note": "按本招生单位简章进行材料审核和综合考核。"
             }
           ]
         },
@@ -34702,6 +34876,35 @@
               },
               "end": "2026-12-22",
               "kind": "materials"
+            },
+            {
+              "label": "高校思政骨干在职专项网报及缴费",
+              "source": {
+                "title": "中山大学2027年高校思想政治工作骨干在职攻读博士学位专项计划研究生招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/550"
+              },
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "专项简章原文为 12 月 20 日 24:00 截止。最终招生计划以教育部下达文件为准。"
+            },
+            {
+              "label": "高校思政骨干在职专项报考材料提交",
+              "source": {
+                "title": "中山大学2027年高校思想政治工作骨干在职攻读博士学位专项计划研究生招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/550"
+              },
+              "end": "2026-12-22",
+              "kind": "materials",
+              "note": "按报考单位简章所列期限，送交专项简章要求的资格审查表及其余材料。院系简章注明具体提交方式。"
+            },
+            {
+              "label": "高校思政骨干在职专项考核",
+              "source": {
+                "title": "中山大学2027年高校思想政治工作骨干在职攻读博士学位专项计划研究生招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/550"
+              },
+              "kind": "review",
+              "note": "按本招生单位简章进行材料审核和综合考核。"
             }
           ]
         },
@@ -34760,6 +34963,35 @@
               },
               "end": "2026-12-20",
               "kind": "materials"
+            },
+            {
+              "label": "高校思政骨干在职专项网报及缴费",
+              "source": {
+                "title": "中山大学2027年高校思想政治工作骨干在职攻读博士学位专项计划研究生招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/550"
+              },
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "专项简章原文为 12 月 20 日 24:00 截止。最终招生计划以教育部下达文件为准。"
+            },
+            {
+              "label": "高校思政骨干在职专项报考材料提交",
+              "source": {
+                "title": "中山大学2027年高校思想政治工作骨干在职攻读博士学位专项计划研究生招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/550"
+              },
+              "end": "2026-12-20",
+              "kind": "materials",
+              "note": "按报考单位简章所列期限，送交专项简章要求的资格审查表及其余材料。院系简章注明具体提交方式。"
+            },
+            {
+              "label": "高校思政骨干在职专项考核",
+              "source": {
+                "title": "中山大学2027年高校思想政治工作骨干在职攻读博士学位专项计划研究生招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/550"
+              },
+              "kind": "review",
+              "note": "学院组织统一考试，初试及复试安排依后续通知。"
             }
           ]
         },
@@ -34790,6 +35022,35 @@
               "end": "2026-12-25",
               "kind": "materials",
               "note": "邮寄须使用顺丰。"
+            },
+            {
+              "label": "高校思政骨干在职专项网报及缴费",
+              "source": {
+                "title": "中山大学2027年高校思想政治工作骨干在职攻读博士学位专项计划研究生招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/550"
+              },
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "专项简章原文为 12 月 20 日 24:00 截止。最终招生计划以教育部下达文件为准。"
+            },
+            {
+              "label": "高校思政骨干在职专项报考材料提交",
+              "source": {
+                "title": "中山大学2027年高校思想政治工作骨干在职攻读博士学位专项计划研究生招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/550"
+              },
+              "end": "2026-12-25",
+              "kind": "materials",
+              "note": "按报考单位简章所列期限，送交专项简章要求的资格审查表及其余材料。院系简章注明具体提交方式。"
+            },
+            {
+              "label": "高校思政骨干在职专项考核",
+              "source": {
+                "title": "中山大学2027年高校思想政治工作骨干在职攻读博士学位专项计划研究生招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/550"
+              },
+              "kind": "review",
+              "note": "按本招生单位简章进行材料审核和综合考核。"
             }
           ]
         },
@@ -34819,6 +35080,27 @@
               },
               "end": "2026-12-25T16:00:00+08:00",
               "kind": "materials"
+            },
+            {
+              "label": "综合考核入围名单公示",
+              "source": {
+                "title": "中山大学材料科学与工程学院2027年博士研究生招生实施办法",
+                "url": "https://mse.sysu.edu.cn/article/3834",
+                "publishedAt": "2026-11-20"
+              },
+              "kind": "review",
+              "note": "实施办法列为 2026 年 12 月中下旬，公示不少于 5 个工作日。"
+            },
+            {
+              "label": "综合考核",
+              "source": {
+                "title": "中山大学材料科学与工程学院2027年博士研究生招生实施办法",
+                "url": "https://mse.sysu.edu.cn/article/3834",
+                "publishedAt": "2026-11-20"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 1 月中旬，具体时间、地点依学院通知。",
+              "tentative": true
             }
           ]
         },
@@ -35204,6 +35486,25 @@
               "end": "2026-12-25",
               "kind": "materials",
               "note": "该日适用于非全日制公共卫生专业学位博士，按简章使用顺丰或 EMS。"
+            },
+            {
+              "label": "学术学位博士纸质申请材料提交",
+              "source": {
+                "title": "中山大学公共卫生学院2027年博士研究生招生简章（学术学位）",
+                "url": "https://sph.sysu.edu.cn/article/3222"
+              },
+              "end": "2026-12-25",
+              "kind": "materials",
+              "note": "简章要求 12 月 25 日前向广州北校园公共卫生学院提交纸质版，电子版另在报名系统上传。"
+            },
+            {
+              "label": "学术学位博士综合考核入围名单公示",
+              "source": {
+                "title": "中山大学公共卫生学院2027年博士研究生招生简章（学术学位）",
+                "url": "https://sph.sysu.edu.cn/article/3222"
+              },
+              "kind": "review",
+              "note": "简章列为 2026 年 12 月底或 2027 年 1 月初，公示不少于 5 个工作日。"
             }
           ]
         },
@@ -35302,6 +35603,16 @@
                 "title": "中山医学院（深圳）2027年博士研究生招生简章",
                 "url": "https://szmed.sysu.edu.cn/zh-hans/article/3777"
               }
+            },
+            {
+              "label": "博士纸质申请材料原件提交",
+              "source": {
+                "title": "中山医学院（深圳）2027年博士研究生招生简章",
+                "url": "https://szmed.sysu.edu.cn/zh-hans/article/3777"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "简章要求 12 月 23 日前寄送或现场递交至所报导师所在校区，深圳校区地址为医学园 1-南 106B。"
             }
           ]
         },
@@ -35309,38 +35620,100 @@
           "code": "590",
           "name": "中山医学院（深圳）-附属第七医院",
           "source": {
-            "title": "中山大学各招生单位2027年博士研究生招生简章汇总",
-            "url": "https://graduate.sysu.edu.cn/zsw/article/557"
+            "title": "中山大学中山医学院（深圳）-附属第七医院2027年博士研究生招生简章",
+            "url": "https://www.sysush.com/content/b59467e9-f5ef-4594-bf5b-a81f8f842297",
+            "publishedAt": "2026-11-24"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "中山大学中山医学院（深圳）-附属第七医院2027年博士研究生招生简章",
+                "url": "https://www.sysush.com/content/b59467e9-f5ef-4594-bf5b-a81f8f842297",
+                "publishedAt": "2026-11-24"
+              },
+              "start": "2026-11-23T10:00:00+08:00",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "医院简章列明报名及缴费截止为 12 月 20 日 24:00。"
+            },
+            {
+              "label": "博士纸质申请材料提交",
+              "source": {
+                "title": "中山大学中山医学院（深圳）-附属第七医院2027年博士研究生招生简章",
+                "url": "https://www.sysush.com/content/b59467e9-f5ef-4594-bf5b-a81f8f842297",
+                "publishedAt": "2026-11-24"
+              },
+              "end": "2026-12-20",
+              "kind": "materials",
+              "note": "院方要求 12 月 20 日前提交。送交或邮寄至医院二期 5 栋 606 室教务管理部毕业后教育科。"
+            },
+            {
+              "label": "电子申请材料上传",
+              "source": {
+                "title": "中山大学中山医学院（深圳）-附属第七医院2027年博士研究生招生简章",
+                "url": "https://www.sysush.com/content/b59467e9-f5ef-4594-bf5b-a81f8f842297",
+                "publishedAt": "2026-11-24"
+              },
+              "kind": "materials",
+              "note": "网报成功后在报名系统上传电子版。"
+            },
+            {
+              "label": "综合考核入围名单公示",
+              "source": {
+                "title": "中山大学中山医学院（深圳）-附属第七医院2027年博士研究生招生简章",
+                "url": "https://www.sysush.com/content/b59467e9-f5ef-4594-bf5b-a81f8f842297",
+                "publishedAt": "2026-11-24"
+              },
+              "kind": "review",
+              "note": "医院简章列为 2026 年 12 月，公示不少于 5 个工作日。综合考核时间和地点另行公布。"
+            }
+          ]
         },
         {
           "code": "590",
           "name": "中山医学院（深圳）-附属第八医院",
           "source": {
             "title": "中山大学中山医学院（深圳）-附属第八医院2027年博士研究生招生简章",
-            "url": "https://szmed.sysu.edu.cn/zh-hans/article/3777"
+            "url": "https://www.sysu8h.com.cn/article/11507"
           },
           "windows": [
             {
               "label": "网上报名及缴费",
               "source": {
                 "title": "中山大学中山医学院（深圳）-附属第八医院2027年博士研究生招生简章",
-                "url": "https://szmed.sysu.edu.cn/zh-hans/article/3777"
+                "url": "https://www.sysu8h.com.cn/article/11507"
               },
               "start": "2026-11-23T10:00:00+08:00",
               "end": "2026-12-21T00:00:00+08:00",
-              "note": "本院简章原文为 12 月 20 日 24:00 截止。"
+              "note": "医院简章列明报名及缴费截止为 12 月 20 日 24:00。"
             },
             {
               "label": "博士纸质申请材料提交",
               "source": {
                 "title": "中山大学中山医学院（深圳）-附属第八医院2027年博士研究生招生简章",
-                "url": "https://szmed.sysu.edu.cn/zh-hans/article/3777"
+                "url": "https://www.sysu8h.com.cn/article/11507"
               },
-              "end": "2026-12-23",
+              "end": "2026-12-20",
               "kind": "materials",
-              "note": "纸质原件寄送至所报导师所在校区。"
+              "note": "院方要求 12 月 20 日前提交。按医院简章寄送纸质版，建议使用顺丰。电子版按纸质版顺序上传。"
+            },
+            {
+              "label": "电子申请材料上传",
+              "source": {
+                "title": "中山大学中山医学院（深圳）-附属第八医院2027年博士研究生招生简章",
+                "url": "https://www.sysu8h.com.cn/article/11507"
+              },
+              "kind": "materials",
+              "note": "网报成功后在报名系统上传电子版。"
+            },
+            {
+              "label": "综合考核入围名单公示",
+              "source": {
+                "title": "中山大学中山医学院（深圳）-附属第八医院2027年博士研究生招生简章",
+                "url": "https://www.sysu8h.com.cn/article/11507"
+              },
+              "kind": "review",
+              "note": "医院简章列为 2026 年 12 月，公示不少于 5 个工作日。综合考核时间和地点另行公布。"
             }
           ]
         },
