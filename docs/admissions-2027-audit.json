@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 295,
     "schoolsWithOfficialCandidates": 299,
     "currentListedDepartments": 3415,
-    "currentDepartmentsWithDates": 2853,
-    "confirmedRegistrationDeadlines": 3196,
+    "currentDepartmentsWithDates": 2859,
+    "confirmedRegistrationDeadlines": 3202,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -10211,11 +10211,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=14430",
         "departmentCount": 138
       },
-      "siteCandidates": 182,
-      "sitesChecked": 267,
+      "siteCandidates": 189,
+      "sitesChecked": 365,
       "verifiedSchoolTimeItems": 11,
       "verifiedCurrentDepartments": 139,
-      "departmentsWithDates": 49,
+      "departmentsWithDates": 55,
       "candidateSourceUrls": [
         "https://www.ucas.edu.cn/tz/20b48af22ed54c7cb18fe3da7a01b4b9.htm",
         "https://admission.ucas.ac.cn/ShowArticle/Article/1beb211c-ea0d-4c97-b5ce-61efa7addfcd/1ce07edb-44cc-4973-a974-a5b84626e5e5",
@@ -10398,13 +10398,20 @@
         "http://genetics.cas.cn/edu/zsxx/bsszs_187557/202610/t20261026_8298576.html",
         "http://nssc.cas.cn/yjsb/zsxx/zsdt/202610/t20261020_8293995.html",
         "https://ihb.cas.cn/edu/zsgz/bszs/202612/t20261205_8321813.html",
-        "https://www.kiz.ac.cn/yjsjy/zsgz/bszs/202610/t20261019_8293729.html"
+        "https://www.kiz.ac.cn/yjsjy/zsgz/bszs/202610/t20261019_8293729.html",
+        "http://physics.ucas.ac.cn/index.php/zh-CN/zsjy/zs/bkxz/6908-2027",
+        "http://www.ict.ac.cn/yjsjy/zsxx/sszs/202608/t20260828_8266523.html",
+        "http://www.imde.ac.cn/yjsjy/zsdt/zsjz/202608/t20260824_8264738.html",
+        "http://www.imde.ac.cn/yjsjy/zsdt/zsjz/202610/t20261010_8290804.html",
+        "http://www.iscas.ac.cn/yjsjy/zsxx/bszs/202607/P020261021493571793505.docx",
+        "https://nuclear.ucas.edu.cn/index.php/zh-cn/zsjy/zs/bkxz/4389-tm2027",
+        "https://soc.ucas.ac.cn/index.php/zh/zsxxs/shzs/1598-202709"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367929.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "复核培养单位官网，补录水生生物研究所及遗传与发育生物学研究所的秋季报名、材料和考核安排，以及国家空间科学中心和昆明动物研究所的春季硕转博日程。"
+      "reviewNote": "补录国科大六个培养单位的博士报名、材料及考核时点。成都山地所简章授权以国科大和研招网公告为准，分别采用统一网报和正式志愿填报时段。软件所的纸质材料和费用按收到时间记录。"
     },
     {
       "slug": "cn-3151",

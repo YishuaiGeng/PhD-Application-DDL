@@ -92647,7 +92647,82 @@
         },
         {
           "name": "成都山地灾害与环境研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季博士国科大网上报名",
+              "source": {
+                "title": "国科大2027年秋季入学博士研究生招生网上报名公告",
+                "url": "https://admission.ucas.ac.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/06333290-2fbe-4df7-8289-8458630d6b1d",
+                "publishedAt": "2026-12-01"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "研究所简章注明以国科大公告公布的网报时段为准。"
+            },
+            {
+              "label": "秋季博士纸质报考材料邮寄或送交",
+              "source": {
+                "title": "成都山地灾害与环境研究所2027年博士研究生招生简章",
+                "url": "http://www.imde.ac.cn/yjsjy/zsdt/zsjz/202610/t20261010_8290804.html",
+                "publishedAt": "2026-10-10"
+              },
+              "end": "2027-01-10",
+              "kind": "materials",
+              "note": "按研究所简章邮寄或递交研究生部，建议使用顺丰或 EMS。"
+            },
+            {
+              "label": "普通招考及硕博连读综合考核",
+              "source": {
+                "title": "成都山地灾害与环境研究所2027年博士研究生招生简章",
+                "url": "http://www.imde.ac.cn/yjsjy/zsdt/zsjz/202610/t20261010_8290804.html",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "review",
+              "note": "研究所简章规定两类招生的综合考核同期安排，具体场次见研究所通知。"
+            },
+            {
+              "label": "本科直博院系预报名",
+              "source": {
+                "title": "成都山地灾害与环境研究所2027年本科直博与推免实施细则",
+                "url": "http://www.imde.ac.cn/yjsjy/zsdt/zsjz/202608/t20260824_8264738.html",
+                "publishedAt": "2026-08-24"
+              },
+              "end": "2026-09-10"
+            },
+            {
+              "label": "本科直博电子申请材料提交",
+              "source": {
+                "title": "成都山地灾害与环境研究所2027年本科直博与推免实施细则",
+                "url": "http://www.imde.ac.cn/yjsjy/zsdt/zsjz/202608/t20260824_8264738.html",
+                "publishedAt": "2026-08-24"
+              },
+              "end": "2026-09-10",
+              "kind": "materials",
+              "note": "预报名时按细则发送电子材料。纸质版在报到时提交。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "研究所细则明确以研招网公告为准。"
+            },
+            {
+              "label": "拟录取本科直博生补交复查材料",
+              "source": {
+                "title": "成都山地灾害与环境研究所2027年本科直博与推免实施细则",
+                "url": "http://www.imde.ac.cn/yjsjy/zsdt/zsjz/202608/t20260824_8264738.html",
+                "publishedAt": "2026-08-24"
+              },
+              "end": "2027-03-20",
+              "kind": "materials",
+              "note": "按细则提交档案在校说明、最后两学期学习报告和政审表。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学2027年博士招生专业目录·成都山地灾害与环境研究所",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8006322027"
@@ -92824,7 +92899,27 @@
         },
         {
           "name": "物理科学学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "本科直博面试申请材料邮件提交",
+              "source": {
+                "title": "物理科学学院2027年本科直博及推免招生通知",
+                "url": "http://physics.ucas.ac.cn/index.php/zh-CN/zsjy/zs/bkxz/6908-2027"
+              },
+              "end": "2026-09-07T12:00:00+08:00",
+              "kind": "materials",
+              "note": "在国科大推免系统填写申请表后，按院系通知将申请材料合并为一个 PDF 发送。"
+            },
+            {
+              "label": "本科直博专业知识和外语考核",
+              "source": {
+                "title": "物理科学学院2027年本科直博及推免招生通知",
+                "url": "http://physics.ucas.ac.cn/index.php/zh-CN/zsjy/zs/bkxz/6908-2027"
+              },
+              "kind": "review",
+              "note": "学院通知初审通过者参加，具体时间和方式由学院另行安排。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学2027年博士招生专业目录·物理科学学院",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8008122027"
@@ -93621,7 +93716,31 @@
         },
         {
           "name": "计算技术研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "本科直博院系预报名及材料上传",
+              "source": {
+                "title": "计算技术研究所2027年本科直博与推免招生简章",
+                "url": "http://www.ict.ac.cn/yjsjy/zsxx/sszs/202608/t20260828_8266523.html",
+                "publishedAt": "2026-08-28"
+              },
+              "end": "2026-09-03T00:00:00+08:00",
+              "note": "简章原文截止时刻为 9 月 2 日 24:00。同时填报导师并上传合并的 PDF。"
+            },
+            {
+              "label": "本科直博现场考核",
+              "source": {
+                "title": "计算技术研究所2027年本科直博与推免招生简章",
+                "url": "http://www.ict.ac.cn/yjsjy/zsxx/sszs/202608/t20260828_8266523.html",
+                "publishedAt": "2026-08-28"
+              },
+              "start": "2026-09-09",
+              "end": "2026-09-10",
+              "kind": "review",
+              "note": "主要在这两天安排，实际场次和考核方式以通知为准。",
+              "tentative": true
+            }
+          ],
           "source": {
             "title": "中国科学院大学2027年博士招生专业目录·计算技术研究所",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8013222027"
@@ -93896,7 +94015,48 @@
         },
         {
           "name": "软件研究所",
-          "windows": [],
+          "windows": [
+            {
+              "label": "春季硕博连读转博网上报名",
+              "source": {
+                "title": "软件研究所2027年博士研究生招生简章",
+                "url": "http://www.iscas.ac.cn/yjsjy/zsxx/bszs/202607/P020261021493571793505.docx"
+              },
+              "start": "2026-10-19",
+              "end": "2026-10-30",
+              "note": "全天受理，仅适用于该所第五学期在读硕士。"
+            },
+            {
+              "label": "秋季博士国科大网上报名",
+              "source": {
+                "title": "软件研究所2027年博士研究生招生简章",
+                "url": "http://www.iscas.ac.cn/yjsjy/zsxx/bszs/202607/P020261021493571793505.docx"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "全天受理，适用于普通招考工学博士以及该所符合条件的秋季硕转博考生。"
+            },
+            {
+              "label": "秋季普通招考报名材料及费用寄达",
+              "source": {
+                "title": "软件研究所2027年博士研究生招生简章",
+                "url": "http://www.iscas.ac.cn/yjsjy/zsxx/bszs/202607/P020261021493571793505.docx"
+              },
+              "end": "2027-01-15",
+              "kind": "materials",
+              "note": "报名材料及 200 元报名费按简章通过顺丰寄送，按收到时间计算。"
+            },
+            {
+              "label": "秋季博士综合考核",
+              "source": {
+                "title": "软件研究所2027年博士研究生招生简章",
+                "url": "http://www.iscas.ac.cn/yjsjy/zsxx/bszs/202607/P020261021493571793505.docx"
+              },
+              "kind": "review",
+              "note": "简章安排在 2027 年 3 月中下旬，具体时间以研究生部通知为准。",
+              "tentative": true
+            }
+          ],
           "source": {
             "title": "中国科学院大学2027年博士招生专业目录·软件研究所",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8015022027"
@@ -94499,7 +94659,27 @@
         },
         {
           "name": "核科学与技术学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "本科直博面试申请材料邮件提交",
+              "source": {
+                "title": "核科学与技术学院2027年本科直博及推免招生通知",
+                "url": "https://nuclear.ucas.edu.cn/index.php/zh-cn/zsjy/zs/bkxz/4389-tm2027"
+              },
+              "end": "2026-09-06T13:00:00+08:00",
+              "kind": "materials",
+              "note": "在国科大推免系统填写申请表后，按院系通知将申请材料合并为一个 PDF 发送。"
+            },
+            {
+              "label": "本科直博专业知识和外语考核",
+              "source": {
+                "title": "核科学与技术学院2027年本科直博及推免招生通知",
+                "url": "https://nuclear.ucas.edu.cn/index.php/zh-cn/zsjy/zs/bkxz/4389-tm2027"
+              },
+              "kind": "review",
+              "note": "学院通知初审通过者参加，具体时间和方式由学院另行安排。"
+            }
+          ],
           "source": {
             "title": "中国科学院大学2027年博士招生专业目录·核科学与技术学院",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8020822027"
@@ -94517,7 +94697,26 @@
         },
         {
           "name": "密码学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "本科直博第二轮院系预报名及电子材料提交",
+              "source": {
+                "title": "密码学院2027年本科直博及推免第二轮报名通知",
+                "url": "https://soc.ucas.ac.cn/index.php/zh/zsxxs/shzs/1598-202709"
+              },
+              "end": "2026-09-14"
+            },
+            {
+              "label": "本科直博第二轮选拔考核",
+              "source": {
+                "title": "密码学院2027年本科直博及推免第二轮报名通知",
+                "url": "https://soc.ucas.ac.cn/index.php/zh/zsxxs/shzs/1598-202709"
+              },
+              "kind": "review",
+              "note": "通知安排在 2026 年 9 月中下旬完成，具体时间和方式由学院另行通知。",
+              "tentative": true
+            }
+          ],
           "source": {
             "title": "中国科学院大学2027年博士招生专业目录·密码学院",
             "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8022922027"
