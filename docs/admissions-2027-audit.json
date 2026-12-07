@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 306,
     "currentListedDepartments": 3490,
     "currentDepartmentsWithDates": 3252,
-    "confirmedRegistrationDeadlines": 3441,
+    "confirmedRegistrationDeadlines": 3444,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -9845,7 +9845,7 @@
         "departmentCount": 15
       },
       "siteCandidates": 19,
-      "sitesChecked": 122,
+      "sitesChecked": 124,
       "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 16,
       "departmentsWithDates": 16,
@@ -9874,7 +9874,7 @@
         "https://zrwh.cugb.edu.cn/upload/resources/file/2026/12/02/320956.pdf",
         "https://sos.cugb.edu.cn/c/2026-12-02/863587.shtml"
       ],
-      "reviewNote": "对照当年博士目录及学校本科直博接收范围，补录 16 个招生单位的研招网全国志愿时段。海洋学院另用当年细则核实申请考核及电子材料日期，纸质原件提交时间和地点由学院群通知。"
+      "reviewNote": "对照当年博士目录及学校本科直博接收范围，补录 16 个招生单位的研招网全国志愿时段。海洋学院另用当年细则核实申请考核及电子材料日期，纸质原件提交时间和地点由学院群通知。 专项招生说明核实 12 月 7 日至 1 月 29 日网报，含克拉玛依联培专项。"
     },
     {
       "slug": "cn-831",
@@ -9884,9 +9884,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10054",
         "departmentCount": 12
       },
-      "siteCandidates": 17,
-      "sitesChecked": 19,
-      "verifiedSchoolTimeItems": 7,
+      "siteCandidates": 18,
+      "sitesChecked": 21,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 12,
       "departmentsWithDates": 12,
       "candidateSourceUrls": [
@@ -9906,13 +9906,14 @@
         "https://snse.ncepu.edu.cn/tztg/264e7e0864244aee85a04616ec6407c9.htm",
         "https://thermal.ncepu.edu.cn/zspy/yjszspy/8ea678bce1314826b2ac8cac8ad97295.htm",
         "https://xnyxy.ncepu.edu.cn/zspy/bsszs/xgtz/727455bb4fe9476183502ec82cd8d197.htm",
-        "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/8c09bed1dd6741068a0ca145504b61fa.htm"
+        "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/8c09bed1dd6741068a0ca145504b61fa.htm",
+        "https://yjsy.ncepu.edu.cn/zsxx/yjszsjz/568db32691e54d609c97eb55202d2a19.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367935.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "按华北电力大学研究生院汇总复核北京校部招生单位 10054 的 12 个学院。电气与电子工程、新能源及水利与水电工程学院明确现场时段，水利与水电工程学院申请考核材料 12 月 10 日前送达。其余所列院系按各自细则保留邮戳、送达和电子材料要求。独立复试日期待后续通知。"
+      "reviewNote": "按华北电力大学研究生院汇总复核北京校部招生单位 10054 的 12 个学院。电气与电子工程、新能源及水利与水电工程学院明确现场时段，水利与水电工程学院申请考核材料 12 月 10 日前送达。其余所列院系按各自细则保留邮戳、送达和电子材料要求。独立复试日期待后续通知。 按骨干计划章程和网报公告核实北京校部招生单位 10054 的克拉玛依专项研招网报名及缴费时间。"
     },
     {
       "slug": "cn-832",
@@ -10576,8 +10577,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10242",
         "departmentCount": 1
       },
-      "siteCandidates": 2,
-      "sitesChecked": 3,
+      "siteCandidates": 3,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -10587,8 +10588,10 @@
       },
       "candidateSourceUrls": [
         "https://www.hrbipe.edu.cn/zsjyx/yjsxx.htm",
-        "https://www.lingboyan.com/academicinfo-2-6632"
-      ]
+        "https://www.lingboyan.com/academicinfo-2-6632",
+        "https://www.hrbipe.edu.cn/yjsy/info/1011/1717.htm"
+      ],
+      "reviewNote": "已核实研究生院招生栏目于 2026 年 11 月 6 日发布 2027 年博士招生简章。校方附件下载页要求验证码，目前日期仍按转载公告标为待复核。当年院系范围和考核场次待核实。"
     },
     {
       "slug": "cn-2941",
@@ -10917,9 +10920,9 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 9,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 8,
+      "siteCandidates": 16,
+      "sitesChecked": 20,
+      "verifiedSchoolTimeItems": 14,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -10934,9 +10937,16 @@
         "https://gr.xidian.edu.cn/info/1075/21804.htm",
         "https://gr.xidian.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1281831001&wbfileid=4C3AE26037E6E6D3AE0AFE2A47759B6E",
         "https://gs.hhu.edu.cn/2026/1009/c3624a335967/page.htm",
-        "https://gschool.ecust.edu.cn/2026/1105/c12707a195245/page.htm"
+        "https://gschool.ecust.edu.cn/2026/1105/c12707a195245/page.htm",
+        "https://bm.cugb.edu.cn/yjsyzsb/upload/resources/file/2026/11/27/320625.pdf",
+        "https://gs.cufe.edu.cn/info/1029/7352.htm",
+        "https://gs.cufe.edu.cn/info/1033/7322.htm",
+        "https://gs.sufe.edu.cn/Home/Detail/8049",
+        "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm",
+        "https://yjsy.ncepu.edu.cn/zsxx/yjszsjz/568db32691e54d609c97eb55202d2a19.htm",
+        "https://yz.cumt.edu.cn/info/1003/2610.htm"
       ],
-      "reviewNote": "补核北京交通大学、西安电子科技大学的专项博士报名时段，河海大学的博士资格审核时段及华东理工大学按学院办理的资格审核与报名。其余合作高校和具体学科日程待逐校复核。"
+      "reviewNote": "补核北京交通大学、西安电子科技大学的专项博士报名时段，河海大学的博士资格审核时段及华东理工大学按学院办理的资格审核与报名。其余合作高校和具体学科日程待逐校复核。 本轮核对中国地质大学（北京）与华北电力大学（北京）的专项博士报名时段，补录中央财经大学第二批预计月份，以及上海财经大学和中国矿业大学的博士资格审核安排。各校专项院系分配仍待核实。"
     },
     {
       "slug": "cn-3429",
