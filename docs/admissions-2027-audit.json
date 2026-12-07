@@ -1327,14 +1327,16 @@
         "departmentCount": 9
       },
       "siteCandidates": 0,
-      "sitesChecked": 17,
+      "sitesChecked": 18,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368242.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "schoolAdmissionsIndex": "https://yjsxy.ahmu.edu.cn/bszs/list.htm",
+      "reviewNote": "复核校方博士招生栏目，已公开的简章仍为 2026 年。2027 年博士报名与院系日程待公告。"
     },
     {
       "slug": "cn-73",
@@ -1664,14 +1666,16 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367953.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "schoolAdmissionsIndex": "https://www.cauc.edu.cn/yjsy/zsgz/bszs.htm",
+      "reviewNote": "复核校方博士招生栏目，已公开的简章仍为 2026 年。2027 年博士报名与院系日程待公告。"
     },
     {
       "slug": "cn-89",
@@ -3335,7 +3339,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 47,
+      "sitesChecked": 48,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3343,7 +3347,8 @@
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368098.dhtml",
         "pagesChecked": 3
       },
-      "candidateSourceUrls": []
+      "candidateSourceUrls": [],
+      "reviewNote": "2027 年推免章程注明硕士推免生在后续硕博连读选拔中优先推荐，博士报名批次和院系日程待公告。"
     },
     {
       "slug": "cn-138",
@@ -5286,14 +5291,16 @@
         "departmentCount": 17
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367992.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "schoolAdmissionsIndex": "https://www.sxmu.edu.cn/yjs/zsxx/bszs.htm",
+      "reviewNote": "复核校方博士招生栏目，已公开的简章仍为 2026 年。2027 年博士报名与院系日程待公告。"
     },
     {
       "slug": "cn-272",
@@ -7432,7 +7439,7 @@
         "departmentCount": 18
       },
       "siteCandidates": 2,
-      "sitesChecked": 12,
+      "sitesChecked": 13,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7443,7 +7450,9 @@
       "candidateSourceUrls": [
         "https://gs.hubu.edu.cn/info/1035/11716.htm",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "schoolAdmissionsIndex": "http://yz.hubu.edu.cn/",
+      "reviewNote": "复核校方研究生招生网。博士招生简章仍列 2026 年，2027 年考生报名日程待发布。"
     },
     {
       "slug": "cn-426",
@@ -8506,14 +8515,16 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 19,
+      "sitesChecked": 20,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-688909932.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "schoolAdmissionsIndex": "https://www.muhn.edu.cn/zsw/yjszs1/bszs/zsjz.htm",
+      "reviewNote": "复核校方博士招生栏目，已公开的简章仍为 2026 年。2027 年博士报名与院系日程待公告。"
     },
     {
       "slug": "cn-514",
@@ -9809,14 +9820,16 @@
         "departmentCount": 18
       },
       "siteCandidates": 0,
-      "sitesChecked": 11,
+      "sitesChecked": 13,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368301.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "schoolAdmissionsIndex": "http://www.yjszs.sdnu.edu.cn/zsjz/bszsjz.htm",
+      "reviewNote": "复核校方博士招生栏目，已公开的简章仍为 2026 年。2027 年博士报名与院系日程待公告。 2027 年硕士推免办法的硕博推免生先注册硕士学籍，第四学期结束前参加博士资格考核，通过者自第三学年开始注册博士学籍。"
     },
     {
       "slug": "cn-661",
@@ -10561,14 +10574,16 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 26,
+      "sitesChecked": 27,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368245.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "schoolAdmissionsIndex": "https://yjsb.ahtcm.edu.cn/zsgz/bszs.htm",
+      "reviewNote": "复核校方博士招生栏目，已公开的简章仍为 2026 年。2027 年博士报名与院系日程待公告。"
     },
     {
       "slug": "cn-1217",
@@ -10609,7 +10624,7 @@
         "state": "unmatched"
       },
       "siteCandidates": 0,
-      "sitesChecked": 17,
+      "sitesChecked": 18,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -10617,7 +10632,7 @@
         "status": "notMatched"
       },
       "candidateSourceUrls": [],
-      "reviewNote": "研招网未匹配到分校独立招生条目，东北大学以 10145 在研招网列出目录。分校适用的当年批次和招生院系待核实。 秦皇岛分院官网确认与东北大学共享博士学位点，分院博士招生栏目目前最新章程为 2026 年。已复查东北大学当年校级目录与报名须知，分校当年的博士报考批次及对应院系待核实。",
+      "reviewNote": "研招网未匹配到分校独立招生条目，东北大学以 10145 在研招网列出目录。分校适用的当年批次和招生院系待核实。 秦皇岛分院官网确认与东北大学共享博士学位点，分院博士招生栏目目前最新章程为 2026 年。已复查东北大学当年校级目录与报名须知，分校当年的博士报考批次及对应院系待核实。 秦皇岛分院硕士栏目已转载校级推免工作办法，分校院系当年博士招生安排待核实。",
       "schoolAdmissionsIndex": "https://graduate.neuq.edu.cn/zsxx/bszs.htm"
     },
     {
