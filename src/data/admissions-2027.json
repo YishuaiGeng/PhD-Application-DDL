@@ -192,6 +192,70 @@
               },
               "start": "2026-10-26T09:00:00+08:00",
               "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "北京脑所联培本科直博校内网报",
+              "source": {
+                "title": "北京大学前沿交叉学科研究院与北京脑科学与类脑研究所联合培养项目2027年接收本科直博生说明",
+                "url": "https://www.aais.pku.edu.cn/info/1350/20051.htm",
+                "publishedAt": "2026-09-01"
+              },
+              "start": "2026-09-01T10:00:00+08:00",
+              "end": "2026-09-08T10:00:00+08:00",
+              "note": "按北大院方公告的 9 月 8 日 10:00。北京脑所通知列 9 月 8 日 16:00。方向为整合生命科学。"
+            },
+            {
+              "label": "北京脑所联培本科直博问卷与电子材料提交",
+              "source": {
+                "title": "北京大学与北京脑科学与类脑研究所2027年接收本科直博生说明",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/a266678a0bc54cf6b82516e8bd045b60",
+                "publishedAt": "2026-09-01"
+              },
+              "kind": "materials",
+              "note": "填写公告问卷，按规定顺序将申请材料汇总为一个 PDF 发送到研究所指定邮箱。"
+            },
+            {
+              "label": "北京脑所联培本科直博专家推荐信发送",
+              "source": {
+                "title": "北京大学与北京脑科学与类脑研究所2027年接收本科直博生说明",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/a266678a0bc54cf6b82516e8bd045b60",
+                "publishedAt": "2026-09-01"
+              },
+              "end": "2026-09-08T17:00:00+08:00",
+              "kind": "materials",
+              "note": "由专家使用所在单位官网公布的邮箱发送签字后的扫描件。"
+            },
+            {
+              "label": "北京脑所联培本科直博纸质材料寄达",
+              "source": {
+                "title": "北京大学前沿交叉学科研究院与北京脑科学与类脑研究所联合培养项目2027年接收本科直博生说明",
+                "url": "https://www.aais.pku.edu.cn/info/1350/20051.htm",
+                "publishedAt": "2026-09-01"
+              },
+              "end": "2026-09-08T17:00:00+08:00",
+              "kind": "materials",
+              "note": "使用顺丰，以实际寄达时间为准。"
+            },
+            {
+              "label": "北京脑所联培本科直博线下综合面试",
+              "source": {
+                "title": "北京大学前沿交叉学科研究院与北京脑科学与类脑研究所联合培养项目2027年接收本科直博生说明",
+                "url": "https://www.aais.pku.edu.cn/info/1350/20051.htm",
+                "publishedAt": "2026-09-01"
+              },
+              "kind": "review",
+              "note": "具体时间以北大院方发布的复试资格通知为准。"
+            },
+            {
+              "label": "北京脑所联培本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "研招网全国志愿填报时段。按招生单位通知完成复试及待录取确认。"
             }
           ],
           "source": {
@@ -13611,6 +13675,77 @@
               "end": "2026-12-02",
               "kind": "materials",
               "note": "原文写明 2026-12-02 前，以寄出日期为准。"
+            },
+            {
+              "label": "北京脑所联培心理学博士网报",
+              "source": {
+                "title": "北京师范大学与北京脑科学与类脑研究所2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/17e5998c617f425d87d4ce9093bba72f",
+                "publishedAt": "2026-10-30"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00",
+              "note": "适用于心理学部 038 的 040200 心理学学术学位方向。"
+            },
+            {
+              "label": "北京脑所联培纸质材料寄出",
+              "source": {
+                "title": "北京师范大学与北京脑科学与类脑研究所2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/17e5998c617f425d87d4ce9093bba72f",
+                "publishedAt": "2026-10-30"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "12 月 2 日前通过顺丰寄往心理学部重点实验室，以寄出日期为准。"
+            },
+            {
+              "label": "北京脑所联培电子材料和问卷提交",
+              "source": {
+                "title": "北京师范大学与北京脑科学与类脑研究所2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/17e5998c617f425d87d4ce9093bba72f",
+                "publishedAt": "2026-10-30"
+              },
+              "end": "2026-12-02",
+              "kind": "materials",
+              "note": "12 月 2 日前把纸质材料扫描合并为一个 PDF 发至研究所指定邮箱，同时填写公告问卷。"
+            },
+            {
+              "label": "心理学学术学位博士初审选拔",
+              "source": {
+                "title": "北京师范大学心理学部2027年学术学位博士研究生申请考核制实施办法",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-038.html"
+              },
+              "kind": "review",
+              "note": "心理学部公告安排在 2026 年 12 月中旬。"
+            },
+            {
+              "label": "心理学学术学位博士复试名单公示",
+              "source": {
+                "title": "北京师范大学心理学部2027年学术学位博士研究生申请考核制实施办法",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-038.html"
+              },
+              "kind": "review",
+              "note": "心理学部公告安排在 2026 年 12 月下旬公示 7 日。联培通知此处写为 2025 年，日期采用心理学部实施办法。"
+            },
+            {
+              "label": "北京脑所联培心理学博士复试预告",
+              "source": {
+                "title": "北京师范大学与北京脑科学与类脑研究所2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/17e5998c617f425d87d4ce9093bba72f",
+                "publishedAt": "2026-10-30"
+              },
+              "kind": "review",
+              "note": "联培通知安排于 2027 年 1 月上旬。心理学部实施办法列 1 月中上旬，具体场次以复试考核公示名单通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "心理学学术学位博士复试成绩公示",
+              "source": {
+                "title": "北京师范大学心理学部2027年学术学位博士研究生申请考核制实施办法",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-038.html"
+              },
+              "kind": "review",
+              "note": "复试结束后一周内在心理学部网页公示，公示期 7 日。"
             }
           ],
           "code": "038"
@@ -93744,6 +93879,15 @@
           },
           "kind": "materials",
           "note": "入学时向培养单位提交两封由副教授及以上职称专家亲笔签字的推荐信。"
+        },
+        {
+          "label": "研究生培养单位联系方式",
+          "source": {
+            "title": "北京协和医学院培养单位联系方式",
+            "url": "https://graduate.pumc.edu.cn/zsw/zsjj1/pydw.htm"
+          },
+          "kind": "system",
+          "note": "学校公布的培养单位代码及联系方式，适用的当年博士招生专业和方向见当年专业目录。"
         }
       ],
       "departments": [
@@ -93783,7 +93927,7 @@
               "start": "2026-11-10T10:00:00+08:00",
               "end": "2026-12-10T10:00:00+08:00",
               "kind": "materials",
-              "note": "按目录顺序汇总为一个不超过 30 MB 的 PDF，上传后检查文件。"
+              "note": "按校级章程逐项上传单个 PDF 或 JPG（每项不超过 15 MB），并上传按目录合并的不超过 30 MB 的 PDF 汇总件。"
             },
             {
               "label": "向院方填写信息及邮件提交材料",
@@ -94275,6 +94419,158 @@
               },
               "kind": "materials",
               "note": "入围考生按报考学院通知参加综合考核，并随身携带简章要求的材料原件。"
+            },
+            {
+              "label": "北京脑所联培申请考核网报",
+              "source": {
+                "title": "首都医科大学与北京脑科学与类脑研究所2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/fc63bd9aeae34b1e9c97c599f3e60854",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-06T10:00:00+08:00",
+              "end": "2026-11-23T10:00:00+08:00"
+            },
+            {
+              "label": "北京脑所联培申报问卷填报",
+              "source": {
+                "title": "首都医科大学与北京脑科学与类脑研究所2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/fc63bd9aeae34b1e9c97c599f3e60854",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-06T10:00:00+08:00",
+              "end": "2026-11-23T10:00:00+08:00",
+              "kind": "materials",
+              "note": "在首医报名之外，按研究所公告填写个人申报信息。"
+            },
+            {
+              "label": "北京脑所联培报名费缴纳",
+              "source": {
+                "title": "首都医科大学与北京脑科学与类脑研究所2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/fc63bd9aeae34b1e9c97c599f3e60854",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-11-06T10:00:00+08:00",
+              "end": "2026-11-26T10:00:00+08:00",
+              "kind": "payment",
+              "note": "报名费 200 元。收费平台每日 23:00 至 24:00 关闭。"
+            },
+            {
+              "label": "北京脑所联培电子材料发送",
+              "source": {
+                "title": "首都医科大学与北京脑科学与类脑研究所2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/fc63bd9aeae34b1e9c97c599f3e60854",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2026-11-26T10:00:00+08:00",
+              "kind": "materials",
+              "note": "按研究所要求将材料合并成一个 PDF 发到指定邮箱。"
+            },
+            {
+              "label": "北京脑所联培纸质材料寄出",
+              "source": {
+                "title": "首都医科大学与北京脑科学与类脑研究所2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/fc63bd9aeae34b1e9c97c599f3e60854",
+                "publishedAt": "2026-11-04"
+              },
+              "end": "2026-11-26T10:00:00+08:00",
+              "kind": "materials",
+              "note": "以寄出邮戳为准。"
+            },
+            {
+              "label": "北京脑所联培综合考核笔试",
+              "source": {
+                "title": "首都医科大学与北京脑科学与类脑研究所2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/fc63bd9aeae34b1e9c97c599f3e60854",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-12-09",
+              "kind": "review",
+              "note": "按通知参加闭卷笔试。"
+            },
+            {
+              "label": "北京脑所联培综合考核面试",
+              "source": {
+                "title": "首都医科大学与北京脑科学与类脑研究所2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/fc63bd9aeae34b1e9c97c599f3e60854",
+                "publishedAt": "2026-11-04"
+              },
+              "start": "2026-12-10",
+              "kind": "review"
+            },
+            {
+              "label": "北京脑所联培拟录取公示",
+              "source": {
+                "title": "首都医科大学与北京脑科学与类脑研究所2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/fc63bd9aeae34b1e9c97c599f3e60854",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "研究所公示不少于 5 个工作日，随后报学校统一公示。"
+            },
+            {
+              "label": "北京脑所联培本科直博预报名及申报问卷",
+              "source": {
+                "title": "首都医科大学与北京脑科学与类脑研究所2027年接收本科直博生说明",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/39fd65288a9f422cb32a146332c491c3",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-08T10:00:00+08:00",
+              "end": "2026-09-11T10:00:00+08:00"
+            },
+            {
+              "label": "北京脑所联培本科直博电子材料发送",
+              "source": {
+                "title": "首都医科大学与北京脑科学与类脑研究所2027年接收本科直博生说明",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/39fd65288a9f422cb32a146332c491c3",
+                "publishedAt": "2026-09-08"
+              },
+              "end": "2026-09-13T12:00:00+08:00",
+              "kind": "materials",
+              "note": "除推荐信外，所有申请材料合并成一个 PDF，通过邮件提交。"
+            },
+            {
+              "label": "北京脑所联培本科直博专家推荐信发送",
+              "source": {
+                "title": "首都医科大学与北京脑科学与类脑研究所2027年接收本科直博生说明",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/39fd65288a9f422cb32a146332c491c3",
+                "publishedAt": "2026-09-08"
+              },
+              "end": "2026-09-13T12:00:00+08:00",
+              "kind": "materials",
+              "note": "由推荐人使用其单位官网公示的邮箱发送签字扫描件。原件在综合考核时提交。"
+            },
+            {
+              "label": "北京脑所联培本科直博复试纸质材料提交",
+              "source": {
+                "title": "首都医科大学与北京脑科学与类脑研究所2027年接收本科直博生说明",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/39fd65288a9f422cb32a146332c491c3",
+                "publishedAt": "2026-09-08"
+              },
+              "kind": "materials",
+              "note": "参加复试时提交纸质版申请材料及推荐信原件。"
+            },
+            {
+              "label": "本科直博院系集中考核预告",
+              "source": {
+                "title": "首都医科大学2027年接收推荐免试研究生工作办法",
+                "url": "https://yjsh.ccmu.edu.cn/zsgz/sszs/b3439edddac64b2ead7d07bf778d7983.htm"
+              },
+              "start": "2026-09-20",
+              "end": "2026-09-23",
+              "kind": "review",
+              "note": "首医校级预告。北京脑所联培项目具体场次按通知。",
+              "tentative": true
+            },
+            {
+              "label": "北京脑所联培本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "研招网全国志愿填报时段。按招生单位通知完成复试及待录取确认。"
             }
           ],
           "source": {
@@ -147173,6 +147469,39 @@
               "end": "2026-09-20T20:00:00+08:00",
               "kind": "system",
               "note": "各组秘书于该时点前向考生通知复试结果。"
+            },
+            {
+              "label": "北京脑所联培本科直博电子材料发送",
+              "source": {
+                "title": "北京理工大学与北京脑科学与类脑研究所2027年接收本科直博生说明",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/24af7e4d78f3427a826433d0721d9d12",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-10T17:00:00+08:00",
+              "kind": "materials",
+              "note": "在线填报北理工预推免信息，并将电子版汇总 PDF 发至研究所指定邮箱。"
+            },
+            {
+              "label": "北京脑所联培本科直博专家推荐信发送",
+              "source": {
+                "title": "北京理工大学与北京脑科学与类脑研究所2027年接收本科直博生说明",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/24af7e4d78f3427a826433d0721d9d12",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-10T17:00:00+08:00",
+              "kind": "materials",
+              "note": "由推荐专家使用其单位公开邮箱发送签字扫描件，复试时提交纸质材料。"
+            },
+            {
+              "label": "北京脑所联培本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "研招网全国志愿填报时段。按招生单位通知完成复试及待录取确认。"
             }
           ],
           "source": {
