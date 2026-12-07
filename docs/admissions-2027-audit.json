@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 308,
     "currentListedDepartments": 3543,
     "currentDepartmentsWithDates": 3292,
-    "confirmedRegistrationDeadlines": 3567,
+    "confirmedRegistrationDeadlines": 3570,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -284,9 +284,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10697",
         "departmentCount": 25
       },
-      "siteCandidates": 2,
-      "sitesChecked": 15,
-      "verifiedSchoolTimeItems": 2,
+      "siteCandidates": 4,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "chsiProfile": {
@@ -295,8 +295,11 @@
       },
       "candidateSourceUrls": [
         "https://imes.nwu.edu.cn/info/1047/4025.htm",
-        "https://yjs.nwu.edu.cn/info/1116/5683.htm"
-      ]
+        "https://yjs.nwu.edu.cn/info/1116/5683.htm",
+        "https://yjs.nwu.edu.cn/info/1104/5623.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ],
+      "reviewNote": "补录本科直博预报名及校级复试流程。按当年校方联系方式和院系细则复核区域国别学院代码及硕博连读后续手续。"
     },
     {
       "slug": "cn-38",
@@ -1037,7 +1040,7 @@
         "departmentCount": 37
       },
       "siteCandidates": 59,
-      "sitesChecked": 97,
+      "sitesChecked": 98,
       "verifiedSchoolTimeItems": 9,
       "verifiedCurrentDepartments": 36,
       "departmentsWithDates": 36,
@@ -1106,7 +1109,7 @@
         "https://physics.nankai.edu.cn/2026/1116/c25821a606807/page.htm",
         "https://sky.nankai.edu.cn/2026/1111/c7809a606520/page.htm"
       ],
-      "reviewNote": "商学院直博及硕博连读日期来自院系原文附件。泰达生物技术研究院按两类选拔细则补录；入围通知注明具体复试场次待通知，当年院系代码待复核。 核对骨干计划资格审核、材料寄出与寄达、考核和公示时限。按院系正式通知补录历史、马克思主义、人工智能、哲学和物理科学学院第一批考核日程。哲学院开头年份与考核时间栏不同，采用明确载明 2026 年的考核时间栏并核对分场次表。医学院原文报到年份与首批时间冲突，保留月日和时点并标为待院方确认。 逐一查验七个学院硕博连读细则，补录获选后研招网报名、费用及院系申请材料期限。按公告区分两批考核与最终材料报送。具体面试场次由学院通知。"
+      "reviewNote": "商学院直博及硕博连读日期来自院系原文附件。泰达生物技术研究院按两类选拔细则补录；入围通知注明具体复试场次待通知，当年院系代码待复核。 核对骨干计划资格审核、材料寄出与寄达、考核和公示时限。按院系正式通知补录历史、马克思主义、人工智能、哲学和物理科学学院第一批考核日程。哲学院开头年份与考核时间栏不同，采用明确载明 2026 年的考核时间栏并核对分场次表。医学院原文报到年份与首批时间冲突，保留月日和时点并标为待院方确认。 逐一查验七个学院硕博连读细则，补录获选后研招网报名、费用及院系申请材料期限。按公告区分两批考核与最终材料报送。具体面试场次由学院通知。 补录医学院首批报到分组和综合面试。正文年份仍有冲突，面试未填入公历日期。"
     },
     {
       "slug": "cn-60",
@@ -1165,8 +1168,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10459",
         "departmentCount": 38
       },
-      "siteCandidates": 5,
-      "sitesChecked": 19,
+      "siteCandidates": 7,
+      "sitesChecked": 21,
       "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 2,
       "departmentsWithDates": 2,
@@ -1179,9 +1182,11 @@
         "https://yz.zzu.edu.cn/info/1070/2429.htm",
         "https://yz.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1876580606&wbfileid=18208140",
         "https://agri-biomanu.zzu.edu.cn/info/1013/3962.htm",
-        "https://www5.zzu.edu.cn/yxkxy/info/1210/3285.htm"
+        "https://www5.zzu.edu.cn/yxkxy/info/1210/3285.htm",
+        "https://agri-biomanu.zzu.edu.cn/info/1013/4058.htm",
+        "https://yz.zzu.edu.cn/info/1070/2436.htm"
       ],
-      "reviewNote": "已核对郑州大学校级推免安排和两份院系公告，录入招生专业及材料截止日期。校级全量附件及其他院系尚待核实。"
+      "reviewNote": "已核对郑州大学校级推免安排和两份院系公告，录入招生专业及材料截止日期。校级全量附件及其他院系尚待核实。 校级拟录取名单明确公示起止日，农业与生物制造学院细则明确作物生物学直博复试材料和复试结果公示时限。"
     },
     {
       "slug": "cn-63",
@@ -6033,8 +6038,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10268",
         "departmentCount": 30
       },
-      "siteCandidates": 2,
-      "sitesChecked": 11,
+      "siteCandidates": 3,
+      "sitesChecked": 12,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
@@ -6044,8 +6049,10 @@
       },
       "candidateSourceUrls": [
         "https://yjsy.shutcm.edu.cn/2026/0915/c1142a176080/page.htm",
-        "https://yjsy.shutcm.edu.cn/_upload/article/files/97/5e/807c22a64bff81f845e209967e7b/eb55a32b-5939-4044-99d8-77648ead8cc4.pdf"
-      ]
+        "https://yjsy.shutcm.edu.cn/_upload/article/files/97/5e/807c22a64bff81f845e209967e7b/eb55a32b-5939-4044-99d8-77648ead8cc4.pdf",
+        "https://yjsy.shutcm.edu.cn/2026/0921/c8093a176253/page.htm"
+      ],
+      "reviewNote": "本科直博章程和校级推免流程对应，补录中药学创新班的材料、复试及待录取安排。"
     },
     {
       "slug": "cn-311",
@@ -9689,9 +9696,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10023",
         "departmentCount": 1
       },
-      "siteCandidates": 9,
-      "sitesChecked": 23,
-      "verifiedSchoolTimeItems": 19,
+      "siteCandidates": 12,
+      "sitesChecked": 26,
+      "verifiedSchoolTimeItems": 26,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "candidateSourceUrls": [
@@ -9703,13 +9710,16 @@
         "https://graduate.pumc.edu.cn/zsw/info/1005/2277.htm",
         "https://cibr.ac.cn/detail/cibrPersonneladmissions/2d43061fc3f84bb59df9f059d4d5a622",
         "https://graduate.pumc.edu.cn/zsw/zsjj1/pydw.htm",
-        "https://graduate.pumc.edu.cn/zsw/info/1004/2300.htm"
+        "https://graduate.pumc.edu.cn/zsw/info/1004/2300.htm",
+        "https://graduate.pumc.edu.cn/zsw/info/1005/2263.htm",
+        "https://graduate.pumc.edu.cn/zsw/info/1005/2276.htm",
+        "https://yz.chsi.com.cn/tm/"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367867.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "核对校级本科直博简章和研招网报名日期。推免直博及申请考核目录附件需验证码，完整培养单位名单和独立场次仍待核实。 根据脑和类脑学院官网公告确认招生单位代码 045 和神经生物学专业，补录同步问卷、学院邮箱和校级系统提交要求。 补全校内系统分项文件和汇总件分别上传的要求，增加校方培养单位联系方式。完整当年招生范围仍待取得 2027 年博士专业目录附件。 补核 2027 年申请考核招生简章，确认网报费、复试名单、笔试和面试顺序、调剂与拟录取后体检规则。培养单位分场次和完整目录待核。"
+      "reviewNote": "核对校级本科直博简章和研招网报名日期。推免直博及申请考核目录附件需验证码，完整培养单位名单和独立场次仍待核实。 根据脑和类脑学院官网公告确认招生单位代码 045 和神经生物学专业，补录同步问卷、学院邮箱和校级系统提交要求。 补全校内系统分项文件和汇总件分别上传的要求，增加校方培养单位联系方式。完整当年招生范围仍待取得 2027 年博士专业目录附件。 补核 2027 年申请考核招生简章，确认网报费、复试名单、笔试和面试顺序、调剂与拟录取后体检规则。培养单位分场次和完整目录待核。 复核两轮校内预报名及电子材料提交时间，并关联研招网全国志愿填报和通知确认开放时点。培养单位的完整当年目录仍待核实。"
     },
     {
       "slug": "cn-575",
