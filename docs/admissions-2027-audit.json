@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 305,
     "schoolsWithCurrentDates": 302,
     "schoolsWithOfficialCandidates": 308,
-    "currentListedDepartments": 3530,
+    "currentListedDepartments": 3543,
     "currentDepartmentsWithDates": 3292,
-    "confirmedRegistrationDeadlines": 3559,
+    "confirmedRegistrationDeadlines": 3558,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -6939,9 +6939,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10724",
         "departmentCount": 1
       },
-      "siteCandidates": 1,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 2,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -6949,8 +6949,10 @@
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
-        "http://yzw.xisu.edu.cn/info/1080/4782.htm"
-      ]
+        "http://yzw.xisu.edu.cn/info/1080/4782.htm",
+        "https://yzw.xisu.edu.cn/info/1080/4782.htm"
+      ],
+      "reviewNote": "对照校方 2027 年推免招生简章补录本科直博报名起止日及资格审核、复试和公示流程。校级公告明确外国语言文学与翻译两个专业，院系归属和复试场次待核实。"
     },
     {
       "slug": "cn-376",
@@ -9497,9 +9499,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10018",
         "departmentCount": 1
       },
-      "siteCandidates": 2,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 6,
+      "siteCandidates": 4,
+      "sitesChecked": 9,
+      "verifiedSchoolTimeItems": 11,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -9508,8 +9510,11 @@
       },
       "candidateSourceUrls": [
         "https://www.besti.edu.cn/600.news.detail.dhtml?news_id=2754",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://www.besti.edu.cn/600/2761.html",
+        "https://www.besti.edu.cn/600/2762.html"
+      ],
+      "reviewNote": "核对当年推免章程和复试工作方案，补录复试确认、缴费、心理测试及拟录取公示要求。博士专业目录和招生院系范围待核实。"
     },
     {
       "slug": "cn-566",
@@ -10245,9 +10250,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11414",
         "departmentCount": 12
       },
-      "siteCandidates": 16,
-      "sitesChecked": 25,
-      "verifiedSchoolTimeItems": 3,
+      "siteCandidates": 17,
+      "sitesChecked": 41,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 13,
       "departmentsWithDates": 13,
       "chsiProfile": {
@@ -10270,9 +10275,10 @@
         "https://www.cup.edu.cn/safety/tzgg/f86779163f8c4419a3cf08555b40d9fb.htm",
         "https://www.cup.edu.cn/sba/tzgg/6167b9d3ccd84785b9582ee105b6485f.htm",
         "https://www.cup.edu.cn/science//yjsjy/bss/e7edabddf22348c68f34dbcdb7359c6b.htm",
-        "https://grs.cup.edu.cn/zsbsjzml/91518.jhtml"
+        "https://grs.cup.edu.cn/zsbsjzml/91518.jhtml",
+        "https://grs.cup.edu.cn/zsbsjzml/91516.jhtml"
       ],
-      "reviewNote": "校方少数民族高层次骨干人才计划博士简章确认克拉玛依专项涵盖本校 2027 年博士目录中的所有专业，首批报名为 11 月 19 日至 12 月 8 日，实际批次安排以各学院公告为准。"
+      "reviewNote": "校方少数民族高层次骨干人才计划博士简章确认克拉玛依专项涵盖本校 2027 年博士目录中的所有专业，校级简章列出 11 月 19 日至 12 月 8 日的首批窗口，报考专项的批次按所在学院公告办理。 逐一复查 13 个招生院系首批公告。12 个院系明确骨干专项考生限第二批。人工智能学院另明确选报克拉玛依校区导师须在第二批。校级首批时段按系统窗口记录。核对纸质材料提交方式，材料科学与工程学院邮寄按当地邮戳计算。"
     },
     {
       "slug": "cn-833",
@@ -11259,10 +11265,10 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 16,
-      "sitesChecked": 20,
-      "verifiedSchoolTimeItems": 14,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 30,
+      "sitesChecked": 35,
+      "verifiedSchoolTimeItems": 15,
+      "verifiedCurrentDepartments": 13,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "status": "notMatched"
@@ -11283,9 +11289,23 @@
         "https://gs.sufe.edu.cn/Home/Detail/8049",
         "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm",
         "https://yjsy.ncepu.edu.cn/zsxx/yjszsjz/568db32691e54d609c97eb55202d2a19.htm",
-        "https://yz.cumt.edu.cn/info/1003/2610.htm"
+        "https://yz.cumt.edu.cn/info/1003/2610.htm",
+        "https://cup.edu.cn/pub/geosci/tzgg/c255ecd277cb4f34830ebcea5aa15720.htm",
+        "https://grs.cup.edu.cn/zsbstzgg/91522.jhtml",
+        "https://www.cup.edu.cn/chem//yjsjy/zsxx/79b24e689d1544fbb1c03c98d77390ab.htm",
+        "https://www.cup.edu.cn/cnese/rcpy/zsxx/df4f46cca5154088a47ac65d09791f42.htm",
+        "https://www.cup.edu.cn/cupai/tzgg/06dcdef72a4a48d3839537e88527ea40.htm",
+        "https://www.cup.edu.cn/dfl/tzgg3/544236df3b974d01a53355a32bd9391a.htm",
+        "https://www.cup.edu.cn/geophysics//xytzgg/5edd55053c5140d6bbcef716362039d1.htm",
+        "https://www.cup.edu.cn/mse/tzgg/jyjx_31315a5c29474d17972560444567753e/a1ec5275a0e44efa82be3d631d800a69.htm",
+        "https://www.cup.edu.cn/mte/yjsjy/zsdt/ef312a5a99d14f16b90bf95a5b91d52a.htm",
+        "https://www.cup.edu.cn/oil/zsjy/bszs/983f8adecd4b46e6bbfcbba8443e0ca2.htm",
+        "https://www.cup.edu.cn/rwsk/talent/admission/69735f80c5e247e080b20b216443fa5e.htm",
+        "https://www.cup.edu.cn/safety/tzgg/f86779163f8c4419a3cf08555b40d9fb.htm",
+        "https://www.cup.edu.cn/sba/tzgg/6167b9d3ccd84785b9582ee105b6485f.htm",
+        "https://www.cup.edu.cn/science//yjsjy/bss/e7edabddf22348c68f34dbcdb7359c6b.htm"
       ],
-      "reviewNote": "补核北京交通大学、西安电子科技大学的专项博士报名时段，河海大学的博士资格审核时段及华东理工大学按学院办理的资格审核与报名。其余合作高校和具体学科日程待逐校复核。 本轮核对中国地质大学（北京）与华北电力大学（北京）的专项博士报名时段，补录中央财经大学第二批预计月份，以及上海财经大学和中国矿业大学的博士资格审核安排。各校专项院系分配仍待核实。"
+      "reviewNote": "补核北京交通大学、西安电子科技大学的专项博士报名时段，河海大学的博士资格审核时段及华东理工大学按学院办理的资格审核与报名。其余合作高校和具体学科日程待逐校复核。 本轮核对中国地质大学（北京）与华北电力大学（北京）的专项博士报名时段，补录中央财经大学第二批预计月份，以及上海财经大学和中国矿业大学的博士资格审核安排。各校专项院系分配仍待核实。 核对中国石油大学（北京）专项章程及 13 个当年招生院系。已录入该校各院系的专项批次说明。12 个单位明确仅第二批，新能源科学与工程学院具体批次待核。其他合作高校的专项院系范围继续核实。"
     },
     {
       "slug": "cn-3429",
