@@ -164176,6 +164176,109 @@
           "code": "020"
         }
       ]
+    },
+    "cn-364": {
+      "notice": {
+        "title": "西藏大学2027年接收优秀应届本科毕业生免试攻读硕士研究生（含直博生）方案",
+        "url": "https://yjszs.utibet.edu.cn/info/1006/1625.htm"
+      },
+      "windows": [
+        {
+          "label": "本科直博研招网志愿填报",
+          "source": {
+            "title": "中国研究生招生信息网 2027 年推免服务系统",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "以上为全国系统志愿填报时段。按西藏大学接收方案选择直博生及生态环境学院生态学，学校要求 10 月 10 日前完成复试录取。"
+        },
+        {
+          "label": "直博复试资格审查材料提交",
+          "source": {
+            "title": "西藏大学2027年推免硕士（含直博生）研究生复试考生须知",
+            "url": "https://yjszs.utibet.edu.cn/info/1006/1627.htm"
+          },
+          "kind": "materials",
+          "note": "线上复试按学院规定时间上传 ZIP 材料。线下复试于面试当天交验原件及复印件。"
+        },
+        {
+          "label": "直博复试及录取工作完成",
+          "source": {
+            "title": "西藏大学2027年接收推免生（含直博生）复试及录取方案",
+            "url": "https://yjszs.utibet.edu.cn/info/1006/1626.htm"
+          },
+          "end": "2026-10-10",
+          "kind": "review",
+          "note": "学校要求于 10 月 10 日前完成，生态环境学院通知具体复试场次。"
+        },
+        {
+          "label": "直博拟录取名单公示",
+          "source": {
+            "title": "西藏大学2027年推免硕士（直博）研究生拟录取名单",
+            "url": "https://yjszs.utibet.edu.cn/info/1006/1634.htm",
+            "publishedAt": "2026-10-16"
+          },
+          "start": "2026-10-16",
+          "kind": "review",
+          "note": "公示中录取层次为博士的专业为生态环境学院生态学。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "生态环境学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "以上为全国系统志愿填报时段。按西藏大学接收方案选择直博生及生态环境学院生态学，学校要求 10 月 10 日前完成复试录取。"
+            },
+            {
+              "label": "直博复试资格审查材料提交",
+              "source": {
+                "title": "西藏大学2027年推免硕士（含直博生）研究生复试考生须知",
+                "url": "https://yjszs.utibet.edu.cn/info/1006/1627.htm"
+              },
+              "kind": "materials",
+              "note": "线上复试按学院规定时间上传 ZIP 材料。线下复试于面试当天交验原件及复印件。"
+            },
+            {
+              "label": "直博复试及录取工作完成",
+              "source": {
+                "title": "西藏大学2027年接收推免生（含直博生）复试及录取方案",
+                "url": "https://yjszs.utibet.edu.cn/info/1006/1626.htm"
+              },
+              "end": "2026-10-10",
+              "kind": "review",
+              "note": "学校要求于 10 月 10 日前完成，生态环境学院通知具体复试场次。"
+            },
+            {
+              "label": "直博拟录取名单公示",
+              "source": {
+                "title": "西藏大学2027年推免硕士（直博）研究生拟录取名单",
+                "url": "https://yjszs.utibet.edu.cn/info/1006/1634.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-10-16",
+              "kind": "review",
+              "note": "公示中录取层次为博士的专业为生态环境学院生态学。"
+            }
+          ],
+          "source": {
+            "title": "西藏大学2027年接收推免生（含直博生）专业目录",
+            "url": "https://yjszs.utibet.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1773919261&wbfileid=18210190"
+          },
+          "code": "013"
+        }
+      ],
+      "notes": "已核实 2027 年本科直博。普通招考时间和专业目录待学校发布。"
     }
   }
 }

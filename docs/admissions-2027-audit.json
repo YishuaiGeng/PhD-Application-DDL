@@ -7,11 +7,11 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 300,
-    "schoolsWithCurrentDates": 295,
+    "schoolsWithCurrentRecords": 301,
+    "schoolsWithCurrentDates": 296,
     "schoolsWithOfficialCandidates": 303,
-    "currentListedDepartments": 3417,
-    "currentDepartmentsWithDates": 2975,
+    "currentListedDepartments": 3418,
+    "currentDepartmentsWithDates": 2976,
     "confirmedRegistrationDeadlines": 3280,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
@@ -6363,20 +6363,28 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10694",
         "departmentCount": 5
       },
-      "siteCandidates": 2,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 10,
+      "sitesChecked": 20,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368521.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "https://yjszs.utibet.edu.cn/bszs.htm",
-        "https://yjszs.utibet.edu.cn/info/1006/1634.htm"
+        "https://yjszs.utibet.edu.cn/info/1006/1634.htm",
+        "https://yjszs.utibet.edu.cn/info/1006/1625.htm",
+        "https://yjszs.utibet.edu.cn/info/1006/1626.htm",
+        "https://yjszs.utibet.edu.cn/info/1006/1627.htm",
+        "https://yjszs.utibet.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1773919261&wbfileid=18210184",
+        "https://yjszs.utibet.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1773919261&wbfileid=18210190",
+        "https://yjszs.utibet.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1773919261&wbfileid=18210197",
+        "https://yjszs.utibet.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1773919261&wbfileid=18210199",
+        "https://yz.chsi.com.cn/tm/"
       ],
-      "reviewNote": "学校博士招生栏目最新章程为 2026 年。2027 年推免拟录取公示标题包含直博，当前可核材料未提供博士报名时间或分院系考核安排。"
+      "reviewNote": "从硕士招生栏目核实 2027 年接收方案、复试及录取方案和考生须知。目录仅列 013 生态环境学院 071300 生态学接收直博，拟招 3 人。已录入全国填报、复试录取校级节点和拟录取公示。普通招考当年简章及日期待核实。"
     },
     {
       "slug": "cn-365",
