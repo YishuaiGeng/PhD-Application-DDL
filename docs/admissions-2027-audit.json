@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 295,
     "schoolsWithOfficialCandidates": 302,
     "currentListedDepartments": 3416,
-    "currentDepartmentsWithDates": 2868,
-    "confirmedRegistrationDeadlines": 3210,
+    "currentDepartmentsWithDates": 2881,
+    "confirmedRegistrationDeadlines": 3228,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1892,18 +1892,62 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10384",
         "departmentCount": 70
       },
-      "siteCandidates": 1,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 44,
+      "sitesChecked": 308,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 45,
-      "departmentsWithDates": 39,
+      "departmentsWithDates": 44,
       "candidateSourceUrls": [
-        "https://zs.xmu.edu.cn/info/1174/37382.htm"
+        "https://zs.xmu.edu.cn/info/1174/37382.htm",
+        "https://aerospace.xmu.edu.cn/info/1693/66264.htm",
+        "https://ai.xmu.edu.cn/info/1731/7025.htm",
+        "https://archt.xmu.edu.cn/info/1025/20164.htm",
+        "https://cee.xmu.edu.cn/info/1002/43235.htm",
+        "https://cflc.xmu.edu.cn/virtual_attach_file.vsb?afc=bM7lEsMzvsMlUYLelW2nRMkLRL8M4LyPnz-so7W2nz74LR-0gihFp2hmCIa0UShRL1yDMkyZozlsM8UaUm6VMN-sM4A7MzNio77io774M7WFLN7sozf2nmfFLNQfM4GJv2nto4OeoDMtp2L0qIbtpYyPLmlPg4L8Mm78gtA8pUhcc&oid=1780077470&tid=1251&nid=34614&e=.pdf",
+        "https://chem.xmu.edu.cn/info/1167/129075.htm",
+        "https://chem.xmu.edu.cn/info/1167/129095.htm",
+        "https://chem.xmu.edu.cn/info/1167/129105.htm",
+        "https://chem.xmu.edu.cn/info/1167/129115.htm",
+        "https://chinese.xmu.edu.cn/info/1451/47972.htm",
+        "https://cjm.xmu.edu.cn/info/1047/1181.htm",
+        "https://cm.xmu.edu.cn/info/1271/27065.htm",
+        "https://coe.xmu.edu.cn/info/1641/231381.htm",
+        "https://comm.xmu.edu.cn/virtual_attach_file.vsb?afc=hLzC3YU8QVUNlaUB4GYUzVVozC8nN7GinN7sMzM2LRUaUm70gihFp2hmCIa0nSh7U1y8USyDnRlZUmQkUNU8L4WVUmv4UzW2L77YLmnVnlQFnlL8LNlDnzWFUNlPU47Jv2nto4OeoDM0pI8YgDTJQty0LzlYLSyDoRv8L1bw62f8c&oid=2135055038&tid=1521&nid=68742&e=.pdf",
+        "https://cpst.xmu.edu.cn/info/1045/45771.htm",
+        "https://energy.xmu.edu.cn/virtual_attach_file.vsb?afc=inRCD4nl-8n7V2MslQfoR9sMRTVL7LZYMmT7U47inRM2ozl0gihFp2hmCIa0U1ysM1y4M1hVLzLaU8MfLmW2MmL8nlQkMRNaUlLbMmUDUNQFLRvbLzTfnmMFLmTVMRUJv2nto4OeoDbb_dN0qIbtpYyPLR78g4-aMRvbgtA8pUbcc&oid=1793272174&tid=1014&nid=20479&e=.pdf",
+        "https://ese.xmu.edu.cn/info/1018/36561.htm",
+        "https://film.xmu.edu.cn/info/1208/20335.htm",
+        "https://gifts.xmu.edu.cn/info/2361/177391.htm",
+        "https://guoguan.xmu.edu.cn/info/1033/57235.htm",
+        "https://history.xmu.edu.cn/info/1441/30902.htm",
+        "https://ifas.xmu.edu.cn/info/1035/14691.htm",
+        "https://ife.xmu.edu.cn/info/1341/9102.htm",
+        "https://ihe.xmu.edu.cn/info/1311/43992.htm",
+        "https://ihe.xmu.edu.cn/info/1311/44002.htm",
+        "https://informatics.xmu.edu.cn/info/1072/205641.htm",
+        "https://law.xmu.edu.cn/info/1040/310931.htm",
+        "https://law.xmu.edu.cn/info/1040/310961.htm",
+        "https://life.xmu.edu.cn/info/1078/42202.htm",
+        "https://marx.xmu.edu.cn/info/1044/26610.htm",
+        "https://math.xmu.edu.cn/info/1026/44230.htm",
+        "https://med.xmu.edu.cn/info/1232/70863.htm",
+        "https://pharm.xmu.edu.cn/virtual_attach_file.vsb?afc=iU4-DaMzlZM4UsMszUsnzv4nNWkUmnZRU8UiUz-DMzvsLzC0gihFp2hmCIa0nSy8LYhVMYh7nz9ZLRAknzU8LRW2nRQ7M4U8LlUbUm98M7rFU8UZM4VfL4QFMznkLz7Jv2nto4OeosfwC5WxgDTJQty0LzG8MYyPLzLYLz7Jqdbnx&oid=2097405604&tid=1047&nid=113211&e=.pdf",
+        "https://phi.xmu.edu.cn/info/2121/34290.htm",
+        "https://sbd.xmu.edu.cn/info/1468/14110.htm",
+        "https://sm.xmu.edu.cn/info/1053/65885.htm",
+        "https://sm.xmu.edu.cn/info/1053/65945.htm",
+        "https://sm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1473072843&wbfileid=5BFEA199ECC8481B2B25A7A8D1C02024",
+        "https://spa.xmu.edu.cn/info/1871/71386.htm",
+        "https://sph.xmu.edu.cn/info/1311/77225.htm",
+        "https://ssa.xmu.edu.cn/info/1171/33442.htm",
+        "https://ssa.xmu.edu.cn/info/1171/33452.htm",
+        "https://zs.xmu.edu.cn/info/1174/37262.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368256.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "按厦大院系当年选拔办法及五份官方附件补齐纸质与电子材料、审核、复试和考核时点。医学院独立专项初试另列。数学科学学院原公告将复试时限年份写作 2026，与同表 2026 年 12 月报名及审核节点冲突，复试时限待院系核实。"
     },
     {
       "slug": "cn-103",
@@ -3767,10 +3811,10 @@
         "departmentCount": 15
       },
       "siteCandidates": 11,
-      "sitesChecked": 22,
-      "verifiedSchoolTimeItems": 5,
+      "sitesChecked": 92,
+      "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 15,
-      "departmentsWithDates": 6,
+      "departmentsWithDates": 14,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368262.dhtml",
         "pagesChecked": 3
@@ -3785,8 +3829,10 @@
         "https://yz.jxnu.edu.cn/2026/1111/c6237a299398/page.htm",
         "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
         "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm",
-        "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
-      ]
+        "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf",
+        "https://yz.jxnu.edu.cn/_upload/article/files/83/94/a85d5e5a48cb8a9bfaab9559c175/7bf080de-f5a3-4c93-95b2-c69a78719048.pdf"
+      ],
+      "reviewNote": "据港澳台当年专业目录逐一关联 13 个院系的网报、确认、初试和复试时限。相关日期仅适用于港澳台批次，首批申请考核的校级评议与考核按学校原文保留 1 月中旬的时限表述。"
     },
     {
       "slug": "cn-175",

@@ -25400,6 +25400,25 @@
             "title": "厦门大学2027年博士研究生招生考试网上报名公告",
             "url": "https://zs.xmu.edu.cn/info/1174/37382.htm"
           }
+        },
+        {
+          "label": "医学院附属医院在职医务人员计划初试准考证下载",
+          "source": {
+            "title": "厦门大学2027年博士研究生招生考试网上报名公告",
+            "url": "https://zs.xmu.edu.cn/info/1174/37382.htm"
+          },
+          "start": "2027-03-17",
+          "kind": "system"
+        },
+        {
+          "label": "医学院附属医院在职医务人员计划普通招考初试",
+          "source": {
+            "title": "厦门大学2027年博士研究生招生章程",
+            "url": "https://zs.xmu.edu.cn/info/1174/37262.htm"
+          },
+          "start": "2027-03-20",
+          "end": "2027-03-21",
+          "kind": "review"
         }
       ],
       "departments": [
@@ -25447,6 +25466,36 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出",
+              "source": {
+                "title": "厦门大学电子科学与技术学院、集成电路学院2027年博士研究生“申请-考核”选拔办法-厦门大学电子科学与技术学院（国家示范性微电子学院）",
+                "url": "https://ese.xmu.edu.cn/info/1018/36561.htm"
+              },
+              "end": "2026-12-06",
+              "kind": "materials",
+              "note": "使用顺丰快递。"
+            },
+            {
+              "label": "报名资格审核完成时限",
+              "source": {
+                "title": "厦门大学电子科学与技术学院、集成电路学院2027年博士研究生“申请-考核”选拔办法-厦门大学电子科学与技术学院（国家示范性微电子学院）",
+                "url": "https://ese.xmu.edu.cn/info/1018/36561.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
+            },
+            {
+              "label": "申请材料审核、考核名单确定及考核录取",
+              "source": {
+                "title": "厦门大学电子科学与技术学院、集成电路学院2027年博士研究生“申请-考核”选拔办法-厦门大学电子科学与技术学院（国家示范性微电子学院）",
+                "url": "https://ese.xmu.edu.cn/info/1018/36561.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2027-01-12",
+              "kind": "review",
+              "note": "具体到场时间以院系通知为准。"
             }
           ]
         },
@@ -25465,6 +25514,33 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "报考材料寄出",
+              "source": {
+                "title": "厦门大学数学科学学院2027年博士研究生“申请-考核”选拔办法-数学科学学院",
+                "url": "https://math.xmu.edu.cn/info/1026/44230.htm"
+              },
+              "end": "2026-12-08",
+              "kind": "materials"
+            },
+            {
+              "label": "材料审核完成时限",
+              "source": {
+                "title": "厦门大学数学科学学院2027年博士研究生“申请-考核”选拔办法-数学科学学院",
+                "url": "https://math.xmu.edu.cn/info/1026/44230.htm"
+              },
+              "end": "2026-12-25",
+              "kind": "review"
+            },
+            {
+              "label": "考核名单复审及公示完成时限",
+              "source": {
+                "title": "厦门大学数学科学学院2027年博士研究生“申请-考核”选拔办法-数学科学学院",
+                "url": "https://math.xmu.edu.cn/info/1026/44230.htm"
+              },
+              "end": "2026-12-30",
+              "kind": "review"
             }
           ]
         },
@@ -25491,6 +25567,35 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "报考材料提交或寄出",
+              "source": {
+                "title": "厦门大学材料学院2027年博士研究生\"申请-考核”选拔办法-厦门大学材料学院",
+                "url": "https://cm.xmu.edu.cn/info/1271/27065.htm"
+              },
+              "end": "2026-12-06",
+              "kind": "materials"
+            },
+            {
+              "label": "基本报考条件资格审查完成时限",
+              "source": {
+                "title": "厦门大学材料学院2027年博士研究生\"申请-考核”选拔办法-厦门大学材料学院",
+                "url": "https://cm.xmu.edu.cn/info/1271/27065.htm"
+              },
+              "end": "2026-12-14",
+              "kind": "review"
+            },
+            {
+              "label": "考核名单确定及考核录取",
+              "source": {
+                "title": "厦门大学材料学院2027年博士研究生\"申请-考核”选拔办法-厦门大学材料学院",
+                "url": "https://cm.xmu.edu.cn/info/1271/27065.htm"
+              },
+              "start": "2026-12-14",
+              "end": "2027-01-12",
+              "kind": "review",
+              "note": "具体到场时间以院系通知为准。"
             }
           ]
         },
@@ -25509,6 +25614,35 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料发送",
+              "source": {
+                "title": "厦门大学中国能源政策研究院2027年博士研究生“申请-考核”选拔办法-厦门大学管理学院-SCHOOL OF MANAGEMENT,XIAMEN UNIVERSITY",
+                "url": "https://sm.xmu.edu.cn/info/1053/65885.htm"
+              },
+              "end": "2026-12-06",
+              "kind": "materials"
+            },
+            {
+              "label": "纸质材料寄送或递交",
+              "source": {
+                "title": "厦门大学中国能源政策研究院2027年博士研究生“申请-考核”选拔办法-厦门大学管理学院-SCHOOL OF MANAGEMENT,XIAMEN UNIVERSITY",
+                "url": "https://sm.xmu.edu.cn/info/1053/65885.htm"
+              },
+              "end": "2026-12-08",
+              "kind": "materials"
+            },
+            {
+              "label": "申请材料审核、考核名单确定及考核录取",
+              "source": {
+                "title": "厦门大学中国能源政策研究院2027年博士研究生“申请-考核”选拔办法-厦门大学管理学院-SCHOOL OF MANAGEMENT,XIAMEN UNIVERSITY",
+                "url": "https://sm.xmu.edu.cn/info/1053/65885.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2027-01-12",
+              "kind": "review",
+              "note": "具体到场时间以院系通知为准。"
             }
           ]
         },
@@ -25527,6 +25661,34 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄达",
+              "source": {
+                "title": "厦门大学财务管理与会计研究院2027年博士研究生“申请-考核”选拔办法-财务管理与会计研究院",
+                "url": "https://ifas.xmu.edu.cn/info/1035/14691.htm"
+              },
+              "end": "2026-12-08",
+              "kind": "materials",
+              "note": "可送达或在截止日前寄达。"
+            },
+            {
+              "label": "网报资格审核与系统确认完成时限",
+              "source": {
+                "title": "厦门大学财务管理与会计研究院2027年博士研究生“申请-考核”选拔办法-财务管理与会计研究院",
+                "url": "https://ifas.xmu.edu.cn/info/1035/14691.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
+            },
+            {
+              "label": "材料审核与考核录取完成时限",
+              "source": {
+                "title": "厦门大学财务管理与会计研究院2027年博士研究生“申请-考核”选拔办法-财务管理与会计研究院",
+                "url": "https://ifas.xmu.edu.cn/info/1035/14691.htm"
+              },
+              "end": "2027-01-12",
+              "kind": "review"
             }
           ]
         },
@@ -25545,6 +25707,37 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "报考材料寄出",
+              "source": {
+                "title": "厦门大学海洋与地球学院2027年博士研究生“申请-考核”选拔办法-厦门大学海洋与地球学院",
+                "url": "https://coe.xmu.edu.cn/info/1641/231381.htm"
+              },
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "申请材料审核",
+              "source": {
+                "title": "厦门大学海洋与地球学院2027年博士研究生“申请-考核”选拔办法-厦门大学海洋与地球学院",
+                "url": "https://coe.xmu.edu.cn/info/1641/231381.htm"
+              },
+              "start": "2026-12-11",
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "具体到场时间以院系通知为准。"
+            },
+            {
+              "label": "复试考核安排",
+              "source": {
+                "title": "厦门大学海洋与地球学院2027年博士研究生“申请-考核”选拔办法-厦门大学海洋与地球学院",
+                "url": "https://coe.xmu.edu.cn/info/1641/231381.htm"
+              },
+              "start": "2026-12-22",
+              "end": "2027-01-10",
+              "kind": "review",
+              "note": "具体到场时间以院系通知为准。"
             }
           ]
         },
@@ -25563,6 +25756,34 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "报考材料寄出",
+              "source": {
+                "title": "厦门大学南洋研究院2027年博士研究生“申请-考核”选拔办法-厦门大学国际关系学院/南洋研究院",
+                "url": "https://guoguan.xmu.edu.cn/info/1033/57235.htm"
+              },
+              "end": "2026-12-05",
+              "kind": "materials"
+            },
+            {
+              "label": "报名资格审核完成时限",
+              "source": {
+                "title": "厦门大学南洋研究院2027年博士研究生“申请-考核”选拔办法-厦门大学国际关系学院/南洋研究院",
+                "url": "https://guoguan.xmu.edu.cn/info/1033/57235.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
+            },
+            {
+              "label": "综合考核完成时限",
+              "source": {
+                "title": "厦门大学南洋研究院2027年博士研究生“申请-考核”选拔办法-厦门大学国际关系学院/南洋研究院",
+                "url": "https://guoguan.xmu.edu.cn/info/1033/57235.htm"
+              },
+              "end": "2027-01-07",
+              "kind": "review",
+              "note": "考生具体场次按院系通知。"
             }
           ]
         },
@@ -25581,16 +25802,76 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料上传及纸质材料寄出",
+              "source": {
+                "title": "厦门大学马克思主义学院2027年博士研究生“申请-考核”选拔办法-厦门大学马克思主义学院",
+                "url": "https://marx.xmu.edu.cn/info/1044/26610.htm"
+              },
+              "end": "2026-12-07",
+              "kind": "materials",
+              "note": "同日前提交电子版 PDF，纸质版以寄出时间为准。"
+            },
+            {
+              "label": "资格审核、材料审查及复试名单确定时限",
+              "source": {
+                "title": "厦门大学马克思主义学院2027年博士研究生“申请-考核”选拔办法-厦门大学马克思主义学院",
+                "url": "https://marx.xmu.edu.cn/info/1044/26610.htm"
+              },
+              "end": "2026-12-23",
+              "kind": "review"
+            },
+            {
+              "label": "复试笔试与面试安排",
+              "source": {
+                "title": "厦门大学马克思主义学院2027年博士研究生“申请-考核”选拔办法-厦门大学马克思主义学院",
+                "url": "https://marx.xmu.edu.cn/info/1044/26610.htm"
+              },
+              "start": "2026-12-23",
+              "end": "2027-01-12",
+              "kind": "review",
+              "note": "具体到场时间以院系通知为准。",
+              "tentative": true
             }
           ]
         },
         {
           "name": "能源学院",
           "source": {
-            "title": "能源学院2027年博士研究生申请考核选拔办法",
-            "url": "https://energy.xmu.edu.cn/info/1014/20479.htm"
+            "title": "厦门大学能源学院2027年博士研究生申请考核选拔办法（附件）",
+            "url": "https://energy.xmu.edu.cn/virtual_attach_file.vsb?afc=inRCD4nl-8n7V2MslQfoR9sMRTVL7LZYMmT7U47inRM2ozl0gihFp2hmCIa0U1ysM1y4M1hVLzLaU8MfLmW2MmL8nlQkMRNaUlLbMmUDUNQFLRvbLzTfnmMFLmTVMRUJv2nto4OeoDbb_dN0qIbtpYyPLR78g4-aMRvbgtA8pUbcc&oid=1793272174&tid=1014&nid=20479&e=.pdf"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "厦门大学能源学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://energy.xmu.edu.cn/virtual_attach_file.vsb?afc=inRCD4nl-8n7V2MslQfoR9sMRTVL7LZYMmT7U47inRM2ozl0gihFp2hmCIa0U1ysM1y4M1hVLzLaU8MfLmW2MmL8nlQkMRNaUlLbMmUDUNQFLRvbLzTfnmMFLmTVMRUJv2nto4OeoDbb_dN0qIbtpYyPLR78g4-aMRvbgtA8pUbcc&oid=1793272174&tid=1014&nid=20479&e=.pdf"
+              },
+              "start": "2026-11-15T00:00:00+08:00",
+              "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出",
+              "source": {
+                "title": "厦门大学能源学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://energy.xmu.edu.cn/virtual_attach_file.vsb?afc=inRCD4nl-8n7V2MslQfoR9sMRTVL7LZYMmT7U47inRM2ozl0gihFp2hmCIa0U1ysM1y4M1hVLzLaU8MfLmW2MmL8nlQkMRNaUlLbMmUDUNQFLRvbLzTfnmMFLmTVMRUJv2nto4OeoDbb_dN0qIbtpYyPLR78g4-aMRvbgtA8pUbcc&oid=1793272174&tid=1014&nid=20479&e=.pdf"
+              },
+              "end": "2026-12-08",
+              "kind": "materials",
+              "note": "通过顺丰邮寄。"
+            },
+            {
+              "label": "考核完成时限",
+              "source": {
+                "title": "厦门大学能源学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://energy.xmu.edu.cn/virtual_attach_file.vsb?afc=inRCD4nl-8n7V2MslQfoR9sMRTVL7LZYMmT7U47inRM2ozl0gihFp2hmCIa0U1ysM1y4M1hVLzLaU8MfLmW2MmL8nlQkMRNaUlLbMmUDUNQFLRvbLzTfnmMFLmTVMRUJv2nto4OeoDbb_dN0qIbtpYyPLR78g4-aMRvbgtA8pUbcc&oid=1793272174&tid=1014&nid=20479&e=.pdf"
+              },
+              "end": "2027-01-12",
+              "kind": "review"
+            }
+          ]
         },
         {
           "name": "环境与生态学院、海洋与海岸带发展研究院",
@@ -25607,6 +25888,34 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料发送及纸质材料寄出",
+              "source": {
+                "title": "厦门大学环境与生态学院、海洋与海岸带发展研究院2027年博士研究生“申请-考核”选拔办法-环境与生态学院",
+                "url": "https://cee.xmu.edu.cn/info/1002/43235.htm"
+              },
+              "end": "2026-12-09T00:00:00+08:00",
+              "kind": "materials",
+              "note": "原公告截止为 12 月 8 日 24:00，分别按发送和寄出时间。"
+            },
+            {
+              "label": "网报资格审核与系统确认完成时限",
+              "source": {
+                "title": "厦门大学环境与生态学院、海洋与海岸带发展研究院2027年博士研究生“申请-考核”选拔办法-环境与生态学院",
+                "url": "https://cee.xmu.edu.cn/info/1002/43235.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
+            },
+            {
+              "label": "材料审核与考核录取完成时限",
+              "source": {
+                "title": "厦门大学环境与生态学院、海洋与海岸带发展研究院2027年博士研究生“申请-考核”选拔办法-环境与生态学院",
+                "url": "https://cee.xmu.edu.cn/info/1002/43235.htm"
+              },
+              "end": "2027-01-12",
+              "kind": "review"
             }
           ]
         },
@@ -25625,6 +25934,35 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "报考材料寄出",
+              "source": {
+                "title": "厦门大学哲学系2027年博士研究生“申请-考核”选拔办法-厦门大学哲学系",
+                "url": "https://phi.xmu.edu.cn/info/2121/34290.htm"
+              },
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "网报资格审核与系统确认完成时限",
+              "source": {
+                "title": "厦门大学哲学系2027年博士研究生“申请-考核”选拔办法-厦门大学哲学系",
+                "url": "https://phi.xmu.edu.cn/info/2121/34290.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
+            },
+            {
+              "label": "申请材料审核、考核名单确定及考核录取",
+              "source": {
+                "title": "厦门大学哲学系2027年博士研究生“申请-考核”选拔办法-厦门大学哲学系",
+                "url": "https://phi.xmu.edu.cn/info/2121/34290.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2027-01-10",
+              "kind": "review",
+              "note": "具体到场时间以院系通知为准。"
             }
           ]
         },
@@ -25643,6 +25981,25 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料上传及纸质材料寄出",
+              "source": {
+                "title": "厦门大学人工智能学院（人工智能研究院）2027年博士研究生“申请-考核”选拔办法-厦门大学人工智能学院",
+                "url": "https://ai.xmu.edu.cn/info/1731/7025.htm"
+              },
+              "end": "2026-12-08",
+              "kind": "materials"
+            },
+            {
+              "label": "复试完成时限",
+              "source": {
+                "title": "厦门大学人工智能学院（人工智能研究院）2027年博士研究生“申请-考核”选拔办法-厦门大学人工智能学院",
+                "url": "https://ai.xmu.edu.cn/info/1731/7025.htm"
+              },
+              "end": "2027-01-10",
+              "kind": "review",
+              "note": "考生具体场次按院系通知。"
             }
           ]
         },
@@ -25661,6 +26018,26 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "报考材料寄出",
+              "source": {
+                "title": "厦门大学柔性电子（未来技术）研究院2027年博士研究生“申请-考核”选拔办法-厦门大学柔性电子（未来技术）研究院",
+                "url": "https://ife.xmu.edu.cn/info/1341/9102.htm"
+              },
+              "end": "2026-12-08",
+              "kind": "materials",
+              "note": "使用顺丰快递。"
+            },
+            {
+              "label": "复试完成时限",
+              "source": {
+                "title": "厦门大学柔性电子（未来技术）研究院2027年博士研究生“申请-考核”选拔办法-厦门大学柔性电子（未来技术）研究院",
+                "url": "https://ife.xmu.edu.cn/info/1341/9102.htm"
+              },
+              "end": "2027-01-10",
+              "kind": "review",
+              "note": "考生具体场次按院系通知。"
             }
           ]
         },
@@ -25679,6 +26056,16 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "纸质报考材料寄出",
+              "source": {
+                "title": "厦门大学超精密智能加工与测量技术研究院2027年博士研究生“申请-考核”选拔办法-厦门大学超精密智能加工与测量技术研究院",
+                "url": "https://cjm.xmu.edu.cn/info/1047/1181.htm"
+              },
+              "end": "2026-12-06T17:00:00+08:00",
+              "kind": "materials",
+              "note": "使用顺丰或邮政 EMS。"
             }
           ]
         },
@@ -25697,6 +26084,15 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "网报资格审核与系统确认完成时限",
+              "source": {
+                "title": "历史与文化遗产学院2027年博士研究生“申请-考核”选拔办法-厦门大学历史与文化遗产学院",
+                "url": "https://history.xmu.edu.cn/info/1441/30902.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
             }
           ]
         },
@@ -25715,6 +26111,16 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出",
+              "source": {
+                "title": "厦门大学公共事务学院/公共政策研究院2027年博士研究生“申请-考核”选拔办法-厦门大学公共事务学院",
+                "url": "https://spa.xmu.edu.cn/info/1871/71386.htm"
+              },
+              "end": "2026-12-07",
+              "kind": "materials",
+              "note": "邮寄采用 EMS 或顺丰，按寄出邮戳。"
             }
           ]
         },
@@ -25733,24 +26139,145 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料提交及纸质材料寄出",
+              "source": {
+                "title": "厦门大学智能制造学院（萨本栋微米纳米科学技术研究院）2027年博士研究生“申请-考核”选拔办法-厦门大学智能制造学院（萨本栋微米纳米科学技术研究院）",
+                "url": "https://sbd.xmu.edu.cn/info/1468/14110.htm"
+              },
+              "end": "2026-12-06",
+              "kind": "materials"
+            },
+            {
+              "label": "报名资格审核完成时限",
+              "source": {
+                "title": "厦门大学智能制造学院（萨本栋微米纳米科学技术研究院）2027年博士研究生“申请-考核”选拔办法-厦门大学智能制造学院（萨本栋微米纳米科学技术研究院）",
+                "url": "https://sbd.xmu.edu.cn/info/1468/14110.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
+            },
+            {
+              "label": "考核录取完成时限",
+              "source": {
+                "title": "厦门大学智能制造学院（萨本栋微米纳米科学技术研究院）2027年博士研究生“申请-考核”选拔办法-厦门大学智能制造学院（萨本栋微米纳米科学技术研究院）",
+                "url": "https://sbd.xmu.edu.cn/info/1468/14110.htm"
+              },
+              "end": "2027-01-10",
+              "kind": "review"
             }
           ]
         },
         {
           "name": "外文学院",
           "source": {
-            "title": "外文学院2027年博士研究生申请考核选拔办法",
-            "url": "https://cflc.xmu.edu.cn/info/1251/34614.htm"
+            "title": "厦门大学外文学院2027年博士研究生申请考核选拔办法（附件）",
+            "url": "https://cflc.xmu.edu.cn/virtual_attach_file.vsb?afc=bM7lEsMzvsMlUYLelW2nRMkLRL8M4LyPnz-so7W2nz74LR-0gihFp2hmCIa0UShRL1yDMkyZozlsM8UaUm6VMN-sM4A7MzNio77io774M7WFLN7sozf2nmfFLNQfM4GJv2nto4OeoDMtp2L0qIbtpYyPLmlPg4L8Mm78gtA8pUhcc&oid=1780077470&tid=1251&nid=34614&e=.pdf"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "厦门大学外文学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://cflc.xmu.edu.cn/virtual_attach_file.vsb?afc=bM7lEsMzvsMlUYLelW2nRMkLRL8M4LyPnz-so7W2nz74LR-0gihFp2hmCIa0UShRL1yDMkyZozlsM8UaUm6VMN-sM4A7MzNio77io774M7WFLN7sozf2nmfFLNQfM4GJv2nto4OeoDMtp2L0qIbtpYyPLmlPg4L8Mm78gtA8pUhcc&oid=1780077470&tid=1251&nid=34614&e=.pdf"
+              },
+              "start": "2026-11-15T00:00:00+08:00",
+              "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子科研成果上传",
+              "source": {
+                "title": "厦门大学外文学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://cflc.xmu.edu.cn/virtual_attach_file.vsb?afc=bM7lEsMzvsMlUYLelW2nRMkLRL8M4LyPnz-so7W2nz74LR-0gihFp2hmCIa0UShRL1yDMkyZozlsM8UaUm6VMN-sM4A7MzNio77io774M7WFLN7sozf2nmfFLNQfM4GJv2nto4OeoDMtp2L0qIbtpYyPLmlPg4L8Mm78gtA8pUhcc&oid=1780077470&tid=1251&nid=34614&e=.pdf"
+              },
+              "end": "2026-12-05",
+              "kind": "materials"
+            },
+            {
+              "label": "纸质材料寄出",
+              "source": {
+                "title": "厦门大学外文学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://cflc.xmu.edu.cn/virtual_attach_file.vsb?afc=bM7lEsMzvsMlUYLelW2nRMkLRL8M4LyPnz-so7W2nz74LR-0gihFp2hmCIa0UShRL1yDMkyZozlsM8UaUm6VMN-sM4A7MzNio77io774M7WFLN7sozf2nmfFLNQfM4GJv2nto4OeoDMtp2L0qIbtpYyPLmlPg4L8Mm78gtA8pUhcc&oid=1780077470&tid=1251&nid=34614&e=.pdf"
+              },
+              "end": "2026-12-06",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读复试完成时限",
+              "source": {
+                "title": "厦门大学外文学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://cflc.xmu.edu.cn/virtual_attach_file.vsb?afc=bM7lEsMzvsMlUYLelW2nRMkLRL8M4LyPnz-so7W2nz74LR-0gihFp2hmCIa0UShRL1yDMkyZozlsM8UaUm6VMN-sM4A7MzNio77io774M7WFLN7sozf2nmfFLNQfM4GJv2nto4OeoDMtp2L0qIbtpYyPLmlPg4L8Mm78gtA8pUhcc&oid=1780077470&tid=1251&nid=34614&e=.pdf"
+              },
+              "end": "2027-01-01",
+              "kind": "review"
+            },
+            {
+              "label": "申请考核复试完成时限",
+              "source": {
+                "title": "厦门大学外文学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://cflc.xmu.edu.cn/virtual_attach_file.vsb?afc=bM7lEsMzvsMlUYLelW2nRMkLRL8M4LyPnz-so7W2nz74LR-0gihFp2hmCIa0UShRL1yDMkyZozlsM8UaUm6VMN-sM4A7MzNio77io774M7WFLN7sozf2nmfFLNQfM4GJv2nto4OeoDMtp2L0qIbtpYyPLmlPg4L8Mm78gtA8pUhcc&oid=1780077470&tid=1251&nid=34614&e=.pdf"
+              },
+              "end": "2027-01-12",
+              "kind": "review"
+            }
+          ]
         },
         {
           "name": "管理学院 · 学术型",
           "source": {
-            "title": "管理学院 · 学术型2027年博士研究生申请考核选拔办法",
-            "url": "https://sm.xmu.edu.cn/info/1053/65835.htm"
+            "title": "厦门大学管理学院学术型2027年博士研究生申请考核选拔办法（附件）",
+            "url": "https://sm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1473072843&wbfileid=5BFEA199ECC8481B2B25A7A8D1C02024"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "厦门大学管理学院学术型2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://sm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1473072843&wbfileid=5BFEA199ECC8481B2B25A7A8D1C02024"
+              },
+              "start": "2026-11-15T00:00:00+08:00",
+              "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出",
+              "source": {
+                "title": "厦门大学管理学院学术型2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://sm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1473072843&wbfileid=5BFEA199ECC8481B2B25A7A8D1C02024"
+              },
+              "end": "2026-12-07",
+              "kind": "materials"
+            },
+            {
+              "label": "报名资格审核完成时限",
+              "source": {
+                "title": "厦门大学管理学院学术型2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://sm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1473072843&wbfileid=5BFEA199ECC8481B2B25A7A8D1C02024"
+              },
+              "end": "2026-12-19",
+              "kind": "review"
+            },
+            {
+              "label": "申请材料审核",
+              "source": {
+                "title": "厦门大学管理学院学术型2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://sm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1473072843&wbfileid=5BFEA199ECC8481B2B25A7A8D1C02024"
+              },
+              "start": "2026-12-22",
+              "end": "2026-12-23",
+              "kind": "review"
+            },
+            {
+              "label": "考核笔试及面试",
+              "source": {
+                "title": "厦门大学管理学院学术型2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://sm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1473072843&wbfileid=5BFEA199ECC8481B2B25A7A8D1C02024"
+              },
+              "start": "2027-01-05",
+              "end": "2027-01-06",
+              "kind": "review"
+            }
+          ]
         },
         {
           "name": "管理学院 · 专业型",
@@ -25767,6 +26294,25 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料提交及纸质材料寄出",
+              "source": {
+                "title": "厦门大学会计学系2027年非全日制会计博士研究生“申请-考核”选拔办法-厦门大学管理学院-SCHOOL OF MANAGEMENT,XIAMEN UNIVERSITY",
+                "url": "https://sm.xmu.edu.cn/info/1053/65945.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "materials",
+              "note": "按会计学系 MDPAcc 中心的要求分别提交。"
+            },
+            {
+              "label": "材料审核及考核完成时限",
+              "source": {
+                "title": "厦门大学会计学系2027年非全日制会计博士研究生“申请-考核”选拔办法-厦门大学管理学院-SCHOOL OF MANAGEMENT,XIAMEN UNIVERSITY",
+                "url": "https://sm.xmu.edu.cn/info/1053/65945.htm"
+              },
+              "end": "2027-01-10",
+              "kind": "review"
             }
           ]
         },
@@ -25785,6 +26331,36 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料提交及纸质材料寄出",
+              "source": {
+                "title": "【博士招生】信息学院（特色化示范性软件学院）2027年博士研究生“申请-考核”选拔办法-厦门大学信息学院",
+                "url": "https://informatics.xmu.edu.cn/info/1072/205641.htm"
+              },
+              "end": "2026-12-07",
+              "kind": "materials",
+              "note": "适用于普通类、少民计划、福耀联培专项。"
+            },
+            {
+              "label": "报名资格初审完成时限",
+              "source": {
+                "title": "【博士招生】信息学院（特色化示范性软件学院）2027年博士研究生“申请-考核”选拔办法-厦门大学信息学院",
+                "url": "https://informatics.xmu.edu.cn/info/1072/205641.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
+            },
+            {
+              "label": "材料审核、考核名单确定及考核录取",
+              "source": {
+                "title": "【博士招生】信息学院（特色化示范性软件学院）2027年博士研究生“申请-考核”选拔办法-厦门大学信息学院",
+                "url": "https://informatics.xmu.edu.cn/info/1072/205641.htm"
+              },
+              "start": "2026-12-13",
+              "end": "2027-01-10",
+              "kind": "review",
+              "note": "具体到场时间以院系通知为准。"
             }
           ]
         },
@@ -25803,16 +26379,83 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料提交及纸质材料寄出",
+              "source": {
+                "title": "厦门大学公共卫生学院2027年博士研究生“申请-考核”选拔办法-厦门大学公共卫生学院",
+                "url": "https://sph.xmu.edu.cn/info/1311/77225.htm"
+              },
+              "end": "2026-12-08",
+              "kind": "materials"
+            },
+            {
+              "label": "网报资格审核与系统确认完成时限",
+              "source": {
+                "title": "厦门大学公共卫生学院2027年博士研究生“申请-考核”选拔办法-厦门大学公共卫生学院",
+                "url": "https://sph.xmu.edu.cn/info/1311/77225.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
+            },
+            {
+              "label": "材料审核、考核名单确定及考核录取",
+              "source": {
+                "title": "厦门大学公共卫生学院2027年博士研究生“申请-考核”选拔办法-厦门大学公共卫生学院",
+                "url": "https://sph.xmu.edu.cn/info/1311/77225.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2027-01-10",
+              "kind": "review",
+              "note": "具体到场时间以院系通知为准。"
             }
           ]
         },
         {
           "name": "药学院",
           "source": {
-            "title": "药学院2027年博士研究生申请考核选拔办法",
-            "url": "https://pharm.xmu.edu.cn/info/1047/113211.htm"
+            "title": "厦门大学药学院2027年博士研究生申请考核选拔办法（附件）",
+            "url": "https://pharm.xmu.edu.cn/virtual_attach_file.vsb?afc=iU4-DaMzlZM4UsMszUsnzv4nNWkUmnZRU8UiUz-DMzvsLzC0gihFp2hmCIa0nSy8LYhVMYh7nz9ZLRAknzU8LRW2nRQ7M4U8LlUbUm98M7rFU8UZM4VfL4QFMznkLz7Jv2nto4OeosfwC5WxgDTJQty0LzG8MYyPLzLYLz7Jqdbnx&oid=2097405604&tid=1047&nid=113211&e=.pdf"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "厦门大学药学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://pharm.xmu.edu.cn/virtual_attach_file.vsb?afc=iU4-DaMzlZM4UsMszUsnzv4nNWkUmnZRU8UiUz-DMzvsLzC0gihFp2hmCIa0nSy8LYhVMYh7nz9ZLRAknzU8LRW2nRQ7M4U8LlUbUm98M7rFU8UZM4VfL4QFMznkLz7Jv2nto4OeosfwC5WxgDTJQty0LzG8MYyPLzLYLz7Jqdbnx&oid=2097405604&tid=1047&nid=113211&e=.pdf"
+              },
+              "start": "2026-11-15T00:00:00+08:00",
+              "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄送",
+              "source": {
+                "title": "厦门大学药学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://pharm.xmu.edu.cn/virtual_attach_file.vsb?afc=iU4-DaMzlZM4UsMszUsnzv4nNWkUmnZRU8UiUz-DMzvsLzC0gihFp2hmCIa0nSy8LYhVMYh7nz9ZLRAknzU8LRW2nRQ7M4U8LlUbUm98M7rFU8UZM4VfL4QFMznkLz7Jv2nto4OeosfwC5WxgDTJQty0LzG8MYyPLzLYLz7Jqdbnx&oid=2097405604&tid=1047&nid=113211&e=.pdf"
+              },
+              "end": "2026-12-07",
+              "kind": "materials",
+              "note": "使用 EMS 或顺丰。"
+            },
+            {
+              "label": "材料审核及考核名单确定时限",
+              "source": {
+                "title": "厦门大学药学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://pharm.xmu.edu.cn/virtual_attach_file.vsb?afc=iU4-DaMzlZM4UsMszUsnzv4nNWkUmnZRU8UiUz-DMzvsLzC0gihFp2hmCIa0nSy8LYhVMYh7nz9ZLRAknzU8LRW2nRQ7M4U8LlUbUm98M7rFU8UZM4VfL4QFMznkLz7Jv2nto4OeosfwC5WxgDTJQty0LzG8MYyPLzLYLz7Jqdbnx&oid=2097405604&tid=1047&nid=113211&e=.pdf"
+              },
+              "end": "2026-12-19",
+              "kind": "review"
+            },
+            {
+              "label": "考核录取完成时限",
+              "source": {
+                "title": "厦门大学药学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://pharm.xmu.edu.cn/virtual_attach_file.vsb?afc=iU4-DaMzlZM4UsMszUsnzv4nNWkUmnZRU8UiUz-DMzvsLzC0gihFp2hmCIa0nSy8LYhVMYh7nz9ZLRAknzU8LRW2nRQ7M4U8LlUbUm98M7rFU8UZM4VfL4QFMznkLz7Jv2nto4OeosfwC5WxgDTJQty0LzG8MYyPLzLYLz7Jqdbnx&oid=2097405604&tid=1047&nid=113211&e=.pdf"
+              },
+              "end": "2027-01-10",
+              "kind": "review"
+            }
+          ]
         },
         {
           "name": "医学院",
@@ -25829,6 +26472,62 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质材料寄出",
+              "source": {
+                "title": "厦门大学医学院2027年博士研究生 “申请-考核”选拔办法-厦门大学医学院",
+                "url": "https://med.xmu.edu.cn/info/1232/70863.htm"
+              },
+              "end": "2026-12-06",
+              "kind": "materials",
+              "note": "附属医院在职医务人员计划另行安排。"
+            },
+            {
+              "label": "申请考核报名资格审核完成时限",
+              "source": {
+                "title": "厦门大学医学院2027年博士研究生 “申请-考核”选拔办法-厦门大学医学院",
+                "url": "https://med.xmu.edu.cn/info/1232/70863.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
+            },
+            {
+              "label": "申请考核名单公布完成时限",
+              "source": {
+                "title": "厦门大学医学院2027年博士研究生 “申请-考核”选拔办法-厦门大学医学院",
+                "url": "https://med.xmu.edu.cn/info/1232/70863.htm"
+              },
+              "end": "2026-12-30",
+              "kind": "review"
+            },
+            {
+              "label": "申请考核工作完成时限",
+              "source": {
+                "title": "厦门大学医学院2027年博士研究生 “申请-考核”选拔办法-厦门大学医学院",
+                "url": "https://med.xmu.edu.cn/info/1232/70863.htm"
+              },
+              "end": "2027-01-12",
+              "kind": "review"
+            },
+            {
+              "label": "医学院附属医院在职医务人员计划初试准考证下载",
+              "source": {
+                "title": "厦门大学2027年博士研究生招生考试网上报名公告",
+                "url": "https://zs.xmu.edu.cn/info/1174/37382.htm"
+              },
+              "start": "2027-03-17",
+              "kind": "system"
+            },
+            {
+              "label": "医学院附属医院在职医务人员计划普通招考初试",
+              "source": {
+                "title": "厦门大学2027年博士研究生招生章程",
+                "url": "https://zs.xmu.edu.cn/info/1174/37262.htm"
+              },
+              "start": "2027-03-20",
+              "end": "2027-03-21",
+              "kind": "review"
             }
           ]
         },
@@ -25847,6 +26546,25 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出",
+              "source": {
+                "title": "厦门大学教育研究院2027年教育学博士研究生“申请－考核”选拔办法-厦门大学教育研究院",
+                "url": "https://ihe.xmu.edu.cn/info/1311/43992.htm"
+              },
+              "end": "2026-12-06",
+              "kind": "materials",
+              "note": "通过顺丰寄送。"
+            },
+            {
+              "label": "网报资格审核与系统确认完成时限",
+              "source": {
+                "title": "厦门大学教育研究院2027年教育学博士研究生“申请－考核”选拔办法-厦门大学教育研究院",
+                "url": "https://ihe.xmu.edu.cn/info/1311/43992.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
             }
           ]
         },
@@ -25865,6 +26583,25 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄出",
+              "source": {
+                "title": "厦门大学教育研究院2027年教育专业学位博士研究生“申请－考核”选拔办法-厦门大学教育研究院",
+                "url": "https://ihe.xmu.edu.cn/info/1311/44002.htm"
+              },
+              "end": "2026-12-06",
+              "kind": "materials",
+              "note": "通过顺丰寄送。"
+            },
+            {
+              "label": "网报资格审核与系统确认完成时限",
+              "source": {
+                "title": "厦门大学教育研究院2027年教育专业学位博士研究生“申请－考核”选拔办法-厦门大学教育研究院",
+                "url": "https://ihe.xmu.edu.cn/info/1311/44002.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
             }
           ]
         },
@@ -25883,6 +26620,34 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄送",
+              "source": {
+                "title": "厦门大学社会与人类学院2027年学术型博士研究生“申请-考核”选拔办法-厦门大学社会与人类学院",
+                "url": "https://ssa.xmu.edu.cn/info/1171/33452.htm"
+              },
+              "end": "2026-12-08T23:59:00+08:00",
+              "kind": "materials",
+              "note": "公告日程按寄出时间，正文同时写有寄达及按寄出时间的表述。邮寄要求请向学院确认。"
+            },
+            {
+              "label": "报名资格审核完成时限",
+              "source": {
+                "title": "厦门大学社会与人类学院2027年学术型博士研究生“申请-考核”选拔办法-厦门大学社会与人类学院",
+                "url": "https://ssa.xmu.edu.cn/info/1171/33452.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
+            },
+            {
+              "label": "考核录取完成时限",
+              "source": {
+                "title": "厦门大学社会与人类学院2027年学术型博士研究生“申请-考核”选拔办法-厦门大学社会与人类学院",
+                "url": "https://ssa.xmu.edu.cn/info/1171/33452.htm"
+              },
+              "end": "2027-01-10",
+              "kind": "review"
             }
           ]
         },
@@ -25901,6 +26666,34 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄送",
+              "source": {
+                "title": "厦门大学社会与人类学院2027年专业型博士研究生“申请-考核”选拔办法-厦门大学社会与人类学院",
+                "url": "https://ssa.xmu.edu.cn/info/1171/33442.htm"
+              },
+              "end": "2026-12-08T23:59:00+08:00",
+              "kind": "materials",
+              "note": "公告日程按寄出时间，正文同时写有寄达及按寄出时间的表述。邮寄要求请向学院确认。"
+            },
+            {
+              "label": "报名资格审核完成时限",
+              "source": {
+                "title": "厦门大学社会与人类学院2027年专业型博士研究生“申请-考核”选拔办法-厦门大学社会与人类学院",
+                "url": "https://ssa.xmu.edu.cn/info/1171/33442.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
+            },
+            {
+              "label": "考核录取完成时限",
+              "source": {
+                "title": "厦门大学社会与人类学院2027年专业型博士研究生“申请-考核”选拔办法-厦门大学社会与人类学院",
+                "url": "https://ssa.xmu.edu.cn/info/1171/33442.htm"
+              },
+              "end": "2027-01-10",
+              "kind": "review"
             }
           ]
         },
@@ -25919,6 +26712,34 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "报考材料寄出",
+              "source": {
+                "title": "厦门大学电影学院2027年博士研究生“申请-考核”选拔办法-厦门大学电影学院",
+                "url": "https://film.xmu.edu.cn/info/1208/20335.htm"
+              },
+              "end": "2026-12-05",
+              "kind": "materials",
+              "note": "同时按公告要求提交电子材料。"
+            },
+            {
+              "label": "报名资格审核完成时限",
+              "source": {
+                "title": "厦门大学电影学院2027年博士研究生“申请-考核”选拔办法-厦门大学电影学院",
+                "url": "https://film.xmu.edu.cn/info/1208/20335.htm"
+              },
+              "end": "2026-12-20",
+              "kind": "review"
+            },
+            {
+              "label": "材料审核与考核录取完成时限",
+              "source": {
+                "title": "厦门大学电影学院2027年博士研究生“申请-考核”选拔办法-厦门大学电影学院",
+                "url": "https://film.xmu.edu.cn/info/1208/20335.htm"
+              },
+              "end": "2027-01-12",
+              "kind": "review"
             }
           ]
         },
@@ -25937,6 +26758,42 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "报考材料寄出",
+              "source": {
+                "title": "中国语言文学系2027年博士研究生 “申请-考核”选拔办法-厦门大学中国语言文学系",
+                "url": "https://chinese.xmu.edu.cn/info/1451/47972.htm"
+              },
+              "end": "2026-12-07",
+              "kind": "materials"
+            },
+            {
+              "label": "网报资格审核与系统确认完成时限",
+              "source": {
+                "title": "中国语言文学系2027年博士研究生 “申请-考核”选拔办法-厦门大学中国语言文学系",
+                "url": "https://chinese.xmu.edu.cn/info/1451/47972.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
+            },
+            {
+              "label": "申请材料审核与考核名单确定时限",
+              "source": {
+                "title": "中国语言文学系2027年博士研究生 “申请-考核”选拔办法-厦门大学中国语言文学系",
+                "url": "https://chinese.xmu.edu.cn/info/1451/47972.htm"
+              },
+              "end": "2026-12-22",
+              "kind": "review"
+            },
+            {
+              "label": "考核录取完成时限",
+              "source": {
+                "title": "中国语言文学系2027年博士研究生 “申请-考核”选拔办法-厦门大学中国语言文学系",
+                "url": "https://chinese.xmu.edu.cn/info/1451/47972.htm"
+              },
+              "end": "2027-01-12",
+              "kind": "review"
             }
           ]
         },
@@ -25955,6 +26812,43 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料提交及纸质材料寄出",
+              "source": {
+                "title": "厦门大学法学院2027年法学博士研究生“申请-考核”选拔办法-厦门大学法学院",
+                "url": "https://law.xmu.edu.cn/info/1040/310931.htm"
+              },
+              "end": "2026-12-07",
+              "kind": "materials",
+              "note": "适用于普通类非国家专项。"
+            },
+            {
+              "label": "网报资格审核与系统确认完成时限",
+              "source": {
+                "title": "厦门大学法学院2027年法学博士研究生“申请-考核”选拔办法-厦门大学法学院",
+                "url": "https://law.xmu.edu.cn/info/1040/310931.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
+            },
+            {
+              "label": "申请材料审核与考核名单确定时限",
+              "source": {
+                "title": "厦门大学法学院2027年法学博士研究生“申请-考核”选拔办法-厦门大学法学院",
+                "url": "https://law.xmu.edu.cn/info/1040/310931.htm"
+              },
+              "end": "2026-12-25",
+              "kind": "review"
+            },
+            {
+              "label": "考核录取完成时限",
+              "source": {
+                "title": "厦门大学法学院2027年法学博士研究生“申请-考核”选拔办法-厦门大学法学院",
+                "url": "https://law.xmu.edu.cn/info/1040/310931.htm"
+              },
+              "end": "2027-01-12",
+              "kind": "review"
             }
           ]
         },
@@ -25973,6 +26867,42 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料提交及纸质材料寄出",
+              "source": {
+                "title": "厦门大学法学院2027年非全日制法律博士研究生“申请-考核”选拔办法-厦门大学法学院",
+                "url": "https://law.xmu.edu.cn/info/1040/310961.htm"
+              },
+              "end": "2026-12-07",
+              "kind": "materials"
+            },
+            {
+              "label": "网报资格审核与系统确认完成时限",
+              "source": {
+                "title": "厦门大学法学院2027年非全日制法律博士研究生“申请-考核”选拔办法-厦门大学法学院",
+                "url": "https://law.xmu.edu.cn/info/1040/310961.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review"
+            },
+            {
+              "label": "申请材料审核与考核名单确定时限",
+              "source": {
+                "title": "厦门大学法学院2027年非全日制法律博士研究生“申请-考核”选拔办法-厦门大学法学院",
+                "url": "https://law.xmu.edu.cn/info/1040/310961.htm"
+              },
+              "end": "2026-12-25",
+              "kind": "review"
+            },
+            {
+              "label": "考核录取完成时限",
+              "source": {
+                "title": "厦门大学法学院2027年非全日制法律博士研究生“申请-考核”选拔办法-厦门大学法学院",
+                "url": "https://law.xmu.edu.cn/info/1040/310961.htm"
+              },
+              "end": "2027-01-12",
+              "kind": "review"
             }
           ]
         },
@@ -25991,6 +26921,25 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料提交及纸质材料寄出",
+              "source": {
+                "title": "厦门大学建筑与土木工程学院2027年博士研究生“申请-考核”选拔办法-厦门大学建筑与土木工程学院",
+                "url": "https://archt.xmu.edu.cn/info/1025/20164.htm"
+              },
+              "end": "2026-12-06",
+              "kind": "materials"
+            },
+            {
+              "label": "考核完成时限",
+              "source": {
+                "title": "厦门大学建筑与土木工程学院2027年博士研究生“申请-考核”选拔办法-厦门大学建筑与土木工程学院",
+                "url": "https://archt.xmu.edu.cn/info/1025/20164.htm"
+              },
+              "end": "2027-01-12",
+              "kind": "review",
+              "note": "考生具体场次按院系通知。"
             }
           ]
         },
@@ -26009,6 +26958,15 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料提交",
+              "source": {
+                "title": "厦门大学化学系2027年学术型博士研究生“申请-考核”选拔办法-厦门大学化学化工学院",
+                "url": "https://chem.xmu.edu.cn/info/1167/129075.htm"
+              },
+              "end": "2026-12-06T17:00:00+08:00",
+              "kind": "materials"
             }
           ]
         },
@@ -26027,6 +26985,15 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料提交",
+              "source": {
+                "title": "厦门大学化学工程与生物工程系2027年学术型博士研究生“申请-考核”选拔办法-厦门大学化学化工学院",
+                "url": "https://chem.xmu.edu.cn/info/1167/129095.htm"
+              },
+              "end": "2026-12-06T17:00:00+08:00",
+              "kind": "materials"
             }
           ]
         },
@@ -26045,6 +27012,15 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料提交",
+              "source": {
+                "title": "厦门大学化学化工学院2027年 全日制 专业学位 博士研究生“申请-考核“选拔办法-厦门大学化学化工学院",
+                "url": "https://chem.xmu.edu.cn/info/1167/129105.htm"
+              },
+              "end": "2026-12-06T17:00:00+08:00",
+              "kind": "materials"
             }
           ]
         },
@@ -26063,6 +27039,15 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料提交",
+              "source": {
+                "title": "厦门大学化学化工学院2027年 非全日制  专业学位 博士研究生“申请-考核”选拔办法-厦门大学化学化工学院",
+                "url": "https://chem.xmu.edu.cn/info/1167/129115.htm"
+              },
+              "end": "2026-12-06T17:00:00+08:00",
+              "kind": "materials"
             }
           ]
         },
@@ -26081,16 +27066,73 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料提交",
+              "source": {
+                "title": "厦门大学生命科学学院2027年博士研究生 “申请-考核”选拔办法-厦门大学生命科学学院",
+                "url": "https://life.xmu.edu.cn/info/1078/42202.htm"
+              },
+              "end": "2026-12-10",
+              "kind": "materials"
+            },
+            {
+              "label": "复试名单确定与公示时限",
+              "source": {
+                "title": "厦门大学生命科学学院2027年博士研究生 “申请-考核”选拔办法-厦门大学生命科学学院",
+                "url": "https://life.xmu.edu.cn/info/1078/42202.htm"
+              },
+              "end": "2026-12-30",
+              "kind": "review"
+            },
+            {
+              "label": "考生报到及考核",
+              "source": {
+                "title": "厦门大学生命科学学院2027年博士研究生 “申请-考核”选拔办法-厦门大学生命科学学院",
+                "url": "https://life.xmu.edu.cn/info/1078/42202.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-05",
+              "kind": "review",
+              "note": "具体到场时间以院系通知为准。"
             }
           ]
         },
         {
           "name": "新闻传播学院",
           "source": {
-            "title": "新闻传播学院2027年博士研究生申请考核选拔办法",
-            "url": "https://comm.xmu.edu.cn/info/1521/68742.htm"
+            "title": "厦门大学新闻传播学院2027年博士研究生申请考核选拔办法（附件）",
+            "url": "https://comm.xmu.edu.cn/virtual_attach_file.vsb?afc=hLzC3YU8QVUNlaUB4GYUzVVozC8nN7GinN7sMzM2LRUaUm70gihFp2hmCIa0nSh7U1y8USyDnRlZUmQkUNU8L4WVUmv4UzW2L77YLmnVnlQFnlL8LNlDnzWFUNlPU47Jv2nto4OeoDM0pI8YgDTJQty0LzlYLSyDoRv8L1bw62f8c&oid=2135055038&tid=1521&nid=68742&e=.pdf"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "厦门大学新闻传播学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://comm.xmu.edu.cn/virtual_attach_file.vsb?afc=hLzC3YU8QVUNlaUB4GYUzVVozC8nN7GinN7sMzM2LRUaUm70gihFp2hmCIa0nSh7U1y8USyDnRlZUmQkUNU8L4WVUmv4UzW2L77YLmnVnlQFnlL8LNlDnzWFUNlPU47Jv2nto4OeoDM0pI8YgDTJQty0LzlYLSyDoRv8L1bw62f8c&oid=2135055038&tid=1521&nid=68742&e=.pdf"
+              },
+              "start": "2026-11-15T00:00:00+08:00",
+              "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "电子材料上传",
+              "source": {
+                "title": "厦门大学新闻传播学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://comm.xmu.edu.cn/virtual_attach_file.vsb?afc=hLzC3YU8QVUNlaUB4GYUzVVozC8nN7GinN7sMzM2LRUaUm70gihFp2hmCIa0nSh7U1y8USyDnRlZUmQkUNU8L4WVUmv4UzW2L77YLmnVnlQFnlL8LNlDnzWFUNlPU47Jv2nto4OeoDM0pI8YgDTJQty0LzlYLSyDoRv8L1bw62f8c&oid=2135055038&tid=1521&nid=68742&e=.pdf"
+              },
+              "end": "2026-12-05T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "材料审核及考核录取完成时限",
+              "source": {
+                "title": "厦门大学新闻传播学院2027年博士研究生申请考核选拔办法（附件）",
+                "url": "https://comm.xmu.edu.cn/virtual_attach_file.vsb?afc=hLzC3YU8QVUNlaUB4GYUzVVozC8nN7GinN7sMzM2LRUaUm70gihFp2hmCIa0nSh7U1y8USyDnRlZUmQkUNU8L4WVUmv4UzW2L77YLmnVnlQFnlL8LNlDnzWFUNlPU47Jv2nto4OeoDM0pI8YgDTJQty0LzlYLSyDoRv8L1bw62f8c&oid=2135055038&tid=1521&nid=68742&e=.pdf"
+              },
+              "end": "2027-01-12",
+              "kind": "review"
+            }
+          ]
         },
         {
           "name": "台湾研究院",
@@ -26107,6 +27149,54 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "报考材料寄出",
+              "source": {
+                "title": "厦门大学台湾研究院2027年博士研究生“申请-考核”选拔办法-厦门大学台湾研究院",
+                "url": "https://gifts.xmu.edu.cn/info/2361/177391.htm"
+              },
+              "end": "2026-12-06",
+              "kind": "materials",
+              "note": "使用邮政 EMS 或顺丰。"
+            },
+            {
+              "label": "报考资格审查完成时限",
+              "source": {
+                "title": "厦门大学台湾研究院2027年博士研究生“申请-考核”选拔办法-厦门大学台湾研究院",
+                "url": "https://gifts.xmu.edu.cn/info/2361/177391.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "review"
+            },
+            {
+              "label": "专家组审核推荐完成时限",
+              "source": {
+                "title": "厦门大学台湾研究院2027年博士研究生“申请-考核”选拔办法-厦门大学台湾研究院",
+                "url": "https://gifts.xmu.edu.cn/info/2361/177391.htm"
+              },
+              "end": "2026-12-18",
+              "kind": "review"
+            },
+            {
+              "label": "考核名单复审与公示时限",
+              "source": {
+                "title": "厦门大学台湾研究院2027年博士研究生“申请-考核”选拔办法-厦门大学台湾研究院",
+                "url": "https://gifts.xmu.edu.cn/info/2361/177391.htm"
+              },
+              "end": "2026-12-24",
+              "kind": "review"
+            },
+            {
+              "label": "复试考核安排",
+              "source": {
+                "title": "厦门大学台湾研究院2027年博士研究生“申请-考核”选拔办法-厦门大学台湾研究院",
+                "url": "https://gifts.xmu.edu.cn/info/2361/177391.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-08",
+              "kind": "review",
+              "note": "具体到场时间以院系通知为准。"
             }
           ]
         },
@@ -26125,6 +27215,43 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "报考材料寄出",
+              "source": {
+                "title": "厦门大学物理科学与技术学院2027年博士研究生“申请-考核”选拔办法-厦大物理科学与技术学院",
+                "url": "https://cpst.xmu.edu.cn/info/1045/45771.htm"
+              },
+              "end": "2026-12-06",
+              "kind": "materials"
+            },
+            {
+              "label": "专家组材料审核完成时限",
+              "source": {
+                "title": "厦门大学物理科学与技术学院2027年博士研究生“申请-考核”选拔办法-厦大物理科学与技术学院",
+                "url": "https://cpst.xmu.edu.cn/info/1045/45771.htm"
+              },
+              "end": "2026-12-20",
+              "kind": "review"
+            },
+            {
+              "label": "考核名单复审、备案和公示完成时限",
+              "source": {
+                "title": "厦门大学物理科学与技术学院2027年博士研究生“申请-考核”选拔办法-厦大物理科学与技术学院",
+                "url": "https://cpst.xmu.edu.cn/info/1045/45771.htm"
+              },
+              "end": "2026-12-25",
+              "kind": "review"
+            },
+            {
+              "label": "线下复试完成时限",
+              "source": {
+                "title": "厦门大学物理科学与技术学院2027年博士研究生“申请-考核”选拔办法-厦大物理科学与技术学院",
+                "url": "https://cpst.xmu.edu.cn/info/1045/45771.htm"
+              },
+              "end": "2027-01-10",
+              "kind": "review",
+              "note": "考生具体场次按院系通知。"
             }
           ]
         },
@@ -26161,6 +27288,42 @@
               },
               "start": "2026-11-15T00:00:00+08:00",
               "end": "2026-12-05T17:00:00+08:00"
+            },
+            {
+              "label": "报考材料寄出",
+              "source": {
+                "title": "厦门大学航空航天学院/海空无人装备研究院2027年博士研究生申请考核选拨办法-航空航天学院",
+                "url": "https://aerospace.xmu.edu.cn/info/1693/66264.htm"
+              },
+              "end": "2026-12-08",
+              "kind": "materials"
+            },
+            {
+              "label": "报名资格审核完成时限",
+              "source": {
+                "title": "厦门大学航空航天学院/海空无人装备研究院2027年博士研究生申请考核选拨办法-航空航天学院",
+                "url": "https://aerospace.xmu.edu.cn/info/1693/66264.htm"
+              },
+              "end": "2026-12-19",
+              "kind": "review"
+            },
+            {
+              "label": "申请材料审核与考核名单确定时限",
+              "source": {
+                "title": "厦门大学航空航天学院/海空无人装备研究院2027年博士研究生申请考核选拨办法-航空航天学院",
+                "url": "https://aerospace.xmu.edu.cn/info/1693/66264.htm"
+              },
+              "end": "2026-12-26",
+              "kind": "review"
+            },
+            {
+              "label": "考核录取完成时限",
+              "source": {
+                "title": "厦门大学航空航天学院/海空无人装备研究院2027年博士研究生申请考核选拨办法-航空航天学院",
+                "url": "https://aerospace.xmu.edu.cn/info/1693/66264.htm"
+              },
+              "end": "2027-01-10",
+              "kind": "review"
             }
           ]
         }
@@ -56075,7 +57238,7 @@
             "publishedAt": "2026-11-19"
           },
           "kind": "review",
-          "note": "学校原则上要求在 2027 年 1 月中旬前完成。各学院公布场次。",
+          "note": "学校原则上要求 2027 年 1 月中旬前完成材料审核评议及综合考核，具体场次见报考学院通知。",
           "tentative": true
         },
         {
@@ -56097,6 +57260,57 @@
           },
           "start": "2027-01-04",
           "end": "2027-01-11"
+        },
+        {
+          "label": "港澳台地区博士报名确认",
+          "source": {
+            "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+            "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+          },
+          "end": "2027-01-22",
+          "kind": "system",
+          "note": "按所选报考点公告办理网上或现场确认，并提交报名材料。"
+        },
+        {
+          "label": "港澳台地区博士打印准考证",
+          "source": {
+            "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+            "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+          },
+          "start": "2027-04-01",
+          "end": "2027-04-10",
+          "kind": "system"
+        },
+        {
+          "label": "港澳台地区博士初试",
+          "source": {
+            "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+            "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+          },
+          "start": "2027-04-10T08:45:00+08:00",
+          "end": "2027-04-10T12:00:00+08:00",
+          "kind": "review",
+          "note": "08:45 至 09:00 阅读考场规则及考试须知。"
+        },
+        {
+          "label": "港澳台地区博士复试完成时限",
+          "source": {
+            "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+            "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+          },
+          "end": "2027-06-20",
+          "kind": "review",
+          "note": "具体日期以研究生院公告为准。"
+        },
+        {
+          "label": "首批拟录取名单公示",
+          "source": {
+            "title": "江西师范大学2027年第一批次博士研究生招生选拔通知",
+            "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm"
+          },
+          "kind": "system",
+          "note": "学校拟于 2027 年 2 月前公示。",
+          "tentative": true
         }
       ],
       "departments": [
@@ -56134,6 +57348,57 @@
               "kind": "review",
               "note": "学校原则上要求在 2027 年 1 月中旬前完成。各学院公布场次。",
               "tentative": true
+            },
+            {
+              "label": "港澳台地区博士网上报名",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-11",
+              "note": "仅适用于港澳台目录所列专业，按面向港澳台招生信息网公告办理。"
+            },
+            {
+              "label": "港澳台地区博士报名确认",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-01-22",
+              "kind": "system",
+              "note": "按所选报考点公告办理网上或现场确认，并提交报名材料。"
+            },
+            {
+              "label": "港澳台地区博士打印准考证",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-01",
+              "end": "2027-04-10",
+              "kind": "system"
+            },
+            {
+              "label": "港澳台地区博士初试",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-10T08:45:00+08:00",
+              "end": "2027-04-10T12:00:00+08:00",
+              "kind": "review",
+              "note": "08:45 至 09:00 阅读考场规则及考试须知。"
+            },
+            {
+              "label": "港澳台地区博士复试完成时限",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-06-20",
+              "kind": "review",
+              "note": "具体日期以研究生院公告为准。"
             }
           ],
           "source": {
@@ -56144,7 +57409,59 @@
         },
         {
           "name": "教育学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "港澳台地区博士网上报名",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-11",
+              "note": "仅适用于港澳台目录所列专业，按面向港澳台招生信息网公告办理。"
+            },
+            {
+              "label": "港澳台地区博士报名确认",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-01-22",
+              "kind": "system",
+              "note": "按所选报考点公告办理网上或现场确认，并提交报名材料。"
+            },
+            {
+              "label": "港澳台地区博士打印准考证",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-01",
+              "end": "2027-04-10",
+              "kind": "system"
+            },
+            {
+              "label": "港澳台地区博士初试",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-10T08:45:00+08:00",
+              "end": "2027-04-10T12:00:00+08:00",
+              "kind": "review",
+              "note": "08:45 至 09:00 阅读考场规则及考试须知。"
+            },
+            {
+              "label": "港澳台地区博士复试完成时限",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-06-20",
+              "kind": "review",
+              "note": "具体日期以研究生院公告为准。"
+            }
+          ],
           "source": {
             "title": "江西师范大学2027年博士研究生招生专业目录",
             "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
@@ -56153,7 +57470,59 @@
         },
         {
           "name": "新闻与传播学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "港澳台地区博士网上报名",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-11",
+              "note": "仅适用于港澳台目录所列专业，按面向港澳台招生信息网公告办理。"
+            },
+            {
+              "label": "港澳台地区博士报名确认",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-01-22",
+              "kind": "system",
+              "note": "按所选报考点公告办理网上或现场确认，并提交报名材料。"
+            },
+            {
+              "label": "港澳台地区博士打印准考证",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-01",
+              "end": "2027-04-10",
+              "kind": "system"
+            },
+            {
+              "label": "港澳台地区博士初试",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-10T08:45:00+08:00",
+              "end": "2027-04-10T12:00:00+08:00",
+              "kind": "review",
+              "note": "08:45 至 09:00 阅读考场规则及考试须知。"
+            },
+            {
+              "label": "港澳台地区博士复试完成时限",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-06-20",
+              "kind": "review",
+              "note": "具体日期以研究生院公告为准。"
+            }
+          ],
           "source": {
             "title": "江西师范大学2027年博士研究生招生专业目录",
             "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
@@ -56162,7 +57531,59 @@
         },
         {
           "name": "心理学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "港澳台地区博士网上报名",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-11",
+              "note": "仅适用于港澳台目录所列专业，按面向港澳台招生信息网公告办理。"
+            },
+            {
+              "label": "港澳台地区博士报名确认",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-01-22",
+              "kind": "system",
+              "note": "按所选报考点公告办理网上或现场确认，并提交报名材料。"
+            },
+            {
+              "label": "港澳台地区博士打印准考证",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-01",
+              "end": "2027-04-10",
+              "kind": "system"
+            },
+            {
+              "label": "港澳台地区博士初试",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-10T08:45:00+08:00",
+              "end": "2027-04-10T12:00:00+08:00",
+              "kind": "review",
+              "note": "08:45 至 09:00 阅读考场规则及考试须知。"
+            },
+            {
+              "label": "港澳台地区博士复试完成时限",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-06-20",
+              "kind": "review",
+              "note": "具体日期以研究生院公告为准。"
+            }
+          ],
           "source": {
             "title": "江西师范大学2027年博士研究生招生专业目录",
             "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
@@ -56171,7 +57592,59 @@
         },
         {
           "name": "体育学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "港澳台地区博士网上报名",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-11",
+              "note": "仅适用于港澳台目录所列专业，按面向港澳台招生信息网公告办理。"
+            },
+            {
+              "label": "港澳台地区博士报名确认",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-01-22",
+              "kind": "system",
+              "note": "按所选报考点公告办理网上或现场确认，并提交报名材料。"
+            },
+            {
+              "label": "港澳台地区博士打印准考证",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-01",
+              "end": "2027-04-10",
+              "kind": "system"
+            },
+            {
+              "label": "港澳台地区博士初试",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-10T08:45:00+08:00",
+              "end": "2027-04-10T12:00:00+08:00",
+              "kind": "review",
+              "note": "08:45 至 09:00 阅读考场规则及考试须知。"
+            },
+            {
+              "label": "港澳台地区博士复试完成时限",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-06-20",
+              "kind": "review",
+              "note": "具体日期以研究生院公告为准。"
+            }
+          ],
           "source": {
             "title": "江西师范大学2027年博士研究生招生专业目录",
             "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
@@ -56212,6 +57685,57 @@
               "kind": "review",
               "note": "学校原则上要求在 2027 年 1 月中旬前完成。各学院公布场次。",
               "tentative": true
+            },
+            {
+              "label": "港澳台地区博士网上报名",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-11",
+              "note": "仅适用于港澳台目录所列专业，按面向港澳台招生信息网公告办理。"
+            },
+            {
+              "label": "港澳台地区博士报名确认",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-01-22",
+              "kind": "system",
+              "note": "按所选报考点公告办理网上或现场确认，并提交报名材料。"
+            },
+            {
+              "label": "港澳台地区博士打印准考证",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-01",
+              "end": "2027-04-10",
+              "kind": "system"
+            },
+            {
+              "label": "港澳台地区博士初试",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-10T08:45:00+08:00",
+              "end": "2027-04-10T12:00:00+08:00",
+              "kind": "review",
+              "note": "08:45 至 09:00 阅读考场规则及考试须知。"
+            },
+            {
+              "label": "港澳台地区博士复试完成时限",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-06-20",
+              "kind": "review",
+              "note": "具体日期以研究生院公告为准。"
             }
           ],
           "source": {
@@ -56222,7 +57746,59 @@
         },
         {
           "name": "外国语学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "港澳台地区博士网上报名",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-11",
+              "note": "仅适用于港澳台目录所列专业，按面向港澳台招生信息网公告办理。"
+            },
+            {
+              "label": "港澳台地区博士报名确认",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-01-22",
+              "kind": "system",
+              "note": "按所选报考点公告办理网上或现场确认，并提交报名材料。"
+            },
+            {
+              "label": "港澳台地区博士打印准考证",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-01",
+              "end": "2027-04-10",
+              "kind": "system"
+            },
+            {
+              "label": "港澳台地区博士初试",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-10T08:45:00+08:00",
+              "end": "2027-04-10T12:00:00+08:00",
+              "kind": "review",
+              "note": "08:45 至 09:00 阅读考场规则及考试须知。"
+            },
+            {
+              "label": "港澳台地区博士复试完成时限",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-06-20",
+              "kind": "review",
+              "note": "具体日期以研究生院公告为准。"
+            }
+          ],
           "source": {
             "title": "江西师范大学2027年博士研究生招生专业目录",
             "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
@@ -56263,6 +57839,57 @@
               "kind": "review",
               "note": "学校原则上要求在 2027 年 1 月中旬前完成。各学院公布场次。",
               "tentative": true
+            },
+            {
+              "label": "港澳台地区博士网上报名",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-11",
+              "note": "仅适用于港澳台目录所列专业，按面向港澳台招生信息网公告办理。"
+            },
+            {
+              "label": "港澳台地区博士报名确认",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-01-22",
+              "kind": "system",
+              "note": "按所选报考点公告办理网上或现场确认，并提交报名材料。"
+            },
+            {
+              "label": "港澳台地区博士打印准考证",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-01",
+              "end": "2027-04-10",
+              "kind": "system"
+            },
+            {
+              "label": "港澳台地区博士初试",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-10T08:45:00+08:00",
+              "end": "2027-04-10T12:00:00+08:00",
+              "kind": "review",
+              "note": "08:45 至 09:00 阅读考场规则及考试须知。"
+            },
+            {
+              "label": "港澳台地区博士复试完成时限",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-06-20",
+              "kind": "review",
+              "note": "具体日期以研究生院公告为准。"
             }
           ],
           "source": {
@@ -56273,7 +57900,59 @@
         },
         {
           "name": "数学与统计学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "港澳台地区博士网上报名",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-11",
+              "note": "仅适用于港澳台目录所列专业，按面向港澳台招生信息网公告办理。"
+            },
+            {
+              "label": "港澳台地区博士报名确认",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-01-22",
+              "kind": "system",
+              "note": "按所选报考点公告办理网上或现场确认，并提交报名材料。"
+            },
+            {
+              "label": "港澳台地区博士打印准考证",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-01",
+              "end": "2027-04-10",
+              "kind": "system"
+            },
+            {
+              "label": "港澳台地区博士初试",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-10T08:45:00+08:00",
+              "end": "2027-04-10T12:00:00+08:00",
+              "kind": "review",
+              "note": "08:45 至 09:00 阅读考场规则及考试须知。"
+            },
+            {
+              "label": "港澳台地区博士复试完成时限",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-06-20",
+              "kind": "review",
+              "note": "具体日期以研究生院公告为准。"
+            }
+          ],
           "source": {
             "title": "江西师范大学2027年博士研究生招生专业目录",
             "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
@@ -56282,7 +57961,59 @@
         },
         {
           "name": "物理学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "港澳台地区博士网上报名",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-11",
+              "note": "仅适用于港澳台目录所列专业，按面向港澳台招生信息网公告办理。"
+            },
+            {
+              "label": "港澳台地区博士报名确认",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-01-22",
+              "kind": "system",
+              "note": "按所选报考点公告办理网上或现场确认，并提交报名材料。"
+            },
+            {
+              "label": "港澳台地区博士打印准考证",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-01",
+              "end": "2027-04-10",
+              "kind": "system"
+            },
+            {
+              "label": "港澳台地区博士初试",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-10T08:45:00+08:00",
+              "end": "2027-04-10T12:00:00+08:00",
+              "kind": "review",
+              "note": "08:45 至 09:00 阅读考场规则及考试须知。"
+            },
+            {
+              "label": "港澳台地区博士复试完成时限",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-06-20",
+              "kind": "review",
+              "note": "具体日期以研究生院公告为准。"
+            }
+          ],
           "source": {
             "title": "江西师范大学2027年博士研究生招生专业目录",
             "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
@@ -56323,6 +58054,57 @@
               "kind": "review",
               "note": "学校原则上要求在 2027 年 1 月中旬前完成。各学院公布场次。",
               "tentative": true
+            },
+            {
+              "label": "港澳台地区博士网上报名",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-11",
+              "note": "仅适用于港澳台目录所列专业，按面向港澳台招生信息网公告办理。"
+            },
+            {
+              "label": "港澳台地区博士报名确认",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-01-22",
+              "kind": "system",
+              "note": "按所选报考点公告办理网上或现场确认，并提交报名材料。"
+            },
+            {
+              "label": "港澳台地区博士打印准考证",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-01",
+              "end": "2027-04-10",
+              "kind": "system"
+            },
+            {
+              "label": "港澳台地区博士初试",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-10T08:45:00+08:00",
+              "end": "2027-04-10T12:00:00+08:00",
+              "kind": "review",
+              "note": "08:45 至 09:00 阅读考场规则及考试须知。"
+            },
+            {
+              "label": "港澳台地区博士复试完成时限",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-06-20",
+              "kind": "review",
+              "note": "具体日期以研究生院公告为准。"
             }
           ],
           "source": {
@@ -56365,6 +58147,57 @@
               "kind": "review",
               "note": "学校原则上要求在 2027 年 1 月中旬前完成。各学院公布场次。",
               "tentative": true
+            },
+            {
+              "label": "港澳台地区博士网上报名",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-11",
+              "note": "仅适用于港澳台目录所列专业，按面向港澳台招生信息网公告办理。"
+            },
+            {
+              "label": "港澳台地区博士报名确认",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-01-22",
+              "kind": "system",
+              "note": "按所选报考点公告办理网上或现场确认，并提交报名材料。"
+            },
+            {
+              "label": "港澳台地区博士打印准考证",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-01",
+              "end": "2027-04-10",
+              "kind": "system"
+            },
+            {
+              "label": "港澳台地区博士初试",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-10T08:45:00+08:00",
+              "end": "2027-04-10T12:00:00+08:00",
+              "kind": "review",
+              "note": "08:45 至 09:00 阅读考场规则及考试须知。"
+            },
+            {
+              "label": "港澳台地区博士复试完成时限",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-06-20",
+              "kind": "review",
+              "note": "具体日期以研究生院公告为准。"
             }
           ],
           "source": {
@@ -56426,7 +58259,59 @@
         },
         {
           "name": "管理科学与工程研究中心",
-          "windows": [],
+          "windows": [
+            {
+              "label": "港澳台地区博士网上报名",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-11",
+              "note": "仅适用于港澳台目录所列专业，按面向港澳台招生信息网公告办理。"
+            },
+            {
+              "label": "港澳台地区博士报名确认",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-01-22",
+              "kind": "system",
+              "note": "按所选报考点公告办理网上或现场确认，并提交报名材料。"
+            },
+            {
+              "label": "港澳台地区博士打印准考证",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-01",
+              "end": "2027-04-10",
+              "kind": "system"
+            },
+            {
+              "label": "港澳台地区博士初试",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "start": "2027-04-10T08:45:00+08:00",
+              "end": "2027-04-10T12:00:00+08:00",
+              "kind": "review",
+              "note": "08:45 至 09:00 阅读考场规则及考试须知。"
+            },
+            {
+              "label": "港澳台地区博士复试完成时限",
+              "source": {
+                "title": "江西师范大学2027年面向香港、澳门、台湾地区招收博士研究生招生简章",
+                "url": "https://yz.jxnu.edu.cn/2026/1120/c6237a299741/page.htm"
+              },
+              "end": "2027-06-20",
+              "kind": "review",
+              "note": "具体日期以研究生院公告为准。"
+            }
+          ],
           "source": {
             "title": "江西师范大学2027年博士研究生招生专业目录",
             "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
