@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 296,
     "schoolsWithOfficialCandidates": 303,
     "currentListedDepartments": 3418,
-    "currentDepartmentsWithDates": 3163,
-    "confirmedRegistrationDeadlines": 3364,
+    "currentDepartmentsWithDates": 3179,
+    "confirmedRegistrationDeadlines": 3378,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -412,11 +412,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10486",
         "departmentCount": 41
       },
-      "siteCandidates": 18,
-      "sitesChecked": 37,
+      "siteCandidates": 32,
+      "sitesChecked": 51,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 42,
-      "departmentsWithDates": 37,
+      "departmentsWithDates": 39,
       "candidateSourceUrls": [
         "https://wdyz.whu.edu.cn/info/1008/8163.htm",
         "https://wdyz.whu.edu.cn/info/1008/8153.htm",
@@ -435,13 +435,27 @@
         "https://sud.whu.edu.cn/info/1521/52251.htm",
         "https://swrh.whu.edu.cn/info/1041/117271.htm",
         "https://www.sgg.whu.edu.cn/info/1380/46701.htm",
-        "https://www.whuss.com/article/13689"
+        "https://www.whuss.com/article/13689",
+        "https://aais.whu.edu.cn/info/1331/22501.htm",
+        "https://cs.whu.edu.cn/info/1055/68401.htm",
+        "https://eis.whu.edu.cn/info/1921/71701.htm",
+        "https://ems.whu.edu.cn/info/2016/311331.htm",
+        "https://ems.whu.edu.cn/info/2023/305881.htm",
+        "https://fls.whu.edu.cn/info/1008/59471.htm",
+        "https://fls.whu.edu.cn/info/1008/59481.htm",
+        "https://ic.whu.edu.cn/info/1211/5881.htm",
+        "https://ic.whu.edu.cn/info/1211/6411.htm",
+        "https://ic.whu.edu.cn/info/1211/6431.htm",
+        "https://pspa.whu.edu.cn/info/1118/67201.htm",
+        "https://robotics.whu.edu.cn/info/1131/8111.htm",
+        "https://sai.whu.edu.cn/info/1601/24131.htm",
+        "https://sres.whu.edu.cn/info/3281/346901.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368357.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "依据院系实施细则补录 12 个院系的普通招考报名及材料时间。水利水电学院同一公告对纸质材料有收件日和寄件邮戳两种表述，已在时间条目内标出。"
+      "reviewNote": "补录经济与管理学院、资源与环境科学学院普通招考和院系材料安排，核实经管及政治与公共管理学院直博考核，补录七个学院的硕博连读申请或考核节点。"
     },
     {
       "slug": "cn-43",
@@ -835,24 +849,55 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10036",
         "departmentCount": 17
       },
-      "siteCandidates": 6,
-      "sitesChecked": 75,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 37,
+      "sitesChecked": 107,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 18,
-      "departmentsWithDates": 5,
+      "departmentsWithDates": 18,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367897.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
-        "https://www.lingboyan.com/academicinfo-2-6724",
         "https://yjsy.uibe.edu.cn/",
         "https://law.uibe.edu.cn/xwzx/tzgg/335ce752f20b4adeb424fc9436dbc86e.htm",
         "https://saids.uibe.edu.cn/xyxw/17eefc436d5f4fc1a7c35c3e7fd058c2.htm",
         "https://scll.uibe.edu.cn/tzgg/1c4766a2f2774903b565b445f64bdd6f.htm",
-        "https://soe.uibe.edu.cn/tzgg/721ed467cf2042b787459b0d581f58b0.htm"
+        "https://soe.uibe.edu.cn/tzgg/721ed467cf2042b787459b0d581f58b0.htm",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDHDHCPDADADBLJPKLMMKLOKNLMMDMDLDNCNHNBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDHDICPDADADCNGNALJPKLNPAMINKNBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDHDJCPDADADDLJPKLMMKMJMMNBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDIDACPDADADEMIMLLJKENGMHMENMNDOLMKPNLONNLPMGNBKHNBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDIDBCPDADADFLHKINBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDIDCCPDADADGNDKCNDOPNBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDIDDCPDADADHMNOCNDOPNBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDIDECPDADADINFPOLIKOLJNMMAONNBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDIDFCPDADADJLBKDMPNFNBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDIDGCPDADBDANGNALJPKMKMALNOHMDLDNCNHNHOJNGKPNBNALOLPNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDIDHCPDADBDCLJPKLMMKLJNIMPLFNBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDIDICPDADBDDLNMMNDPNNDOLLPKKLHMFLOKNLMMDNBNALOLPNGNANAMEDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDIDJCPDADBDEMNLDLMMGNBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDJDACPDADBDFMOMENBKHNDOLLJPKLMMKLEKLLCKFNBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMDBCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDJDBCPDADBDHMIKLMHPCLMNLNGLFMBLENBNALOLPNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDJDCCPDADBDIMCONLPMLMLLMNGPHNCOFNBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDJDDCPDADCDALJPKLMMKLHKCNFLJLKMPNHPHNBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDDDJDECPDADCDBLOKNLMMDNBKHNELKDCDADCDHMEOKLCKJMKLPNBNALOLPMJPKNFNAMJPKNHKINCLFMELPMCLMCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDEDCDDCPDADADBLJPKLMMKLOKNLMMDMDLDNCNHNBKHNELKDCDADCDHMEOKMIKLMINFNGMGLCKJMKLPMJPKKBLAMJOKMHOLCNLPLMLKMLKBLBNGMGNFNAMJPKMKLFMKKJMPLINEPCCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDEDCDHCPDADADDLJPKLMMKMJMMNBKHNELKDCDADCDHMEOKMIKLMINFNGMGLCKJMKLPMJPKKBLAMJOKMHOLCNLPLMLKMLKBLBNGMGNFNAMJPKMKLFMKKJMPLINEPCCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDEDDDCCPDADADINFPOLIKOLJNMMAONNBKHNELKDCDADCDHMEOKMIKLMINFNGMGLCKJMKLPMJPKKBLAMJOKMHOLCNLPLMLKMLKBLBNGMGNFNAMJPKMKLFMKKJMPLINEPCCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDEDDDDCPDADBDANGNALJPKMKMALNOHMDLDNCNHNHOJNGKPNBNALOLPNELKDCDADCDHMEOKMIKLMINFNGMGLCKJMKLPMJPKKBLAMJOKMHOLCNLPLMLKMLKBLBNGMGNFNAMJPKMKLFMKKJMPLINEPCCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDEDDDFCPDADBDCLJPKLMMKLJNIMPLFNBKHNELKDCDADCDHMEOKMIKLMINFNGMGLCKJMKLPMJPKKBLAMJOKMHOLCNLPLMLKMLKBLBNGMGNFNAMJPKMKLFMKKJMPLINEPCCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDEDDDGCPDADBDDLNMMNDPNNDOLLPKKLHMFLOKNLMMDNBNALOLPNGNANAMEDCDADCDHMEOKMIKLMINFNGMGLCKJMKLPMJPKKBLAMJOKMHOLCNLPLMLKMLKBLBNGMGNFNAMJPKMKLFMKKJMPLINEPCCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDEDDDHCPDADBDHMIKLMHPCLMNLNGLFMBLENBNALOLPNELKDCDADCDHMEOKMIKLMINFNGMGLCKJMKLPMJPKKBLAMJOKMHOLCNLPLMLKMLKBLBNGMGNFNAMJPKMKLFMKKJMPLINEPCCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDEDDDICPDADCDBLOKNLMMDNBKHNELKDCDADCDHMEOKMIKLMINFNGMGLCKJMKLPMJPKKBLAMJOKMHOLCNLPLMLKMLKBLBNGMGNFNAMJPKMKLFMKKJMPLINEPCCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDEDEDGCPDADADCNGNALJPKLNPAMINKNBKHNELKDCDADCDHMEOKMIKLMINFNGMGLCKJMKLPMJPKKBLAMJOKMHOLCNLPLMLKMLKBLBNGMGNFNAMJPKMKLFMKKJMPLINEPCCOHAGEGG",
+        "https://yjsy.uibe.edu.cn/cms/infoSingleArticle.do?articleId=7948&columnId=2175",
+        "https://yjsy.uibe.edu.cn/cms/infoSingleArticle.do?articleId=7950&columnId=2176",
+        "https://yjsy.uibe.edu.cn/cms/infoSingleArticle.do?articleId=7951&columnId=2175",
+        "https://yjsy.uibe.edu.cn/cms/infoSingleArticle.do?articleId=7952&columnId=2175",
+        "https://yjsy.uibe.edu.cn/cms/infoSingleArticle.do?articleId=7953&columnId=2396"
       ],
-      "reviewNote": "据四个学院官网补录智能决策、法律博士、语言文化与世界文明及经济学院本科直博报名安排。法律博士材料截止原文为 1 月 30 日 24:00。校级招生章程仍需核实原文。"
+      "reviewNote": "以研招办官网章程和 18 份院系目录核对招生单位及普通招考。核实 9 个全日制学术学位申请考核细则和会计、法律两个专业学位简章。学术学位院系材料截止为 12 月 14 日或 15 日，学校规定通过候选人公示后于 12 月 25 日前在研招网注册报名。世界贸易组织研究院材料细则的邮寄口径由该院确认。"
     },
     {
       "slug": "cn-54",
@@ -2572,11 +2617,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10611",
         "departmentCount": 30
       },
-      "siteCandidates": 41,
-      "sitesChecked": 127,
+      "siteCandidates": 43,
+      "sitesChecked": 129,
       "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 31,
-      "departmentsWithDates": 3,
+      "departmentsWithDates": 4,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368455.dhtml",
         "pagesChecked": 3
@@ -2622,9 +2667,11 @@
         "https://yz.cqu.edu.cn/news/2026-09/2593.html",
         "https://yz.cqu.edu.cn/news/2026-09/2598.html",
         "https://yz.cqu.edu.cn/news/2026-09/2599.html",
-        "https://yz.cqu.edu.cn/news/2026-11/2621.html"
+        "https://yz.cqu.edu.cn/news/2026-11/2621.html",
+        "https://yz.cqu.edu.cn/news/2026-09/2596.html",
+        "https://yz.cqu.edu.cn/news/2026-12/2631.html"
       ],
-      "reviewNote": "院系细则核实自动化、计算机和土木工程学院的 2027 年直博面试日期及土木工程学院非专项直博报到时间。资源与安全学院按当年细则分批公布普通招考和硕博连读时点。"
+      "reviewNote": "院系细则核实自动化、计算机和土木工程学院的 2027 年直博面试日期及土木工程学院非专项直博报到时间。资源与安全学院按当年细则分批公布普通招考和硕博连读时点。 数学与统计学院新增直博考核日期区间，经济与工商管理学院补充现场缴费要求及考核通知渠道。"
     },
     {
       "slug": "cn-120",
