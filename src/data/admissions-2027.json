@@ -72505,7 +72505,188 @@
           "kind": "review"
         }
       ],
-      "departments": [],
+      "departments": [
+        {
+          "name": "林学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学院官网确认林学博士授权。校级章程允许有博士授权的学科接收直博生，具体专业和名额以研招网推免系统为准。院系代码参照研招网 2026 年目录。"
+            },
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "西南林业大学2027年接收推荐免试攻读研究生（含直博生）章程",
+                "url": "https://yjsy.swfu.edu.cn/__local/5/93/6A/01371C8072A8A78669FD1F717E4_4FD22B43_2077C.pdf"
+              },
+              "kind": "review",
+              "note": "报考学院按学科和专业方向组织考核，具体时间以院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "西南林业大学林学院官网学科信息",
+            "url": "https://lxyt.swfu.edu.cn/xygk/xyjj.htm"
+          },
+          "code": "001"
+        },
+        {
+          "name": "水土保持学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学院官网确认水土保持与荒漠化防治博士授权。校级章程允许有博士授权的学科接收直博生，具体专业和名额以研招网推免系统为准。院系代码参照研招网 2026 年目录。"
+            },
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "西南林业大学2027年接收推荐免试攻读研究生（含直博生）章程",
+                "url": "https://yjsy.swfu.edu.cn/__local/5/93/6A/01371C8072A8A78669FD1F717E4_4FD22B43_2077C.pdf"
+              },
+              "kind": "review",
+              "note": "报考学院按学科和专业方向组织考核，具体时间以院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "西南林业大学水土保持学院官网学科信息",
+            "url": "https://stbc.swfu.edu.cn/xkjs/xkjj.htm"
+          },
+          "code": "002"
+        },
+        {
+          "name": "园林园艺学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学院官网确认园林植物与观赏园艺博士授权。校级章程允许有博士授权的学科接收直博生，具体专业和名额以研招网推免系统为准。院系代码参照研招网 2026 年目录。"
+            },
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "西南林业大学2027年接收推荐免试攻读研究生（含直博生）章程",
+                "url": "https://yjsy.swfu.edu.cn/__local/5/93/6A/01371C8072A8A78669FD1F717E4_4FD22B43_2077C.pdf"
+              },
+              "kind": "review",
+              "note": "报考学院按学科和专业方向组织考核，具体时间以院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "西南林业大学园林园艺学院官网学科信息",
+            "url": "https://lah.swfu.edu.cn/xygk/xyjj.htm"
+          },
+          "code": "004"
+        },
+        {
+          "name": "材料与化学工程学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学院官网确认林业工程博士授权。校级章程允许有博士授权的学科接收直博生，具体专业和名额以研招网推免系统为准。院系代码参照研招网 2026 年目录。"
+            },
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "西南林业大学2027年接收推荐免试攻读研究生（含直博生）章程",
+                "url": "https://yjsy.swfu.edu.cn/__local/5/93/6A/01371C8072A8A78669FD1F717E4_4FD22B43_2077C.pdf"
+              },
+              "kind": "review",
+              "note": "报考学院按学科和专业方向组织考核，具体时间以院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "西南林业大学材料与化学工程学院官网学科信息",
+            "url": "https://mcec.swfu.edu.cn/xygk/xyjj.htm"
+          },
+          "code": "006"
+        },
+        {
+          "name": "经济管理学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学院官网确认农林经济管理博士授权。校级章程允许有博士授权的学科接收直博生，具体专业和名额以研招网推免系统为准。院系代码参照研招网 2026 年目录。"
+            },
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "西南林业大学2027年接收推荐免试攻读研究生（含直博生）章程",
+                "url": "https://yjsy.swfu.edu.cn/__local/5/93/6A/01371C8072A8A78669FD1F717E4_4FD22B43_2077C.pdf"
+              },
+              "kind": "review",
+              "note": "报考学院按学科和专业方向组织考核，具体时间以院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "西南林业大学经济管理学院官网学科信息",
+            "url": "https://em.swfu.edu.cn/xygk/xyjj.htm"
+          },
+          "code": "007"
+        },
+        {
+          "name": "土木工程学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学院官网确认森林工程博士授权。校级章程允许有博士授权的学科接收直博生，具体专业和名额以研招网推免系统为准。院系代码参照研招网 2026 年目录。"
+            },
+            {
+              "label": "本科直博院系复试",
+              "source": {
+                "title": "西南林业大学2027年接收推荐免试攻读研究生（含直博生）章程",
+                "url": "https://yjsy.swfu.edu.cn/__local/5/93/6A/01371C8072A8A78669FD1F717E4_4FD22B43_2077C.pdf"
+              },
+              "kind": "review",
+              "note": "报考学院按学科和专业方向组织考核，具体时间以院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "西南林业大学土木工程学院官网学科信息",
+            "url": "https://tumu.swfu.edu.cn/xygk/xyjj.htm"
+          },
+          "code": "009"
+        }
+      ],
       "notice": {
         "title": "西南林业大学2027年博士研究生招生章程",
         "url": "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf",
@@ -146251,7 +146432,132 @@
           "note": "按报考单位和研招网推免服务系统通知参加复试。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "青海师范大学2027年接收推荐免试研究生（含直博生）招生简章",
+                "url": "https://yjsb.qhnu.edu.cn/info/1059/2902.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-13T00:00:00+08:00",
+              "note": "生物学列入 2027 年校级直博简章，统一截止时间为 10 月 13 日 00:00。院系代码参照研招网 2026 年目录。"
+            },
+            {
+              "label": "直博申请材料审查及复试",
+              "source": {
+                "title": "青海师范大学2027年接收推荐免试研究生（含直博生）招生简章",
+                "url": "https://yjsb.qhnu.edu.cn/info/1059/2902.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "review",
+              "note": "按报考单位和研招网推免服务系统通知参加复试。"
+            }
+          ],
+          "source": {
+            "title": "青海师范大学生命科学学院官网学科信息",
+            "url": "https://skxy.qhnu.edu.cn/info/1057/2463.htm"
+          },
+          "code": "032"
+        },
+        {
+          "name": "计算机学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "青海师范大学2027年接收推荐免试研究生（含直博生）招生简章",
+                "url": "https://yjsb.qhnu.edu.cn/info/1059/2902.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-13T00:00:00+08:00",
+              "note": "计算机科学与技术列入 2027 年校级直博简章，统一截止时间为 10 月 13 日 00:00。院系代码参照研招网 2026 年目录。"
+            },
+            {
+              "label": "直博申请材料审查及复试",
+              "source": {
+                "title": "青海师范大学2027年接收推荐免试研究生（含直博生）招生简章",
+                "url": "https://yjsb.qhnu.edu.cn/info/1059/2902.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "review",
+              "note": "按报考单位和研招网推免服务系统通知参加复试。"
+            }
+          ],
+          "source": {
+            "title": "青海师范大学计算机学院官网学科信息",
+            "url": "https://jsj.qhnu.edu.cn/xygk1/xyjj.htm"
+          },
+          "code": "033"
+        },
+        {
+          "name": "地理科学学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "青海师范大学2027年接收推荐免试研究生（含直博生）招生简章",
+                "url": "https://yjsb.qhnu.edu.cn/info/1059/2902.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-13T00:00:00+08:00",
+              "note": "地理学列入 2027 年校级直博简章，统一截止时间为 10 月 13 日 00:00。院系代码参照研招网 2026 年目录。"
+            },
+            {
+              "label": "直博申请材料审查及复试",
+              "source": {
+                "title": "青海师范大学2027年接收推荐免试研究生（含直博生）招生简章",
+                "url": "https://yjsb.qhnu.edu.cn/info/1059/2902.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "review",
+              "note": "按报考单位和研招网推免服务系统通知参加复试。"
+            }
+          ],
+          "source": {
+            "title": "青海师范大学地理科学学院官网学科信息",
+            "url": "https://dkxy.qhnu.edu.cn/xygk/xyjj.htm"
+          },
+          "code": "047"
+        },
+        {
+          "name": "历史学院",
+          "windows": [
+            {
+              "label": "直博研招网志愿填报",
+              "source": {
+                "title": "青海师范大学2027年接收推荐免试研究生（含直博生）招生简章",
+                "url": "https://yjsb.qhnu.edu.cn/info/1059/2902.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-13T00:00:00+08:00",
+              "note": "中国史列入 2027 年校级直博简章，统一截止时间为 10 月 13 日 00:00。院系代码参照研招网 2026 年目录。"
+            },
+            {
+              "label": "直博申请材料审查及复试",
+              "source": {
+                "title": "青海师范大学2027年接收推荐免试研究生（含直博生）招生简章",
+                "url": "https://yjsb.qhnu.edu.cn/info/1059/2902.htm",
+                "publishedAt": "2026-09-14"
+              },
+              "kind": "review",
+              "note": "按报考单位和研招网推免服务系统通知参加复试。"
+            }
+          ],
+          "source": {
+            "title": "青海师范大学历史学院官网学科信息",
+            "url": "https://lsxy.qhnu.edu.cn/sxygk/xyjj.htm"
+          },
+          "code": "093"
+        }
+      ]
     },
     "cn-356": {
       "notice": {

@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 304,
     "schoolsWithCurrentDates": 301,
     "schoolsWithOfficialCandidates": 306,
-    "currentListedDepartments": 3480,
-    "currentDepartmentsWithDates": 3235,
-    "confirmedRegistrationDeadlines": 3429,
+    "currentListedDepartments": 3490,
+    "currentDepartmentsWithDates": 3245,
+    "confirmedRegistrationDeadlines": 3433,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -6253,11 +6253,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10677",
         "departmentCount": 6
       },
-      "siteCandidates": 9,
-      "sitesChecked": 17,
+      "siteCandidates": 15,
+      "sitesChecked": 25,
       "verifiedSchoolTimeItems": 10,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 6,
+      "departmentsWithDates": 6,
       "candidateSourceUrls": [
         "https://yjsy.swfu.edu.cn/info/1512/14376.htm",
         "https://yjsy.swfu.edu.cn/info/1522/14386.htm",
@@ -6267,13 +6267,19 @@
         "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf",
         "https://yjsy.swfu.edu.cn/__local/5/93/6A/01371C8072A8A78669FD1F717E4_4FD22B43_2077C.pdf",
         "https://yjsy.swfu.edu.cn/__local/E/13/D3/10DC93AA92CE0BFD4A228B3127A_F70FDFC2_AC5A.pdf",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://em.swfu.edu.cn/xygk/xyjj.htm",
+        "https://lah.swfu.edu.cn/xygk/xyjj.htm",
+        "https://lxyt.swfu.edu.cn/xygk/xyjj.htm",
+        "https://mcec.swfu.edu.cn/xygk/xyjj.htm",
+        "https://stbc.swfu.edu.cn/xkjs/xkjj.htm",
+        "https://tumu.swfu.edu.cn/xygk/xyjj.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368516.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "核对学校推免章程、研招网志愿时段及拟录取公示。校级直博公示为 10 月 29 日至 11 月 4 日。直博及第一批硕博连读目录附件需验证码，院系范围和独立考核时段待核实。"
+      "reviewNote": "学校 2027 年推免章程明确具有博士授权的学科可接收直博生。已逐一核对研招网 2026 年列出的 6 个学院官网博士授权情况，登记全国推免志愿填报时段。2027 年各院直博实际计划、第一批硕博连读目录及学院细则仍待核实。"
     },
     {
       "slug": "cn-347",
@@ -6632,19 +6638,24 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10746",
         "departmentCount": 5
       },
-      "siteCandidates": 2,
-      "sitesChecked": 12,
+      "siteCandidates": 6,
+      "sitesChecked": 17,
       "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 4,
+      "departmentsWithDates": 4,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368596.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "https://yjsb.qhnu.edu.cn/info/1059/2902.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://dkxy.qhnu.edu.cn/xygk/xyjj.htm",
+        "https://jsj.qhnu.edu.cn/xygk1/xyjj.htm",
+        "https://lsxy.qhnu.edu.cn/sxygk/xyjj.htm",
+        "https://skxy.qhnu.edu.cn/info/1057/2463.htm"
+      ],
+      "reviewNote": "核对 2027 年校级直博简章列出的 4 个学科，并逐一用学院官网核实归属。志愿截止为 10 月 13 日 00:00，院系代码参照研招网 2026 年目录。复试独立场次和其他博士招生方式待核实。"
     },
     {
       "slug": "cn-372",
