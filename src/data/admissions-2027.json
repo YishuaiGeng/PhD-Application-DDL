@@ -7035,6 +7035,102 @@
               },
               "start": "2026-10-27",
               "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            },
+            {
+              "label": "普通招考纸质申请材料邮寄",
+              "source": {
+                "title": "武汉大学新闻与传播学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://journal.whu.edu.cn/graduate/notice/20261102vbxm",
+                "publishedAt": "2026-11-02"
+              },
+              "end": "2026-12-01",
+              "kind": "materials",
+              "note": "按院系要求以 EMS 或顺丰寄至新闻与传播学院研究生工作办公室，纸质版须和网报材料一致。"
+            },
+            {
+              "label": "普通招考材料审核及候选名单确定",
+              "source": {
+                "title": "武汉大学新闻与传播学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://journal.whu.edu.cn/graduate/notice/20261102vbxm",
+                "publishedAt": "2026-11-02"
+              },
+              "end": "2027-01-06",
+              "kind": "review",
+              "note": "按细则拟定时限，候选名单在学院网站公示。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考综合考核前现场资格审核",
+              "source": {
+                "title": "武汉大学新闻与传播学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://journal.whu.edu.cn/graduate/notice/20261102vbxm",
+                "publishedAt": "2026-11-02"
+              },
+              "kind": "materials",
+              "note": "在综合考核前按要求带证件、学籍或学位证明及考生信息卡。"
+            },
+            {
+              "label": "普通招考综合考核收费",
+              "source": {
+                "title": "武汉大学新闻与传播学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://journal.whu.edu.cn/graduate/notice/20261102vbxm",
+                "publishedAt": "2026-11-02"
+              },
+              "kind": "payment",
+              "note": "综合考核收费 180 元，缴费按学院后续通知。"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "武汉大学新闻与传播学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://journal.whu.edu.cn/graduate/notice/20261102vbxm",
+                "publishedAt": "2026-11-02"
+              },
+              "kind": "review",
+              "note": "计划于 2027 年 1 月中旬进行笔试及面试，实际考核时间按学院通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考拟录取名单公示",
+              "source": {
+                "title": "武汉大学新闻与传播学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://journal.whu.edu.cn/graduate/notice/20261102vbxm",
+                "publishedAt": "2026-11-02"
+              },
+              "kind": "review",
+              "note": "学院初录名单报研究生院审核后按要求公示。"
+            },
+            {
+              "label": "本科直博校内预报名",
+              "source": {
+                "title": "武汉大学新闻与传播学院2027年推免生接收预报名通知",
+                "url": "https://journal.whu.edu.cn/graduate/notice/20260901059p",
+                "publishedAt": "2026-09-01"
+              },
+              "start": "2026-09-02T08:00:00+08:00",
+              "end": "2026-09-10T08:00:00+08:00"
+            },
+            {
+              "label": "本科直博考核报到和材料提交",
+              "source": {
+                "title": "武汉大学新闻与传播学院2027年推免生接收预报名通知",
+                "url": "https://journal.whu.edu.cn/graduate/notice/20260901059p",
+                "publishedAt": "2026-09-01"
+              },
+              "start": "2026-09-15T14:30:00+08:00",
+              "end": "2026-09-15T17:30:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博院系考核",
+              "source": {
+                "title": "武汉大学新闻与传播学院2027年推免生接收预报名通知",
+                "url": "https://journal.whu.edu.cn/graduate/notice/20260901059p",
+                "publishedAt": "2026-09-01"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-17",
+              "kind": "review"
             }
           ]
         },
@@ -7368,6 +7464,17 @@
               },
               "start": "2026-09-13T08:30:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "本科直博拟录取公示",
+              "source": {
+                "title": "武汉大学政治与公共管理学院2027年接收推免生拟录取公示",
+                "url": "https://pspa.whu.edu.cn/info/1118/67701.htm",
+                "publishedAt": "2026-10-09"
+              },
+              "start": "2026-10-09",
+              "end": "2026-10-16",
+              "kind": "review"
             }
           ]
         },
@@ -7493,6 +7600,18 @@
               "end": "2026-11-28",
               "kind": "materials",
               "note": "按寄件日邮戳计算。"
+            },
+            {
+              "label": "外语综合水平考试免试审核结果公示",
+              "source": {
+                "title": "武汉大学生命科学学院2027年博士外语免试审核结果公示",
+                "url": "https://bio.whu.edu.cn/info/1577/120636.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-03",
+              "end": "2026-12-06T17:00:00+08:00",
+              "kind": "review",
+              "note": "截止时刻为异议反馈期限。未列入且已通过报考资格审核者须参加学校统一外语考试。"
             }
           ]
         },
@@ -7887,6 +8006,26 @@
               },
               "start": "2026-10-27",
               "note": "院系细则列明截止日期。武汉大学校级公告列明网报系统于当日 17:00 关闭。"
+            },
+            {
+              "label": "卓工博士专项普通招考材料审核及候选名单公示",
+              "source": {
+                "title": "武汉大学2027年卓越工程师专项博士研究生招生简章",
+                "url": "https://ncee.whu.edu.cn/info/1141/10021.htm",
+                "publishedAt": "2026-10-27"
+              },
+              "kind": "review",
+              "note": "专家组按专业类别评议并公示候选名单。"
+            },
+            {
+              "label": "卓工博士专项普通招考综合考核",
+              "source": {
+                "title": "武汉大学2027年卓越工程师专项博士研究生招生简章",
+                "url": "https://ncee.whu.edu.cn/info/1141/10021.htm",
+                "publishedAt": "2026-10-27"
+              },
+              "kind": "review",
+              "note": "简章安排在 2026 年 12 月至 2027 年 1 月，各专业类别公布具体场次。"
             }
           ]
         },
@@ -14783,6 +14922,72 @@
           },
           "start": "2026-11-10T10:00:00+08:00",
           "end": "2026-12-01T16:00:00+08:00"
+        },
+        {
+          "label": "统一博士报名系统关闭及缴费截止",
+          "source": {
+            "title": "北京师范大学2027年博士研究生招生报名时间提示",
+            "url": "https://yz.bnu.edu.cn/detail/4dc710e1-c723-4664-a4e6-a3cd813f6262",
+            "publishedAt": "2026-11-24"
+          },
+          "end": "2026-12-01T16:00:00+08:00",
+          "kind": "payment",
+          "note": "按招生办公室提示，须在系统关闭前完成报名并完成在线缴费。"
+        },
+        {
+          "label": "本科直博校内申请及电子材料提交",
+          "source": {
+            "title": "北京师范大学2027年推荐免试硕士及博士研究生招生录取工作办法",
+            "url": "https://yz.bnu.edu.cn/detail/be0e6268-0bfd-4a34-aa31-e72207bf2577"
+          },
+          "kind": "materials",
+          "note": "各院系在推免申请系统公布截止时间。申请直博须按办法提交两封专家推荐信。"
+        },
+        {
+          "label": "本科直博综合考核费缴纳",
+          "source": {
+            "title": "北京师范大学2027年推荐免试硕士及博士研究生招生录取工作办法",
+            "url": "https://yz.bnu.edu.cn/detail/be0e6268-0bfd-4a34-aa31-e72207bf2577"
+          },
+          "kind": "payment",
+          "note": "入围后在参加考核前通过校内推免申请系统缴纳 100 元。"
+        },
+        {
+          "label": "本科直博综合考核报到提交纸质材料",
+          "source": {
+            "title": "北京师范大学2027年推荐免试硕士及博士研究生招生录取工作办法",
+            "url": "https://yz.bnu.edu.cn/detail/be0e6268-0bfd-4a34-aa31-e72207bf2577"
+          },
+          "kind": "materials"
+        },
+        {
+          "label": "本科直博院系综合考核",
+          "source": {
+            "title": "北京师范大学2027年推荐免试硕士及博士研究生招生录取工作办法",
+            "url": "https://yz.bnu.edu.cn/detail/be0e6268-0bfd-4a34-aa31-e72207bf2577"
+          },
+          "kind": "review",
+          "note": "包括材料审核、面试及思想政治品德考核，具体场次见院系细则。"
+        },
+        {
+          "label": "本科直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "按院系规定时限完成报名缴费和录取确认。"
+        },
+        {
+          "label": "本科直博同意接收名单公示",
+          "source": {
+            "title": "北京师范大学2027年推荐免试硕士及博士研究生招生录取工作办法",
+            "url": "https://yz.bnu.edu.cn/detail/be0e6268-0bfd-4a34-aa31-e72207bf2577"
+          },
+          "kind": "review",
+          "note": "在北京师范大学研究生招生网上公示。"
         }
       ],
       "departments": [
@@ -120686,6 +120891,38 @@
               "end": "2026-10-18",
               "kind": "system",
               "note": "适用于国科大直博目录所列的本培养单位专业。单位可提前完成接收，校内报名、材料和复试看培养单位公告。"
+            },
+            {
+              "label": "春季入学硕博连读转博网上报名",
+              "source": {
+                "title": "上海有机化学研究所2027年春季硕博连读转博报名公告",
+                "url": "http://www.sioc.ac.cn/zs/202610/t20261019_8293685.html",
+                "publishedAt": "2026-10-19"
+              },
+              "start": "2026-10-19",
+              "end": "2026-10-30",
+              "note": "适用于研究所当年春季硕博连读转博考生，在国科大系统选择硕转博报名。"
+            },
+            {
+              "label": "春季硕博连读转博书面材料提交",
+              "source": {
+                "title": "上海有机化学研究所2027年春季硕博连读转博报名公告",
+                "url": "http://www.sioc.ac.cn/zs/202610/t20261019_8293685.html",
+                "publishedAt": "2026-10-19"
+              },
+              "kind": "materials",
+              "note": "按研究所通知提交报名信息表、两封专家推荐书等材料。"
+            },
+            {
+              "label": "春季博士拟录取名单公示",
+              "source": {
+                "title": "上海有机化学研究所2027年春季博士研究生拟录取名单公示",
+                "url": "http://www.sioc.ac.cn/zs/202611/t20261130_8317934.html",
+                "publishedAt": "2026-11-30"
+              },
+              "start": "2026-11-30",
+              "end": "2026-12-07",
+              "kind": "review"
             }
           ],
           "source": {

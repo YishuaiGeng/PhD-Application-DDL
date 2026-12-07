@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 308,
     "currentListedDepartments": 3582,
     "currentDepartmentsWithDates": 3335,
-    "confirmedRegistrationDeadlines": 3734,
+    "confirmedRegistrationDeadlines": 3736,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -440,8 +440,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10486",
         "departmentCount": 41
       },
-      "siteCandidates": 32,
-      "sitesChecked": 51,
+      "siteCandidates": 37,
+      "sitesChecked": 56,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 42,
       "departmentsWithDates": 39,
@@ -477,13 +477,18 @@
         "https://pspa.whu.edu.cn/info/1118/67201.htm",
         "https://robotics.whu.edu.cn/info/1131/8111.htm",
         "https://sai.whu.edu.cn/info/1601/24131.htm",
-        "https://sres.whu.edu.cn/info/3281/346901.htm"
+        "https://sres.whu.edu.cn/info/3281/346901.htm",
+        "https://bio.whu.edu.cn/info/1577/120636.htm",
+        "https://journal.whu.edu.cn/graduate/notice/20260901059p",
+        "https://journal.whu.edu.cn/graduate/notice/20261102vbxm",
+        "https://ncee.whu.edu.cn/info/1141/10021.htm",
+        "https://pspa.whu.edu.cn/info/1118/67701.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368357.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "补录经济与管理学院、资源与环境科学学院普通招考和院系材料安排，核实经管及政治与公共管理学院直博考核，补录七个学院的硕博连读申请或考核节点。"
+      "reviewNote": "补录经济与管理学院、资源与环境科学学院普通招考和院系材料安排，核实经管及政治与公共管理学院直博考核，补录七个学院的硕博连读申请或考核节点。 补录新闻与传播学院普通招考及推免直博材料、复试和公示节点，保留普通招考考核预告。补录生命科学学院外语免试结果公示、卓工博士专项考核及政治与公共管理学院直博拟录取公示。"
     },
     {
       "slug": "cn-43",
@@ -880,8 +885,8 @@
         "departmentCount": 46
       },
       "siteCandidates": 8,
-      "sitesChecked": 14,
-      "verifiedSchoolTimeItems": 1,
+      "sitesChecked": 17,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 49,
       "departmentsWithDates": 48,
       "chsiProfile": {
@@ -890,9 +895,12 @@
       },
       "candidateSourceUrls": [
         "https://cibr.ac.cn/detail/cibrPersonneladmissions/17e5998c617f425d87d4ce9093bba72f",
-        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-038.html"
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-038.html",
+        "https://yz.bnu.edu.cn/detail/4dc710e1-c723-4664-a4e6-a3cd813f6262",
+        "https://yz.bnu.edu.cn/detail/be0e6268-0bfd-4a34-aa31-e72207bf2577",
+        "https://yz.chsi.com.cn/tm/"
       ],
-      "reviewNote": "补录心理学部与北京脑所联培的网报、纸质材料寄出、电子材料和问卷提交。复试名单公示年份以北师大心理学部实施办法为准。"
+      "reviewNote": "补录心理学部与北京脑所联培的网报、纸质材料寄出、电子材料和问卷提交。复试名单公示年份以北师大心理学部实施办法为准。 按学校报名提醒核实统一系统及缴费截止为12月1日16:00。补录本科直博院系材料、考核前缴费、全国研招网填报及公示流程。"
     },
     {
       "slug": "cn-53",
@@ -11103,8 +11111,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=14430",
         "departmentCount": 138
       },
-      "siteCandidates": 197,
-      "sitesChecked": 527,
+      "siteCandidates": 199,
+      "sitesChecked": 529,
       "verifiedSchoolTimeItems": 11,
       "verifiedCurrentDepartments": 139,
       "departmentsWithDates": 139,
@@ -11305,13 +11313,15 @@
         "http://eng.ucas.ac.cn/index.php/zh-CN/xjgl-2/2897-2027-10",
         "http://math.ucas.ac.cn/index.php/zh-CN/zsjy/bszs/3373-2027",
         "http://scce.ucas.ac.cn/index.php/zh-CN/2014-07-17-06-23-36/bszs/zsjz/3757-2027",
-        "https://www.ynao.cas.cn/yjsjy/jydt/zs/202612/t20261206_8321862.html"
+        "https://www.ynao.cas.cn/yjsjy/jydt/zs/202612/t20261206_8321862.html",
+        "http://www.sioc.ac.cn/zs/202610/t20261019_8293685.html",
+        "http://www.sioc.ac.cn/zs/202611/t20261130_8317934.html"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367929.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "对照国科大全部 7 页 2027 年博士招生目录和 6 页直博目录，分别核实 139 和 120 个培养单位。补录 84 个单位的校级秋季网报系统开放时段和 119 个单位的直博全国志愿时段。单位提前截止以本单位公告为准。另核实云南天文台等 6 个单位的秋季报名及相关材料要求，以及电子电气与通信工程学院春季转博考核。"
+      "reviewNote": "对照国科大全部 7 页 2027 年博士招生目录和 6 页直博目录，分别核实 139 和 120 个培养单位。补录 84 个单位的校级秋季网报系统开放时段和 119 个单位的直博全国志愿时段。单位提前截止以本单位公告为准。另核实云南天文台等 6 个单位的秋季报名及相关材料要求，以及电子电气与通信工程学院春季转博考核。 核实上海有机化学研究所春季硕博连读转博网报、书面材料及拟录取公示起止日。"
     },
     {
       "slug": "cn-3151",
