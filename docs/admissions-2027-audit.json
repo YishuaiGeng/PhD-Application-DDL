@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 305,
     "schoolsWithCurrentDates": 302,
     "schoolsWithOfficialCandidates": 308,
-    "currentListedDepartments": 3527,
+    "currentListedDepartments": 3530,
     "currentDepartmentsWithDates": 3291,
-    "confirmedRegistrationDeadlines": 3557,
+    "confirmedRegistrationDeadlines": 3558,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -3984,9 +3984,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10298",
         "departmentCount": 16
       },
-      "siteCandidates": 4,
-      "sitesChecked": 13,
-      "verifiedSchoolTimeItems": 7,
+      "siteCandidates": 6,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 13,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -3997,8 +3997,11 @@
         "http://yz.njfu.edu.cn//sszs/20260915/i364165.html",
         "http://yz.njfu.edu.cn//tzgg/20260825/i363155.html",
         "https://yz.chsi.com.cn/tm/",
-        "http://yz.njfu.edu.cn//tzgg/20260630/i360674.html"
-      ]
+        "http://yz.njfu.edu.cn//tzgg/20260630/i360674.html",
+        "http://yz.njfu.edu.cn//bszs/20260917/i364313.html",
+        "http://yz.njfu.edu.cn//tzgg/20261207/i368714.html"
+      ],
+      "reviewNote": "补录 12 月 7 日第二批硕博连读选拔通知中的考生申请、院系考核和院系报送时限，以及第一批拟录取公示。各院系的独立日期与第二批招生院系名单待核实。"
     },
     {
       "slug": "cn-170",
@@ -4473,8 +4476,8 @@
         "departmentCount": 12
       },
       "siteCandidates": 17,
-      "sitesChecked": 23,
-      "verifiedSchoolTimeItems": 9,
+      "sitesChecked": 25,
+      "verifiedSchoolTimeItems": 11,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -4489,9 +4492,11 @@
         "https://yjs.lnutcm.edu.cn/info/1025/12998.htm",
         "https://yjs.lnutcm.edu.cn/info/1025/13018.htm",
         "https://yjs.lnutcm.edu.cn/info/1193/13198.htm",
-        "https://yjs.lnutcm.edu.cn/info/1193/13258.htm"
+        "https://yjs.lnutcm.edu.cn/info/1193/13258.htm",
+        "https://yjs.lnutcm.edu.cn/info/1193/13098.htm",
+        "https://yjs.lnutcm.edu.cn/info/1193/13228.htm"
       ],
-      "reviewNote": "直博报名、心理测试和综合复试日期已由校方通知确认。直博专业目录和分场次日程附件需验证码，院系范围及场次仍待核实。 已补录申请考核及硕博连读的材料审核与拟录取公示日。"
+      "reviewNote": "直博报名、心理测试和综合复试日期已由校方通知确认。直博专业目录和分场次日程附件需验证码，院系范围及场次仍待核实。 已补录申请考核及硕博连读的材料审核与拟录取公示日。 补录申请考核及硕博连读入围复试名单发布日期和本科直博拟录取公示时段。分专业复试日程仍待核实。"
     },
     {
       "slug": "cn-209",
@@ -4501,21 +4506,25 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10143",
         "departmentCount": 4
       },
-      "siteCandidates": 4,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 5,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 7,
+      "sitesChecked": 16,
+      "verifiedSchoolTimeItems": 7,
+      "verifiedCurrentDepartments": 3,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "https://yjs.sau.edu.cn/info/1021/2121.htm",
         "https://yjs.sau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2130022187&wbfileid=18217976",
         "https://yjs.sau.edu.cn/info/1021/2064.htm",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://bwc.sau.edu.cn/dkjjxy/info/1022/1194.htm",
+        "https://cee.sau.edu.cn/info/1048/1821.htm",
+        "https://fae.sau.edu.cn/info/1036/1662.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368035.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "以校级推免通知中的学院代码和院系原文交叉确认航空宇航、能源与环境、低空经济三个本科直博招生院系。录入三个学院的直博申请材料和公示要求。首批综合考核时间见校级通知。普通招考和硕博连读完整目录及各学院独立场次待核实。"
     },
     {
       "slug": "cn-211",
