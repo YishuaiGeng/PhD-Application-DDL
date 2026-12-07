@@ -60919,6 +60919,72 @@
             "title": "清华大学创新领军工程博士项目2027年博士研究生招生简章",
             "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/c37efd4f-8f49-4590-b1d5-3885af8d38a3"
           }
+        },
+        {
+          "label": "秋季本科直博校内报名",
+          "source": {
+            "title": "清华大学2027年博士研究生招生简章",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+            "publishedAt": "2026-06-29"
+          },
+          "start": "2026-07-01T10:00:00+08:00",
+          "end": "2026-07-28T15:00:00+08:00",
+          "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+        },
+        {
+          "label": "秋季普通招考校内报名",
+          "source": {
+            "title": "清华大学2027年博士研究生招生简章",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+            "publishedAt": "2026-06-29"
+          },
+          "start": "2026-07-01T10:00:00+08:00",
+          "end": "2026-07-28T15:00:00+08:00",
+          "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+        },
+        {
+          "label": "秋季普通招考网上报名缴费",
+          "source": {
+            "title": "清华大学2027年博士研究生招生简章",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+            "publishedAt": "2026-06-29"
+          },
+          "start": "2026-07-01T10:00:00+08:00",
+          "end": "2026-07-28T15:00:00+08:00",
+          "kind": "payment",
+          "note": "报名系统在线支付 200 元。"
+        },
+        {
+          "label": "秋季本科直博及普通招考电子申请材料提交",
+          "source": {
+            "title": "清华大学2027年博士研究生招生简章",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+            "publishedAt": "2026-06-29"
+          },
+          "end": "2026-07-28T15:00:00+08:00",
+          "kind": "materials",
+          "note": "在校内系统提交并确认。院系、专项另有材料要求的，按各自简章。"
+        },
+        {
+          "label": "资格审查及综合考核",
+          "source": {
+            "title": "清华大学2027年博士研究生招生简章",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+            "publishedAt": "2026-06-29"
+          },
+          "kind": "review",
+          "note": "资格审查与综合考核同期，分院系另行通知。"
+        },
+        {
+          "label": "本科直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
         }
       ],
       "departments": [
@@ -60934,8 +61000,367 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
+        },
+        {
+          "name": "土木工程系",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "003"
+        },
+        {
+          "name": "水利水电工程系",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "004"
+        },
+        {
+          "name": "环境学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "005"
+        },
+        {
+          "name": "机械工程系",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "012"
+        },
+        {
+          "name": "精密仪器系",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "013"
+        },
+        {
+          "name": "能源与动力工程系",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "014"
+        },
+        {
+          "name": "车辆与运载学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "015"
         },
         {
           "code": "016",
@@ -60949,8 +61374,66 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
         },
         {
           "code": "022",
@@ -60964,8 +61447,109 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
+        },
+        {
+          "name": "电子工程系",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "023"
         },
         {
           "code": "024",
@@ -60979,8 +61563,98 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
+        },
+        {
+          "name": "自动化系",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "025"
         },
         {
           "code": "026",
@@ -60994,8 +61668,152 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
+        },
+        {
+          "name": "航天航空学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "031"
+        },
+        {
+          "name": "工程物理系",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "032"
         },
         {
           "code": "034",
@@ -61009,8 +61827,109 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
+        },
+        {
+          "name": "材料学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "035"
         },
         {
           "code": "042",
@@ -61024,8 +61943,109 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
+        },
+        {
+          "name": "物理系",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "043"
         },
         {
           "code": "044",
@@ -61039,8 +62059,66 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
         },
         {
           "code": "045",
@@ -61053,9 +62131,68 @@
                 "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
               },
               "start": "2026-12-08T12:00:00+08:00",
-              "end": "2027-03-10T16:00:00+08:00"
+              "end": "2027-03-10T16:00:00+08:00",
+              "note": "按校级冬季报考须知最新表格，生命科学学院采用独立时段。"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-12-08T12:00:00+08:00",
+              "end": "2027-03-10T16:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2027-03-10T16:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
         },
         {
           "code": "046",
@@ -61069,8 +62206,66 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
         },
         {
           "code": "047",
@@ -61084,8 +62279,195 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
+        },
+        {
+          "name": "杨振宁高等研究院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "048"
+        },
+        {
+          "name": "经济管理学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "051"
+        },
+        {
+          "name": "公共管理学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "059"
         },
         {
           "code": "060",
@@ -61099,8 +62481,398 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
+        },
+        {
+          "name": "外国语言文学系",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "064"
+        },
+        {
+          "name": "法学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            },
+            {
+              "label": "法学院法律领军人才（非全日制）专业博士项目网上申请",
+              "source": {
+                "title": "清华大学2027年法学院法律领军人才（非全日制）专业博士项目招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/67e4754d-efa5-4822-a05d-dd532a4cf4bb",
+                "publishedAt": "2026-10-20"
+              },
+              "start": "2026-10-20T12:00:00+08:00",
+              "end": "2026-12-15T16:00:00+08:00",
+              "note": "在研究生申请服务系统选择项目制博士，按项目简章选定招生项目及提交材料。"
+            },
+            {
+              "label": "法学院法律领军人才（非全日制）专业博士项目综合考核",
+              "source": {
+                "title": "清华大学2027年法学院法律领军人才（非全日制）专业博士项目招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/67e4754d-efa5-4822-a05d-dd532a4cf4bb",
+                "publishedAt": "2026-10-20"
+              },
+              "kind": "review",
+              "note": "项目按申请材料评审择优确定参加综合考核人选，实际场次按项目通知。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "066"
+        },
+        {
+          "name": "新闻与传播学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "067"
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            },
+            {
+              "label": "马克思主义学院思政课骨干提升计划教育博士项目网上申请",
+              "source": {
+                "title": "清华大学2027年马克思主义学院思政课骨干提升计划教育博士项目招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/410f1b12-e047-4f72-832f-3e39596f545a",
+                "publishedAt": "2026-10-29"
+              },
+              "start": "2026-11-01T12:00:00+08:00",
+              "end": "2026-11-30T16:00:00+08:00",
+              "note": "在研究生申请服务系统选择项目制博士，按项目简章选定招生项目及提交材料。"
+            },
+            {
+              "label": "马克思主义学院思政课骨干提升计划教育博士项目综合考核",
+              "source": {
+                "title": "清华大学2027年马克思主义学院思政课骨干提升计划教育博士项目招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/410f1b12-e047-4f72-832f-3e39596f545a",
+                "publishedAt": "2026-10-29"
+              },
+              "kind": "review",
+              "note": "项目按申请材料评审择优确定参加综合考核人选，实际场次按项目通知。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "068"
+        },
+        {
+          "name": "人文学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "069"
+        },
+        {
+          "name": "社会科学学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "070"
+        },
+        {
+          "name": "美术学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "080"
         },
         {
           "code": "088",
@@ -61114,8 +62886,66 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
         },
         {
           "code": "092",
@@ -61129,8 +62959,109 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
+        },
+        {
+          "name": "安全科学学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "093"
         },
         {
           "code": "094",
@@ -61144,8 +63075,109 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
+        },
+        {
+          "name": "心理与认知科学系",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "095"
         },
         {
           "code": "096",
@@ -61159,8 +63191,205 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
+        },
+        {
+          "name": "苏世民书院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年推荐免试博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s01/s0103/detail/2ede1fca-d9a0-407a-9d68-3475494848b7/2"
+          },
+          "code": "097"
+        },
+        {
+          "name": "核能与新能源技术研究院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "101"
+        },
+        {
+          "name": "教育学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            },
+            {
+              "label": "教育学院教育博士专业学位项目网上申请",
+              "source": {
+                "title": "清华大学2027年教育学院教育博士专业学位项目招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/fc9bae87-8ba4-4da5-9777-53c08004b569",
+                "publishedAt": "2026-10-28"
+              },
+              "start": "2026-11-01T12:00:00+08:00",
+              "end": "2026-11-30T16:00:00+08:00",
+              "note": "在研究生申请服务系统选择项目制博士，按项目简章选定招生项目及提交材料。"
+            },
+            {
+              "label": "教育学院教育博士专业学位项目综合考核",
+              "source": {
+                "title": "清华大学2027年教育学院教育博士专业学位项目招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/fc9bae87-8ba4-4da5-9777-53c08004b569",
+                "publishedAt": "2026-10-28"
+              },
+              "kind": "review",
+              "note": "项目按申请材料评审择优确定参加综合考核人选，实际场次按项目通知。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "103"
         },
         {
           "code": "402",
@@ -61174,8 +63403,66 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
         },
         {
           "code": "405",
@@ -61189,8 +63476,130 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            },
+            {
+              "label": "临床医学院卓越医师（非全日制）专业博士项目网上申请",
+              "source": {
+                "title": "清华大学2027年临床医学院卓越医师（非全日制）专业博士项目招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/a81f81ab-4e82-4848-96fb-cb6e515952d0",
+                "publishedAt": "2026-10-30"
+              },
+              "start": "2026-11-01T12:00:00+08:00",
+              "end": "2026-12-31T16:00:00+08:00",
+              "note": "在研究生申请服务系统选择项目制博士，按项目简章选定招生项目及提交材料。"
+            },
+            {
+              "label": "临床医学院卓越医师（非全日制）专业博士项目综合考核",
+              "source": {
+                "title": "清华大学2027年临床医学院卓越医师（非全日制）专业博士项目招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/a81f81ab-4e82-4848-96fb-cb6e515952d0",
+                "publishedAt": "2026-10-30"
+              },
+              "kind": "review",
+              "note": "项目综合考核与全国医学博士外语统一考试同期组织，具体日程见校方通知。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
+        },
+        {
+          "name": "软件学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "410"
         },
         {
           "code": "412",
@@ -61204,8 +63613,227 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
+        },
+        {
+          "name": "国际与地区研究院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "413"
+        },
+        {
+          "name": "航空发动机研究院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "415"
+        },
+        {
+          "name": "求真书院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "476"
+        },
+        {
+          "name": "医学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          },
+          "code": "500"
         },
         {
           "code": "501",
@@ -61219,8 +63847,66 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
         },
         {
           "code": "502",
@@ -61234,8 +63920,66 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
         },
         {
           "code": "599",
@@ -61249,8 +63993,98 @@
               },
               "start": "2026-11-01T10:00:00+08:00",
               "end": "2026-11-30T15:00:00+08:00"
+            },
+            {
+              "label": "冬季普通招考网上缴费",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "payment",
+              "note": "按报考须知在校内系统缴费。"
+            },
+            {
+              "label": "冬季普通招考电子材料提交",
+              "source": {
+                "title": "清华大学2027年普通招考博士研究生冬季报考须知",
+                "url": "https://yz.tsinghua.edu.cn/info/1024/3297.htm"
+              },
+              "end": "2026-11-30T15:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统提交电子材料，需专家推荐信的按系统时限提交。"
+            },
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            },
+            {
+              "label": "秋季普通招考校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
             }
-          ]
+          ],
+          "source": {
+            "title": "清华大学2027年博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+          }
+        },
+        {
+          "name": "清华大学全球创新学院",
+          "windows": [
+            {
+              "label": "秋季本科直博校内报名",
+              "source": {
+                "title": "清华大学2027年博士研究生招生简章",
+                "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+                "publishedAt": "2026-06-29"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "适用于校方推免目录列出的申请范围。系统提交报名登记和材料后才完成申请。"
+            },
+            {
+              "label": "本科直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于取得国内推荐免试资格并通过校方选拔流程的考生。具体确认时限以学校和院系通知为准。"
+            }
+          ],
+          "source": {
+            "title": "清华大学2027年推荐免试博士研究生招生专业目录",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s01/s0103/detail/2ede1fca-d9a0-407a-9d68-3475494848b7/2"
+          },
+          "code": "601"
         }
       ]
     },

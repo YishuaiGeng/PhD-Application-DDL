@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 305,
     "schoolsWithCurrentDates": 302,
     "schoolsWithOfficialCandidates": 308,
-    "currentListedDepartments": 3543,
-    "currentDepartmentsWithDates": 3292,
-    "confirmedRegistrationDeadlines": 3570,
+    "currentListedDepartments": 3577,
+    "currentDepartmentsWithDates": 3326,
+    "confirmedRegistrationDeadlines": 3683,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -3560,14 +3560,27 @@
         "departmentCount": 54
       },
       "siteCandidates": 19,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 22,
-      "departmentsWithDates": 22,
+      "sitesChecked": 22,
+      "verifiedSchoolTimeItems": 7,
+      "verifiedCurrentDepartments": 56,
+      "departmentsWithDates": 56,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367880.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yz.chsi.com.cn/tm/",
+        "https://yz.tsinghua.edu.cn/info/1024/3297.htm",
+        "https://yzbm.tsinghua.edu.cn/publish/s01/s0103/detail/2ede1fca-d9a0-407a-9d68-3475494848b7/2",
+        "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/1ceee112-93f3-400d-bd92-c1bfce260b0f",
+        "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/410f1b12-e047-4f72-832f-3e39596f545a",
+        "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/67e4754d-efa5-4822-a05d-dd532a4cf4bb",
+        "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/a81f81ab-4e82-4848-96fb-cb6e515952d0",
+        "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/fc9bae87-8ba4-4da5-9777-53c08004b569",
+        "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/80661158-9671-4b93-a5d8-8add7561e824",
+        "https://yzbm.tsinghua.edu.cn/publish/s03/s0303/detail/ab3ae191-f6b5-4a83-bd4d-02a279904861"
+      ],
+      "reviewNote": "核对校方2027年博士招生专业目录及推免目录，合计确认56个招生院系，其中54个见博士专业目录。按校级章程补录秋季校内报名范围和研招网推免流程，按冬季报考须知逐项复核22个院系。生命科学学院独立冬季网报为2026年12月8日12:00至2027年3月10日16:00。补录四个专业博士项目网报和考核规则。各院系的独立场次及项目仍按后续公告核查。"
     },
     {
       "slug": "cn-142",
