@@ -4728,9 +4728,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11646",
         "departmentCount": 12
       },
-      "siteCandidates": 11,
-      "sitesChecked": 22,
-      "verifiedSchoolTimeItems": 6,
+      "siteCandidates": 12,
+      "sitesChecked": 25,
+      "verifiedSchoolTimeItems": 14,
       "verifiedCurrentDepartments": 12,
       "departmentsWithDates": 12,
       "candidateSourceUrls": [
@@ -4744,7 +4744,8 @@
         "https://hyxy.nbu.edu.cn/info/2322/63716.htm",
         "https://me.nbu.edu.cn/info/1741/49363.htm",
         "https://medicine.nbu.edu.cn/info/1502/63411.htm",
-        "https://phys.nbu.edu.cn/info/1702/31893.htm"
+        "https://phys.nbu.edu.cn/info/1702/31893.htm",
+        "https://graduate.nbu.edu.cn/zsgz/bsyjszs.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368207.dhtml",
@@ -4755,7 +4756,8 @@
             "title": "宁波大学2027年博士研究生招生日程安排"
           }
         ]
-      }
+      },
+      "reviewNote": "已用宁波大学在研招网发布的 2027 年招生日程补齐硕博连读、普通招考各批次审核、复试和拟录取计划，原表按月份列示。研究生招生网博士栏目本次返回 403，准确报名日和普通招考分院系安排待核实。"
     },
     {
       "slug": "cn-241",
@@ -9148,8 +9150,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10012",
         "departmentCount": 4
       },
-      "siteCandidates": 1,
-      "sitesChecked": 17,
+      "siteCandidates": 2,
+      "sitesChecked": 19,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -9158,9 +9160,10 @@
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
-        "https://yjszs.bift.edu.cn/tp/zs/login/toLogin/bs"
+        "https://yjszs.bift.edu.cn/tp/zs/login/toLogin/bs",
+        "https://yjs.bift.edu.cn/zsgz/zsjz/index.htm"
       ],
-      "reviewNote": "校方公开登录页标注 2027 年，页面仅提供登录。研究生院公开的博士简章及专业目录仍为 2026 年，2027 年考生报名时间和院系安排待核实。"
+      "reviewNote": "学校博士招生登录页显示 2027 年度。研究生院招生简章公开栏目本次只核到 2026 年博士招生简章和目录，2027 年报名时段、材料日期及招生单位待核实。"
     },
     {
       "slug": "cn-569",
