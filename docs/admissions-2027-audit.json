@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 295,
     "schoolsWithOfficialCandidates": 299,
     "currentListedDepartments": 3415,
-    "currentDepartmentsWithDates": 2863,
-    "confirmedRegistrationDeadlines": 3206,
+    "currentDepartmentsWithDates": 2864,
+    "confirmedRegistrationDeadlines": 3207,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2915,11 +2915,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10269",
         "departmentCount": 37
       },
-      "siteCandidates": 45,
-      "sitesChecked": 60,
+      "siteCandidates": 46,
+      "sitesChecked": 100,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 39,
-      "departmentsWithDates": 34,
+      "departmentsWithDates": 35,
       "candidateSourceUrls": [
         "http://www.lps.ecnu.edu.cn/19/5a/c41792a792922/page.htm",
         "http://www.philo.ecnu.edu.cn/19/92/c36259a792978/page.htm",
@@ -2965,12 +2965,14 @@
         "https://yjszs-ks.ecnu.edu.cn/zsml/bszsml/index/2027",
         "https://yjszs.ecnu.edu.cn/18/d5/c43459a792789/page.htm",
         "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm",
-        "https://zhwx.ecnu.edu.cn/17/f0/c28583a792560/page.htm"
+        "https://zhwx.ecnu.edu.cn/17/f0/c28583a792560/page.htm",
+        "https://iqspm.ecnu.edu.cn/news/2027%E5%B9%B4%E5%8D%9A%E5%A3%AB%E7%94%9F%E6%8B%9B%E7%94%9F%E5%B7%A5%E4%BD%9C%E5%8A%9E%E6%B3%95.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368137.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "复核 2027 年秋季批次院系公告，补录资格审核、结果查询与综合考核安排。公告仅写上旬、中旬、下旬或某日左右的，在备注保留原有精度。量子科学与精密测量研究院据官方细则补齐秋季网报与材料上传。"
     },
     {
       "slug": "cn-132",
@@ -3655,8 +3657,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10299",
         "departmentCount": 19
       },
-      "siteCandidates": 4,
-      "sitesChecked": 11,
+      "siteCandidates": 11,
+      "sitesChecked": 131,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 16,
       "departmentsWithDates": 16,
@@ -3664,12 +3666,20 @@
         "https://yz.ujs.edu.cn/info/1010/9047.htm",
         "https://yz.ujs.edu.cn/info/1010/9077.htm",
         "https://yz.ujs.edu.cn/info/1011/9057.htm",
-        "https://yz.ujs.edu.cn/info/1011/9087.htm"
+        "https://yz.ujs.edu.cn/info/1011/9087.htm",
+        "https://chem.ujs.edu.cn/info/1065/33952.htm",
+        "https://cjxy.ujs.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1455452757&wbfileid=DE297CFFD3D8683D5496C85D6FE4012C",
+        "https://cs.ujs.edu.cn/info/1428/50007.htm",
+        "https://eie.ujs.edu.cn/info/1143/21953.htm",
+        "https://hanxy.ujs.edu.cn/info/1601/59271.htm",
+        "https://material.ujs.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1359167388&wbfileid=2328CC1B4CE8C2E35FC581F08F0F6542",
+        "https://spswxy.ujs.edu.cn/info/2369/82286.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368200.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "据七个学院的实施细则补录硕博连读资格审核、材料评估与考核节点，以及普通招收和优秀导师自主招收的资格审核完成时限。具体场次按各学院后续通知。"
     },
     {
       "slug": "cn-171",
