@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 295,
     "schoolsWithOfficialCandidates": 303,
     "currentListedDepartments": 3416,
-    "currentDepartmentsWithDates": 2928,
-    "confirmedRegistrationDeadlines": 3259,
+    "currentDepartmentsWithDates": 2942,
+    "confirmedRegistrationDeadlines": 3265,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -4656,11 +4656,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10337",
         "departmentCount": 17
       },
-      "siteCandidates": 17,
-      "sitesChecked": 26,
+      "siteCandidates": 19,
+      "sitesChecked": 185,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 16,
-      "departmentsWithDates": 13,
+      "departmentsWithDates": 16,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368218.dhtml",
         "pagesChecked": 3
@@ -4682,8 +4682,11 @@
         "https://ecn.zjut.edu.cn/2026/0917/c8284a345474/page.htm",
         "https://ie.zjut.edu.cn/2026/0917/c9643a345472/page.htm",
         "https://sxkxxy.zjut.edu.cn/2026/0917/c8342a345463/page.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "http://wlxy.zjut.edu.cn/index.php/Index/file_news_read?id=10339&pid=5&mid=49",
+        "https://sxkxxy.zjut.edu.cn/2026/0923/c8342a345978/page.htm"
+      ],
+      "reviewNote": "核对 16 个直博目录单位的研招网全国志愿时段。院系报名按实际批次截止。物理与光电学院用后发复试通知的 9 月 23 日 14:10，数学科学学院补录复试前的现场材料提交。"
     },
     {
       "slug": "cn-243",
@@ -7621,8 +7624,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10385",
         "departmentCount": 13
       },
-      "siteCandidates": 7,
-      "sitesChecked": 20,
+      "siteCandidates": 13,
+      "sitesChecked": 114,
       "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 14,
       "departmentsWithDates": 14,
@@ -7633,12 +7636,19 @@
         "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=EA1802BB82312B6C04411BADFE724BC3",
         "https://yjszs.hqu.edu.cn/info/1015/4859.htm",
         "https://yjszs.hqu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309592104&wbfileid=7E82668CC1455489DF34D9551BDE26D3",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "http://eee.hqu.edu.cn/virtual_attach_file.vsb?afc=SLNCzsM4GsnmCbMlmlDL4NDUmlbolMrVM4VkL8liM878Uzl0gihFp2hmCIa0M1h2MkysU1h7MR-8MlLaLNl4ozN4nzrkL4lPnl74MNM2nmVFoRvsMRf2ozTFL498oR-Jv2nto4OeosAZqs90qIbtpYyPLR-8g4-PLRC4gtA8pUIcc",
+        "http://flc.hqu.edu.cn/info/2091/44241.htm",
+        "http://ggxy.hqu.edu.cn/info/1131/32842.htm",
+        "http://jzxy.hqu.edu.cn/virtual_attach_file.vsb?afc=2nmUdsnm6fUmC8n-7lYL7V7U8VVnlCWYo7rRL4lZMllZLNC0gihFp2hmCIa0MkyDokh7LYyaU8U4UN7bnzTfL47aUzUDnm7sMmMRMNLao7WFL4lsUz-DMzrFLmW2ozNJv2nto4OeoDXE_dNYLR-8gDTJQty0LzUaLSyiMmGbLSbw62H8c",
+        "http://maths.hqu.edu.cn/virtual_attach_file.vsb?afc=gLR9LanlWRLmMknMmT2nl-aM7Mkolro2M46fLRGPL4T2Ul-0gihFp2hmCIa0MShRLkyPM1h7Mml8nmCiU47PUNLbMNlZUz-bn7CPU4-iMmAFLlUDozvZMRWFMmMkMm7Jv2nto4OeosMEqsAZ_ShXptQ0g47aL4U0Lz9sLRUJqdunx",
+        "http://spsd.hqu.edu.cn/virtual_attach_file.vsb?afc=9L8LA4U47soz9ZM1zCZM4n2LlVVolMmkUlQVnRvPM4lPU8U0gihFp2hmCIa0nkh7LYh2oSh7LN-DUNQVMRlPMmGbLmGaMRGZnR6RnlVVoRrFL7nfMznRM4TFL4WkUmvJv2nto4OeosMavDUPgDTJQty0LzGDMkyYLmCYMkbw62N8c"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368255.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "以分开的本科直博目录核对 14 个单位及全国志愿截止。首批硕博连读按六个院系实施细则补录研招网报名和材料提交，保留寄达、邮戳以及电子版独立时点。"
     },
     {
       "slug": "cn-466",
@@ -7979,10 +7989,10 @@
         "departmentCount": 13
       },
       "siteCandidates": 3,
-      "sitesChecked": 13,
+      "sitesChecked": 36,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 11,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 11,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368271.dhtml",
         "pagesChecked": 3
@@ -7991,7 +8001,8 @@
         "https://grad.qdu.edu.cn/info/1126/4584.htm",
         "https://grad.qdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1918568246&wbfileid=15311839",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "按 2027 年直博专业目录中标注可招收直博生的 11 个单位补录研招网全国志愿时段和学校复试录取阶段。第二阶段限经学校审核后仍有剩余计划的专业，具体场次见学院通知。"
     },
     {
       "slug": "cn-500",
@@ -9964,7 +9975,7 @@
         "departmentCount": 16
       },
       "siteCandidates": 4,
-      "sitesChecked": 15,
+      "sitesChecked": 35,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 11,
       "departmentsWithDates": 11,
@@ -9977,7 +9988,8 @@
         "https://ysxy.wust.edu.cn/__local/B/6F/80/41363820842F1AB54D78DC96EB8_BD16EBA9_34B97.pdf",
         "https://ysxy.wust.edu.cn/info/1831/50482.htm",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "对照当年简章和已核的 11 个直博招生单位，将研招网全国志愿填报截止关联到单位。学院分批发出考核通知，实际场次待院系公告。"
     },
     {
       "slug": "cn-1018",
