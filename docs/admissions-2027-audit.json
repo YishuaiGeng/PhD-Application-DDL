@@ -8,11 +8,11 @@
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
     "schoolsWithCurrentRecords": 301,
-    "schoolsWithCurrentDates": 296,
-    "schoolsWithOfficialCandidates": 303,
+    "schoolsWithCurrentDates": 297,
+    "schoolsWithOfficialCandidates": 304,
     "currentListedDepartments": 3418,
-    "currentDepartmentsWithDates": 3188,
-    "confirmedRegistrationDeadlines": 3381,
+    "currentDepartmentsWithDates": 3189,
+    "confirmedRegistrationDeadlines": 3385,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2878,11 +2878,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10422",
         "departmentCount": 73
       },
-      "siteCandidates": 30,
-      "sitesChecked": 443,
+      "siteCandidates": 32,
+      "sitesChecked": 445,
       "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 72,
-      "departmentsWithDates": 15,
+      "departmentsWithDates": 16,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368289.dhtml",
         "pagesChecked": 3
@@ -2917,9 +2917,11 @@
         "https://sft.sdu.edu.cn/info/1010/2287.htm",
         "http://www.cs.sdu.edu.cn/info/1068/6902.htm",
         "https://snea.wh.sdu.edu.cn/info/1065/16209.htm",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "http://www.sdkq.sdu.edu.cn/info/1024/14059.htm",
+        "http://www.sdkq.sdu.edu.cn/info/1024/14074.htm"
       ],
-      "reviewNote": "继续核对山东大学院系官网，新增文、管理、核科学与能源动力、软件、齐鲁交通、未来技术、人工智能、前沿交叉科学青岛研究院和密码科学与工程九个招生单位的直博独立日程。密码科学与工程学院以延期公告为准。 补录东北亚学院预报名、复试名单公示和现场考核，核对计算机学院复试通知群加入截止及研招网直博志愿时段。申请考核月份以新版章程为准。"
+      "reviewNote": "继续核对山东大学院系官网，新增文、管理、核科学与能源动力、软件、齐鲁交通、未来技术、人工智能、前沿交叉科学青岛研究院和密码科学与工程九个招生单位的直博独立日程。密码科学与工程学院以延期公告为准。 补录东北亚学院预报名、复试名单公示和现场考核，核对计算机学院复试通知群加入截止及研招网直博志愿时段。申请考核月份以新版章程为准。 补录口腔医学院直博校内预报名时段和现场复试通知。"
     },
     {
       "slug": "cn-127",
@@ -9289,8 +9291,8 @@
         "departmentCount": 1
       },
       "siteCandidates": 7,
-      "sitesChecked": 14,
-      "verifiedSchoolTimeItems": 2,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "chsiProfile": {
@@ -9301,8 +9303,10 @@
         "https://yzb.ppsuc.edu.cn/info/1004/5994.htm",
         "https://yzb.ppsuc.edu.cn/info/1004/6104.htm",
         "https://yzb.ppsuc.edu.cn/info/1004/6194.htm",
-        "https://yzb.ppsuc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1397331361&wbfileid=791A4928FAEF5EB5F5A44D1F49B07BA3"
-      ]
+        "https://yzb.ppsuc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1397331361&wbfileid=791A4928FAEF5EB5F5A44D1F49B07BA3",
+        "https://yzb.ppsuc.edu.cn/info/1004/6034.htm"
+      ],
+      "reviewNote": "按当年首批复试准备通知核实三类博士招生方式共同适用的心理测试、缴费、复试报到和资格材料提交日期。后续调剂按另发公告。"
     },
     {
       "slug": "cn-581",
@@ -9777,9 +9781,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11414",
         "departmentCount": 12
       },
-      "siteCandidates": 15,
-      "sitesChecked": 24,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 16,
+      "sitesChecked": 25,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 13,
       "departmentsWithDates": 13,
       "chsiProfile": {
@@ -9801,8 +9805,10 @@
         "https://www.cup.edu.cn/rwsk/talent/admission/69735f80c5e247e080b20b216443fa5e.htm",
         "https://www.cup.edu.cn/safety/tzgg/f86779163f8c4419a3cf08555b40d9fb.htm",
         "https://www.cup.edu.cn/sba/tzgg/6167b9d3ccd84785b9582ee105b6485f.htm",
-        "https://www.cup.edu.cn/science//yjsjy/bss/e7edabddf22348c68f34dbcdb7359c6b.htm"
-      ]
+        "https://www.cup.edu.cn/science//yjsjy/bss/e7edabddf22348c68f34dbcdb7359c6b.htm",
+        "https://grs.cup.edu.cn/zsbsjzml/91518.jhtml"
+      ],
+      "reviewNote": "校方少数民族高层次骨干人才计划博士简章确认克拉玛依专项涵盖本校 2027 年博士目录中的所有专业，首批报名为 11 月 19 日至 12 月 8 日，实际批次安排以各学院公告为准。"
     },
     {
       "slug": "cn-833",
@@ -10767,14 +10773,20 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 0,
-      "sitesChecked": 3,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 3,
+      "sitesChecked": 6,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "status": "notMatched"
-      }
+      },
+      "candidateSourceUrls": [
+        "https://grs.cup.edu.cn/zsbsjzml/91518.jhtml",
+        "https://www.cupk.edu.cn/yjsb/c/2026-09-29/538911.shtml",
+        "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm"
+      ],
+      "reviewNote": "校区专项由具有专项计划的招生高校组织。本轮核实中国石油大学（北京）和华东师范大学在各自专项公告中明确列出的博士网报时段，其他合作高校和具体学科日程待逐校复核。"
     },
     {
       "slug": "cn-3429",
