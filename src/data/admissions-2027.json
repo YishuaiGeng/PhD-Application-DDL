@@ -77530,17 +77530,43 @@
             "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
             "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
             "publishedAt": "2026-11-29"
-          }
+          },
+          "note": "在研招网填报并缴纳报名费 200 元，未缴费的报名无效。"
         },
         {
-          "label": "纸质申请材料提交",
-          "kind": "materials",
-          "note": "公告要求于 2026 年 12 月 18 日前寄送，以寄出时间为准。也可现场递交。",
+          "label": "秋季博士研招网电子申请材料上传",
           "source": {
             "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
             "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
             "publishedAt": "2026-11-29"
-          }
+          },
+          "start": "2026-12-02",
+          "end": "2026-12-17",
+          "kind": "materials",
+          "note": "在报名系统上传申请材料第 1 至 9 项扫描件。"
+        },
+        {
+          "label": "秋季博士纸质申请材料寄出或现场提交",
+          "source": {
+            "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+            "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+            "publishedAt": "2026-11-29"
+          },
+          "end": "2026-12-18",
+          "kind": "materials",
+          "note": "12 月 18 日前寄送第 1 至 5 项材料，以寄出时间为准，也可到校递交。第 6 至 9 项纸质材料在综合考核面试时出具。"
+        },
+        {
+          "label": "秋季博士申请材料审核预告",
+          "source": {
+            "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+            "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+            "publishedAt": "2026-11-29"
+          },
+          "end": "2026-12-27",
+          "kind": "review",
+          "note": "学院预计于 12 月 27 日前完成审核，12 月 28 日公布审核结论。",
+          "tentative": true
         },
         {
           "label": "申请材料审核结果公布",
@@ -77551,6 +77577,81 @@
             "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
             "publishedAt": "2026-11-29"
           }
+        },
+        {
+          "label": "秋季博士综合考核预告",
+          "source": {
+            "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+            "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+            "publishedAt": "2026-11-29"
+          },
+          "start": "2026-12-29",
+          "end": "2027-01-16",
+          "kind": "review",
+          "note": "公告预计在此时段内进行，各学院另行通知具体考核时间。",
+          "tentative": true
+        },
+        {
+          "label": "秋季博士综合考核准考证下载",
+          "source": {
+            "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+            "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+            "publishedAt": "2026-11-29"
+          },
+          "kind": "system",
+          "note": "进入综合考核的考生在考核前登录研招网下载准考证。"
+        },
+        {
+          "label": "春季补充招生预告",
+          "source": {
+            "title": "长春理工大学2027年博士研究生招生章程",
+            "url": "https://yzb.cust.edu.cn/zsxx/43c27b70d59c4edf8422509410ac138d.htm",
+            "publishedAt": "2026-11-29"
+          },
+          "note": "学校根据秋季招生情况决定是否组织春季补充招生，安排见后续批次公告。",
+          "tentative": true
+        },
+        {
+          "label": "硕博连读录取考生网报及纸质材料寄送",
+          "source": {
+            "title": "长春理工大学2027年博士研究生招生章程",
+            "url": "https://yzb.cust.edu.cn/zsxx/43c27b70d59c4edf8422509410ac138d.htm",
+            "publishedAt": "2026-11-29"
+          },
+          "kind": "system",
+          "note": "按校级章程，已通过硕博连读方式录取的考生与申请考核考生同步完成网报及纸质材料寄送，选拔安排见另行通知。"
+        },
+        {
+          "label": "博士骨干计划资格申请",
+          "source": {
+            "title": "长春理工大学2027年少数民族高层次骨干人才计划博士研究生招生简章",
+            "url": "https://yzb.cust.edu.cn/zsxx/55e33f2d6efc4c6fa96e72a0c4a8985d.htm",
+            "publishedAt": "2026-11-29"
+          },
+          "kind": "system",
+          "note": "通过研招网骨干计划资格平台提交，经生源地省级教育行政部门在线初审通过后方可报名。"
+        },
+        {
+          "label": "秋季博士骨干计划研招网报名",
+          "source": {
+            "title": "长春理工大学2027年少数民族高层次骨干人才计划博士研究生招生简章",
+            "url": "https://yzb.cust.edu.cn/zsxx/55e33f2d6efc4c6fa96e72a0c4a8985d.htm",
+            "publishedAt": "2026-11-29"
+          },
+          "start": "2026-12-02",
+          "end": "2026-12-17",
+          "note": "网报时间和程序依当年秋季报考公告，招生专业目录所列博士专业均可报考。"
+        },
+        {
+          "label": "秋季科研博士研招网报名",
+          "source": {
+            "title": "长春理工大学2027年科研博士招生公告",
+            "url": "https://yzb.cust.edu.cn/zsxx/e43fdd1a1c1f4e40a72a113cd5b690e9.htm",
+            "publishedAt": "2026-11-29"
+          },
+          "start": "2026-12-02",
+          "end": "2026-12-17",
+          "note": "执行秋季申请考核批次时间。考生须选报科研博士专项名单中具有招生资格的导师。"
         }
       ],
       "departments": [
@@ -77571,7 +77672,76 @@
                 "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
                 "publishedAt": "2026-11-29"
               },
-              "note": "适用于本批次参加申请考核的考生。"
+              "note": "在研招网填报并缴纳报名费 200 元，未缴费的报名无效。"
+            },
+            {
+              "label": "秋季博士研招网电子申请材料上传",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "kind": "materials",
+              "note": "在报名系统上传申请材料第 1 至 9 项扫描件。"
+            },
+            {
+              "label": "秋季博士纸质申请材料寄出或现场提交",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-18",
+              "kind": "materials",
+              "note": "12 月 18 日前寄送第 1 至 5 项材料，以寄出时间为准，也可到校递交。第 6 至 9 项纸质材料在综合考核面试时出具。"
+            },
+            {
+              "label": "秋季博士申请材料审核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-27",
+              "kind": "review",
+              "note": "学院预计于 12 月 27 日前完成审核，12 月 28 日公布审核结论。",
+              "tentative": true
+            },
+            {
+              "label": "申请材料审核结果公布",
+              "start": "2026-12-28",
+              "kind": "review",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              }
+            },
+            {
+              "label": "秋季博士综合考核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-29",
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "公告预计在此时段内进行，各学院另行通知具体考核时间。",
+              "tentative": true
+            },
+            {
+              "label": "秋季科研博士研招网报名",
+              "source": {
+                "title": "长春理工大学2027年科研博士招生公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/e43fdd1a1c1f4e40a72a113cd5b690e9.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "note": "执行秋季申请考核批次时间。考生须选报科研博士专项名单中具有招生资格的导师。"
             }
           ]
         },
@@ -77592,7 +77762,76 @@
                 "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
                 "publishedAt": "2026-11-29"
               },
-              "note": "适用于本批次参加申请考核的考生。"
+              "note": "在研招网填报并缴纳报名费 200 元，未缴费的报名无效。"
+            },
+            {
+              "label": "秋季博士研招网电子申请材料上传",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "kind": "materials",
+              "note": "在报名系统上传申请材料第 1 至 9 项扫描件。"
+            },
+            {
+              "label": "秋季博士纸质申请材料寄出或现场提交",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-18",
+              "kind": "materials",
+              "note": "12 月 18 日前寄送第 1 至 5 项材料，以寄出时间为准，也可到校递交。第 6 至 9 项纸质材料在综合考核面试时出具。"
+            },
+            {
+              "label": "秋季博士申请材料审核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-27",
+              "kind": "review",
+              "note": "学院预计于 12 月 27 日前完成审核，12 月 28 日公布审核结论。",
+              "tentative": true
+            },
+            {
+              "label": "申请材料审核结果公布",
+              "start": "2026-12-28",
+              "kind": "review",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              }
+            },
+            {
+              "label": "秋季博士综合考核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-29",
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "公告预计在此时段内进行，各学院另行通知具体考核时间。",
+              "tentative": true
+            },
+            {
+              "label": "秋季科研博士研招网报名",
+              "source": {
+                "title": "长春理工大学2027年科研博士招生公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/e43fdd1a1c1f4e40a72a113cd5b690e9.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "note": "执行秋季申请考核批次时间。考生须选报科研博士专项名单中具有招生资格的导师。"
             }
           ]
         },
@@ -77613,7 +77852,76 @@
                 "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
                 "publishedAt": "2026-11-29"
               },
-              "note": "适用于本批次参加申请考核的考生。"
+              "note": "在研招网填报并缴纳报名费 200 元，未缴费的报名无效。"
+            },
+            {
+              "label": "秋季博士研招网电子申请材料上传",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "kind": "materials",
+              "note": "在报名系统上传申请材料第 1 至 9 项扫描件。"
+            },
+            {
+              "label": "秋季博士纸质申请材料寄出或现场提交",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-18",
+              "kind": "materials",
+              "note": "12 月 18 日前寄送第 1 至 5 项材料，以寄出时间为准，也可到校递交。第 6 至 9 项纸质材料在综合考核面试时出具。"
+            },
+            {
+              "label": "秋季博士申请材料审核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-27",
+              "kind": "review",
+              "note": "学院预计于 12 月 27 日前完成审核，12 月 28 日公布审核结论。",
+              "tentative": true
+            },
+            {
+              "label": "申请材料审核结果公布",
+              "start": "2026-12-28",
+              "kind": "review",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              }
+            },
+            {
+              "label": "秋季博士综合考核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-29",
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "公告预计在此时段内进行，各学院另行通知具体考核时间。",
+              "tentative": true
+            },
+            {
+              "label": "秋季科研博士研招网报名",
+              "source": {
+                "title": "长春理工大学2027年科研博士招生公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/e43fdd1a1c1f4e40a72a113cd5b690e9.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "note": "执行秋季申请考核批次时间。考生须选报科研博士专项名单中具有招生资格的导师。"
             }
           ]
         },
@@ -77634,7 +77942,76 @@
                 "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
                 "publishedAt": "2026-11-29"
               },
-              "note": "适用于本批次参加申请考核的考生。"
+              "note": "在研招网填报并缴纳报名费 200 元，未缴费的报名无效。"
+            },
+            {
+              "label": "秋季博士研招网电子申请材料上传",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "kind": "materials",
+              "note": "在报名系统上传申请材料第 1 至 9 项扫描件。"
+            },
+            {
+              "label": "秋季博士纸质申请材料寄出或现场提交",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-18",
+              "kind": "materials",
+              "note": "12 月 18 日前寄送第 1 至 5 项材料，以寄出时间为准，也可到校递交。第 6 至 9 项纸质材料在综合考核面试时出具。"
+            },
+            {
+              "label": "秋季博士申请材料审核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-27",
+              "kind": "review",
+              "note": "学院预计于 12 月 27 日前完成审核，12 月 28 日公布审核结论。",
+              "tentative": true
+            },
+            {
+              "label": "申请材料审核结果公布",
+              "start": "2026-12-28",
+              "kind": "review",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              }
+            },
+            {
+              "label": "秋季博士综合考核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-29",
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "公告预计在此时段内进行，各学院另行通知具体考核时间。",
+              "tentative": true
+            },
+            {
+              "label": "秋季科研博士研招网报名",
+              "source": {
+                "title": "长春理工大学2027年科研博士招生公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/e43fdd1a1c1f4e40a72a113cd5b690e9.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "note": "执行秋季申请考核批次时间。考生须选报科研博士专项名单中具有招生资格的导师。"
             }
           ]
         },
@@ -77655,7 +78032,76 @@
                 "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
                 "publishedAt": "2026-11-29"
               },
-              "note": "适用于本批次参加申请考核的考生。"
+              "note": "在研招网填报并缴纳报名费 200 元，未缴费的报名无效。"
+            },
+            {
+              "label": "秋季博士研招网电子申请材料上传",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "kind": "materials",
+              "note": "在报名系统上传申请材料第 1 至 9 项扫描件。"
+            },
+            {
+              "label": "秋季博士纸质申请材料寄出或现场提交",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-18",
+              "kind": "materials",
+              "note": "12 月 18 日前寄送第 1 至 5 项材料，以寄出时间为准，也可到校递交。第 6 至 9 项纸质材料在综合考核面试时出具。"
+            },
+            {
+              "label": "秋季博士申请材料审核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-27",
+              "kind": "review",
+              "note": "学院预计于 12 月 27 日前完成审核，12 月 28 日公布审核结论。",
+              "tentative": true
+            },
+            {
+              "label": "申请材料审核结果公布",
+              "start": "2026-12-28",
+              "kind": "review",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              }
+            },
+            {
+              "label": "秋季博士综合考核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-29",
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "公告预计在此时段内进行，各学院另行通知具体考核时间。",
+              "tentative": true
+            },
+            {
+              "label": "秋季科研博士研招网报名",
+              "source": {
+                "title": "长春理工大学2027年科研博士招生公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/e43fdd1a1c1f4e40a72a113cd5b690e9.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "note": "执行秋季申请考核批次时间。考生须选报科研博士专项名单中具有招生资格的导师。"
             }
           ]
         },
@@ -77676,7 +78122,76 @@
                 "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
                 "publishedAt": "2026-11-29"
               },
-              "note": "适用于本批次参加申请考核的考生。"
+              "note": "在研招网填报并缴纳报名费 200 元，未缴费的报名无效。"
+            },
+            {
+              "label": "秋季博士研招网电子申请材料上传",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "kind": "materials",
+              "note": "在报名系统上传申请材料第 1 至 9 项扫描件。"
+            },
+            {
+              "label": "秋季博士纸质申请材料寄出或现场提交",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-18",
+              "kind": "materials",
+              "note": "12 月 18 日前寄送第 1 至 5 项材料，以寄出时间为准，也可到校递交。第 6 至 9 项纸质材料在综合考核面试时出具。"
+            },
+            {
+              "label": "秋季博士申请材料审核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-27",
+              "kind": "review",
+              "note": "学院预计于 12 月 27 日前完成审核，12 月 28 日公布审核结论。",
+              "tentative": true
+            },
+            {
+              "label": "申请材料审核结果公布",
+              "start": "2026-12-28",
+              "kind": "review",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              }
+            },
+            {
+              "label": "秋季博士综合考核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-29",
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "公告预计在此时段内进行，各学院另行通知具体考核时间。",
+              "tentative": true
+            },
+            {
+              "label": "秋季科研博士研招网报名",
+              "source": {
+                "title": "长春理工大学2027年科研博士招生公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/e43fdd1a1c1f4e40a72a113cd5b690e9.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "note": "执行秋季申请考核批次时间。考生须选报科研博士专项名单中具有招生资格的导师。"
             }
           ]
         },
@@ -77697,7 +78212,76 @@
                 "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
                 "publishedAt": "2026-11-29"
               },
-              "note": "适用于本批次参加申请考核的考生。"
+              "note": "在研招网填报并缴纳报名费 200 元，未缴费的报名无效。"
+            },
+            {
+              "label": "秋季博士研招网电子申请材料上传",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "kind": "materials",
+              "note": "在报名系统上传申请材料第 1 至 9 项扫描件。"
+            },
+            {
+              "label": "秋季博士纸质申请材料寄出或现场提交",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-18",
+              "kind": "materials",
+              "note": "12 月 18 日前寄送第 1 至 5 项材料，以寄出时间为准，也可到校递交。第 6 至 9 项纸质材料在综合考核面试时出具。"
+            },
+            {
+              "label": "秋季博士申请材料审核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-27",
+              "kind": "review",
+              "note": "学院预计于 12 月 27 日前完成审核，12 月 28 日公布审核结论。",
+              "tentative": true
+            },
+            {
+              "label": "申请材料审核结果公布",
+              "start": "2026-12-28",
+              "kind": "review",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              }
+            },
+            {
+              "label": "秋季博士综合考核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-29",
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "公告预计在此时段内进行，各学院另行通知具体考核时间。",
+              "tentative": true
+            },
+            {
+              "label": "秋季科研博士研招网报名",
+              "source": {
+                "title": "长春理工大学2027年科研博士招生公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/e43fdd1a1c1f4e40a72a113cd5b690e9.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "note": "执行秋季申请考核批次时间。考生须选报科研博士专项名单中具有招生资格的导师。"
             }
           ]
         },
@@ -77718,7 +78302,76 @@
                 "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
                 "publishedAt": "2026-11-29"
               },
-              "note": "适用于本批次参加申请考核的考生。"
+              "note": "在研招网填报并缴纳报名费 200 元，未缴费的报名无效。"
+            },
+            {
+              "label": "秋季博士研招网电子申请材料上传",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "kind": "materials",
+              "note": "在报名系统上传申请材料第 1 至 9 项扫描件。"
+            },
+            {
+              "label": "秋季博士纸质申请材料寄出或现场提交",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-18",
+              "kind": "materials",
+              "note": "12 月 18 日前寄送第 1 至 5 项材料，以寄出时间为准，也可到校递交。第 6 至 9 项纸质材料在综合考核面试时出具。"
+            },
+            {
+              "label": "秋季博士申请材料审核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-27",
+              "kind": "review",
+              "note": "学院预计于 12 月 27 日前完成审核，12 月 28 日公布审核结论。",
+              "tentative": true
+            },
+            {
+              "label": "申请材料审核结果公布",
+              "start": "2026-12-28",
+              "kind": "review",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              }
+            },
+            {
+              "label": "秋季博士综合考核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-29",
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "公告预计在此时段内进行，各学院另行通知具体考核时间。",
+              "tentative": true
+            },
+            {
+              "label": "秋季科研博士研招网报名",
+              "source": {
+                "title": "长春理工大学2027年科研博士招生公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/e43fdd1a1c1f4e40a72a113cd5b690e9.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "note": "执行秋季申请考核批次时间。考生须选报科研博士专项名单中具有招生资格的导师。"
             }
           ]
         },
@@ -77739,7 +78392,65 @@
                 "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
                 "publishedAt": "2026-11-29"
               },
-              "note": "适用于本批次参加申请考核的考生。"
+              "note": "在研招网填报并缴纳报名费 200 元，未缴费的报名无效。"
+            },
+            {
+              "label": "秋季博士研招网电子申请材料上传",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "kind": "materials",
+              "note": "在报名系统上传申请材料第 1 至 9 项扫描件。"
+            },
+            {
+              "label": "秋季博士纸质申请材料寄出或现场提交",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-18",
+              "kind": "materials",
+              "note": "12 月 18 日前寄送第 1 至 5 项材料，以寄出时间为准，也可到校递交。第 6 至 9 项纸质材料在综合考核面试时出具。"
+            },
+            {
+              "label": "秋季博士申请材料审核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-27",
+              "kind": "review",
+              "note": "学院预计于 12 月 27 日前完成审核，12 月 28 日公布审核结论。",
+              "tentative": true
+            },
+            {
+              "label": "申请材料审核结果公布",
+              "start": "2026-12-28",
+              "kind": "review",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              }
+            },
+            {
+              "label": "秋季博士综合考核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-29",
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "公告预计在此时段内进行，各学院另行通知具体考核时间。",
+              "tentative": true
             }
           ]
         },
@@ -77760,7 +78471,65 @@
                 "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
                 "publishedAt": "2026-11-29"
               },
-              "note": "适用于本批次参加申请考核的考生。"
+              "note": "在研招网填报并缴纳报名费 200 元，未缴费的报名无效。"
+            },
+            {
+              "label": "秋季博士研招网电子申请材料上传",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-17",
+              "kind": "materials",
+              "note": "在报名系统上传申请材料第 1 至 9 项扫描件。"
+            },
+            {
+              "label": "秋季博士纸质申请材料寄出或现场提交",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-18",
+              "kind": "materials",
+              "note": "12 月 18 日前寄送第 1 至 5 项材料，以寄出时间为准，也可到校递交。第 6 至 9 项纸质材料在综合考核面试时出具。"
+            },
+            {
+              "label": "秋季博士申请材料审核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "end": "2026-12-27",
+              "kind": "review",
+              "note": "学院预计于 12 月 27 日前完成审核，12 月 28 日公布审核结论。",
+              "tentative": true
+            },
+            {
+              "label": "申请材料审核结果公布",
+              "start": "2026-12-28",
+              "kind": "review",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              }
+            },
+            {
+              "label": "秋季博士综合考核预告",
+              "source": {
+                "title": "长春理工大学2027年博士研究生申请考核制秋季招生报考公告",
+                "url": "https://yzb.cust.edu.cn/zsxx/259e4366cdb548559e60a767f4abc267.htm",
+                "publishedAt": "2026-11-29"
+              },
+              "start": "2026-12-29",
+              "end": "2027-01-16",
+              "kind": "review",
+              "note": "公告预计在此时段内进行，各学院另行通知具体考核时间。",
+              "tentative": true
             }
           ]
         }
@@ -111803,6 +112572,24 @@
           },
           "note": "该公告称定向考生报名预计于 2027 年 5 月启动。",
           "tentative": true
+        },
+        {
+          "label": "秋季学术学位拟录取名单公示",
+          "source": {
+            "title": "东北石油大学2027年博士研究生招生章程",
+            "url": "https://yjsb.nepu.edu.cn/info/1099/6247.htm"
+          },
+          "kind": "review",
+          "note": "由学校研究生处官网统一发布。"
+        },
+        {
+          "label": "2027 年博士招生章程及专业目录入口",
+          "source": {
+            "title": "东北石油大学2027年博士研究生招生章程",
+            "url": "https://yjsb.nepu.edu.cn/info/1099/6247.htm"
+          },
+          "kind": "system",
+          "note": "章程附件包含当年专业目录和网报填报指南。秋季学院实施细则以各一级博士学位授权点公告为准。"
         }
       ],
       "departments": [
@@ -111842,13 +112629,37 @@
               "note": "报名期间依填报指南通过研招网提交。"
             },
             {
-              "label": "秋季学术博士院系综合考核",
+              "label": "化学工程与技术秋季纸质申请材料提交",
               "source": {
-                "title": "东北石油大学2027年秋季学术学位博士研究生招生报名通知",
-                "url": "https://yjsb.nepu.edu.cn/info/1099/6237.htm"
+                "title": "东北石油大学化学化工学院2027年度秋季申请考核实施细则",
+                "url": "https://hgxy.nepu.edu.cn/info/1103/6302.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "end": "2026-12-10",
+              "kind": "materials",
+              "note": "12 月 10 日前交化工馆 228 室。"
+            },
+            {
+              "label": "化学工程与技术秋季确定综合考核名单",
+              "source": {
+                "title": "东北石油大学化学化工学院2027年度秋季申请考核实施细则",
+                "url": "https://hgxy.nepu.edu.cn/info/1103/6302.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "学院于 12 月 11 日前确定进入综合考核的人员名单。"
+            },
+            {
+              "label": "化学工程与技术秋季综合考核",
+              "source": {
+                "title": "东北石油大学化学化工学院2027年度秋季申请考核实施细则",
+                "url": "https://hgxy.nepu.edu.cn/info/1103/6302.htm",
+                "publishedAt": "2026-12-03"
               },
               "kind": "review",
-              "note": "由一级博士学位授权点所在学院发布具体审核和考核时间。"
+              "note": "当年细则将考核日期写为 2025 年 12 月 15 日前。2027 年招生批次的实际场次待学院确认。",
+              "tentative": true
             }
           ],
           "source": {
@@ -111893,13 +112704,25 @@
               "note": "报名期间依填报指南通过研招网提交。"
             },
             {
-              "label": "秋季学术博士院系综合考核",
+              "label": "秋季学术博士纸质申请材料提交",
               "source": {
-                "title": "东北石油大学2027年秋季学术学位博士研究生招生报名通知",
-                "url": "https://yjsb.nepu.edu.cn/info/1099/6237.htm"
+                "title": "东北石油大学地球科学学院2027年度博士生招生考试综合考核方案",
+                "url": "https://dqkxxy.nepu.edu.cn/info/1090/13052.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "12 月 11 日前送至地科馆 507，科学研究论述报告纸质件须准备 4 份，另按公告发送电子版。"
+            },
+            {
+              "label": "秋季学术博士学院线下面试",
+              "source": {
+                "title": "东北石油大学地球科学学院2027年度博士生招生考试综合考核方案",
+                "url": "https://dqkxxy.nepu.edu.cn/info/1090/13052.htm",
+                "publishedAt": "2026-12-07"
               },
               "kind": "review",
-              "note": "由一级博士学位授权点所在学院发布具体审核和考核时间。"
+              "note": "具体时间以学校通知为准。"
             }
           ],
           "source": {
@@ -112049,7 +112872,7 @@
               "label": "秋季学术博士学院综合考核",
               "source": {
                 "title": "东北石油大学机械科学与工程学院2027年度博士生招生综合考核方案",
-                "url": "https://xnxx.nepu.edu.cn/info/1021/90959.htm",
+                "url": "https://jxkxygcxy.nepu.edu.cn/info/1045/6380.htm",
                 "publishedAt": "2026-12-04"
               },
               "kind": "review",
@@ -112059,7 +112882,7 @@
               "label": "秋季学术博士学院纸质申请材料提交",
               "source": {
                 "title": "东北石油大学机械科学与工程学院2027年度博士生招生综合考核方案",
-                "url": "https://xnxx.nepu.edu.cn/info/1021/90959.htm",
+                "url": "https://jxkxygcxy.nepu.edu.cn/info/1045/6380.htm",
                 "publishedAt": "2026-12-04"
               },
               "start": "2026-12-11",
@@ -112069,7 +112892,7 @@
           ],
           "source": {
             "title": "东北石油大学机械科学与工程学院2027年度博士生招生综合考核方案",
-            "url": "https://xnxx.nepu.edu.cn/info/1021/90959.htm",
+            "url": "https://jxkxygcxy.nepu.edu.cn/info/1045/6380.htm",
             "publishedAt": "2026-12-04"
           },
           "code": "004"
@@ -112161,13 +112984,25 @@
               "note": "报名期间依填报指南通过研招网提交。"
             },
             {
-              "label": "秋季学术博士院系综合考核",
+              "label": "控制科学与工程秋季纸质申请材料提交",
               "source": {
-                "title": "东北石油大学2027年秋季学术学位博士研究生招生报名通知",
-                "url": "https://yjsb.nepu.edu.cn/info/1099/6237.htm"
+                "title": "东北石油大学电气信息工程学院2027年度博士研究生招生考试实施细则",
+                "url": "https://dqxxgcxy.nepu.edu.cn/info/1045/6121.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-09",
+              "kind": "materials",
+              "note": "12 月 9 日下午下班前交学院办公室 310 室，科研报告随报考材料一同提交。"
+            },
+            {
+              "label": "控制科学与工程秋季专业外语笔试及综合素质面试",
+              "source": {
+                "title": "东北石油大学电气信息工程学院2027年度博士研究生招生考试实施细则",
+                "url": "https://dqxxgcxy.nepu.edu.cn/info/1045/6121.htm",
+                "publishedAt": "2026-12-04"
               },
               "kind": "review",
-              "note": "由一级博士学位授权点所在学院发布具体审核和考核时间。"
+              "note": "学院另行通知笔试及面试日期。按细则打印准考证，携带有效身份证件。"
             }
           ],
           "source": {
@@ -112212,13 +113047,37 @@
               "note": "报名期间依填报指南通过研招网提交。"
             },
             {
-              "label": "秋季学术博士院系综合考核",
+              "label": "石油与天然气工程秋季纸质申请材料提交",
               "source": {
-                "title": "东北石油大学2027年秋季学术学位博士研究生招生报名通知",
-                "url": "https://yjsb.nepu.edu.cn/info/1099/6237.htm"
+                "title": "东北石油大学石油工程学院2027年石油与天然气工程学科秋季申请考核方案",
+                "url": "https://sygcxy.nepu.edu.cn/info/1571/32881.htm",
+                "publishedAt": "2026-12-03"
               },
+              "start": "2026-12-11",
+              "kind": "materials",
+              "note": "按公告于 12 月 11 日交石油工程馆 325 室。"
+            },
+            {
+              "label": "石油与天然气工程秋季导师组材料审核",
+              "source": {
+                "title": "东北石油大学石油工程学院2027年石油与天然气工程学科秋季申请考核方案",
+                "url": "https://sygcxy.nepu.edu.cn/info/1571/32881.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "end": "2026-12-14",
               "kind": "review",
-              "note": "由一级博士学位授权点所在学院发布具体审核和考核时间。"
+              "note": "学院于 12 月 14 日前组织专家审核。"
+            },
+            {
+              "label": "石油与天然气工程秋季外语测试及综合考核",
+              "source": {
+                "title": "东北石油大学石油工程学院2027年石油与天然气工程学科秋季申请考核方案",
+                "url": "https://sygcxy.nepu.edu.cn/info/1571/32881.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-15",
+              "kind": "review",
+              "note": "专业能力与综合素质考核均在 12 月 15 日，外语面试同日完成。外语是否免试及具体地点见学院公告。"
             }
           ],
           "source": {

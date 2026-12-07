@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 307,
     "currentListedDepartments": 3519,
     "currentDepartmentsWithDates": 3282,
-    "confirmedRegistrationDeadlines": 3502,
+    "confirmedRegistrationDeadlines": 3512,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -6796,8 +6796,8 @@
         "departmentCount": 10
       },
       "siteCandidates": 7,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 3,
+      "sitesChecked": 19,
+      "verifiedSchoolTimeItems": 12,
       "verifiedCurrentDepartments": 10,
       "departmentsWithDates": 10,
       "candidateSourceUrls": [
@@ -6811,7 +6811,9 @@
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368064.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "schoolAdmissionsIndex": "https://yzb.cust.edu.cn/bsszs/index.htm",
+      "reviewNote": "核对官网图像公告，补齐 10 个学院适用的秋季电子材料、纸质寄出、材料审核和预计综合考核期，补录骨干计划及 8 个学院适用的科研博士专项。具体学院场次与春季补招待后续公告。"
     },
     {
       "slug": "cn-381",
@@ -7729,9 +7731,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10220",
         "departmentCount": 10
       },
-      "siteCandidates": 8,
-      "sitesChecked": 20,
-      "verifiedSchoolTimeItems": 5,
+      "siteCandidates": 13,
+      "sitesChecked": 27,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 10,
       "departmentsWithDates": 10,
       "candidateSourceUrls": [
@@ -7742,12 +7744,18 @@
         "https://yjsb.nepu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1596416069&wbfileid=BC2BA669D30DE824FB3C4BF3661E8621",
         "https://yjsb.nepu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1596416069&wbfileid=43E541A0B449FCE86083881ACA736333",
         "https://yjsb.nepu.edu.cn/info/1099/6237.htm",
-        "https://xnxx.nepu.edu.cn/info/1021/90959.htm"
+        "https://xnxx.nepu.edu.cn/info/1021/90959.htm",
+        "https://dqkxxy.nepu.edu.cn/info/1090/13052.htm",
+        "https://dqxxgcxy.nepu.edu.cn/info/1045/6121.htm",
+        "https://hgxy.nepu.edu.cn/info/1103/6302.htm",
+        "https://jxkxygcxy.nepu.edu.cn/info/1045/6380.htm",
+        "https://sygcxy.nepu.edu.cn/info/1571/32881.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368093.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "核对秋季通知所列 5 个一级博士学位授权点牵头学院。新增地球科学、石油工程、化学化工、电气信息工程 4 个学院的材料期限与考核来源，机械学院改链接至学院原站。化学化工学院综合考核年份待确认。研招网公开院系列表目前为 2026 年。"
     },
     {
       "slug": "cn-448",
