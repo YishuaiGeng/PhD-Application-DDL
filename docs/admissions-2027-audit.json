@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 305,
     "schoolsWithCurrentDates": 302,
     "schoolsWithOfficialCandidates": 308,
-    "currentListedDepartments": 3582,
-    "currentDepartmentsWithDates": 3336,
-    "confirmedRegistrationDeadlines": 3738,
+    "currentListedDepartments": 3609,
+    "currentDepartmentsWithDates": 3363,
+    "confirmedRegistrationDeadlines": 3764,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1198,11 +1198,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10423",
         "departmentCount": 18
       },
-      "siteCandidates": 8,
-      "sitesChecked": 18,
+      "siteCandidates": 10,
+      "sitesChecked": 21,
       "verifiedSchoolTimeItems": 5,
-      "verifiedCurrentDepartments": 3,
-      "departmentsWithDates": 3,
+      "verifiedCurrentDepartments": 10,
+      "departmentsWithDates": 10,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368290.dhtml",
         "pagesChecked": 3
@@ -1215,9 +1215,11 @@
         "https://scxy.ouc.edu.cn/2026/0916/c5838a537477/page.htm",
         "https://scxy.ouc.edu.cn/_upload/article/files/6d/dc/cf2709074f95af93317bf6a32f48/50c9c3f6-6ed3-4ad9-ad60-b771a6e4e84c.docx",
         "https://yz.chsi.com.cn/tm/",
-        "https://gcee.ouc.edu.cn/2026/0910/c32710a536916/page.htm"
+        "https://gcee.ouc.edu.cn/2026/0910/c32710a536916/page.htm",
+        "https://scxy.ouc.edu.cn/2026/0921/c5838a537821/page.htm",
+        "https://www.ouc.edu.cn/yxsz/list.htm"
       ],
-      "reviewNote": "按卓越工程师学院公告补录国家工程硕博士培养改革专项拟录取公示起止日。"
+      "reviewNote": "按卓越工程师学院公告补录国家工程硕博士培养改革专项拟录取公示起止日。 补录水产学院推免直博成绩公布。按专项志愿表的本科直博指标及研究生拟就读学院两列，与校方院系设置对照，关联 8 个拟培养单位及卓越工程师学院统筹的报名、面试和公示时段。该专项的学籍学院内部报送时间见校级及卓工院记录。已复查校级章程与专业目录栏目，公开博士章程和目录仍为 2026 年。"
     },
     {
       "slug": "cn-62",
@@ -3159,11 +3161,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10487",
         "departmentCount": 42
       },
-      "siteCandidates": 19,
-      "sitesChecked": 83,
+      "siteCandidates": 40,
+      "sitesChecked": 126,
       "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 17,
-      "departmentsWithDates": 16,
+      "verifiedCurrentDepartments": 37,
+      "departmentsWithDates": 36,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368358.dhtml",
         "pagesChecked": 3
@@ -3187,9 +3189,30 @@
         "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646242",
         "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646372",
         "https://www.gzlab.ac.cn/recruit/52.html",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://ae.hust.edu.cn/info/1079/4217.htm",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645479",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645483",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645487",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645502",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645550",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645556",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645557",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645560",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645562",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645588",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645609",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645708",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645779",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645782",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645895",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646091",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646092",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646101",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646105",
+        "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646169"
       ],
-      "reviewNote": "依据学校推免通知及 16 个院系直博细则关联研招网全国正式志愿时段。广州实验室联合培养专项沿用独立项目通知，实际志愿入口待核实。"
+      "reviewNote": "复查校方发布的 42 份院系推免细则，36 个院系的当年附件明确列出直博，另有广州实验室联合培养专项。航空航天学院细则落款年份与招生年度冲突，院系复试名单网页本次返回 403，院系具体日期待核实。新闻与信息传播学院的三个时间采用学校附件初稿并标为待定。管理学院附件的 9 月 18 日场次写在硕士复试段落，直博复试日期待核实。普通招考的校级章程、专业目录及报名安排待核实。"
     },
     {
       "slug": "cn-128",

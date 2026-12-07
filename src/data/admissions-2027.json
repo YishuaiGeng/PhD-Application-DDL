@@ -181338,6 +181338,40 @@
               "start": "2026-09-18T08:00:00+08:00",
               "end": "2026-09-18T17:00:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "国家工程硕博士专项直博个人报名",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "end": "2026-09-07T12:00:00+08:00",
+              "note": "志愿表列本院为资源与环境方向的拟培养单位。卓越工程师学院统筹招生，符合公告条件的本校 2023 级本科生向学籍所在学院提交报名表和汇总表。"
+            },
+            {
+              "label": "国家工程硕博士专项直博线上面试",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "start": "2026-09-09",
+              "end": "2026-09-10",
+              "kind": "review",
+              "note": "卓越工程师学院组织，具体场次以专项通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "国家工程硕博士专项推免拟录取公示",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免拟录取名单公示",
+                "url": "https://gcee.ouc.edu.cn/2026/0910/c32710a536916/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-10",
+              "end": "2026-09-16",
+              "kind": "review"
             }
           ],
           "source": {
@@ -181390,6 +181424,17 @@
               "end": "2026-09-20",
               "kind": "review",
               "note": "按报考专业分场次，具体时间和地点见考核时间表及学院邮件。"
+            },
+            {
+              "label": "直博综合考核成绩公布",
+              "source": {
+                "title": "中国海洋大学水产学院2027年接收推荐免试研究生（含直博生）综合考核情况公布",
+                "url": "https://scxy.ouc.edu.cn/2026/0921/c5838a537821/page.htm",
+                "publishedAt": "2026-09-21"
+              },
+              "start": "2026-09-21",
+              "end": "2026-09-23",
+              "kind": "review"
             }
           ],
           "source": {
@@ -181450,6 +181495,307 @@
             "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
             "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
             "publishedAt": "2026-09-02"
+          }
+        },
+        {
+          "name": "工程学院",
+          "windows": [
+            {
+              "label": "国家工程硕博士专项直博个人报名",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "end": "2026-09-07T12:00:00+08:00",
+              "note": "志愿表列本院为土木水利方向的拟培养单位。卓越工程师学院统筹招生，符合公告条件的本校 2023 级本科生向学籍所在学院提交报名表和汇总表。"
+            },
+            {
+              "label": "国家工程硕博士专项直博线上面试",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "start": "2026-09-09",
+              "end": "2026-09-10",
+              "kind": "review",
+              "note": "卓越工程师学院组织，具体场次以专项通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "国家工程硕博士专项推免拟录取公示",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免拟录取名单公示",
+                "url": "https://gcee.ouc.edu.cn/2026/0910/c32710a536916/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-10",
+              "end": "2026-09-16",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "中国海洋大学2027年工程硕博士专项报名志愿一览表",
+            "url": "https://gcee.ouc.edu.cn/_upload/article/files/04/29/472c37ad4b27809f7ed19aceb59c/42ec908b-0d87-49f3-9b01-ec5370b5e755.pdf"
+          }
+        },
+        {
+          "name": "信息科学与工程学部",
+          "windows": [
+            {
+              "label": "国家工程硕博士专项直博个人报名",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "end": "2026-09-07T12:00:00+08:00",
+              "note": "志愿表列本院为电子信息方向的拟培养单位。卓越工程师学院统筹招生，符合公告条件的本校 2023 级本科生向学籍所在学院提交报名表和汇总表。"
+            },
+            {
+              "label": "国家工程硕博士专项直博线上面试",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "start": "2026-09-09",
+              "end": "2026-09-10",
+              "kind": "review",
+              "note": "卓越工程师学院组织，具体场次以专项通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "国家工程硕博士专项推免拟录取公示",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免拟录取名单公示",
+                "url": "https://gcee.ouc.edu.cn/2026/0910/c32710a536916/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-10",
+              "end": "2026-09-16",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "中国海洋大学2027年工程硕博士专项报名志愿一览表",
+            "url": "https://gcee.ouc.edu.cn/_upload/article/files/04/29/472c37ad4b27809f7ed19aceb59c/42ec908b-0d87-49f3-9b01-ec5370b5e755.pdf"
+          }
+        },
+        {
+          "name": "海洋与大气学院",
+          "windows": [
+            {
+              "label": "国家工程硕博士专项直博个人报名",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "end": "2026-09-07T12:00:00+08:00",
+              "note": "志愿表列本院为资源与环境方向的拟培养单位。卓越工程师学院统筹招生，符合公告条件的本校 2023 级本科生向学籍所在学院提交报名表和汇总表。"
+            },
+            {
+              "label": "国家工程硕博士专项直博线上面试",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "start": "2026-09-09",
+              "end": "2026-09-10",
+              "kind": "review",
+              "note": "卓越工程师学院组织，具体场次以专项通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "国家工程硕博士专项推免拟录取公示",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免拟录取名单公示",
+                "url": "https://gcee.ouc.edu.cn/2026/0910/c32710a536916/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-10",
+              "end": "2026-09-16",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "中国海洋大学2027年工程硕博士专项报名志愿一览表",
+            "url": "https://gcee.ouc.edu.cn/_upload/article/files/04/29/472c37ad4b27809f7ed19aceb59c/42ec908b-0d87-49f3-9b01-ec5370b5e755.pdf"
+          }
+        },
+        {
+          "name": "化学化工学院",
+          "windows": [
+            {
+              "label": "国家工程硕博士专项直博个人报名",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "end": "2026-09-07T12:00:00+08:00",
+              "note": "志愿表列本院为资源与环境方向的拟培养单位。卓越工程师学院统筹招生，符合公告条件的本校 2023 级本科生向学籍所在学院提交报名表和汇总表。"
+            },
+            {
+              "label": "国家工程硕博士专项直博线上面试",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "start": "2026-09-09",
+              "end": "2026-09-10",
+              "kind": "review",
+              "note": "卓越工程师学院组织，具体场次以专项通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "国家工程硕博士专项推免拟录取公示",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免拟录取名单公示",
+                "url": "https://gcee.ouc.edu.cn/2026/0910/c32710a536916/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-10",
+              "end": "2026-09-16",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "中国海洋大学2027年工程硕博士专项报名志愿一览表",
+            "url": "https://gcee.ouc.edu.cn/_upload/article/files/04/29/472c37ad4b27809f7ed19aceb59c/42ec908b-0d87-49f3-9b01-ec5370b5e755.pdf"
+          }
+        },
+        {
+          "name": "环境科学与工程学院",
+          "windows": [
+            {
+              "label": "国家工程硕博士专项直博个人报名",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "end": "2026-09-07T12:00:00+08:00",
+              "note": "志愿表列本院为资源与环境方向的拟培养单位。卓越工程师学院统筹招生，符合公告条件的本校 2023 级本科生向学籍所在学院提交报名表和汇总表。"
+            },
+            {
+              "label": "国家工程硕博士专项直博线上面试",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "start": "2026-09-09",
+              "end": "2026-09-10",
+              "kind": "review",
+              "note": "卓越工程师学院组织，具体场次以专项通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "国家工程硕博士专项推免拟录取公示",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免拟录取名单公示",
+                "url": "https://gcee.ouc.edu.cn/2026/0910/c32710a536916/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-10",
+              "end": "2026-09-16",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "中国海洋大学2027年工程硕博士专项报名志愿一览表",
+            "url": "https://gcee.ouc.edu.cn/_upload/article/files/04/29/472c37ad4b27809f7ed19aceb59c/42ec908b-0d87-49f3-9b01-ec5370b5e755.pdf"
+          }
+        },
+        {
+          "name": "材料科学与工程学院",
+          "windows": [
+            {
+              "label": "国家工程硕博士专项直博个人报名",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "end": "2026-09-07T12:00:00+08:00",
+              "note": "志愿表列本院为资源与环境方向的拟培养单位。卓越工程师学院统筹招生，符合公告条件的本校 2023 级本科生向学籍所在学院提交报名表和汇总表。"
+            },
+            {
+              "label": "国家工程硕博士专项直博线上面试",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "start": "2026-09-09",
+              "end": "2026-09-10",
+              "kind": "review",
+              "note": "卓越工程师学院组织，具体场次以专项通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "国家工程硕博士专项推免拟录取公示",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免拟录取名单公示",
+                "url": "https://gcee.ouc.edu.cn/2026/0910/c32710a536916/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-10",
+              "end": "2026-09-16",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "中国海洋大学2027年工程硕博士专项报名志愿一览表",
+            "url": "https://gcee.ouc.edu.cn/_upload/article/files/04/29/472c37ad4b27809f7ed19aceb59c/42ec908b-0d87-49f3-9b01-ec5370b5e755.pdf"
+          }
+        },
+        {
+          "name": "食品科学与工程学院",
+          "windows": [
+            {
+              "label": "国家工程硕博士专项直博个人报名",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "end": "2026-09-07T12:00:00+08:00",
+              "note": "志愿表列本院为生物与医药方向的拟培养单位。卓越工程师学院统筹招生，符合公告条件的本校 2023 级本科生向学籍所在学院提交报名表和汇总表。"
+            },
+            {
+              "label": "国家工程硕博士专项直博线上面试",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免报名通知",
+                "url": "https://gcee.ouc.edu.cn/2026/0902/c32710a536414/page.htm",
+                "publishedAt": "2026-09-02"
+              },
+              "start": "2026-09-09",
+              "end": "2026-09-10",
+              "kind": "review",
+              "note": "卓越工程师学院组织，具体场次以专项通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "国家工程硕博士专项推免拟录取公示",
+              "source": {
+                "title": "中国海洋大学2027年国家工程硕博士培养改革专项推免拟录取名单公示",
+                "url": "https://gcee.ouc.edu.cn/2026/0910/c32710a536916/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-10",
+              "end": "2026-09-16",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "中国海洋大学2027年工程硕博士专项报名志愿一览表",
+            "url": "https://gcee.ouc.edu.cn/_upload/article/files/04/29/472c37ad4b27809f7ed19aceb59c/42ec908b-0d87-49f3-9b01-ec5370b5e755.pdf"
           }
         }
       ]
@@ -182217,6 +182563,169 @@
           "code": "012"
         },
         {
+          "name": "化学与化工学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学化学与化工学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645550",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-15T12:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学化学与化工学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645550",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-15T20:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学化学与化工学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645550",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-18",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学化学与化工学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645550",
+            "publishedAt": "2026-09-10"
+          },
+          "code": "013"
+        },
+        {
+          "name": "机械科学与工程学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学机械科学与工程学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646169",
+                "publishedAt": "2026-09-12"
+              },
+              "end": "2026-09-16T17:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学机械科学与工程学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646169",
+                "publishedAt": "2026-09-12"
+              },
+              "end": "2026-09-18",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学机械科学与工程学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646169",
+                "publishedAt": "2026-09-12"
+              },
+              "start": "2026-09-19",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学机械科学与工程学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646169",
+            "publishedAt": "2026-09-12"
+          },
+          "code": "100"
+        },
+        {
+          "name": "材料科学与工程学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学材料科学与工程学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645562",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-15T12:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学材料科学与工程学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645562",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-16T17:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学材料科学与工程学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645562",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-18T08:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博复试结果公示",
+              "source": {
+                "title": "华中科技大学材料科学与工程学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645562",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-19T18:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学材料科学与工程学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645562",
+            "publishedAt": "2026-09-10"
+          },
+          "code": "110"
+        },
+        {
           "name": "能源与动力工程学院",
           "windows": [
             {
@@ -182253,6 +182762,36 @@
             "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645559"
           },
           "code": "121"
+        },
+        {
+          "name": "航空航天学院",
+          "windows": [
+            {
+              "label": "直博院系预报名和复试安排待核实",
+              "source": {
+                "title": "华中科技大学航空航天学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646101"
+              },
+              "kind": "review",
+              "note": "细则标题及正文为 2027 级，落款写作 2025 年 9 月 11 日。院系预报名与复试的具体日期待核实。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学航空航天学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646101"
+          },
+          "code": "123"
         },
         {
           "name": "电气与电子工程学院",
@@ -182294,6 +182833,57 @@
           "code": "131"
         },
         {
+          "name": "船舶与海洋工程学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学船舶与海洋工程学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646105",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-16T15:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学船舶与海洋工程学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646105",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-17T17:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学船舶与海洋工程学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646105",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-18",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学船舶与海洋工程学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646105",
+            "publishedAt": "2026-09-11"
+          },
+          "code": "140"
+        },
+        {
           "name": "生命科学与技术学院",
           "windows": [
             {
@@ -182332,6 +182922,160 @@
           "code": "170"
         },
         {
+          "name": "电子信息与通信学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学电子信息与通信学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645895",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-15T20:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学电子信息与通信学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645895",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-16T20:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学电子信息与通信学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645895",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-19",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学电子信息与通信学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645895",
+            "publishedAt": "2026-09-11"
+          },
+          "code": "181"
+        },
+        {
+          "name": "光学与电子信息学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学光学与电子信息学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645782",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-14T12:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学光学与电子信息学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645782",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-15T12:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学光学与电子信息学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645782",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-18",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学光学与电子信息学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645782",
+            "publishedAt": "2026-09-11"
+          },
+          "code": "182"
+        },
+        {
+          "name": "人工智能与自动化学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学人工智能与自动化学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646091",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-16T17:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学人工智能与自动化学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646091",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-17T18:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学人工智能与自动化学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646091",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-17T08:00:00+08:00",
+              "end": "2026-09-19T22:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学人工智能与自动化学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646091",
+            "publishedAt": "2026-09-11"
+          },
+          "code": "184"
+        },
+        {
           "name": "武汉光电国家研究中心",
           "windows": [
             {
@@ -182361,6 +183105,57 @@
             "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646170"
           },
           "code": "187"
+        },
+        {
+          "name": "集成电路学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学集成电路学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645588",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-15T08:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学集成电路学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645588",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-15T20:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学集成电路学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645588",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-18",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学集成电路学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645588",
+            "publishedAt": "2026-09-10"
+          },
+          "code": "190"
         },
         {
           "name": "计算机科学与技术学院",
@@ -182451,6 +183246,184 @@
           "code": "242"
         },
         {
+          "name": "环境科学与工程学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学环境科学与工程学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645487",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-14T12:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学环境科学与工程学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645487",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-16T18:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学环境科学与工程学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645487",
+                "publishedAt": "2026-09-10"
+              },
+              "kind": "review",
+              "note": "学院根据报名情况逐一电话通知。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学环境科学与工程学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645487",
+            "publishedAt": "2026-09-10"
+          },
+          "code": "261"
+        },
+        {
+          "name": "管理学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学管理学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645708",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-14T00:00:00+08:00",
+              "note": "学院载明 9 月 13 日 24:00 截止。"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学管理学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645708",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-16T17:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博专家推荐信、学术成果及科研计划邮件送达",
+              "source": {
+                "title": "华中科技大学管理学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645708",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-14T00:00:00+08:00",
+              "kind": "materials",
+              "note": "在系统报名后提交，学院载明 9 月 13 日 24:00 截止。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学管理学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645708",
+            "publishedAt": "2026-09-11"
+          },
+          "code": "300"
+        },
+        {
+          "name": "经济学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学经济学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645560",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-15T12:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学经济学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645560",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-17T00:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学经济学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645560",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-19",
+              "kind": "review"
+            },
+            {
+              "label": "直博入围考生确认复试群",
+              "source": {
+                "title": "华中科技大学经济学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645560",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-18T12:00:00+08:00",
+              "kind": "review",
+              "note": "预报名审核通过且愿意参加复试的考生按细则实名加入学院指定群。"
+            },
+            {
+              "label": "直博复试现场报到",
+              "source": {
+                "title": "华中科技大学经济学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645560",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-18T15:00:00+08:00",
+              "end": "2026-09-18T16:00:00+08:00",
+              "kind": "review",
+              "note": "经济学院一楼大厅，携带学生证进行身份验证。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学经济学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645560",
+            "publishedAt": "2026-09-10"
+          },
+          "code": "310"
+        },
+        {
           "name": "人文学院",
           "windows": [
             {
@@ -182488,6 +183461,58 @@
             "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645558"
           },
           "code": "400"
+        },
+        {
+          "name": "社会学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学社会学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645609",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-16T11:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学社会学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645609",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-17T12:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学社会学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645609",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-19",
+              "kind": "review",
+              "note": "学院安排当天上午开始考核。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学社会学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645609",
+            "publishedAt": "2026-09-10"
+          },
+          "code": "404"
         },
         {
           "name": "哲学学院",
@@ -182622,6 +183647,166 @@
           "code": "411"
         },
         {
+          "name": "设计学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学设计学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645557",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-14T10:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学设计学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645557",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-17T12:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学设计学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645557",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-19",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学设计学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645557",
+            "publishedAt": "2026-09-10"
+          },
+          "code": "413"
+        },
+        {
+          "name": "新闻与信息传播学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学新闻与信息传播学院2027年接收推荐免试研究生工作细则（初稿）",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645779",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-14T17:00:00+08:00",
+              "note": "日期来自学校发布的院系细则初稿。",
+              "tentative": true
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学新闻与信息传播学院2027年接收推荐免试研究生工作细则（初稿）",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645779",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-15T22:00:00+08:00",
+              "kind": "review",
+              "note": "日期来自学校发布的院系细则初稿。",
+              "tentative": true
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学新闻与信息传播学院2027年接收推荐免试研究生工作细则（初稿）",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645779",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-18",
+              "end": "2026-09-19",
+              "kind": "review",
+              "note": "日期来自学校发布的院系细则初稿，具体场次由学院通知。",
+              "tentative": true
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学新闻与信息传播学院2027年接收推荐免试研究生工作细则（初稿）",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645779",
+            "publishedAt": "2026-09-11"
+          },
+          "code": "450"
+        },
+        {
+          "name": "基础医学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学基础医学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645483",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-16T12:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学基础医学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645483",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-17T17:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学基础医学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645483",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-19",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学基础医学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645483",
+            "publishedAt": "2026-09-10"
+          },
+          "code": "510"
+        },
+        {
           "name": "公共卫生学院",
           "windows": [
             {
@@ -182737,6 +183922,183 @@
           "code": "517"
         },
         {
+          "name": "生殖健康研究所",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学生殖健康研究所2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645556",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-16T17:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学生殖健康研究所2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645556",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-17T12:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学生殖健康研究所2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645556",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-18",
+              "kind": "review",
+              "note": "学院暂定此日通过腾讯会议复试，具体安排另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学生殖健康研究所2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645556",
+            "publishedAt": "2026-09-10"
+          },
+          "code": "519"
+        },
+        {
+          "name": "第一临床学院（附属协和医院）",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学第一临床学院（附属协和医院）2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645479",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-14T15:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学第一临床学院（附属协和医院）2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645479",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-16T00:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学第一临床学院（附属协和医院）2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645479",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-18",
+              "end": "2026-09-19",
+              "kind": "review"
+            },
+            {
+              "label": "直博复试报到",
+              "source": {
+                "title": "华中科技大学第一临床学院（附属协和医院）2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645479",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-17",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学第一临床学院（附属协和医院）2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645479",
+            "publishedAt": "2026-09-10"
+          },
+          "code": "530"
+        },
+        {
+          "name": "第二临床学院（附属同济医院）",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学第二临床学院（附属同济医院）2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645502",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-14T00:00:00+08:00",
+              "note": "学院载明 9 月 13 日 24:00 截止。"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学第二临床学院（附属同济医院）2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645502",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-17T00:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博院系复试",
+              "source": {
+                "title": "华中科技大学第二临床学院（附属同济医院）2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645502",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-20",
+              "kind": "review"
+            },
+            {
+              "label": "直博复试报到",
+              "source": {
+                "title": "华中科技大学第二临床学院（附属同济医院）2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645502",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-19",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学第二临床学院（附属同济医院）2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15645502",
+            "publishedAt": "2026-09-10"
+          },
+          "code": "540"
+        },
+        {
           "name": "网络空间安全学院",
           "windows": [
             {
@@ -182774,6 +184136,80 @@
             "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646372"
           },
           "code": "920"
+        },
+        {
+          "name": "软件学院",
+          "windows": [
+            {
+              "label": "直博院系预报名及提交报名材料",
+              "source": {
+                "title": "华中科技大学软件学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646092",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-14T12:00:00+08:00"
+            },
+            {
+              "label": "直博复试入围通知",
+              "source": {
+                "title": "华中科技大学软件学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646092",
+                "publishedAt": "2026-09-11"
+              },
+              "end": "2026-09-15T18:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博复试报到",
+              "source": {
+                "title": "华中科技大学软件学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646092",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-17T09:00:00+08:00",
+              "end": "2026-09-17T11:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博复试机试",
+              "source": {
+                "title": "华中科技大学软件学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646092",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-17T14:20:00+08:00",
+              "end": "2026-09-17T17:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "直博复试面试",
+              "source": {
+                "title": "华中科技大学软件学院2027年接收推荐免试研究生工作细则",
+                "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646092",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-18T08:30:00+08:00",
+              "end": "2026-09-18T18:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "仅限研招网当年直博目录中可选学科。校内预报名及复试按院系细则。"
+            }
+          ],
+          "source": {
+            "title": "华中科技大学软件学院2027年接收推荐免试研究生工作细则",
+            "url": "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646092",
+            "publishedAt": "2026-09-11"
+          },
+          "code": "921"
         },
         {
           "name": "广州实验室联合培养专项",
