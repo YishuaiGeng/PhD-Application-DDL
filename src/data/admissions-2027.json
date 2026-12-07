@@ -15873,6 +15873,63 @@
               },
               "kind": "payment",
               "note": "面试前到第三教学楼 110 室现场扫码缴费 90 元并签诚信承诺书。"
+            },
+            {
+              "label": "第一批硕博连读拟录取考生研招网报名及缴费",
+              "source": {
+                "title": "南开大学物理科学学院2027年硕博连读招生录取细则",
+                "url": "https://physics.nankai.edu.cn/2026/1116/c25821a606807/page.htm",
+                "publishedAt": "2026-11-16"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-15",
+              "kind": "system",
+              "note": "适用于通过第一批考核的拟录取考生。在研招网填报、上传电子照片并网上缴纳 140 元。"
+            },
+            {
+              "label": "第二批硕博连读拟录取考生研招网报名及缴费",
+              "source": {
+                "title": "南开大学物理科学学院2027年硕博连读招生录取细则",
+                "url": "https://physics.nankai.edu.cn/2026/1116/c25821a606807/page.htm",
+                "publishedAt": "2026-11-16"
+              },
+              "start": "2027-05-20",
+              "end": "2027-05-23",
+              "kind": "system",
+              "note": "适用于通过第二批考核的拟录取考生。在研招网填报、上传电子照片并网上缴纳 140 元。"
+            },
+            {
+              "label": "第一批硕博连读纸质申请及报名问卷提交",
+              "source": {
+                "title": "南开大学物理科学学院2027年硕博连读招生录取细则",
+                "url": "https://physics.nankai.edu.cn/2026/1116/c25821a606807/page.htm",
+                "publishedAt": "2026-11-16"
+              },
+              "end": "2026-11-23",
+              "kind": "materials",
+              "note": "按通知在 11 月 23 日前完成问卷，并向物理科学学院第三教学楼 110 室递交纸质材料。"
+            },
+            {
+              "label": "第一批硕博连读考核结束及公示",
+              "source": {
+                "title": "南开大学物理科学学院2027年硕博连读招生录取细则",
+                "url": "https://physics.nankai.edu.cn/2026/1116/c25821a606807/page.htm",
+                "publishedAt": "2026-11-16"
+              },
+              "end": "2026-12-10",
+              "kind": "review",
+              "note": "考核及公示安排由各系和考核小组通知。"
+            },
+            {
+              "label": "两批硕博连读拟录取考生报名材料提交",
+              "source": {
+                "title": "南开大学物理科学学院2027年硕博连读招生录取细则",
+                "url": "https://physics.nankai.edu.cn/2026/1116/c25821a606807/page.htm",
+                "publishedAt": "2026-11-16"
+              },
+              "end": "2027-05-20",
+              "kind": "materials",
+              "note": "按学院细则在 5 月 20 日前向学院研究生办公室提交。"
             }
           ],
           "source": {
@@ -16397,6 +16454,60 @@
               },
               "end": "2027-04-22",
               "kind": "materials"
+            },
+            {
+              "label": "第一批硕博连读拟录取考生研招网报名及缴费",
+              "source": {
+                "title": "南开大学生命科学学院2027年硕博连读招生录取细则",
+                "url": "https://sky.nankai.edu.cn/2026/1111/c7809a606520/page.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-15",
+              "kind": "system",
+              "note": "适用于通过第一批考核的拟录取考生。在研招网填报、上传电子照片并网上缴纳 140 元。"
+            },
+            {
+              "label": "第二批硕博连读拟录取考生研招网报名及缴费",
+              "source": {
+                "title": "南开大学生命科学学院2027年硕博连读招生录取细则",
+                "url": "https://sky.nankai.edu.cn/2026/1111/c7809a606520/page.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "start": "2027-05-20",
+              "end": "2027-05-23",
+              "kind": "system",
+              "note": "适用于通过第二批考核的拟录取考生。在研招网填报、上传电子照片并网上缴纳 140 元。"
+            },
+            {
+              "label": "第一批硕博连读考核",
+              "source": {
+                "title": "南开大学生命科学学院2027年硕博连读招生录取细则",
+                "url": "https://sky.nankai.edu.cn/2026/1111/c7809a606520/page.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "kind": "review",
+              "note": "学院安排在 2026 年 11 至 12 月。"
+            },
+            {
+              "label": "第二批硕博连读考核",
+              "source": {
+                "title": "南开大学生命科学学院2027年硕博连读招生录取细则",
+                "url": "https://sky.nankai.edu.cn/2026/1111/c7809a606520/page.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "kind": "review",
+              "note": "学院安排在 2027 年 4 至 5 月。"
+            },
+            {
+              "label": "硕博连读拟接收结果公示",
+              "source": {
+                "title": "南开大学生命科学学院2027年硕博连读招生录取细则",
+                "url": "https://sky.nankai.edu.cn/2026/1111/c7809a606520/page.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "kind": "review",
+              "note": "研究生院审核后在学院官网公布。"
             }
           ],
           "source": {
@@ -16564,6 +16675,86 @@
               },
               "kind": "payment",
               "note": "考生报到时缴纳 90 元并携带公告所列材料原件。"
+            },
+            {
+              "label": "第一批硕博连读拟录取考生研招网报名及缴费",
+              "source": {
+                "title": "南开大学医学院2027年硕博连读招生录取细则",
+                "url": "https://medical.nankai.edu.cn/2026/1106/c28585a606149/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-15",
+              "kind": "system",
+              "note": "适用于通过第一批考核的拟录取考生。在研招网填报、上传电子照片并网上缴纳 140 元。"
+            },
+            {
+              "label": "第二批硕博连读拟录取考生研招网报名及缴费",
+              "source": {
+                "title": "南开大学医学院2027年硕博连读招生录取细则",
+                "url": "https://medical.nankai.edu.cn/2026/1106/c28585a606149/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2027-05-20",
+              "end": "2027-05-23",
+              "kind": "system",
+              "note": "适用于通过第二批考核的拟录取考生。在研招网填报、上传电子照片并网上缴纳 140 元。"
+            },
+            {
+              "label": "第一批硕博连读现场申请及材料提交",
+              "source": {
+                "title": "南开大学医学院2027年硕博连读招生录取细则",
+                "url": "https://medical.nankai.edu.cn/2026/1106/c28585a606149/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-11T08:30:00+08:00",
+              "end": "2026-11-11T11:30:00+08:00",
+              "kind": "materials",
+              "note": "按医学院当批通知携带纸质材料，并将考核审批表电子版发至指定邮箱。"
+            },
+            {
+              "label": "第一批硕博连读现场申请及材料提交",
+              "source": {
+                "title": "南开大学医学院2027年硕博连读招生录取细则",
+                "url": "https://medical.nankai.edu.cn/2026/1106/c28585a606149/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-11-12T08:30:00+08:00",
+              "end": "2026-11-12T11:30:00+08:00",
+              "kind": "materials",
+              "note": "按医学院当批通知携带纸质材料，并将考核审批表电子版发至指定邮箱。"
+            },
+            {
+              "label": "第一批硕博连读报名问卷提交",
+              "source": {
+                "title": "南开大学医学院2027年硕博连读招生录取细则",
+                "url": "https://medical.nankai.edu.cn/2026/1106/c28585a606149/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "end": "2026-11-12T14:00:00+08:00",
+              "kind": "materials",
+              "note": "已按通知完成报名并取得博导签字者须填写指定问卷。"
+            },
+            {
+              "label": "硕博连读拟接收结果公示",
+              "source": {
+                "title": "南开大学医学院2027年硕博连读招生录取细则",
+                "url": "https://medical.nankai.edu.cn/2026/1106/c28585a606149/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "kind": "review",
+              "note": "研招办审核后在医学院网站公示 10 日。"
+            },
+            {
+              "label": "两批硕博连读拟录取考生报名材料提交",
+              "source": {
+                "title": "南开大学医学院2027年硕博连读招生录取细则",
+                "url": "https://medical.nankai.edu.cn/2026/1106/c28585a606149/page.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "end": "2027-05-21",
+              "kind": "materials",
+              "note": "按学院细则在 5 月 21 日前向接收学院研究生办公室提交。"
             }
           ],
           "source": {
@@ -16620,6 +16811,95 @@
               },
               "end": "2027-04-22",
               "kind": "materials"
+            },
+            {
+              "label": "第一批硕博连读拟录取考生研招网报名及缴费",
+              "source": {
+                "title": "南开大学卓越工程师学院2027年硕博连读招生录取细则",
+                "url": "https://cee.nankai.edu.cn/2026/1109/c37052a606296/page.htm",
+                "publishedAt": "2026-11-09"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-15",
+              "kind": "system",
+              "note": "适用于通过第一批考核的拟录取考生。在研招网填报、上传电子照片并网上缴纳 140 元。"
+            },
+            {
+              "label": "第二批硕博连读拟录取考生研招网报名及缴费",
+              "source": {
+                "title": "南开大学卓越工程师学院2027年硕博连读招生录取细则",
+                "url": "https://cee.nankai.edu.cn/2026/1109/c37052a606296/page.htm",
+                "publishedAt": "2026-11-09"
+              },
+              "start": "2027-05-20",
+              "end": "2027-05-23",
+              "kind": "system",
+              "note": "适用于通过第二批考核的拟录取考生。在研招网填报、上传电子照片并网上缴纳 140 元。"
+            },
+            {
+              "label": "第一批硕博连读纸质及电子材料提交",
+              "source": {
+                "title": "南开大学卓越工程师学院2027年硕博连读招生录取细则",
+                "url": "https://cee.nankai.edu.cn/2026/1109/c37052a606296/page.htm",
+                "publishedAt": "2026-11-09"
+              },
+              "end": "2026-11-17",
+              "kind": "materials",
+              "note": "纸质四项材料交八里台校区主楼 543 室，电子五项材料合并为一个 PDF 按通知发送。"
+            },
+            {
+              "label": "第一批硕博连读考核完成时限",
+              "source": {
+                "title": "南开大学卓越工程师学院2027年硕博连读招生录取细则",
+                "url": "https://cee.nankai.edu.cn/2026/1109/c37052a606296/page.htm",
+                "publishedAt": "2026-11-09"
+              },
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "具体场次按学院通知，第二批视招生计划安排。"
+            },
+            {
+              "label": "第二批硕博连读纸质及电子材料提交",
+              "source": {
+                "title": "南开大学卓越工程师学院2027年硕博连读招生录取细则",
+                "url": "https://cee.nankai.edu.cn/2026/1109/c37052a606296/page.htm",
+                "publishedAt": "2026-11-09"
+              },
+              "end": "2027-04-22",
+              "kind": "materials",
+              "note": "纸质四项材料交八里台校区主楼 543 室，电子五项材料合并为一个 PDF 按通知发送。"
+            },
+            {
+              "label": "第二批硕博连读考核完成时限",
+              "source": {
+                "title": "南开大学卓越工程师学院2027年硕博连读招生录取细则",
+                "url": "https://cee.nankai.edu.cn/2026/1109/c37052a606296/page.htm",
+                "publishedAt": "2026-11-09"
+              },
+              "end": "2027-05-20",
+              "kind": "review",
+              "note": "具体场次按学院通知，第二批视招生计划安排。"
+            },
+            {
+              "label": "两批硕博连读拟录取考生报名材料提交",
+              "source": {
+                "title": "南开大学卓越工程师学院2027年硕博连读招生录取细则",
+                "url": "https://cee.nankai.edu.cn/2026/1109/c37052a606296/page.htm",
+                "publishedAt": "2026-11-09"
+              },
+              "end": "2027-05-20",
+              "kind": "materials",
+              "note": "按学院细则在 5 月 20 日前向八里台校区主楼 543 室递交。"
+            },
+            {
+              "label": "硕博连读拟接收结果公示",
+              "source": {
+                "title": "南开大学卓越工程师学院2027年硕博连读招生录取细则",
+                "url": "https://cee.nankai.edu.cn/2026/1109/c37052a606296/page.htm",
+                "publishedAt": "2026-11-09"
+              },
+              "kind": "review",
+              "note": "研招办审核后在学院网站公示不少于 10 个工作日。"
             }
           ],
           "source": {
@@ -16894,6 +17174,51 @@
               "kind": "review",
               "note": "下午场次以各组现场通知为准。",
               "tentative": true
+            },
+            {
+              "label": "第一批硕博连读拟录取考生研招网报名及缴费",
+              "source": {
+                "title": "南开大学历史学院2027年硕博连读招生录取细则",
+                "url": "https://history.nankai.edu.cn/2026/1116/c16064a606826/page.htm",
+                "publishedAt": "2026-11-16"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-15",
+              "kind": "system",
+              "note": "适用于通过第一批考核的拟录取考生。在研招网填报、上传电子照片并网上缴纳 140 元。"
+            },
+            {
+              "label": "第二批硕博连读拟录取考生研招网报名及缴费",
+              "source": {
+                "title": "南开大学历史学院2027年硕博连读招生录取细则",
+                "url": "https://history.nankai.edu.cn/2026/1116/c16064a606826/page.htm",
+                "publishedAt": "2026-11-16"
+              },
+              "start": "2027-05-20",
+              "end": "2027-05-23",
+              "kind": "system",
+              "note": "适用于通过第二批考核的拟录取考生。在研招网填报、上传电子照片并网上缴纳 140 元。"
+            },
+            {
+              "label": "第一批硕博连读申请材料提交",
+              "source": {
+                "title": "南开大学历史学院2027年硕博连读招生录取细则",
+                "url": "https://history.nankai.edu.cn/2026/1116/c16064a606826/page.htm",
+                "publishedAt": "2026-11-16"
+              },
+              "end": "2026-11-20",
+              "kind": "materials",
+              "note": "电子版按学院通知打包提交 Word 版与带签字的 PDF 扫描件。"
+            },
+            {
+              "label": "硕博连读拟接收结果公示",
+              "source": {
+                "title": "南开大学历史学院2027年硕博连读招生录取细则",
+                "url": "https://history.nankai.edu.cn/2026/1116/c16064a606826/page.htm",
+                "publishedAt": "2026-11-16"
+              },
+              "kind": "review",
+              "note": "研招办审核后在学院网站公示 10 个工作日。"
             }
           ],
           "source": {
@@ -17100,6 +17425,74 @@
               "start": "2026-12-04T14:00:00+08:00",
               "kind": "review",
               "note": "哲学院 323 会议室。"
+            },
+            {
+              "label": "第一批硕博连读拟录取考生研招网报名及缴费",
+              "source": {
+                "title": "南开大学哲学院2027年硕博连读招生录取细则",
+                "url": "https://phil.nankai.edu.cn/2026/1109/c30145a606314/page.htm",
+                "publishedAt": "2026-11-09"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-15",
+              "kind": "system",
+              "note": "适用于通过第一批考核的拟录取考生。在研招网填报、上传电子照片并网上缴纳 140 元。"
+            },
+            {
+              "label": "第二批硕博连读拟录取考生研招网报名及缴费",
+              "source": {
+                "title": "南开大学哲学院2027年硕博连读招生录取细则",
+                "url": "https://phil.nankai.edu.cn/2026/1109/c30145a606314/page.htm",
+                "publishedAt": "2026-11-09"
+              },
+              "start": "2027-05-20",
+              "end": "2027-05-23",
+              "kind": "system",
+              "note": "适用于通过第二批考核的拟录取考生。在研招网填报、上传电子照片并网上缴纳 140 元。"
+            },
+            {
+              "label": "第一批硕博连读申请材料提交",
+              "source": {
+                "title": "南开大学哲学院2027年硕博连读招生录取细则",
+                "url": "https://phil.nankai.edu.cn/2026/1109/c30145a606314/page.htm",
+                "publishedAt": "2026-11-09"
+              },
+              "end": "2026-11-15",
+              "kind": "materials"
+            },
+            {
+              "label": "第一批硕博连读考核",
+              "source": {
+                "title": "南开大学哲学院2027年硕博连读招生录取细则",
+                "url": "https://phil.nankai.edu.cn/2026/1109/c30145a606314/page.htm",
+                "publishedAt": "2026-11-09"
+              },
+              "start": "2026-12-01",
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "具体场次由学院通知。"
+            },
+            {
+              "label": "第二批硕博连读申请材料提交",
+              "source": {
+                "title": "南开大学哲学院2027年硕博连读招生录取细则",
+                "url": "https://phil.nankai.edu.cn/2026/1109/c30145a606314/page.htm",
+                "publishedAt": "2026-11-09"
+              },
+              "end": "2027-04-15",
+              "kind": "materials"
+            },
+            {
+              "label": "第二批硕博连读考核",
+              "source": {
+                "title": "南开大学哲学院2027年硕博连读招生录取细则",
+                "url": "https://phil.nankai.edu.cn/2026/1109/c30145a606314/page.htm",
+                "publishedAt": "2026-11-09"
+              },
+              "start": "2027-05-06",
+              "end": "2027-05-20",
+              "kind": "review",
+              "note": "具体场次由学院通知。"
             }
           ],
           "source": {
@@ -17527,6 +17920,98 @@
               },
               "start": "2026-12-12T08:30:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "第一批硕博连读拟录取考生研招网报名及缴费",
+              "source": {
+                "title": "南开大学马克思主义学院2027年硕博连读招生录取细则",
+                "url": "https://cz.nankai.edu.cn/2026/1111/c22738a606423/page.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-15",
+              "kind": "system",
+              "note": "适用于通过第一批考核的拟录取考生。在研招网填报、上传电子照片并按要求网上缴费。"
+            },
+            {
+              "label": "第二批硕博连读拟录取考生研招网报名及缴费",
+              "source": {
+                "title": "南开大学马克思主义学院2027年硕博连读招生录取细则",
+                "url": "https://cz.nankai.edu.cn/2026/1111/c22738a606423/page.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "start": "2027-05-20",
+              "end": "2027-05-23",
+              "kind": "system",
+              "note": "适用于通过第二批考核的拟录取考生。在研招网填报、上传电子照片并按要求网上缴费。"
+            },
+            {
+              "label": "第一批硕博连读校内申请及材料提交",
+              "source": {
+                "title": "南开大学马克思主义学院2027年硕博连读招生录取细则",
+                "url": "https://cz.nankai.edu.cn/2026/1111/c22738a606423/page.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "start": "2026-11-10",
+              "end": "2026-11-20",
+              "kind": "materials",
+              "note": "按学院通知发电子版并将纸质版交 207 办公室。"
+            },
+            {
+              "label": "第一批硕博连读考核完成及通过考核名单公示",
+              "source": {
+                "title": "南开大学马克思主义学院2027年硕博连读招生录取细则",
+                "url": "https://cz.nankai.edu.cn/2026/1111/c22738a606423/page.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "具体考核场次由考核小组通知。"
+            },
+            {
+              "label": "第一批硕博连读拟录取考生纸质及电子材料提交",
+              "source": {
+                "title": "南开大学马克思主义学院2027年硕博连读招生录取细则",
+                "url": "https://cz.nankai.edu.cn/2026/1111/c22738a606423/page.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "end": "2026-12-15",
+              "kind": "materials",
+              "note": "按学院细则提交报名材料，纸质版交 207 办公室。"
+            },
+            {
+              "label": "第二批硕博连读校内申请及材料提交",
+              "source": {
+                "title": "南开大学马克思主义学院2027年硕博连读招生录取细则",
+                "url": "https://cz.nankai.edu.cn/2026/1111/c22738a606423/page.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "start": "2027-04-10",
+              "end": "2027-04-20",
+              "kind": "materials",
+              "note": "按学院通知发电子版并将纸质版交 207 办公室。"
+            },
+            {
+              "label": "第二批硕博连读考核完成及通过考核名单公示",
+              "source": {
+                "title": "南开大学马克思主义学院2027年硕博连读招生录取细则",
+                "url": "https://cz.nankai.edu.cn/2026/1111/c22738a606423/page.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "end": "2027-05-20",
+              "kind": "review",
+              "note": "具体考核场次由考核小组通知。"
+            },
+            {
+              "label": "第二批硕博连读拟录取考生纸质及电子材料提交",
+              "source": {
+                "title": "南开大学马克思主义学院2027年硕博连读招生录取细则",
+                "url": "https://cz.nankai.edu.cn/2026/1111/c22738a606423/page.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "end": "2027-05-23",
+              "kind": "materials",
+              "note": "按学院细则提交报名材料，纸质版交 207 办公室。"
             }
           ],
           "source": {
