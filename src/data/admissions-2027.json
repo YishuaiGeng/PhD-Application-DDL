@@ -53331,6 +53331,38 @@
           },
           "kind": "materials",
           "note": "在对应批次网报期间提交电子材料。存档纸件按正式录取后的入学要求现场提交。"
+        },
+        {
+          "label": "本科直博研招网填报志愿",
+          "source": {
+            "title": "研招网 2027 年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "全国系统填报时段。东北大学考生同时按学校和学院安排完成预报名及考核。"
+        },
+        {
+          "label": "本科直博研招网待录取确认",
+          "source": {
+            "title": "东北大学2027年接收优秀应届本科毕业生直接攻读博士研究生工作办法",
+            "url": "https://yz.neu.edu.cn/2026/0721/c5945a458216/page.htm",
+            "publishedAt": "2026-07-21"
+          },
+          "kind": "system",
+          "note": "学校审核合格后，按院系通知在研招网推免服务系统确认待录取。"
+        },
+        {
+          "label": "定向就业博士报名及考核批次预告",
+          "source": {
+            "title": "东北大学2027年博士研究生招生考试报名须知",
+            "url": "https://yz.neu.edu.cn/2026/1103/c5945a482143/page.htm",
+            "publishedAt": "2026-11-04"
+          },
+          "kind": "system",
+          "note": "学校计划在普通招考第二批受理定向就业考生，含少数民族高层次骨干、对口支援西部高校、高校思政课教师马克思主义理论博士等专项。",
+          "tentative": true
         }
       ],
       "departments": [
@@ -97250,6 +97282,48 @@
           "start": "2026-11-20T08:00:00+08:00",
           "end": "2026-12-10T22:00:00+08:00",
           "note": "专项章程要求先完成研招网骨干计划资格审核，再网报并在线缴纳 200 元。该网报公告对应招生单位 10054。"
+        },
+        {
+          "label": "2027 年博士招生专业目录",
+          "source": {
+            "title": "华北电力大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.ncepu.edu.cn/zsxx/yjszsjz/fcc09a0f4ffa4940baf5a4d9b561976e.htm"
+          },
+          "kind": "system",
+          "note": "校方公布学术学位、专业学位和中国电力科学研究院联合培养目录。"
+        },
+        {
+          "label": "第一批招生录取完成预告",
+          "source": {
+            "title": "华北电力大学2027年博士研究生招生章程",
+            "url": "https://yjsy.ncepu.edu.cn/zsxx/yjszsjz/8de12fbb1e9c49bcaa84cb6de72ca797.htm",
+            "publishedAt": "2026-11-18"
+          },
+          "kind": "review",
+          "note": "章程预计于 2027 年 1 月完成第一批招生录取。",
+          "tentative": true
+        },
+        {
+          "label": "第二批部分专业报名预告",
+          "source": {
+            "title": "华北电力大学2027年博士研究生招生章程",
+            "url": "https://yjsy.ncepu.edu.cn/zsxx/yjszsjz/8de12fbb1e9c49bcaa84cb6de72ca797.htm",
+            "publishedAt": "2026-11-18"
+          },
+          "kind": "system",
+          "note": "章程预计于 2027 年 3 月左右开放部分专业的第二批报名，范围取决于招生计划及录取情况。",
+          "tentative": true
+        },
+        {
+          "label": "中国电力科学研究院联培博士研招网报名",
+          "source": {
+            "title": "华北电力大学2027年招收博士研究生网上报名公告",
+            "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm",
+            "publishedAt": "2026-11-18"
+          },
+          "start": "2026-11-20T08:00:00+08:00",
+          "end": "2026-12-10T22:00:00+08:00",
+          "note": "招生单位 10054。报考电气与电子工程学院电气工程专业时选择带联合培养备注的导师。"
         }
       ],
       "departments": [
@@ -97347,6 +97421,42 @@
               "end": "2026-12-11",
               "kind": "materials",
               "note": "学院须在 12 月 11 日（含）前收到。现场交件与邮寄任选一种。"
+            },
+            {
+              "label": "中国电力科学研究院联培博士招生专业",
+              "source": {
+                "title": "华北电力大学与中国电力科学研究院2027年联合培养博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/555ad2f5b4a041908d9086e0fa6e76a5.pdf"
+              },
+              "kind": "system",
+              "note": "电气与电子工程学院 080800 电气工程，目录计划招收 4 人，由两单位导师共同培养。"
+            },
+            {
+              "label": "中国电力科学研究院联培博士研招网报名",
+              "source": {
+                "title": "华北电力大学2027年招收博士研究生网上报名公告",
+                "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm",
+                "publishedAt": "2026-11-18"
+              },
+              "start": "2026-11-20T08:00:00+08:00",
+              "end": "2026-12-10T22:00:00+08:00",
+              "note": "招生单位 10054。报考电气与电子工程学院电气工程专业时选择带联合培养备注的导师。"
+            },
+            {
+              "label": "2027 年学术学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年学术学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/13c16d29773e4332961eb6ce76b2f4f0.pdf"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "2027 年专业学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年专业学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/14a291bc6cbd4ee7ab0fa1dce4025ca4.pdf"
+              },
+              "kind": "system"
             }
           ],
           "code": "001"
@@ -97432,6 +97542,22 @@
               },
               "kind": "review",
               "note": "研究生院审定后，由学院公布名单，公示不少于 7 日。"
+            },
+            {
+              "label": "2027 年学术学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年学术学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/13c16d29773e4332961eb6ce76b2f4f0.pdf"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "2027 年专业学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年专业学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/14a291bc6cbd4ee7ab0fa1dce4025ca4.pdf"
+              },
+              "kind": "system"
             }
           ],
           "code": "002"
@@ -97528,6 +97654,14 @@
               "end": "2026-12-11",
               "kind": "materials",
               "note": "邮寄限顺丰，以寄出时邮戳为准。可按学院通知现场提交。"
+            },
+            {
+              "label": "2027 年学术学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年学术学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/13c16d29773e4332961eb6ce76b2f4f0.pdf"
+              },
+              "kind": "system"
             }
           ],
           "code": "003"
@@ -97634,6 +97768,22 @@
               },
               "kind": "materials",
               "note": "按序扫描合并为一个 PDF 后发至学院指定邮箱，内容须与纸质件一致。"
+            },
+            {
+              "label": "2027 年学术学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年学术学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/13c16d29773e4332961eb6ce76b2f4f0.pdf"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "2027 年专业学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年专业学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/14a291bc6cbd4ee7ab0fa1dce4025ca4.pdf"
+              },
+              "kind": "system"
             }
           ],
           "code": "004"
@@ -97732,6 +97882,22 @@
               "end": "2026-12-11",
               "kind": "materials",
               "note": "学院须在 12 月 11 日（含）前收到。现场交件与邮寄任选一种。"
+            },
+            {
+              "label": "2027 年学术学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年学术学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/13c16d29773e4332961eb6ce76b2f4f0.pdf"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "2027 年专业学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年专业学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/14a291bc6cbd4ee7ab0fa1dce4025ca4.pdf"
+              },
+              "kind": "system"
             }
           ],
           "code": "005"
@@ -97828,6 +97994,22 @@
               "end": "2026-12-11",
               "kind": "materials",
               "note": "学院须于 12 月 11 日（含）前收到。现场提交与顺丰邮寄任选一种。"
+            },
+            {
+              "label": "2027 年学术学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年学术学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/13c16d29773e4332961eb6ce76b2f4f0.pdf"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "2027 年专业学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年专业学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/14a291bc6cbd4ee7ab0fa1dce4025ca4.pdf"
+              },
+              "kind": "system"
             }
           ],
           "code": "006"
@@ -97912,6 +98094,22 @@
               "end": "2026-12-11",
               "kind": "materials",
               "note": "邮寄限顺丰，以寄出时邮戳为准。可按学院通知现场提交。"
+            },
+            {
+              "label": "2027 年学术学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年学术学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/13c16d29773e4332961eb6ce76b2f4f0.pdf"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "2027 年专业学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年专业学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/14a291bc6cbd4ee7ab0fa1dce4025ca4.pdf"
+              },
+              "kind": "system"
             }
           ],
           "code": "007"
@@ -97997,6 +98195,22 @@
               },
               "kind": "review",
               "note": "研究生院审定后，由学院公布名单，公示不少于 7 日。"
+            },
+            {
+              "label": "2027 年学术学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年学术学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/13c16d29773e4332961eb6ce76b2f4f0.pdf"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "2027 年专业学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年专业学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/14a291bc6cbd4ee7ab0fa1dce4025ca4.pdf"
+              },
+              "kind": "system"
             }
           ],
           "code": "010"
@@ -98095,6 +98309,22 @@
               "end": "2026-12-10",
               "kind": "materials",
               "note": "学院须在 12 月 10 日（含）前收到。现场交件与邮寄任选一种。"
+            },
+            {
+              "label": "2027 年学术学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年学术学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/13c16d29773e4332961eb6ce76b2f4f0.pdf"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "2027 年专业学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年专业学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/14a291bc6cbd4ee7ab0fa1dce4025ca4.pdf"
+              },
+              "kind": "system"
             }
           ],
           "code": "012"
@@ -98180,6 +98410,22 @@
               },
               "kind": "review",
               "note": "研究生院审定后，由学院公布名单，公示不少于 7 日。"
+            },
+            {
+              "label": "2027 年学术学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年学术学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/13c16d29773e4332961eb6ce76b2f4f0.pdf"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "2027 年专业学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年专业学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/14a291bc6cbd4ee7ab0fa1dce4025ca4.pdf"
+              },
+              "kind": "system"
             }
           ],
           "code": "014"
@@ -98265,6 +98511,14 @@
               },
               "kind": "review",
               "note": "研究生院审定后，由学院公布名单，公示不少于 7 日。"
+            },
+            {
+              "label": "2027 年学术学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年学术学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/13c16d29773e4332961eb6ce76b2f4f0.pdf"
+              },
+              "kind": "system"
             }
           ],
           "code": "015"
@@ -98350,6 +98604,22 @@
               },
               "kind": "review",
               "note": "研究生院审定后，由学院公布名单，公示不少于 7 日。"
+            },
+            {
+              "label": "2027 年学术学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年学术学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/13c16d29773e4332961eb6ce76b2f4f0.pdf"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "2027 年专业学位博士招生目录",
+              "source": {
+                "title": "华北电力大学2027年专业学位博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/docs/2026-11/14a291bc6cbd4ee7ab0fa1dce4025ca4.pdf"
+              },
+              "kind": "system"
             }
           ],
           "code": "016"

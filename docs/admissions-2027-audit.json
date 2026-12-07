@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 306,
     "currentListedDepartments": 3518,
     "currentDepartmentsWithDates": 3281,
-    "confirmedRegistrationDeadlines": 3494,
+    "confirmedRegistrationDeadlines": 3496,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -3228,9 +3228,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10145",
         "departmentCount": 14
       },
-      "siteCandidates": 21,
-      "sitesChecked": 28,
-      "verifiedSchoolTimeItems": 9,
+      "siteCandidates": 22,
+      "sitesChecked": 31,
+      "verifiedSchoolTimeItems": 12,
       "verifiedCurrentDepartments": 15,
       "departmentsWithDates": 14,
       "candidateSourceUrls": [
@@ -3254,13 +3254,14 @@
         "https://yz.neu.edu.cn/2026/1103/c5945a482148/page.htm",
         "https://yz.neu.edu.cn/_upload/article/files/4a/c1/a18ed9804069b36d460ba9896613/783007ed-0f94-4e02-a0e5-fcde2fc5f641.pdf",
         "http://www.wfxy.neu.edu.cn/2026/1113/c449a482875/page.htm",
-        "http://sc.neu.edu.cn/2026/1113/c144a482877/page.htm"
+        "http://sc.neu.edu.cn/2026/1113/c144a482877/page.htm",
+        "https://yz.chsi.com.cn/tm/"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368037.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "补录文法学院、软件学院 11 月 18 日“双优行动”综合考核日程，实际考核场次以准考证为准。"
+      "reviewNote": "补录文法学院、软件学院 11 月 18 日“双优行动”综合考核日程，实际考核场次以准考证为准。 补核普通批次定向就业考生适用范围，以及本科直博研招网志愿填报和待录取确认。"
     },
     {
       "slug": "cn-135",
@@ -9539,7 +9540,7 @@
         "departmentCount": 0
       },
       "siteCandidates": 0,
-      "sitesChecked": 12,
+      "sitesChecked": 16,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -9547,7 +9548,9 @@
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367976.dhtml",
         "pagesChecked": 3
       },
-      "candidateSourceUrls": []
+      "candidateSourceUrls": [],
+      "schoolAdmissionsIndex": "http://gs.ncepu.edu.cn/",
+      "reviewNote": "研招网保定招生单位代码 10079 的公开博士目录仍无院系。已核对目前发布的 2027 年华北电力大学网报公告，公告使用北京校部代码 10054，并要求向北京校部院系送交或邮寄材料。保定校区当年招生安排待核实。"
     },
     {
       "slug": "cn-592",
@@ -9916,9 +9919,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10054",
         "departmentCount": 12
       },
-      "siteCandidates": 18,
-      "sitesChecked": 21,
-      "verifiedSchoolTimeItems": 8,
+      "siteCandidates": 22,
+      "sitesChecked": 27,
+      "verifiedSchoolTimeItems": 12,
       "verifiedCurrentDepartments": 12,
       "departmentsWithDates": 12,
       "candidateSourceUrls": [
@@ -9939,13 +9942,17 @@
         "https://thermal.ncepu.edu.cn/zspy/yjszspy/8ea678bce1314826b2ac8cac8ad97295.htm",
         "https://xnyxy.ncepu.edu.cn/zspy/bsszs/xgtz/727455bb4fe9476183502ec82cd8d197.htm",
         "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/8c09bed1dd6741068a0ca145504b61fa.htm",
-        "https://yjsy.ncepu.edu.cn/zsxx/yjszsjz/568db32691e54d609c97eb55202d2a19.htm"
+        "https://yjsy.ncepu.edu.cn/zsxx/yjszsjz/568db32691e54d609c97eb55202d2a19.htm",
+        "https://yjsy.ncepu.edu.cn/docs/2026-11/13c16d29773e4332961eb6ce76b2f4f0.pdf",
+        "https://yjsy.ncepu.edu.cn/docs/2026-11/14a291bc6cbd4ee7ab0fa1dce4025ca4.pdf",
+        "https://yjsy.ncepu.edu.cn/docs/2026-11/555ad2f5b4a041908d9086e0fa6e76a5.pdf",
+        "https://yjsy.ncepu.edu.cn/zsxx/yjszsjz/8de12fbb1e9c49bcaa84cb6de72ca797.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367935.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "按华北电力大学研究生院汇总复核北京校部招生单位 10054 的 12 个学院。电气与电子工程、新能源及水利与水电工程学院明确现场时段，水利与水电工程学院申请考核材料 12 月 10 日前送达。其余所列院系按各自细则保留邮戳、送达和电子材料要求。独立复试日期待后续通知。 按骨干计划章程和网报公告核实北京校部招生单位 10054 的克拉玛依专项研招网报名及缴费时间。"
+      "reviewNote": "按华北电力大学研究生院汇总复核北京校部招生单位 10054 的 12 个学院。电气与电子工程、新能源及水利与水电工程学院明确现场时段，水利与水电工程学院申请考核材料 12 月 10 日前送达。其余所列院系按各自细则保留邮戳、送达和电子材料要求。独立复试日期待后续通知。 按骨干计划章程和网报公告核实北京校部招生单位 10054 的克拉玛依专项研招网报名及缴费时间。 用 2027 年学术学位、专业学位及联合培养正式目录复核 12 个招生单位。补录中国电力科学研究院联培电气工程博士报名、首批预计录取月份和第二批报名预告。"
     },
     {
       "slug": "cn-832",
@@ -10570,7 +10577,7 @@
         "state": "unmatched"
       },
       "siteCandidates": 0,
-      "sitesChecked": 13,
+      "sitesChecked": 17,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -10578,7 +10585,8 @@
         "status": "notMatched"
       },
       "candidateSourceUrls": [],
-      "reviewNote": "研招网未匹配到分校独立招生条目，东北大学以 10145 在研招网列出目录。分校适用的当年批次和招生院系待核实。"
+      "reviewNote": "研招网未匹配到分校独立招生条目，东北大学以 10145 在研招网列出目录。分校适用的当年批次和招生院系待核实。 秦皇岛分院官网确认与东北大学共享博士学位点，分院博士招生栏目目前最新章程为 2026 年。已复查东北大学当年校级目录与报名须知，分校当年的博士报考批次及对应院系待核实。",
+      "schoolAdmissionsIndex": "https://graduate.neuq.edu.cn/zsxx/bszs.htm"
     },
     {
       "slug": "cn-1457",
