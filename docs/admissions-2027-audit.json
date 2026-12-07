@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-06",
+  "checkedOn": "2026-12-07",
   "admissionYear": 2027,
   "chsiCatalogYear": 2026,
   "chsiDirectory": "https://yz.chsi.com.cn/bsmlcx/",
@@ -9,7 +9,7 @@
     "chsiListedDepartments": 5321,
     "schoolsWithCurrentRecords": 300,
     "schoolsWithCurrentDates": 295,
-    "schoolsWithOfficialCandidates": 299,
+    "schoolsWithOfficialCandidates": 302,
     "currentListedDepartments": 3415,
     "currentDepartmentsWithDates": 2864,
     "confirmedRegistrationDeadlines": 3207,
@@ -1128,7 +1128,7 @@
         "departmentCount": 25
       },
       "siteCandidates": 4,
-      "sitesChecked": 9,
+      "sitesChecked": 18,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -1198,7 +1198,7 @@
         "departmentCount": 14
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 17,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -1238,7 +1238,7 @@
         "departmentCount": 9
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 17,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -1493,7 +1493,7 @@
         "departmentCount": 6
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -1557,7 +1557,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -1575,7 +1575,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -1616,7 +1616,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -1634,7 +1634,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 13,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3113,7 +3113,7 @@
         "departmentCount": 15
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3131,7 +3131,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 13,
+      "sitesChecked": 47,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3310,7 +3310,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 36,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3328,7 +3328,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 14,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3519,7 +3519,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 19,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3588,7 +3588,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3840,7 +3840,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 16,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3907,7 +3907,7 @@
         "departmentCount": 12
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -3925,7 +3925,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4014,7 +4014,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 20,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4059,7 +4059,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4177,7 +4177,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4195,7 +4195,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4260,7 +4260,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 9,
+      "sitesChecked": 17,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4415,14 +4415,15 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368477.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "本轮复查所尝试的学校公开入口暂未取得页面。研招网公开院校页面已复查，2027 年考生报名和院系时点待核实。"
     },
     {
       "slug": "cn-232",
@@ -4433,14 +4434,15 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368481.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "本轮复查所尝试的学校公开入口暂未取得页面。研招网公开院校页面已复查，2027 年考生报名和院系时点待核实。"
     },
     {
       "slug": "cn-233",
@@ -4505,7 +4507,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 14,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4523,7 +4525,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 14,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4699,7 +4701,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4744,7 +4746,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 19,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4818,7 +4820,7 @@
         "departmentCount": 17
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4881,7 +4883,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4929,7 +4931,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 9,
+      "sitesChecked": 17,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4969,7 +4971,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 15,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5012,7 +5014,7 @@
         "departmentCount": 17
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5030,7 +5032,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 15,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5048,7 +5050,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 16,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5066,7 +5068,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 20,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5108,7 +5110,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 13,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5355,7 +5357,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5399,7 +5401,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 9,
+      "sitesChecked": 16,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5439,7 +5441,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5503,7 +5505,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 6,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5588,7 +5590,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 18,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5634,7 +5636,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 13,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5652,7 +5654,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 12,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5770,7 +5772,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 15,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5881,14 +5883,15 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 12,
+      "sitesChecked": 28,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368232.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "本轮复查所尝试的学校公开入口暂未取得页面。研招网公开院校页面已复查，2027 年考生报名和院系时点待核实。"
     },
     {
       "slug": "cn-336",
@@ -5899,7 +5902,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 18,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -5983,7 +5986,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -6027,7 +6030,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 13,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -6222,7 +6225,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 19,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -6282,15 +6285,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10694",
         "departmentCount": 5
       },
-      "siteCandidates": 0,
-      "sitesChecked": 4,
+      "siteCandidates": 2,
+      "sitesChecked": 12,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368521.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjszs.utibet.edu.cn/bszs.htm",
+        "https://yjszs.utibet.edu.cn/info/1006/1634.htm"
+      ],
+      "reviewNote": "学校博士招生栏目最新章程为 2026 年。2027 年推免拟录取公示标题包含直博，当前可核材料未提供博士报名时间或分院系考核安排。"
     },
     {
       "slug": "cn-365",
@@ -6301,7 +6309,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 5,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -6368,7 +6376,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 12,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -6407,7 +6415,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -6452,7 +6460,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 17,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -6470,7 +6478,7 @@
         "departmentCount": 11
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 2,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -6561,7 +6569,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -6579,7 +6587,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -6669,7 +6677,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7112,7 +7120,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7176,7 +7184,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 9,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7217,7 +7225,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 16,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7258,7 +7266,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 12,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7276,7 +7284,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 13,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7294,7 +7302,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 9,
+      "sitesChecked": 14,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7312,7 +7320,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 12,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7330,7 +7338,7 @@
         "departmentCount": 6
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7398,7 +7406,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 12,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7416,7 +7424,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 18,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7532,7 +7540,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 23,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7633,7 +7641,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7742,7 +7750,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 15,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7782,7 +7790,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 2,
+      "sitesChecked": 3,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7800,7 +7808,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 20,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7818,7 +7826,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7862,14 +7870,15 @@
         "departmentCount": 21
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 8,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368593.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "本轮复查所尝试的学校公开入口暂未取得页面。研招网公开院校页面已复查，2027 年考生报名和院系时点待核实。"
     },
     {
       "slug": "cn-498",
@@ -7926,7 +7935,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 9,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -7991,7 +8000,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 12,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8096,7 +8105,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8114,7 +8123,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 19,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8132,7 +8141,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8175,7 +8184,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 17,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8216,7 +8225,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8256,7 +8265,7 @@
         "departmentCount": 6
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 19,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8274,7 +8283,7 @@
         "departmentCount": 3
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 19,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8292,7 +8301,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 14,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8395,7 +8404,7 @@
         "departmentCount": 5
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 16,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8459,7 +8468,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 2,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8500,7 +8509,7 @@
         "departmentCount": 12
       },
       "siteCandidates": 0,
-      "sitesChecked": 12,
+      "sitesChecked": 60,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8518,7 +8527,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 14,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8560,7 +8569,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 9,
+      "sitesChecked": 18,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8604,7 +8613,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 5,
+      "sitesChecked": 44,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8623,7 +8632,7 @@
         "departmentCount": 0
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 17,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8794,7 +8803,7 @@
         "departmentCount": 15
       },
       "siteCandidates": 0,
-      "sitesChecked": 1,
+      "sitesChecked": 2,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8837,7 +8846,7 @@
         "departmentCount": 2
       },
       "siteCandidates": 0,
-      "sitesChecked": 4,
+      "sitesChecked": 7,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8899,15 +8908,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10012",
         "departmentCount": 4
       },
-      "siteCandidates": 0,
-      "sitesChecked": 5,
+      "siteCandidates": 1,
+      "sitesChecked": 17,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367889.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjszs.bift.edu.cn/tp/zs/login/toLogin/bs"
+      ],
+      "reviewNote": "校方公开登录页标注 2027 年，页面仅提供登录。研究生院公开的博士简章及专业目录仍为 2026 年，2027 年考生报名时间和院系安排待核实。"
     },
     {
       "slug": "cn-569",
@@ -8966,7 +8979,7 @@
         "departmentCount": 9
       },
       "siteCandidates": 0,
-      "sitesChecked": 7,
+      "sitesChecked": 14,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -9037,7 +9050,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -9152,7 +9165,7 @@
         "departmentCount": 0
       },
       "siteCandidates": 0,
-      "sitesChecked": 11,
+      "sitesChecked": 12,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -9290,7 +9303,7 @@
         "departmentCount": 13
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -9331,15 +9344,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10076",
         "departmentCount": 1
       },
-      "siteCandidates": 0,
-      "sitesChecked": 6,
+      "siteCandidates": 1,
+      "sitesChecked": 14,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367975.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yanjs.hebeu.edu.cn/info/1088/12353.htm"
+      ],
+      "reviewNote": "2027 年公告所列 12 月 2 日和 12 月 10 日为博士生导师招生资格审核节点。考生报名日期和院系安排待核实。"
     },
     {
       "slug": "cn-607",
@@ -9373,7 +9390,7 @@
         "departmentCount": 18
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -9417,7 +9434,7 @@
         "departmentCount": 10
       },
       "siteCandidates": 0,
-      "sitesChecked": 9,
+      "sitesChecked": 16,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -9646,7 +9663,7 @@
         "departmentCount": 8
       },
       "siteCandidates": 0,
-      "sitesChecked": 9,
+      "sitesChecked": 10,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -9710,7 +9727,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 6,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -9962,7 +9979,7 @@
         "departmentCount": 7
       },
       "siteCandidates": 0,
-      "sitesChecked": 10,
+      "sitesChecked": 16,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -10026,7 +10043,7 @@
         "departmentCount": 1
       },
       "siteCandidates": 0,
-      "sitesChecked": 3,
+      "sitesChecked": 4,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -10094,7 +10111,7 @@
         "departmentCount": 4
       },
       "siteCandidates": 0,
-      "sitesChecked": 8,
+      "sitesChecked": 26,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -10125,14 +10142,15 @@
         "state": "unmatched"
       },
       "siteCandidates": 0,
-      "sitesChecked": 12,
+      "sitesChecked": 13,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "status": "notMatched"
       },
-      "candidateSourceUrls": []
+      "candidateSourceUrls": [],
+      "reviewNote": "研招网未匹配到分校独立招生条目，东北大学以 10145 在研招网列出目录。分校适用的当年批次和招生院系待核实。"
     },
     {
       "slug": "cn-1457",
