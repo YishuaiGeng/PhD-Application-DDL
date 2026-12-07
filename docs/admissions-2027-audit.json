@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 300,
     "schoolsWithOfficialCandidates": 305,
     "currentListedDepartments": 3428,
-    "currentDepartmentsWithDates": 3199,
-    "confirmedRegistrationDeadlines": 3387,
+    "currentDepartmentsWithDates": 3200,
+    "confirmedRegistrationDeadlines": 3386,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -622,11 +622,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10006",
         "departmentCount": 31
       },
-      "siteCandidates": 38,
-      "sitesChecked": 196,
+      "siteCandidates": 42,
+      "sitesChecked": 202,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 32,
-      "departmentsWithDates": 21,
+      "departmentsWithDates": 22,
       "candidateSourceUrls": [
         "https://yzb.buaa.edu.cn/info/1036/3677.htm",
         "https://iai.buaa.edu.cn/info/1168/2032.htm",
@@ -665,7 +665,11 @@
         "https://ic.buaa.edu.cn/info/1025/4631.htm",
         "https://ic.buaa.edu.cn/info/1025/4645.htm",
         "https://ic.buaa.edu.cn/info/1025/4648.htm",
-        "https://ic.buaa.edu.cn/info/1025/4666.htm"
+        "https://ic.buaa.edu.cn/info/1025/4666.htm",
+        "https://piqs.buaa.edu.cn/info/1038/2735.htm",
+        "https://piqs.buaa.edu.cn/info/1038/2737.htm",
+        "https://piqs.buaa.edu.cn/info/1038/2744.htm",
+        "https://yzb.buaa.edu.cn/info/1036/3691.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367883.dhtml",
@@ -685,7 +689,7 @@
           }
         ]
       },
-      "reviewNote": "补录外国语学院申请考核三个独立时限，以及集成电路科学与工程学院首批、085403 集成电路工程第二批和国家急需学科专业计划的本科直博日程。首批复试以更新后的院系通知为准。"
+      "reviewNote": "复查北航 12 月 6 日校级汇总及院系原文，补齐大科学装置研究院本科直博复试确认、报到、开考和公示，以及网络空间安全学院考核名单预计公布、纸质材料和缴费要求。材料科学与工程学院方案已公布，报名和考核日待学院通知。"
     },
     {
       "slug": "cn-48",
