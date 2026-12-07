@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 304,
     "schoolsWithCurrentDates": 301,
     "schoolsWithOfficialCandidates": 306,
-    "currentListedDepartments": 3518,
-    "currentDepartmentsWithDates": 3281,
-    "confirmedRegistrationDeadlines": 3496,
+    "currentListedDepartments": 3519,
+    "currentDepartmentsWithDates": 3282,
+    "confirmedRegistrationDeadlines": 3497,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -706,9 +706,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10013",
         "departmentCount": 12
       },
-      "siteCandidates": 3,
-      "sitesChecked": 8,
-      "verifiedSchoolTimeItems": 6,
+      "siteCandidates": 4,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 9,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "chsiProfile": {
@@ -718,9 +718,10 @@
       "candidateSourceUrls": [
         "https://www.lingboyan.com/academicinfo-2-6638",
         "https://yzfs.bupt.edu.cn/DoctorKh/SigninQj.aspx",
-        "https://yzfs.bupt.edu.cn/DoctorKh/ApplyBmxz.aspx?pc=1"
+        "https://yzfs.bupt.edu.cn/DoctorKh/ApplyBmxz.aspx?pc=1",
+        "https://zsc.bupt.edu.cn/info/1016/1273.htm"
       ],
-      "reviewNote": "秋季报名系统公开报考流程确认卓越工程师学院仅招收低空技术与工程全日制博士生，网报缴费 200 元，心理测试按学院要求进行。秋、春批具体日期仍以所列预告和转载为依据，其他招生院系待核实。"
+      "reviewNote": "秋季报名系统公开报考流程确认卓越工程师学院仅招收低空技术与工程全日制博士生，网报缴费 200 元，心理测试按学院要求进行。秋、春批具体日期仍以所列预告和转载为依据，其他招生院系待核实。 从北邮招生网取得 2027 年正式章程，改用官方链接。网报期依原文标为拟定，纸质材料保留章程规定的截止日期。官方招生专业目录和部分学院公告访问受限，完整院系及考核日期待核实。"
     },
     {
       "slug": "cn-49",
@@ -4363,9 +4364,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10152",
         "departmentCount": 4
       },
-      "siteCandidates": 2,
-      "sitesChecked": 6,
-      "verifiedSchoolTimeItems": 13,
+      "siteCandidates": 5,
+      "sitesChecked": 9,
+      "verifiedSchoolTimeItems": 16,
       "verifiedCurrentDepartments": 4,
       "departmentsWithDates": 4,
       "chsiProfile": {
@@ -4374,9 +4375,12 @@
       },
       "candidateSourceUrls": [
         "http://yjs.dep.dlpu.edu.cn/6/2429.html",
-        "http://yjs.dep.dlpu.edu.cn/Upload/file/20261104/eb2e8498-7d10-4c3d-94fd-3ae143e34221.xlsx"
+        "http://yjs.dep.dlpu.edu.cn/Upload/file/20261104/eb2e8498-7d10-4c3d-94fd-3ae143e34221.xlsx",
+        "http://yjs.dep.dlpu.edu.cn/6/2398.html",
+        "http://yjs.dep.dlpu.edu.cn/6/2400.html",
+        "https://yz.chsi.com.cn/tm/"
       ],
-      "reviewNote": "2027 年章程及专业目录确认三批申请考核和硕博连读安排。章程按四个学科方向列接收材料点，结合研招网 2026 年目录对应到四个学院，2027 年院系代码待研招网目录更新后复核。"
+      "reviewNote": "2027 年章程及专业目录确认三批申请考核和硕博连读安排。章程按四个学科方向列接收材料点，结合研招网 2026 年目录对应到四个学院，2027 年院系代码待研招网目录更新后复核。 补核校级推免办法和直博专业，将研招网填报及复试流程补录到四个招生院系。"
     },
     {
       "slug": "cn-212",
@@ -9390,24 +9394,25 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10023",
         "departmentCount": 1
       },
-      "siteCandidates": 6,
-      "sitesChecked": 20,
+      "siteCandidates": 7,
+      "sitesChecked": 21,
       "verifiedSchoolTimeItems": 14,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "candidateSourceUrls": [
         "https://graduate.pumc.edu.cn/zsw/info/1013/2301.htm",
         "https://graduate.pumc.edu.cn/zsw/info/1013/2302.htm",
         "https://graduate.pumc.edu.cn/zsw/info/1013/2304.htm",
         "https://graduate.pumc.edu.cn/zsw/info/1013/2306.htm",
         "https://graduate.pumc.edu.cn/zsw/info/1013/2309.htm",
-        "https://graduate.pumc.edu.cn/zsw/info/1005/2277.htm"
+        "https://graduate.pumc.edu.cn/zsw/info/1005/2277.htm",
+        "https://cibr.ac.cn/detail/cibrPersonneladmissions/2d43061fc3f84bb59df9f059d4d5a622"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367867.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "核对校级本科直博简章和研招网报名日期。推免直博及申请考核目录附件需验证码，完整培养单位名单和独立场次仍待核实。"
+      "reviewNote": "核对校级本科直博简章和研招网报名日期。推免直博及申请考核目录附件需验证码，完整培养单位名单和独立场次仍待核实。 根据脑和类脑学院官网公告确认招生单位代码 045 和神经生物学专业，补录同步问卷、学院邮箱和校级系统提交要求。"
     },
     {
       "slug": "cn-575",

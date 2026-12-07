@@ -93746,7 +93746,96 @@
           "note": "入学时向培养单位提交两封由副教授及以上职称专家亲笔签字的推荐信。"
         }
       ],
-      "departments": [],
+      "departments": [
+        {
+          "name": "脑和类脑学院",
+          "windows": [
+            {
+              "label": "神经生物学博士申请考核网报",
+              "source": {
+                "title": "北京协和医学院脑和类脑学院2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/2d43061fc3f84bb59df9f059d4d5a622",
+                "publishedAt": "2026-11-05"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-10T10:00:00+08:00",
+              "note": "在北京协和医学院研究生招生系统办理，网报结束后不能修改。"
+            },
+            {
+              "label": "报名费网上缴纳",
+              "source": {
+                "title": "北京协和医学院脑和类脑学院2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/2d43061fc3f84bb59df9f059d4d5a622",
+                "publishedAt": "2026-11-05"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-10T10:00:00+08:00",
+              "kind": "payment",
+              "note": "在校内系统在线缴费 200 元。"
+            },
+            {
+              "label": "校内系统上传报考材料",
+              "source": {
+                "title": "北京协和医学院脑和类脑学院2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/2d43061fc3f84bb59df9f059d4d5a622",
+                "publishedAt": "2026-11-05"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-10T10:00:00+08:00",
+              "kind": "materials",
+              "note": "按目录顺序汇总为一个不超过 30 MB 的 PDF，上传后检查文件。"
+            },
+            {
+              "label": "向院方填写信息及邮件提交材料",
+              "source": {
+                "title": "北京协和医学院脑和类脑学院2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/2d43061fc3f84bb59df9f059d4d5a622",
+                "publishedAt": "2026-11-05"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-10T10:00:00+08:00",
+              "kind": "materials",
+              "note": "通过公告中的二维码填写申报信息，并将汇总 PDF 发送至公告列出的院方邮箱。"
+            },
+            {
+              "label": "推荐专家发送推荐书扫描件",
+              "source": {
+                "title": "北京协和医学院脑和类脑学院2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/2d43061fc3f84bb59df9f059d4d5a622",
+                "publishedAt": "2026-11-05"
+              },
+              "kind": "materials",
+              "note": "专家使用所在单位官网公示的邮箱发送推荐书扫描件，考生同时按校方要求在系统上传扫描件。"
+            },
+            {
+              "label": "复试前查验纸质材料",
+              "source": {
+                "title": "北京协和医学院脑和类脑学院2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/2d43061fc3f84bb59df9f059d4d5a622",
+                "publishedAt": "2026-11-05"
+              },
+              "kind": "materials",
+              "note": "学院在复试前查验纸质材料。"
+            },
+            {
+              "label": "申请考核复试笔试及面试",
+              "source": {
+                "title": "北京协和医学院脑和类脑学院2027年申请考核制博士研究生招生工作通知",
+                "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/2d43061fc3f84bb59df9f059d4d5a622",
+                "publishedAt": "2026-11-05"
+              },
+              "kind": "review",
+              "note": "具体日程由学院在复试前公布。"
+            }
+          ],
+          "source": {
+            "title": "北京协和医学院脑和类脑学院2027年申请考核制博士研究生招生工作通知",
+            "url": "https://cibr.ac.cn/detail/cibrPersonneladmissions/2d43061fc3f84bb59df9f059d4d5a622",
+            "publishedAt": "2026-11-05"
+          },
+          "code": "045"
+        }
+      ],
       "notice": {
         "title": "北京协和医学院2027年申请考核博士研究生招生简章",
         "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2301.htm"
@@ -136354,50 +136443,79 @@
     },
     "cn-48": {
       "notice": {
-        "title": "北京邮电大学2027年博士申请考核秋季报名系统",
-        "url": "https://yzfs.bupt.edu.cn/DoctorKh/SigninQj.aspx"
+        "title": "北京邮电大学2027年博士研究生招生章程",
+        "url": "https://zsc.bupt.edu.cn/info/1016/1273.htm",
+        "publishedAt": "2026-11-16"
       },
       "windows": [
         {
           "label": "申请考核秋季批校内系统网报（章程预告）",
           "source": {
-            "title": "北京邮电大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6638"
+            "title": "北京邮电大学2027年博士研究生招生章程",
+            "url": "https://zsc.bupt.edu.cn/info/1016/1273.htm",
+            "publishedAt": "2026-11-16"
           },
           "start": "2026-11-25",
           "end": "2026-12-10",
           "tentative": true
         },
         {
-          "label": "申请考核秋季批纸质材料提交（章程转载）",
+          "label": "申请考核秋季批纸质材料邮寄或送交",
           "source": {
-            "title": "北京邮电大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6638"
+            "title": "北京邮电大学2027年博士研究生招生章程",
+            "url": "https://zsc.bupt.edu.cn/info/1016/1273.htm",
+            "publishedAt": "2026-11-16"
           },
           "end": "2026-12-11",
           "kind": "materials",
-          "note": "按转载章程邮寄或送至报考学院教务科。",
+          "note": "章程要求在 12 月 11 日前邮寄或送至报考学院教务科。"
+        },
+        {
+          "label": "申请考核秋季批电子材料上传",
+          "source": {
+            "title": "北京邮电大学2027年博士研究生招生章程",
+            "url": "https://zsc.bupt.edu.cn/info/1016/1273.htm",
+            "publishedAt": "2026-11-16"
+          },
+          "start": "2026-11-25",
+          "end": "2026-12-10",
+          "kind": "materials",
+          "note": "按章程在网报时提交 PDF 材料，包括不少于 3000 字的科学研究计划书。",
           "tentative": true
         },
         {
           "label": "申请考核春季批校内系统网报（章程预告）",
           "source": {
-            "title": "北京邮电大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6638"
+            "title": "北京邮电大学2027年博士研究生招生章程",
+            "url": "https://zsc.bupt.edu.cn/info/1016/1273.htm",
+            "publishedAt": "2026-11-16"
           },
           "start": "2027-04-30",
           "end": "2027-05-15",
           "tentative": true
         },
         {
-          "label": "申请考核春季批纸质材料提交（章程转载）",
+          "label": "申请考核春季批纸质材料邮寄或送交",
           "source": {
-            "title": "北京邮电大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6638"
+            "title": "北京邮电大学2027年博士研究生招生章程",
+            "url": "https://zsc.bupt.edu.cn/info/1016/1273.htm",
+            "publishedAt": "2026-11-16"
           },
           "end": "2027-05-17",
           "kind": "materials",
-          "note": "按转载章程邮寄或送至报考学院教务科。",
+          "note": "章程要求在 5 月 17 日前邮寄或送至报考学院教务科。"
+        },
+        {
+          "label": "申请考核春季批电子材料上传",
+          "source": {
+            "title": "北京邮电大学2027年博士研究生招生章程",
+            "url": "https://zsc.bupt.edu.cn/info/1016/1273.htm",
+            "publishedAt": "2026-11-16"
+          },
+          "start": "2027-04-30",
+          "end": "2027-05-15",
+          "kind": "materials",
+          "note": "按章程在网报时提交 PDF 材料，包括不少于 3000 字的科学研究计划书。",
           "tentative": true
         },
         {
@@ -136419,6 +136537,16 @@
           },
           "kind": "review",
           "note": "按报考学院招生方案公布的要求完成。"
+        },
+        {
+          "label": "申请考核拟录取名单公示",
+          "source": {
+            "title": "北京邮电大学2027年博士研究生招生章程",
+            "url": "https://zsc.bupt.edu.cn/info/1016/1273.htm",
+            "publishedAt": "2026-11-16"
+          },
+          "kind": "review",
+          "note": "拟录取名单经学校审议后在研究生招生信息网公示 10 个工作日。"
         }
       ],
       "departments": [
@@ -136428,13 +136556,13 @@
             {
               "label": "申请考核秋季批校内系统网报（章程预告）",
               "source": {
-                "title": "北京邮电大学2027年博士研究生招生章程（转载）",
-                "url": "https://www.lingboyan.com/academicinfo-2-6638"
+                "title": "北京邮电大学2027年博士研究生招生章程",
+                "url": "https://zsc.bupt.edu.cn/info/1016/1273.htm",
+                "publishedAt": "2026-11-16"
               },
               "start": "2026-11-25",
               "end": "2026-12-10",
-              "tentative": true,
-              "note": "日期见章程预告。校方报考流程确认秋季仅招收低空技术与工程全日制博士研究生。"
+              "tentative": true
             },
             {
               "label": "申请考核秋季批网上缴费",
@@ -136455,6 +136583,30 @@
               },
               "kind": "review",
               "note": "按报考学院招生方案公布的要求完成。"
+            },
+            {
+              "label": "申请考核秋季批纸质材料邮寄或送交",
+              "source": {
+                "title": "北京邮电大学2027年博士研究生招生章程",
+                "url": "https://zsc.bupt.edu.cn/info/1016/1273.htm",
+                "publishedAt": "2026-11-16"
+              },
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "章程要求在 12 月 11 日前邮寄或送至报考学院教务科。"
+            },
+            {
+              "label": "申请考核秋季批电子材料上传",
+              "source": {
+                "title": "北京邮电大学2027年博士研究生招生章程",
+                "url": "https://zsc.bupt.edu.cn/info/1016/1273.htm",
+                "publishedAt": "2026-11-16"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-10",
+              "kind": "materials",
+              "note": "按章程在网报时提交 PDF 材料，包括不少于 3000 字的科学研究计划书。",
+              "tentative": true
             }
           ],
           "source": {
@@ -178768,6 +178920,37 @@
           },
           "kind": "system",
           "note": "查阅附件的 2027 年工作表。章程按学科方向列出三批报名和纸质材料寄送安排。"
+        },
+        {
+          "label": "本科直博研招网填报志愿",
+          "source": {
+            "title": "研招网 2027 年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "全国系统填报时段。大连工业大学按学校推免工作进度审核，复试和待录取须按通知确认。"
+        },
+        {
+          "label": "本科直博推免复试",
+          "source": {
+            "title": "大连工业大学2027年接收推荐免试研究生招生工作办法",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2398.html",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "review",
+          "note": "通过审核后按学校通知确认并参加复试，具体日期由学校或院系通知。"
+        },
+        {
+          "label": "本科直博招生专业",
+          "source": {
+            "title": "大连工业大学2027年直博生培养及分流管理办法",
+            "url": "http://yjs.dep.dlpu.edu.cn/6/2400.html",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "system",
+          "note": "学校公布的直博专业包括轻工技术与工程、生物质能源与材料、纺织科学与工程、纤维复合材料、食品科学与工程。"
         }
       ],
       "departments": [
@@ -178906,6 +179089,37 @@
               "kind": "review",
               "note": "章程安排于 2027 年 4 月下旬面试，具体场次见后续通知。",
               "tentative": true
+            },
+            {
+              "label": "本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国系统填报时段。大连工业大学按学校推免工作进度审核，复试和待录取须按通知确认。"
+            },
+            {
+              "label": "本科直博推免复试",
+              "source": {
+                "title": "大连工业大学2027年接收推荐免试研究生招生工作办法",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2398.html",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "review",
+              "note": "通过审核后按学校通知确认并参加复试，具体日期由学校或院系通知。"
+            },
+            {
+              "label": "本科直博招生专业",
+              "source": {
+                "title": "大连工业大学2027年直博生培养及分流管理办法",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2400.html",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "system",
+              "note": "轻工技术与工程。该院可报专业的完整范围见校方直博目录。"
             }
           ],
           "source": {
@@ -179050,6 +179264,37 @@
               "kind": "review",
               "note": "章程安排于 2027 年 4 月下旬面试，具体场次见后续通知。",
               "tentative": true
+            },
+            {
+              "label": "本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国系统填报时段。大连工业大学按学校推免工作进度审核，复试和待录取须按通知确认。"
+            },
+            {
+              "label": "本科直博推免复试",
+              "source": {
+                "title": "大连工业大学2027年接收推荐免试研究生招生工作办法",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2398.html",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "review",
+              "note": "通过审核后按学校通知确认并参加复试，具体日期由学校或院系通知。"
+            },
+            {
+              "label": "本科直博招生专业",
+              "source": {
+                "title": "大连工业大学2027年直博生培养及分流管理办法",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2400.html",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "system",
+              "note": "轻工技术与工程。该院可报专业的完整范围见校方直博目录。"
             }
           ],
           "source": {
@@ -179194,6 +179439,37 @@
               "kind": "review",
               "note": "章程安排于 2027 年 4 月下旬面试，具体场次见后续通知。",
               "tentative": true
+            },
+            {
+              "label": "本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国系统填报时段。大连工业大学按学校推免工作进度审核，复试和待录取须按通知确认。"
+            },
+            {
+              "label": "本科直博推免复试",
+              "source": {
+                "title": "大连工业大学2027年接收推荐免试研究生招生工作办法",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2398.html",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "review",
+              "note": "通过审核后按学校通知确认并参加复试，具体日期由学校或院系通知。"
+            },
+            {
+              "label": "本科直博招生专业",
+              "source": {
+                "title": "大连工业大学2027年直博生培养及分流管理办法",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2400.html",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "system",
+              "note": "纺织科学与工程。该院可报专业的完整范围见校方直博目录。"
             }
           ],
           "source": {
@@ -179338,6 +179614,37 @@
               "kind": "review",
               "note": "章程安排于 2027 年 4 月下旬面试，具体场次见后续通知。",
               "tentative": true
+            },
+            {
+              "label": "本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国系统填报时段。大连工业大学按学校推免工作进度审核，复试和待录取须按通知确认。"
+            },
+            {
+              "label": "本科直博推免复试",
+              "source": {
+                "title": "大连工业大学2027年接收推荐免试研究生招生工作办法",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2398.html",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "review",
+              "note": "通过审核后按学校通知确认并参加复试，具体日期由学校或院系通知。"
+            },
+            {
+              "label": "本科直博招生专业",
+              "source": {
+                "title": "大连工业大学2027年直博生培养及分流管理办法",
+                "url": "http://yjs.dep.dlpu.edu.cn/6/2400.html",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "system",
+              "note": "食品科学与工程。该院可报专业的完整范围见校方直博目录。"
             }
           ],
           "source": {
