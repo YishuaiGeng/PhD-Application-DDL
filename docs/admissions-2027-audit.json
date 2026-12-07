@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 301,
-    "schoolsWithCurrentDates": 297,
-    "schoolsWithOfficialCandidates": 304,
-    "currentListedDepartments": 3418,
-    "currentDepartmentsWithDates": 3189,
-    "confirmedRegistrationDeadlines": 3385,
+    "schoolsWithCurrentRecords": 303,
+    "schoolsWithCurrentDates": 300,
+    "schoolsWithOfficialCandidates": 305,
+    "currentListedDepartments": 3420,
+    "currentDepartmentsWithDates": 3191,
+    "confirmedRegistrationDeadlines": 3387,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1189,11 +1189,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10357",
         "departmentCount": 25
       },
-      "siteCandidates": 4,
+      "siteCandidates": 6,
       "sitesChecked": 18,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368224.dhtml",
         "pagesChecked": 3
@@ -1202,8 +1202,11 @@
         "https://cs.ahu.edu.cn/2026/0920/c10987a401125/page.htm",
         "https://graschool.ahu.edu.cn/2026/0916/c9537a400683/page.htm",
         "https://wlxy.ahu.edu.cn/2026/0918/c22533a400955/page.htm",
-        "https://zhxy.ahu.edu.cn/_t1174/2026/0921/c11422a401290/page.htm"
-      ]
+        "https://zhxy.ahu.edu.cn/_t1174/2026/0921/c11422a401290/page.htm",
+        "https://ds.ahu.edu.cn/2026/0922/c20484a401476/page.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ],
+      "reviewNote": "来源为校级接收办法与学院复试日程的公开索引，公告正文访问返回 412。大数据与统计学院复试时点按索引摘要列为待复核，其他院系和校内报名时段待核。"
     },
     {
       "slug": "cn-68",
@@ -2198,8 +2201,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10699",
         "departmentCount": 28
       },
-      "siteCandidates": 6,
-      "sitesChecked": 12,
+      "siteCandidates": 7,
+      "sitesChecked": 15,
       "verifiedSchoolTimeItems": 18,
       "verifiedCurrentDepartments": 26,
       "departmentsWithDates": 26,
@@ -2213,8 +2216,10 @@
         "https://yzb.nwpu.edu.cn/info/1179/10648.htm",
         "https://yzb.nwpu.edu.cn/info/1179/10658.htm",
         "https://yzb.nwpu.edu.cn/info/1179/10678.htm",
-        "https://yzb.nwpu.edu.cn/info/1179/10688.htm"
-      ]
+        "https://yzb.nwpu.edu.cn/info/1179/10688.htm",
+        "https://math.nwpu.edu.cn/info/1051/50457.htm"
+      ],
+      "reviewNote": "数学与统计学院首轮复试方案的图片表格列明 12 月 10 日现场复试和 12 月 11 日拟录取公布，公告正文明确 12 月 7 日前加入复试通知群。"
     },
     {
       "slug": "cn-108",
@@ -4116,22 +4121,25 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10617",
         "departmentCount": 9
       },
-      "siteCandidates": 4,
-      "sitesChecked": 27,
+      "siteCandidates": 7,
+      "sitesChecked": 28,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 1,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 2,
+      "departmentsWithDates": 1,
       "candidateSourceUrls": [
         "http://yjs.cqupt.edu.cn/info/1179/15814.htm",
         "https://yjs.cqupt.edu.cn/info/1179/15814.htm",
         "https://yjs.cqupt.edu.cn/",
-        "https://yjs.cqupt.edu.cn/info/1179/15874.htm"
+        "https://yjs.cqupt.edu.cn/info/1179/15874.htm",
+        "https://scie.cqupt.edu.cn/info/1812/30983.htm",
+        "https://scie.cqupt.edu.cn/info/1812/33103.htm",
+        "https://scie.cqupt.edu.cn/info/1812/33113.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368454.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "研究生院公开索引列出经济管理学院 2027 年招生考核实施细则。章程与细则正文暂未取得，其他院系和日期待核实。"
+      "reviewNote": "在通信与信息工程学院官网索引核对 2027 年直博补招及多批复试公示。第二及第四批时间来自公开索引摘要，公告正文访问返回 412。普通招考日期、该院直博报名截止和其他院系日程待核实。"
     },
     {
       "slug": "cn-185",
@@ -6072,16 +6080,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10378",
         "departmentCount": 1
       },
-      "siteCandidates": 0,
+      "siteCandidates": 3,
       "sitesChecked": 28,
-      "verifiedSchoolTimeItems": 0,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368232.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "本轮复查所尝试的学校公开入口暂未取得页面。研招网公开院校页面已复查，2027 年考生报名和院系时点待核实。"
+      "reviewNote": "官方站点公开索引可核对 2027 年推免（含直博）办法与拟录取公示。正文访问返回 403，校内申请截止、接收单位及考核时段待核实。已登记研招网全国志愿开放时段。",
+      "candidateSourceUrls": [
+        "https://yz.aufe.edu.cn/2026/0917/c13916a255842/page.htm",
+        "https://yz.aufe.edu.cn/2026/1022/c13916a257023/page.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ]
     },
     {
       "slug": "cn-336",
@@ -10773,9 +10786,9 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 3,
-      "sitesChecked": 6,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 9,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -10784,9 +10797,15 @@
       "candidateSourceUrls": [
         "https://grs.cup.edu.cn/zsbsjzml/91518.jhtml",
         "https://www.cupk.edu.cn/yjsb/c/2026-09-29/538911.shtml",
-        "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm"
+        "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm",
+        "http://yzb.bjtu.edu.cn/bszs/6ddc31a8f5da4eee87bc403341ee90ec.htm",
+        "https://gr.xidian.edu.cn/info/1075/21764.htm",
+        "https://gr.xidian.edu.cn/info/1075/21804.htm",
+        "https://gr.xidian.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1281831001&wbfileid=4C3AE26037E6E6D3AE0AFE2A47759B6E",
+        "https://gs.hhu.edu.cn/2026/1009/c3624a335967/page.htm",
+        "https://gschool.ecust.edu.cn/2026/1105/c12707a195245/page.htm"
       ],
-      "reviewNote": "校区专项由具有专项计划的招生高校组织。本轮核实中国石油大学（北京）和华东师范大学在各自专项公告中明确列出的博士网报时段，其他合作高校和具体学科日程待逐校复核。"
+      "reviewNote": "补核北京交通大学、西安电子科技大学的专项博士报名时段，河海大学的博士资格审核时段及华东理工大学按学院办理的资格审核与报名。其余合作高校和具体学科日程待逐校复核。"
     },
     {
       "slug": "cn-3429",
