@@ -67434,6 +67434,15 @@
           },
           "end": "2026-12-30",
           "kind": "review"
+        },
+        {
+          "label": "2027 年各招生学院博士招生录取实施细则",
+          "source": {
+            "title": "新疆农业大学2027年博士研究生招生录取工作实施细则汇总",
+            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+          },
+          "kind": "system",
+          "note": "校方汇总 8 个招生学院的材料、考核及成绩公示规则。"
         }
       ],
       "departments": [
@@ -67467,11 +67476,38 @@
               },
               "end": "2026-12-14",
               "kind": "review"
+            },
+            {
+              "label": "院系材料审核结果及加试名单公示",
+              "source": {
+                "title": "新疆农业大学水利与土木工程学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://chce.xjau.edu.cn/2026/1120/c1309a119640/page.htm"
+              },
+              "kind": "review",
+              "note": "审核结果及需要参加外语测试、加试的名单由学院网站公示 3 个工作日。"
+            },
+            {
+              "label": "院系综合考核成绩及排名公示",
+              "source": {
+                "title": "新疆农业大学水利与土木工程学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://chce.xjau.edu.cn/2026/1120/c1309a119640/page.htm"
+              },
+              "kind": "review",
+              "note": "学院公示 3 个工作日。拟录取名单由学校按招生规定确定。"
+            },
+            {
+              "label": "硕博连读及申请考核综合考核",
+              "source": {
+                "title": "新疆农业大学水利与土木工程学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://chce.xjau.edu.cn/2026/1120/c1309a119640/page.htm"
+              },
+              "kind": "review",
+              "note": "两类招生的场次和地点见学院后续通知。"
             }
           ],
           "source": {
-            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
-            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+            "title": "新疆农业大学水利与土木工程学院2027年博士研究生招生录取工作实施细则",
+            "url": "https://chce.xjau.edu.cn/2026/1120/c1309a119640/page.htm"
           },
           "code": "002"
         },
@@ -67532,12 +67568,31 @@
               },
               "start": "2026-12-18T10:00:00+08:00",
               "kind": "review",
-              "tentative": true
+              "tentative": true,
+              "note": "预计在新疆农业大学工科楼 3-08 室举行，适用于申请考核及硕博连读。"
+            },
+            {
+              "label": "院系材料审核结果及加试名单公示",
+              "source": {
+                "title": "新疆农业大学机电工程学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://mee.xjau.edu.cn/2026/1116/c5179a119569/page.htm"
+              },
+              "kind": "review",
+              "note": "审核结果及需要参加外语测试、加试的名单由学院网站公示 3 个工作日。"
+            },
+            {
+              "label": "院系综合考核成绩及排名公示",
+              "source": {
+                "title": "新疆农业大学机电工程学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://mee.xjau.edu.cn/2026/1116/c5179a119569/page.htm"
+              },
+              "kind": "review",
+              "note": "学院公示 3 个工作日。拟录取名单由学校按招生规定确定。"
             }
           ],
           "source": {
-            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
-            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+            "title": "新疆农业大学机电工程学院2027年博士研究生招生录取工作实施细则",
+            "url": "https://mee.xjau.edu.cn/2026/1116/c5179a119569/page.htm"
           },
           "code": "003"
         },
@@ -67591,11 +67646,51 @@
               },
               "start": "2026-12-24",
               "kind": "review"
+            },
+            {
+              "label": "院系材料审核结果及加试名单公示",
+              "source": {
+                "title": "新疆农业大学农学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://nxy.xjau.edu.cn/2026/1119/c926a119614/page.htm"
+              },
+              "kind": "review",
+              "note": "审核结果及需要参加外语测试、加试的名单由学院网站公示 3 个工作日。"
+            },
+            {
+              "label": "院系综合考核成绩及排名公示",
+              "source": {
+                "title": "新疆农业大学农学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://nxy.xjau.edu.cn/2026/1119/c926a119614/page.htm"
+              },
+              "kind": "review",
+              "note": "学院公示 3 个工作日。拟录取名单由学校按招生规定确定。"
+            },
+            {
+              "label": "加试",
+              "source": {
+                "title": "新疆农业大学农学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://nxy.xjau.edu.cn/2026/1119/c926a119614/page.htm"
+              },
+              "start": "2026-12-22T15:30:00+08:00",
+              "end": "2026-12-22T17:30:00+08:00",
+              "kind": "review",
+              "note": "地点为老满城校区 2 号楼 2104。"
+            },
+            {
+              "label": "专业知识及科研能力笔试",
+              "source": {
+                "title": "新疆农业大学农学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://nxy.xjau.edu.cn/2026/1119/c926a119614/page.htm"
+              },
+              "start": "2026-12-23T10:30:00+08:00",
+              "end": "2026-12-23T12:30:00+08:00",
+              "kind": "review",
+              "note": "地点为老满城校区 2 号楼 2108。"
             }
           ],
           "source": {
-            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
-            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+            "title": "新疆农业大学农学院2027年博士研究生招生录取工作实施细则",
+            "url": "https://nxy.xjau.edu.cn/2026/1119/c926a119614/page.htm"
           },
           "code": "001"
         },
@@ -67649,11 +67744,59 @@
               },
               "start": "2026-12-24",
               "kind": "review"
+            },
+            {
+              "label": "院系材料审核结果及加试名单公示",
+              "source": {
+                "title": "新疆农业大学园艺学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yyxy.xjau.edu.cn/2026/1118/c3062a119605/page.htm"
+              },
+              "kind": "review",
+              "note": "审核结果及需要参加外语测试、加试的名单由学院网站公示 3 个工作日。"
+            },
+            {
+              "label": "院系综合考核成绩及排名公示",
+              "source": {
+                "title": "新疆农业大学园艺学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yyxy.xjau.edu.cn/2026/1118/c3062a119605/page.htm"
+              },
+              "kind": "review",
+              "note": "学院公示 3 个工作日。拟录取名单由学校按招生规定确定。"
+            },
+            {
+              "label": "第一门加试",
+              "source": {
+                "title": "新疆农业大学园艺学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yyxy.xjau.edu.cn/2026/1118/c3062a119605/page.htm"
+              },
+              "start": "2026-12-22T15:30:00+08:00",
+              "end": "2026-12-22T17:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "第二门加试",
+              "source": {
+                "title": "新疆农业大学园艺学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yyxy.xjau.edu.cn/2026/1118/c3062a119605/page.htm"
+              },
+              "start": "2026-12-22T17:30:00+08:00",
+              "end": "2026-12-22T19:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请考核英语水平及综合能力面试",
+              "source": {
+                "title": "新疆农业大学园艺学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yyxy.xjau.edu.cn/2026/1118/c3062a119605/page.htm"
+              },
+              "start": "2026-12-25",
+              "kind": "review",
+              "note": "进取楼 213 会议室。"
             }
           ],
           "source": {
-            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
-            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+            "title": "新疆农业大学园艺学院2027年博士研究生招生录取工作实施细则",
+            "url": "https://yyxy.xjau.edu.cn/2026/1118/c3062a119605/page.htm"
           },
           "code": "027"
         },
@@ -67716,11 +67859,40 @@
               "start": "2026-12-24",
               "end": "2026-12-25",
               "kind": "review"
+            },
+            {
+              "label": "院系材料审核结果及加试名单公示",
+              "source": {
+                "title": "新疆农业大学动物科学学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://dkxy.xjau.edu.cn/2026/1119/c1133a119618/page.htm"
+              },
+              "kind": "review",
+              "note": "审核结果及需要参加外语测试、加试的名单由学院网站公示 3 个工作日。"
+            },
+            {
+              "label": "院系综合考核成绩及排名公示",
+              "source": {
+                "title": "新疆农业大学动物科学学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://dkxy.xjau.edu.cn/2026/1119/c1133a119618/page.htm"
+              },
+              "kind": "review",
+              "note": "学院公示 3 个工作日。拟录取名单由学校按招生规定确定。"
+            },
+            {
+              "label": "硕博连读综合考核",
+              "source": {
+                "title": "新疆农业大学动物科学学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://dkxy.xjau.edu.cn/2026/1119/c1133a119618/page.htm"
+              },
+              "start": "2026-12-24",
+              "end": "2026-12-25",
+              "kind": "review",
+              "note": "地点为畜产楼，具体考场见细则。"
             }
           ],
           "source": {
-            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
-            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+            "title": "新疆农业大学动物科学学院2027年博士研究生招生录取工作实施细则",
+            "url": "https://dkxy.xjau.edu.cn/2026/1119/c1133a119618/page.htm"
           },
           "code": "007"
         },
@@ -67765,11 +67937,29 @@
               "start": "2026-12-24",
               "end": "2026-12-25",
               "kind": "review"
+            },
+            {
+              "label": "院系材料审核结果及加试名单公示",
+              "source": {
+                "title": "新疆农业大学动物医学学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://dyxy.xjau.edu.cn/2026/1118/c1720a119609/page.htm"
+              },
+              "kind": "review",
+              "note": "审核结果及需要参加外语测试、加试的名单由学院网站公示 3 个工作日。"
+            },
+            {
+              "label": "院系综合考核成绩及排名公示",
+              "source": {
+                "title": "新疆农业大学动物医学学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://dyxy.xjau.edu.cn/2026/1118/c1720a119609/page.htm"
+              },
+              "kind": "review",
+              "note": "学院公示 3 个工作日。拟录取名单由学校按招生规定确定。"
             }
           ],
           "source": {
-            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
-            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+            "title": "新疆农业大学动物医学学院2027年博士研究生招生录取工作实施细则",
+            "url": "https://dyxy.xjau.edu.cn/2026/1118/c1720a119609/page.htm"
           },
           "code": "009"
         },
@@ -67793,7 +67983,8 @@
                 "url": "https://cyxy.xjau.edu.cn/2026/1118/c1796a119610/page.htm"
               },
               "end": "2026-12-07",
-              "kind": "materials"
+              "kind": "materials",
+              "note": "电子件发至学院邮箱，纸质件按签收时间计算。"
             },
             {
               "label": "院系材料审核",
@@ -67822,11 +68013,40 @@
               },
               "start": "2026-12-23",
               "kind": "review"
+            },
+            {
+              "label": "院系材料审核结果及加试名单公示",
+              "source": {
+                "title": "新疆农业大学草业学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://cyxy.xjau.edu.cn/2026/1118/c1796a119610/page.htm"
+              },
+              "kind": "review",
+              "note": "审核结果及需要参加外语测试、加试的名单由学院网站公示 3 个工作日。"
+            },
+            {
+              "label": "院系综合考核成绩及排名公示",
+              "source": {
+                "title": "新疆农业大学草业学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://cyxy.xjau.edu.cn/2026/1118/c1796a119610/page.htm"
+              },
+              "kind": "review",
+              "note": "学院公示 3 个工作日。拟录取名单由学校按招生规定确定。"
+            },
+            {
+              "label": "加试",
+              "source": {
+                "title": "新疆农业大学草业学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://cyxy.xjau.edu.cn/2026/1118/c1796a119610/page.htm"
+              },
+              "start": "2026-12-22T15:30:00+08:00",
+              "end": "2026-12-22T19:30:00+08:00",
+              "kind": "review",
+              "note": "地点为草业学院 109 多功能厅。"
             }
           ],
           "source": {
-            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
-            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+            "title": "新疆农业大学草业学院2027年博士研究生招生录取工作实施细则",
+            "url": "https://cyxy.xjau.edu.cn/2026/1118/c1796a119610/page.htm"
           },
           "code": "004"
         },
@@ -67882,15 +68102,6 @@
               "kind": "review"
             },
             {
-              "label": "申请考核专业笔试及英语考核",
-              "source": {
-                "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
-                "url": "https://jmxy.xjau.edu.cn/_upload/article/files/ac/e0/8fc3e32a4dc382a703139b3d6c2a/468621f0-2818-465e-b14a-2a60e92e54fc.pdf"
-              },
-              "start": "2026-12-24",
-              "kind": "review"
-            },
-            {
               "label": "申请考核综合面试",
               "source": {
                 "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
@@ -67907,11 +68118,73 @@
               },
               "start": "2026-12-25T18:00:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "院系材料审核结果及加试名单公示",
+              "source": {
+                "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://jmxy.xjau.edu.cn/2026/1120/c4856a119641/page.htm"
+              },
+              "kind": "review",
+              "note": "审核结果及需要参加外语测试、加试的名单由学院网站公示 3 个工作日。"
+            },
+            {
+              "label": "院系综合考核成绩及排名公示",
+              "source": {
+                "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://jmxy.xjau.edu.cn/2026/1120/c4856a119641/page.htm"
+              },
+              "kind": "review",
+              "note": "学院公示 3 个工作日。拟录取名单由学校按招生规定确定。"
+            },
+            {
+              "label": "申请考核农业经济管理笔试",
+              "source": {
+                "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://jmxy.xjau.edu.cn/2026/1120/c4856a119641/page.htm"
+              },
+              "start": "2026-12-24T10:30:00+08:00",
+              "end": "2026-12-24T11:30:00+08:00",
+              "kind": "review",
+              "note": "考核地点见学院后续通知。"
+            },
+            {
+              "label": "申请考核经济学笔试",
+              "source": {
+                "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://jmxy.xjau.edu.cn/2026/1120/c4856a119641/page.htm"
+              },
+              "start": "2026-12-24T11:50:00+08:00",
+              "end": "2026-12-24T12:50:00+08:00",
+              "kind": "review",
+              "note": "考核地点见学院后续通知。"
+            },
+            {
+              "label": "申请考核英语笔试",
+              "source": {
+                "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://jmxy.xjau.edu.cn/2026/1120/c4856a119641/page.htm"
+              },
+              "start": "2026-12-24T15:30:00+08:00",
+              "end": "2026-12-24T16:30:00+08:00",
+              "kind": "review",
+              "note": "考核地点见学院后续通知。"
+            },
+            {
+              "label": "申请考核英语口试",
+              "source": {
+                "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://jmxy.xjau.edu.cn/2026/1120/c4856a119641/page.htm"
+              },
+              "start": "2026-12-24T17:30:00+08:00",
+              "end": "2026-12-24T19:30:00+08:00",
+              "kind": "review",
+              "note": "考核地点见学院后续通知。"
             }
           ],
           "source": {
-            "title": "新疆农业大学2027年博士招生录取学院实施细则汇总",
-            "url": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm"
+            "title": "新疆农业大学经济管理学院2027年博士研究生招生录取工作实施细则",
+            "url": "https://jmxy.xjau.edu.cn/2026/1120/c4856a119641/page.htm"
           },
           "code": "021"
         }
@@ -92658,20 +92931,20 @@
         {
           "label": "硕博连读及申请审核现场综合考核报到",
           "source": {
-            "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核报到通知",
-            "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+            "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+            "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
             "publishedAt": "2026-11-20"
           },
           "start": "2026-11-25",
           "end": "2026-11-27",
           "kind": "review",
-          "note": "每天 08:00–12:00、15:00–18:00 办理。"
+          "note": "每日 08:00–12:00、15:00–18:00，在南宁校本部留 4 栋研究生院 409 办公室报到。按通知提交纸质材料及 2026 年 9 月 1 日起出具的体检报告。"
         },
         {
           "label": "硕博连读及申请审核现场综合考核缴费",
           "source": {
-            "title": "广西医科大学2027年硕博连读及申请审核博士现场综合考核报到通知",
-            "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+            "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+            "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
             "publishedAt": "2026-11-20"
           },
           "end": "2026-11-25T18:00:00+08:00",
@@ -92699,8 +92972,8 @@
         {
           "label": "在职医师专业学位网报",
           "source": {
-            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-            "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+            "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
             "publishedAt": "2026-11-27"
           },
           "start": "2026-12-01T08:00:00+08:00",
@@ -92709,8 +92982,8 @@
         {
           "label": "在职医师专业学位网上提交材料",
           "source": {
-            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-            "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+            "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
             "publishedAt": "2026-11-27"
           },
           "start": "2026-12-01T08:00:00+08:00",
@@ -92720,24 +92993,100 @@
         {
           "label": "在职医师专业学位资格审核通过后缴费",
           "source": {
-            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-            "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+            "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
             "publishedAt": "2026-11-27"
           },
           "start": "2027-01-06",
           "end": "2027-01-07",
-          "kind": "payment"
+          "kind": "payment",
+          "note": "资格审核通过后按校方公告缴纳 180 元。"
         },
         {
           "label": "在职医师专业学位全国医学博士英语初试",
           "source": {
-            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-            "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+            "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
             "publishedAt": "2026-11-27"
           },
           "start": "2027-03-13T08:30:00+08:00",
           "end": "2027-03-13T11:30:00+08:00",
           "kind": "review"
+        },
+        {
+          "label": "硕博连读及申请审核现场考核名单公示",
+          "source": {
+            "title": "广西医科大学2027年硕博连读和申请审核制博士现场综合考核考生名单",
+            "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+            "publishedAt": "2026-11-19"
+          },
+          "start": "2026-11-19",
+          "end": "2026-11-23",
+          "kind": "review"
+        },
+        {
+          "label": "硕博连读及申请审核考生心理测试",
+          "source": {
+            "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+            "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+            "publishedAt": "2026-11-20"
+          },
+          "start": "2026-11-24T08:00:00+08:00",
+          "end": "2026-11-24T18:00:00+08:00",
+          "kind": "review",
+          "note": "参加现场综合考核的考生均须完成，操作见报到通知附件。"
+        },
+        {
+          "label": "硕博连读及申请审核拟录取名单公示",
+          "source": {
+            "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+            "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+            "publishedAt": "2026-12-04"
+          },
+          "start": "2026-12-04",
+          "kind": "review",
+          "note": "学校公告公示期为 10 个工作日。"
+        },
+        {
+          "label": "全日制定向拟录取考生协议提交",
+          "source": {
+            "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+            "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+            "publishedAt": "2026-12-04"
+          },
+          "end": "2026-12-24",
+          "kind": "materials",
+          "note": "公示结束后 5 个工作日内，按公告在 12 月 24 日前现场提交或通过 EMS 邮寄签字盖章的协议一式三份。"
+        },
+        {
+          "label": "2027 年在职医师博士专业学位招生目录",
+          "source": {
+            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生目录",
+            "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/P020261127352734141191.pdf"
+          },
+          "kind": "system",
+          "note": "目录列第一临床医学院、肿瘤医学院、口腔医学院及第二临床医学院。"
+        },
+        {
+          "label": "在职医师报名资格审核名单公示预告",
+          "source": {
+            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+            "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+            "publishedAt": "2026-11-27"
+          },
+          "kind": "review",
+          "note": "资格审核通过名单预计于 2027 年 1 月 5 日左右在研究生院网站公布。",
+          "tentative": true
+        },
+        {
+          "label": "在职医师复试及纸质材料提交",
+          "source": {
+            "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+            "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+            "publishedAt": "2026-11-27"
+          },
+          "kind": "review",
+          "note": "达到外语统考复试线后参加现场综合考核，时段另行通知。复试时提交专家推荐书、思政考察表和复试前 3 个月内的体检表。"
         }
       ],
       "departments": [
@@ -92783,6 +93132,51 @@
               "start": "2026-11-27",
               "kind": "review",
               "note": "不同学科或方向的开始时间为 09:00、15:00、15:30、15:40、16:20。具体场次及地点见时间安排表。"
+            },
+            {
+              "label": "硕博连读及申请审核现场考核名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场综合考核考生名单",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-11-19",
+              "end": "2026-11-23",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核考生心理测试",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+                "publishedAt": "2026-11-20"
+              },
+              "start": "2026-11-24T08:00:00+08:00",
+              "end": "2026-11-24T18:00:00+08:00",
+              "kind": "review",
+              "note": "参加现场综合考核的考生均须完成，操作见报到通知附件。"
+            },
+            {
+              "label": "硕博连读及申请审核拟录取名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-04",
+              "kind": "review",
+              "note": "学校公告公示期为 10 个工作日。"
+            },
+            {
+              "label": "全日制定向拟录取考生协议提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "公示结束后 5 个工作日内，按公告在 12 月 24 日前现场提交或通过 EMS 邮寄签字盖章的协议一式三份。"
             }
           ],
           "source": {
@@ -92826,8 +93220,8 @@
             {
               "label": "在职医师专业学位网报",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2026-12-01T08:00:00+08:00",
@@ -92836,8 +93230,8 @@
             {
               "label": "在职医师专业学位网上提交材料",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2026-12-01T08:00:00+08:00",
@@ -92847,24 +93241,100 @@
             {
               "label": "在职医师专业学位资格审核通过后缴费",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2027-01-06",
               "end": "2027-01-07",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "资格审核通过后按校方公告缴纳 180 元。"
             },
             {
               "label": "在职医师专业学位全国医学博士英语初试",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2027-03-13T08:30:00+08:00",
               "end": "2027-03-13T11:30:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核现场考核名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场综合考核考生名单",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-11-19",
+              "end": "2026-11-23",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核考生心理测试",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+                "publishedAt": "2026-11-20"
+              },
+              "start": "2026-11-24T08:00:00+08:00",
+              "end": "2026-11-24T18:00:00+08:00",
+              "kind": "review",
+              "note": "参加现场综合考核的考生均须完成，操作见报到通知附件。"
+            },
+            {
+              "label": "硕博连读及申请审核拟录取名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-04",
+              "kind": "review",
+              "note": "学校公告公示期为 10 个工作日。"
+            },
+            {
+              "label": "全日制定向拟录取考生协议提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "公示结束后 5 个工作日内，按公告在 12 月 24 日前现场提交或通过 EMS 邮寄签字盖章的协议一式三份。"
+            },
+            {
+              "label": "2027 年在职医师博士专业学位招生目录",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生目录",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/P020261127352734141191.pdf"
+              },
+              "kind": "system",
+              "note": "目录列第一临床医学院、肿瘤医学院、口腔医学院及第二临床医学院。"
+            },
+            {
+              "label": "在职医师报名资格审核名单公示预告",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "kind": "review",
+              "note": "资格审核通过名单预计于 2027 年 1 月 5 日左右在研究生院网站公布。",
+              "tentative": true
+            },
+            {
+              "label": "在职医师复试及纸质材料提交",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "kind": "review",
+              "note": "达到外语统考复试线后参加现场综合考核，时段另行通知。复试时提交专家推荐书、思政考察表和复试前 3 个月内的体检表。"
             }
           ],
           "source": {
@@ -92909,8 +93379,8 @@
             {
               "label": "在职医师专业学位网报",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2026-12-01T08:00:00+08:00",
@@ -92919,8 +93389,8 @@
             {
               "label": "在职医师专业学位网上提交材料",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2026-12-01T08:00:00+08:00",
@@ -92930,24 +93400,100 @@
             {
               "label": "在职医师专业学位资格审核通过后缴费",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2027-01-06",
               "end": "2027-01-07",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "资格审核通过后按校方公告缴纳 180 元。"
             },
             {
               "label": "在职医师专业学位全国医学博士英语初试",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2027-03-13T08:30:00+08:00",
               "end": "2027-03-13T11:30:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核现场考核名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场综合考核考生名单",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-11-19",
+              "end": "2026-11-23",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核考生心理测试",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+                "publishedAt": "2026-11-20"
+              },
+              "start": "2026-11-24T08:00:00+08:00",
+              "end": "2026-11-24T18:00:00+08:00",
+              "kind": "review",
+              "note": "参加现场综合考核的考生均须完成，操作见报到通知附件。"
+            },
+            {
+              "label": "硕博连读及申请审核拟录取名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-04",
+              "kind": "review",
+              "note": "学校公告公示期为 10 个工作日。"
+            },
+            {
+              "label": "全日制定向拟录取考生协议提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "公示结束后 5 个工作日内，按公告在 12 月 24 日前现场提交或通过 EMS 邮寄签字盖章的协议一式三份。"
+            },
+            {
+              "label": "2027 年在职医师博士专业学位招生目录",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生目录",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/P020261127352734141191.pdf"
+              },
+              "kind": "system",
+              "note": "目录列第一临床医学院、肿瘤医学院、口腔医学院及第二临床医学院。"
+            },
+            {
+              "label": "在职医师报名资格审核名单公示预告",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "kind": "review",
+              "note": "资格审核通过名单预计于 2027 年 1 月 5 日左右在研究生院网站公布。",
+              "tentative": true
+            },
+            {
+              "label": "在职医师复试及纸质材料提交",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "kind": "review",
+              "note": "达到外语统考复试线后参加现场综合考核，时段另行通知。复试时提交专家推荐书、思政考察表和复试前 3 个月内的体检表。"
             }
           ],
           "source": {
@@ -92991,8 +93537,8 @@
             {
               "label": "在职医师专业学位网报",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2026-12-01T08:00:00+08:00",
@@ -93001,8 +93547,8 @@
             {
               "label": "在职医师专业学位网上提交材料",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2026-12-01T08:00:00+08:00",
@@ -93012,24 +93558,100 @@
             {
               "label": "在职医师专业学位资格审核通过后缴费",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2027-01-06",
               "end": "2027-01-07",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "资格审核通过后按校方公告缴纳 180 元。"
             },
             {
               "label": "在职医师专业学位全国医学博士英语初试",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2027-03-13T08:30:00+08:00",
               "end": "2027-03-13T11:30:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核现场考核名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场综合考核考生名单",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-11-19",
+              "end": "2026-11-23",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核考生心理测试",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+                "publishedAt": "2026-11-20"
+              },
+              "start": "2026-11-24T08:00:00+08:00",
+              "end": "2026-11-24T18:00:00+08:00",
+              "kind": "review",
+              "note": "参加现场综合考核的考生均须完成，操作见报到通知附件。"
+            },
+            {
+              "label": "硕博连读及申请审核拟录取名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-04",
+              "kind": "review",
+              "note": "学校公告公示期为 10 个工作日。"
+            },
+            {
+              "label": "全日制定向拟录取考生协议提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "公示结束后 5 个工作日内，按公告在 12 月 24 日前现场提交或通过 EMS 邮寄签字盖章的协议一式三份。"
+            },
+            {
+              "label": "2027 年在职医师博士专业学位招生目录",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生目录",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/P020261127352734141191.pdf"
+              },
+              "kind": "system",
+              "note": "目录列第一临床医学院、肿瘤医学院、口腔医学院及第二临床医学院。"
+            },
+            {
+              "label": "在职医师报名资格审核名单公示预告",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "kind": "review",
+              "note": "资格审核通过名单预计于 2027 年 1 月 5 日左右在研究生院网站公布。",
+              "tentative": true
+            },
+            {
+              "label": "在职医师复试及纸质材料提交",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "kind": "review",
+              "note": "达到外语统考复试线后参加现场综合考核，时段另行通知。复试时提交专家推荐书、思政考察表和复试前 3 个月内的体检表。"
             }
           ],
           "source": {
@@ -93082,6 +93704,51 @@
               "end": "2026-11-27T12:00:00+08:00",
               "kind": "review",
               "note": "适用学科及地点见时间安排表。"
+            },
+            {
+              "label": "硕博连读及申请审核现场考核名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场综合考核考生名单",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-11-19",
+              "end": "2026-11-23",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核考生心理测试",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+                "publishedAt": "2026-11-20"
+              },
+              "start": "2026-11-24T08:00:00+08:00",
+              "end": "2026-11-24T18:00:00+08:00",
+              "kind": "review",
+              "note": "参加现场综合考核的考生均须完成，操作见报到通知附件。"
+            },
+            {
+              "label": "硕博连读及申请审核拟录取名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-04",
+              "kind": "review",
+              "note": "学校公告公示期为 10 个工作日。"
+            },
+            {
+              "label": "全日制定向拟录取考生协议提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "公示结束后 5 个工作日内，按公告在 12 月 24 日前现场提交或通过 EMS 邮寄签字盖章的协议一式三份。"
             }
           ],
           "source": {
@@ -93121,6 +93788,51 @@
               "start": "2026-11-26",
               "kind": "review",
               "note": "不同学科或方向的开始时间为 15:00、16:00、16:30、17:00。具体场次及地点见时间安排表。"
+            },
+            {
+              "label": "硕博连读及申请审核现场考核名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场综合考核考生名单",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-11-19",
+              "end": "2026-11-23",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核考生心理测试",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+                "publishedAt": "2026-11-20"
+              },
+              "start": "2026-11-24T08:00:00+08:00",
+              "end": "2026-11-24T18:00:00+08:00",
+              "kind": "review",
+              "note": "参加现场综合考核的考生均须完成，操作见报到通知附件。"
+            },
+            {
+              "label": "硕博连读及申请审核拟录取名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-04",
+              "kind": "review",
+              "note": "学校公告公示期为 10 个工作日。"
+            },
+            {
+              "label": "全日制定向拟录取考生协议提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "公示结束后 5 个工作日内，按公告在 12 月 24 日前现场提交或通过 EMS 邮寄签字盖章的协议一式三份。"
             }
           ],
           "source": {
@@ -93160,6 +93872,51 @@
               "start": "2026-11-27T08:00:00+08:00",
               "kind": "review",
               "note": "适用学科及地点见时间安排表。"
+            },
+            {
+              "label": "硕博连读及申请审核现场考核名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场综合考核考生名单",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-11-19",
+              "end": "2026-11-23",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核考生心理测试",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+                "publishedAt": "2026-11-20"
+              },
+              "start": "2026-11-24T08:00:00+08:00",
+              "end": "2026-11-24T18:00:00+08:00",
+              "kind": "review",
+              "note": "参加现场综合考核的考生均须完成，操作见报到通知附件。"
+            },
+            {
+              "label": "硕博连读及申请审核拟录取名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-04",
+              "kind": "review",
+              "note": "学校公告公示期为 10 个工作日。"
+            },
+            {
+              "label": "全日制定向拟录取考生协议提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "公示结束后 5 个工作日内，按公告在 12 月 24 日前现场提交或通过 EMS 邮寄签字盖章的协议一式三份。"
             }
           ],
           "source": {
@@ -93199,6 +93956,51 @@
               "start": "2026-11-26T09:00:00+08:00",
               "kind": "review",
               "note": "适用学科及地点见时间安排表。"
+            },
+            {
+              "label": "硕博连读及申请审核现场考核名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场综合考核考生名单",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-11-19",
+              "end": "2026-11-23",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核考生心理测试",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+                "publishedAt": "2026-11-20"
+              },
+              "start": "2026-11-24T08:00:00+08:00",
+              "end": "2026-11-24T18:00:00+08:00",
+              "kind": "review",
+              "note": "参加现场综合考核的考生均须完成，操作见报到通知附件。"
+            },
+            {
+              "label": "硕博连读及申请审核拟录取名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-04",
+              "kind": "review",
+              "note": "学校公告公示期为 10 个工作日。"
+            },
+            {
+              "label": "全日制定向拟录取考生协议提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "公示结束后 5 个工作日内，按公告在 12 月 24 日前现场提交或通过 EMS 邮寄签字盖章的协议一式三份。"
             }
           ],
           "source": {
@@ -93264,8 +94066,8 @@
             {
               "label": "在职医师专业学位网报",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2026-12-01T08:00:00+08:00",
@@ -93274,8 +94076,8 @@
             {
               "label": "在职医师专业学位网上提交材料",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2026-12-01T08:00:00+08:00",
@@ -93285,24 +94087,100 @@
             {
               "label": "在职医师专业学位资格审核通过后缴费",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2027-01-06",
               "end": "2027-01-07",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "资格审核通过后按校方公告缴纳 180 元。"
             },
             {
               "label": "在职医师专业学位全国医学博士英语初试",
               "source": {
-                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生简章",
-                "url": "http://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
                 "publishedAt": "2026-11-27"
               },
               "start": "2027-03-13T08:30:00+08:00",
               "end": "2027-03-13T11:30:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核现场考核名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场综合考核考生名单",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-11-19",
+              "end": "2026-11-23",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核考生心理测试",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+                "publishedAt": "2026-11-20"
+              },
+              "start": "2026-11-24T08:00:00+08:00",
+              "end": "2026-11-24T18:00:00+08:00",
+              "kind": "review",
+              "note": "参加现场综合考核的考生均须完成，操作见报到通知附件。"
+            },
+            {
+              "label": "硕博连读及申请审核拟录取名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-04",
+              "kind": "review",
+              "note": "学校公告公示期为 10 个工作日。"
+            },
+            {
+              "label": "全日制定向拟录取考生协议提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "公示结束后 5 个工作日内，按公告在 12 月 24 日前现场提交或通过 EMS 邮寄签字盖章的协议一式三份。"
+            },
+            {
+              "label": "2027 年在职医师博士专业学位招生目录",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位招生目录",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/P020261127352734141191.pdf"
+              },
+              "kind": "system",
+              "note": "目录列第一临床医学院、肿瘤医学院、口腔医学院及第二临床医学院。"
+            },
+            {
+              "label": "在职医师报名资格审核名单公示预告",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "kind": "review",
+              "note": "资格审核通过名单预计于 2027 年 1 月 5 日左右在研究生院网站公布。",
+              "tentative": true
+            },
+            {
+              "label": "在职医师复试及纸质材料提交",
+              "source": {
+                "title": "广西医科大学2027年在职医师攻读临床医学、口腔医学博士专业学位人员招生简章",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+                "publishedAt": "2026-11-27"
+              },
+              "kind": "review",
+              "note": "达到外语统考复试线后参加现场综合考核，时段另行通知。复试时提交专家推荐书、思政考察表和复试前 3 个月内的体检表。"
             }
           ],
           "source": {
@@ -93343,6 +94221,51 @@
               "end": "2026-11-26T10:00:00+08:00",
               "kind": "review",
               "note": "适用学科及地点见时间安排表。"
+            },
+            {
+              "label": "硕博连读及申请审核现场考核名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场综合考核考生名单",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-11-19",
+              "end": "2026-11-23",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核考生心理测试",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+                "publishedAt": "2026-11-20"
+              },
+              "start": "2026-11-24T08:00:00+08:00",
+              "end": "2026-11-24T18:00:00+08:00",
+              "kind": "review",
+              "note": "参加现场综合考核的考生均须完成，操作见报到通知附件。"
+            },
+            {
+              "label": "硕博连读及申请审核拟录取名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-04",
+              "kind": "review",
+              "note": "学校公告公示期为 10 个工作日。"
+            },
+            {
+              "label": "全日制定向拟录取考生协议提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "公示结束后 5 个工作日内，按公告在 12 月 24 日前现场提交或通过 EMS 邮寄签字盖章的协议一式三份。"
             }
           ],
           "source": {
@@ -93383,6 +94306,51 @@
               "end": "2026-11-26T12:00:00+08:00",
               "kind": "review",
               "note": "适用学科及地点见时间安排表。"
+            },
+            {
+              "label": "硕博连读及申请审核现场考核名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场综合考核考生名单",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-11-19",
+              "end": "2026-11-23",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核考生心理测试",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+                "publishedAt": "2026-11-20"
+              },
+              "start": "2026-11-24T08:00:00+08:00",
+              "end": "2026-11-24T18:00:00+08:00",
+              "kind": "review",
+              "note": "参加现场综合考核的考生均须完成，操作见报到通知附件。"
+            },
+            {
+              "label": "硕博连读及申请审核拟录取名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-04",
+              "kind": "review",
+              "note": "学校公告公示期为 10 个工作日。"
+            },
+            {
+              "label": "全日制定向拟录取考生协议提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "公示结束后 5 个工作日内，按公告在 12 月 24 日前现场提交或通过 EMS 邮寄签字盖章的协议一式三份。"
             }
           ],
           "source": {
@@ -93423,6 +94391,51 @@
               "end": "2026-11-26T22:00:00+08:00",
               "kind": "review",
               "note": "适用学科及地点见时间安排表。"
+            },
+            {
+              "label": "硕博连读及申请审核现场考核名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场综合考核考生名单",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-11-19",
+              "end": "2026-11-23",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核考生心理测试",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+                "publishedAt": "2026-11-20"
+              },
+              "start": "2026-11-24T08:00:00+08:00",
+              "end": "2026-11-24T18:00:00+08:00",
+              "kind": "review",
+              "note": "参加现场综合考核的考生均须完成，操作见报到通知附件。"
+            },
+            {
+              "label": "硕博连读及申请审核拟录取名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-04",
+              "kind": "review",
+              "note": "学校公告公示期为 10 个工作日。"
+            },
+            {
+              "label": "全日制定向拟录取考生协议提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "公示结束后 5 个工作日内，按公告在 12 月 24 日前现场提交或通过 EMS 邮寄签字盖章的协议一式三份。"
             }
           ],
           "source": {
@@ -93463,6 +94476,51 @@
               "end": "2026-11-27T12:00:00+08:00",
               "kind": "review",
               "note": "适用学科及地点见时间安排表。"
+            },
+            {
+              "label": "硕博连读及申请审核现场考核名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场综合考核考生名单",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+                "publishedAt": "2026-11-19"
+              },
+              "start": "2026-11-19",
+              "end": "2026-11-23",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读及申请审核考生心理测试",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士现场考核报到通知",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+                "publishedAt": "2026-11-20"
+              },
+              "start": "2026-11-24T08:00:00+08:00",
+              "end": "2026-11-24T18:00:00+08:00",
+              "kind": "review",
+              "note": "参加现场综合考核的考生均须完成，操作见报到通知附件。"
+            },
+            {
+              "label": "硕博连读及申请审核拟录取名单公示",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-04",
+              "kind": "review",
+              "note": "学校公告公示期为 10 个工作日。"
+            },
+            {
+              "label": "全日制定向拟录取考生协议提交",
+              "source": {
+                "title": "广西医科大学2027年硕博连读和申请审核制博士研究生拟录取名单公示",
+                "url": "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-24",
+              "kind": "materials",
+              "note": "公示结束后 5 个工作日内，按公告在 12 月 24 日前现场提交或通过 EMS 邮寄签字盖章的协议一式三份。"
             }
           ],
           "source": {
@@ -128256,6 +129314,59 @@
           },
           "kind": "payment",
           "note": "复试费为 120 元，缴费安排见学校后续通知。"
+        },
+        {
+          "label": "在职临床医师同等学力中医博士网上报名",
+          "source": {
+            "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+            "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+            "publishedAt": "2026-05-18"
+          },
+          "start": "2026-05-18",
+          "end": "2026-06-05",
+          "note": "通过学校同等学力申请博士学位报名系统提交。此类别与全日制博士研究生互斥报考。"
+        },
+        {
+          "label": "在职临床医师同等学力中医博士材料上传",
+          "source": {
+            "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+            "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+            "publishedAt": "2026-05-18"
+          },
+          "start": "2026-05-18",
+          "end": "2026-06-05",
+          "kind": "materials",
+          "note": "按章程上传报名表、学位与执业证明、导师确认表及科研证明。"
+        },
+        {
+          "label": "在职临床医师同等学力中医博士资格审核及现场确认公告",
+          "source": {
+            "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+            "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+            "publishedAt": "2026-05-18"
+          },
+          "kind": "review",
+          "note": "校方章程预计 2026 年 6 月底前发布现场确认通知。具体办理时段以通知为准。",
+          "tentative": true
+        },
+        {
+          "label": "在职临床医师同等学力中医博士缴费",
+          "source": {
+            "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+            "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+            "publishedAt": "2026-05-18"
+          },
+          "kind": "payment",
+          "note": "网报系统显示材料合格且待缴费后，按学校另行通知办理。"
+        },
+        {
+          "label": "2027 年在职临床医师同等学力中医博士招生目录",
+          "source": {
+            "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+            "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+          },
+          "kind": "system",
+          "note": "官方目录列出 13 个招生单位、对应专业及导师方向。"
         }
       ],
       "departments": [
@@ -128374,6 +129485,59 @@
               "kind": "review",
               "note": "章程安排在 2027 年 3 月中旬，日期以学校公告为准。",
               "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士网上报名",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "note": "通过学校同等学力申请博士学位报名系统提交。此类别与全日制博士研究生互斥报考。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士材料上传",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "kind": "materials",
+              "note": "按章程上传报名表、学位与执业证明、导师确认表及科研证明。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士资格审核及现场确认公告",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "review",
+              "note": "校方章程预计 2026 年 6 月底前发布现场确认通知。具体办理时段以通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士缴费",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "payment",
+              "note": "网报系统显示材料合格且待缴费后，按学校另行通知办理。"
+            },
+            {
+              "label": "2027 年在职临床医师同等学力中医博士招生目录",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+                "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+              },
+              "kind": "system",
+              "note": "官方目录列出 13 个招生单位、对应专业及导师方向。"
             }
           ],
           "source": {
@@ -128453,6 +129617,59 @@
               "end": "2026-12-08",
               "kind": "materials",
               "note": "到校提交或通过 EMS 邮寄至学校研究生院招生科。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士网上报名",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "note": "通过学校同等学力申请博士学位报名系统提交。此类别与全日制博士研究生互斥报考。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士材料上传",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "kind": "materials",
+              "note": "按章程上传报名表、学位与执业证明、导师确认表及科研证明。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士资格审核及现场确认公告",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "review",
+              "note": "校方章程预计 2026 年 6 月底前发布现场确认通知。具体办理时段以通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士缴费",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "payment",
+              "note": "网报系统显示材料合格且待缴费后，按学校另行通知办理。"
+            },
+            {
+              "label": "2027 年在职临床医师同等学力中医博士招生目录",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+                "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+              },
+              "kind": "system",
+              "note": "官方目录列出 13 个招生单位、对应专业及导师方向。"
             }
           ],
           "source": {
@@ -128577,6 +129794,59 @@
               "kind": "review",
               "note": "章程安排在 2027 年 3 月中旬，日期以学校公告为准。",
               "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士网上报名",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "note": "通过学校同等学力申请博士学位报名系统提交。此类别与全日制博士研究生互斥报考。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士材料上传",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "kind": "materials",
+              "note": "按章程上传报名表、学位与执业证明、导师确认表及科研证明。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士资格审核及现场确认公告",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "review",
+              "note": "校方章程预计 2026 年 6 月底前发布现场确认通知。具体办理时段以通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士缴费",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "payment",
+              "note": "网报系统显示材料合格且待缴费后，按学校另行通知办理。"
+            },
+            {
+              "label": "2027 年在职临床医师同等学力中医博士招生目录",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+                "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+              },
+              "kind": "system",
+              "note": "官方目录列出 13 个招生单位、对应专业及导师方向。"
             }
           ],
           "source": {
@@ -128701,6 +129971,59 @@
               "kind": "review",
               "note": "章程安排在 2027 年 3 月中旬，日期以学校公告为准。",
               "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士网上报名",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "note": "通过学校同等学力申请博士学位报名系统提交。此类别与全日制博士研究生互斥报考。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士材料上传",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "kind": "materials",
+              "note": "按章程上传报名表、学位与执业证明、导师确认表及科研证明。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士资格审核及现场确认公告",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "review",
+              "note": "校方章程预计 2026 年 6 月底前发布现场确认通知。具体办理时段以通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士缴费",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "payment",
+              "note": "网报系统显示材料合格且待缴费后，按学校另行通知办理。"
+            },
+            {
+              "label": "2027 年在职临床医师同等学力中医博士招生目录",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+                "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+              },
+              "kind": "system",
+              "note": "官方目录列出 13 个招生单位、对应专业及导师方向。"
             }
           ],
           "source": {
@@ -128825,6 +130148,59 @@
               "kind": "review",
               "note": "章程安排在 2027 年 3 月中旬，日期以学校公告为准。",
               "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士网上报名",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "note": "通过学校同等学力申请博士学位报名系统提交。此类别与全日制博士研究生互斥报考。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士材料上传",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "kind": "materials",
+              "note": "按章程上传报名表、学位与执业证明、导师确认表及科研证明。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士资格审核及现场确认公告",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "review",
+              "note": "校方章程预计 2026 年 6 月底前发布现场确认通知。具体办理时段以通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士缴费",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "payment",
+              "note": "网报系统显示材料合格且待缴费后，按学校另行通知办理。"
+            },
+            {
+              "label": "2027 年在职临床医师同等学力中医博士招生目录",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+                "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+              },
+              "kind": "system",
+              "note": "官方目录列出 13 个招生单位、对应专业及导师方向。"
             }
           ],
           "source": {
@@ -128949,6 +130325,59 @@
               "kind": "review",
               "note": "章程安排在 2027 年 3 月中旬，日期以学校公告为准。",
               "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士网上报名",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "note": "通过学校同等学力申请博士学位报名系统提交。此类别与全日制博士研究生互斥报考。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士材料上传",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "kind": "materials",
+              "note": "按章程上传报名表、学位与执业证明、导师确认表及科研证明。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士资格审核及现场确认公告",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "review",
+              "note": "校方章程预计 2026 年 6 月底前发布现场确认通知。具体办理时段以通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士缴费",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "payment",
+              "note": "网报系统显示材料合格且待缴费后，按学校另行通知办理。"
+            },
+            {
+              "label": "2027 年在职临床医师同等学力中医博士招生目录",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+                "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+              },
+              "kind": "system",
+              "note": "官方目录列出 13 个招生单位、对应专业及导师方向。"
             }
           ],
           "source": {
@@ -129073,6 +130502,59 @@
               "kind": "review",
               "note": "章程安排在 2027 年 3 月中旬，日期以学校公告为准。",
               "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士网上报名",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "note": "通过学校同等学力申请博士学位报名系统提交。此类别与全日制博士研究生互斥报考。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士材料上传",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "kind": "materials",
+              "note": "按章程上传报名表、学位与执业证明、导师确认表及科研证明。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士资格审核及现场确认公告",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "review",
+              "note": "校方章程预计 2026 年 6 月底前发布现场确认通知。具体办理时段以通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士缴费",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "payment",
+              "note": "网报系统显示材料合格且待缴费后，按学校另行通知办理。"
+            },
+            {
+              "label": "2027 年在职临床医师同等学力中医博士招生目录",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+                "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+              },
+              "kind": "system",
+              "note": "官方目录列出 13 个招生单位、对应专业及导师方向。"
             }
           ],
           "source": {
@@ -129197,6 +130679,59 @@
               "kind": "review",
               "note": "章程安排在 2027 年 3 月中旬，日期以学校公告为准。",
               "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士网上报名",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "note": "通过学校同等学力申请博士学位报名系统提交。此类别与全日制博士研究生互斥报考。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士材料上传",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "kind": "materials",
+              "note": "按章程上传报名表、学位与执业证明、导师确认表及科研证明。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士资格审核及现场确认公告",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "review",
+              "note": "校方章程预计 2026 年 6 月底前发布现场确认通知。具体办理时段以通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士缴费",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "payment",
+              "note": "网报系统显示材料合格且待缴费后，按学校另行通知办理。"
+            },
+            {
+              "label": "2027 年在职临床医师同等学力中医博士招生目录",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+                "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+              },
+              "kind": "system",
+              "note": "官方目录列出 13 个招生单位、对应专业及导师方向。"
             }
           ],
           "source": {
@@ -129321,6 +130856,59 @@
               "kind": "review",
               "note": "章程安排在 2027 年 3 月中旬，日期以学校公告为准。",
               "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士网上报名",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "note": "通过学校同等学力申请博士学位报名系统提交。此类别与全日制博士研究生互斥报考。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士材料上传",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "kind": "materials",
+              "note": "按章程上传报名表、学位与执业证明、导师确认表及科研证明。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士资格审核及现场确认公告",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "review",
+              "note": "校方章程预计 2026 年 6 月底前发布现场确认通知。具体办理时段以通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士缴费",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "payment",
+              "note": "网报系统显示材料合格且待缴费后，按学校另行通知办理。"
+            },
+            {
+              "label": "2027 年在职临床医师同等学力中医博士招生目录",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+                "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+              },
+              "kind": "system",
+              "note": "官方目录列出 13 个招生单位、对应专业及导师方向。"
             }
           ],
           "source": {
@@ -129422,6 +131010,59 @@
               "kind": "review",
               "note": "章程安排在 2027 年 3 月中旬，日期以学校公告为准。",
               "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士网上报名",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "note": "通过学校同等学力申请博士学位报名系统提交。此类别与全日制博士研究生互斥报考。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士材料上传",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "kind": "materials",
+              "note": "按章程上传报名表、学位与执业证明、导师确认表及科研证明。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士资格审核及现场确认公告",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "review",
+              "note": "校方章程预计 2026 年 6 月底前发布现场确认通知。具体办理时段以通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士缴费",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "payment",
+              "note": "网报系统显示材料合格且待缴费后，按学校另行通知办理。"
+            },
+            {
+              "label": "2027 年在职临床医师同等学力中医博士招生目录",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+                "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+              },
+              "kind": "system",
+              "note": "官方目录列出 13 个招生单位、对应专业及导师方向。"
             }
           ],
           "source": {
@@ -129602,6 +131243,59 @@
               "kind": "review",
               "note": "章程安排在 2027 年 3 月中旬，日期以学校公告为准。",
               "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士网上报名",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "note": "通过学校同等学力申请博士学位报名系统提交。此类别与全日制博士研究生互斥报考。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士材料上传",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "kind": "materials",
+              "note": "按章程上传报名表、学位与执业证明、导师确认表及科研证明。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士资格审核及现场确认公告",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "review",
+              "note": "校方章程预计 2026 年 6 月底前发布现场确认通知。具体办理时段以通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士缴费",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "payment",
+              "note": "网报系统显示材料合格且待缴费后，按学校另行通知办理。"
+            },
+            {
+              "label": "2027 年在职临床医师同等学力中医博士招生目录",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+                "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+              },
+              "kind": "system",
+              "note": "官方目录列出 13 个招生单位、对应专业及导师方向。"
             }
           ],
           "source": {
@@ -129610,6 +131304,69 @@
             "publishedAt": "2026-11-19"
           },
           "code": "115"
+        },
+        {
+          "name": "北海市中医医院",
+          "windows": [
+            {
+              "label": "在职临床医师同等学力中医博士网上报名",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "note": "通过学校同等学力申请博士学位报名系统提交。此类别与全日制博士研究生互斥报考。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士材料上传",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "kind": "materials",
+              "note": "按章程上传报名表、学位与执业证明、导师确认表及科研证明。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士资格审核及现场确认公告",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "review",
+              "note": "校方章程预计 2026 年 6 月底前发布现场确认通知。具体办理时段以通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士缴费",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "payment",
+              "note": "网报系统显示材料合格且待缴费后，按学校另行通知办理。"
+            },
+            {
+              "label": "2027 年在职临床医师同等学力中医博士招生目录",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+                "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+              },
+              "kind": "system",
+              "note": "官方目录列出 13 个招生单位、对应专业及导师方向。"
+            }
+          ],
+          "source": {
+            "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+            "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+          },
+          "code": "119"
         },
         {
           "name": "防城港市中医医院",
@@ -129703,6 +131460,59 @@
               "kind": "review",
               "note": "章程安排在 2027 年 3 月中旬，日期以学校公告为准。",
               "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士网上报名",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "note": "通过学校同等学力申请博士学位报名系统提交。此类别与全日制博士研究生互斥报考。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士材料上传",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "start": "2026-05-18",
+              "end": "2026-06-05",
+              "kind": "materials",
+              "note": "按章程上传报名表、学位与执业证明、导师确认表及科研证明。"
+            },
+            {
+              "label": "在职临床医师同等学力中医博士资格审核及现场确认公告",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "review",
+              "note": "校方章程预计 2026 年 6 月底前发布现场确认通知。具体办理时段以通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "在职临床医师同等学力中医博士缴费",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师以研究生毕业同等学力申请中医博士专业学位招生章程",
+                "url": "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064",
+                "publishedAt": "2026-05-18"
+              },
+              "kind": "payment",
+              "note": "网报系统显示材料合格且待缴费后，按学校另行通知办理。"
+            },
+            {
+              "label": "2027 年在职临床医师同等学力中医博士招生目录",
+              "source": {
+                "title": "广西中医药大学2027年在职临床医师同等学力中医博士专业学位招生目录",
+                "url": "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx"
+              },
+              "kind": "system",
+              "note": "官方目录列出 13 个招生单位、对应专业及导师方向。"
             }
           ],
           "source": {

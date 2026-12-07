@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 305,
     "schoolsWithCurrentDates": 302,
     "schoolsWithOfficialCandidates": 308,
-    "currentListedDepartments": 3526,
-    "currentDepartmentsWithDates": 3289,
-    "confirmedRegistrationDeadlines": 3528,
+    "currentListedDepartments": 3527,
+    "currentDepartmentsWithDates": 3290,
+    "confirmedRegistrationDeadlines": 3542,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -4819,9 +4819,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10758",
         "departmentCount": 10
       },
-      "siteCandidates": 11,
-      "sitesChecked": 21,
-      "verifiedSchoolTimeItems": 3,
+      "siteCandidates": 16,
+      "sitesChecked": 30,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 8,
       "departmentsWithDates": 8,
       "candidateSourceUrls": [
@@ -4835,12 +4835,19 @@
         "https://nxy.xjau.edu.cn/_upload/article/files/ed/f1/217e3fda41e09f3c1d072346875f/bf7f2551-5f10-4259-bb01-da49950d5c7a.pdf",
         "https://yjsc.xjau.edu.cn/2026/1113/c2154a119527/page.htm",
         "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm",
-        "https://yyxy.xjau.edu.cn/_upload/article/files/e2/c6/718b1a654e9a8174d1ff126212de/ff8e54f0-967a-4d9c-a8e9-63a86f6442e0.pdf"
+        "https://yyxy.xjau.edu.cn/_upload/article/files/e2/c6/718b1a654e9a8174d1ff126212de/ff8e54f0-967a-4d9c-a8e9-63a86f6442e0.pdf",
+        "https://chce.xjau.edu.cn/2026/1120/c1309a119640/page.htm",
+        "https://jmxy.xjau.edu.cn/2026/1120/c4856a119641/page.htm",
+        "https://mee.xjau.edu.cn/2026/1116/c5179a119569/page.htm",
+        "https://nxy.xjau.edu.cn/2026/1119/c926a119614/page.htm",
+        "https://yyxy.xjau.edu.cn/2026/1118/c3062a119605/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368611.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "schoolAdmissionsIndex": "https://yjsc.xjau.edu.cn/2026/1119/c2154a119628/page.htm",
+      "reviewNote": "以研究生院汇总核齐当前 8 个公布实施细则的学院。补录农学院、园艺学院、草业学院加试，园艺学院面试、动物科学学院硕博连读、经济管理学院专业及英语分场；按原文将机电工程学院综合考核标为预计。"
     },
     {
       "slug": "cn-234",
@@ -8849,8 +8856,8 @@
         "departmentCount": 13
       },
       "siteCandidates": 19,
-      "sitesChecked": 19,
-      "verifiedSchoolTimeItems": 10,
+      "sitesChecked": 24,
+      "verifiedSchoolTimeItems": 17,
       "verifiedCurrentDepartments": 13,
       "departmentsWithDates": 13,
       "chsiProfile": {
@@ -8864,8 +8871,15 @@
         "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261030311164717413.pdf",
         "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/P020261124376373958553.pdf",
         "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241318.html",
-        "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html"
-      ]
+        "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/t241477.html",
+        "https://yjs.gxmu.edu.cn/tzxw/tzgg/P020261127352734141191.pdf",
+        "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242484.html",
+        "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242530.html",
+        "https://yjs.gxmu.edu.cn/tzxw/tzgg/t242820.html",
+        "https://yjs.gxmu.edu.cn/tzxw/tzgg/t243230.html"
+      ],
+      "schoolAdmissionsIndex": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/",
+      "reviewNote": "补齐硕博连读及申请审核现场考核的心理测试、正式公示和定向协议节点。核对在职医师官方目录的四个院系及资格、缴费、复试流程。11 月另发的外语统考扫码公告面向在读学员。"
     },
     {
       "slug": "cn-531",
@@ -10604,11 +10618,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10600",
         "departmentCount": 13
       },
-      "siteCandidates": 3,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 7,
-      "verifiedCurrentDepartments": 14,
-      "departmentsWithDates": 14,
+      "siteCandidates": 5,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 12,
+      "verifiedCurrentDepartments": 15,
+      "departmentsWithDates": 15,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368437.dhtml",
         "pagesChecked": 3
@@ -10616,8 +10630,12 @@
       "candidateSourceUrls": [
         "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/11/19/%E3%80%8A%E5%B9%BF%E8%A5%BF%E4%B8%AD%E5%8C%BB%E8%8D%AF%E5%A4%A7%E5%AD%A62027%E5%B9%B4%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AB%A0%E7%A8%8B%E3%80%8B%EF%BC%88%E5%8F%91%E5%B8%83%EF%BC%89(2).pdf",
         "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/11/19/%E5%B9%BF%E8%A5%BF%E4%B8%AD%E5%8C%BB%E8%8D%AF%E5%A4%A7%E5%AD%A62027%E5%B9%B4%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E4%B8%93%E4%B8%9A%E7%9B%AE%E5%BD%95%EF%BC%88%E5%8F%91%E5%B8%83%E5%AE%98%E7%BD%91%EF%BC%89(1).pdf",
-        "https://www.gxtcmu.edu.cn/yjsy/zsgz1/bszs/content_91121"
-      ]
+        "https://www.gxtcmu.edu.cn/yjsy/zsgz1/bszs/content_91121",
+        "https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2026/05/20/附件1-招生目录（新）.xlsx",
+        "https://www.gxtcmu.edu.cn/yjsy/tzgg/zsgz/content_87064"
+      ],
+      "schoolAdmissionsIndex": "https://www.gxtcmu.edu.cn/yjsy/zsgz1/bszs",
+      "reviewNote": "核对 2027 级在职临床医师同等学力中医博士专业学位的 13 个招生单位及独立报名和材料时段。该类别目录新增北海市中医医院。缴费和现场确认确切时段待查后续公布的通知。"
     },
     {
       "slug": "cn-1062",
