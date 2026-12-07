@@ -3410,11 +3410,1543 @@
           "end": "2027-01-15",
           "kind": "review",
           "note": "由培养单位向研究生招生办公室提交名单、审批表和考核记录。"
+        },
+        {
+          "label": "2027 年博士招生专业目录",
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "kind": "system",
+          "note": "校方招生平台公开列出 22 个招生单位。"
+        },
+        {
+          "label": "申请考核材料审核成绩及准考名单公布",
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生章程",
+            "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+            "publishedAt": "2026-11-13"
+          },
+          "kind": "review",
+          "note": "校级章程安排在 2026 年 12 月下旬公布。"
+        },
+        {
+          "label": "申请考核笔试（初步安排）",
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生章程",
+            "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+            "publishedAt": "2026-11-13"
+          },
+          "start": "2027-01-13",
+          "kind": "review",
+          "note": "具体安排以研究生院及各学院后续通知为准。",
+          "tentative": true
+        },
+        {
+          "label": "本科直博校内预报名及上传材料",
+          "source": {
+            "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+            "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+            "publishedAt": "2026-09-04"
+          },
+          "end": "2026-09-09T17:30:00+08:00",
+          "note": "报名开始时间以各学院公告为准。通过校内招生系统普通推免模块报名，并上传直博补充材料。"
+        },
+        {
+          "label": "本科直博推免考试报名费缴纳",
+          "source": {
+            "title": "北京外国语大学2027年推免考试报名费在线缴费须知",
+            "url": "https://graduate.bfsu.edu.cn/info/1048/4496.htm",
+            "publishedAt": "2026-09-11"
+          },
+          "start": "2026-09-11",
+          "end": "2026-09-16",
+          "kind": "payment",
+          "note": "获得准考资格的考生通过学校财务系统缴费 100 元。"
+        },
+        {
+          "label": "本科直博复试（初步安排）",
+          "source": {
+            "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+            "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+            "publishedAt": "2026-09-04"
+          },
+          "start": "2026-09-13",
+          "end": "2026-09-15",
+          "kind": "review",
+          "note": "北外校级初步安排，具体日期和场次以各学院通知为准。",
+          "tentative": true
+        },
+        {
+          "label": "本科直博研招网填报志愿",
+          "source": {
+            "title": "研招网 2027 年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "全国系统的志愿填报时段。北外直博考生须按学校通知通过研招网填报志愿并确认待录取。"
         }
       ],
       "departments": [
         {
-          "name": "国际新闻与传播学院",
+          "name": "英语学院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博招生专业",
+              "source": {
+                "title": "北京外国语大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4436.htm",
+                "publishedAt": "2026-09-05"
+              },
+              "kind": "system",
+              "note": "2027 年直博目录列出英语语言文学。"
+            },
+            {
+              "label": "本科直博校内预报名及上传材料",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-09T17:30:00+08:00",
+              "note": "报名开始时间以各学院公告为准。通过校内招生系统普通推免模块报名，并上传直博补充材料。"
+            },
+            {
+              "label": "本科直博推免考试报名费缴纳",
+              "source": {
+                "title": "北京外国语大学2027年推免考试报名费在线缴费须知",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4496.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-11",
+              "end": "2026-09-16",
+              "kind": "payment",
+              "note": "获得准考资格的考生通过学校财务系统缴费 100 元。"
+            },
+            {
+              "label": "本科直博复试（初步安排）",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "start": "2026-09-13",
+              "end": "2026-09-15",
+              "kind": "review",
+              "note": "北外校级初步安排，具体日期和场次以各学院通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国系统的志愿填报时段。北外直博考生须按学校通知通过研招网填报志愿并确认待录取。"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "001"
+        },
+        {
+          "name": "俄语学院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博招生专业",
+              "source": {
+                "title": "北京外国语大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4436.htm",
+                "publishedAt": "2026-09-05"
+              },
+              "kind": "system",
+              "note": "2027 年直博目录列出俄语语言文学。"
+            },
+            {
+              "label": "本科直博校内预报名及上传材料",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-09T17:30:00+08:00",
+              "note": "报名开始时间以各学院公告为准。通过校内招生系统普通推免模块报名，并上传直博补充材料。"
+            },
+            {
+              "label": "本科直博推免考试报名费缴纳",
+              "source": {
+                "title": "北京外国语大学2027年推免考试报名费在线缴费须知",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4496.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-11",
+              "end": "2026-09-16",
+              "kind": "payment",
+              "note": "获得准考资格的考生通过学校财务系统缴费 100 元。"
+            },
+            {
+              "label": "本科直博复试（初步安排）",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "start": "2026-09-13",
+              "end": "2026-09-15",
+              "kind": "review",
+              "note": "北外校级初步安排，具体日期和场次以各学院通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国系统的志愿填报时段。北外直博考生须按学校通知通过研招网填报志愿并确认待录取。"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "002"
+        },
+        {
+          "name": "法语语言文化学院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "003"
+        },
+        {
+          "name": "德语学院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "004"
+        },
+        {
+          "name": "西班牙语葡萄牙语学院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "007"
+        },
+        {
+          "name": "阿拉伯学院",
+          "windows": [],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "008"
+        },
+        {
+          "name": "欧洲语言文化学院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "009"
+        },
+        {
+          "name": "亚洲学院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "010"
+        },
+        {
+          "name": "高级翻译学院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "011"
+        },
+        {
+          "name": "中国语言文学学院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "012"
+        },
+        {
+          "name": "中国外语与教育研究中心",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博招生专业",
+              "source": {
+                "title": "北京外国语大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4436.htm",
+                "publishedAt": "2026-09-05"
+              },
+              "kind": "system",
+              "note": "2027 年直博目录列出外国语言学及应用语言学、外语教育学。"
+            },
+            {
+              "label": "本科直博校内预报名及上传材料",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-09T17:30:00+08:00",
+              "note": "报名开始时间以各学院公告为准。通过校内招生系统普通推免模块报名，并上传直博补充材料。"
+            },
+            {
+              "label": "本科直博推免考试报名费缴纳",
+              "source": {
+                "title": "北京外国语大学2027年推免考试报名费在线缴费须知",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4496.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-11",
+              "end": "2026-09-16",
+              "kind": "payment",
+              "note": "获得准考资格的考生通过学校财务系统缴费 100 元。"
+            },
+            {
+              "label": "本科直博复试（初步安排）",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "start": "2026-09-13",
+              "end": "2026-09-15",
+              "kind": "review",
+              "note": "北外校级初步安排，具体日期和场次以各学院通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国系统的志愿填报时段。北外直博考生须按学校通知通过研招网填报志愿并确认待录取。"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "013"
+        },
+        {
+          "name": "国际关系学院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博招生专业",
+              "source": {
+                "title": "北京外国语大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4436.htm",
+                "publishedAt": "2026-09-05"
+              },
+              "kind": "system",
+              "note": "2027 年直博目录列出国际关系与区域研究。"
+            },
+            {
+              "label": "本科直博校内预报名及上传材料",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-09T17:30:00+08:00",
+              "note": "报名开始时间以各学院公告为准。通过校内招生系统普通推免模块报名，并上传直博补充材料。"
+            },
+            {
+              "label": "本科直博推免考试报名费缴纳",
+              "source": {
+                "title": "北京外国语大学2027年推免考试报名费在线缴费须知",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4496.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-11",
+              "end": "2026-09-16",
+              "kind": "payment",
+              "note": "获得准考资格的考生通过学校财务系统缴费 100 元。"
+            },
+            {
+              "label": "本科直博复试（初步安排）",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "start": "2026-09-13",
+              "end": "2026-09-15",
+              "kind": "review",
+              "note": "北外校级初步安排，具体日期和场次以各学院通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国系统的志愿填报时段。北外直博考生须按学校通知通过研招网填报志愿并确认待录取。"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "014"
+        },
+        {
+          "name": "国际商学院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博招生专业",
+              "source": {
+                "title": "北京外国语大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4436.htm",
+                "publishedAt": "2026-09-05"
+              },
+              "kind": "system",
+              "note": "2027 年直博目录列出管理科学与工程。"
+            },
+            {
+              "label": "本科直博校内预报名及上传材料",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-09T17:30:00+08:00",
+              "note": "报名开始时间以各学院公告为准。通过校内招生系统普通推免模块报名，并上传直博补充材料。"
+            },
+            {
+              "label": "本科直博推免考试报名费缴纳",
+              "source": {
+                "title": "北京外国语大学2027年推免考试报名费在线缴费须知",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4496.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-11",
+              "end": "2026-09-16",
+              "kind": "payment",
+              "note": "获得准考资格的考生通过学校财务系统缴费 100 元。"
+            },
+            {
+              "label": "本科直博复试（初步安排）",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "start": "2026-09-13",
+              "end": "2026-09-15",
+              "kind": "review",
+              "note": "北外校级初步安排，具体日期和场次以各学院通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国系统的志愿填报时段。北外直博考生须按学校通知通过研招网填报志愿并确认待录取。"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "016"
+        },
+        {
+          "name": "法学院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博招生专业",
+              "source": {
+                "title": "北京外国语大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4436.htm",
+                "publishedAt": "2026-09-05"
+              },
+              "kind": "system",
+              "note": "2027 年直博目录列出区域国别学。"
+            },
+            {
+              "label": "本科直博校内预报名及上传材料",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-09T17:30:00+08:00",
+              "note": "报名开始时间以各学院公告为准。通过校内招生系统普通推免模块报名，并上传直博补充材料。"
+            },
+            {
+              "label": "本科直博推免考试报名费缴纳",
+              "source": {
+                "title": "北京外国语大学2027年推免考试报名费在线缴费须知",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4496.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-11",
+              "end": "2026-09-16",
+              "kind": "payment",
+              "note": "获得准考资格的考生通过学校财务系统缴费 100 元。"
+            },
+            {
+              "label": "本科直博复试（初步安排）",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "start": "2026-09-13",
+              "end": "2026-09-15",
+              "kind": "review",
+              "note": "北外校级初步安排，具体日期和场次以各学院通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国系统的志愿填报时段。北外直博考生须按学校通知通过研招网填报志愿并确认待录取。"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "017"
+        },
+        {
+          "name": "外国文学研究所",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "本科直博招生专业",
+              "source": {
+                "title": "北京外国语大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4436.htm",
+                "publishedAt": "2026-09-05"
+              },
+              "kind": "system",
+              "note": "2027 年直博目录列出比较文学与跨文化研究。"
+            },
+            {
+              "label": "本科直博校内预报名及上传材料",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-09T17:30:00+08:00",
+              "note": "报名开始时间以各学院公告为准。通过校内招生系统普通推免模块报名，并上传直博补充材料。"
+            },
+            {
+              "label": "本科直博推免考试报名费缴纳",
+              "source": {
+                "title": "北京外国语大学2027年推免考试报名费在线缴费须知",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4496.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-11",
+              "end": "2026-09-16",
+              "kind": "payment",
+              "note": "获得准考资格的考生通过学校财务系统缴费 100 元。"
+            },
+            {
+              "label": "本科直博复试（初步安排）",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "start": "2026-09-13",
+              "end": "2026-09-15",
+              "kind": "review",
+              "note": "北外校级初步安排，具体日期和场次以各学院通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国系统的志愿填报时段。北外直博考生须按学校通知通过研招网填报志愿并确认待录取。"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "018"
+        },
+        {
+          "name": "国际中国文化研究院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博招生专业",
+              "source": {
+                "title": "北京外国语大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4436.htm",
+                "publishedAt": "2026-09-05"
+              },
+              "kind": "system",
+              "note": "2027 年直博目录列出比较文学与跨文化研究。"
+            },
+            {
+              "label": "本科直博推免考试报名费缴纳",
+              "source": {
+                "title": "北京外国语大学2027年推免考试报名费在线缴费须知",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4496.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-11",
+              "end": "2026-09-16",
+              "kind": "payment",
+              "note": "获得准考资格的考生通过学校财务系统缴费 100 元。"
+            },
+            {
+              "label": "本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国系统的志愿填报时段。北外直博考生须按学校通知通过研招网填报志愿并确认待录取。"
+            },
+            {
+              "label": "本科直博校内预报名及上传材料",
+              "source": {
+                "title": "北外国际中国文化研究院关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）的通知",
+                "url": "https://iics.bfsu.edu.cn/info/1206/17519.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-09T17:00:00+08:00",
+              "note": "通过北外普通推免模块报名，提交个人陈述、研究计划书及两封专家推荐信等材料。"
+            },
+            {
+              "label": "本科直博资格审核及复试名单公布",
+              "source": {
+                "title": "北外国际中国文化研究院关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）的通知",
+                "url": "https://iics.bfsu.edu.cn/info/1206/17519.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "start": "2026-09-10",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博复试现场资格审核",
+              "source": {
+                "title": "北外国际中国文化研究院关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）的通知",
+                "url": "https://iics.bfsu.edu.cn/info/1206/17519.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "start": "2026-09-14T08:00:00+08:00",
+              "end": "2026-09-14T08:50:00+08:00",
+              "kind": "review",
+              "note": "须带相关材料原件。"
+            },
+            {
+              "label": "本科直博复试笔试",
+              "source": {
+                "title": "北外国际中国文化研究院关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）的通知",
+                "url": "https://iics.bfsu.edu.cn/info/1206/17519.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "start": "2026-09-14T09:00:00+08:00",
+              "end": "2026-09-14T11:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博复试面试",
+              "source": {
+                "title": "北外国际中国文化研究院关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）的通知",
+                "url": "https://iics.bfsu.edu.cn/info/1206/17519.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "start": "2026-09-14T14:00:00+08:00",
+              "end": "2026-09-14T16:00:00+08:00",
+              "kind": "review",
+              "note": "提前 15 分钟到场签到。"
+            },
+            {
+              "label": "本科直博接收与录取",
+              "source": {
+                "title": "北外国际中国文化研究院关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）的通知",
+                "url": "https://iics.bfsu.edu.cn/info/1206/17519.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "start": "2026-09-21",
+              "end": "2026-09-24",
+              "kind": "review",
+              "note": "按通知通过研招网推免系统确认待录取。"
+            }
+          ],
+          "source": {
+            "title": "北外国际中国文化研究院关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）的通知",
+            "url": "https://iics.bfsu.edu.cn/info/1206/17519.htm",
+            "publishedAt": "2026-09-04"
+          },
+          "code": "019"
+        },
+        {
+          "name": "国际新闻与传播学院（艺术研究院）",
           "windows": [
             {
               "label": "网上报名及缴费",
@@ -3449,6 +4981,25 @@
               "note": "以研究生院及各学院后续通知为准。",
               "kind": "review",
               "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
             }
           ],
           "source": {
@@ -3456,6 +5007,280 @@
             "url": "https://graduate.bfsu.edu.cn/info/1047/4696.htm"
           },
           "code": "021"
+        },
+        {
+          "name": "历史学院（全球史研究院）",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "023"
+        },
+        {
+          "name": "教育学院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "024"
+        },
+        {
+          "name": "非洲学院",
+          "windows": [],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "028"
+        },
+        {
+          "name": "日语学院（日本学研究中心）",
+          "windows": [],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "031"
+        },
+        {
+          "name": "区域与全球治理高等研究院",
+          "windows": [
+            {
+              "label": "网上报名及缴费",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "提交报名材料",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "按校级章程执行。"
+            },
+            {
+              "label": "综合考核（初步安排）",
+              "source": {
+                "title": "北京外国语大学2027年博士研究生招生章程",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2027-01-13",
+              "end": "2027-01-15",
+              "note": "按校级章程执行。以研究生院及各学院后续通知为准。",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读校内招生系统申请及缴费",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "start": "2026-11-13",
+              "end": "2026-12-11",
+              "note": "适用于符合条件的本校在读硕士研究生，报名前须向培养单位确认招生计划。"
+            },
+            {
+              "label": "硕博连读纸质申请材料提交",
+              "source": {
+                "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+                "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm"
+              },
+              "end": "2026-12-11",
+              "kind": "materials"
+            },
+            {
+              "label": "本科直博招生专业",
+              "source": {
+                "title": "北京外国语大学2027年接收推荐免试研究生（含直博生）招生专业目录",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4436.htm",
+                "publishedAt": "2026-09-05"
+              },
+              "kind": "system",
+              "note": "2027 年直博目录列出区域国别学。"
+            },
+            {
+              "label": "本科直博校内预报名及上传材料",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "end": "2026-09-09T17:30:00+08:00",
+              "note": "报名开始时间以各学院公告为准。通过校内招生系统普通推免模块报名，并上传直博补充材料。"
+            },
+            {
+              "label": "本科直博推免考试报名费缴纳",
+              "source": {
+                "title": "北京外国语大学2027年推免考试报名费在线缴费须知",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4496.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-11",
+              "end": "2026-09-16",
+              "kind": "payment",
+              "note": "获得准考资格的考生通过学校财务系统缴费 100 元。"
+            },
+            {
+              "label": "本科直博复试（初步安排）",
+              "source": {
+                "title": "北京外国语大学关于接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）工作办法",
+                "url": "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+                "publishedAt": "2026-09-04"
+              },
+              "start": "2026-09-13",
+              "end": "2026-09-15",
+              "kind": "review",
+              "note": "北外校级初步安排，具体日期和场次以各学院通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国系统的志愿填报时段。北外直博考生须按学校通知通过研招网填报志愿并确认待录取。"
+            }
+          ],
+          "source": {
+            "title": "北京外国语大学2027年博士研究生招生专业目录",
+            "url": "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+            "publishedAt": "2026-11-13"
+          },
+          "code": "032"
         }
       ]
     },
@@ -59921,6 +61746,28 @@
           "kind": "review",
           "note": "校级首批通知预计于 2027 年 1 月中下旬公示。",
           "tentative": true
+        },
+        {
+          "label": "本科直博研招网填报志愿",
+          "source": {
+            "title": "研招网 2027 年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "全国系统的志愿填报时段。南工大各学院考核场次由学院安排。"
+        },
+        {
+          "label": "本科直博学院综合考核完成",
+          "source": {
+            "title": "南京工业大学2027年接收推荐免试研究生（含直博生）招生章程",
+            "url": "https://gra.njtech.edu.cn/zsw/info/1021/1662.htm",
+            "publishedAt": "2026-09-17"
+          },
+          "end": "2026-10-17",
+          "kind": "review",
+          "note": "学校要求在 10 月 17 日之前完成。学院自行确定考核日期并通知考生。"
         }
       ],
       "departments": [
@@ -60055,6 +61902,48 @@
               "end": "2026-12-27",
               "kind": "review",
               "note": "考核地点由各博士招生学院另行通知。"
+            },
+            {
+              "label": "本科直博研招网填报志愿",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "全国系统的志愿填报时段。学院在化学工程与技术专业招收直博生，分批考核，额满为止。"
+            },
+            {
+              "label": "本科直博电子材料提交",
+              "source": {
+                "title": "南京工业大学化工学院2027年推荐免试研究生（含直博生）招生综合考核实施细则",
+                "url": "https://hgy.njtech.edu.cn/info/1054/4769.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "materials",
+              "note": "推免系统报名成功后 48 小时内发送 PDF 材料至学院指定邮箱。"
+            },
+            {
+              "label": "本科直博纸质材料寄出",
+              "source": {
+                "title": "南京工业大学化工学院2027年推荐免试研究生（含直博生）招生综合考核实施细则",
+                "url": "https://hgy.njtech.edu.cn/info/1054/4769.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "kind": "materials",
+              "note": "推免系统报名成功后 3 天内通过邮政 EMS 寄出，以邮戳时间为准。"
+            },
+            {
+              "label": "本科直博综合考核完成",
+              "source": {
+                "title": "南京工业大学化工学院2027年推荐免试研究生（含直博生）招生综合考核实施细则",
+                "url": "https://hgy.njtech.edu.cn/info/1054/4769.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "end": "2026-10-17",
+              "kind": "review",
+              "note": "学院要求在 10 月 17 日前完成综合考核。具体线上面试时间由学院与考生协商并通知。"
             }
           ],
           "source": {

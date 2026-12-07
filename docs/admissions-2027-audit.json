@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 304,
     "schoolsWithCurrentDates": 301,
     "schoolsWithOfficialCandidates": 306,
-    "currentListedDepartments": 3490,
-    "currentDepartmentsWithDates": 3253,
-    "confirmedRegistrationDeadlines": 3444,
+    "currentListedDepartments": 3511,
+    "currentDepartmentsWithDates": 3271,
+    "confirmedRegistrationDeadlines": 3489,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -331,11 +331,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10030",
         "departmentCount": 22
       },
-      "siteCandidates": 3,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 7,
-      "verifiedCurrentDepartments": 1,
-      "departmentsWithDates": 1,
+      "siteCandidates": 9,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 14,
+      "verifiedCurrentDepartments": 22,
+      "departmentsWithDates": 19,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367862.dhtml",
         "pagesChecked": 3
@@ -343,9 +343,15 @@
       "candidateSourceUrls": [
         "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
         "https://graduate.bfsu.edu.cn/info/1047/4646.htm",
-        "https://graduate.bfsu.edu.cn/info/1047/4696.htm"
+        "https://graduate.bfsu.edu.cn/info/1047/4696.htm",
+        "https://graduate.bfsu.edu.cn/info/1048/4396.htm",
+        "https://graduate.bfsu.edu.cn/info/1048/4436.htm",
+        "https://graduate.bfsu.edu.cn/info/1048/4496.htm",
+        "https://yjszs.bfsu.edu.cn/#/directory/doctorMainland/list",
+        "https://yz.chsi.com.cn/tm/",
+        "https://iics.bfsu.edu.cn/info/1206/17519.htm"
       ],
-      "reviewNote": " 补核校级硕博连读通知，记录培养单位报送推荐及拟录取名单的两个节点。学院单独考核日程待核实。"
+      "reviewNote": "已核对校方 2027 年博士专业目录的全部 22 个招生单位及其代码。按目录中明确列出的报考方式录入章程中的统一报名和材料时间，对照推免目录给 9 个明确招收本科直博生的单位补录校级节点。独立院系考核日期待核实。 已用国际中国文化研究院公告补核该院直博报名截止、现场资格审核、笔试、面试和接收时段。"
     },
     {
       "slug": "cn-40",
@@ -3869,8 +3875,8 @@
         "departmentCount": 10
       },
       "siteCandidates": 10,
-      "sitesChecked": 20,
-      "verifiedSchoolTimeItems": 10,
+      "sitesChecked": 23,
+      "verifiedSchoolTimeItems": 12,
       "verifiedCurrentDepartments": 3,
       "departmentsWithDates": 3,
       "chsiProfile": {
@@ -3883,9 +3889,12 @@
         "https://gra.njtech.edu.cn/zsw/info/1006/1717.htm",
         "https://gra.njtech.edu.cn/zsw/info/1006/1720.htm",
         "https://gra.njtech.edu.cn/zsw/info/1009/1718.htm",
-        "https://gra.njtech.edu.cn/zsw/info/1008/1705.htm"
+        "https://gra.njtech.edu.cn/zsw/info/1008/1705.htm",
+        "https://gra.njtech.edu.cn/zsw/info/1021/1662.htm",
+        "https://yz.chsi.com.cn/tm/",
+        "https://hgy.njtech.edu.cn/info/1054/4769.htm"
       ],
-      "reviewNote": " 首批通知中的章程链接实际指向 2025 年简章。已根据博士招生栏目核对并替换为正式的 2027 年章程链接，同时补录当年专业目录入口、首批考核名单和成绩查询预告。目录附件需验证码，完整院系仍待核实。"
+      "reviewNote": " 首批通知中的章程链接实际指向 2025 年简章。已根据博士招生栏目核对并替换为正式的 2027 年章程链接，同时补录当年专业目录入口、首批考核名单和成绩查询预告。目录附件需验证码，完整院系仍待核实。 已补核含直博生的推免章程和研招网推免系统志愿期。 化工学院已核实化学工程与技术专业招收直博生，并补录电子材料和纸质材料的相对期限。"
     },
     {
       "slug": "cn-172",
