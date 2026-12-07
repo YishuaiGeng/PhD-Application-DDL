@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 304,
     "schoolsWithCurrentDates": 301,
     "schoolsWithOfficialCandidates": 306,
-    "currentListedDepartments": 3511,
-    "currentDepartmentsWithDates": 3271,
-    "confirmedRegistrationDeadlines": 3489,
+    "currentListedDepartments": 3518,
+    "currentDepartmentsWithDates": 3281,
+    "confirmedRegistrationDeadlines": 3494,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2348,23 +2348,36 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10290",
         "departmentCount": 18
       },
-      "siteCandidates": 5,
-      "sitesChecked": 23,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 4,
-      "departmentsWithDates": 3,
+      "siteCandidates": 18,
+      "sitesChecked": 41,
+      "verifiedSchoolTimeItems": 8,
+      "verifiedCurrentDepartments": 11,
+      "departmentsWithDates": 11,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368184.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "已核对研招网招生单位代码 10290 及徐州校本部博士招生栏目。北京校区 2027 年招生简章归招生单位代码 11413，徐州校本部 2027 年简章待核实。",
+      "reviewNote": "已核对研招网招生单位代码 10290 及徐州校本部博士招生栏目。北京校区 2027 年招生简章归招生单位代码 11413，徐州校本部 2027 年简章待核实。 已核对校级直博与本研贯通流程、材料提交和学院复试。新增或补录 9 个招生单位的直博安排，新增代码按研招网 2026 年目录核对。资源与地球科学学院细则所列预报名时刻与校级公告不一致，报名窗口采用校级系统关闭时间，并保留原文差异说明。",
       "schoolAdmissionsIndex": "https://yz.cumt.edu.cn/index/bszs.htm",
       "candidateSourceUrls": [
         "https://gs.cumt.edu.cn/info/1060/4370.htm",
         "http://see.cumt.edu.cn/__local/E/88/65/9DA7E48CF0A76B897E034BC35B7_9387F82A_21382.pdf",
         "https://energy.cumt.edu.cn/__local/6/02/AB/2B0FD2815BD74DFE20AC5A07D45_EADA0BD1_184EF.pdf",
         "https://ncee.cumt.edu.cn/info/1016/1513.htm",
-        "http://dm.cumt.edu.cn/info/1019/1528.htm"
+        "http://dm.cumt.edu.cn/info/1019/1528.htm",
+        "https://cace.cumt.edu.cn/__local/6/CF/2B/26B038CB9D57C4D5AFB0C9E899D_98CB394D_359C5.pdf",
+        "https://cese.cumt.edu.cn/__local/3/55/53/81E03CA9B42C41C60154F543EFB_D88BEBF0_26E51.pdf",
+        "https://design.cumt.edu.cn/__local/8/E1/C4/873CA76398E9CE9D2A4296A69BA_24DB18D3_1E6DD.pdf",
+        "https://math.cumt.edu.cn/_upload/article/files/e9/4d/e70c4d65474eb9d7d4f4496d3f22/fd34ccea-80a1-4239-a3d1-8349d9ea7fd6.pdf",
+        "https://scet.cumt.edu.cn/_upload/article/files/78/13/ce78b8cd444dbfe1b088723f972a/4efdcb7c-5445-460d-9b79-563ecef4e6bd.pdf",
+        "https://see.cumt.edu.cn/__local/5/2D/49/F8196A9D61255B9AF56AB2722AE_317B9D23_29E26.pdf",
+        "https://siee.cumt.edu.cn/__local/7/CD/E5/CF1D06D37B21FE2297E74965B66_69CD9DD6_36E5C.pdf",
+        "https://sres.cumt.edu.cn/__local/D/84/0E/778BC009856B21C9AAD7E62481A_413B6394_298CF.pdf",
+        "https://yz.chsi.com.cn/tm/",
+        "https://yz.cumt.edu.cn/info/1003/2596.htm",
+        "https://yz.cumt.edu.cn/info/1003/2597.htm",
+        "https://yz.cumt.edu.cn/info/1003/2598.htm",
+        "https://yz.cumt.edu.cn/info/1004/2592.htm"
       ]
     },
     {
@@ -5702,20 +5715,24 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11847",
         "departmentCount": 2
       },
-      "siteCandidates": 3,
-      "sitesChecked": 16,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 5,
+      "sitesChecked": 25,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 2,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 2,
       "candidateSourceUrls": [
         "https://www.fosu.edu.cn/yjszs/bszs/bszs_lxwm/21185.html",
         "https://www.fosu.edu.cn/yjszs/sszs/sszs_tzgg/21241.html",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://www.fosu.edu.cn/mee/postgraduate/postgraduate-admissions/31087.html",
+        "https://www.fosu.edu.cn/yjszs/sszs/sszs_tzgg/21105.html"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-688910014.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "schoolAdmissionsIndex": "https://www.fosu.edu.cn/yjszs/category/bszs/bszs_jzml",
+      "reviewNote": "已核对 2027 年直博预报名及电子材料截止，并对照校方招生联系方式确认机械工程、畜牧学对应的 2 个招生院系。机电学院公布了直博资格审查和远程考核要求，具体日期待核实。校方简章目录目前公开至 2026 年。"
     },
     {
       "slug": "cn-307",

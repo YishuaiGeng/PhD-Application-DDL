@@ -115945,6 +115945,27 @@
       },
       "windows": [
         {
+          "label": "本科直博预报名",
+          "source": {
+            "title": "佛山大学2027年接收推荐免试研究生预报名公告（含直博生）",
+            "url": "https://www.fosu.edu.cn/yjszs/sszs/sszs_tzgg/21105.html",
+            "publishedAt": "2026-09-03"
+          },
+          "end": "2026-09-18",
+          "note": "校方要求在 9 月 18 日前填写预报名问卷。正式志愿在研招网推免服务系统填报。"
+        },
+        {
+          "label": "本科直博预报名邮件提交材料",
+          "source": {
+            "title": "佛山大学2027年接收推荐免试研究生预报名公告（含直博生）",
+            "url": "https://www.fosu.edu.cn/yjszs/sszs/sszs_tzgg/21105.html",
+            "publishedAt": "2026-09-03"
+          },
+          "end": "2026-09-18",
+          "kind": "materials",
+          "note": "校方要求在 9 月 18 日前将申请表和成绩单等材料整理成压缩包发至指定邮箱。直博生同时提交两份正高职称专家书面推荐意见。"
+        },
+        {
           "label": "直博研招网全国志愿填报时段",
           "source": {
             "title": "研招网2027年推免服务系统说明",
@@ -115993,36 +116014,152 @@
           "name": "机电工程与自动化学院",
           "windows": [
             {
-              "label": "直博复试报到时提交申请材料",
+              "label": "本科直博招生专业",
               "source": {
-                "title": "佛山大学2027年接收推荐免试攻读研究生（含直博生）公告",
-                "url": "https://www.fosu.edu.cn/yjszs/sszs/sszs_tzgg/21241.html",
-                "publishedAt": "2026-09-17"
+                "title": "佛山大学2027年各学院博士研究生招生联系方式",
+                "url": "https://www.fosu.edu.cn/yjszs/bszs/bszs_lxwm/21185.html",
+                "publishedAt": "2026-09-11"
               },
-              "kind": "materials",
-              "note": "按学院通知提交材料，直博考生须提供两份相关专家推荐意见。"
+              "kind": "system",
+              "note": "机械工程（080200）。学校计划接收 3 人，实际人数按确认情况调整。院系代码参照 2026 年研招网目录。"
             },
             {
-              "label": "本科直博学院复试",
+              "label": "本科直博预报名",
+              "source": {
+                "title": "佛山大学2027年接收推荐免试研究生预报名公告（含直博生）",
+                "url": "https://www.fosu.edu.cn/yjszs/sszs/sszs_tzgg/21105.html",
+                "publishedAt": "2026-09-03"
+              },
+              "end": "2026-09-18",
+              "note": "校方要求在 9 月 18 日前填写预报名问卷。正式志愿在研招网推免服务系统填报。"
+            },
+            {
+              "label": "本科直博预报名邮件提交材料",
+              "source": {
+                "title": "佛山大学2027年接收推荐免试研究生预报名公告（含直博生）",
+                "url": "https://www.fosu.edu.cn/yjszs/sszs/sszs_tzgg/21105.html",
+                "publishedAt": "2026-09-03"
+              },
+              "end": "2026-09-18",
+              "kind": "materials",
+              "note": "校方要求在 9 月 18 日前将申请表和成绩单等材料整理成压缩包发至指定邮箱。直博生同时提交两份正高职称专家书面推荐意见。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "在研招网正式填报志愿。"
+            },
+            {
+              "label": "学校推免待录取流程完成日",
               "source": {
                 "title": "佛山大学2027年接收推荐免试攻读研究生（含直博生）公告",
                 "url": "https://www.fosu.edu.cn/yjszs/sszs/sszs_tzgg/21241.html",
                 "publishedAt": "2026-09-17"
               },
+              "end": "2026-10-20",
+              "kind": "system",
+              "note": "学校公告列示的接收安排。志愿填报及系统确认请依研招网实际开放时间办理。"
+            },
+            {
+              "label": "本科直博复试资格材料提交",
+              "source": {
+                "title": "佛山大学机电工程与自动化学院2027年接收推免生（含直博生）复试录取工作实施细则",
+                "url": "https://www.fosu.edu.cn/mee/postgraduate/postgraduate-admissions/31087.html",
+                "publishedAt": "2026-09-21"
+              },
+              "kind": "materials",
+              "note": "在研招网推免服务系统确认复试后，按学院通知向指定邮箱提交扫描件。直博生须附不少于 3000 字的研究计划书、两份正高职称专家推荐意见以及英语水平证明。"
+            },
+            {
+              "label": "机械工程本科直博远程复试",
+              "source": {
+                "title": "佛山大学机电工程与自动化学院2027年接收推免生（含直博生）复试录取工作实施细则",
+                "url": "https://www.fosu.edu.cn/mee/postgraduate/postgraduate-admissions/31087.html",
+                "publishedAt": "2026-09-21"
+              },
               "kind": "review",
-              "note": "场次及形式由学院通知。"
+              "note": "采用腾讯会议，钉钉为备用平台，具体场次以学院公告为准。"
+            },
+            {
+              "label": "本科直博公布复试成绩和拟录取结果",
+              "source": {
+                "title": "佛山大学机电工程与自动化学院2027年接收推免生（含直博生）复试录取工作实施细则",
+                "url": "https://www.fosu.edu.cn/mee/postgraduate/postgraduate-admissions/31087.html",
+                "publishedAt": "2026-09-21"
+              },
+              "kind": "review",
+              "note": "复试结束后 48 小时内公布成绩和拟录取结果。"
             }
           ],
           "source": {
-            "title": "佛山大学2027年各学院博士研究生招生联系方式",
-            "url": "https://www.fosu.edu.cn/yjszs/bszs/bszs_lxwm/21185.html",
-            "publishedAt": "2026-09-11"
+            "title": "佛山大学机电工程与自动化学院2027年接收推免生（含直博生）复试录取工作实施细则",
+            "url": "https://www.fosu.edu.cn/mee/postgraduate/postgraduate-admissions/31087.html",
+            "publishedAt": "2026-09-21"
           }
         },
         {
           "code": "159",
           "name": "动物科技学院",
           "windows": [
+            {
+              "label": "本科直博招生专业",
+              "source": {
+                "title": "佛山大学2027年各学院博士研究生招生联系方式",
+                "url": "https://www.fosu.edu.cn/yjszs/bszs/bszs_lxwm/21185.html",
+                "publishedAt": "2026-09-11"
+              },
+              "kind": "system",
+              "note": "畜牧学（090500）。学校计划接收 3 人，实际人数按确认情况调整。院系代码参照 2026 年研招网目录。"
+            },
+            {
+              "label": "本科直博预报名",
+              "source": {
+                "title": "佛山大学2027年接收推荐免试研究生预报名公告（含直博生）",
+                "url": "https://www.fosu.edu.cn/yjszs/sszs/sszs_tzgg/21105.html",
+                "publishedAt": "2026-09-03"
+              },
+              "end": "2026-09-18",
+              "note": "校方要求在 9 月 18 日前填写预报名问卷。正式志愿在研招网推免服务系统填报。"
+            },
+            {
+              "label": "本科直博预报名邮件提交材料",
+              "source": {
+                "title": "佛山大学2027年接收推荐免试研究生预报名公告（含直博生）",
+                "url": "https://www.fosu.edu.cn/yjszs/sszs/sszs_tzgg/21105.html",
+                "publishedAt": "2026-09-03"
+              },
+              "end": "2026-09-18",
+              "kind": "materials",
+              "note": "校方要求在 9 月 18 日前将申请表和成绩单等材料整理成压缩包发至指定邮箱。直博生同时提交两份正高职称专家书面推荐意见。"
+            },
+            {
+              "label": "直博研招网全国志愿填报时段",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "在研招网正式填报志愿。"
+            },
+            {
+              "label": "学校推免待录取流程完成日",
+              "source": {
+                "title": "佛山大学2027年接收推荐免试攻读研究生（含直博生）公告",
+                "url": "https://www.fosu.edu.cn/yjszs/sszs/sszs_tzgg/21241.html",
+                "publishedAt": "2026-09-17"
+              },
+              "end": "2026-10-20",
+              "kind": "system",
+              "note": "学校公告列示的接收安排。志愿填报及系统确认请依研招网实际开放时间办理。"
+            },
             {
               "label": "直博复试报到时提交申请材料",
               "source": {
@@ -129398,17 +129535,93 @@
     "cn-110": {
       "notice": {
         "title": "中国矿业大学2027年接收推荐免试研究生（含直博生）预报名通知",
-        "url": "https://gs.cumt.edu.cn/info/1060/4370.htm"
+        "url": "https://yz.cumt.edu.cn/info/1004/2592.htm",
+        "publishedAt": "2026-08-20"
       },
       "windows": [
         {
           "label": "本科直博预报名及上传材料",
           "source": {
             "title": "中国矿业大学2027年接收推荐免试研究生（含直博生）预报名通知",
-            "url": "https://gs.cumt.edu.cn/info/1060/4370.htm"
+            "url": "https://yz.cumt.edu.cn/info/1004/2592.htm",
+            "publishedAt": "2026-08-20"
           },
           "start": "2026-08-20",
           "end": "2026-09-18T17:00:00+08:00"
+        },
+        {
+          "label": "本科直博研招网正式填报志愿",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "全国志愿填报窗口。已完成矿大预报名的考生仍须在研招网正式填报，并按学院要求确认复试或待录取。"
+        },
+        {
+          "label": "本科直博研招网报名缴费",
+          "source": {
+            "title": "中国矿业大学关于做好2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作的通知",
+            "url": "https://yz.cumt.edu.cn/info/1003/2597.htm",
+            "publishedAt": "2026-09-08"
+          },
+          "kind": "payment",
+          "note": "正式报名时随推免服务系统流程办理。"
+        },
+        {
+          "label": "本科直博复试材料提交",
+          "source": {
+            "title": "中国矿业大学2027年接收推荐免试研究生复试录取工作公告",
+            "url": "https://yz.cumt.edu.cn/info/1003/2598.htm",
+            "publishedAt": "2026-09-08"
+          },
+          "kind": "materials",
+          "note": "以学院规定的提交方式和截止时间为准。邮寄方式接受中国邮政 EMS 或顺丰，直博生须提交专家推荐书。"
+        },
+        {
+          "label": "本校本研贯通项目直博预报名",
+          "source": {
+            "title": "中国矿业大学关于做好2027年本研贯通项目（含本硕博、直博）学生选拔工作的通知",
+            "url": "https://yz.cumt.edu.cn/info/1003/2596.htm",
+            "publishedAt": "2026-09-05"
+          },
+          "end": "2026-09-07T15:00:00+08:00",
+          "note": "在校内预推免系统招生类型选择直博生。外校推免生按学校接收推免工作通知办理。"
+        },
+        {
+          "label": "本校本研贯通项目直博考生提交资格确认材料",
+          "source": {
+            "title": "中国矿业大学关于做好2027年本研贯通项目（含本硕博、直博）学生选拔工作的通知",
+            "url": "https://yz.cumt.edu.cn/info/1003/2596.htm",
+            "publishedAt": "2026-09-05"
+          },
+          "end": "2026-09-09T15:00:00+08:00",
+          "kind": "materials",
+          "note": "向本人所在学院本科教学管理办公室提交项目研究生基本情况表及数据库电子版，并填写意向导师。"
+        },
+        {
+          "label": "本校本研贯通项目学院转送资格确认材料",
+          "source": {
+            "title": "中国矿业大学关于做好2027年本研贯通项目（含本硕博、直博）学生选拔工作的通知",
+            "url": "https://yz.cumt.edu.cn/info/1003/2596.htm",
+            "publishedAt": "2026-09-05"
+          },
+          "end": "2026-09-09T17:00:00+08:00",
+          "kind": "review",
+          "note": "由本科所在学院向报考学院转送电子材料。"
+        },
+        {
+          "label": "本校本研贯通项目学院向教务部报送材料",
+          "source": {
+            "title": "中国矿业大学关于做好2027年本研贯通项目（含本硕博、直博）学生选拔工作的通知",
+            "url": "https://yz.cumt.edu.cn/info/1003/2596.htm",
+            "publishedAt": "2026-09-05"
+          },
+          "end": "2026-09-10T12:00:00+08:00",
+          "kind": "review",
+          "note": "由学院报送签字盖章的纸质材料，同时发送电子版。"
         }
       ],
       "departments": [
@@ -129566,13 +129779,56 @@
               },
               "kind": "review",
               "note": "具体时间另行通知。"
+            },
+            {
+              "label": "本研贯通直博复试报到及提交材料",
+              "source": {
+                "title": "中国矿业大学电气工程学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://see.cumt.edu.cn/__local/5/2D/49/F8196A9D61255B9AF56AB2722AE_317B9D23_29E26.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-09T13:00:00+08:00",
+              "end": "2026-09-09T13:30:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "本研贯通直博复试",
+              "source": {
+                "title": "中国矿业大学电气工程学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://see.cumt.edu.cn/__local/5/2D/49/F8196A9D61255B9AF56AB2722AE_317B9D23_29E26.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-09T14:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "其他推免生复试报到及提交材料（含外校直博）",
+              "source": {
+                "title": "中国矿业大学电气工程学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://see.cumt.edu.cn/__local/5/2D/49/F8196A9D61255B9AF56AB2722AE_317B9D23_29E26.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-17T14:00:00+08:00",
+              "end": "2026-09-17T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "其他推免生复试（含外校直博）",
+              "source": {
+                "title": "中国矿业大学电气工程学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://see.cumt.edu.cn/__local/5/2D/49/F8196A9D61255B9AF56AB2722AE_317B9D23_29E26.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-18T08:00:00+08:00",
+              "kind": "review"
             }
           ],
           "source": {
             "title": "中国矿业大学电气工程学院2027年接收推荐免试攻读研究生（含直博生）补充公告",
             "url": "http://see.cumt.edu.cn/__local/E/88/65/9DA7E48CF0A76B897E034BC35B7_9387F82A_21382.pdf",
             "publishedAt": "2026-09-29"
-          }
+          },
+          "code": "023"
         },
         {
           "name": "矿业工程学院",
@@ -129587,13 +129843,353 @@
               "start": "2026-09-16",
               "kind": "system",
               "note": "适用于矿业工程学院本研贯通项目第三批次，公告同时覆盖本硕博和直博。"
+            },
+            {
+              "label": "本研贯通直博复试现场报到",
+              "source": {
+                "title": "中国矿业大学矿业工程学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://cese.cumt.edu.cn/__local/3/55/53/81E03CA9B42C41C60154F543EFB_D88BEBF0_26E51.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-09T08:30:00+08:00",
+              "kind": "materials",
+              "note": "矿业工程学院 A604，按细则提交申请材料。"
+            },
+            {
+              "label": "本研贯通直博复试",
+              "source": {
+                "title": "中国矿业大学矿业工程学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://cese.cumt.edu.cn/__local/3/55/53/81E03CA9B42C41C60154F543EFB_D88BEBF0_26E51.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-09T09:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "其他推免生复试报到（含符合条件的直博生）",
+              "source": {
+                "title": "中国矿业大学矿业工程学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://cese.cumt.edu.cn/__local/3/55/53/81E03CA9B42C41C60154F543EFB_D88BEBF0_26E51.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-18T08:30:00+08:00",
+              "kind": "materials",
+              "note": "矿业工程学院 A604。"
+            },
+            {
+              "label": "其他推免生复试（含符合条件的直博生）",
+              "source": {
+                "title": "中国矿业大学矿业工程学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://cese.cumt.edu.cn/__local/3/55/53/81E03CA9B42C41C60154F543EFB_D88BEBF0_26E51.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-18T09:00:00+08:00",
+              "kind": "review",
+              "tentative": true
+            },
+            {
+              "label": "本研贯通项目第三批复试成绩公布",
+              "source": {
+                "title": "中国矿业大学矿业工程学院2027年本研贯通项目（含本硕博、直博）第三批次复试成绩公布",
+                "url": "https://dm.cumt.edu.cn/info/1019/1528.htm",
+                "publishedAt": "2026-09-16"
+              },
+              "start": "2026-09-16",
+              "kind": "review"
             }
           ],
           "source": {
-            "title": "中国矿业大学矿业工程学院2027年本研贯通项目含直博第三批次复试成绩公布",
-            "url": "http://dm.cumt.edu.cn/info/1019/1528.htm",
-            "publishedAt": "2026-09-16"
-          }
+            "title": "中国矿业大学矿业工程学院2027年接收推荐免试研究生复试录取实施细则",
+            "url": "https://cese.cumt.edu.cn/__local/3/55/53/81E03CA9B42C41C60154F543EFB_D88BEBF0_26E51.pdf",
+            "publishedAt": "2026-09-08"
+          },
+          "code": "002"
+        },
+        {
+          "name": "资源与地球科学学院",
+          "windows": [
+            {
+              "label": "本科直博校内系统预报名",
+              "source": {
+                "title": "中国矿业大学2027年接收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yz.cumt.edu.cn/info/1004/2592.htm",
+                "publishedAt": "2026-08-20"
+              },
+              "end": "2026-09-18T17:00:00+08:00",
+              "note": "校级通知的系统关闭时间为 17:00。院系细则列当日 18:00，考生须以系统实际关闭时间为准。"
+            },
+            {
+              "label": "本校本研贯通直博复试报到及提交材料",
+              "source": {
+                "title": "中国矿业大学资源与地球科学学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://sres.cumt.edu.cn/__local/D/84/0E/778BC009856B21C9AAD7E62481A_413B6394_298CF.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-09T15:00:00+08:00",
+              "end": "2026-09-09T17:00:00+08:00",
+              "kind": "materials",
+              "note": "南湖校区资源楼 A407-1。"
+            },
+            {
+              "label": "本校本研贯通直博复试",
+              "source": {
+                "title": "中国矿业大学资源与地球科学学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://sres.cumt.edu.cn/__local/D/84/0E/778BC009856B21C9AAD7E62481A_413B6394_298CF.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-10T08:30:00+08:00",
+              "kind": "review",
+              "note": "08:00 到资源楼 C401 候考。"
+            },
+            {
+              "label": "其他推免生首批复试报到及提交材料（含直博）",
+              "source": {
+                "title": "中国矿业大学资源与地球科学学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://sres.cumt.edu.cn/__local/D/84/0E/778BC009856B21C9AAD7E62481A_413B6394_298CF.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-18T09:00:00+08:00",
+              "end": "2026-09-18T11:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "其他推免生首批面试（含直博）",
+              "source": {
+                "title": "中国矿业大学资源与地球科学学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://sres.cumt.edu.cn/__local/D/84/0E/778BC009856B21C9AAD7E62481A_413B6394_298CF.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-18T14:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "中国矿业大学资源与地球科学学院2027年接收推荐免试研究生复试录取实施细则",
+            "url": "https://sres.cumt.edu.cn/__local/D/84/0E/778BC009856B21C9AAD7E62481A_413B6394_298CF.pdf",
+            "publishedAt": "2026-09-08"
+          },
+          "code": "001"
+        },
+        {
+          "name": "力学与土木工程学院",
+          "windows": [
+            {
+              "label": "本研贯通直博首批复试报到及提交材料",
+              "source": {
+                "title": "中国矿业大学力学与土木工程学院、深地工程智能建造与健康运维全国重点实验室2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://cace.cumt.edu.cn/__local/6/CF/2B/26B038CB9D57C4D5AFB0C9E899D_98CB394D_359C5.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-10T08:30:00+08:00",
+              "kind": "materials",
+              "note": "力学与土木工程学院 A217。"
+            },
+            {
+              "label": "本研贯通直博首批现场复试",
+              "source": {
+                "title": "中国矿业大学力学与土木工程学院、深地工程智能建造与健康运维全国重点实验室2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://cace.cumt.edu.cn/__local/6/CF/2B/26B038CB9D57C4D5AFB0C9E899D_98CB394D_359C5.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-10T09:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "中国矿业大学力学与土木工程学院、深地工程智能建造与健康运维全国重点实验室2027年接收推荐免试研究生复试录取实施细则",
+            "url": "https://cace.cumt.edu.cn/__local/6/CF/2B/26B038CB9D57C4D5AFB0C9E899D_98CB394D_359C5.pdf",
+            "publishedAt": "2026-09-08"
+          },
+          "code": "003"
+        },
+        {
+          "name": "深地工程智能建造与健康运维全国重点实验室",
+          "windows": [
+            {
+              "label": "本研贯通直博首批复试报到及提交材料",
+              "source": {
+                "title": "中国矿业大学力学与土木工程学院、深地工程智能建造与健康运维全国重点实验室2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://cace.cumt.edu.cn/__local/6/CF/2B/26B038CB9D57C4D5AFB0C9E899D_98CB394D_359C5.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-10T08:30:00+08:00",
+              "kind": "materials",
+              "note": "力学与土木工程学院 A217。"
+            },
+            {
+              "label": "本研贯通直博首批现场复试",
+              "source": {
+                "title": "中国矿业大学力学与土木工程学院、深地工程智能建造与健康运维全国重点实验室2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://cace.cumt.edu.cn/__local/6/CF/2B/26B038CB9D57C4D5AFB0C9E899D_98CB394D_359C5.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-10T09:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "中国矿业大学力学与土木工程学院、深地工程智能建造与健康运维全国重点实验室2027年接收推荐免试研究生复试录取实施细则",
+            "url": "https://cace.cumt.edu.cn/__local/6/CF/2B/26B038CB9D57C4D5AFB0C9E899D_98CB394D_359C5.pdf",
+            "publishedAt": "2026-09-08"
+          },
+          "code": "022"
+        },
+        {
+          "name": "化工学院",
+          "windows": [
+            {
+              "label": "本研贯通直博提交纸质材料",
+              "source": {
+                "title": "中国矿业大学化工学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://scet.cumt.edu.cn/_upload/article/files/78/13/ce78b8cd444dbfe1b088723f972a/4efdcb7c-5445-460d-9b79-563ecef4e6bd.pdf",
+                "publishedAt": "2026-09-09"
+              },
+              "start": "2026-09-09T17:00:00+08:00",
+              "kind": "materials",
+              "note": "化工学院 A511-2。"
+            },
+            {
+              "label": "本研贯通直博复试",
+              "source": {
+                "title": "中国矿业大学化工学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://scet.cumt.edu.cn/_upload/article/files/78/13/ce78b8cd444dbfe1b088723f972a/4efdcb7c-5445-460d-9b79-563ecef4e6bd.pdf",
+                "publishedAt": "2026-09-09"
+              },
+              "start": "2026-09-10T08:30:00+08:00",
+              "end": "2026-09-10T17:00:00+08:00",
+              "kind": "review",
+              "note": "适用于矿物加工工程、化学工程与技术直博生，地点为南湖校区化工学院 A519。"
+            }
+          ],
+          "source": {
+            "title": "中国矿业大学化工学院2027年接收推荐免试研究生复试录取实施细则",
+            "url": "https://scet.cumt.edu.cn/_upload/article/files/78/13/ce78b8cd444dbfe1b088723f972a/4efdcb7c-5445-460d-9b79-563ecef4e6bd.pdf",
+            "publishedAt": "2026-09-09"
+          },
+          "code": "004"
+        },
+        {
+          "name": "信息与控制工程学院",
+          "windows": [
+            {
+              "label": "本校本研贯通直博纸质材料提交",
+              "source": {
+                "title": "中国矿业大学信息与控制工程学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://siee.cumt.edu.cn/__local/7/CD/E5/CF1D06D37B21FE2297E74965B66_69CD9DD6_36E5C.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-08T09:00:00+08:00",
+              "end": "2026-09-08T16:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "校内外推免直博纸质材料现场提交",
+              "source": {
+                "title": "中国矿业大学信息与控制工程学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://siee.cumt.edu.cn/__local/7/CD/E5/CF1D06D37B21FE2297E74965B66_69CD9DD6_36E5C.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-15T09:00:00+08:00",
+              "end": "2026-09-15T15:00:00+08:00",
+              "kind": "materials",
+              "note": "可按细则在报到当天提交，或在 9 月 16 日前寄出。"
+            },
+            {
+              "label": "校内外推免直博纸质材料寄出",
+              "source": {
+                "title": "中国矿业大学信息与控制工程学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://siee.cumt.edu.cn/__local/7/CD/E5/CF1D06D37B21FE2297E74965B66_69CD9DD6_36E5C.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "end": "2026-09-16",
+              "kind": "materials",
+              "note": "若选择邮寄须在 9 月 16 日前寄出。仅接收顺丰或中国邮政 EMS。"
+            },
+            {
+              "label": "直博线下复试",
+              "source": {
+                "title": "中国矿业大学信息与控制工程学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://siee.cumt.edu.cn/__local/7/CD/E5/CF1D06D37B21FE2297E74965B66_69CD9DD6_36E5C.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "kind": "review",
+              "note": "具体场次和地点见学院通知。"
+            }
+          ],
+          "source": {
+            "title": "中国矿业大学信息与控制工程学院2027年接收推荐免试研究生复试录取实施细则",
+            "url": "https://siee.cumt.edu.cn/__local/7/CD/E5/CF1D06D37B21FE2297E74965B66_69CD9DD6_36E5C.pdf",
+            "publishedAt": "2026-09-08"
+          },
+          "code": "006"
+        },
+        {
+          "name": "数学学院",
+          "windows": [
+            {
+              "label": "本校本研贯通复试报到及提交材料（含直博）",
+              "source": {
+                "title": "中国矿业大学数学学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://math.cumt.edu.cn/_upload/article/files/e9/4d/e70c4d65474eb9d7d4f4496d3f22/fd34ccea-80a1-4239-a3d1-8349d9ea7fd6.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-10T08:00:00+08:00",
+              "end": "2026-09-10T08:30:00+08:00",
+              "kind": "materials",
+              "note": "南湖校区数学学院 B303。"
+            },
+            {
+              "label": "本校本研贯通复试（含直博）",
+              "source": {
+                "title": "中国矿业大学数学学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://math.cumt.edu.cn/_upload/article/files/e9/4d/e70c4d65474eb9d7d4f4496d3f22/fd34ccea-80a1-4239-a3d1-8349d9ea7fd6.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-10T09:00:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "中国矿业大学数学学院2027年接收推荐免试研究生复试录取实施细则",
+            "url": "https://math.cumt.edu.cn/_upload/article/files/e9/4d/e70c4d65474eb9d7d4f4496d3f22/fd34ccea-80a1-4239-a3d1-8349d9ea7fd6.pdf",
+            "publishedAt": "2026-09-08"
+          },
+          "code": "008"
+        },
+        {
+          "name": "建筑与设计学院",
+          "windows": [
+            {
+              "label": "本研贯通直博复试报到及提交材料",
+              "source": {
+                "title": "中国矿业大学建筑与设计学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://design.cumt.edu.cn/__local/8/E1/C4/873CA76398E9CE9D2A4296A69BA_24DB18D3_1E6DD.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-10T08:30:00+08:00",
+              "end": "2026-09-10T09:00:00+08:00",
+              "kind": "materials",
+              "note": "设计学院 B206。"
+            },
+            {
+              "label": "本研贯通直博面试",
+              "source": {
+                "title": "中国矿业大学建筑与设计学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://design.cumt.edu.cn/__local/8/E1/C4/873CA76398E9CE9D2A4296A69BA_24DB18D3_1E6DD.pdf",
+                "publishedAt": "2026-09-08"
+              },
+              "start": "2026-09-10T09:30:00+08:00",
+              "kind": "review",
+              "note": "设计学院 B302。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "中国矿业大学建筑与设计学院2027年接收推荐免试研究生复试录取实施细则",
+            "url": "https://design.cumt.edu.cn/__local/8/E1/C4/873CA76398E9CE9D2A4296A69BA_24DB18D3_1E6DD.pdf",
+            "publishedAt": "2026-09-08"
+          },
+          "code": "019"
         }
       ]
     },
