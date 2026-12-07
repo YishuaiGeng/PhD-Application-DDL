@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 305,
     "schoolsWithCurrentDates": 302,
     "schoolsWithOfficialCandidates": 308,
-    "currentListedDepartments": 3577,
-    "currentDepartmentsWithDates": 3326,
-    "confirmedRegistrationDeadlines": 3683,
+    "currentListedDepartments": 3582,
+    "currentDepartmentsWithDates": 3335,
+    "confirmedRegistrationDeadlines": 3725,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -63,11 +63,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10001",
         "departmentCount": 65
       },
-      "siteCandidates": 30,
-      "sitesChecked": 45,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 36,
-      "departmentsWithDates": 32,
+      "siteCandidates": 33,
+      "sitesChecked": 57,
+      "verifiedSchoolTimeItems": 9,
+      "verifiedCurrentDepartments": 41,
+      "departmentsWithDates": 41,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367878.dhtml",
         "pagesChecked": 3
@@ -94,9 +94,20 @@
         "https://www.sis.pku.edu.cn/docs/2026-10/6143c77590034d05a96ef2703bbe6e48.pdf",
         "https://cibr.ac.cn/detail/cibrPersonneladmissions/a266678a0bc54cf6b82516e8bd045b60",
         "https://www.aais.pku.edu.cn/info/1350/20051.htm",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://admission.pku.edu.cn/docs/20260831123041610549.pdf",
+        "https://admission.pku.edu.cn/docs/20261020091929804706.pdf",
+        "https://admission.pku.edu.cn/docs/20261020095057962801.pdf",
+        "https://admission.pku.edu.cn/zsxx/bszs/bstjms/2027/yx/zsml_bs_tm.html",
+        "https://admission.pku.edu.cn/zsxx/bszs/bszyml/2027/yx/zsml_bs_yx.html",
+        "https://admission.pkusz.edu.cn/info/1020/1392.htm",
+        "https://admission.pkusz.edu.cn/info/1020/1411.htm",
+        "https://sjc.pku.edu.cn/info/1038/15493.htm",
+        "https://sjc.pku.edu.cn/info/1038/15503.htm",
+        "https://www.history.pku.edu.cn/zsjx/zs/4290b1ff60354a27bb27663f14f1c052.htm",
+        "https://www.law.pku.edu.cn/xwzx/ggtz/zsjx/ea686e194140400a91e8571133a89932.htm"
       ],
-      "reviewNote": "依据 16 个院系独立简章补录报名和材料截止，单独核实法学院、历史学系、新闻与传播学院、先进制造与机器人学院及新媒体研究院的提前网报截止。软件与微电子学院按项目列出材料寄达日期和有明示的时刻。 补录前沿交叉学科研究院与北京脑所联培直博。院方和研究所公布的校内网报最后时刻不一致，采用北大院方公告的 9 月 8 日 10:00，并注明研究所原文。"
+      "reviewNote": "依据 16 个院系独立简章补录报名和材料截止，单独核实法学院、历史学系、新闻与传播学院、先进制造与机器人学院及新媒体研究院的提前网报截止。软件与微电子学院按项目列出材料寄达日期和有明示的时刻。 补录前沿交叉学科研究院与北京脑所联培直博。院方和研究所公布的校内网报最后时刻不一致，采用北大院方公告的 9 月 8 日 10:00，并注明研究所原文。 依校本部当年博士专业目录确认41个招生院系，其中38个同时见推免直博目录，补录校本部推免与申请考核流程。新增历史学系和新闻与传播学院具体复试时点、法学院非全日制法律博士及深圳研究生院两个联培项目时间。医学部另有独立招生记录。"
     },
     {
       "slug": "cn-32",
