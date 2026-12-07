@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 308,
     "currentListedDepartments": 3582,
     "currentDepartmentsWithDates": 3335,
-    "confirmedRegistrationDeadlines": 3733,
+    "confirmedRegistrationDeadlines": 3734,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1152,9 +1152,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10423",
         "departmentCount": 18
       },
-      "siteCandidates": 7,
-      "sitesChecked": 17,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 8,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 3,
       "departmentsWithDates": 3,
       "chsiProfile": {
@@ -1168,8 +1168,10 @@
         "https://gcee.ouc.edu.cn/_upload/article/files/04/29/472c37ad4b27809f7ed19aceb59c/42ec908b-0d87-49f3-9b01-ec5370b5e755.pdf",
         "https://scxy.ouc.edu.cn/2026/0916/c5838a537477/page.htm",
         "https://scxy.ouc.edu.cn/_upload/article/files/6d/dc/cf2709074f95af93317bf6a32f48/50c9c3f6-6ed3-4ad9-ad60-b771a6e4e84c.docx",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://gcee.ouc.edu.cn/2026/0910/c32710a536916/page.htm"
+      ],
+      "reviewNote": "按卓越工程师学院公告补录国家工程硕博士培养改革专项拟录取公示起止日。"
     },
     {
       "slug": "cn-62",
@@ -1431,9 +1433,9 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 9,
-      "sitesChecked": 18,
-      "verifiedSchoolTimeItems": 17,
+      "siteCandidates": 11,
+      "sitesChecked": 21,
+      "verifiedSchoolTimeItems": 18,
       "verifiedCurrentDepartments": 18,
       "departmentsWithDates": 18,
       "candidateSourceUrls": [
@@ -1445,12 +1447,14 @@
         "https://ga.sjtu.edu.cn/zsgl/zsmlgl/zsml_bs.aspx",
         "https://www.shsmu.edu.cn/yjsy/info/1052/8210.htm",
         "https://www.shsmu.edu.cn/yjsy/info/1055/2553.htm",
-        "https://www.shsmu.edu.cn/yjsy/info/1059/8106.htm"
+        "https://www.shsmu.edu.cn/yjsy/info/1059/8106.htm",
+        "https://www.shsmu.edu.cn/yjsy/info/1059/8150.htm",
+        "https://yz.chsi.com.cn/tm/"
       ],
       "chsiProfile": {
         "status": "notMatched"
       },
-      "reviewNote": "改用医学院招生简章正式入口，按上交大当年在线目录与医学院联系表核实 18 个培养单位。补录网报材料与缴费、复试、海南专项、中以双学位和致远荣誉计划。各单位实际复试日期和海南专项附件院系范围待核实。"
+      "reviewNote": "改用医学院招生简章正式入口，按上交大当年在线目录与医学院联系表核实 18 个培养单位。补录网报材料与缴费、复试、海南专项、中以双学位和致远荣誉计划。各单位实际复试日期和海南专项附件院系范围待核实。 逐项复核18个培养单位代码及名称。依医工交叉专项简章，为其中9个列有第一导师招生项目的单位补录直博入口和全国研招网时段。"
     },
     {
       "slug": "cn-76",
@@ -3015,9 +3019,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10248",
         "departmentCount": 54
       },
-      "siteCandidates": 6,
-      "sitesChecked": 15,
-      "verifiedSchoolTimeItems": 7,
+      "siteCandidates": 14,
+      "sitesChecked": 23,
+      "verifiedSchoolTimeItems": 15,
       "verifiedCurrentDepartments": 38,
       "departmentsWithDates": 34,
       "candidateSourceUrls": [
@@ -3026,12 +3030,21 @@
         "https://scsb.sjtu.edu.cn/EnrolmentInformation/13029.html",
         "https://www.eitech.edu.cn/2026/0824/c457a8952/page.htm",
         "https://www.eitech.edu.cn/2026/0907/c457a9683/page.htm",
-        "https://www.eitech.edu.cn/2026/1125/c457a12588/page.htm"
+        "https://www.eitech.edu.cn/2026/1125/c457a12588/page.htm",
+        "https://ga.sjtu.edu.cn/zsgl/zsmlgl/zsml_bs.aspx",
+        "https://scsb.sjtu.edu.cn/EnrolmentInformation/12996.html",
+        "https://scsb.sjtu.edu.cn/EnrolmentInformation/12998.html",
+        "https://www.shsmu.edu.cn/yjsy/info/1059/8150.htm",
+        "https://yz.chsi.com.cn/tm/",
+        "https://yzb.sjtu.edu.cn/post/3744",
+        "https://yzb.sjtu.edu.cn/post/3775",
+        "https://yzb.sjtu.edu.cn/post/3777"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368129.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "按校方2027年首批电子目录复核校本部38个院系代码及名称，同医学院记录合计56个。补录校级直博流程、明志荣誉计划、医工交叉专项、系统生物医学研究院和能源前沿学院的具体事项。"
     },
     {
       "slug": "cn-126",
@@ -3041,8 +3054,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10422",
         "departmentCount": 73
       },
-      "siteCandidates": 37,
-      "sitesChecked": 452,
+      "siteCandidates": 38,
+      "sitesChecked": 453,
       "verifiedSchoolTimeItems": 9,
       "verifiedCurrentDepartments": 72,
       "departmentsWithDates": 18,
@@ -3087,9 +3100,10 @@
         "https://www.yz.sdu.edu.cn/info/1025/1493.htm",
         "https://www.econ.sdu.edu.cn/info/1084/13644.htm",
         "https://www.econ.sdu.edu.cn/info/1084/13689.htm",
-        "https://www.econ.sdu.edu.cn/info/1084/13704.htm"
+        "https://www.econ.sdu.edu.cn/info/1084/13704.htm",
+        "https://www.cs.sdu.edu.cn/info/1068/6902.htm"
       ],
-      "reviewNote": "继续核对山东大学院系官网，新增文、管理、核科学与能源动力、软件、齐鲁交通、未来技术、人工智能、前沿交叉科学青岛研究院和密码科学与工程九个招生单位的直博独立日程。密码科学与工程学院以延期公告为准。 补录东北亚学院预报名、复试名单公示和现场考核，核对计算机学院复试通知群加入截止及研招网直博志愿时段。申请考核月份以新版章程为准。 补录口腔医学院直博校内预报名时段和现场复试通知。 补录基础医学院直博预报名和材料上传截止，以及校级直博拟录取公示。学院按推免拟录取及导师博士计划择优确定直博；独立直博复试日期待核实。 分别查验经济学院本科直博的预报名通知、复试名单公示和结果公示，补录学院代码 004 的校内预报名、复试确认、报到、面试及公示时段。"
+      "reviewNote": "继续核对山东大学院系官网，新增文、管理、核科学与能源动力、软件、齐鲁交通、未来技术、人工智能、前沿交叉科学青岛研究院和密码科学与工程九个招生单位的直博独立日程。密码科学与工程学院以延期公告为准。 补录东北亚学院预报名、复试名单公示和现场考核，核对计算机学院复试通知群加入截止及研招网直博志愿时段。申请考核月份以新版章程为准。 补录口腔医学院直博校内预报名时段和现场复试通知。 补录基础医学院直博预报名和材料上传截止，以及校级直博拟录取公示。学院按推免拟录取及导师博士计划择优确定直博；独立直博复试日期待核实。 分别查验经济学院本科直博的预报名通知、复试名单公示和结果公示，补录学院代码 004 的校内预报名、复试确认、报到、面试及公示时段。 补录计算机科学与技术学院本科直博复试名单公示时间。"
     },
     {
       "slug": "cn-127",
@@ -3420,9 +3434,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10255",
         "departmentCount": 14
       },
-      "siteCandidates": 8,
-      "sitesChecked": 19,
-      "verifiedSchoolTimeItems": 6,
+      "siteCandidates": 9,
+      "sitesChecked": 20,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 14,
       "departmentsWithDates": 14,
       "candidateSourceUrls": [
@@ -3433,12 +3447,14 @@
         "https://yzbm.dhu.edu.cn/zsml/bszsml/index/2027",
         "http://cmse.dhu.edu.cn/2026/0813/c14327a379720/page.htm",
         "https://maths.dhu.edu.cn/2026/0811/c23088a379698/page.htm",
-        "https://yjszs.dhu.edu.cn/2026/0729/c7127a379339/page.htm"
+        "https://yjszs.dhu.edu.cn/2026/0729/c7127a379339/page.htm",
+        "https://yjszs.dhu.edu.cn/2026/1016/c7127a382572/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368133.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "补录学校推免拟录取名单公示期及拟录取后政审、调档月份。"
     },
     {
       "slug": "cn-136",
@@ -6421,8 +6437,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10718",
         "departmentCount": 28
       },
-      "siteCandidates": 8,
-      "sitesChecked": 18,
+      "siteCandidates": 9,
+      "sitesChecked": 19,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 6,
       "departmentsWithDates": 6,
@@ -6438,8 +6454,10 @@
         "https://geog.snnu.edu.cn/info/1054/15762.htm",
         "https://wuli.snnu.edu.cn/info/1081/15270.htm",
         "https://yz.chsi.com.cn/tm/",
-        "https://yz.snnu.edu.cn/info/1009/8261.htm"
-      ]
+        "https://yz.snnu.edu.cn/info/1009/8261.htm",
+        "https://geog.snnu.edu.cn/info/1020/15772.htm"
+      ],
+      "reviewNote": "复核地理科学与旅游学院三个直博专业和校内流程，按院系原文区分学院安排和考生确认时点。"
     },
     {
       "slug": "cn-335",
