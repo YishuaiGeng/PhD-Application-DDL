@@ -136105,7 +136105,73 @@
             "title": "重庆邮电大学2027年博士研究生招生章程",
             "url": "https://yjs.cqupt.edu.cn/info/1179/15814.htm"
           },
-          "note": "已在研究生院官网索引核实章程发布，报名日期及院系目录待核读正文。"
+          "note": "校级章程已在研究生院官网索引核到，正文访问返回 412。两批网报日期据转载登记，待原文复核。"
+        },
+        {
+          "label": "秋季学期普通招考及硕博连读研招网报名",
+          "source": {
+            "title": "重庆邮电大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6755"
+          },
+          "start": "2026-12-04",
+          "end": "2026-12-31",
+          "note": "本批仅招收学术学位考生。 日期据转载章程，待原文复核。",
+          "tentative": true
+        },
+        {
+          "label": "秋季学期普通招考及硕博连读报名费缴纳",
+          "source": {
+            "title": "重庆邮电大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6755"
+          },
+          "start": "2026-12-04",
+          "end": "2026-12-31",
+          "kind": "payment",
+          "note": "转载章程要求网报时缴纳 200 元。本批仅招收学术学位考生。",
+          "tentative": true
+        },
+        {
+          "label": "春季学期普通招考及硕博连读研招网报名",
+          "source": {
+            "title": "重庆邮电大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6755"
+          },
+          "start": "2027-02-01",
+          "end": "2027-04-15",
+          "note": "具体招生专业见学院细则及当年招生目录。 日期据转载章程，待原文复核。",
+          "tentative": true
+        },
+        {
+          "label": "春季学期普通招考及硕博连读报名费缴纳",
+          "source": {
+            "title": "重庆邮电大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6755"
+          },
+          "start": "2027-02-01",
+          "end": "2027-04-15",
+          "kind": "payment",
+          "note": "转载章程要求网报时缴纳 200 元。具体招生专业见学院细则及当年招生目录。",
+          "tentative": true
+        },
+        {
+          "label": "普通招考及硕博连读材料提交",
+          "source": {
+            "title": "重庆邮电大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6755"
+          },
+          "kind": "materials",
+          "note": "提交时限及方式以报考学院招生考核实施细则为准。",
+          "tentative": true
+        },
+        {
+          "label": "普通招考及硕博连读现场确认与综合考核",
+          "source": {
+            "title": "重庆邮电大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6755"
+          },
+          "kind": "review",
+          "note": "通过审核进入综合考核的考生须按学院安排现场确认。日期待核实。",
+          "tentative": true
         }
       ],
       "departments": [
@@ -168171,17 +168237,55 @@
     },
     "cn-349": {
       "notice": {
-        "title": "西安理工大学研究生院博士招生栏目",
-        "url": "https://yjsy.xaut.edu.cn/zsgz/bszs.htm"
+        "title": "西安理工大学关于招收2027年博士研究生的通知",
+        "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+        "publishedAt": "2026-12-07"
       },
       "windows": [
         {
-          "label": "申请考核校级报名安排",
+          "label": "申请考核及硕博连读研招网报名",
           "source": {
-            "title": "西安理工大学研究生院博士招生栏目",
-            "url": "https://yjsy.xaut.edu.cn/zsgz/bszs.htm"
+            "title": "西安理工大学关于招收2027年博士研究生的通知",
+            "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+            "publishedAt": "2026-12-07"
           },
-          "note": "现有院系细则要求按学校发布的博士招生通知完成网报及材料提交。具体日期待校级报名公告核实。"
+          "start": "2026-12-07",
+          "end": "2026-12-31",
+          "note": "适用于学术学位申请考核、硕博连读及专业学位申请考核。按报考专业选择考试方式。"
+        },
+        {
+          "label": "申请考核及硕博连读函报或现场确认",
+          "source": {
+            "title": "西安理工大学关于招收2027年博士研究生的通知",
+            "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "start": "2026-12-07",
+          "end": "2026-12-31",
+          "kind": "materials",
+          "note": "在学校确认期内通过邮政 EMS 邮寄报考材料至研招办，或携带报考材料现场确认。"
+        },
+        {
+          "label": "申请考核及硕博连读网报缴费",
+          "source": {
+            "title": "西安理工大学关于招收2027年博士研究生的通知",
+            "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "kind": "payment",
+          "note": "按研招网报名系统要求缴费。"
+        },
+        {
+          "label": "申请考核及硕博连读材料审核与复试",
+          "source": {
+            "title": "西安理工大学关于招收2027年博士研究生的通知",
+            "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "start": "2027-01-01",
+          "end": "2027-01-17",
+          "kind": "review",
+          "note": "学校组织审核及复试的时段。各学院具体场次以院方通知为准。"
         },
         {
           "label": "直博校内预报名",
@@ -168252,6 +168356,51 @@
           "name": "材料科学与工程学院",
           "windows": [
             {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "note": "适用于学术学位申请考核、硕博连读及专业学位申请考核。按报考专业选择考试方式。"
+            },
+            {
+              "label": "申请考核及硕博连读函报或现场确认",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "在学校确认期内通过邮政 EMS 邮寄报考材料至研招办，或携带报考材料现场确认。"
+            },
+            {
+              "label": "申请考核及硕博连读网报缴费",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "payment",
+              "note": "按研招网报名系统要求缴费。"
+            },
+            {
+              "label": "申请考核及硕博连读材料审核与复试",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2027-01-01",
+              "end": "2027-01-17",
+              "kind": "review",
+              "note": "学校组织审核及复试的时段。各学院具体场次以院方通知为准。"
+            },
+            {
               "label": "申请考核材料提交",
               "source": {
                 "title": "西安理工大学材料科学与工程学院2027年博士研究生申请考核制招生选拔实施细则正文",
@@ -168301,14 +168450,203 @@
             }
           ],
           "source": {
-            "title": "西安理工大学材料科学与工程学院2027年博士研究生申请考核制招生选拔实施细则正文",
-            "url": "https://clxy.xaut.edu.cn/__local/7/33/E4/A088D467F1C9CEACC1E1B92C7C3_CD71609C_7CA18.pdf"
+            "title": "西安理工大学材料科学与工程学院2027年博士研究生“申请-考核”制招生选拔实施办法",
+            "url": "https://clxy.xaut.edu.cn/info/1089/5149.htm"
           },
           "code": "101"
         },
         {
+          "name": "机械工程学院",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "note": "适用于学术学位申请考核、硕博连读及专业学位申请考核。按报考专业选择考试方式。"
+            },
+            {
+              "label": "申请考核及硕博连读函报或现场确认",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "在学校确认期内通过邮政 EMS 邮寄报考材料至研招办，或携带报考材料现场确认。"
+            },
+            {
+              "label": "申请考核及硕博连读网报缴费",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "payment",
+              "note": "按研招网报名系统要求缴费。"
+            },
+            {
+              "label": "申请考核及硕博连读材料审核与复试",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2027-01-01",
+              "end": "2027-01-17",
+              "kind": "review",
+              "note": "学校组织审核及复试的时段。各学院具体场次以院方通知为准。"
+            }
+          ],
+          "source": {
+            "title": "西安理工大学机械工程学院2027年博士研究生“申请-考核”制招生选拔实施办法",
+            "url": "https://jyxy.xaut.edu.cn/info/1176/3959.htm"
+          },
+          "code": "102"
+        },
+        {
+          "name": "自动化与信息工程学院",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "note": "适用于学术学位申请考核、硕博连读及专业学位申请考核。按报考专业选择考试方式。"
+            },
+            {
+              "label": "申请考核及硕博连读函报或现场确认",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "在学校确认期内通过邮政 EMS 邮寄报考材料至研招办，或携带报考材料现场确认。"
+            },
+            {
+              "label": "申请考核及硕博连读网报缴费",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "payment",
+              "note": "按研招网报名系统要求缴费。"
+            },
+            {
+              "label": "申请考核及硕博连读材料审核与复试",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2027-01-01",
+              "end": "2027-01-17",
+              "kind": "review",
+              "note": "学校组织审核及复试的时段。各学院具体场次以院方通知为准。"
+            },
+            {
+              "label": "申请考核优秀生源院系遴选报名",
+              "source": {
+                "title": "西安理工大学自动化与信息工程学院关于2027年博士研究生优秀生源遴选工作的通知",
+                "url": "https://zdh.xaut.edu.cn/__local/A/C4/3E/10E03E5A81569F4EC9C84BB885F_29A685CB_19AED.pdf",
+                "publishedAt": "2026-10-12"
+              },
+              "start": "2026-10-15",
+              "end": "2026-12-20",
+              "note": "适用于学术学位和工程类专业学位优秀生源遴选，另须按校级公告完成研招网报名。"
+            },
+            {
+              "label": "申请考核优秀生源纸质材料提交",
+              "source": {
+                "title": "西安理工大学自动化与信息工程学院关于2027年博士研究生优秀生源遴选工作的通知",
+                "url": "https://zdh.xaut.edu.cn/__local/A/C4/3E/10E03E5A81569F4EC9C84BB885F_29A685CB_19AED.pdf",
+                "publishedAt": "2026-10-12"
+              },
+              "start": "2026-10-15",
+              "end": "2026-12-20",
+              "kind": "materials",
+              "note": "邮寄仅接收中国邮政 EMS。"
+            },
+            {
+              "label": "申请考核优秀生源遴选院系复试",
+              "source": {
+                "title": "西安理工大学自动化与信息工程学院关于2027年博士研究生优秀生源遴选工作的通知",
+                "url": "https://zdh.xaut.edu.cn/__local/A/C4/3E/10E03E5A81569F4EC9C84BB885F_29A685CB_19AED.pdf",
+                "publishedAt": "2026-10-12"
+              },
+              "kind": "review",
+              "note": "资格审核通过后参加。时间另行通知。"
+            }
+          ],
+          "source": {
+            "title": "西安理工大学自动化与信息工程学院关于2027年博士研究生优秀生源遴选工作的通知",
+            "url": "https://zdh.xaut.edu.cn/__local/A/C4/3E/10E03E5A81569F4EC9C84BB885F_29A685CB_19AED.pdf",
+            "publishedAt": "2026-10-12"
+          },
+          "code": "103"
+        },
+        {
           "name": "水利水电学院",
           "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "note": "适用于学术学位申请考核、硕博连读及专业学位申请考核。按报考专业选择考试方式。"
+            },
+            {
+              "label": "申请考核及硕博连读函报或现场确认",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "在学校确认期内通过邮政 EMS 邮寄报考材料至研招办，或携带报考材料现场确认。"
+            },
+            {
+              "label": "申请考核及硕博连读网报缴费",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "payment",
+              "note": "按研招网报名系统要求缴费。"
+            },
+            {
+              "label": "申请考核及硕博连读材料审核与复试",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2027-01-01",
+              "end": "2027-01-17",
+              "kind": "review",
+              "note": "学校组织审核及复试的时段。各学院具体场次以院方通知为准。"
+            },
             {
               "label": "申请考核材料提交",
               "source": {
@@ -168353,15 +168691,59 @@
             }
           ],
           "source": {
-            "title": "西安理工大学水利水电学院2027年博士研究生申请考核制招生选拔实施细则",
-            "url": "https://whe.xaut.edu.cn/info/1428/7147.htm",
-            "publishedAt": "2026-11-30"
+            "title": "西安理工大学水利水电学院2027年博士研究生“申请-考核”制招生选拔实施办法",
+            "url": "https://whe.xaut.edu.cn/info/1428/7147.htm"
           },
           "code": "104"
         },
         {
           "name": "经济与管理学院",
           "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "note": "适用于学术学位申请考核、硕博连读及专业学位申请考核。按报考专业选择考试方式。"
+            },
+            {
+              "label": "申请考核及硕博连读函报或现场确认",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "在学校确认期内通过邮政 EMS 邮寄报考材料至研招办，或携带报考材料现场确认。"
+            },
+            {
+              "label": "申请考核及硕博连读网报缴费",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "payment",
+              "note": "按研招网报名系统要求缴费。"
+            },
+            {
+              "label": "申请考核及硕博连读材料审核与复试",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2027-01-01",
+              "end": "2027-01-17",
+              "kind": "review",
+              "note": "学校组织审核及复试的时段。各学院具体场次以院方通知为准。"
+            },
             {
               "label": "申请考核材料提交",
               "source": {
@@ -168404,14 +168786,59 @@
             }
           ],
           "source": {
-            "title": "西安理工大学经济与管理学院2027年博士研究生申请考核制招生选拔实施细则",
-            "url": "https://sba.xaut.edu.cn/__local/C/1D/58/24E10BA6ABFAA59FC0FC56B1F5A_092AFC5C_3FBA2.pdf"
+            "title": "西安理工大学经济与管理学院2027年博士研究生“申请-考核”制招生选拔实施办法",
+            "url": "https://sba.xaut.edu.cn/info/1145/7628.htm"
           },
           "code": "105"
         },
         {
           "name": "土木建筑工程学院",
           "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "note": "适用于学术学位申请考核、硕博连读及专业学位申请考核。按报考专业选择考试方式。"
+            },
+            {
+              "label": "申请考核及硕博连读函报或现场确认",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "在学校确认期内通过邮政 EMS 邮寄报考材料至研招办，或携带报考材料现场确认。"
+            },
+            {
+              "label": "申请考核及硕博连读网报缴费",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "payment",
+              "note": "按研招网报名系统要求缴费。"
+            },
+            {
+              "label": "申请考核及硕博连读材料审核与复试",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2027-01-01",
+              "end": "2027-01-17",
+              "kind": "review",
+              "note": "学校组织审核及复试的时段。各学院具体场次以院方通知为准。"
+            },
             {
               "label": "申请考核材料提交",
               "source": {
@@ -168456,15 +168883,59 @@
             }
           ],
           "source": {
-            "title": "西安理工大学土木建筑工程学院2027年博士研究生申请考核制招生实施细则",
-            "url": "https://tmjz.xaut.edu.cn/__local/9/E2/BF/E59CD75960900E1418CCCEDF939_FC1CB96D_2C0AF.pdf",
-            "publishedAt": "2026-12-04"
+            "title": "西安理工大学土木建筑工程学院2027年博士研究生“申请-考核”制招生选拔实施办法",
+            "url": "https://tmjz.xaut.edu.cn/info/1082/4458.htm"
           },
           "code": "107"
         },
         {
           "name": "马克思主义学院",
           "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "note": "适用于学术学位申请考核、硕博连读及专业学位申请考核。按报考专业选择考试方式。"
+            },
+            {
+              "label": "申请考核及硕博连读函报或现场确认",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "在学校确认期内通过邮政 EMS 邮寄报考材料至研招办，或携带报考材料现场确认。"
+            },
+            {
+              "label": "申请考核及硕博连读网报缴费",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "payment",
+              "note": "按研招网报名系统要求缴费。"
+            },
+            {
+              "label": "申请考核及硕博连读材料审核与复试",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2027-01-01",
+              "end": "2027-01-17",
+              "kind": "review",
+              "note": "学校组织审核及复试的时段。各学院具体场次以院方通知为准。"
+            },
             {
               "label": "申请考核材料提交",
               "source": {
@@ -168507,67 +168978,224 @@
             }
           ],
           "source": {
-            "title": "西安理工大学马克思主义学院2027年博士研究生申请考核制实施细则",
-            "url": "https://marxism.xaut.edu.cn/__local/C/3D/F7/2A77A3D043D32680C6187556149_7878BAE1_4FAE8.pdf"
+            "title": "西安理工大学马克思主义学院2027年博士研究生“申请-考核”制招生选拔实施办法",
+            "url": "https://marxism.xaut.edu.cn/info/1083/5210.htm"
           },
           "code": "111"
         },
         {
-          "name": "光电科学与智能仪器学院",
+          "name": "计算机科学与工程学院",
           "windows": [
             {
-              "label": "申请考核材料提交",
+              "label": "申请考核及硕博连读研招网报名",
               "source": {
-                "title": "西安理工大学光电科学与智能仪器学院2027年博士研究生申请考核制招生选拔实施办法",
-                "url": "https://gyxy.xaut.edu.cn/info/1118/1549.htm",
-                "publishedAt": "2026-12-04"
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
               },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "note": "适用于学术学位申请考核、硕博连读及专业学位申请考核。按报考专业选择考试方式。"
+            },
+            {
+              "label": "申请考核及硕博连读函报或现场确认",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
               "kind": "materials",
-              "note": "完成网报后按校级和学院通知提交申请材料。"
+              "note": "在学校确认期内通过邮政 EMS 邮寄报考材料至研招办，或携带报考材料现场确认。"
             },
             {
-              "label": "申请考核综合考核",
+              "label": "申请考核及硕博连读网报缴费",
               "source": {
-                "title": "西安理工大学光电科学与智能仪器学院2027年博士研究生申请考核制招生选拔实施办法",
-                "url": "https://gyxy.xaut.edu.cn/info/1118/1549.htm",
-                "publishedAt": "2026-12-04"
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
               },
+              "kind": "payment",
+              "note": "按研招网报名系统要求缴费。"
+            },
+            {
+              "label": "申请考核及硕博连读材料审核与复试",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2027-01-01",
+              "end": "2027-01-17",
               "kind": "review",
-              "note": "通过资格审查后参加面试并作 PPT 汇报，具体时间以学院通知为准。"
-            },
-            {
-              "label": "本科直博校内预报名及材料上传",
-              "source": {
-                "title": "西安理工大学2027年接收推荐免试攻读研究生通知",
-                "url": "https://yjsy.xaut.edu.cn/info/1064/5044.htm",
-                "publishedAt": "2026-09-10"
-              },
-              "end": "2026-09-21T09:00:00+08:00",
-              "kind": "system",
-              "note": "研招网推免服务系统开放前，可在西安理工大学招生服务平台选择报考学院、填写信息并上传申请表。"
-            },
-            {
-              "label": "本科直博研招网志愿填报",
-              "source": {
-                "title": "中国研究生招生信息网 2027 年推免服务系统",
-                "url": "https://yz.chsi.com.cn/tm/"
-              },
-              "start": "2026-09-21T09:00:00+08:00",
-              "end": "2026-10-18",
-              "kind": "system",
-              "note": "学校章程适用于招收直博生的一级学科及对应二级学科。各院系分批考核、额满为止，实际开放及复试见院系通知。"
+              "note": "学校组织审核及复试的时段。各学院具体场次以院方通知为准。"
             }
           ],
           "source": {
-            "title": "西安理工大学光电科学与智能仪器学院2027年博士研究生申请考核制招生选拔实施办法",
-            "url": "https://gyxy.xaut.edu.cn/info/1118/1549.htm",
-            "publishedAt": "2026-12-04"
+            "title": "西安理工大学计算机科学与工程学院2027年博士研究生“申请-考核”制招生选拔实施办法",
+            "url": "https://jsj.xaut.edu.cn/info/1044/5329.htm"
           },
-          "code": "127"
+          "code": "112"
+        },
+        {
+          "name": "电气工程学院",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "note": "适用于学术学位申请考核、硕博连读及专业学位申请考核。按报考专业选择考试方式。"
+            },
+            {
+              "label": "申请考核及硕博连读函报或现场确认",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "在学校确认期内通过邮政 EMS 邮寄报考材料至研招办，或携带报考材料现场确认。"
+            },
+            {
+              "label": "申请考核及硕博连读网报缴费",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "payment",
+              "note": "按研招网报名系统要求缴费。"
+            },
+            {
+              "label": "申请考核及硕博连读材料审核与复试",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2027-01-01",
+              "end": "2027-01-17",
+              "kind": "review",
+              "note": "学校组织审核及复试的时段。各学院具体场次以院方通知为准。"
+            }
+          ],
+          "source": {
+            "title": "西安理工大学电气工程学院2027年博士研究生“申请-考核”制招生选拔实施办法",
+            "url": "https://dqxy.xaut.edu.cn/info/1034/3837.htm"
+          },
+          "code": "119"
+        },
+        {
+          "name": "数学学院",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "note": "适用于学术学位申请考核、硕博连读及专业学位申请考核。按报考专业选择考试方式。"
+            },
+            {
+              "label": "申请考核及硕博连读函报或现场确认",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "在学校确认期内通过邮政 EMS 邮寄报考材料至研招办，或携带报考材料现场确认。"
+            },
+            {
+              "label": "申请考核及硕博连读网报缴费",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "payment",
+              "note": "按研招网报名系统要求缴费。"
+            },
+            {
+              "label": "申请考核及硕博连读材料审核与复试",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2027-01-01",
+              "end": "2027-01-17",
+              "kind": "review",
+              "note": "学校组织审核及复试的时段。各学院具体场次以院方通知为准。"
+            }
+          ],
+          "source": {
+            "title": "西安理工大学数学学院2027年博士研究生“申请-考核”制招生选拔实施办法",
+            "url": "https://math.xaut.edu.cn/info/1427/7876.htm"
+          },
+          "code": "125"
         },
         {
           "name": "生态环境与化工学院",
           "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "note": "适用于学术学位申请考核、硕博连读及专业学位申请考核。按报考专业选择考试方式。"
+            },
+            {
+              "label": "申请考核及硕博连读函报或现场确认",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "在学校确认期内通过邮政 EMS 邮寄报考材料至研招办，或携带报考材料现场确认。"
+            },
+            {
+              "label": "申请考核及硕博连读网报缴费",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "payment",
+              "note": "按研招网报名系统要求缴费。"
+            },
+            {
+              "label": "申请考核及硕博连读材料审核与复试",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2027-01-01",
+              "end": "2027-01-17",
+              "kind": "review",
+              "note": "学校组织审核及复试的时段。各学院具体场次以院方通知为准。"
+            },
             {
               "label": "申请考核材料提交",
               "source": {
@@ -168612,11 +169240,163 @@
             }
           ],
           "source": {
-            "title": "西安理工大学生态环境与化工学院2027年博士研究生申请考核制招生选拔实施细则",
-            "url": "https://hhxy.xaut.edu.cn/info/1003/1705.htm",
-            "publishedAt": "2026-12-04"
+            "title": "西安理工大学生态环境与化工学院2027博士研究生“申请-考核”制招生选拔实施办法",
+            "url": "https://hhxy.xaut.edu.cn/info/1003/1705.htm"
           },
           "code": "126"
+        },
+        {
+          "name": "光电科学与智能仪器学院",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "note": "适用于学术学位申请考核、硕博连读及专业学位申请考核。按报考专业选择考试方式。"
+            },
+            {
+              "label": "申请考核及硕博连读函报或现场确认",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "在学校确认期内通过邮政 EMS 邮寄报考材料至研招办，或携带报考材料现场确认。"
+            },
+            {
+              "label": "申请考核及硕博连读网报缴费",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "payment",
+              "note": "按研招网报名系统要求缴费。"
+            },
+            {
+              "label": "申请考核及硕博连读材料审核与复试",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2027-01-01",
+              "end": "2027-01-17",
+              "kind": "review",
+              "note": "学校组织审核及复试的时段。各学院具体场次以院方通知为准。"
+            },
+            {
+              "label": "申请考核材料提交",
+              "source": {
+                "title": "西安理工大学光电科学与智能仪器学院2027年博士研究生申请考核制招生选拔实施办法",
+                "url": "https://gyxy.xaut.edu.cn/info/1118/1549.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "kind": "materials",
+              "note": "完成网报后按校级和学院通知提交申请材料。"
+            },
+            {
+              "label": "申请考核综合考核",
+              "source": {
+                "title": "西安理工大学光电科学与智能仪器学院2027年博士研究生申请考核制招生选拔实施办法",
+                "url": "https://gyxy.xaut.edu.cn/info/1118/1549.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "kind": "review",
+              "note": "通过资格审查后参加面试并作 PPT 汇报，具体时间以学院通知为准。"
+            },
+            {
+              "label": "本科直博校内预报名及材料上传",
+              "source": {
+                "title": "西安理工大学2027年接收推荐免试攻读研究生通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1064/5044.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2026-09-21T09:00:00+08:00",
+              "kind": "system",
+              "note": "研招网推免服务系统开放前，可在西安理工大学招生服务平台选择报考学院、填写信息并上传申请表。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学校章程适用于招收直博生的一级学科及对应二级学科。各院系分批考核、额满为止，实际开放及复试见院系通知。"
+            }
+          ],
+          "source": {
+            "title": "西安理工大学光电科学与智能仪器学院2027年博士研究生“申请-考核”制招生选拔实施办法",
+            "url": "https://gyxy.xaut.edu.cn/info/1125/1547.htm"
+          },
+          "code": "127"
+        },
+        {
+          "name": "卓越工程师学院",
+          "windows": [
+            {
+              "label": "申请考核及硕博连读研招网报名",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "note": "适用于学术学位申请考核、硕博连读及专业学位申请考核。按报考专业选择考试方式。"
+            },
+            {
+              "label": "申请考核及硕博连读函报或现场确认",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "在学校确认期内通过邮政 EMS 邮寄报考材料至研招办，或携带报考材料现场确认。"
+            },
+            {
+              "label": "申请考核及硕博连读网报缴费",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "payment",
+              "note": "按研招网报名系统要求缴费。"
+            },
+            {
+              "label": "申请考核及硕博连读材料审核与复试",
+              "source": {
+                "title": "西安理工大学关于招收2027年博士研究生的通知",
+                "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2027-01-01",
+              "end": "2027-01-17",
+              "kind": "review",
+              "note": "学校组织审核及复试的时段。各学院具体场次以院方通知为准。"
+            }
+          ],
+          "source": {
+            "title": "西安理工大学关于招收2027年博士研究生的通知",
+            "url": "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "code": "128"
         }
       ]
     },
@@ -173095,6 +173875,77 @@
           }
         }
       ]
+    },
+    "cn-180": {
+      "notice": {
+        "title": "西南政法大学2027年博士研究生招生章程（转载）",
+        "url": "https://www.lingboyan.com/academicinfo-2-6720"
+      },
+      "windows": [
+        {
+          "label": "首批博士研招网报名",
+          "source": {
+            "title": "西南政法大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6720"
+          },
+          "start": "2026-12-01",
+          "end": "2026-12-22",
+          "note": "转载章程所列时间，待官网复核。具体招生专业见报考学院细则。",
+          "tentative": true
+        },
+        {
+          "label": "首批报名费缴纳",
+          "source": {
+            "title": "西南政法大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6720"
+          },
+          "start": "2026-12-01",
+          "end": "2026-12-22",
+          "kind": "payment",
+          "note": "转载章程要求在网报截止前网上缴纳 200 元。",
+          "tentative": true
+        },
+        {
+          "label": "首批电子材料提交",
+          "source": {
+            "title": "西南政法大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6720"
+          },
+          "kind": "materials",
+          "note": "完成网报后按报考学院实施细则提交，安排待核实。",
+          "tentative": true
+        },
+        {
+          "label": "首批现场确认及纸质报名材料提交",
+          "source": {
+            "title": "西南政法大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6720"
+          },
+          "kind": "materials",
+          "note": "进入复试名单后按学院通知参加现场确认，并提交纸质材料。",
+          "tentative": true
+        },
+        {
+          "label": "首批复试",
+          "source": {
+            "title": "西南政法大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6720"
+          },
+          "kind": "review",
+          "note": "首批招生工作安排在 2026 年 12 月至 2027 年 1 月。具体复试日期见学院实施细则。",
+          "tentative": true
+        },
+        {
+          "label": "第二批博士招生",
+          "source": {
+            "title": "西南政法大学2027年博士研究生招生章程（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6720"
+          },
+          "note": "转载章程安排在 2027 年 4 月至 5 月，包含法律博士、思政专项和对口支援。网报日期另行通知。",
+          "tentative": true
+        }
+      ],
+      "departments": []
     }
   }
 }

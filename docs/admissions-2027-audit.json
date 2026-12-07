@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 303,
-    "schoolsWithCurrentDates": 300,
-    "schoolsWithOfficialCandidates": 305,
-    "currentListedDepartments": 3428,
-    "currentDepartmentsWithDates": 3201,
-    "confirmedRegistrationDeadlines": 3387,
+    "schoolsWithCurrentRecords": 304,
+    "schoolsWithCurrentDates": 301,
+    "schoolsWithOfficialCandidates": 306,
+    "currentListedDepartments": 3434,
+    "currentDepartmentsWithDates": 3207,
+    "confirmedRegistrationDeadlines": 3402,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -4094,15 +4094,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10652",
         "departmentCount": 12
       },
-      "siteCandidates": 0,
-      "sitesChecked": 4,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368449.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.lingboyan.com/academicinfo-2-6720"
+      ],
+      "reviewNote": "已复查研招网院校页及公告栏目，公开博士目录为 2026 年。研究生院官网入口返回 412，已根据转载章程登记首批网报、缴费及第二批计划，日期待原文复核。2027 年招生单位及独立考核时点待核实。"
     },
     {
       "slug": "cn-183",
@@ -4130,9 +4134,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10617",
         "departmentCount": 9
       },
-      "siteCandidates": 7,
-      "sitesChecked": 28,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 8,
+      "sitesChecked": 32,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 2,
       "departmentsWithDates": 1,
       "candidateSourceUrls": [
@@ -4142,13 +4146,14 @@
         "https://yjs.cqupt.edu.cn/info/1179/15874.htm",
         "https://scie.cqupt.edu.cn/info/1812/30983.htm",
         "https://scie.cqupt.edu.cn/info/1812/33103.htm",
-        "https://scie.cqupt.edu.cn/info/1812/33113.htm"
+        "https://scie.cqupt.edu.cn/info/1812/33113.htm",
+        "https://www.lingboyan.com/academicinfo-2-6755"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368454.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "在通信与信息工程学院官网索引核对 2027 年直博补招及多批复试公示。第二及第四批时间来自公开索引摘要，公告正文访问返回 412。普通招考日期、该院直博报名截止和其他院系日程待核实。"
+      "reviewNote": "在通信与信息工程学院官网索引核对 2027 年直博补招及多批复试公示。第二及第四批时间来自公开索引摘要，公告正文访问返回 412。普通招考日期、该院直博报名截止和其他院系日程待核实。 校级两批网报及缴费时段已按章程转载登记。研究生院章程正文和目录附件仍返回 412，日期、报考专业和学院独立日程待原文复核。"
     },
     {
       "slug": "cn-185",
@@ -6287,11 +6292,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10700",
         "departmentCount": 10
       },
-      "siteCandidates": 12,
-      "sitesChecked": 75,
-      "verifiedSchoolTimeItems": 7,
-      "verifiedCurrentDepartments": 7,
-      "departmentsWithDates": 7,
+      "siteCandidates": 23,
+      "sitesChecked": 89,
+      "verifiedSchoolTimeItems": 10,
+      "verifiedCurrentDepartments": 13,
+      "departmentsWithDates": 13,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368556.dhtml",
         "pagesChecked": 3
@@ -6308,9 +6313,20 @@
         "https://whe.xaut.edu.cn/info/1428/7147.htm",
         "https://yjsy.xaut.edu.cn/zsgz/bszs.htm",
         "https://yjsy.xaut.edu.cn/info/1064/5044.htm",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://dqxy.xaut.edu.cn/info/1034/3837.htm",
+        "https://gyxy.xaut.edu.cn/info/1125/1547.htm",
+        "https://jsj.xaut.edu.cn/info/1044/5329.htm",
+        "https://jyxy.xaut.edu.cn/info/1176/3959.htm",
+        "https://marxism.xaut.edu.cn/info/1083/5210.htm",
+        "https://math.xaut.edu.cn/info/1427/7876.htm",
+        "https://sba.xaut.edu.cn/info/1145/7628.htm",
+        "https://tmjz.xaut.edu.cn/info/1082/4458.htm",
+        "https://yjsy.xaut.edu.cn/info/1065/5112.htm",
+        "https://zdh.xaut.edu.cn/__local/A/C4/3E/10E03E5A81569F4EC9C84BB885F_29A685CB_19AED.pdf",
+        "https://zdh.xaut.edu.cn/info/1004/4350.htm"
       ],
-      "reviewNote": "依据校级推免通知和 7 个院系的当年学术博士招生细则，关联适用学科的校内直博预报名及研招网全国志愿填报时段。院系要求分批复试、额满为止，申请考核的独立日期待公布。"
+      "reviewNote": "按 12 月 7 日官网报名通知及招生学院表核对 13 个单位，其中 12 个有院系细则链接。各院系关联学校网报、确认及复试时段。自动化与信息工程学院优秀生源遴选另有独立材料和报名截止。卓越工程师学院在校级表列有代码，独立日程及附件内专业目录待核实。"
     },
     {
       "slug": "cn-351",
