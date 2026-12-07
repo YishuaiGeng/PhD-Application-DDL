@@ -63029,7 +63029,87 @@
           "note": "考核以面试为主。院系可采用远程或现场方式，具体场次见院系实施方案。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "大气科学学院",
+          "windows": [
+            {
+              "label": "第一批硕博连读研招网报名",
+              "source": {
+                "title": "成都信息工程大学2027年博士研究生第一批硕博连读报考公告",
+                "url": "https://gs.cuit.edu.cn/info/1017/2139.htm",
+                "publishedAt": "2026-11-16"
+              },
+              "start": "2026-11-17",
+              "end": "2026-11-30",
+              "note": "依次完成网上报名、缴费和材料上传。"
+            },
+            {
+              "label": "第一批硕博连读研招网缴费",
+              "source": {
+                "title": "成都信息工程大学2027年博士研究生第一批硕博连读报考公告",
+                "url": "https://gs.cuit.edu.cn/info/1017/2139.htm",
+                "publishedAt": "2026-11-16"
+              },
+              "start": "2026-11-17",
+              "end": "2026-11-30",
+              "kind": "payment",
+              "note": "通过研招网缴纳报名费 180 元。"
+            },
+            {
+              "label": "第一批硕博连读网报附加材料上传",
+              "source": {
+                "title": "成都信息工程大学2027年博士研究生第一批硕博连读报考公告",
+                "url": "https://gs.cuit.edu.cn/info/1017/2139.htm",
+                "publishedAt": "2026-11-16"
+              },
+              "start": "2026-11-17",
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "按公告扫描材料，作为研招网附加材料上传。"
+            },
+            {
+              "label": "第一批硕博连读纸质材料送达",
+              "source": {
+                "title": "成都信息工程大学大气科学学院关于提交2027年博士研究生报名材料的通知",
+                "url": "https://cas.cuit.edu.cn/info/1094/3905.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-10",
+              "kind": "materials",
+              "note": "学院要求 12 月 10 日前通过顺丰快递寄达或直接送达，以学院收到时间为准。"
+            },
+            {
+              "label": "第一批硕博连读电子材料邮件提交",
+              "source": {
+                "title": "成都信息工程大学大气科学学院关于提交2027年博士研究生报名材料的通知",
+                "url": "https://cas.cuit.edu.cn/info/1094/3905.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-10",
+              "kind": "materials",
+              "note": "须于 12 月 10 日前将签章完整的 PDF 压缩后发至公告指定邮箱，并与学院确认收到。"
+            },
+            {
+              "label": "第一批硕博连读复试预告",
+              "source": {
+                "title": "成都信息工程大学大气科学学院关于提交2027年博士研究生报名材料的通知",
+                "url": "https://cas.cuit.edu.cn/info/1094/3905.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "kind": "review",
+              "note": "学院预计在 2026 年 12 月中旬举行，具体时间见后续通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "成都信息工程大学大气科学学院关于提交2027年博士研究生报名材料的通知",
+            "url": "https://cas.cuit.edu.cn/info/1094/3905.htm",
+            "publishedAt": "2026-11-25"
+          },
+          "code": "001"
+        }
+      ]
     },
     "cn-287": {
       "notice": {
@@ -80325,36 +80405,77 @@
           "end": "2026-12-20",
           "source": {
             "title": "武汉体育学院2027年申请考核及硕博连读博士研究生报考须知",
-            "url": "https://yjsy.whsu.edu.cn/info/1062/29975.htm"
-          }
+            "url": "https://yjsy.whsu.edu.cn/info/1062/29975.htm",
+            "publishedAt": "2026-11-20"
+          },
+          "note": "网报时在研招网缴纳报名费，金额为 200 元。"
         },
         {
-          "label": "普通招考网上报名",
+          "label": "普通招考研招网报名及缴费",
           "start": "2027-01-04",
           "end": "2027-01-24",
           "source": {
             "title": "武汉体育学院2027年博士研究生招生章程",
             "url": "https://yjsy.whsu.edu.cn/info/1062/29945.htm"
-          }
+          },
+          "note": "研招网报名时须在线缴纳 200 元。"
         },
         {
           "label": "申请考核及硕博连读校内招生系统资格材料上传",
           "source": {
             "title": "武汉体育学院2027年申请考核及硕博连读博士研究生报考须知",
-            "url": "https://yjsy.whsu.edu.cn/info/1062/29975.htm"
+            "url": "https://yjsy.whsu.edu.cn/info/1062/29975.htm",
+            "publishedAt": "2026-11-20"
           },
           "kind": "materials",
-          "note": "完成研招网报名缴费后，按类别在学校招生管理系统提交材料。"
+          "note": "完成研招网报名及缴费后，在学校系统按类别上传 PDF 材料。具体截止时间见学校通知。"
         },
         {
           "label": "申请考核及硕博连读资格审核结果公示",
           "source": {
             "title": "武汉体育学院2027年申请考核及硕博连读博士研究生报考须知",
-            "url": "https://yjsy.whsu.edu.cn/info/1062/29975.htm"
+            "url": "https://yjsy.whsu.edu.cn/info/1062/29975.htm",
+            "publishedAt": "2026-11-20"
           },
           "kind": "review",
           "note": "公告安排在 2026 年 12 月下旬对外公示。",
           "tentative": true
+        },
+        {
+          "label": "申请考核及硕博连读综合考核",
+          "source": {
+            "title": "武汉体育学院2027年博士研究生招生章程",
+            "url": "https://yjsy.whsu.edu.cn/info/1062/29945.htm"
+          },
+          "kind": "review",
+          "note": "章程安排在 2027 年 1 月完成，具体日期见后续通知。"
+        },
+        {
+          "label": "普通招考校内系统资格材料上传",
+          "source": {
+            "title": "武汉体育学院2027年博士研究生招生章程",
+            "url": "https://yjsy.whsu.edu.cn/info/1062/29945.htm"
+          },
+          "kind": "materials",
+          "note": "申请材料通过校内系统上传，具体时间见后续通知。进入复试后提交原件和复印件。"
+        },
+        {
+          "label": "普通招考资格审核结果公示",
+          "source": {
+            "title": "武汉体育学院2027年博士研究生招生章程",
+            "url": "https://yjsy.whsu.edu.cn/info/1062/29945.htm"
+          },
+          "kind": "review",
+          "note": "章程安排在 2027 年 3 月公布。"
+        },
+        {
+          "label": "普通招考笔试及面试",
+          "source": {
+            "title": "武汉体育学院2027年博士研究生招生章程",
+            "url": "https://yjsy.whsu.edu.cn/info/1062/29945.htm"
+          },
+          "kind": "review",
+          "note": "章程安排在 2027 年 4 月完成笔试和面试。"
         }
       ],
       "departments": [],
@@ -91088,17 +91209,137 @@
           "tentative": true
         },
         {
-          "label": "硕博连读院系选拔安排",
+          "label": "硕博连读院系报送考核名单",
           "source": {
-            "title": "外交学院2027年博士研究生招生章程",
-            "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
-            "publishedAt": "2026-11-23"
+            "title": "外交学院2027年硕博连读研究生选拔通知",
+            "url": "https://yjsb.cfau.edu.cn/col41/col460/329eaf8c4c3343fdb614ad9857750ae9.htm",
+            "publishedAt": "2026-09-18"
           },
-          "kind": "system",
-          "note": "根据当年硕博连读选拔通知及院系所规定办理。"
+          "end": "2026-09-30",
+          "kind": "review",
+          "note": "接收院系按各自安排审核材料，并于此日前向校研招办报送名单。"
+        },
+        {
+          "label": "硕博连读考核",
+          "source": {
+            "title": "外交学院2027年硕博连读研究生选拔通知",
+            "url": "https://yjsb.cfau.edu.cn/col41/col460/329eaf8c4c3343fdb614ad9857750ae9.htm",
+            "publishedAt": "2026-09-18"
+          },
+          "kind": "review",
+          "note": "学校选拔通知安排于 2026 年 10 月组织，具体场次另行通知。"
+        },
+        {
+          "label": "硕博连读拟录取公示",
+          "source": {
+            "title": "外交学院2027年硕博连读拟录取名单",
+            "url": "https://yjsb.cfau.edu.cn/col41/col460/60130963145e4753bfcd388aa0b5faa2.htm",
+            "publishedAt": "2026-11-19"
+          },
+          "start": "2026-11-19",
+          "end": "2026-11-25",
+          "kind": "review"
+        },
+        {
+          "label": "硕博连读研招网报名及缴费",
+          "source": {
+            "title": "外交学院2027年硕博连读研究生选拔通知",
+            "url": "https://yjsb.cfau.edu.cn/col41/col460/329eaf8c4c3343fdb614ad9857750ae9.htm",
+            "publishedAt": "2026-09-18"
+          },
+          "note": "按学校后续通知网报，并在截止前在线缴纳 200 元。"
         }
       ],
-      "departments": [],
+      "departments": [
+        {
+          "name": "国际关系研究所",
+          "windows": [
+            {
+              "label": "申请考核研招网报名",
+              "source": {
+                "title": "外交学院2027年博士研究生招生章程",
+                "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "start": "2026-11-25T00:00:00+08:00",
+              "end": "2026-12-26T00:00:00+08:00",
+              "note": "官网学科信息和当年目录核对到国际关系（030207）、国际政治（030206）。此处为校级统一时段，院系代码参照研招网 2026 年目录。章程原文写作 12 月 25 日 24:00。"
+            },
+            {
+              "label": "申请考核网上缴费",
+              "source": {
+                "title": "外交学院2027年博士研究生招生章程",
+                "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "start": "2026-11-25T00:00:00+08:00",
+              "end": "2026-12-26T00:00:00+08:00",
+              "kind": "payment",
+              "note": "在研招网缴纳 200 元后取得报名号。"
+            },
+            {
+              "label": "申请考核纸质材料寄达截止",
+              "source": {
+                "title": "外交学院2027年博士研究生招生章程",
+                "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "须用顺丰快递寄至外交学院研招办。含 12 月 31 日，以签收日期为准。"
+            }
+          ],
+          "source": {
+            "title": "外交学院国际关系研究所官网学科信息",
+            "url": "https://iir.cfau.edu.cn/col3570/col3571/deb9eb985e054a37b3905509f2176240.htm"
+          },
+          "code": "002"
+        },
+        {
+          "name": "外交学与外事管理系",
+          "windows": [
+            {
+              "label": "申请考核研招网报名",
+              "source": {
+                "title": "外交学院2027年博士研究生招生章程",
+                "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "start": "2026-11-25T00:00:00+08:00",
+              "end": "2026-12-26T00:00:00+08:00",
+              "note": "官网学科信息和当年目录核对到外交学（030208）。此处为校级统一时段，院系代码参照研招网 2026 年目录。章程原文写作 12 月 25 日 24:00。"
+            },
+            {
+              "label": "申请考核网上缴费",
+              "source": {
+                "title": "外交学院2027年博士研究生招生章程",
+                "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "start": "2026-11-25T00:00:00+08:00",
+              "end": "2026-12-26T00:00:00+08:00",
+              "kind": "payment",
+              "note": "在研招网缴纳 200 元后取得报名号。"
+            },
+            {
+              "label": "申请考核纸质材料寄达截止",
+              "source": {
+                "title": "外交学院2027年博士研究生招生章程",
+                "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "须用顺丰快递寄至外交学院研招办。含 12 月 31 日，以签收日期为准。"
+            }
+          ],
+          "source": {
+            "title": "外交学院外交学与外事管理系官网学科信息",
+            "url": "https://wjxx.cfau.edu.cn/col87/index.htm"
+          },
+          "code": "003"
+        }
+      ],
       "notice": {
         "title": "外交学院2027年博士研究生招生章程",
         "url": "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
@@ -132490,9 +132731,72 @@
           "kind": "materials",
           "note": "按转载章程邮寄或送至报考学院教务科。",
           "tentative": true
+        },
+        {
+          "label": "申请考核秋季批网上缴费",
+          "source": {
+            "title": "北京邮电大学2027年博士申请考核秋季报名系统报考流程",
+            "url": "https://yzfs.bupt.edu.cn/DoctorKh/ApplyBmxz.aspx?pc=1",
+            "publishedAt": "2026-11-25"
+          },
+          "kind": "payment",
+          "note": "报名系统列明费用 200 元，须在线支付。"
+        },
+        {
+          "label": "申请考核秋季批心理测试",
+          "source": {
+            "title": "北京邮电大学2027年博士申请考核秋季报名系统报考流程",
+            "url": "https://yzfs.bupt.edu.cn/DoctorKh/ApplyBmxz.aspx?pc=1",
+            "publishedAt": "2026-11-25"
+          },
+          "kind": "review",
+          "note": "按报考学院招生方案公布的要求完成。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "卓越工程师学院",
+          "windows": [
+            {
+              "label": "申请考核秋季批校内系统网报（章程预告）",
+              "source": {
+                "title": "北京邮电大学2027年博士研究生招生章程（转载）",
+                "url": "https://www.lingboyan.com/academicinfo-2-6638"
+              },
+              "start": "2026-11-25",
+              "end": "2026-12-10",
+              "tentative": true,
+              "note": "日期见章程预告。校方报考流程确认秋季仅招收低空技术与工程全日制博士研究生。"
+            },
+            {
+              "label": "申请考核秋季批网上缴费",
+              "source": {
+                "title": "北京邮电大学2027年博士申请考核秋季报名系统报考流程",
+                "url": "https://yzfs.bupt.edu.cn/DoctorKh/ApplyBmxz.aspx?pc=1",
+                "publishedAt": "2026-11-25"
+              },
+              "kind": "payment",
+              "note": "报名系统列明费用 200 元，须在线支付。"
+            },
+            {
+              "label": "申请考核秋季批心理测试",
+              "source": {
+                "title": "北京邮电大学2027年博士申请考核秋季报名系统报考流程",
+                "url": "https://yzfs.bupt.edu.cn/DoctorKh/ApplyBmxz.aspx?pc=1",
+                "publishedAt": "2026-11-25"
+              },
+              "kind": "review",
+              "note": "按报考学院招生方案公布的要求完成。"
+            }
+          ],
+          "source": {
+            "title": "北京邮电大学2027年博士申请考核秋季报名系统报考流程",
+            "url": "https://yzfs.bupt.edu.cn/DoctorKh/ApplyBmxz.aspx?pc=1",
+            "publishedAt": "2026-11-25"
+          },
+          "code": "011"
+        }
+      ]
     },
     "cn-159": {
       "notice": {

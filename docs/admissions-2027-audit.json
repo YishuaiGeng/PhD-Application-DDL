@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 304,
     "schoolsWithCurrentDates": 301,
     "schoolsWithOfficialCandidates": 306,
-    "currentListedDepartments": 3476,
-    "currentDepartmentsWithDates": 3231,
-    "confirmedRegistrationDeadlines": 3426,
+    "currentListedDepartments": 3480,
+    "currentDepartmentsWithDates": 3235,
+    "confirmedRegistrationDeadlines": 3429,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -699,19 +699,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10013",
         "departmentCount": 12
       },
-      "siteCandidates": 2,
-      "sitesChecked": 6,
-      "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 8,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367890.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "https://www.lingboyan.com/academicinfo-2-6638",
-        "https://yzfs.bupt.edu.cn/DoctorKh/SigninQj.aspx"
-      ]
+        "https://yzfs.bupt.edu.cn/DoctorKh/SigninQj.aspx",
+        "https://yzfs.bupt.edu.cn/DoctorKh/ApplyBmxz.aspx?pc=1"
+      ],
+      "reviewNote": "秋季报名系统公开报考流程确认卓越工程师学院仅招收低空技术与工程全日制博士生，网报缴费 200 元，心理测试按学院要求进行。秋、春批具体日期仍以所列预告和转载为依据，其他招生院系待核实。"
     },
     {
       "slug": "cn-49",
@@ -5200,11 +5202,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10621",
         "departmentCount": 1
       },
-      "siteCandidates": 4,
-      "sitesChecked": 13,
+      "siteCandidates": 6,
+      "sitesChecked": 15,
       "verifiedSchoolTimeItems": 8,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368483.dhtml",
         "pagesChecked": 3
@@ -5213,9 +5215,11 @@
         "https://gs.cuit.edu.cn/info/1017/2139.htm",
         "https://gs.cuit.edu.cn/info/1018/2137.htm",
         "https://gs.cuit.edu.cn/info/1017/2058.htm",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://cas.cuit.edu.cn/info/1094/3896.htm",
+        "https://cas.cuit.edu.cn/info/1094/3905.htm"
       ],
-      "reviewNote": "新增本科直博校级通知中的报名渠道、材料要求和复试方式。研招网全国时段已单列，当年直博目录附件需验证码，院系范围及独立日期待核实。"
+      "reviewNote": "新增本科直博校级通知中的报名渠道、材料要求和复试方式。研招网全国时段已单列，当年直博目录附件需验证码，院系范围及独立日期待核实。 大气科学学院第一批硕博连读纸件以 12 月 10 日前送达为准，电子件同日截止。材料公告列表显示发布于 2026 年 11 月 25 日，正文落款年份与栏目冲突，考生截止日期按正文明确列出的 2026 年记录。"
     },
     {
       "slug": "cn-271",
@@ -7668,19 +7672,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10522",
         "departmentCount": 9
       },
-      "siteCandidates": 2,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 3,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "https://yjsy.whsu.edu.cn/info/1062/29945.htm",
-        "https://yjsy.whsu.edu.cn/info/1062/29975.htm"
+        "https://yjsy.whsu.edu.cn/info/1062/29975.htm",
+        "https://yjsy.whsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1165911597&wbfileid=71C44000C6C4B5219BC6EBD55CF7E429"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368375.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "核对校级招生章程及 11 月 20 日报考须知。普通招考在 1 月网报和缴费，章程安排 3 月公布资格结果、4 月完成考核。2027 年目录附件取件页要求验证码，当年完整院系名单及独立日程待核实。"
     },
     {
       "slug": "cn-450",
@@ -9403,20 +9409,25 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10040",
         "departmentCount": 3
       },
-      "siteCandidates": 2,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 7,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 7,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 10,
+      "verifiedCurrentDepartments": 2,
+      "departmentsWithDates": 2,
       "candidateSourceUrls": [
         "https://yjsb.cfau.edu.cn/col41/col460/0e6344a8c65f410f8aeee54d95fc77ae.htm",
-        "https://yjsb.cfau.edu.cn/docs/2026-11/3a7f7cc9164e40728195a03682e80f00.pdf"
+        "https://yjsb.cfau.edu.cn/docs/2026-11/3a7f7cc9164e40728195a03682e80f00.pdf",
+        "https://iir.cfau.edu.cn/col3570/col3571/deb9eb985e054a37b3905509f2176240.htm",
+        "https://wjxx.cfau.edu.cn/col87/index.htm",
+        "https://yjsb.cfau.edu.cn/col41/col460/329eaf8c4c3343fdb614ad9857750ae9.htm",
+        "https://yjsb.cfau.edu.cn/col41/col460/60130963145e4753bfcd388aa0b5faa2.htm",
+        "https://yjsb.cfau.edu.cn/docs/2026-11/56d37f7f926543a8a0ef52c63072bf84.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367887.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "当年招生章程将 11 月起报名的批次列在申请考核条下，已据此修正报名标签。目录按专业列出五组招生方向，没有院系代码栏。"
+      "reviewNote": "补核校级硕博连读选拔及拟录取公示。2027 年目录按专业列示，已用系所官网核对国际关系研究所及外交学与外事管理系，院系代码参照研招网 2026 年目录。硕博连读公示附件列录取专业及方向，完整招生院系范围和各院独立日程待核实。"
     },
     {
       "slug": "cn-584",
