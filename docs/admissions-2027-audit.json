@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 304,
     "schoolsWithCurrentDates": 301,
     "schoolsWithOfficialCandidates": 306,
-    "currentListedDepartments": 3434,
+    "currentListedDepartments": 3452,
     "currentDepartmentsWithDates": 3207,
-    "confirmedRegistrationDeadlines": 3418,
+    "confirmedRegistrationDeadlines": 3417,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -4275,8 +4275,8 @@
         "departmentCount": 12
       },
       "siteCandidates": 17,
-      "sitesChecked": 21,
-      "verifiedSchoolTimeItems": 7,
+      "sitesChecked": 23,
+      "verifiedSchoolTimeItems": 9,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -4289,9 +4289,11 @@
         "https://yjs.lnutcm.edu.cn/info/1026/13188.htm",
         "https://yjs.lnutcm.edu.cn/info/1026/13248.htm",
         "https://yjs.lnutcm.edu.cn/info/1025/12998.htm",
-        "https://yjs.lnutcm.edu.cn/info/1025/13018.htm"
+        "https://yjs.lnutcm.edu.cn/info/1025/13018.htm",
+        "https://yjs.lnutcm.edu.cn/info/1193/13198.htm",
+        "https://yjs.lnutcm.edu.cn/info/1193/13258.htm"
       ],
-      "reviewNote": "直博报名、心理测试和综合复试日期已由校方通知确认。直博专业目录和分场次日程附件需验证码，院系范围及场次仍待核实。"
+      "reviewNote": "直博报名、心理测试和综合复试日期已由校方通知确认。直博专业目录和分场次日程附件需验证码，院系范围及场次仍待核实。 已补录申请考核及硕博连读的材料审核与拟录取公示日。"
     },
     {
       "slug": "cn-209",
@@ -6245,9 +6247,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10677",
         "departmentCount": 6
       },
-      "siteCandidates": 6,
-      "sitesChecked": 14,
-      "verifiedSchoolTimeItems": 6,
+      "siteCandidates": 9,
+      "sitesChecked": 17,
+      "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -6256,12 +6258,16 @@
         "https://yjsy.swfu.edu.cn/info/1171/14366.htm",
         "https://yjsy.swfu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146653252&wbfileid=DE993C8B4907FB3B22456ED806E3A1C5",
         "https://yjsy.swfu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2146653252&wbfileid=562ABEA64916555D5A048B704FC33567",
-        "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf"
+        "https://yjsy.swfu.edu.cn/__local/3/2B/BD/8B81329F5D6422009909BDD7AA5_2DED90E0_356BB.pdf",
+        "https://yjsy.swfu.edu.cn/__local/5/93/6A/01371C8072A8A78669FD1F717E4_4FD22B43_2077C.pdf",
+        "https://yjsy.swfu.edu.cn/__local/E/13/D3/10DC93AA92CE0BFD4A228B3127A_F70FDFC2_AC5A.pdf",
+        "https://yz.chsi.com.cn/tm/"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368516.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "核对学校推免章程、研招网志愿时段及拟录取公示。校级直博公示为 10 月 29 日至 11 月 4 日。直博及第一批硕博连读目录附件需验证码，院系范围和独立考核时段待核实。"
     },
     {
       "slug": "cn-347",
@@ -7146,19 +7152,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10520",
         "departmentCount": 16
       },
-      "siteCandidates": 1,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 5,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 18,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368376.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
-        "https://3g.163.com/dy/article/LC9UMBRT0516ARVT.html"
+        "https://3g.163.com/dy/article/LC9UMBRT0516ARVT.html",
+        "https://www.lingboyan.com/academicinfo-2-6660",
+        "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
       ],
-      "reviewNote": "网报日期、涉外法治专业例外及试点专项材料日期来自网易号转载全文。已查看研招网招生单位代码 10520 的公开目录，目录页面仍显示 2026 年。校方公告原文与 2027 培养单位名单待复核。"
+      "reviewNote": "核对学校域名发布的 2027 年博士专业目录五页表格，确认 18 个学院代码。目录明确涉外法治专业的报名安排须等待批复。首批日期见两份转载，已标记待原文复核，各学院独立日程待核实。"
     },
     {
       "slug": "cn-417",

@@ -61374,6 +61374,27 @@
           "end": "2026-09-28",
           "kind": "review",
           "note": "院系组织外语听说测试、专业素质测评及思想政治素质和品德考核。携带身份证、学籍在线验证报告及《考生诚信考试承诺书》。具体场次见院系通知。"
+        },
+        {
+          "label": "申请考核及硕博连读报考材料审核结果公示",
+          "source": {
+            "title": "辽宁中医药大学2027年申请考核及硕博连读博士报考材料合格人员公示",
+            "url": "https://yjs.lnutcm.edu.cn/info/1193/13198.htm"
+          },
+          "start": "2026-11-18",
+          "end": "2026-11-20",
+          "kind": "review"
+        },
+        {
+          "label": "申请考核及硕博连读拟录取名单公示",
+          "source": {
+            "title": "辽宁中医药大学2027年申请考核及硕博连读博士拟录取名单公示",
+            "url": "https://yjs.lnutcm.edu.cn/info/1193/13258.htm",
+            "publishedAt": "2026-11-27"
+          },
+          "start": "2026-11-27",
+          "kind": "review",
+          "note": "学校公告列出公示期 10 天。"
         }
       ],
       "departments": []
@@ -72362,6 +72383,46 @@
           },
           "tentative": true,
           "note": "学校预计安排在 2027 年 3 至 5 月，具体日期另行公布。"
+        },
+        {
+          "label": "本科直博研招网志愿填报",
+          "source": {
+            "title": "研招网 2027 年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "全国推免服务系统开放时段。具体复试确认以学校及学院安排为准。"
+        },
+        {
+          "label": "本科直博资格审查材料提交",
+          "source": {
+            "title": "西南林业大学2027年接收推荐免试攻读研究生（含直博生）章程",
+            "url": "https://yjsy.swfu.edu.cn/__local/5/93/6A/01371C8072A8A78669FD1F717E4_4FD22B43_2077C.pdf"
+          },
+          "kind": "materials",
+          "note": "按报考学院资格审查通知提交，直博申请另需导师同意报考函与专家推荐书。"
+        },
+        {
+          "label": "本科直博院系复试",
+          "source": {
+            "title": "西南林业大学2027年接收推荐免试攻读研究生（含直博生）章程",
+            "url": "https://yjsy.swfu.edu.cn/__local/5/93/6A/01371C8072A8A78669FD1F717E4_4FD22B43_2077C.pdf"
+          },
+          "kind": "review",
+          "note": "报考学院按学科和专业方向组织考核，具体时间以院系通知为准。"
+        },
+        {
+          "label": "推免拟录取名单公示（含本科直博）",
+          "source": {
+            "title": "西南林业大学2027年推荐免试研究生（含直博生）拟录取名单公示",
+            "url": "https://yjsy.swfu.edu.cn/__local/E/13/D3/10DC93AA92CE0BFD4A228B3127A_F70FDFC2_AC5A.pdf",
+            "publishedAt": "2026-10-29"
+          },
+          "start": "2026-10-29",
+          "end": "2026-11-04",
+          "kind": "review"
         }
       ],
       "departments": [],
@@ -172418,7 +172479,180 @@
         "title": "中南财经政法大学2027年招收攻读博士学位研究生网报公告（一）（网易号转载）",
         "url": "https://3g.163.com/dy/article/LC9UMBRT0516ARVT.html"
       },
-      "departments": [],
+      "departments": [
+        {
+          "name": "马克思主义学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "101"
+        },
+        {
+          "name": "哲学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "102"
+        },
+        {
+          "name": "经济学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "103"
+        },
+        {
+          "name": "财政税务学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "104"
+        },
+        {
+          "name": "金融学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "105"
+        },
+        {
+          "name": "经济贸易学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "106"
+        },
+        {
+          "name": "法学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "108"
+        },
+        {
+          "name": "刑事司法学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "109"
+        },
+        {
+          "name": "纪检监察学院（国家治理学院）",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "110"
+        },
+        {
+          "name": "知识产权学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "111"
+        },
+        {
+          "name": "国际法学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "112"
+        },
+        {
+          "name": "工商管理学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "114"
+        },
+        {
+          "name": "会计学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "115"
+        },
+        {
+          "name": "公共管理学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "116"
+        },
+        {
+          "name": "统计与数学学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "120"
+        },
+        {
+          "name": "信息工程学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "121"
+        },
+        {
+          "name": "湖北数字经济学院、文澜学院",
+          "windows": [],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "122"
+        },
+        {
+          "name": "涉外法治学院",
+          "windows": [
+            {
+              "label": "涉外法治专业网报",
+              "source": {
+                "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+                "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+              },
+              "kind": "system",
+              "note": "目录说明，涉外法治专业待上级管理部门批复后另行公告报名安排。"
+            }
+          ],
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
+          },
+          "code": "123"
+        }
+      ],
       "windows": [
         {
           "label": "第一批申请考核及硕博连读研招网报名",
@@ -172428,18 +172662,20 @@
           },
           "start": "2026-11-15",
           "end": "2026-11-30",
-          "note": "按招生专业在研招网报名。涉外法治专业的网报时间另行公告。"
+          "note": "按招生专业在研招网报名。涉外法治专业的网报时间另行公告。",
+          "tentative": true
         },
         {
           "label": "第一批申请考核及硕博连读网报缴费",
           "source": {
-            "title": "中南财经政法大学2027年招收攻读博士学位研究生网报公告（一）（网易号转载）",
-            "url": "https://3g.163.com/dy/article/LC9UMBRT0516ARVT.html"
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生简章（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6660"
           },
           "start": "2026-11-15",
           "end": "2026-11-30",
           "kind": "payment",
-          "note": "按研招网报名流程上传照片后缴费，完成后打印报名信息简表。"
+          "note": "转载简章载明在研招网缴纳 155 元。",
+          "tentative": true
         },
         {
           "label": "第一批申请考核及硕博连读向院系提交材料",
@@ -172448,7 +172684,8 @@
             "url": "https://3g.163.com/dy/article/LC9UMBRT0516ARVT.html"
           },
           "kind": "materials",
-          "note": "网报完成后向报考培养单位提交纸质复印件或原件扫描件，方式和截止时间见各单位招生细则。"
+          "note": "网报完成后向报考培养单位提交纸质复印件或原件扫描件，方式和截止时间见各单位招生细则。",
+          "tentative": true
         },
         {
           "label": "急需学科试点项目追加电子材料提交",
@@ -172458,16 +172695,26 @@
           },
           "end": "2026-12-02",
           "kind": "materials",
-          "note": "完成网上报名及向学院提交材料后，须在 12 月 2 日前将原件扫描件另发研究生院招生办公室。"
+          "note": "完成网上报名及向学院提交材料后，须在 12 月 2 日前将原件扫描件另发研究生院招生办公室。",
+          "tentative": true
         },
         {
           "label": "涉外法治专业网报",
           "source": {
-            "title": "中南财经政法大学2027年招收攻读博士学位研究生网报公告（一）（网易号转载）",
-            "url": "https://3g.163.com/dy/article/LC9UMBRT0516ARVT.html"
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生专业目录",
+            "url": "https://yjsy.zuel.edu.cn/_upload/article/files/d3/a4/e5931e8d44a58c552feb8f195cd4/197fab9b-6946-4885-ad1a-c7fcee743e8a.pdf"
           },
           "kind": "system",
-          "note": "报名时间由学校另行公告。"
+          "note": "目录说明，涉外法治专业待上级管理部门批复后另行公告报名安排。"
+        },
+        {
+          "label": "第二批申请考核网报预告",
+          "source": {
+            "title": "中南财经政法大学2027年招收攻读博士学位研究生简章（转载）",
+            "url": "https://www.lingboyan.com/academicinfo-2-6660"
+          },
+          "note": "转载简章预计在 2027 年上半年，具体时间另行公告。",
+          "tentative": true
         }
       ]
     },
