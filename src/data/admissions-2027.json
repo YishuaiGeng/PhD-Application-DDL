@@ -1097,6 +1097,26 @@
           "start": "2026-09-24T08:00:00+08:00",
           "kind": "review",
           "note": "收到通知后须在研招网所列期限内确认。"
+        },
+        {
+          "label": "2027 年全日制博士招生专业目录",
+          "source": {
+            "title": "大连海事大学2027年全日制博士研究生招生专业目录",
+            "url": "https://grs.dlmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2074486004&wbfileid=0DD7900B780948CBEE4593C684D2E139"
+          },
+          "kind": "system",
+          "note": "校方章程附件，提供全日制招生单位、专业和方向。下载需填写验证码。"
+        },
+        {
+          "label": "全校博士拟录取名单最终公示",
+          "source": {
+            "title": "大连海事大学2027年博士研究生招生章程",
+            "url": "https://grs.dlmu.edu.cn/info/1103/34851.htm",
+            "publishedAt": "2026-11-13"
+          },
+          "kind": "review",
+          "note": "章程预计于 2027 年 6 月下旬发布。各招生单位审核通过后的公示另见院系网站。",
+          "tentative": true
         }
       ],
       "departments": [
@@ -1121,7 +1141,7 @@
                 "publishedAt": "2026-12-03"
               },
               "kind": "materials",
-              "note": "电子材料按学院通知发送至指定邮箱，纸质材料报送大连市凌海路 1 号航海楼 306 室。请查看学院对材料收取的具体要求。"
+              "note": "网上报名、电子材料和纸质材料齐全后报名有效。电子件发至学院通知中的邮箱，纸质件交航海楼 306 室。须在学院资格审核前提交。"
             },
             {
               "label": "航海学院第一批资格审核截止",
@@ -53569,9 +53589,178 @@
           },
           "end": "2026-09-21",
           "kind": "system"
+        },
+        {
+          "label": "2027 年研究生招生院系联系方式",
+          "source": {
+            "title": "复旦大学2027年各院系研究生招生咨询联系方式",
+            "url": "https://gsao.fudan.edu.cn/1a/1b/c15015a793115/page.htm"
+          },
+          "kind": "system",
+          "note": "院系代码及博士招生咨询渠道见校方汇总。具体招生范围见当年专业目录和院系细则。"
         }
       ],
       "departments": [
+        {
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "申请考核校内系统报名",
+              "source": {
+                "title": "复旦大学马克思主义学院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://som.fudan.edu.cn/47/d2/c15050a804818/page.htm"
+              },
+              "start": "2026-12-10",
+              "end": "2027-01-20"
+            },
+            {
+              "label": "申请考核网报材料上传",
+              "source": {
+                "title": "复旦大学马克思主义学院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://som.fudan.edu.cn/47/d2/c15050a804818/page.htm"
+              },
+              "start": "2026-12-10",
+              "end": "2027-01-20",
+              "kind": "materials",
+              "note": "按院系清单在复旦大学研究生报考服务系统提交。"
+            },
+            {
+              "label": "申请考核材料邮件提交",
+              "source": {
+                "title": "复旦大学马克思主义学院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://som.fudan.edu.cn/47/d2/c15050a804818/page.htm"
+              },
+              "end": "2027-01-21",
+              "kind": "materials",
+              "note": "上传系统后，将材料第 1 至 11 项扫描件打包发至学院邮箱。"
+            },
+            {
+              "label": "申请考核复试笔试及面试",
+              "source": {
+                "title": "复旦大学马克思主义学院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://som.fudan.edu.cn/47/d2/c15050a804818/page.htm"
+              },
+              "kind": "review",
+              "note": "暂定 2027 年 3 月中上旬，具体场次另行通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "复旦大学马克思主义学院2027年博士研究生招生“申请-考核”制选拔办法",
+            "url": "https://som.fudan.edu.cn/47/d2/c15050a804818/page.htm"
+          },
+          "code": "001"
+        },
+        {
+          "name": "古籍整理研究所（中国古代文学研究中心）",
+          "windows": [
+            {
+              "label": "申请考核校内系统报名",
+              "source": {
+                "title": "复旦大学古籍整理研究所（中国古代文学研究中心）2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://gjs.fudan.edu.cn/47/cb/c39370a804811/page.htm"
+              },
+              "start": "2026-12-10T10:00:00+08:00",
+              "end": "2027-01-20T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核网报材料上传",
+              "source": {
+                "title": "复旦大学古籍整理研究所（中国古代文学研究中心）2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://gjs.fudan.edu.cn/47/cb/c39370a804811/page.htm"
+              },
+              "start": "2026-12-10T10:00:00+08:00",
+              "end": "2027-01-20T17:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系清单在复旦大学研究生报考服务系统提交。"
+            },
+            {
+              "label": "申请考核材料邮件提交",
+              "source": {
+                "title": "复旦大学古籍整理研究所（中国古代文学研究中心）2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://gjs.fudan.edu.cn/47/cb/c39370a804811/page.htm"
+              },
+              "end": "2027-01-20T17:00:00+08:00",
+              "kind": "materials",
+              "note": "申请材料按清单顺序整理，含目录文件。专家推荐信按系统流程提交。"
+            },
+            {
+              "label": "申请考核复试面试",
+              "source": {
+                "title": "复旦大学古籍整理研究所（中国古代文学研究中心）2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://gjs.fudan.edu.cn/47/cb/c39370a804811/page.htm"
+              },
+              "kind": "review",
+              "note": "暂定 2027 年 3 月上旬。具体场次另行通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "复旦大学古籍整理研究所（中国古代文学研究中心）2027年博士研究生招生“申请-考核”制选拔办法",
+            "url": "https://gjs.fudan.edu.cn/47/cb/c39370a804811/page.htm"
+          },
+          "code": "010"
+        },
+        {
+          "name": "历史学系",
+          "windows": [
+            {
+              "label": "申请考核校内系统报名",
+              "source": {
+                "title": "复旦大学历史学系暨文史研究院、全球史研究院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://history.fudan.edu.cn:443/info/1404/23262.htm"
+              },
+              "start": "2026-12-10",
+              "end": "2027-01-20"
+            },
+            {
+              "label": "申请考核网报材料上传",
+              "source": {
+                "title": "复旦大学历史学系暨文史研究院、全球史研究院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://history.fudan.edu.cn:443/info/1404/23262.htm"
+              },
+              "start": "2026-12-10",
+              "end": "2027-01-20",
+              "kind": "materials",
+              "note": "按院系清单在复旦大学研究生报考服务系统提交。"
+            },
+            {
+              "label": "申请考核纸质材料送达",
+              "source": {
+                "title": "复旦大学历史学系暨文史研究院、全球史研究院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://history.fudan.edu.cn:443/info/1404/23262.htm"
+              },
+              "end": "2027-01-23",
+              "kind": "materials",
+              "note": "寄达或直接送交。快递使用顺丰，推荐信按系统流程提交。 历史学系、全球史研究院和文史研究院考生按联合细则所列地址分别提交。"
+            },
+            {
+              "label": "申请考核报名资格及材料初审",
+              "source": {
+                "title": "复旦大学历史学系暨文史研究院、全球史研究院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://history.fudan.edu.cn:443/info/1404/23262.htm"
+              },
+              "kind": "review",
+              "note": "暂定 2027 年 2 月中旬。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核复试笔试及面试",
+              "source": {
+                "title": "复旦大学历史学系暨文史研究院、全球史研究院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://history.fudan.edu.cn:443/info/1404/23262.htm"
+              },
+              "kind": "review",
+              "note": "暂定 2027 年 3 月中旬前。具体场次另行通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "复旦大学历史学系暨文史研究院、全球史研究院2027年博士研究生招生“申请-考核”制选拔办法",
+            "url": "https://history.fudan.edu.cn:443/info/1404/23262.htm"
+          },
+          "code": "014"
+        },
         {
           "name": "现代物理研究所",
           "windows": [
@@ -53694,6 +53883,256 @@
           "code": "022"
         },
         {
+          "name": "法学院",
+          "windows": [
+            {
+              "label": "法学博士申请考核校内系统报名",
+              "source": {
+                "title": "复旦大学法学院2027年法学博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://law.fudan.edu.cn/_upload/article/files/89/57/1aa5fe8240689ac6f8bb3b26da5a/a3761c15-ed80-4109-ad85-d33d35fe2115.pdf"
+              },
+              "start": "2026-12-10T10:00:00+08:00",
+              "end": "2027-01-20T17:00:00+08:00"
+            },
+            {
+              "label": "法学博士申请考核网报材料上传",
+              "source": {
+                "title": "复旦大学法学院2027年法学博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://law.fudan.edu.cn/_upload/article/files/89/57/1aa5fe8240689ac6f8bb3b26da5a/a3761c15-ed80-4109-ad85-d33d35fe2115.pdf"
+              },
+              "start": "2026-12-10T10:00:00+08:00",
+              "end": "2027-01-20T17:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系清单在复旦大学研究生报考服务系统提交。"
+            },
+            {
+              "label": "法学博士申请材料邮件提交",
+              "source": {
+                "title": "复旦大学法学院2027年法学博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://law.fudan.edu.cn/_upload/article/files/89/57/1aa5fe8240689ac6f8bb3b26da5a/a3761c15-ed80-4109-ad85-d33d35fe2115.pdf"
+              },
+              "end": "2027-01-25",
+              "kind": "materials",
+              "note": "细则第 3 条要求电子版发至学院邮箱，纸质原件的表述有出入，按学院最新通知办理。"
+            },
+            {
+              "label": "法学博士复试面试",
+              "source": {
+                "title": "复旦大学法学院2027年法学博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://law.fudan.edu.cn/_upload/article/files/89/57/1aa5fe8240689ac6f8bb3b26da5a/a3761c15-ed80-4109-ad85-d33d35fe2115.pdf"
+              },
+              "kind": "review",
+              "note": "暂定 2027 年 3 至 4 月，具体安排另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "专业学位法律博士申请考核校内系统报名",
+              "source": {
+                "title": "复旦大学法学院2027年专业学位法律博士招生“申请-考核”制选拔办法",
+                "url": "https://law.fudan.edu.cn/_upload/article/files/5f/a5/01517d46409ca08786832f77090d/094858e1-f4e7-41ff-b002-1a878ed1570f.pdf"
+              },
+              "start": "2026-12-10T10:00:00+08:00",
+              "end": "2027-01-20T17:00:00+08:00"
+            },
+            {
+              "label": "专业学位法律博士申请考核网报材料上传",
+              "source": {
+                "title": "复旦大学法学院2027年专业学位法律博士招生“申请-考核”制选拔办法",
+                "url": "https://law.fudan.edu.cn/_upload/article/files/5f/a5/01517d46409ca08786832f77090d/094858e1-f4e7-41ff-b002-1a878ed1570f.pdf"
+              },
+              "start": "2026-12-10T10:00:00+08:00",
+              "end": "2027-01-20T17:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系清单在复旦大学研究生报考服务系统提交。"
+            },
+            {
+              "label": "专业学位法律博士申请材料邮件提交",
+              "source": {
+                "title": "复旦大学法学院2027年专业学位法律博士招生“申请-考核”制选拔办法",
+                "url": "https://law.fudan.edu.cn/_upload/article/files/5f/a5/01517d46409ca08786832f77090d/094858e1-f4e7-41ff-b002-1a878ed1570f.pdf"
+              },
+              "end": "2027-01-25",
+              "kind": "materials",
+              "note": "同时按学院要求在研究生报考服务系统上传材料。"
+            },
+            {
+              "label": "专业学位法律博士复试面试",
+              "source": {
+                "title": "复旦大学法学院2027年专业学位法律博士招生“申请-考核”制选拔办法",
+                "url": "https://law.fudan.edu.cn/_upload/article/files/5f/a5/01517d46409ca08786832f77090d/094858e1-f4e7-41ff-b002-1a878ed1570f.pdf"
+              },
+              "kind": "review",
+              "note": "暂定 2027 年 4 月或 5 月的周末，具体安排另行通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "复旦大学法学院2027年法学博士研究生招生“申请-考核”制选拔办法",
+            "url": "https://law.fudan.edu.cn/48/0b/c27223a804875/page.htm"
+          },
+          "code": "027"
+        },
+        {
+          "name": "旅游学系",
+          "windows": [
+            {
+              "label": "申请考核校内系统报名",
+              "source": {
+                "title": "复旦大学旅游学系2027年博士研究生招生 “申请-考核”制选拔办法",
+                "url": "https://tourism.fudan.edu.cn/info/1404/13090.htm"
+              },
+              "start": "2026-12-10",
+              "end": "2027-01-20"
+            },
+            {
+              "label": "申请考核网报材料上传",
+              "source": {
+                "title": "复旦大学旅游学系2027年博士研究生招生 “申请-考核”制选拔办法",
+                "url": "https://tourism.fudan.edu.cn/info/1404/13090.htm"
+              },
+              "start": "2026-12-10",
+              "end": "2027-01-20",
+              "kind": "materials",
+              "note": "按院系清单在复旦大学研究生报考服务系统提交。"
+            },
+            {
+              "label": "申请考核纸质材料送达",
+              "source": {
+                "title": "复旦大学旅游学系2027年博士研究生招生 “申请-考核”制选拔办法",
+                "url": "https://tourism.fudan.edu.cn/info/1404/13090.htm"
+              },
+              "end": "2027-01-23",
+              "kind": "materials",
+              "note": "寄达或直接送交。快递使用顺丰，推荐信按系统流程提交。"
+            },
+            {
+              "label": "申请考核报名资格及材料初审",
+              "source": {
+                "title": "复旦大学旅游学系2027年博士研究生招生 “申请-考核”制选拔办法",
+                "url": "https://tourism.fudan.edu.cn/info/1404/13090.htm"
+              },
+              "kind": "review",
+              "note": "暂定 2027 年 2 月中旬。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核复试笔试及面试",
+              "source": {
+                "title": "复旦大学旅游学系2027年博士研究生招生 “申请-考核”制选拔办法",
+                "url": "https://tourism.fudan.edu.cn/info/1404/13090.htm"
+              },
+              "kind": "review",
+              "note": "暂定 2027 年 3 月中旬前。具体场次另行通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "复旦大学旅游学系2027年博士研究生招生 “申请-考核”制选拔办法",
+            "url": "https://tourism.fudan.edu.cn/info/1404/13090.htm"
+          },
+          "code": "050"
+        },
+        {
+          "name": "文物与博物馆学系",
+          "windows": [
+            {
+              "label": "申请考核校内系统报名",
+              "source": {
+                "title": "复旦大学文物与博物馆学系2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://www.chm.fudan.edu.cn:443/_upload/article/files/44/20/349261ef4579a834aef68a9fceaa/a09e5e4e-b067-47ba-b280-4e25a1b4e6ee.pdf"
+              },
+              "start": "2026-12-10T10:00:00+08:00",
+              "end": "2027-01-20T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核网报材料上传",
+              "source": {
+                "title": "复旦大学文物与博物馆学系2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://www.chm.fudan.edu.cn:443/_upload/article/files/44/20/349261ef4579a834aef68a9fceaa/a09e5e4e-b067-47ba-b280-4e25a1b4e6ee.pdf"
+              },
+              "start": "2026-12-10T10:00:00+08:00",
+              "end": "2027-01-20T17:00:00+08:00",
+              "kind": "materials",
+              "note": "按院系清单在复旦大学研究生报考服务系统提交。"
+            },
+            {
+              "label": "申请考核材料邮件提交",
+              "source": {
+                "title": "复旦大学文物与博物馆学系2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://www.chm.fudan.edu.cn:443/_upload/article/files/44/20/349261ef4579a834aef68a9fceaa/a09e5e4e-b067-47ba-b280-4e25a1b4e6ee.pdf"
+              },
+              "end": "2027-01-21",
+              "kind": "materials",
+              "note": "按院系通知整理申请材料扫描件后发送至指定邮箱。"
+            },
+            {
+              "label": "申请考核复试面试",
+              "source": {
+                "title": "复旦大学文物与博物馆学系2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://www.chm.fudan.edu.cn:443/_upload/article/files/44/20/349261ef4579a834aef68a9fceaa/a09e5e4e-b067-47ba-b280-4e25a1b4e6ee.pdf"
+              },
+              "kind": "review",
+              "note": "暂定 2027 年 2 月下旬前后。具体场次另行通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "复旦大学文物与博物馆学系2027年博士研究生招生“申请-考核”制选拔办法",
+            "url": "https://www.chm.fudan.edu.cn:443/47/97/c11431a804759/page.htm"
+          },
+          "code": "054"
+        },
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "申请考核校内系统报名",
+              "source": {
+                "title": "复旦大学生命科学学院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://life.fudan.edu.cn:443/_upload/article/files/8b/bd/2b2b3fda437fa920a0523fe67482/124887bd-faac-41b7-ac5b-719aec54e3b8.pdf"
+              },
+              "start": "2026-12-10",
+              "end": "2027-01-20"
+            },
+            {
+              "label": "申请考核网报材料上传",
+              "source": {
+                "title": "复旦大学生命科学学院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://life.fudan.edu.cn:443/_upload/article/files/8b/bd/2b2b3fda437fa920a0523fe67482/124887bd-faac-41b7-ac5b-719aec54e3b8.pdf"
+              },
+              "start": "2026-12-10",
+              "end": "2027-01-20",
+              "kind": "materials",
+              "note": "按院系清单在复旦大学研究生报考服务系统提交。"
+            },
+            {
+              "label": "未来农业专项及生物与医药申请材料送达",
+              "source": {
+                "title": "复旦大学生命科学学院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://life.fudan.edu.cn:443/_upload/article/files/8b/bd/2b2b3fda437fa920a0523fe67482/124887bd-faac-41b7-ac5b-719aec54e3b8.pdf"
+              },
+              "end": "2027-01-20",
+              "kind": "materials",
+              "note": "生物学专业 13 方向未来农业专项及生物与医药专业须将纸质申请材料送达学院。可用顺丰或现场递交，专家推荐信按系统要求提交。"
+            },
+            {
+              "label": "申请考核复试面试",
+              "source": {
+                "title": "复旦大学生命科学学院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://life.fudan.edu.cn:443/_upload/article/files/8b/bd/2b2b3fda437fa920a0523fe67482/124887bd-faac-41b7-ac5b-719aec54e3b8.pdf"
+              },
+              "kind": "review",
+              "note": "拟于 2027 年 4 月底前举行，具体安排另行通知。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "复旦大学生命科学学院2027年博士研究生招生“申请-考核”制选拔办法",
+            "url": "https://life.fudan.edu.cn:443/48/06/c28139a804870/page.htm"
+          },
+          "code": "070"
+        },
+        {
           "name": "环境科学与工程系",
           "windows": [
             {
@@ -53717,12 +54156,50 @@
               "kind": "review",
               "note": "暂定场次，具体考核安排由本系通知。",
               "tentative": true
+            },
+            {
+              "label": "申请考核校内系统报名",
+              "source": {
+                "title": "复旦大学环境科学与工程系2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://environment.fudan.edu.cn/48/60/c26255a804960/page.htm"
+              },
+              "start": "2026-12-10",
+              "end": "2027-01-20"
+            },
+            {
+              "label": "申请考核网报材料上传",
+              "source": {
+                "title": "复旦大学环境科学与工程系2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://environment.fudan.edu.cn/48/60/c26255a804960/page.htm"
+              },
+              "start": "2026-12-10",
+              "end": "2027-01-20",
+              "kind": "materials",
+              "note": "按院系清单在复旦大学研究生报考服务系统提交。"
+            },
+            {
+              "label": "申请考核纸质材料寄送",
+              "source": {
+                "title": "复旦大学环境科学与工程系2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://environment.fudan.edu.cn/48/60/c26255a804960/page.htm"
+              },
+              "kind": "materials",
+              "note": "在校方报名截止后 10 个工作日内将纸质材料寄送至本系。专家推荐信按系统流程提交。"
+            },
+            {
+              "label": "申请考核复试面试",
+              "source": {
+                "title": "复旦大学环境科学与工程系2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://environment.fudan.edu.cn/48/60/c26255a804960/page.htm"
+              },
+              "kind": "review",
+              "note": "暂定 2027 年 2 月下旬。具体场次另行通知。",
+              "tentative": true
             }
           ],
           "source": {
-            "title": "复旦大学环境科学与工程系2027年推免生招生报名通知",
-            "url": "https://environment.fudan.edu.cn/17/e5/c26255a792549/page.htm",
-            "publishedAt": "2026-09-24"
+            "title": "复旦大学环境科学与工程系2027年博士研究生招生“申请-考核”制选拔办法",
+            "url": "https://environment.fudan.edu.cn/48/60/c26255a804960/page.htm"
           },
           "code": "074"
         },
@@ -77338,6 +77815,33 @@
           },
           "kind": "review",
           "note": "面试时将材料原件交报考学院核查并存档，具体场次见复试通知。"
+        },
+        {
+          "label": "博士招考准考证打印",
+          "source": {
+            "title": "昆明理工大学2027年博士研究生招生章程",
+            "url": "https://yjs.kmust.edu.cn/info/1253/4431.htm"
+          },
+          "kind": "system",
+          "note": "章程要求于考前 3 天从研究生招生管理系统下载打印，考试日期及要求以准考证通知为准。"
+        },
+        {
+          "label": "博士拟录取名单公示",
+          "source": {
+            "title": "昆明理工大学2027年博士研究生招生章程",
+            "url": "https://yjs.kmust.edu.cn/info/1253/4431.htm"
+          },
+          "kind": "review",
+          "note": "学校批准拟录取后在官网公示 7 天，随后按程序报送。"
+        },
+        {
+          "label": "拟录取考生体检及材料提交",
+          "source": {
+            "title": "昆明理工大学2027年博士研究生招生章程",
+            "url": "https://yjs.kmust.edu.cn/info/1253/4431.htm"
+          },
+          "kind": "materials",
+          "note": "按学校通知的时段完成体检、提交体检材料并办理录取手续。"
         }
       ],
       "departments": [],
@@ -135589,6 +136093,61 @@
           "kind": "review",
           "note": "拟于 2027 年 3 月，具体日期待学校通知。",
           "tentative": true
+        },
+        {
+          "label": "硕博连读校内报名",
+          "source": {
+            "title": "南方医科大学关于开展选拔2027年硕博连读研究生工作的通知",
+            "url": "https://portal.smu.edu.cn/yzw/info/1002/12511.htm",
+            "publishedAt": "2026-11-06"
+          },
+          "start": "2026-11-09T10:00:00+08:00",
+          "end": "2026-11-17T17:00:00+08:00",
+          "note": "面向 2024、2025 级在读全日制非定向硕士研究生。"
+        },
+        {
+          "label": "硕博连读申请材料提交",
+          "source": {
+            "title": "南方医科大学关于开展选拔2027年硕博连读研究生工作的通知",
+            "url": "https://portal.smu.edu.cn/yzw/info/1002/12511.htm",
+            "publishedAt": "2026-11-06"
+          },
+          "start": "2026-11-09T10:00:00+08:00",
+          "end": "2026-11-17T17:00:00+08:00",
+          "kind": "materials",
+          "note": "将申请材料报送所属学位评定分委员会研究生办公室。"
+        },
+        {
+          "label": "硕博连读分委员会初审与遴选",
+          "source": {
+            "title": "南方医科大学关于开展选拔2027年硕博连读研究生工作的通知",
+            "url": "https://portal.smu.edu.cn/yzw/info/1002/12511.htm",
+            "publishedAt": "2026-11-06"
+          },
+          "start": "2026-11-18",
+          "end": "2026-11-24",
+          "kind": "review"
+        },
+        {
+          "label": "硕博连读遴选结果报送",
+          "source": {
+            "title": "南方医科大学关于开展选拔2027年硕博连读研究生工作的通知",
+            "url": "https://portal.smu.edu.cn/yzw/info/1002/12511.htm",
+            "publishedAt": "2026-11-06"
+          },
+          "start": "2026-11-25",
+          "kind": "review",
+          "note": "由各学位评定分委员会向研究生院报送。"
+        },
+        {
+          "label": "在职医师博士考试资格确认",
+          "source": {
+            "title": "南方医科大学2027年在职医师申请医学博士专业学位报名及外语统考通知",
+            "url": "https://portal.smu.edu.cn/yzw/info/1002/12531.htm"
+          },
+          "start": "2026-12-07",
+          "kind": "review",
+          "note": "研究生院从 12 月 7 日起核对审核及缴费数据。审核通过并完成缴费的考生获得考试资格。"
         }
       ]
     },

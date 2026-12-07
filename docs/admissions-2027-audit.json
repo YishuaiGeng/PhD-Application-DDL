@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 305,
     "schoolsWithCurrentDates": 302,
     "schoolsWithOfficialCandidates": 308,
-    "currentListedDepartments": 3519,
-    "currentDepartmentsWithDates": 3282,
-    "confirmedRegistrationDeadlines": 3518,
+    "currentListedDepartments": 3526,
+    "currentDepartmentsWithDates": 3289,
+    "confirmedRegistrationDeadlines": 3528,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -132,21 +132,25 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10151",
         "departmentCount": 19
       },
-      "siteCandidates": 4,
-      "sitesChecked": 17,
-      "verifiedSchoolTimeItems": 9,
+      "siteCandidates": 6,
+      "sitesChecked": 21,
+      "verifiedSchoolTimeItems": 11,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "candidateSourceUrls": [
         "https://grs.dlmu.edu.cn/info/1103/34851.htm",
         "https://grs.dlmu.edu.cn/info/1103/34861.htm",
         "https://nvc.dlmu.edu.cn/info/1049/13383.htm",
-        "https://grs.dlmu.edu.cn/info/1139/34691.htm"
+        "https://grs.dlmu.edu.cn/info/1139/34691.htm",
+        "https://grs.dlmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2074486004&wbfileid=0DD7900B780948CBEE4593C684D2E139",
+        "https://grs.dlmu.edu.cn/zsgz/bsyjs.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368030.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "schoolAdmissionsIndex": "https://grs.dlmu.edu.cn/zsgz/bsyjs.htm",
+      "reviewNote": "核对 2027 年校级章程、实施细则入口及航海学院首批通知。补录学校拟录取公示预告。官方全日制目录下载需验证码，其他单位的首批具体日程待核实。"
     },
     {
       "slug": "cn-34",
@@ -3211,22 +3215,38 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10246",
         "departmentCount": 52
       },
-      "siteCandidates": 5,
-      "sitesChecked": 14,
-      "verifiedSchoolTimeItems": 5,
-      "verifiedCurrentDepartments": 10,
-      "departmentsWithDates": 10,
+      "siteCandidates": 19,
+      "sitesChecked": 28,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 17,
+      "departmentsWithDates": 17,
       "candidateSourceUrls": [
         "https://gsao.fudan.edu.cn/3e/79/c15014a802425/page.htm",
         "https://environment.fudan.edu.cn/17/e5/c26255a792549/page.htm",
         "https://gsao.fudan.edu.cn/0a/24/c15014a789028/page.htm",
         "https://gsao.fudan.edu.cn/16/1d/c15014a792093/page.htm",
-        "https://imp.fudan.edu.cn/17/be/c48959a792510/page.htm"
+        "https://imp.fudan.edu.cn/17/be/c48959a792510/page.htm",
+        "https://environment.fudan.edu.cn/48/60/c26255a804960/page.htm",
+        "https://gjs.fudan.edu.cn/47/cb/c39370a804811/page.htm",
+        "https://gsao.fudan.edu.cn/1a/1b/c15015a793115/page.htm",
+        "https://history.fudan.edu.cn:443/info/1404/23262.htm",
+        "https://law.fudan.edu.cn/48/0b/c27223a804875/page.htm",
+        "https://law.fudan.edu.cn/48/0e/c51881a804878/page.htm",
+        "https://law.fudan.edu.cn/_upload/article/files/5f/a5/01517d46409ca08786832f77090d/094858e1-f4e7-41ff-b002-1a878ed1570f.pdf",
+        "https://law.fudan.edu.cn/_upload/article/files/89/57/1aa5fe8240689ac6f8bb3b26da5a/a3761c15-ed80-4109-ad85-d33d35fe2115.pdf",
+        "https://life.fudan.edu.cn:443/48/06/c28139a804870/page.htm",
+        "https://life.fudan.edu.cn:443/_upload/article/files/8b/bd/2b2b3fda437fa920a0523fe67482/124887bd-faac-41b7-ac5b-719aec54e3b8.pdf",
+        "https://som.fudan.edu.cn/47/d2/c15050a804818/page.htm",
+        "https://tourism.fudan.edu.cn/info/1404/13090.htm",
+        "https://www.chm.fudan.edu.cn:443/47/97/c11431a804759/page.htm",
+        "https://www.chm.fudan.edu.cn:443/_upload/article/files/44/20/349261ef4579a834aef68a9fceaa/a09e5e4e-b067-47ba-b280-4e25a1b4e6ee.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368127.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "schoolAdmissionsIndex": "https://gsao.fudan.edu.cn/15005/list.htm",
+      "reviewNote": "新增 7 个 2027 年招生单位记录，并补充环境科学与工程系普通申请考核。按本年度招生咨询表核院系代码，历史学系页面收录共同发布的历史学系、文史研究院和全球史研究院细则。法学院学术型细则纸质表述有出入，已注明待校方核实。学校报名预告仍标为预计，全校其余院系按新公告补充。"
     },
     {
       "slug": "cn-133",
@@ -6331,8 +6351,8 @@
         "departmentCount": 18
       },
       "siteCandidates": 4,
-      "sitesChecked": 15,
-      "verifiedSchoolTimeItems": 7,
+      "sitesChecked": 16,
+      "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
@@ -6344,7 +6364,9 @@
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368512.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "schoolAdmissionsIndex": "https://yjs.kmust.edu.cn/zs2/bszs.htm",
+      "reviewNote": "复核博士招生官方入口及当年章程，补录考前准考证下载、拟录取公示和体检要求。申请审核报名精确时间与全量招生院系目录仍待批次公告。"
     },
     {
       "slug": "cn-343",
@@ -10432,19 +10454,22 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=12121",
         "departmentCount": 9
       },
-      "siteCandidates": 2,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 8,
+      "siteCandidates": 3,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 13,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "https://portal.smu.edu.cn/yzw/info/1002/12531.htm",
-        "https://portal.smu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1322327945&wbfileid=ACC27F1041FECEF6799454E9CDA27E29"
+        "https://portal.smu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1322327945&wbfileid=ACC27F1041FECEF6799454E9CDA27E29",
+        "https://portal.smu.edu.cn/yzw/info/1002/12511.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368409.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "schoolAdmissionsIndex": "https://portal.smu.edu.cn/yzw/bszs.htm",
+      "reviewNote": "补录硕博连读校内申请、材料提交、遴选和分委员会报送，以及在职医师考试资格确认。全日制申请考核目录与各分委员会本年度具体考核日程待核实。"
     },
     {
       "slug": "cn-1006",
