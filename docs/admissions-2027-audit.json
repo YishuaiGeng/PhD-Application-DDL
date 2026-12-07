@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-07",
+  "checkedOn": "2026-12-08",
   "admissionYear": 2027,
   "chsiCatalogYear": 2026,
   "chsiDirectory": "https://yz.chsi.com.cn/bsmlcx/",
@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 301,
     "schoolsWithOfficialCandidates": 306,
     "currentListedDepartments": 3490,
-    "currentDepartmentsWithDates": 3245,
-    "confirmedRegistrationDeadlines": 3433,
+    "currentDepartmentsWithDates": 3249,
+    "confirmedRegistrationDeadlines": 3440,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1744,11 +1744,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10730",
         "departmentCount": 29
       },
-      "siteCandidates": 10,
-      "sitesChecked": 95,
+      "siteCandidates": 12,
+      "sitesChecked": 99,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 32,
-      "departmentsWithDates": 23,
+      "departmentsWithDates": 26,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368587.dhtml",
         "pagesChecked": 3
@@ -1763,9 +1763,11 @@
         "https://ms.lzu.edu.cn/zsxx2/content_18248",
         "https://zgy.lzu.edu.cn/info/1081/6732.htm",
         "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/rencaipy/yanjiushenpy/2100059031619100674.html",
-        "https://math.lzu.edu.cn/info/1260/6032.htm"
+        "https://math.lzu.edu.cn/info/1260/6032.htm",
+        "https://caoye.lzu.edu.cn/caoyenew/upload/files/20261109/c584c4c5944d4dc79c160988bf9555a3.pdf",
+        "https://ldyxy.lzu.edu.cn/hdupf/fil/202611/202611201795156315768357.pdf"
       ],
-      "reviewNote": "复核 2027 年数学与统计学院、管理学院、政治与国际关系学院各自首批简章的报名、缴费和电子材料上传期限。补录管理学院一月现场确认、笔试及面试日期。 另补录数学与统计学院、大气科学学院当年本科直博面试和面试通知群加入时限。"
+      "reviewNote": "复核 2027 年数学与统计学院、管理学院、政治与国际关系学院各自首批简章的报名、缴费和电子材料上传期限。补录管理学院一月现场确认、笔试及面试日期。 另补录数学与统计学院、大气科学学院当年本科直博面试和面试通知群加入时限。 按草地农业科技学院原文及医学部联合实施方案补录草地农业科技学院、第一临床医学院和第二临床医学院的报名、缴费和电子材料期限。草地学院现场确认标为暂定，临床具体考核场次待核实。"
     },
     {
       "slug": "cn-98",
@@ -1830,10 +1832,10 @@
         "departmentCount": 45
       },
       "siteCandidates": 47,
-      "sitesChecked": 231,
+      "sitesChecked": 233,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 47,
-      "departmentsWithDates": 36,
+      "departmentsWithDates": 37,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368479.dhtml",
         "pagesChecked": 3
@@ -1874,9 +1876,11 @@
         "https://yjs.cd120.com/contents/412/8422.html",
         "https://ee.scu.edu.cn/info/1019/12513.htm",
         "https://saa.scu.edu.cn/info.htm?id=661743141585613&c=781494316834704",
-        "https://sklb.scu.edu.cn/detail.html?type=noticeDetail&id=355"
+        "https://sklb.scu.edu.cn/detail.html?type=noticeDetail&id=355",
+        "http://zxx.scu.edu.cn/info/1016/4514.htm",
+        "https://bs.scu.edu.cn/zhaosheng/202611/11345.html"
       ],
-      "reviewNote": "复查电子图文简章、嵌入正文和实验室公告，新增电气工程学院、空天科学与工程学院和生物治疗全国重点实验室的普通招考报名、缴费和材料节点。"
+      "reviewNote": "复查电子图文简章、嵌入正文和实验室公告，新增电气工程学院、空天科学与工程学院和生物治疗全国重点实验室的普通招考报名、缴费和材料节点。 按哲学系和商学院公告补录哲学系普通招考及商学院会计专业博士的报名缴费与纸质、电子材料期限。会计专博与学术学位的网报开通时间分别记录。"
     },
     {
       "slug": "cn-100",
@@ -1914,9 +1918,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10651",
         "departmentCount": 19
       },
-      "siteCandidates": 41,
-      "sitesChecked": 167,
-      "verifiedSchoolTimeItems": 9,
+      "siteCandidates": 42,
+      "sitesChecked": 168,
+      "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 23,
       "departmentsWithDates": 19,
       "chsiProfile": {
@@ -1964,9 +1968,10 @@
         "https://riem.swufe.edu.cn/info/1431/23831.htm",
         "https://yz.swufe.edu.cn/info/1091/13411.htm",
         "https://yz.swufe.edu.cn/info/1091/13431.htm",
-        "https://yz.swufe.edu.cn/info/1091/13441.htm"
+        "https://yz.swufe.edu.cn/info/1091/13441.htm",
+        "https://yz.swufe.edu.cn/info/1091/13451.htm"
       ],
-      "reviewNote": "按校级硕博连读选拔通知、材料评议公告和各学院办法，确认 16 个单位的硕博连读报名及材料节点。按院系细则补录 6 个单位的面试日期，并保留经济学院提前交材料的截止。"
+      "reviewNote": "按校级硕博连读选拔通知、材料评议公告和各学院办法，确认 16 个单位的硕博连读报名及材料节点。按院系细则补录 6 个单位的面试日期，并保留经济学院提前交材料的截止。 复核 12 月 4 日校级硕博连读拟录取结果公告，将公示关联至公告表列的 14 个招生单位。"
     },
     {
       "slug": "cn-102",
