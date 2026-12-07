@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 300,
     "schoolsWithCurrentDates": 295,
     "schoolsWithOfficialCandidates": 302,
-    "currentListedDepartments": 3415,
-    "currentDepartmentsWithDates": 2864,
-    "confirmedRegistrationDeadlines": 3207,
+    "currentListedDepartments": 3416,
+    "currentDepartmentsWithDates": 2868,
+    "confirmedRegistrationDeadlines": 3210,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -829,19 +829,24 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10036",
         "departmentCount": 17
       },
-      "siteCandidates": 2,
-      "sitesChecked": 6,
+      "siteCandidates": 6,
+      "sitesChecked": 75,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 18,
-      "departmentsWithDates": 1,
+      "departmentsWithDates": 5,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367897.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "https://www.lingboyan.com/academicinfo-2-6724",
-        "https://yjsy.uibe.edu.cn/"
-      ]
+        "https://yjsy.uibe.edu.cn/",
+        "https://law.uibe.edu.cn/xwzx/tzgg/335ce752f20b4adeb424fc9436dbc86e.htm",
+        "https://saids.uibe.edu.cn/xyxw/17eefc436d5f4fc1a7c35c3e7fd058c2.htm",
+        "https://scll.uibe.edu.cn/tzgg/1c4766a2f2774903b565b445f64bdd6f.htm",
+        "https://soe.uibe.edu.cn/tzgg/721ed467cf2042b787459b0d581f58b0.htm"
+      ],
+      "reviewNote": "据四个学院官网补录智能决策、法律博士、语言文化与世界文明及经济学院本科直博报名安排。法律博士材料截止原文为 1 月 30 日 24:00。校级招生章程仍需核实原文。"
     },
     {
       "slug": "cn-54",
@@ -3942,20 +3947,22 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10617",
         "departmentCount": 9
       },
-      "siteCandidates": 3,
-      "sitesChecked": 14,
+      "siteCandidates": 4,
+      "sitesChecked": 27,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 0,
+      "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "http://yjs.cqupt.edu.cn/info/1179/15814.htm",
         "https://yjs.cqupt.edu.cn/info/1179/15814.htm",
-        "https://yjs.cqupt.edu.cn/"
+        "https://yjs.cqupt.edu.cn/",
+        "https://yjs.cqupt.edu.cn/info/1179/15874.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368454.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "研究生院公开索引列出经济管理学院 2027 年招生考核实施细则。章程与细则正文暂未取得，其他院系和日期待核实。"
     },
     {
       "slug": "cn-185",

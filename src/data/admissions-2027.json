@@ -121768,19 +121768,30 @@
           "name": "人工智能与数据科学学院",
           "windows": [
             {
-              "label": "院系招考和材料安排",
+              "label": "智能决策学术学位博士普通招考研招网报名",
               "source": {
-                "title": "对外经济贸易大学2027年博士研究生招生章程（转载）",
-                "url": "https://www.lingboyan.com/academicinfo-2-6724"
+                "title": "对外经济贸易大学人工智能与数据科学学院2027年博士研究生招生公告",
+                "url": "https://saids.uibe.edu.cn/xyxw/17eefc436d5f4fc1a7c35c3e7fd058c2.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-01",
+              "end": "2027-01-15"
+            },
+            {
+              "label": "普通招考第一阶段笔试及第二阶段复试",
+              "source": {
+                "title": "对外经济贸易大学人工智能与数据科学学院2027年博士研究生招生公告",
+                "url": "https://saids.uibe.edu.cn/xyxw/17eefc436d5f4fc1a7c35c3e7fd058c2.htm",
+                "publishedAt": "2026-12-03"
               },
               "kind": "review",
-              "note": "招生方式、报名资格和各环节日程以院系当年招生目录、实施细则为准。",
-              "tentative": true
+              "note": "学院公布了初试科目和复试形式，具体场次见研究生院与学院通知。"
             }
           ],
           "source": {
-            "title": "对外经济贸易大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6724"
+            "title": "对外经济贸易大学人工智能与数据科学学院2027年博士研究生招生公告",
+            "url": "https://saids.uibe.edu.cn/xyxw/17eefc436d5f4fc1a7c35c3e7fd058c2.htm",
+            "publishedAt": "2026-12-03"
           },
           "code": "004"
         },
@@ -121788,19 +121799,44 @@
           "name": "法学院",
           "windows": [
             {
-              "label": "院系招考和材料安排",
+              "label": "非全日制法律博士申请考核研招网报名",
               "source": {
-                "title": "对外经济贸易大学2027年博士研究生招生章程（转载）",
-                "url": "https://www.lingboyan.com/academicinfo-2-6724"
+                "title": "对外经济贸易大学法学院2027年申请考核制法律博士招生简章",
+                "url": "https://law.uibe.edu.cn/xwzx/tzgg/335ce752f20b4adeb424fc9436dbc86e.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "start": "2026-12-01",
+              "end": "2027-01-15",
+              "note": "研招网选择 035100 法律。",
+              "tentative": true
+            },
+            {
+              "label": "非全日制法律博士资格考核材料提交",
+              "source": {
+                "title": "对外经济贸易大学法学院2027年申请考核制法律博士招生简章",
+                "url": "https://law.uibe.edu.cn/xwzx/tzgg/335ce752f20b4adeb424fc9436dbc86e.htm",
+                "publishedAt": "2026-12-03"
+              },
+              "end": "2027-01-31T00:00:00+08:00",
+              "kind": "materials",
+              "note": "公告原文为 1 月 30 日 24:00 前。按简章发送电子版，并递交纸质版或使用顺丰普通快递。"
+            },
+            {
+              "label": "非全日制法律博士基本能力测试",
+              "source": {
+                "title": "对外经济贸易大学法学院2027年申请考核制法律博士招生简章",
+                "url": "https://law.uibe.edu.cn/xwzx/tzgg/335ce752f20b4adeb424fc9436dbc86e.htm",
+                "publishedAt": "2026-12-03"
               },
               "kind": "review",
-              "note": "招生方式、报名资格和各环节日程以院系当年招生目录、实施细则为准。",
+              "note": "学院预计于 2027 年 3 月或 4 月进行笔试和面试，具体场次见学校通知。",
               "tentative": true
             }
           ],
           "source": {
-            "title": "对外经济贸易大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6724"
+            "title": "对外经济贸易大学法学院2027年申请考核制法律博士招生简章",
+            "url": "https://law.uibe.edu.cn/xwzx/tzgg/335ce752f20b4adeb424fc9436dbc86e.htm",
+            "publishedAt": "2026-12-03"
           },
           "code": "005"
         },
@@ -121968,19 +122004,38 @@
           "name": "文学与国际传播学院",
           "windows": [
             {
-              "label": "院系招考和材料安排",
+              "label": "语言文化与世界文明学术学位博士普通招考研招网报名",
               "source": {
-                "title": "对外经济贸易大学2027年博士研究生招生章程（转载）",
-                "url": "https://www.lingboyan.com/academicinfo-2-6724"
+                "title": "对外经济贸易大学文学与国际传播学院2027年博士研究生招生公告",
+                "url": "https://scll.uibe.edu.cn/tzgg/1c4766a2f2774903b565b445f64bdd6f.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-01-15"
+            },
+            {
+              "label": "普通招考第一阶段笔试",
+              "source": {
+                "title": "对外经济贸易大学文学与国际传播学院2027年博士研究生招生公告",
+                "url": "https://scll.uibe.edu.cn/tzgg/1c4766a2f2774903b565b445f64bdd6f.htm"
               },
               "kind": "review",
-              "note": "招生方式、报名资格和各环节日程以院系当年招生目录、实施细则为准。",
+              "note": "拟于 2027 年 3 月举行，具体日期与准考证安排见研究生院通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考第二阶段复试及资格材料提交",
+              "source": {
+                "title": "对外经济贸易大学文学与国际传播学院2027年博士研究生招生公告",
+                "url": "https://scll.uibe.edu.cn/tzgg/1c4766a2f2774903b565b445f64bdd6f.htm"
+              },
+              "kind": "review",
+              "note": "复试拟于 2027 年 4 月。入围者按学校章程和学院后续通知提交资格审查材料。",
               "tentative": true
             }
           ],
           "source": {
-            "title": "对外经济贸易大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6724"
+            "title": "对外经济贸易大学文学与国际传播学院2027年博士研究生招生公告",
+            "url": "https://scll.uibe.edu.cn/tzgg/1c4766a2f2774903b565b445f64bdd6f.htm"
           },
           "code": "015"
         },
@@ -122048,19 +122103,20 @@
           "name": "经济学院",
           "windows": [
             {
-              "label": "院系招考和材料安排",
+              "label": "本科直博校内预报名",
               "source": {
-                "title": "对外经济贸易大学2027年博士研究生招生章程（转载）",
-                "url": "https://www.lingboyan.com/academicinfo-2-6724"
+                "title": "对外经济贸易大学经济学院2027年推免及本科直博报名通知",
+                "url": "https://soe.uibe.edu.cn/tzgg/721ed467cf2042b787459b0d581f58b0.htm",
+                "publishedAt": "2026-09-04"
               },
-              "kind": "review",
-              "note": "招生方式、报名资格和各环节日程以院系当年招生目录、实施细则为准。",
-              "tentative": true
+              "end": "2026-09-06T12:00:00+08:00",
+              "note": "按通知在学校推免生招生系统填写申请。"
             }
           ],
           "source": {
-            "title": "对外经济贸易大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6724"
+            "title": "对外经济贸易大学经济学院2027年推免及本科直博报名通知",
+            "url": "https://soe.uibe.edu.cn/tzgg/721ed467cf2042b787459b0d581f58b0.htm",
+            "publishedAt": "2026-09-04"
           },
           "code": "021"
         }
@@ -124126,7 +124182,26 @@
           "note": "已在研究生院官网索引核实章程发布，报名日期及院系目录待核读正文。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "经济管理学院",
+          "windows": [
+            {
+              "label": "2027 年博士招生考核安排",
+              "source": {
+                "title": "重庆邮电大学经济管理学院2027年博士研究生招生考核实施细则",
+                "url": "https://yjs.cqupt.edu.cn/info/1179/15874.htm"
+              },
+              "kind": "review",
+              "note": "研究生院博士招生栏已列出经济管理学院的当年实施细则。报名与考核时点待核读正文。"
+            }
+          ],
+          "source": {
+            "title": "重庆邮电大学经济管理学院2027年博士研究生招生考核实施细则",
+            "url": "https://yjs.cqupt.edu.cn/info/1179/15874.htm"
+          }
+        }
+      ]
     },
     "cn-123": {
       "notice": {
