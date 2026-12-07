@@ -4418,9 +4418,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10152",
         "departmentCount": 4
       },
-      "siteCandidates": 5,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 16,
+      "siteCandidates": 6,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 18,
       "verifiedCurrentDepartments": 4,
       "departmentsWithDates": 4,
       "chsiProfile": {
@@ -4432,9 +4432,11 @@
         "http://yjs.dep.dlpu.edu.cn/Upload/file/20261104/eb2e8498-7d10-4c3d-94fd-3ae143e34221.xlsx",
         "http://yjs.dep.dlpu.edu.cn/6/2398.html",
         "http://yjs.dep.dlpu.edu.cn/6/2400.html",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "http://yjs.dep.dlpu.edu.cn/6.html?tpid=47"
       ],
-      "reviewNote": "2027 年章程及专业目录确认三批申请考核和硕博连读安排。章程按四个学科方向列接收材料点，结合研招网 2026 年目录对应到四个学院，2027 年院系代码待研招网目录更新后复核。 补核校级推免办法和直博专业，将研招网填报及复试流程补录到四个招生院系。"
+      "reviewNote": "2027 年章程及专业目录确认三批申请考核和硕博连读安排。章程按四个学科方向列接收材料点，结合研招网 2026 年目录对应到四个学院，2027 年院系代码待研招网目录更新后复核。 补核校级推免办法和直博专业，将研招网填报及复试流程补录到四个招生院系。 补录四个学科材料接收点、首批需随材料提供的体检报告及准考和拟录取公示安排。博士招生栏目目前仅有当年章程，具体面试日程待后续公告。",
+      "schoolAdmissionsIndex": "http://yjs.dep.dlpu.edu.cn/6.html?tpid=47"
     },
     {
       "slug": "cn-212",
@@ -8322,22 +8324,23 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10735",
         "departmentCount": 5
       },
-      "siteCandidates": 4,
-      "sitesChecked": 17,
-      "verifiedSchoolTimeItems": 10,
+      "siteCandidates": 5,
+      "sitesChecked": 22,
+      "verifiedSchoolTimeItems": 17,
       "verifiedCurrentDepartments": 5,
       "departmentsWithDates": 5,
       "candidateSourceUrls": [
         "https://yjsc.gszy.edu.cn/show/id/5497.html",
         "https://yjsc.gszy.edu.cn/show/id/5501.html",
         "https://yjsc.gszy.edu.cn/show/id/5496.html",
-        "https://yjsc.gszy.edu.cn/ueditor/php/upload/file/20261204/1796373908541113.pdf"
+        "https://yjsc.gszy.edu.cn/ueditor/php/upload/file/20261204/1796373908541113.pdf",
+        "https://yjsc.gszy.edu.cn/show/id/5498.html"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368592.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "核对 2027 年专业目录的统考、申请考核和硕博连读名额列。五个学院均有统考和申请考核名额，硕博连读用于中医临床学院和针灸推拿学院目录所列方向。已录入各招生方式网报、缴费和材料期限。"
+      "reviewNote": "核对 2027 年专业目录的统考、申请考核和硕博连读名额列。五个学院均有统考和申请考核名额，硕博连读用于中医临床学院和针灸推拿学院目录所列方向。已录入各招生方式网报、缴费和材料期限。 统考报考公告确认 2027 年 3 月 13 至 14 日初试。已将初复试、申请考核、体检及公示流程关联到五个招生学院，硕博连读考核预告仅关联目录设有该类名额的两院。具体复试及申请考核场次待学校和学院通知。"
     },
     {
       "slug": "cn-499",
@@ -9680,8 +9683,8 @@
         "departmentCount": 1
       },
       "siteCandidates": 6,
-      "sitesChecked": 16,
-      "verifiedSchoolTimeItems": 6,
+      "sitesChecked": 21,
+      "verifiedSchoolTimeItems": 17,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "chsiProfile": {
@@ -9692,8 +9695,12 @@
         "https://yjszs.uir.cn/info/1431/8292.htm",
         "https://yjszs.uir.cn/info/1431/8302.htm",
         "https://yjszs.uir.cn/info/1431/8312.htm",
-        "https://yjszs.uir.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2041331165&wbfileid=CE04E4004668D0A1C1F846DB71B221A7"
-      ]
+        "https://yjszs.uir.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2041331165&wbfileid=CE04E4004668D0A1C1F846DB71B221A7",
+        "https://yjszs.uir.cn/bszs.htm",
+        "https://yjszs.uir.cn/info/1431/8322.htm"
+      ],
+      "schoolAdmissionsIndex": "https://yjszs.uir.cn/bszs.htm",
+      "reviewNote": "核查三类考生 12 月 16 日 17:00 纸质送达、电子件发送及缴费截止，并补录笔试、面试、专业基础参考书目和思政专项公示流程。研招网公开目录列不区分院系所，校方具体考核场次待发布。"
     },
     {
       "slug": "cn-595",
