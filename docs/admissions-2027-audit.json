@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 306,
     "currentListedDepartments": 3434,
     "currentDepartmentsWithDates": 3207,
-    "confirmedRegistrationDeadlines": 3402,
+    "confirmedRegistrationDeadlines": 3418,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -4780,21 +4780,25 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10345",
         "departmentCount": 15
       },
-      "siteCandidates": 4,
-      "sitesChecked": 15,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 7,
+      "sitesChecked": 19,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 15,
       "departmentsWithDates": 15,
       "candidateSourceUrls": [
         "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
         "https://yzw.zjnu.edu.cn/2026/1205/c4968a595427/page.htm",
         "https://yzw.zjnu.edu.cn/2026/1205/c4968a595428/page.htm",
-        "https://yzw.zjnu.edu.cn/2026/1205/c4968a595429/page.htm"
+        "https://yzw.zjnu.edu.cn/2026/1205/c4968a595429/page.htm",
+        "https://cs.zjnu.edu.cn/2026/1207/c16776a595508/page.htm",
+        "https://yzw.zjnu.edu.cn/2026/1207/c4968a595568/page.htm",
+        "https://yzw.zjnu.edu.cn/_upload/article/files/32/f8/7fb99b0c4cc8b17d8fda1be116ee/f3fdc646-db05-4b4c-ab8c-635d72d91064.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368220.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "按 12 月 7 日新版申请考核办法补充校级材料寄送截止。计算机科学与技术学院官网细则明确纸质交送、邮寄前电子邮件提交和缴费时段。其余学院细则及具体考核场次继续核查。"
     },
     {
       "slug": "cn-242",
@@ -5779,19 +5783,35 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10270",
         "departmentCount": 12
       },
-      "siteCandidates": 2,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 17,
+      "sitesChecked": 27,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 12,
       "departmentsWithDates": 12,
       "candidateSourceUrls": [
         "https://yjsc.shnu.edu.cn/2a/3c/c17243a862780/page.htm",
-        "https://yjsc.shnu.edu.cn/_t346/2b/49/c17205a863049/page.htm"
+        "https://yjsc.shnu.edu.cn/_t346/2b/49/c17205a863049/page.htm",
+        "https://ccms.shnu.edu.cn/2b/39/c24313a863033/page.htm",
+        "https://cls.shnu.edu.cn/2b/2f/c33495a863023/page.htm",
+        "https://ec.shnu.edu.cn/2a/fd/c6130a862973/page.htm",
+        "https://ecec.shnu.edu.cn/29/e4/c29574a862692/page.htm",
+        "https://fazheng.shnu.edu.cn/2a/ed/c34163a862957/page.htm",
+        "https://iccs.shnu.edu.cn/2a/eb/c30945a862955/page.htm",
+        "https://marx.shnu.edu.cn/2b/30/c2465a863024/page.htm",
+        "https://mathsc.shnu.edu.cn/2a/f2/c33008a862962/page.htm",
+        "https://psy.shnu.edu.cn/2b/09/c30419a862985/page.htm",
+        "https://renwen.shnu.edu.cn/2a/f8/c30140a862968/page.htm",
+        "https://segs.shnu.edu.cn/2b/25/c25530a863013/page.htm",
+        "https://xiejin.shnu.edu.cn/29/93/c32550a862611/page.htm",
+        "https://yjsc.shnu.edu.cn/2b/3b/c17205a863035/page.htm",
+        "https://yjsc.shnu.edu.cn/2b/46/c17205a863046/page.htm",
+        "https://yjsc.shnu.edu.cn/2b/49/c17205a863049/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368138.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "核对学校当年目录汇总列出的 12 个院系及各自报名和考核办法。补录硕博连读材料原件、高校专职组织员专项网报和缴费，并核实多个院系的电子材料及现场考核要求。院系具体考核日期待后续公告。"
     },
     {
       "slug": "cn-313",
@@ -6336,19 +6356,22 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10703",
         "departmentCount": 13
       },
-      "siteCandidates": 2,
-      "sitesChecked": 8,
-      "verifiedSchoolTimeItems": 2,
+      "siteCandidates": 4,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 13,
       "departmentsWithDates": 13,
       "candidateSourceUrls": [
         "https://yzb.xauat.edu.cn/info/1020/8297.htm",
-        "https://yzb.xauat.edu.cn/info/1020/8327.htm"
+        "https://yzb.xauat.edu.cn/info/1020/8327.htm",
+        "https://yzb.xauat.edu.cn/info/1002/8347.htm",
+        "https://yzb.xauat.edu.cn/info/1020/8387.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368559.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "核对硕博连读选拔通知和少数民族高层次骨干人才专项章程，补录报考和缴费、网上材料审核与现场查验，官方通知明确各学院负责资格认定考核。具体考核日待院系通知。"
     },
     {
       "slug": "cn-352",
