@@ -9,7 +9,7 @@
     "chsiListedDepartments": 5321,
     "schoolsWithCurrentRecords": 305,
     "schoolsWithCurrentDates": 302,
-    "schoolsWithOfficialCandidates": 307,
+    "schoolsWithOfficialCandidates": 308,
     "currentListedDepartments": 3519,
     "currentDepartmentsWithDates": 3282,
     "confirmedRegistrationDeadlines": 3518,
@@ -710,8 +710,8 @@
         "departmentCount": 12
       },
       "siteCandidates": 6,
-      "sitesChecked": 13,
-      "verifiedSchoolTimeItems": 11,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 15,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "chsiProfile": {
@@ -726,7 +726,7 @@
         "https://www.cupk.edu.cn/yjsb/c/2026-09-29/538911.shtml",
         "https://yzb.bupt.edu.cn/info/1011/1508.htm"
       ],
-      "reviewNote": "秋季报名系统公开报考流程确认卓越工程师学院仅招收低空技术与工程全日制博士生，网报缴费 200 元，心理测试按学院要求进行。秋、春批具体日期仍以所列预告和转载为依据，其他招生院系待核实。 从北邮招生网取得 2027 年正式章程，改用官方链接。网报期依原文标为拟定，纸质材料保留章程规定的截止日期。官方招生专业目录和部分学院公告访问受限，完整院系及考核日期待核实。 北邮章程确认骨干计划资格平台和克拉玛依专项材料备注要求。合作校区公布计划 3 人，北邮专项公告访问受限，专项具体报名和院系范围待核实。"
+      "reviewNote": "秋季报名系统公开报考流程确认卓越工程师学院仅招收低空技术与工程全日制博士生，网报缴费 200 元，心理测试按学院要求进行。秋、春批具体日期仍以所列预告和转载为依据，其他招生院系待核实。 从北邮招生网取得 2027 年正式章程，改用官方链接。网报期依原文标为拟定，纸质材料保留章程规定的截止日期。官方招生专业目录和部分学院公告访问受限，完整院系及考核日期待核实。 北邮章程确认骨干计划资格平台和克拉玛依专项材料备注要求。合作校区公布计划 3 人，北邮专项公告访问受限，专项具体报名和院系范围待核实。 复核 2027 年秋季公开报名系统及校级章程，补录报名入口、院系资格公示、综合考核原件查验和入学体检。网报日期仍为章程拟定时段。"
     },
     {
       "slug": "cn-49",
@@ -3943,9 +3943,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10291",
         "departmentCount": 10
       },
-      "siteCandidates": 10,
-      "sitesChecked": 27,
-      "verifiedSchoolTimeItems": 16,
+      "siteCandidates": 11,
+      "sitesChecked": 31,
+      "verifiedSchoolTimeItems": 20,
       "verifiedCurrentDepartments": 3,
       "departmentsWithDates": 3,
       "chsiProfile": {
@@ -3961,9 +3961,12 @@
         "https://gra.njtech.edu.cn/zsw/info/1008/1705.htm",
         "https://gra.njtech.edu.cn/zsw/info/1021/1662.htm",
         "https://yz.chsi.com.cn/tm/",
-        "https://hgy.njtech.edu.cn/info/1054/4769.htm"
+        "https://hgy.njtech.edu.cn/info/1054/4769.htm",
+        "https://gra.njtech.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816331650&wbfileid=18217501",
+        "https://gra.njtech.edu.cn/zsw/bszs/tzgg.htm"
       ],
-      "reviewNote": "首批通知中的章程链接实际指向 2025 年简章。已根据博士招生栏目核对并替换为正式的 2027 年章程链接，同时补录当年专业目录入口、首批考核名单和成绩查询预告。目录附件需验证码，完整院系仍待核实。 已补核含直博生的推免章程和研招网推免系统志愿期。 化工学院已核实化学工程与技术专业招收直博生，并补录电子材料和纸质材料的相对期限。 校级首批通知明确包含少数民族高层次骨干计划。补录该专项适用的网报、寄出和考核日期及先行资格审核要求。"
+      "reviewNote": "首批通知中的章程链接实际指向 2025 年简章。已根据博士招生栏目核对并替换为正式的 2027 年章程链接，同时补录当年专业目录入口、首批考核名单和成绩查询预告。目录附件需验证码，完整院系仍待核实。 已补核含直博生的推免章程和研招网推免系统志愿期。 化工学院已核实化学工程与技术专业招收直博生，并补录电子材料和纸质材料的相对期限。 校级首批通知明确包含少数民族高层次骨干计划。补录该专项适用的网报、寄出和考核日期及先行资格审核要求。 对照首批通知补录外国语水平考核、同等学力加试和拟录取体检。官方目录及院系细则的取件页仍要求验证码，完整招生名单和单独场次待核实。",
+      "schoolAdmissionsIndex": "https://gra.njtech.edu.cn/zsw/bszs/tzgg.htm"
     },
     {
       "slug": "cn-172",
@@ -7804,21 +7807,24 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10522",
         "departmentCount": 9
       },
-      "siteCandidates": 3,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 8,
+      "siteCandidates": 6,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 15,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "candidateSourceUrls": [
         "https://yjsy.whsu.edu.cn/info/1062/29945.htm",
         "https://yjsy.whsu.edu.cn/info/1062/29975.htm",
-        "https://yjsy.whsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1165911597&wbfileid=71C44000C6C4B5219BC6EBD55CF7E429"
+        "https://yjsy.whsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1165911597&wbfileid=71C44000C6C4B5219BC6EBD55CF7E429",
+        "https://yjs.chaoxing.com/pp/",
+        "https://yjsy.whsu.edu.cn/info/1050/25605.htm",
+        "https://yjsy.whsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1165911597&wbfileid=F591B49F2C5F610DA66C1B84B46CB477"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368375.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "核对校级招生章程及 11 月 20 日报考须知。普通招考在 1 月网报和缴费，章程安排 3 月公布资格结果、4 月完成考核。2027 年目录附件取件页要求验证码，当年完整院系名单及独立日程待核实。"
+      "reviewNote": "核对校级招生章程及 11 月 20 日报考须知。普通招考在 1 月网报和缴费，章程安排 3 月公布资格结果、4 月完成考核。2027 年目录附件取件页要求验证码，当年完整院系名单及独立日程待核实。 补录校内资格材料提交入口、报考模板和实施办法、普通招考复试原件核验及名单发布规则。目录附件仍需验证码，完整院系待核实。"
     },
     {
       "slug": "cn-450",
@@ -8039,9 +8045,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10389",
         "departmentCount": 19
       },
-      "siteCandidates": 14,
-      "sitesChecked": 16,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 15,
+      "sitesChecked": 28,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 6,
       "departmentsWithDates": 6,
       "chsiProfile": {
@@ -8062,8 +8068,11 @@
         "https://zbxy.fafu.edu.cn/bf/a6/c805a442278/page.htm",
         "https://zhxy.fafu.edu.cn/ac/69/c13530a437353/page.htm",
         "https://zhxy.fafu.edu.cn/ba/1d/c13530a440861/page.htm",
-        "https://zhxy.fafu.edu.cn/c0/1d/c13530a442397/page.htm"
-      ]
+        "https://zhxy.fafu.edu.cn/c0/1d/c13530a442397/page.htm",
+        "https://yjsy.fafu.edu.cn/3605/list.htm"
+      ],
+      "schoolAdmissionsIndex": "https://yjsy.fafu.edu.cn/3605/list.htm",
+      "reviewNote": "按校方提前批招生专业目录核齐 6 个招生单位，目录共列 54 个拟招名额。补录部分院系复试地点、报到和公示时间。海洋学院细则的复试名单日期早于本批报名，确切日期待核实。后续批次与其他院系按校方新公告更新。"
     },
     {
       "slug": "cn-470",
@@ -8727,15 +8736,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10132",
         "departmentCount": 3
       },
-      "siteCandidates": 0,
-      "sitesChecked": 19,
+      "siteCandidates": 1,
+      "sitesChecked": 20,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368002.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.nmgfy.com/m/yygl/info/4348.html"
+      ],
+      "reviewNote": "附属医院公示了 2027 年临床医学博士导师招生资格。公告所列 11 月 10 至 12 日是导师资格公示期，2027 年考生报名、院系和考核时间待校方招生通知。"
     },
     {
       "slug": "cn-528",
@@ -10192,8 +10205,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10038",
         "departmentCount": 11
       },
-      "siteCandidates": 2,
-      "sitesChecked": 10,
+      "siteCandidates": 3,
+      "sitesChecked": 11,
       "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -10203,8 +10216,11 @@
       },
       "candidateSourceUrls": [
         "https://yjs.cueb.edu.cn/pygz/tzgg/a7d1f26bf5364e5abf6a75d532650d82.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://yjs.cueb.edu.cn/zsgz/93d7928d389046a1b84d6eae8fdedcbf/index.htm"
+      ],
+      "schoolAdmissionsIndex": "https://yjs.cueb.edu.cn/zsgz/93d7928d389046a1b84d6eae8fdedcbf/index.htm",
+      "reviewNote": "本次博士招生栏目仍未见 2027 年公开招考简章。已核准在读硕士选拔通知中 12 月 9 日与 12 月 22 至 25 日均为学院报送节点，考生研招网报名和各学院复试日期待后续通知。"
     },
     {
       "slug": "cn-879",
