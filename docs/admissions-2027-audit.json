@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 296,
     "schoolsWithOfficialCandidates": 303,
     "currentListedDepartments": 3418,
-    "currentDepartmentsWithDates": 3123,
-    "confirmedRegistrationDeadlines": 3328,
+    "currentDepartmentsWithDates": 3144,
+    "confirmedRegistrationDeadlines": 3346,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -154,10 +154,10 @@
         "departmentCount": 22
       },
       "siteCandidates": 21,
-      "sitesChecked": 48,
+      "sitesChecked": 201,
       "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 23,
-      "departmentsWithDates": 8,
+      "departmentsWithDates": 23,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368087.dhtml",
         "pagesChecked": 3
@@ -184,7 +184,8 @@
         "http://seie.hit.edu.cn/_upload/article/files/82/c3/344a414f4dba9b9cbc284744479c/1f1a089c-732b-4099-962a-f75671bafd0a.pdf",
         "https://yzb.hit.edu.cn/2026/0820/c22282a399832/page.htm",
         "https://yzb.hit.edu.cn/2026/0820/c22282a399833/page.htm"
-      ]
+      ],
+      "reviewNote": "逐项核对 2027 年目录的 23 个单位，关联秋季申请考核校级网报时段。交通科学与工程学院和商学院细则明确列有硕博连读，已关联相应网报时段。商学院图片时间表另列 10 月 7 日前提交材料。"
     },
     {
       "slug": "cn-35",
@@ -607,8 +608,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10006",
         "departmentCount": 31
       },
-      "siteCandidates": 31,
-      "sitesChecked": 65,
+      "siteCandidates": 32,
+      "sitesChecked": 188,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 32,
       "departmentsWithDates": 19,
@@ -643,7 +644,8 @@
         "https://ee.buaa.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2055928809&wbfileid=FEF6401A3701864B721BCE7A0C4E1574",
         "https://fxy.buaa.edu.cn/info/1093/3732.htm",
         "https://iai.buaa.edu.cn/info/1168/1797.htm",
-        "https://sse.buaa.edu.cn/info/1078/2557.htm"
+        "https://sse.buaa.edu.cn/info/1078/2557.htm",
+        "https://bme.buaa.edu.cn/info/1184/8288.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367883.dhtml",
@@ -663,7 +665,7 @@
           }
         ]
       },
-      "reviewNote": "补录网络空间安全学院申请考核和硕博连读的独立报名与材料时窗，以及法、人工智能、空间与地球科学、电子信息工程四院系本科直博日程。暂定复试及待公布场次按院系公告标注。"
+      "reviewNote": "据北航医工交叉学科群第二批直博通知，补录生物与医学工程学院适用的报名截止及两类考核安排。各院正式场次按对应通知。"
     },
     {
       "slug": "cn-48",
@@ -1850,11 +1852,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10651",
         "departmentCount": 19
       },
-      "siteCandidates": 32,
-      "sitesChecked": 77,
-      "verifiedSchoolTimeItems": 5,
+      "siteCandidates": 41,
+      "sitesChecked": 167,
+      "verifiedSchoolTimeItems": 9,
       "verifiedCurrentDepartments": 23,
-      "departmentsWithDates": 18,
+      "departmentsWithDates": 19,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368491.dhtml",
         "pagesChecked": 3
@@ -1891,8 +1893,18 @@
         "https://stat.swufe.edu.cn/info/2291/33161.htm",
         "https://tyxy.swufe.edu.cn/info/1082/10411.htm",
         "https://yz.swufe.edu.cn/info/1091/13421.htm",
-        "https://zgxbjjyjy.swufe.edu.cn/info/1026/9311.htm"
-      ]
+        "https://zgxbjjyjy.swufe.edu.cn/info/1026/9311.htm",
+        "http://mks.swufe.edu.cn/info/1051/18851.htm",
+        "http://spft.swufe.edu.cn/info/1049/36933.htm",
+        "https://dsbi.swufe.edu.cn/info/1141/5221.htm",
+        "https://econ.swufe.edu.cn/info/1020/21521.htm",
+        "https://gs.swufe.edu.cn/info/1050/38821.htm",
+        "https://riem.swufe.edu.cn/info/1431/23831.htm",
+        "https://yz.swufe.edu.cn/info/1091/13411.htm",
+        "https://yz.swufe.edu.cn/info/1091/13431.htm",
+        "https://yz.swufe.edu.cn/info/1091/13441.htm"
+      ],
+      "reviewNote": "按校级硕博连读选拔通知、材料评议公告和各学院办法，确认 16 个单位的硕博连读报名及材料节点。按院系细则补录 6 个单位的面试日期，并保留经济学院提前交材料的截止。"
     },
     {
       "slug": "cn-102",
@@ -4376,10 +4388,10 @@
         "departmentCount": 13
       },
       "siteCandidates": 4,
-      "sitesChecked": 11,
+      "sitesChecked": 31,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 6,
-      "departmentsWithDates": 1,
+      "departmentsWithDates": 6,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368043.dhtml",
         "pagesChecked": 3
@@ -4389,7 +4401,8 @@
         "https://yjszs.lnnu.edu.cn/info/1011/1581.htm",
         "https://yjszs.lnnu.edu.cn/info/1011/1583.htm",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "按接收直博专业、导师及拟招生计划核对 6 个学院，补录研招网全国志愿时段，院系材料截止与具体考核安排按各单位公告。"
     },
     {
       "slug": "cn-226",
