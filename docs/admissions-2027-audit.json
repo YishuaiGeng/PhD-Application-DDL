@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 296,
     "schoolsWithOfficialCandidates": 303,
     "currentListedDepartments": 3418,
-    "currentDepartmentsWithDates": 3014,
-    "confirmedRegistrationDeadlines": 3292,
+    "currentDepartmentsWithDates": 3119,
+    "confirmedRegistrationDeadlines": 3326,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -717,11 +717,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10140",
         "departmentCount": 22
       },
-      "siteCandidates": 33,
-      "sitesChecked": 170,
+      "siteCandidates": 34,
+      "sitesChecked": 262,
       "verifiedSchoolTimeItems": 12,
       "verifiedCurrentDepartments": 22,
-      "departmentsWithDates": 8,
+      "departmentsWithDates": 22,
       "candidateSourceUrls": [
         "https://ceri.lnu.edu.cn/info/1123/3043.htm",
         "https://cfs.lnu.edu.cn/info/10384/71967.htm",
@@ -755,13 +755,14 @@
         "https://grs.lnu.edu.cn/info/12168/71955.htm",
         "https://phys.lnu.edu.cn/info/10301/67969.htm",
         "https://lier.lnu.edu.cn/info/1043/2152.htm",
-        "https://yxy.lnu.edu.cn/info/10694/77207.htm"
+        "https://yxy.lnu.edu.cn/info/10694/77207.htm",
+        "https://econ.lnu.edu.cn/info/1045/3259.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368032.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "核实药学院专业外语、专业知识及面试三个场次，并为李安民经济研究院和中国经济研究院补录申请考核报名与条件性补件。章程中的普招、网上确认、准考证及初试日期按原文标记为拟定。"
+      "reviewNote": "按校级申请考核简章逐项核实 22 个院系适用研招网报名及校内确认。补录公共管理学院 12 月 9 日专业外语与专业知识笔试，院系其他具体场次按各单位通知。"
     },
     {
       "slug": "cn-51",
@@ -3862,23 +3863,37 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10421",
         "departmentCount": 16
       },
-      "siteCandidates": 17,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 19,
+      "sitesChecked": 93,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 14,
-      "departmentsWithDates": 7,
+      "departmentsWithDates": 14,
       "candidateSourceUrls": [
         "https://grs.jxufe.edu.cn/news-show-4489.html",
         "https://grs.jxufe.edu.cn/news-show-4487.html",
         "https://grs.jxufe.edu.cn/news-show-4490.html",
         "https://grs.jxufe.edu.cn/news-show-4483.html",
         "https://grs.jxufe.edu.cn/uploadfile/162/Attachment/47c21126c4dd806e11.xlsx",
-        "https://business.jxufe.edu.cn/news-show-13630.html"
+        "https://business.jxufe.edu.cn/news-show-13630.html",
+        "http://sim.jxufe.edu.cn/#/common/detail/data/863",
+        "https://cai.jxufe.edu.cn/news-show-3429.html",
+        "https://csxy.jxufe.edu.cn/news-show-10337.html",
+        "https://econ.jxufe.edu.cn/news-show-7222.html",
+        "https://finance.jxufe.edu.cn/news-show-5869.html",
+        "https://ggxy.jxufe.edu.cn/news-show-2452.html",
+        "https://gmxy.jxufe.edu.cn/news-show-9931.html",
+        "https://kjxy.jxufe.edu.cn/news-show-10133.html",
+        "https://law.jxufe.edu.cn/news-show-3457.html",
+        "https://mkszyxy.jxufe.edu.cn/news-show-3406.html",
+        "https://rwxynew.jxufe.edu.cn/news-show-4540.html",
+        "https://stat.jxufe.edu.cn/news-show-8912.html",
+        "https://szjj.jxufe.edu.cn/news-show-2673.html"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368260.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "核对 2027 年第一批专业目录中的 14 个学院及校级报名范围。已补齐首批研招网报名和院系资格初审节点，并标明综合考核原则完成日期。"
     },
     {
       "slug": "cn-176",
@@ -10396,11 +10411,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=14430",
         "departmentCount": 138
       },
-      "siteCandidates": 189,
-      "sitesChecked": 365,
+      "siteCandidates": 197,
+      "sitesChecked": 527,
       "verifiedSchoolTimeItems": 11,
       "verifiedCurrentDepartments": 139,
-      "departmentsWithDates": 55,
+      "departmentsWithDates": 139,
       "candidateSourceUrls": [
         "https://www.ucas.edu.cn/tz/20b48af22ed54c7cb18fe3da7a01b4b9.htm",
         "https://admission.ucas.ac.cn/ShowArticle/Article/1beb211c-ea0d-4c97-b5ce-61efa7addfcd/1ce07edb-44cc-4973-a974-a5b84626e5e5",
@@ -10590,13 +10605,21 @@
         "http://www.imde.ac.cn/yjsjy/zsdt/zsjz/202610/t20261010_8290804.html",
         "http://www.iscas.ac.cn/yjsjy/zsxx/bszs/202607/P020261021493571793505.docx",
         "https://nuclear.ucas.edu.cn/index.php/zh-cn/zsjy/zs/bkxz/4389-tm2027",
-        "https://soc.ucas.ac.cn/index.php/zh/zsxxs/shzs/1598-202709"
+        "https://soc.ucas.ac.cn/index.php/zh/zsxxs/shzs/1598-202709",
+        "http://cmo.ucas.ac.cn/index.php/zh-cn/sy/zsjy/2107-2027-4",
+        "http://earth.ucas.ac.cn/index.php/zh-CN/zpxx/jyxx/15675-2027-3",
+        "http://eece.ucas.ac.cn/index.php/zh-cn/2014-06-13-06-51-06/2014-06-13-06-52-00/2727-2027-2",
+        "http://eece.ucas.ac.cn/index.php/zh-cn/2014-06-13-06-51-06/2014-06-13-06-52-00/2737-2027-3",
+        "http://eng.ucas.ac.cn/index.php/zh-CN/xjgl-2/2897-2027-10",
+        "http://math.ucas.ac.cn/index.php/zh-CN/zsjy/bszs/3373-2027",
+        "http://scce.ucas.ac.cn/index.php/zh-CN/2014-07-17-06-23-36/bszs/zsjz/3757-2027",
+        "https://www.ynao.cas.cn/yjsjy/jydt/zs/202612/t20261206_8321862.html"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367929.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "补录国科大六个培养单位的博士报名、材料及考核时点。成都山地所简章授权以国科大和研招网公告为准，分别采用统一网报和正式志愿填报时段。软件所的纸质材料和费用按收到时间记录。"
+      "reviewNote": "对照国科大全部 7 页 2027 年博士招生目录和 6 页直博目录，分别核实 139 和 120 个培养单位。补录 84 个单位的校级秋季网报系统开放时段和 119 个单位的直博全国志愿时段。单位提前截止以本单位公告为准。另核实云南天文台等 6 个单位的秋季报名及相关材料要求，以及电子电气与通信工程学院春季转博考核。"
     },
     {
       "slug": "cn-3151",
