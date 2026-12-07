@@ -139074,6 +139074,50 @@
           "end": "2026-10-09",
           "kind": "system",
           "note": "学校须在 10 月 9 日之前完成接收工作。考生确认时限按系统通知。"
+        },
+        {
+          "label": "秋季硕博连读线上申请及材料提交",
+          "source": {
+            "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+            "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+            "publishedAt": "2026-09-29"
+          },
+          "end": "2026-10-11",
+          "kind": "materials",
+          "note": "在学校研究生管理系统提交申请和攻读博士学位个人研究计划。"
+        },
+        {
+          "label": "秋季硕博连读导师线上接收",
+          "source": {
+            "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+            "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+            "publishedAt": "2026-09-29"
+          },
+          "end": "2026-10-13",
+          "kind": "review",
+          "note": "由拟接收的博士指导教师办理。"
+        },
+        {
+          "label": "秋季硕博连读院系考核完成",
+          "source": {
+            "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+            "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+            "publishedAt": "2026-09-29"
+          },
+          "end": "2026-10-18",
+          "kind": "review",
+          "note": "具体场次由各培养单位安排，考核后公示推荐名单 3 天。"
+        },
+        {
+          "label": "秋季硕博连读培养单位线上审核",
+          "source": {
+            "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+            "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+            "publishedAt": "2026-09-29"
+          },
+          "end": "2026-10-22",
+          "kind": "review",
+          "note": "院系公示结束后，由分管研究生工作的院系负责人审核。"
         }
       ],
       "departments": [
@@ -139119,6 +139163,50 @@
               },
               "kind": "review",
               "note": "以学院的具体考核通知为准。"
+            },
+            {
+              "label": "秋季硕博连读线上申请及材料提交",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-11",
+              "kind": "materials",
+              "note": "在学校研究生管理系统提交申请和攻读博士学位个人研究计划。"
+            },
+            {
+              "label": "秋季硕博连读导师线上接收",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-13",
+              "kind": "review",
+              "note": "由拟接收的博士指导教师办理。"
+            },
+            {
+              "label": "秋季硕博连读院系考核完成",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "具体场次由各培养单位安排，考核后公示推荐名单 3 天。"
+            },
+            {
+              "label": "秋季硕博连读培养单位线上审核",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-22",
+              "kind": "review",
+              "note": "院系公示结束后，由分管研究生工作的院系负责人审核。"
             }
           ],
           "source": {
@@ -139164,7 +139252,7 @@
             {
               "label": "普通招考报到及身份核验",
               "source": {
-                "title": "东北师范大学政法学院2027年博士研究生综合考核流程",
+                "title": "东北师范大学政法学院2027年博士研究生综合考核流程通知",
                 "url": "https://zf.nenu.edu.cn/info/1063/10698.htm"
               },
               "start": "2026-12-16T08:30:00+08:00",
@@ -139174,7 +139262,7 @@
             {
               "label": "普通招考专业素质考核（笔试）",
               "source": {
-                "title": "东北师范大学政法学院2027年博士研究生综合考核流程",
+                "title": "东北师范大学政法学院2027年博士研究生综合考核流程通知",
                 "url": "https://zf.nenu.edu.cn/info/1063/10698.htm"
               },
               "start": "2026-12-16T09:00:00+08:00",
@@ -139184,11 +139272,64 @@
             {
               "label": "普通招考综合素质面试",
               "source": {
-                "title": "东北师范大学政法学院2027年博士研究生综合考核流程",
+                "title": "东北师范大学政法学院2027年博士研究生综合考核流程通知",
                 "url": "https://zf.nenu.edu.cn/info/1063/10698.htm"
               },
               "start": "2026-12-16T13:00:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "秋季硕博连读线上申请及材料提交",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-11",
+              "kind": "materials",
+              "note": "在学校研究生管理系统提交申请和攻读博士学位个人研究计划。"
+            },
+            {
+              "label": "秋季硕博连读导师线上接收",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-13",
+              "kind": "review",
+              "note": "由拟接收的博士指导教师办理。"
+            },
+            {
+              "label": "秋季硕博连读院系考核完成",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "具体场次由各培养单位安排，考核后公示推荐名单 3 天。"
+            },
+            {
+              "label": "秋季硕博连读培养单位线上审核",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-22",
+              "kind": "review",
+              "note": "院系公示结束后，由分管研究生工作的院系负责人审核。"
+            },
+            {
+              "label": "普通招考定向就业合同提交",
+              "source": {
+                "title": "东北师范大学政法学院2027年博士研究生综合考核流程通知",
+                "url": "https://zf.nenu.edu.cn/info/1063/10698.htm"
+              },
+              "kind": "materials",
+              "note": "适用网上报名选择定向就业的考生。于综合考核结果公布后 3 日内提交，也可在考核现场提前提交。"
             }
           ],
           "source": {
@@ -139239,6 +139380,50 @@
               },
               "kind": "review",
               "note": "以学院的具体考核通知为准。"
+            },
+            {
+              "label": "秋季硕博连读线上申请及材料提交",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-11",
+              "kind": "materials",
+              "note": "在学校研究生管理系统提交申请和攻读博士学位个人研究计划。"
+            },
+            {
+              "label": "秋季硕博连读导师线上接收",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-13",
+              "kind": "review",
+              "note": "由拟接收的博士指导教师办理。"
+            },
+            {
+              "label": "秋季硕博连读院系考核完成",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "具体场次由各培养单位安排，考核后公示推荐名单 3 天。"
+            },
+            {
+              "label": "秋季硕博连读培养单位线上审核",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-22",
+              "kind": "review",
+              "note": "院系公示结束后，由分管研究生工作的院系负责人审核。"
             }
           ],
           "source": {
@@ -139246,6 +139431,27 @@
             "url": "https://bs.nenu.edu.cn/info/1383/8793.htm"
           },
           "code": "103"
+        },
+        {
+          "name": "历史文化学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年直博目录列出的专业。学校要求 10 月 9 日前完成接收，校内报名和考核时间按该院通知执行。"
+            }
+          ],
+          "source": {
+            "title": "东北师范大学2027年直博生招生专业目录",
+            "url": "https://yz.nenu.edu.cn/bsmlZbmlGl/enterViewBsZbmlGbb?nd=2027"
+          },
+          "code": "105"
         },
         {
           "name": "外国语学院",
@@ -139289,6 +139495,50 @@
               },
               "kind": "review",
               "note": "以学院的具体考核通知为准。"
+            },
+            {
+              "label": "秋季硕博连读线上申请及材料提交",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-11",
+              "kind": "materials",
+              "note": "在学校研究生管理系统提交申请和攻读博士学位个人研究计划。"
+            },
+            {
+              "label": "秋季硕博连读导师线上接收",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-13",
+              "kind": "review",
+              "note": "由拟接收的博士指导教师办理。"
+            },
+            {
+              "label": "秋季硕博连读院系考核完成",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "具体场次由各培养单位安排，考核后公示推荐名单 3 天。"
+            },
+            {
+              "label": "秋季硕博连读培养单位线上审核",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-22",
+              "kind": "review",
+              "note": "院系公示结束后，由分管研究生工作的院系负责人审核。"
             }
           ],
           "source": {
@@ -139404,7 +139654,7 @@
             {
               "label": "普通招考报到及交验材料",
               "source": {
-                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程",
+                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程通知",
                 "url": "https://marxism.nenu.edu.cn/info/1079/7894.htm"
               },
               "start": "2026-12-15T08:00:00+08:00",
@@ -139414,7 +139664,7 @@
             {
               "label": "普通招考跨学科加试",
               "source": {
-                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程",
+                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程通知",
                 "url": "https://marxism.nenu.edu.cn/info/1079/7894.htm"
               },
               "start": "2026-12-15T09:15:00+08:00",
@@ -139424,7 +139674,7 @@
             {
               "label": "普通招考专业素质笔试",
               "source": {
-                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程",
+                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程通知",
                 "url": "https://marxism.nenu.edu.cn/info/1079/7894.htm"
               },
               "start": "2026-12-15T13:30:00+08:00",
@@ -139432,12 +139682,97 @@
               "kind": "review"
             },
             {
-              "label": "普通招考综合素质考核（按学科分场）",
+              "label": "秋季硕博连读线上申请及材料提交",
               "source": {
-                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程",
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-11",
+              "kind": "materials",
+              "note": "在学校研究生管理系统提交申请和攻读博士学位个人研究计划。"
+            },
+            {
+              "label": "秋季硕博连读导师线上接收",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-13",
+              "kind": "review",
+              "note": "由拟接收的博士指导教师办理。"
+            },
+            {
+              "label": "秋季硕博连读院系考核完成",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "具体场次由各培养单位安排，考核后公示推荐名单 3 天。"
+            },
+            {
+              "label": "秋季硕博连读培养单位线上审核",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-22",
+              "kind": "review",
+              "note": "院系公示结束后，由分管研究生工作的院系负责人审核。"
+            },
+            {
+              "label": "普通招考综合素质及思政考核（哲学学科）",
+              "source": {
+                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程通知",
                 "url": "https://marxism.nenu.edu.cn/info/1079/7894.htm"
               },
-              "start": "2026-12-16",
+              "start": "2026-12-16T08:30:00+08:00",
+              "end": "2026-12-16T11:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考综合素质及思政考核（马克思主义中国化研究、国外马克思主义研究）",
+              "source": {
+                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程通知",
+                "url": "https://marxism.nenu.edu.cn/info/1079/7894.htm"
+              },
+              "start": "2026-12-16T08:30:00+08:00",
+              "end": "2026-12-16T11:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考综合素质及思政考核（马克思主义基本原理、马克思主义发展史）",
+              "source": {
+                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程通知",
+                "url": "https://marxism.nenu.edu.cn/info/1079/7894.htm"
+              },
+              "start": "2026-12-16T08:30:00+08:00",
+              "end": "2026-12-16T11:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考综合素质及思政考核（思想政治教育）",
+              "source": {
+                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程通知",
+                "url": "https://marxism.nenu.edu.cn/info/1079/7894.htm"
+              },
+              "start": "2026-12-16T13:30:00+08:00",
+              "end": "2026-12-16T17:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考综合素质及思政考核（中国近现代史基本问题研究、中共党史党建学）",
+              "source": {
+                "title": "东北师范大学马克思主义学部2027年博士研究生综合考核流程通知",
+                "url": "https://marxism.nenu.edu.cn/info/1079/7894.htm"
+              },
+              "start": "2026-12-16T13:30:00+08:00",
+              "end": "2026-12-16T17:00:00+08:00",
               "kind": "review"
             }
           ],
@@ -139559,6 +139894,92 @@
               },
               "kind": "review",
               "note": "以学院的具体考核通知为准。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年直博目录列出的专业。学校要求 10 月 9 日前完成接收，校内报名和考核时间按该院通知执行。"
+            },
+            {
+              "label": "直博校内预报名",
+              "source": {
+                "title": "东北师范大学数学与统计学院2027年推免招生录取综合考核实施细则",
+                "url": "https://math.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1545700818&wbfileid=A0E5B99BF948072657F1427734963536"
+              },
+              "start": "2026-09-08T16:30:00+08:00",
+              "end": "2026-09-12T23:59:00+08:00",
+              "note": "登录学校研究生招生服务系统，选择直博生类型。"
+            },
+            {
+              "label": "直博校内报名材料上传",
+              "source": {
+                "title": "东北师范大学数学与统计学院2027年推免招生录取综合考核实施细则",
+                "url": "https://math.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1545700818&wbfileid=A0E5B99BF948072657F1427734963536"
+              },
+              "start": "2026-09-08T16:30:00+08:00",
+              "end": "2026-09-12T23:59:00+08:00",
+              "kind": "materials",
+              "note": "在校内报名时随申请提交电子材料。"
+            },
+            {
+              "label": "直博院系综合考核",
+              "source": {
+                "title": "东北师范大学数学与统计学院2027年推免招生录取综合考核实施细则",
+                "url": "https://math.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1545700818&wbfileid=A0E5B99BF948072657F1427734963536"
+              },
+              "start": "2026-09-17",
+              "kind": "review",
+              "note": "具体候考时段按专业查看学院后续安排。"
+            },
+            {
+              "label": "秋季硕博连读线上申请及材料提交",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-11",
+              "kind": "materials",
+              "note": "在学校研究生管理系统提交申请和攻读博士学位个人研究计划。"
+            },
+            {
+              "label": "秋季硕博连读导师线上接收",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-13",
+              "kind": "review",
+              "note": "由拟接收的博士指导教师办理。"
+            },
+            {
+              "label": "秋季硕博连读院系考核完成",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "具体场次由各培养单位安排，考核后公示推荐名单 3 天。"
+            },
+            {
+              "label": "秋季硕博连读培养单位线上审核",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-22",
+              "kind": "review",
+              "note": "院系公示结束后，由分管研究生工作的院系负责人审核。"
             }
           ],
           "source": {
@@ -139609,6 +140030,61 @@
               },
               "kind": "review",
               "note": "以学院的具体考核通知为准。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年直博目录列出的专业。学校要求 10 月 9 日前完成接收，校内报名和考核时间按该院通知执行。"
+            },
+            {
+              "label": "秋季硕博连读线上申请及材料提交",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-11",
+              "kind": "materials",
+              "note": "在学校研究生管理系统提交申请和攻读博士学位个人研究计划。"
+            },
+            {
+              "label": "秋季硕博连读导师线上接收",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-13",
+              "kind": "review",
+              "note": "由拟接收的博士指导教师办理。"
+            },
+            {
+              "label": "秋季硕博连读院系考核完成",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "具体场次由各培养单位安排，考核后公示推荐名单 3 天。"
+            },
+            {
+              "label": "秋季硕博连读培养单位线上审核",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-22",
+              "kind": "review",
+              "note": "院系公示结束后，由分管研究生工作的院系负责人审核。"
             }
           ],
           "source": {
@@ -139652,13 +140128,145 @@
               "note": "将材料按要求整理成 PDF 并发送至学院邮箱。"
             },
             {
-              "label": "普通招考综合考核",
+              "label": "本科直博研招网志愿填报",
               "source": {
-                "title": "东北师范大学化学学院2027年博士研究生申请考核实施细则",
-                "url": "https://chem.nenu.edu.cn/info/1042/7753.htm"
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
               },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年直博目录列出的专业。学校要求 10 月 9 日前完成接收，校内报名和考核时间按该院通知执行。"
+            },
+            {
+              "label": "直博校内预报名",
+              "source": {
+                "title": "东北师范大学化学学院2027年推免招生录取综合考核实施细则",
+                "url": "https://chem.nenu.edu.cn/info/1042/7373.htm"
+              },
+              "start": "2026-09-08T21:00:00+08:00",
+              "end": "2026-09-12T17:00:00+08:00",
+              "note": "登录学校研究生招生服务系统，选择直博生类型。"
+            },
+            {
+              "label": "直博校内报名材料上传",
+              "source": {
+                "title": "东北师范大学化学学院2027年推免招生录取综合考核实施细则",
+                "url": "https://chem.nenu.edu.cn/info/1042/7373.htm"
+              },
+              "start": "2026-09-08T21:00:00+08:00",
+              "end": "2026-09-12T17:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内报名时随申请提交电子材料。"
+            },
+            {
+              "label": "直博报到及资格审查",
+              "source": {
+                "title": "东北师范大学化学学院2027年推免综合考核面试工作安排",
+                "url": "https://chem.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309854307&wbfileid=DF92D904B367CE076C2F5D3C367D3432"
+              },
+              "start": "2026-09-18T08:00:00+08:00",
               "kind": "review",
-              "note": "以学院的具体考核通知为准。"
+              "note": "报到时交验身份证复印件和诚信考试承诺书。"
+            },
+            {
+              "label": "直博综合面试",
+              "source": {
+                "title": "东北师范大学化学学院2027年推免综合考核面试工作安排",
+                "url": "https://chem.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309854307&wbfileid=DF92D904B367CE076C2F5D3C367D3432"
+              },
+              "start": "2026-09-18T09:00:00+08:00",
+              "kind": "review",
+              "note": "按报到后通知的顺序、场次候考。"
+            },
+            {
+              "label": "秋季硕博连读线上申请及材料提交",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-11",
+              "kind": "materials",
+              "note": "在学校研究生管理系统提交申请和攻读博士学位个人研究计划。"
+            },
+            {
+              "label": "秋季硕博连读导师线上接收",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-13",
+              "kind": "review",
+              "note": "由拟接收的博士指导教师办理。"
+            },
+            {
+              "label": "秋季硕博连读院系考核完成",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "具体场次由各培养单位安排，考核后公示推荐名单 3 天。"
+            },
+            {
+              "label": "秋季硕博连读培养单位线上审核",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-22",
+              "kind": "review",
+              "note": "院系公示结束后，由分管研究生工作的院系负责人审核。"
+            },
+            {
+              "label": "普通招考报到及身份核验",
+              "source": {
+                "title": "东北师范大学化学学院2027年博士研究生综合考核流程通知",
+                "url": "https://chem.nenu.edu.cn/info/1042/7823.htm",
+                "publishedAt": "2026-11-30"
+              },
+              "start": "2026-12-08T08:10:00+08:00",
+              "kind": "review",
+              "note": "所有专业在惟真楼 325 教室报到，携带材料见原通知。"
+            },
+            {
+              "label": "普通招考专业素质考核（笔试）",
+              "source": {
+                "title": "东北师范大学化学学院2027年博士研究生综合考核流程通知",
+                "url": "https://chem.nenu.edu.cn/info/1042/7823.htm",
+                "publishedAt": "2026-11-30"
+              },
+              "start": "2026-12-08T09:00:00+08:00",
+              "end": "2026-12-08T10:30:00+08:00",
+              "kind": "review",
+              "note": "无机化学、高分子化学与物理在惟真楼 325 教室，其余三专业在 452 教室。"
+            },
+            {
+              "label": "普通招考综合素质及思政面试（无机、有机、分析、物理化学）",
+              "source": {
+                "title": "东北师范大学化学学院2027年博士研究生综合考核流程通知",
+                "url": "https://chem.nenu.edu.cn/info/1042/7823.htm",
+                "publishedAt": "2026-11-30"
+              },
+              "start": "2026-12-08T13:00:00+08:00",
+              "kind": "review",
+              "note": "各专业面试地点见学院流程通知。"
+            },
+            {
+              "label": "普通招考综合素质及思政面试（高分子化学与物理）",
+              "source": {
+                "title": "东北师范大学化学学院2027年博士研究生综合考核流程通知",
+                "url": "https://chem.nenu.edu.cn/info/1042/7823.htm",
+                "publishedAt": "2026-11-30"
+              },
+              "start": "2026-12-08T14:30:00+08:00",
+              "kind": "review",
+              "note": "惟真楼 224 会议室。"
             }
           ],
           "source": {
@@ -139709,6 +140317,93 @@
               },
               "kind": "review",
               "note": "以学院的具体考核通知为准。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年直博目录列出的专业。学校要求 10 月 9 日前完成接收，校内报名和考核时间按该院通知执行。"
+            },
+            {
+              "label": "直博校内预报名",
+              "source": {
+                "title": "东北师范大学生命科学学院2027年推免招生录取综合考核实施细则",
+                "url": "https://sky.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827731540&wbfileid=DCE533113205683C7CDBE3C0DF67EB9E"
+              },
+              "start": "2026-09-08T17:00:00+08:00",
+              "end": "2026-09-15T08:00:00+08:00",
+              "note": "登录学校研究生招生服务系统，选择直博生类型。"
+            },
+            {
+              "label": "直博校内报名材料上传",
+              "source": {
+                "title": "东北师范大学生命科学学院2027年推免招生录取综合考核实施细则",
+                "url": "https://sky.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827731540&wbfileid=DCE533113205683C7CDBE3C0DF67EB9E"
+              },
+              "start": "2026-09-08T17:00:00+08:00",
+              "end": "2026-09-15T08:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内报名时随申请提交电子材料。"
+            },
+            {
+              "label": "直博院系综合考核",
+              "source": {
+                "title": "东北师范大学生命科学学院2027年推免招生录取综合考核实施细则",
+                "url": "https://sky.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827731540&wbfileid=DCE533113205683C7CDBE3C0DF67EB9E"
+              },
+              "start": "2026-09-17",
+              "end": "2026-09-18",
+              "kind": "review",
+              "note": "具体时间与分组按学院通知。"
+            },
+            {
+              "label": "秋季硕博连读线上申请及材料提交",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-11",
+              "kind": "materials",
+              "note": "在学校研究生管理系统提交申请和攻读博士学位个人研究计划。"
+            },
+            {
+              "label": "秋季硕博连读导师线上接收",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-13",
+              "kind": "review",
+              "note": "由拟接收的博士指导教师办理。"
+            },
+            {
+              "label": "秋季硕博连读院系考核完成",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "具体场次由各培养单位安排，考核后公示推荐名单 3 天。"
+            },
+            {
+              "label": "秋季硕博连读培养单位线上审核",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-22",
+              "kind": "review",
+              "note": "院系公示结束后，由分管研究生工作的院系负责人审核。"
             }
           ],
           "source": {
@@ -139762,6 +140457,92 @@
               "kind": "review",
               "note": "具体安排随材料审核结果公布。",
               "tentative": true
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年直博目录列出的专业。学校要求 10 月 9 日前完成接收，校内报名和考核时间按该院通知执行。"
+            },
+            {
+              "label": "直博校内预报名",
+              "source": {
+                "title": "东北师范大学地理科学学院2027年推免招生录取综合考核实施细则",
+                "url": "https://geo.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1297912256&wbfileid=D8BF97C3AD76D30C6A790FF063CE9EEA"
+              },
+              "start": "2026-09-09T08:00:00+08:00",
+              "end": "2026-09-14T08:00:00+08:00",
+              "note": "登录学校研究生招生服务系统，选择直博生类型。"
+            },
+            {
+              "label": "直博校内报名材料上传",
+              "source": {
+                "title": "东北师范大学地理科学学院2027年推免招生录取综合考核实施细则",
+                "url": "https://geo.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1297912256&wbfileid=D8BF97C3AD76D30C6A790FF063CE9EEA"
+              },
+              "start": "2026-09-09T08:00:00+08:00",
+              "end": "2026-09-14T08:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内报名时随申请提交电子材料。"
+            },
+            {
+              "label": "直博院系综合考核",
+              "source": {
+                "title": "东北师范大学地理科学学院2027年推免招生录取综合考核实施细则",
+                "url": "https://geo.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1297912256&wbfileid=D8BF97C3AD76D30C6A790FF063CE9EEA"
+              },
+              "start": "2026-09-17",
+              "kind": "review",
+              "note": "具体场次和到场时间按学院通知。"
+            },
+            {
+              "label": "秋季硕博连读线上申请及材料提交",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-11",
+              "kind": "materials",
+              "note": "在学校研究生管理系统提交申请和攻读博士学位个人研究计划。"
+            },
+            {
+              "label": "秋季硕博连读导师线上接收",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-13",
+              "kind": "review",
+              "note": "由拟接收的博士指导教师办理。"
+            },
+            {
+              "label": "秋季硕博连读院系考核完成",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "具体场次由各培养单位安排，考核后公示推荐名单 3 天。"
+            },
+            {
+              "label": "秋季硕博连读培养单位线上审核",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-22",
+              "kind": "review",
+              "note": "院系公示结束后，由分管研究生工作的院系负责人审核。"
             }
           ],
           "source": {
@@ -139858,6 +140639,50 @@
               },
               "start": "2026-12-06T13:30:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "秋季硕博连读线上申请及材料提交",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-11",
+              "kind": "materials",
+              "note": "在学校研究生管理系统提交申请和攻读博士学位个人研究计划。"
+            },
+            {
+              "label": "秋季硕博连读导师线上接收",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-13",
+              "kind": "review",
+              "note": "由拟接收的博士指导教师办理。"
+            },
+            {
+              "label": "秋季硕博连读院系考核完成",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "具体场次由各培养单位安排，考核后公示推荐名单 3 天。"
+            },
+            {
+              "label": "秋季硕博连读培养单位线上审核",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-22",
+              "kind": "review",
+              "note": "院系公示结束后，由分管研究生工作的院系负责人审核。"
             }
           ],
           "source": {
@@ -139918,6 +140743,50 @@
               },
               "kind": "review",
               "note": "以学院的具体考核通知为准。"
+            },
+            {
+              "label": "秋季硕博连读线上申请及材料提交",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-11",
+              "kind": "materials",
+              "note": "在学校研究生管理系统提交申请和攻读博士学位个人研究计划。"
+            },
+            {
+              "label": "秋季硕博连读导师线上接收",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-13",
+              "kind": "review",
+              "note": "由拟接收的博士指导教师办理。"
+            },
+            {
+              "label": "秋季硕博连读院系考核完成",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "具体场次由各培养单位安排，考核后公示推荐名单 3 天。"
+            },
+            {
+              "label": "秋季硕博连读培养单位线上审核",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-22",
+              "kind": "review",
+              "note": "院系公示结束后，由分管研究生工作的院系负责人审核。"
             }
           ],
           "source": {
@@ -139968,6 +140837,61 @@
               },
               "kind": "review",
               "note": "以学院的具体考核通知为准。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年直博目录列出的专业。学校要求 10 月 9 日前完成接收，校内报名和考核时间按该院通知执行。"
+            },
+            {
+              "label": "秋季硕博连读线上申请及材料提交",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-11",
+              "kind": "materials",
+              "note": "在学校研究生管理系统提交申请和攻读博士学位个人研究计划。"
+            },
+            {
+              "label": "秋季硕博连读导师线上接收",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-13",
+              "kind": "review",
+              "note": "由拟接收的博士指导教师办理。"
+            },
+            {
+              "label": "秋季硕博连读院系考核完成",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-18",
+              "kind": "review",
+              "note": "具体场次由各培养单位安排，考核后公示推荐名单 3 天。"
+            },
+            {
+              "label": "秋季硕博连读培养单位线上审核",
+              "source": {
+                "title": "东北师范大学关于做好2026年秋季学期硕博连读研究生选拔工作的通知",
+                "url": "https://info.nenu.edu.cn/info/1031/264942.htm",
+                "publishedAt": "2026-09-29"
+              },
+              "end": "2026-10-22",
+              "kind": "review",
+              "note": "院系公示结束后，由分管研究生工作的院系负责人审核。"
             }
           ],
           "source": {
@@ -152878,6 +153802,17 @@
               },
               "kind": "review",
               "note": "材料审核、面试及思政考核由招生单位安排，具体日期见单位通知。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "选填当年目录标明接收直博的专业。资格材料和复试场次见接收单位通知。"
             }
           ],
           "source": {
@@ -152908,6 +153843,17 @@
               },
               "kind": "review",
               "note": "材料审核、面试及思政考核由招生单位安排，具体日期见单位通知。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "选填当年目录标明接收直博的专业。资格材料和复试场次见接收单位通知。"
             }
           ],
           "source": {
@@ -152938,6 +153884,17 @@
               },
               "kind": "review",
               "note": "材料审核、面试及思政考核由招生单位安排，具体日期见单位通知。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "选填当年目录标明接收直博的专业。资格材料和复试场次见接收单位通知。"
             }
           ],
           "source": {
@@ -152968,6 +153925,17 @@
               },
               "kind": "review",
               "note": "材料审核、面试及思政考核由招生单位安排，具体日期见单位通知。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "选填当年目录标明接收直博的专业。资格材料和复试场次见接收单位通知。"
             }
           ],
           "source": {
@@ -152998,6 +153966,17 @@
               },
               "kind": "review",
               "note": "材料审核、面试及思政考核由招生单位安排，具体日期见单位通知。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "选填当年目录标明接收直博的专业。资格材料和复试场次见接收单位通知。"
             }
           ],
           "source": {
@@ -153028,6 +154007,17 @@
               },
               "kind": "review",
               "note": "材料审核、面试及思政考核由招生单位安排，具体日期见单位通知。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "选填当年目录标明接收直博的专业。资格材料和复试场次见接收单位通知。"
             }
           ],
           "source": {
@@ -153058,6 +154048,17 @@
               },
               "kind": "review",
               "note": "材料审核、面试及思政考核由招生单位安排，具体日期见单位通知。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "选填当年目录标明接收直博的专业。资格材料和复试场次见接收单位通知。"
             }
           ],
           "source": {
@@ -153088,6 +154089,17 @@
               },
               "kind": "review",
               "note": "材料审核、面试及思政考核由招生单位安排，具体日期见单位通知。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "选填当年目录标明接收直博的专业。资格材料和复试场次见接收单位通知。"
             }
           ],
           "source": {
@@ -153118,6 +154130,17 @@
               },
               "kind": "review",
               "note": "材料审核、面试及思政考核由招生单位安排，具体日期见单位通知。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "选填当年目录标明接收直博的专业。资格材料和复试场次见接收单位通知。"
             }
           ],
           "source": {
@@ -153148,6 +154171,17 @@
               },
               "kind": "review",
               "note": "材料审核、面试及思政考核由招生单位安排，具体日期见单位通知。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "选填当年目录标明接收直博的专业。资格材料和复试场次见接收单位通知。"
             }
           ],
           "source": {
@@ -158932,6 +159966,17 @@
               },
               "kind": "review",
               "note": "各培养单位在复试前公布方案，自行确定复试时间和程序。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年目录在本单位列明的直博专业。材料发至院系指定邮箱，复试时间见院系细则。"
             }
           ],
           "source": {
@@ -158960,6 +160005,17 @@
               },
               "kind": "review",
               "note": "各培养单位在复试前公布方案，自行确定复试时间和程序。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年目录在本单位列明的直博专业。材料发至院系指定邮箱，复试时间见院系细则。"
             }
           ],
           "source": {
@@ -158988,6 +160044,17 @@
               },
               "kind": "review",
               "note": "各培养单位在复试前公布方案，自行确定复试时间和程序。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年目录在本单位列明的直博专业。材料发至院系指定邮箱，复试时间见院系细则。"
             }
           ],
           "source": {
@@ -159016,6 +160083,17 @@
               },
               "kind": "review",
               "note": "各培养单位在复试前公布方案，自行确定复试时间和程序。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年目录在本单位列明的直博专业。材料发至院系指定邮箱，复试时间见院系细则。"
             }
           ],
           "source": {
@@ -159044,6 +160122,17 @@
               },
               "kind": "review",
               "note": "各培养单位在复试前公布方案，自行确定复试时间和程序。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年目录在本单位列明的直博专业。材料发至院系指定邮箱，复试时间见院系细则。"
             }
           ],
           "source": {
@@ -159111,6 +160200,17 @@
               },
               "kind": "review",
               "note": "各培养单位在复试前公布方案，自行确定复试时间和程序。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年目录在本单位列明的直博专业。材料发至院系指定邮箱，复试时间见院系细则。"
             }
           ],
           "source": {
@@ -159139,6 +160239,17 @@
               },
               "kind": "review",
               "note": "各培养单位在复试前公布方案，自行确定复试时间和程序。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年目录在本单位列明的直博专业。材料发至院系指定邮箱，复试时间见院系细则。"
             }
           ],
           "source": {
@@ -159167,6 +160278,17 @@
               },
               "kind": "review",
               "note": "各培养单位在复试前公布方案，自行确定复试时间和程序。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年目录在本单位列明的直博专业。材料发至院系指定邮箱，复试时间见院系细则。"
             }
           ],
           "source": {
@@ -159195,6 +160317,17 @@
               },
               "kind": "review",
               "note": "各培养单位在复试前公布方案，自行确定复试时间和程序。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年目录在本单位列明的直博专业。材料发至院系指定邮箱，复试时间见院系细则。"
             }
           ],
           "source": {
@@ -159223,6 +160356,17 @@
               },
               "kind": "review",
               "note": "各培养单位在复试前公布方案，自行确定复试时间和程序。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年目录在本单位列明的直博专业。材料发至院系指定邮箱，复试时间见院系细则。"
             }
           ],
           "source": {
@@ -159251,6 +160395,17 @@
               },
               "kind": "review",
               "note": "各培养单位在复试前公布方案，自行确定复试时间和程序。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年目录在本单位列明的直博专业。材料发至院系指定邮箱，复试时间见院系细则。"
             }
           ],
           "source": {
@@ -159279,6 +160434,17 @@
               },
               "kind": "review",
               "note": "各培养单位在复试前公布方案，自行确定复试时间和程序。"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "中国研究生招生信息网 2027 年推免服务系统",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "适用于当年目录在本单位列明的直博专业。材料发至院系指定邮箱，复试时间见院系细则。"
             }
           ],
           "source": {

@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 300,
     "schoolsWithCurrentDates": 295,
     "schoolsWithOfficialCandidates": 303,
-    "currentListedDepartments": 3416,
-    "currentDepartmentsWithDates": 2952,
-    "confirmedRegistrationDeadlines": 3276,
+    "currentListedDepartments": 3417,
+    "currentDepartmentsWithDates": 2975,
+    "confirmedRegistrationDeadlines": 3280,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -104,10 +104,10 @@
         "departmentCount": 18
       },
       "siteCandidates": 5,
-      "sitesChecked": 16,
+      "sitesChecked": 28,
       "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 13,
-      "departmentsWithDates": 1,
+      "departmentsWithDates": 13,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368005.dhtml",
         "pagesChecked": 3
@@ -119,7 +119,7 @@
         "https://yz.chsi.com.cn/tm/",
         "https://zhmzgttyjzx.imu.edu.cn/info/1011/1582.htm"
       ],
-      "reviewNote": "按民族学与社会学学院的当年细则核实 013 民族学本科直博，并关联该院按学校办法使用的研招网统一志愿填报时段。"
+      "reviewNote": "逐项核实推免专业目录中标为直博生的 13 个招生单位，并关联研招网统一志愿填报时段。院系邮箱及具体复试安排以接收单位通知为准。"
     },
     {
       "slug": "cn-33",
@@ -3266,11 +3266,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10200",
         "departmentCount": 20
       },
-      "siteCandidates": 26,
-      "sitesChecked": 35,
-      "verifiedSchoolTimeItems": 7,
-      "verifiedCurrentDepartments": 16,
-      "departmentsWithDates": 16,
+      "siteCandidates": 34,
+      "sitesChecked": 214,
+      "verifiedSchoolTimeItems": 11,
+      "verifiedCurrentDepartments": 17,
+      "departmentsWithDates": 17,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368059.dhtml",
         "pagesChecked": 3
@@ -3301,8 +3301,17 @@
         "https://yz.chsi.com.cn/tm/",
         "https://yz.nenu.edu.cn/bsmlZsmlSb/enterViewGsBsmlZsml?nd=2027",
         "https://zf.nenu.edu.cn/info/1063/10218.htm",
-        "https://zf.nenu.edu.cn/info/1063/10698.htm"
-      ]
+        "https://zf.nenu.edu.cn/info/1063/10698.htm",
+        "https://chem.nenu.edu.cn/info/1042/7373.htm",
+        "https://chem.nenu.edu.cn/info/1042/7823.htm",
+        "https://chem.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309854307&wbfileid=DF92D904B367CE076C2F5D3C367D3432",
+        "https://geo.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1297912256&wbfileid=D8BF97C3AD76D30C6A790FF063CE9EEA",
+        "https://info.nenu.edu.cn/info/1031/264942.htm",
+        "https://math.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1545700818&wbfileid=A0E5B99BF948072657F1427734963536",
+        "https://sky.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827731540&wbfileid=DCE533113205683C7CDBE3C0DF67EB9E",
+        "https://yz.nenu.edu.cn/bsmlZbmlGl/enterViewBsZbmlGbb?nd=2027"
+      ],
+      "reviewNote": "校方目录核实普通招考第一批 16 个单位及直博 7 个单位，补增历史文化学院。补录 4 个院系的直博校内报名与考核、13 个在当年普通招考目录列有硕博连读名额的单位的校级选拔时点，以及化学学院、政法学院和马克思主义学部的普通招考后续安排。普通招考第二批院系列表和日期按学校后续公告更新。"
     },
     {
       "slug": "cn-143",
@@ -3590,10 +3599,10 @@
         "departmentCount": 9
       },
       "siteCandidates": 3,
-      "sitesChecked": 13,
+      "sitesChecked": 29,
       "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 10,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 10,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368264.dhtml",
         "pagesChecked": 3
@@ -3602,7 +3611,8 @@
         "https://yz.chsi.com.cn/tm/",
         "https://yz.jxust.edu.cn/info/1013/2756.htm",
         "https://yz.jxust.edu.cn/pdf/2027niantuimianshengzhaoshengzhuanyemulu.pdf"
-      ]
+      ],
+      "reviewNote": "按 2027 年目录核实 10 个明确接收直博生的招生单位，关联研招网正式志愿填报时段。材料和复试的具体日期由各接收单位发布。"
     },
     {
       "slug": "cn-166",
