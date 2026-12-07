@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 304,
-    "schoolsWithCurrentDates": 301,
-    "schoolsWithOfficialCandidates": 306,
+    "schoolsWithCurrentRecords": 305,
+    "schoolsWithCurrentDates": 302,
+    "schoolsWithOfficialCandidates": 307,
     "currentListedDepartments": 3519,
     "currentDepartmentsWithDates": 3282,
-    "confirmedRegistrationDeadlines": 3501,
+    "confirmedRegistrationDeadlines": 3502,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -709,9 +709,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10013",
         "departmentCount": 12
       },
-      "siteCandidates": 4,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 9,
+      "siteCandidates": 6,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 11,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "chsiProfile": {
@@ -722,9 +722,11 @@
         "https://www.lingboyan.com/academicinfo-2-6638",
         "https://yzfs.bupt.edu.cn/DoctorKh/SigninQj.aspx",
         "https://yzfs.bupt.edu.cn/DoctorKh/ApplyBmxz.aspx?pc=1",
-        "https://zsc.bupt.edu.cn/info/1016/1273.htm"
+        "https://zsc.bupt.edu.cn/info/1016/1273.htm",
+        "https://www.cupk.edu.cn/yjsb/c/2026-09-29/538911.shtml",
+        "https://yzb.bupt.edu.cn/info/1011/1508.htm"
       ],
-      "reviewNote": "秋季报名系统公开报考流程确认卓越工程师学院仅招收低空技术与工程全日制博士生，网报缴费 200 元，心理测试按学院要求进行。秋、春批具体日期仍以所列预告和转载为依据，其他招生院系待核实。 从北邮招生网取得 2027 年正式章程，改用官方链接。网报期依原文标为拟定，纸质材料保留章程规定的截止日期。官方招生专业目录和部分学院公告访问受限，完整院系及考核日期待核实。"
+      "reviewNote": "秋季报名系统公开报考流程确认卓越工程师学院仅招收低空技术与工程全日制博士生，网报缴费 200 元，心理测试按学院要求进行。秋、春批具体日期仍以所列预告和转载为依据，其他招生院系待核实。 从北邮招生网取得 2027 年正式章程，改用官方链接。网报期依原文标为拟定，纸质材料保留章程规定的截止日期。官方招生专业目录和部分学院公告访问受限，完整院系及考核日期待核实。 北邮章程确认骨干计划资格平台和克拉玛依专项材料备注要求。合作校区公布计划 3 人，北邮专项公告访问受限，专项具体报名和院系范围待核实。"
     },
     {
       "slug": "cn-49",
@@ -3308,15 +3310,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10271",
         "departmentCount": 15
       },
-      "siteCandidates": 0,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 19,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368139.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.cupk.edu.cn/yjsb/c/2026-09-29/538911.shtml",
+        "https://yz.shisu.edu.cn/3c/fb/c8897a212219/page.htm",
+        "https://yz.shisu.edu.cn/8756/list.htm"
+      ],
+      "reviewNote": "校方 2027 年骨干计划公告明确硕博共用资格审核平台时段。博士公开目录和申请考核栏目当前仍列 2026 年，2027 年普通及专项博士网报、院系范围与考核安排待核实。"
     },
     {
       "slug": "cn-137",
@@ -3900,8 +3908,8 @@
         "departmentCount": 10
       },
       "siteCandidates": 10,
-      "sitesChecked": 23,
-      "verifiedSchoolTimeItems": 12,
+      "sitesChecked": 27,
+      "verifiedSchoolTimeItems": 16,
       "verifiedCurrentDepartments": 3,
       "departmentsWithDates": 3,
       "chsiProfile": {
@@ -3919,7 +3927,7 @@
         "https://yz.chsi.com.cn/tm/",
         "https://hgy.njtech.edu.cn/info/1054/4769.htm"
       ],
-      "reviewNote": " 首批通知中的章程链接实际指向 2025 年简章。已根据博士招生栏目核对并替换为正式的 2027 年章程链接，同时补录当年专业目录入口、首批考核名单和成绩查询预告。目录附件需验证码，完整院系仍待核实。 已补核含直博生的推免章程和研招网推免系统志愿期。 化工学院已核实化学工程与技术专业招收直博生，并补录电子材料和纸质材料的相对期限。"
+      "reviewNote": "首批通知中的章程链接实际指向 2025 年简章。已根据博士招生栏目核对并替换为正式的 2027 年章程链接，同时补录当年专业目录入口、首批考核名单和成绩查询预告。目录附件需验证码，完整院系仍待核实。 已补核含直博生的推免章程和研招网推免系统志愿期。 化工学院已核实化学工程与技术专业招收直博生，并补录电子材料和纸质材料的相对期限。 校级首批通知明确包含少数民族高层次骨干计划。补录该专项适用的网报、寄出和考核日期及先行资格审核要求。"
     },
     {
       "slug": "cn-172",
@@ -6043,9 +6051,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10277",
         "departmentCount": 8
       },
-      "siteCandidates": 4,
-      "sitesChecked": 6,
-      "verifiedSchoolTimeItems": 8,
+      "siteCandidates": 6,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 9,
       "departmentsWithDates": 9,
       "chsiProfile": {
@@ -6056,9 +6064,11 @@
         "https://www.lingboyan.com/academicinfo-2-6649",
         "https://yjsc.sus.edu.cn/",
         "https://sise.sus.edu.cn/info/1032/1363.htm",
-        "https://sise.sus.edu.cn/info/1032/1364.htm"
+        "https://sise.sus.edu.cn/info/1032/1364.htm",
+        "https://sise.sus.edu.cn/xwzx/tzgg.htm",
+        "https://yz.chsi.com.cn/sch/schoolInfo--schId-368149.dhtml"
       ],
-      "reviewNote": "智慧体育工程学院两份官网方案确认申请考核的纸质寄出和电子提交截止，以及学术学位普通招考、硕博连读电子材料截止。资格审核和选拔的月份安排按计划标注。校级网报时段仍据转载，待核对学校官网。"
+      "reviewNote": "智慧体育工程学院两份官网方案确认申请考核的纸质寄出和电子提交截止，以及学术学位普通招考、硕博连读电子材料截止。资格审核和选拔的月份安排按计划标注。校级网报时段仍据转载，待核对学校官网。 用研招网 2026 年目录和 2027 年转载目录交叉核对 8 个院系代码。反兴奋剂学继续列在兴奋剂检测上海研究院，附转载章程所列 403 归属。校级报名日期、报名费与资格审核月份仍按转载暂记。"
     },
     {
       "slug": "cn-326",
@@ -9681,8 +9691,8 @@
         "departmentCount": 3
       },
       "siteCandidates": 3,
-      "sitesChecked": 5,
-      "verifiedSchoolTimeItems": 5,
+      "sitesChecked": 9,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 3,
       "departmentsWithDates": 3,
       "candidateSourceUrls": [
@@ -9693,7 +9703,8 @@
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367978.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "以官网 2027 年目录附件复核 3 个招生学院及院系代码。三个学院执行校级网报、缴费凭证及材料截止，场次由学院提前通知。1 月 5 日为学院报送拟录取名单的内部时限。普通招考日期待另行通知。"
     },
     {
       "slug": "cn-598",
