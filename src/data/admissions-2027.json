@@ -61586,23 +61586,53 @@
           "kind": "materials"
         },
         {
+          "label": "普通招考网上报名",
+          "source": {
+            "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+            "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+          },
+          "start": "2026-12-24T08:30:00+08:00",
+          "end": "2026-12-30T20:00:00+08:00",
+          "note": "报名系统每日 08:30 至 20:00 开放。"
+        },
+        {
+          "label": "普通招考纸质材料寄达",
+          "source": {
+            "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+            "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+          },
+          "end": "2027-01-04",
+          "kind": "materials",
+          "note": "寄达学校研究生院招生办公室。"
+        },
+        {
+          "label": "普通招考考试缴费",
+          "source": {
+            "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+            "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+          },
+          "kind": "payment",
+          "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+          "tentative": true
+        },
+        {
           "label": "普通招考初试",
           "source": {
-            "title": "广州中医药大学2027年招收攻读全日制博士学位研究生章程",
-            "url": "https://yjsy.gzucm.edu.cn/info/1005/20026.htm"
+            "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+            "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
           },
           "start": "2027-03-13",
           "kind": "review",
-          "note": "具体时段和考场以普通招考公告为准。"
+          "note": "具体时刻以准考证通知为准。"
         },
         {
-          "label": "普通招考复试预告",
+          "label": "普通招考第二阶段专业课与综合评价",
           "source": {
-            "title": "广州中医药大学2027年招收攻读全日制博士学位研究生章程",
-            "url": "https://yjsy.gzucm.edu.cn/info/1005/20026.htm"
+            "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+            "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
           },
           "kind": "review",
-          "note": "学校预计在 2027 年 5 月左右进行，具体场次待公告。",
+          "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
           "tentative": true
         }
       ],
@@ -61735,12 +61765,54 @@
               "kind": "materials"
             },
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -61813,12 +61885,64 @@
               "kind": "materials"
             },
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核第一轮加入学院通知群",
+              "source": {
+                "title": "广州中医药大学中药学院2027年申请考核第一轮报考公告",
+                "url": "https://cctm.gzucm.edu.cn/__local/0/B0/36/782C588C76306837574AB18C597_87C95036_3C8A7.pdf"
+              },
+              "end": "2026-12-06",
+              "kind": "system",
+              "note": "完成网上报名后按学院公告加入钉钉通知群。"
             }
           ],
           "source": {
@@ -61891,12 +62015,65 @@
               "kind": "materials"
             },
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核第一轮资格审核与导师面谈确认",
+              "source": {
+                "title": "广州中医药大学针灸康复临床医学院2027年申请考核实施细则",
+                "url": "https://zhenkang.gzucm.edu.cn/__local/C/AC/C9/2AD8CD02B5D925474C270BFF407_7AFFF2C5_2CC6F.pdf"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "具体场次按学院通知。"
             }
           ],
           "source": {
@@ -62039,12 +62216,54 @@
               "kind": "materials"
             },
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -62057,12 +62276,54 @@
           "name": "马克思主义学院",
           "windows": [
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -62269,12 +62530,54 @@
               "kind": "materials"
             },
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -62411,12 +62714,64 @@
               "kind": "materials"
             },
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
+            },
+            {
+              "label": "优秀硕士生提前攻博申报材料提交",
+              "source": {
+                "title": "广州中医药大学第二临床医学院2027年优秀硕士生提前攻博材料通知",
+                "url": "https://delc.gzucm.edu.cn/info/1055/10542.htm"
+              },
+              "end": "2026-11-08",
+              "kind": "materials",
+              "note": "按学院要求递交纸质材料，并同时发送 PDF。"
             }
           ],
           "source": {
@@ -62489,12 +62844,54 @@
               "kind": "materials"
             },
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -62567,12 +62964,54 @@
               "kind": "materials"
             },
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -62715,12 +63154,54 @@
               "kind": "materials"
             },
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -62733,12 +63214,54 @@
           "name": "第八临床医学院",
           "windows": [
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -62751,12 +63274,54 @@
           "name": "第十临床医学院",
           "windows": [
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -62839,12 +63404,54 @@
           "name": "附属广州中医医院",
           "windows": [
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -62917,12 +63524,54 @@
               "kind": "materials"
             },
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -62935,12 +63584,54 @@
           "name": "附属广东中西医结合医院",
           "windows": [
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -63013,12 +63704,54 @@
               "kind": "materials"
             },
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -63031,12 +63764,54 @@
           "name": "附属三亚中医院",
           "windows": [
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -63049,12 +63824,54 @@
           "name": "附属汕头中医院",
           "windows": [
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -63067,12 +63884,54 @@
           "name": "祈福医院",
           "windows": [
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -63085,12 +63944,54 @@
           "name": "南部战区总医院",
           "windows": [
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -63173,12 +64074,54 @@
           "name": "山东省临沂市人民医院",
           "windows": [
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -63251,12 +64194,54 @@
               "kind": "materials"
             },
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -63329,12 +64314,54 @@
               "kind": "materials"
             },
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -63347,12 +64374,54 @@
           "name": "深圳市中西医结合医院",
           "windows": [
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -63435,12 +64504,54 @@
           "name": "广州中医药大学顺德医院",
           "windows": [
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -63453,12 +64564,54 @@
           "name": "深圳市宝安纯中医治疗医院",
           "windows": [
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -63671,12 +64824,54 @@
               "kind": "materials"
             },
             {
-              "label": "普通招考报名及考核安排",
+              "label": "普通招考网上报名",
               "source": {
-                "title": "广州中医药大学2027年普通招考博士招生专业目录",
-                "url": "https://yjsy.gzucm.edu.cn/info/1005/20096.htm"
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
               },
-              "note": "专业目录已公布，具体报名及考核时间以普通招考公告为准。"
+              "start": "2026-12-24T08:30:00+08:00",
+              "end": "2026-12-30T20:00:00+08:00",
+              "note": "报名系统每日 08:30 至 20:00 开放。"
+            },
+            {
+              "label": "普通招考纸质材料寄达",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "寄达学校研究生院招生办公室。"
+            },
+            {
+              "label": "普通招考考试缴费",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "payment",
+              "note": "预计 2027 年 1 月上旬，具体时段另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "具体时刻以准考证通知为准。"
+            },
+            {
+              "label": "普通招考第二阶段专业课与综合评价",
+              "source": {
+                "title": "广州中医药大学2027年普通招考方式招收博士生报考公告",
+                "url": "https://yjsy.gzucm.edu.cn/info/1005/20086.htm"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 4 月下旬至 5 月，专业课考试由各招生院所组织。",
+              "tentative": true
             }
           ],
           "source": {
@@ -94533,6 +95728,26 @@
               },
               "start": "2026-10-26T09:00:00+08:00",
               "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "院系电子申请材料发送",
+              "source": {
+                "title": "北京大学基础医学院2027年博士研究生申请考核招生细则",
+                "url": "https://sbms.bjmu.edu.cn/tzgg/7f1158b79fae4fd7a7fc54344b353fbb.htm"
+              },
+              "end": "2026-12-25",
+              "kind": "materials",
+              "note": "将申请材料合为 PDF，专家推荐信按细则另行提交。"
+            },
+            {
+              "label": "复试预计安排",
+              "source": {
+                "title": "北京大学基础医学院2027年博士研究生申请考核招生细则",
+                "url": "https://sbms.bjmu.edu.cn/tzgg/7f1158b79fae4fd7a7fc54344b353fbb.htm"
+              },
+              "kind": "review",
+              "note": "院系预计于 2027 年 1 月中旬 组织复试，具体场次以院系通知为准。",
+              "tentative": true
             }
           ]
         },
@@ -94543,7 +95758,38 @@
             "title": "北京大学医学部药学院2027年博士研究生招生细则",
             "url": "https://sps.bjmu.edu.cn/jxtz/7d4d8adce0aa4e62b19ba323cbe75a13.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "院系电子申请材料发送",
+              "source": {
+                "title": "北京大学药学院2027年博士研究生申请考核招生细则",
+                "url": "https://sps.bjmu.edu.cn/jxtz/7d4d8adce0aa4e62b19ba323cbe75a13.htm"
+              },
+              "end": "2026-12-25T17:00:00+08:00",
+              "kind": "materials",
+              "note": "学院以网报截止为限，医学部简章规定 17:00 截止。"
+            },
+            {
+              "label": "纸质材料送交或寄送",
+              "source": {
+                "title": "北京大学药学院2027年博士研究生申请考核招生细则",
+                "url": "https://sps.bjmu.edu.cn/jxtz/7d4d8adce0aa4e62b19ba323cbe75a13.htm"
+              },
+              "end": "2026-12-27",
+              "kind": "materials",
+              "note": "使用顺丰或按细则现场送交。"
+            },
+            {
+              "label": "复试预计安排",
+              "source": {
+                "title": "北京大学药学院2027年博士研究生申请考核招生细则",
+                "url": "https://sps.bjmu.edu.cn/jxtz/7d4d8adce0aa4e62b19ba323cbe75a13.htm"
+              },
+              "kind": "review",
+              "note": "院系预计于 2027 年 1 月中旬左右 组织复试，具体场次以院系通知为准。",
+              "tentative": true
+            }
+          ]
         },
         {
           "code": "893",
@@ -94571,6 +95817,15 @@
               "end": "2026-12-27T17:00:00+08:00",
               "kind": "materials",
               "note": "简章要求在该时间前通过 EMS 邮寄。"
+            },
+            {
+              "label": "院系电子申请材料发送",
+              "source": {
+                "title": "北京大学公共卫生学院2027年博士研究生申请考核招生细则",
+                "url": "https://sph.pku.edu.cn/info/1022/48311.htm"
+              },
+              "end": "2026-12-27T17:00:00+08:00",
+              "kind": "materials"
             }
           ]
         },
@@ -94600,6 +95855,15 @@
               "end": "2026-12-25T17:00:00+08:00",
               "kind": "materials",
               "note": "简章要求在该时间前通过顺丰邮寄。"
+            },
+            {
+              "label": "院系电子申请材料发送",
+              "source": {
+                "title": "北京大学护理学院2027年博士研究生申请考核招生细则",
+                "url": "https://nursing.bjmu.edu.cn/jyjx/tzgg2/0d14afcd6af8495abf9e82ab31ce92a2.htm"
+              },
+              "end": "2026-12-25T17:00:00+08:00",
+              "kind": "materials"
             }
           ]
         },
@@ -94610,7 +95874,18 @@
             "title": "北京大学医学部医学人文学院2027年博士研究生招生细则",
             "url": "https://shh.bjmu.edu.cn/tzgg2/743840ef97e349d2ad51c0ee438e4448.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "纸质申请材料送达",
+              "source": {
+                "title": "北京大学医学人文学院2027年博士研究生申请考核招生细则",
+                "url": "https://shh.bjmu.edu.cn/tzgg2/743840ef97e349d2ad51c0ee438e4448.htm"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "可邮寄或现场送交，按送达时间。"
+            }
+          ]
         },
         {
           "code": "910",
@@ -94619,7 +95894,27 @@
             "title": "北京大学医学部北京大学第一临床医学院 （北京大学第一医院）2027年博士研究生招生细则",
             "url": "https://www.pkufh.com/Html/News/Articles/71893.html"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "纸质申请材料寄送或提交",
+              "source": {
+                "title": "北京大学第一临床医学院2027年博士研究生申请考核招生细则",
+                "url": "https://www.pkufh.com/Html/News/Articles/71893.html"
+              },
+              "end": "2026-12-26",
+              "kind": "materials"
+            },
+            {
+              "label": "复试预计安排",
+              "source": {
+                "title": "北京大学第一临床医学院2027年博士研究生申请考核招生细则",
+                "url": "https://www.pkufh.com/Html/News/Articles/71893.html"
+              },
+              "kind": "review",
+              "note": "院系预计于 2027 年 1 月下旬 组织复试，具体场次以院系通知为准。",
+              "tentative": true
+            }
+          ]
         },
         {
           "code": "920",
@@ -94628,7 +95923,28 @@
             "title": "北京大学医学部北京大学第二临床医学院 （北京大学人民医院）2027年博士研究生招生细则",
             "url": "https://www.pkuph.cn/jyjx_jxxw_info/29963.html"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "申请考核网上报名及材料上传",
+              "source": {
+                "title": "北京大学医学部2027年博士研究生招生简章",
+                "url": "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/d185d6a41b344c7b9f22e538c4cf086f.htm"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "电子及纸质申请材料报送",
+              "source": {
+                "title": "北京大学第二临床医学院2027年博士研究生申请考核招生细则",
+                "url": "https://www.pkuph.cn/jyjx_jxxw_info/29963.html"
+              },
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-28T23:59:00+08:00",
+              "kind": "materials",
+              "note": "纸质材料可送交，邮寄使用顺丰。"
+            }
+          ]
         },
         {
           "code": "930",
@@ -94646,7 +95962,19 @@
             "title": "北京大学医学部北京大学第四临床医学院 （北京积水潭医院）2027年博士研究生招生细则",
             "url": "https://www.jst-hosp.com.cn/Html/News/Articles/49317.html"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "纸质及电子材料接收",
+              "source": {
+                "title": "北京大学第四临床医学院2027年博士研究生申请考核招生细则",
+                "url": "https://www.jst-hosp.com.cn/Html/News/Articles/49317.html"
+              },
+              "start": "2026-10-26",
+              "end": "2026-12-25",
+              "kind": "materials",
+              "note": "纸质材料寄送到医院教育处，电子材料按细则发送。"
+            }
+          ]
         },
         {
           "code": "940",
@@ -94664,6 +95992,25 @@
               },
               "start": "2026-10-26T09:00:00+08:00",
               "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄送或提交",
+              "source": {
+                "title": "北京大学口腔医学院2027年博士研究生申请考核招生细则",
+                "url": "https://ss.bjmu.edu.cn/Html/News/Articles/7101.html"
+              },
+              "end": "2026-12-28",
+              "kind": "materials",
+              "note": "邮寄使用顺丰。"
+            },
+            {
+              "label": "院系电子申请材料发送",
+              "source": {
+                "title": "北京大学口腔医学院2027年博士研究生申请考核招生细则",
+                "url": "https://ss.bjmu.edu.cn/Html/News/Articles/7101.html"
+              },
+              "end": "2026-12-28",
+              "kind": "materials"
             }
           ]
         },
@@ -94711,10 +96058,20 @@
           "code": "971",
           "name": "北京大学第五临床医学院（北京医院）",
           "source": {
-            "title": "北京大学医学部北京大学第五临床医学院 （北京医院）2027年博士研究生招生细则",
-            "url": "https://www.bjhmoh.cn/index.php?r=archives/education/list&id=543&t=1792994060"
+            "title": "北京大学第五临床医学院2027年博士研究生申请考核招生细则",
+            "url": "https://www.bjhmoh.cn/index.php?r=archives/education/new&id=30705&t=1796604351"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "纸质材料寄送或提交",
+              "source": {
+                "title": "北京大学第五临床医学院2027年博士研究生申请考核招生细则",
+                "url": "https://www.bjhmoh.cn/index.php?r=archives/education/new&id=30705&t=1796604351"
+              },
+              "end": "2026-12-25T17:00:00+08:00",
+              "kind": "materials"
+            }
+          ]
         },
         {
           "code": "972",
@@ -94808,6 +96165,24 @@
               },
               "start": "2026-10-26T09:00:00+08:00",
               "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "纸质材料寄送",
+              "source": {
+                "title": "北京大学回龙观临床医学院2027年博士研究生申请考核招生细则",
+                "url": "https://www.bjhlgh.cn/jypx/tzgg/863701811277893.shtml"
+              },
+              "end": "2026-12-30",
+              "kind": "materials"
+            },
+            {
+              "label": "院系电子申请材料发送",
+              "source": {
+                "title": "北京大学回龙观临床医学院2027年博士研究生申请考核招生细则",
+                "url": "https://www.bjhlgh.cn/jypx/tzgg/863701811277893.shtml"
+              },
+              "end": "2026-12-30",
+              "kind": "materials"
             }
           ]
         },
@@ -94827,6 +96202,15 @@
               },
               "start": "2026-10-26T09:00:00+08:00",
               "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "院系电子申请材料发送",
+              "source": {
+                "title": "北京大学医学技术研究院2027年博士研究生申请考核招生细则",
+                "url": "https://imt.bjmu.edu.cn/zszp_2/zsxx_2/744849b25b6d457fb88eba9deff73d92.htm"
+              },
+              "end": "2026-12-25T17:00:00+08:00",
+              "kind": "materials"
             }
           ]
         },
@@ -94846,6 +96230,15 @@
               },
               "start": "2026-10-26T09:00:00+08:00",
               "end": "2026-12-25T17:00:00+08:00"
+            },
+            {
+              "label": "院系电子申请材料发送",
+              "source": {
+                "title": "北京大学临床医学高等研究院2027年博士研究生申请考核招生细则",
+                "url": "https://iacm.bjmu.edu.cn/jypx/zsdt/bsssyjs/31ed7ac8c29c4e12b82582a1082765cb.htm"
+              },
+              "end": "2026-12-25T17:00:00+08:00",
+              "kind": "materials"
             }
           ]
         },
@@ -94856,7 +96249,36 @@
             "title": "北京大学医学部北京大学深圳研究生院 （北京大学深圳医院）2027年博士研究生招生细则",
             "url": "https://www.pkuszh.com.cn/xsb_jx_jxdt/010064200009823.html"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "纸质材料送交或寄送",
+              "source": {
+                "title": "北京大学深圳研究生院（北京大学深圳医院）2027年博士研究生申请考核招生细则",
+                "url": "https://www.pkuszh.com.cn/xsb_jx_jxdt/010064200009823.html"
+              },
+              "end": "2027-01-08",
+              "kind": "materials"
+            },
+            {
+              "label": "院系电子申请材料发送",
+              "source": {
+                "title": "北京大学深圳研究生院（北京大学深圳医院）2027年博士研究生申请考核招生细则",
+                "url": "https://www.pkuszh.com.cn/xsb_jx_jxdt/010064200009823.html"
+              },
+              "end": "2027-01-08",
+              "kind": "materials"
+            },
+            {
+              "label": "复试预计安排",
+              "source": {
+                "title": "北京大学深圳研究生院（北京大学深圳医院）2027年博士研究生申请考核招生细则",
+                "url": "https://www.pkuszh.com.cn/xsb_jx_jxdt/010064200009823.html"
+              },
+              "kind": "review",
+              "note": "院系预计于 2027 年 2 月底 组织复试，具体场次以院系通知为准。",
+              "tentative": true
+            }
+          ]
         }
       ]
     },
@@ -98975,18 +100397,104 @@
         },
         {
           "name": "电气与电子工程学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读研招网报名",
+              "source": {
+                "title": "湖北工业大学电气与电子工程学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://eee.hbut.edu.cn/info/1052/8089.htm"
+              },
+              "start": "2026-11-20",
+              "end": "2026-11-30"
+            },
+            {
+              "label": "硕博连读电子申请材料发送",
+              "source": {
+                "title": "湖北工业大学电气与电子工程学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://eee.hbut.edu.cn/info/1052/8089.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读资格审查及公示完成时限",
+              "source": {
+                "title": "湖北工业大学电气与电子工程学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://eee.hbut.edu.cn/info/1052/8089.htm"
+              },
+              "end": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读综合考核完成时限",
+              "source": {
+                "title": "湖北工业大学电气与电子工程学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://eee.hbut.edu.cn/info/1052/8089.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "具体场次按学院通知。"
+            }
+          ],
           "source": {
-            "title": "湖北工业大学2027年博士研究生招生简章",
-            "url": "https://yjs.hbut.edu.cn/info/1014/19803.htm"
+            "title": "湖北工业大学电气与电子工程学院2027年硕博连读研究生招生工作实施细则",
+            "url": "https://eee.hbut.edu.cn/info/1052/8089.htm"
           }
         },
         {
           "name": "材料与化学工程学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "硕博连读研招网报名",
+              "source": {
+                "title": "湖北工业大学材料与化学工程学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://smce.hbut.edu.cn/info/1050/19251.htm"
+              },
+              "start": "2026-11-20",
+              "end": "2026-11-30"
+            },
+            {
+              "label": "硕博连读电子申请材料发送",
+              "source": {
+                "title": "湖北工业大学材料与化学工程学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://smce.hbut.edu.cn/info/1050/19251.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials"
+            },
+            {
+              "label": "硕博连读纸质材料提交",
+              "source": {
+                "title": "湖北工业大学材料与化学工程学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://smce.hbut.edu.cn/info/1050/19251.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "交学院研究生工作办公室。"
+            },
+            {
+              "label": "硕博连读资格审查及公示",
+              "source": {
+                "title": "湖北工业大学材料与化学工程学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://smce.hbut.edu.cn/info/1050/19251.htm"
+              },
+              "start": "2026-12-03",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读综合考核完成时限",
+              "source": {
+                "title": "湖北工业大学材料与化学工程学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://smce.hbut.edu.cn/info/1050/19251.htm"
+              },
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "具体场次按学院通知。"
+            }
+          ],
           "source": {
-            "title": "湖北工业大学2027年博士研究生招生简章",
-            "url": "https://yjs.hbut.edu.cn/info/1014/19803.htm"
+            "title": "湖北工业大学材料与化学工程学院2027年硕博连读研究生招生工作实施细则",
+            "url": "https://smce.hbut.edu.cn/info/1050/19251.htm"
           }
         },
         {
