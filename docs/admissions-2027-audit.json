@@ -11,7 +11,7 @@
     "schoolsWithCurrentDates": 301,
     "schoolsWithOfficialCandidates": 306,
     "currentListedDepartments": 3490,
-    "currentDepartmentsWithDates": 3252,
+    "currentDepartmentsWithDates": 3253,
     "confirmedRegistrationDeadlines": 3444,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
@@ -332,8 +332,8 @@
         "departmentCount": 22
       },
       "siteCandidates": 3,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 5,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "chsiProfile": {
@@ -344,7 +344,8 @@
         "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
         "https://graduate.bfsu.edu.cn/info/1047/4646.htm",
         "https://graduate.bfsu.edu.cn/info/1047/4696.htm"
-      ]
+      ],
+      "reviewNote": " 补核校级硕博连读通知，记录培养单位报送推荐及拟录取名单的两个节点。学院单独考核日程待核实。"
     },
     {
       "slug": "cn-40",
@@ -3868,8 +3869,8 @@
         "departmentCount": 10
       },
       "siteCandidates": 10,
-      "sitesChecked": 17,
-      "verifiedSchoolTimeItems": 6,
+      "sitesChecked": 20,
+      "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 3,
       "departmentsWithDates": 3,
       "chsiProfile": {
@@ -3881,8 +3882,10 @@
         "https://gra.njtech.edu.cn/zsw/info/1006/1716.htm",
         "https://gra.njtech.edu.cn/zsw/info/1006/1717.htm",
         "https://gra.njtech.edu.cn/zsw/info/1006/1720.htm",
-        "https://gra.njtech.edu.cn/zsw/info/1009/1718.htm"
-      ]
+        "https://gra.njtech.edu.cn/zsw/info/1009/1718.htm",
+        "https://gra.njtech.edu.cn/zsw/info/1008/1705.htm"
+      ],
+      "reviewNote": " 首批通知中的章程链接实际指向 2025 年简章。已根据博士招生栏目核对并替换为正式的 2027 年章程链接，同时补录当年专业目录入口、首批考核名单和成绩查询预告。目录附件需验证码，完整院系仍待核实。"
     },
     {
       "slug": "cn-172",
@@ -6201,18 +6204,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10676",
         "departmentCount": 7
       },
-      "siteCandidates": 1,
-      "sitesChecked": 4,
-      "verifiedSchoolTimeItems": 2,
+      "siteCandidates": 3,
+      "sitesChecked": 7,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 6,
-      "departmentsWithDates": 3,
+      "departmentsWithDates": 4,
       "candidateSourceUrls": [
-        "https://yjs.ynau.edu.cn/__local/A/0E/68/BC20504ECCA072C2AE012EFFC95_A939AABF_606C1.pdf"
+        "https://yjs.ynau.edu.cn/__local/A/0E/68/BC20504ECCA072C2AE012EFFC95_A939AABF_606C1.pdf",
+        "https://dky.ynau.edu.cn/view.asp?id=954",
+        "https://yz.chsi.com.cn/tm/"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368517.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": " 已核对校级章程中第一批电子材料上传截止及缴费规则，并补录动物科学技术学院直博推免复试日期。其余学院具体考核日程待核实。"
     },
     {
       "slug": "cn-344",

@@ -3388,6 +3388,28 @@
           },
           "end": "2026-12-11",
           "kind": "materials"
+        },
+        {
+          "label": "硕博连读培养单位报送拟推荐名单",
+          "source": {
+            "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+            "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm",
+            "publishedAt": "2026-11-13"
+          },
+          "end": "2026-12-17",
+          "kind": "review",
+          "note": "由培养单位向研究生招生办公室报送名单。通过学校审查后，由培养单位通知考核。"
+        },
+        {
+          "label": "硕博连读培养单位报送拟录取名单和考核材料",
+          "source": {
+            "title": "北京外国语大学关于开展2027年硕博连读研究生选拔工作的通知",
+            "url": "https://graduate.bfsu.edu.cn/info/1047/4646.htm",
+            "publishedAt": "2026-11-13"
+          },
+          "end": "2027-01-15",
+          "kind": "review",
+          "note": "由培养单位向研究生招生办公室提交名单、审批表和考核记录。"
         }
       ],
       "departments": [
@@ -59795,8 +59817,8 @@
     },
     "cn-171": {
       "notice": {
-        "title": "南京工业大学2027年博士研究生招生工作的通知（第一批次）",
-        "url": "https://gra.njtech.edu.cn/zsw/info/1006/1720.htm"
+        "title": "南京工业大学2027年博士研究生招生章程",
+        "url": "https://gra.njtech.edu.cn/zsw/info/1008/1705.htm"
       },
       "windows": [
         {
@@ -59858,6 +59880,47 @@
           "end": "2026-12-27",
           "kind": "review",
           "note": "考核地点由各博士招生学院另行通知。"
+        },
+        {
+          "label": "2027 年博士招生专业目录",
+          "source": {
+            "title": "南京工业大学2027年博士研究生招生专业目录",
+            "url": "https://gra.njtech.edu.cn/zsw/info/1009/1718.htm"
+          },
+          "kind": "system",
+          "note": "校方目录页分别提供学术学位和专业学位附件。"
+        },
+        {
+          "label": "首批综合考核名单公示预告",
+          "source": {
+            "title": "南京工业大学2027年博士研究生招生工作的通知（第一批次）",
+            "url": "https://gra.njtech.edu.cn/zsw/info/1006/1720.htm"
+          },
+          "start": "2026-12-23",
+          "kind": "review",
+          "note": "学校预计于 12 月 23 日左右统一公示。",
+          "tentative": true
+        },
+        {
+          "label": "首批考核成绩查询预告",
+          "source": {
+            "title": "南京工业大学2027年博士研究生招生工作的通知（第一批次）",
+            "url": "https://gra.njtech.edu.cn/zsw/info/1006/1720.htm"
+          },
+          "start": "2027-01-10",
+          "kind": "review",
+          "note": "学校预计于 2027 年 1 月 10 日左右开放查询。",
+          "tentative": true
+        },
+        {
+          "label": "首批拟录取公示预告",
+          "source": {
+            "title": "南京工业大学2027年博士研究生招生工作的通知（第一批次）",
+            "url": "https://gra.njtech.edu.cn/zsw/info/1006/1720.htm"
+          },
+          "kind": "review",
+          "note": "校级首批通知预计于 2027 年 1 月中下旬公示。",
+          "tentative": true
         }
       ],
       "departments": [
@@ -72315,6 +72378,25 @@
           },
           "tentative": true,
           "note": "预计 2027 年 3 至 5 月，具体日程见学校各批次公告。"
+        },
+        {
+          "label": "首批硕博连读与申请考核电子材料上传",
+          "source": {
+            "title": "云南农业大学2027年博士研究生招生章程",
+            "url": "https://yjs.ynau.edu.cn/__local/A/0E/68/BC20504ECCA072C2AE012EFFC95_A939AABF_606C1.pdf"
+          },
+          "end": "2027-02-25",
+          "kind": "materials",
+          "note": "网报截止前扫描章程所附二维码，按要求提交原件扫描件。申请考核考生留存原件，接到通知后交学院复核。"
+        },
+        {
+          "label": "首批硕博连读与申请考核缴费",
+          "source": {
+            "title": "云南农业大学2027年博士研究生招生章程",
+            "url": "https://yjs.ynau.edu.cn/__local/A/0E/68/BC20504ECCA072C2AE012EFFC95_A939AABF_606C1.pdf"
+          },
+          "kind": "payment",
+          "note": "报名结束后按附件说明办理，硕士生考生 135 元，同等学力考生 270 元。"
         }
       ],
       "departments": [
@@ -72334,6 +72416,16 @@
               "start": "2026-11-19",
               "end": "2027-02-25",
               "note": "该批次接受非定向就业考生。"
+            },
+            {
+              "label": "首批硕博连读与申请考核电子材料上传",
+              "source": {
+                "title": "云南农业大学2027年博士研究生招生章程",
+                "url": "https://yjs.ynau.edu.cn/__local/A/0E/68/BC20504ECCA072C2AE012EFFC95_A939AABF_606C1.pdf"
+              },
+              "end": "2027-02-25",
+              "kind": "materials",
+              "note": "网报截止前扫描章程所附二维码，按要求提交原件扫描件。申请考核考生留存原件，接到通知后交学院复核。"
             }
           ]
         },
@@ -72353,6 +72445,16 @@
               "start": "2026-11-19",
               "end": "2027-02-25",
               "note": "该批次接受非定向就业考生。"
+            },
+            {
+              "label": "首批硕博连读与申请考核电子材料上传",
+              "source": {
+                "title": "云南农业大学2027年博士研究生招生章程",
+                "url": "https://yjs.ynau.edu.cn/__local/A/0E/68/BC20504ECCA072C2AE012EFFC95_A939AABF_606C1.pdf"
+              },
+              "end": "2027-02-25",
+              "kind": "materials",
+              "note": "网报截止前扫描章程所附二维码，按要求提交原件扫描件。申请考核考生留存原件，接到通知后交学院复核。"
             }
           ]
         },
@@ -72370,7 +72472,41 @@
             "title": "动物科学技术学院2027年博士研究生招生实施细则",
             "url": "https://dky.ynau.edu.cn/View.asp?id=970"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "学院按国家规定时段接收志愿，实际接收专业和人数见研招网推免系统。"
+            },
+            {
+              "label": "本科直博复试材料提交",
+              "source": {
+                "title": "云南农业大学动物科学技术学院2027年接收推免研究生（含直博生）实施细则",
+                "url": "https://dky.ynau.edu.cn/view.asp?id=954",
+                "publishedAt": "2026-09-20"
+              },
+              "kind": "materials",
+              "note": "复试前提交本科直博申请表、两份专家推荐信以及学院要求的材料。"
+            },
+            {
+              "label": "本科直博复试考核",
+              "source": {
+                "title": "云南农业大学动物科学技术学院2027年接收推免研究生（含直博生）实施细则",
+                "url": "https://dky.ynau.edu.cn/view.asp?id=954",
+                "publishedAt": "2026-09-20"
+              },
+              "start": "2026-09-22",
+              "end": "2026-10-20",
+              "kind": "review",
+              "note": "以学院发给考生的复试通知为准。"
+            }
+          ]
         },
         {
           "name": "食品科学技术学院",
@@ -72396,6 +72532,16 @@
               "start": "2026-11-19",
               "end": "2027-02-25",
               "note": "该批次接受非定向就业考生。"
+            },
+            {
+              "label": "首批硕博连读与申请考核电子材料上传",
+              "source": {
+                "title": "云南农业大学2027年博士研究生招生章程",
+                "url": "https://yjs.ynau.edu.cn/__local/A/0E/68/BC20504ECCA072C2AE012EFFC95_A939AABF_606C1.pdf"
+              },
+              "end": "2027-02-25",
+              "kind": "materials",
+              "note": "网报截止前扫描章程所附二维码，按要求提交原件扫描件。申请考核考生留存原件，接到通知后交学院复核。"
             }
           ]
         }
