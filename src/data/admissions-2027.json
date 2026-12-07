@@ -7501,10 +7501,55 @@
           "code": "114",
           "name": "艺术学院",
           "source": {
-            "title": "艺术学院2027年普通招考博士研究生实施细则",
-            "url": "https://art.whu.edu.cn/info/1531/18901.htm"
+            "title": "武汉大学艺术学院2027年普通招考博士研究生招生实施细则",
+            "url": "https://art.whu.edu.cn/info/1221/19131.htm",
+            "publishedAt": "2026-10-28"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "source": {
+                "title": "武汉大学艺术学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://art.whu.edu.cn/info/1221/19131.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "start": "2026-10-27",
+              "end": "2026-11-25T17:00:00+08:00",
+              "note": "网报系统关闭时刻以武汉大学校级报名公告为准。"
+            },
+            {
+              "label": "普通招考外语免试材料邮件发送",
+              "source": {
+                "title": "武汉大学艺术学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://art.whu.edu.cn/info/1221/19131.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "end": "2026-11-25T17:00:00+08:00",
+              "kind": "materials",
+              "note": "申请外语免试者按学院要求发送。"
+            },
+            {
+              "label": "普通招考纸质申请材料寄出",
+              "source": {
+                "title": "武汉大学艺术学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://art.whu.edu.cn/info/1221/19131.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "end": "2026-11-26",
+              "kind": "materials",
+              "note": "以发件日邮戳为准，使用顺丰或 EMS。"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "武汉大学艺术学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://art.whu.edu.cn/info/1221/19131.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "kind": "review",
+              "note": "细则安排在 2026 年 11 月至 2027 年 5 月，具体场次另行通知。"
+            }
+          ]
         },
         {
           "code": "115",
@@ -8153,14 +8198,15 @@
               }
             },
             {
-              "label": "普通招考提交或寄送纸质申请材料",
+              "label": "普通招考纸质申请材料寄出",
               "source": {
-                "title": "武汉大学电子信息学院2027年博士研究生招生公告",
-                "url": "https://eis.whu.edu.cn/info/1921/71611.htm"
+                "title": "武汉大学电子信息学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://eis.whu.edu.cn/info/1921/71611.htm",
+                "publishedAt": "2026-11-11"
               },
               "end": "2026-11-25T17:00:00+08:00",
               "kind": "materials",
-              "note": "按寄出邮戳计算。"
+              "note": "以寄出邮戳为准，在截止前寄至电子信息学院 B604 教学管理办公室。"
             },
             {
               "label": "硕博连读纸质材料递交",
@@ -8183,6 +8229,38 @@
               "kind": "review",
               "note": "由各系组织。",
               "tentative": true
+            },
+            {
+              "label": "普通招考报名条件审核表提交",
+              "source": {
+                "title": "武汉大学电子信息学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://eis.whu.edu.cn/info/1921/71611.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "end": "2026-11-25T17:00:00+08:00",
+              "kind": "materials",
+              "note": "完成学校网上报名后按学院要求填写审核表。"
+            },
+            {
+              "label": "普通招考外语免试审核结果公示",
+              "source": {
+                "title": "武汉大学电子信息学院2027年博士外语水平考试免试审核结果公示",
+                "url": "https://eis.whu.edu.cn/info/1921/81711.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-04",
+              "end": "2026-12-07",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "武汉大学电子信息学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://eis.whu.edu.cn/info/1921/71611.htm",
+                "publishedAt": "2026-11-11"
+              },
+              "kind": "review",
+              "note": "细则列为 2026 年 12 月至 2027 年 1 月，具体场次以学院通知为准。"
             }
           ]
         },
@@ -8331,6 +8409,37 @@
               },
               "end": "2026-11-30",
               "kind": "review"
+            },
+            {
+              "label": "普通招考外语免试申请在线提交",
+              "source": {
+                "title": "武汉大学人工智能学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://sai.whu.edu.cn/info/1601/23191.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "end": "2026-11-25",
+              "kind": "materials"
+            },
+            {
+              "label": "普通招考纸质申请材料寄出",
+              "source": {
+                "title": "武汉大学人工智能学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://sai.whu.edu.cn/info/1601/23191.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "以寄件日邮戳为准。"
+            },
+            {
+              "label": "普通招考现场综合考核",
+              "source": {
+                "title": "武汉大学人工智能学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://sai.whu.edu.cn/info/1601/23191.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "kind": "review",
+              "note": "学院安排在 2026 年 12 月至 2027 年 1 月，包括综合笔试和面试。"
             }
           ]
         },
@@ -8371,6 +8480,27 @@
               },
               "kind": "review",
               "note": "简章安排在 2026 年 12 月至 2027 年 1 月，各专业类别公布具体场次。"
+            },
+            {
+              "label": "卓工博士专项纸质申请材料寄出",
+              "source": {
+                "title": "武汉大学国家卓越工程师学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://ncee.whu.edu.cn/info/1141/10161.htm",
+                "publishedAt": "2026-11-05"
+              },
+              "end": "2026-11-25",
+              "kind": "materials",
+              "note": "以寄件日邮戳为准，寄国家卓越工程师学院。"
+            },
+            {
+              "label": "非全日制工程硕博士专项及三年一万人计划网报",
+              "source": {
+                "title": "武汉大学国家卓越工程师学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://ncee.whu.edu.cn/info/1141/10161.htm",
+                "publishedAt": "2026-11-05"
+              },
+              "kind": "system",
+              "note": "院系细则列明报名时间另行通知。"
             }
           ]
         },
@@ -8391,6 +8521,38 @@
               "end": "2026-11-30",
               "kind": "materials",
               "note": "以寄达或现场送达时间为准。"
+            },
+            {
+              "label": "普通招考校级网上报名及缴费时段",
+              "source": {
+                "title": "武汉大学地球与空间科学技术学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://esst.whu.edu.cn/info/1481/18581.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "start": "2026-10-27T09:00:00+08:00",
+              "end": "2026-11-25T17:00:00+08:00",
+              "note": "按招生章程及校级报名公告办理。"
+            },
+            {
+              "label": "硕博连读选拔考核完成时限",
+              "source": {
+                "title": "武汉大学地球与空间科学技术学院2026至2027学年硕博连读生选拔考核实施细则",
+                "url": "https://esst.whu.edu.cn/info/1481/18401.htm",
+                "publishedAt": "2026-10-26"
+              },
+              "end": "2026-11-05",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读选拔结果向学院报送",
+              "source": {
+                "title": "武汉大学地球与空间科学技术学院2026至2027学年硕博连读生选拔考核实施细则",
+                "url": "https://esst.whu.edu.cn/info/1481/18401.htm",
+                "publishedAt": "2026-10-26"
+              },
+              "end": "2026-11-06",
+              "kind": "review",
+              "note": "考核结果及分流意见由考核组按细则报送。"
             }
           ]
         },
@@ -8489,6 +8651,28 @@
               },
               "end": "2026-12-03",
               "kind": "materials"
+            },
+            {
+              "label": "普通招考纸质申请和外语免试材料寄出",
+              "source": {
+                "title": "武汉大学集成电路学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://ic.whu.edu.cn/info/1441/6141.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "end": "2026-11-25",
+              "kind": "materials",
+              "note": "以寄件日邮戳为准。"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "武汉大学集成电路学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://ic.whu.edu.cn/info/1441/6141.htm",
+                "publishedAt": "2026-11-06"
+              },
+              "kind": "review",
+              "note": "预计 2026 年 12 月至 2027 年 1 月，具体以院方通知为准。",
+              "tentative": true
             }
           ]
         },
@@ -8596,6 +8780,27 @@
               "end": "2026-11-25T16:30:00+08:00",
               "kind": "materials",
               "note": "与邮寄送达方式择一。"
+            },
+            {
+              "label": "普通招考外语免试审核结果公示",
+              "source": {
+                "title": "武汉大学口腔医学院2027年申请考核制博士招生外语免试公示",
+                "url": "https://www.whuss.com/article/13770",
+                "publishedAt": "2026-12-02"
+              },
+              "start": "2026-12-02",
+              "end": "2026-12-04",
+              "kind": "review"
+            },
+            {
+              "label": "普通招考综合考核",
+              "source": {
+                "title": "武汉大学口腔医学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://www.whuss.com/article/13689",
+                "publishedAt": "2026-11-04"
+              },
+              "kind": "review",
+              "note": "院方细则安排在 2027 年 3 至 5 月，具体时间见后续通知。"
             }
           ]
         },
