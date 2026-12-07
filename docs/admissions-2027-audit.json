@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 304,
     "schoolsWithCurrentDates": 301,
     "schoolsWithOfficialCandidates": 306,
-    "currentListedDepartments": 3452,
-    "currentDepartmentsWithDates": 3207,
-    "confirmedRegistrationDeadlines": 3417,
+    "currentListedDepartments": 3465,
+    "currentDepartmentsWithDates": 3220,
+    "confirmedRegistrationDeadlines": 3422,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -5070,19 +5070,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10619",
         "departmentCount": 5
       },
-      "siteCandidates": 2,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368482.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "https://gs.swust.edu.cn/zs/2026/0914/c13183a242856/page.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://gs.swust.edu.cn/zs/2026/1123/c13192a247704/page.htm"
+      ],
+      "reviewNote": "核对校级拟录取公示，直博条目均为材料与化学学院材料科学与工程专业。校方要求 7 日内反馈异议。完整博士目录及院系独立考核日待核实。"
     },
     {
       "slug": "cn-264",
@@ -9535,18 +9537,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10094",
         "departmentCount": 10
       },
-      "siteCandidates": 1,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 9,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 7,
+      "departmentsWithDates": 7,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367982.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
-        "https://yjsy.hebtu.edu.cn/a/2026/10/10/F1FC65026587436CA4C720D9BD26D930.html"
-      ]
+        "https://yjsy.hebtu.edu.cn/a/2026/10/10/F1FC65026587436CA4C720D9BD26D930.html",
+        "https://yjsy.hebtu.edu.cn/a/2026/12/07/B753CC551C4E4F1D867B6ABB9D1BD177.html",
+        "https://yjsy.hebtu.edu.cn/dynamic/download.jsp?id=c225551831d64f5bb7e7d55aa914f1c8"
+      ],
+      "reviewNote": "核对校级公示和附件全部 36 条记录，确认本批硕博连读拟录取涉及 7 个院系，公示为 12 月 7 日至 18 日。完整博士招生院系目录及各院独立考核日期待核实。"
     },
     {
       "slug": "cn-596",
@@ -9666,11 +9671,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10107",
         "departmentCount": 5
       },
-      "siteCandidates": 3,
-      "sitesChecked": 10,
+      "siteCandidates": 9,
+      "sitesChecked": 18,
       "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 5,
+      "departmentsWithDates": 5,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367983.dhtml",
         "pagesChecked": 3
@@ -9678,8 +9683,15 @@
       "candidateSourceUrls": [
         "https://yjs.stdu.edu.cn/enrollment/phd-admission/enrollment-notifications/3924-2026009150001",
         "https://yjs.stdu.edu.cn/sitedata/yjs/files/zhaosheng/2027/tuimian/附件1_2027年接收推免直博生和硕士生专业目录-正式稿20270915.pdf",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://glxy.stdu.edu.cn/index.php/aboutus/jianjie",
+        "https://jtxy.stdu.edu.cn/xygk/xyjj",
+        "https://jxxynew.stdu.edu.cn/xygk/xyjj",
+        "https://lxxnew.stdu.edu.cn/2008-09-18-15-14-37/11.html",
+        "https://tmxy.stdu.edu.cn/shows/26/49.html",
+        "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10107"
+      ],
+      "reviewNote": "核对 2027 年直博专业目录、校级报名办法及 5 个院系官网的学科归属。院系代码参照研招网 2026 年目录，志愿日期为校级统一时段。各院系独立复试日期及其他博士招生方式的目录待核实。"
     },
     {
       "slug": "cn-622",
