@@ -27159,6 +27159,47 @@
                 "url": "https://it.swufe.edu.cn/info/1166/23288.htm"
               },
               "kind": "review"
+            },
+            {
+              "label": "硕博连读研招网报名",
+              "source": {
+                "title": "西南财经大学2027年硕博连读博士研究生招生考试选拔通知",
+                "url": "https://yz.swufe.edu.cn/info/1091/13411.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-13",
+              "end": "2026-11-17",
+              "note": "该学院列入学校本次选拔通知，招收人工智能理论与应用方向。"
+            },
+            {
+              "label": "硕博连读申请材料邮件提交",
+              "source": {
+                "title": "西南财经大学计算机与人工智能学院2027年硕博连读博士研究生选拔通知",
+                "url": "https://it.swufe.edu.cn/info/1166/23268.htm"
+              },
+              "end": "2026-11-18",
+              "kind": "materials",
+              "note": "校级通知要求于 11 月 18 日前提交，学院要求发至公告指定邮箱，按顺序整理两份，其中一份匿名。"
+            },
+            {
+              "label": "硕博连读笔试",
+              "source": {
+                "title": "西南财经大学计算机与人工智能学院2027年硕博连读博士研究生选拔通知",
+                "url": "https://it.swufe.edu.cn/info/1166/23268.htm"
+              },
+              "start": "2026-11-24",
+              "kind": "review",
+              "note": "考试科目为机器学习，考场由学院另行通知。"
+            },
+            {
+              "label": "硕博连读面试",
+              "source": {
+                "title": "西南财经大学计算机与人工智能学院2027年硕博连读博士研究生选拔通知",
+                "url": "https://it.swufe.edu.cn/info/1166/23268.htm"
+              },
+              "start": "2026-11-24",
+              "kind": "review",
+              "note": "按学院要求准备约 10 分钟的研究计划汇报。"
             }
           ],
           "source": {
@@ -37153,6 +37194,17 @@
           "kind": "review",
           "tentative": true,
           "note": "面向未达到英语免考要求的考生。"
+        },
+        {
+          "label": "第一批拟录取名单公示预告",
+          "source": {
+            "title": "南昌大学2027年第一批次博士研究生招生通知",
+            "url": "https://yjsy.ncu.edu.cn/info/1191/47996.htm",
+            "publishedAt": "2026-11-11"
+          },
+          "kind": "review",
+          "note": "学校拟于 2027 年 2 月公示第一批博士拟录取名单，具体日期以正式公告为准。",
+          "tentative": true
         }
       ],
       "departments": [
@@ -42952,21 +43004,19 @@
             {
               "label": "普通招考及硕博连读院系批次报名",
               "source": {
-                "title": "关于重庆大学2027年博士研究生网上报名的公告",
-                "url": "https://yz.cqu.edu.cn/news/2026-11/2613.html",
-                "publishedAt": "2026-11-27"
+                "title": "重庆大学管理科学与房地产学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2619.html"
               },
-              "note": "学院按需要发布各批次报名通知。专项计划时间和要求见专项通知。"
+              "note": "报考时段以学院官网发布的对应批次通知为准。"
             },
             {
               "label": "普通招考及硕博连读报名材料上传",
               "source": {
-                "title": "关于重庆大学2027年博士研究生网上报名的公告",
-                "url": "https://yz.cqu.edu.cn/news/2026-11/2613.html",
-                "publishedAt": "2026-11-27"
+                "title": "重庆大学管理科学与房地产学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2619.html"
               },
               "kind": "materials",
-              "note": "依学院的报名时限，将基本材料与学术申请材料分别整理为 PDF，在报名系统上传。"
+              "note": "按细则在系统提交申请材料后，还需提交一份纸质材料。起止时间由学院按批次公告。"
             },
             {
               "label": "博士考核前报名费缴纳",
@@ -43859,27 +43909,25 @@
             {
               "label": "普通招考及硕博连读院系批次报名",
               "source": {
-                "title": "关于重庆大学2027年博士研究生网上报名的公告",
-                "url": "https://yz.cqu.edu.cn/news/2026-11/2613.html",
-                "publishedAt": "2026-11-27"
+                "title": "重庆大学大数据与软件学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2617.html"
               },
-              "note": "学院按需要发布各批次报名通知。专项计划时间和要求见专项通知。"
+              "note": "报考时段以学院官网发布的对应批次通知为准。"
             },
             {
               "label": "普通招考及硕博连读报名材料上传",
               "source": {
-                "title": "关于重庆大学2027年博士研究生网上报名的公告",
-                "url": "https://yz.cqu.edu.cn/news/2026-11/2613.html",
-                "publishedAt": "2026-11-27"
+                "title": "重庆大学大数据与软件学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2617.html"
               },
               "kind": "materials",
-              "note": "依学院的报名时限，将基本材料与学术申请材料分别整理为 PDF，在报名系统上传。"
+              "note": "在学院公布的批次时间内，将基本申请材料和学术申请材料分别整理为 PDF 并上传。"
             },
             {
               "label": "博士考核前报名费缴纳",
               "source": {
-                "title": "重庆大学2027年博士研究生招生章程及分学院专业目录",
-                "url": "https://yz.cqu.edu.cn/bszyml/2027/index.html"
+                "title": "重庆大学大数据与软件学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2617.html"
               },
               "kind": "payment",
               "note": "按章程在考核前缴纳 200 元，方式及时间见学院通知。"
@@ -162843,37 +162891,37 @@
             {
               "label": "申请考核向学院递交书面申请",
               "source": {
-                "title": "哈尔滨师范大学2027年博士研究生招生申请考核制选拔工作通知",
-                "url": "http://yjsxy.hrbnu.edu.cn/info/1044/28080.htm",
-                "publishedAt": "2026-11-09"
+                "title": "哈尔滨师范大学文学院2027年博士研究生申请考核制选拔通知",
+                "url": "http://wxy.hrbnu.edu.cn/info/1055/16153.htm"
               },
               "kind": "materials",
-              "note": "填写审批表，向拟攻读专业所在学院或学科提交，具体收件时间由院系通知。"
+              "note": "在 12 月 7 日前将书面申请发送至文学院公告指定邮箱。",
+              "end": "2026-12-07"
             },
             {
-              "label": "申请考核及硕博连读院系考核",
+              "label": "申请考核及硕博连读面试",
               "source": {
-                "title": "哈尔滨师范大学2027年博士研究生招生申请考核制选拔工作通知",
-                "url": "http://yjsxy.hrbnu.edu.cn/info/1044/28080.htm",
-                "publishedAt": "2026-11-09"
+                "title": "哈尔滨师范大学文学院2027年博士研究生申请考核制选拔通知",
+                "url": "http://wxy.hrbnu.edu.cn/info/1055/16153.htm"
               },
               "kind": "review",
-              "note": "两类选拔一并组织，具体时间地点见各培养学科的考核方案。"
+              "note": "文学院两份通知均安排在 12 月 9 日面试，由学院先行审核资格。",
+              "start": "2026-12-09"
             },
             {
               "label": "硕博连读书面申请提交",
               "source": {
-                "title": "哈尔滨师范大学关于做好2027年“硕博连读”申请审核工作的通知",
-                "url": "http://yjsxy.hrbnu.edu.cn/info/1044/28070.htm",
-                "publishedAt": "2026-11-09"
+                "title": "哈尔滨师范大学文学院2027年硕博连读申请审核通知",
+                "url": "http://wxy.hrbnu.edu.cn/info/1055/16143.htm"
               },
               "kind": "materials",
-              "note": "向拟攻读博士专业所在学科提出书面申请并提交审批表。具体收件及考核时间由所在学科通知。"
+              "note": "在 12 月 7 日前将书面申请发送至文学院公告指定邮箱。",
+              "end": "2026-12-07"
             }
           ],
           "source": {
-            "title": "哈尔滨师范大学2027年博士研究生申请考核制招生目录",
-            "url": "http://yjsxy.hrbnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1255513605&wbfileid=467B4E8630589F2BFE3D340182C781AA"
+            "title": "哈尔滨师范大学文学院2027年博士研究生申请考核制选拔通知",
+            "url": "http://wxy.hrbnu.edu.cn/info/1055/16153.htm"
           },
           "code": "202"
         },
@@ -163263,17 +163311,29 @@
             {
               "label": "硕博连读书面申请提交",
               "source": {
-                "title": "哈尔滨师范大学关于做好2027年“硕博连读”申请审核工作的通知",
-                "url": "http://yjsxy.hrbnu.edu.cn/info/1044/28070.htm",
-                "publishedAt": "2026-11-09"
+                "title": "哈尔滨师范大学美术学院2027年硕博连读实施方案",
+                "url": "http://msxy.hrbnu.edu.cn/info/1351/19722.htm",
+                "publishedAt": "2026-11-23"
               },
               "kind": "materials",
-              "note": "向拟攻读博士专业所在学科提出书面申请并提交审批表。具体收件及考核时间由所在学科通知。"
+              "note": "于 12 月 3 日前提交书面申请、专家推荐书和科研成果材料，请按院系实施方案准备。",
+              "end": "2026-12-03"
+            },
+            {
+              "label": "硕博连读笔试和面试",
+              "source": {
+                "title": "哈尔滨师范大学美术学院2027年硕博连读实施方案",
+                "url": "http://msxy.hrbnu.edu.cn/info/1351/19722.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "学院方案要求笔试和面试，考核后公示 5 个工作日，具体场次以学院通知为准。"
             }
           ],
           "source": {
-            "title": "哈尔滨师范大学2027年博士研究生申请考核制招生目录",
-            "url": "http://yjsxy.hrbnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1255513605&wbfileid=467B4E8630589F2BFE3D340182C781AA"
+            "title": "哈尔滨师范大学美术学院2027年硕博连读实施方案",
+            "url": "http://msxy.hrbnu.edu.cn/info/1351/19722.htm",
+            "publishedAt": "2026-11-23"
           },
           "code": "221"
         }
