@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 296,
     "schoolsWithOfficialCandidates": 303,
     "currentListedDepartments": 3418,
-    "currentDepartmentsWithDates": 2976,
-    "confirmedRegistrationDeadlines": 3280,
+    "currentDepartmentsWithDates": 3014,
+    "confirmedRegistrationDeadlines": 3292,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2553,11 +2553,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10611",
         "departmentCount": 30
       },
-      "siteCandidates": 37,
-      "sitesChecked": 80,
+      "siteCandidates": 41,
+      "sitesChecked": 127,
       "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 31,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 3,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368455.dhtml",
         "pagesChecked": 3
@@ -2599,8 +2599,13 @@
         "https://yz.cqu.edu.cn/news/2026-11/2622.html",
         "https://yz.cqu.edu.cn/news/2026-12/2623.html",
         "https://yz.cqu.edu.cn/news/2026-12/2624.html",
-        "https://yz.cqu.edu.cn/news/2026-11/2613.html"
-      ]
+        "https://yz.cqu.edu.cn/news/2026-11/2613.html",
+        "https://yz.cqu.edu.cn/news/2026-09/2593.html",
+        "https://yz.cqu.edu.cn/news/2026-09/2598.html",
+        "https://yz.cqu.edu.cn/news/2026-09/2599.html",
+        "https://yz.cqu.edu.cn/news/2026-11/2621.html"
+      ],
+      "reviewNote": "院系细则核实自动化、计算机和土木工程学院的 2027 年直博面试日期及土木工程学院非专项直博报到时间。资源与安全学院按当年细则分批公布普通招考和硕博连读时点。"
     },
     {
       "slug": "cn-120",
@@ -3505,10 +3510,10 @@
         "departmentCount": 5
       },
       "siteCandidates": 2,
-      "sitesChecked": 6,
+      "sitesChecked": 15,
       "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 5,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 5,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368183.dhtml",
         "pagesChecked": 3
@@ -3516,7 +3521,8 @@
       "candidateSourceUrls": [
         "https://yjsb.just.edu.cn/2026/0912/c7124a377102/page.htm",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "按学校当年直博招生范围核实 5 个单位并关联研招网全国志愿填报时段。具体材料及考核日期以单位通知为准。"
     },
     {
       "slug": "cn-162",
@@ -5748,10 +5754,10 @@
         "departmentCount": 4
       },
       "siteCandidates": 8,
-      "sitesChecked": 18,
+      "sitesChecked": 91,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 4,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 4,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368151.dhtml",
         "pagesChecked": 3
@@ -5765,7 +5771,8 @@
         "https://www.suibe.edu.cn/_upload/article/files/ce/ed/3dc15a5843b7a62f287dd8461871/7259a3fb-9698-4296-93d7-a2cd4b227c2c.pdf",
         "https://www.suibe.edu.cn/yjsy/2026/0911/c24377a199522/page.htm",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "按四个学院实施细则核实直博专业并关联研招网志愿填报时段。金融管理学院扫描件另明确收到复试和待录取通知后 24 小时内确认。"
     },
     {
       "slug": "cn-322",
@@ -6235,10 +6242,10 @@
         "departmentCount": 3
       },
       "siteCandidates": 3,
-      "sitesChecked": 12,
+      "sitesChecked": 21,
       "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 3,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 3,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368561.dhtml",
         "pagesChecked": 3
@@ -6247,7 +6254,8 @@
         "http://yjszs.xsyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2074804384&wbfileid=5734990",
         "https://yjszs.xsyu.edu.cn/info/1024/1601.htm",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "按学校当年直博招生范围核实 3 个单位并关联研招网全国志愿填报时段。具体材料及考核日期以单位通知为准。"
     },
     {
       "slug": "cn-356",
@@ -7182,11 +7190,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10214",
         "departmentCount": 7
       },
-      "siteCandidates": 3,
-      "sitesChecked": 10,
+      "siteCandidates": 4,
+      "sitesChecked": 38,
       "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 7,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 7,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368079.dhtml",
         "pagesChecked": 3
@@ -7194,8 +7202,10 @@
       "candidateSourceUrls": [
         "https://graduate.hrbust.edu.cn/2026/0915/c3907a108622/page.htm",
         "https://graduate.hrbust.edu.cn/_upload/article/files/0e/57/86442a634b289875e11dd9656ac0/b86ce852-ebbc-48c0-aefc-241d4e85fc22.pdf",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://ee.hrbust.edu.cn/2026/0921/c1105a108715/page.htm"
+      ],
+      "reviewNote": "按学校当年直博招生范围核实 7 个单位并关联研招网全国志愿填报时段。具体材料及考核日期以单位通知为准。 电气与电子工程学院另规定在每批次复试开始前 3 日（含）发送申请材料。"
     },
     {
       "slug": "cn-427",
@@ -7987,20 +7997,22 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10735",
         "departmentCount": 5
       },
-      "siteCandidates": 3,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 9,
+      "siteCandidates": 4,
+      "sitesChecked": 17,
+      "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 5,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 5,
       "candidateSourceUrls": [
         "https://yjsc.gszy.edu.cn/show/id/5497.html",
         "https://yjsc.gszy.edu.cn/show/id/5501.html",
-        "https://yjsc.gszy.edu.cn/show/id/5496.html"
+        "https://yjsc.gszy.edu.cn/show/id/5496.html",
+        "https://yjsc.gszy.edu.cn/ueditor/php/upload/file/20261204/1796373908541113.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368592.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "核对 2027 年专业目录的统考、申请考核和硕博连读名额列。五个学院均有统考和申请考核名额，硕博连读用于中医临床学院和针灸推拿学院目录所列方向。已录入各招生方式网报、缴费和材料期限。"
     },
     {
       "slug": "cn-499",
@@ -8162,10 +8174,10 @@
         "departmentCount": 3
       },
       "siteCandidates": 2,
-      "sitesChecked": 4,
+      "sitesChecked": 14,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 3,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 3,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368286.dhtml",
         "pagesChecked": 3
@@ -8173,7 +8185,8 @@
       "candidateSourceUrls": [
         "https://yjsh.qut.edu.cn/info/1377/3421.htm",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "按学校当年直博招生范围核实 3 个单位并关联研招网全国志愿填报时段。具体材料及考核日期以单位通知为准。"
     },
     {
       "slug": "cn-510",
@@ -9692,10 +9705,10 @@
         "departmentCount": 14
       },
       "siteCandidates": 3,
-      "sitesChecked": 14,
+      "sitesChecked": 21,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 8,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 8,
       "candidateSourceUrls": [
         "https://www.htu.edu.cn/_upload/article/files/b7/d0/272941774e56a9463f2a4e8ee5d9/63c467cf-d73d-4115-aa82-f3b5ae663406.pdf",
         "https://www.htu.edu.cn/yjszsw/2026/0915/c22968a404324/page.htm",
@@ -9710,7 +9723,8 @@
             "title": "2027年河南师范大学接收推荐免试研究生（含直博生）招生简章"
           }
         ]
-      }
+      },
+      "reviewNote": "按学校当年直博招生范围核实 8 个单位并关联研招网全国志愿填报时段。具体材料及考核日期以单位通知为准。"
     },
     {
       "slug": "cn-866",
