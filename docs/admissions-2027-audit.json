@@ -11,7 +11,7 @@
     "schoolsWithCurrentDates": 295,
     "schoolsWithOfficialCandidates": 303,
     "currentListedDepartments": 3416,
-    "currentDepartmentsWithDates": 2903,
+    "currentDepartmentsWithDates": 2928,
     "confirmedRegistrationDeadlines": 3259,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
@@ -5666,10 +5666,10 @@
         "departmentCount": 16
       },
       "siteCandidates": 8,
-      "sitesChecked": 18,
+      "sitesChecked": 92,
       "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 13,
-      "departmentsWithDates": 2,
+      "departmentsWithDates": 11,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368236.dhtml",
         "pagesChecked": 3
@@ -5683,7 +5683,8 @@
         "https://yz.ahnu.edu.cn/info/1003/10236.htm",
         "https://yz.ahnu.edu.cn/info/1003/10266.htm",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "按 2027 年学校直博目录逐一核对 11 个有代码的招生院系并关联研招网全国志愿填报时段。智能材料与未来能源学院及合肥高等研究院另有推免工作细则，实际可报博士专业和复试日期待核实。"
     },
     {
       "slug": "cn-315",
@@ -6128,11 +6129,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10700",
         "departmentCount": 10
       },
-      "siteCandidates": 11,
-      "sitesChecked": 28,
+      "siteCandidates": 12,
+      "sitesChecked": 75,
       "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 7,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 7,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368556.dhtml",
         "pagesChecked": 3
@@ -6148,8 +6149,10 @@
         "https://tmjz.xaut.edu.cn/__local/9/E2/BF/E59CD75960900E1418CCCEDF939_FC1CB96D_2C0AF.pdf",
         "https://whe.xaut.edu.cn/info/1428/7147.htm",
         "https://yjsy.xaut.edu.cn/zsgz/bszs.htm",
-        "https://yjsy.xaut.edu.cn/info/1064/5044.htm"
-      ]
+        "https://yjsy.xaut.edu.cn/info/1064/5044.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ],
+      "reviewNote": "依据校级推免通知和 7 个院系的当年学术博士招生细则，关联适用学科的校内直博预报名及研招网全国志愿填报时段。院系要求分批复试、额满为止，申请考核的独立日期待公布。"
     },
     {
       "slug": "cn-351",
@@ -7904,11 +7907,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10733",
         "departmentCount": 11
       },
-      "siteCandidates": 5,
-      "sitesChecked": 81,
+      "siteCandidates": 8,
+      "sitesChecked": 148,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 11,
-      "departmentsWithDates": 2,
+      "departmentsWithDates": 11,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368590.dhtml",
         "pagesChecked": 3
@@ -7918,9 +7921,12 @@
         "https://yjsy.gsau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1071745039&wbfileid=777B69E0030F26E48BC9FFB6D1FBB6EF",
         "https://yz.chsi.com.cn/tm/",
         "http://dk.gsau.edu.cn/info/1042/24942.htm",
-        "http://nxy.gsau.edu.cn/info/1980/16942.htm"
+        "http://nxy.gsau.edu.cn/info/1980/16942.htm",
+        "http://dy.gsau.edu.cn/info/1117/18279.htm",
+        "http://spkx.gsau.edu.cn/info/1056/25000.htm",
+        "https://yyxy.gsau.edu.cn/info/1007/16524.htm"
       ],
-      "reviewNote": "补录农学院作物学硕博连读材料和考核完成时限，以及动物科学技术学院的独立遴选场次。"
+      "reviewNote": "逐一核对 2027 年全日制学术学位直博目录的 11 个单位并补录研招网全国志愿时段。园艺、动物医和食品科学与工程学院另有硕博连读遴选细则，独立日期待学校或学院公布。"
     },
     {
       "slug": "cn-495",
