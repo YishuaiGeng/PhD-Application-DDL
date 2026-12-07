@@ -22432,13 +22432,14 @@
               "end": "2026-11-27"
             },
             {
-              "label": "第一批纸质及电子申请材料",
+              "label": "第一批纸质申请材料寄出",
               "source": {
-                "title": "天津师范大学2027年政治学学科博士研究生“申请-考核”制招生工作实施细则",
-                "url": "https://zzyxz.tjnu.edu.cn/__local/1/26/D3/C397FF9C18D742D4287138D0C62_17295415_5B838.pdf"
+                "title": "天津师范大学2027年政治学博士研究生申请考核制招生工作实施细则",
+                "url": "https://zzyxz.tjnu.edu.cn/info/1102/6216.htm"
               },
               "end": "2026-11-30",
-              "kind": "materials"
+              "kind": "materials",
+              "note": "按寄出邮戳计算。"
             },
             {
               "label": "第一批综合考核",
@@ -22451,6 +22452,36 @@
               "kind": "review",
               "note": "具体时间以学院电话通知为准。",
               "tentative": true
+            },
+            {
+              "label": "第一批电子申请材料提交",
+              "source": {
+                "title": "天津师范大学2027年政治学博士研究生申请考核制招生工作实施细则",
+                "url": "https://zzyxz.tjnu.edu.cn/info/1102/6216.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "按细则将材料扫描成一个 PDF 后通过指定渠道提交。"
+            },
+            {
+              "label": "第一批报名考务费缴纳",
+              "source": {
+                "title": "天津师范大学2027年政治学博士研究生申请考核制招生工作实施细则",
+                "url": "https://zzyxz.tjnu.edu.cn/info/1102/6216.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27",
+              "kind": "payment",
+              "note": "在研招网报名期间缴纳 140 元。"
+            },
+            {
+              "label": "第一批复试费缴纳",
+              "source": {
+                "title": "天津师范大学2027年政治学博士研究生申请考核制招生工作实施细则",
+                "url": "https://zzyxz.tjnu.edu.cn/info/1102/6216.htm"
+              },
+              "kind": "payment",
+              "note": "获综合考核资格的考生按通知缴纳 90 元。"
             }
           ],
           "source": {
@@ -22472,13 +22503,14 @@
               "end": "2026-11-27"
             },
             {
-              "label": "第一批纸质及电子申请材料",
+              "label": "第一批纸质申请材料寄出",
               "source": {
-                "title": "天津师范大学2027年中国史学科博士研究生“申请-考核”制招生工作实施细则",
-                "url": "https://lswh.tjnu.edu.cn/__local/C/E2/94/A62F7BC65FF0B78704D99060EE0_B0D90D2F_39E2F.pdf"
+                "title": "天津师范大学2027年中国史博士研究生申请考核制招生工作实施细则",
+                "url": "https://lswh.tjnu.edu.cn/info/1096/6473.htm"
               },
               "end": "2026-11-30",
-              "kind": "materials"
+              "kind": "materials",
+              "note": "按寄出邮戳计算。"
             },
             {
               "label": "第一批材料审核结果公布",
@@ -22492,12 +22524,13 @@
             {
               "label": "第一批现场确认",
               "source": {
-                "title": "天津师范大学2027年中国史学科博士研究生“申请-考核”制招生工作实施细则",
-                "url": "https://lswh.tjnu.edu.cn/__local/C/E2/94/A62F7BC65FF0B78704D99060EE0_B0D90D2F_39E2F.pdf"
+                "title": "天津师范大学2027年中国史博士研究生申请考核制招生工作实施细则",
+                "url": "https://lswh.tjnu.edu.cn/info/1096/6473.htm"
               },
               "start": "2026-12-10",
               "kind": "review",
-              "tentative": true
+              "tentative": true,
+              "note": "按报名结束后学院通知核验报名材料。"
             },
             {
               "label": "第一批综合考核",
@@ -22507,6 +22540,36 @@
               },
               "start": "2026-12-10",
               "kind": "review"
+            },
+            {
+              "label": "第一批电子申请材料提交",
+              "source": {
+                "title": "天津师范大学2027年中国史博士研究生申请考核制招生工作实施细则",
+                "url": "https://lswh.tjnu.edu.cn/info/1096/6473.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "按细则将材料扫描成一个 PDF 后通过指定渠道提交。"
+            },
+            {
+              "label": "第一批报名考务费缴纳",
+              "source": {
+                "title": "天津师范大学2027年中国史博士研究生申请考核制招生工作实施细则",
+                "url": "https://lswh.tjnu.edu.cn/info/1096/6473.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27",
+              "kind": "payment",
+              "note": "在研招网报名期间缴纳 140 元。"
+            },
+            {
+              "label": "第一批复试费缴纳",
+              "source": {
+                "title": "天津师范大学2027年中国史博士研究生申请考核制招生工作实施细则",
+                "url": "https://lswh.tjnu.edu.cn/info/1096/6473.htm"
+              },
+              "kind": "payment",
+              "note": "获综合考核资格的考生按通知缴纳 90 元。"
             }
           ],
           "source": {
@@ -22580,24 +22643,26 @@
               "end": "2026-11-27"
             },
             {
-              "label": "第一批纸质及电子申请材料",
+              "label": "第一批纸质申请材料寄出",
               "source": {
-                "title": "天津师范大学2027年地理学学科博士研究生“申请-考核”制招生工作实施细则",
-                "url": "https://csyhj.tjnu.edu.cn/__local/D/BE/52/2A75AB648E2BCAFEAE2E9D3EAD1_18BFE93F_3613E.pdf"
+                "title": "天津师范大学2027年地理学博士研究生申请考核制招生工作实施细则",
+                "url": "https://csyhj.tjnu.edu.cn/info/1133/6079.htm"
               },
               "end": "2026-11-30",
-              "kind": "materials"
+              "kind": "materials",
+              "note": "按寄出邮戳计算。"
             },
             {
               "label": "第一批现场确认",
               "source": {
-                "title": "天津师范大学2027年地理学学科博士研究生“申请-考核”制招生工作实施细则",
-                "url": "https://csyhj.tjnu.edu.cn/__local/D/BE/52/2A75AB648E2BCAFEAE2E9D3EAD1_18BFE93F_3613E.pdf"
+                "title": "天津师范大学2027年地理学博士研究生申请考核制招生工作实施细则",
+                "url": "https://csyhj.tjnu.edu.cn/info/1133/6079.htm"
               },
               "start": "2026-12-10",
               "end": "2026-12-20",
               "kind": "review",
-              "tentative": true
+              "tentative": true,
+              "note": "按报名结束后学院通知核验报名材料。"
             },
             {
               "label": "第一批综合考核",
@@ -22609,6 +22674,36 @@
               "kind": "review",
               "note": "确切场次以地理学部通知为准。",
               "tentative": true
+            },
+            {
+              "label": "第一批电子申请材料提交",
+              "source": {
+                "title": "天津师范大学2027年地理学博士研究生申请考核制招生工作实施细则",
+                "url": "https://csyhj.tjnu.edu.cn/info/1133/6079.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "按细则将材料扫描成一个 PDF 后通过指定渠道提交。"
+            },
+            {
+              "label": "第一批报名考务费缴纳",
+              "source": {
+                "title": "天津师范大学2027年地理学博士研究生申请考核制招生工作实施细则",
+                "url": "https://csyhj.tjnu.edu.cn/info/1133/6079.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27",
+              "kind": "payment",
+              "note": "在研招网报名期间缴纳 140 元。"
+            },
+            {
+              "label": "第一批复试费缴纳",
+              "source": {
+                "title": "天津师范大学2027年地理学博士研究生申请考核制招生工作实施细则",
+                "url": "https://csyhj.tjnu.edu.cn/info/1133/6079.htm"
+              },
+              "kind": "payment",
+              "note": "获综合考核资格的考生按通知缴纳 90 元。"
             }
           ],
           "source": {
@@ -22876,13 +22971,14 @@
               "end": "2026-11-27"
             },
             {
-              "label": "世界史第一批申请材料",
+              "label": "世界史第一批纸质申请材料寄出",
               "source": {
-                "title": "天津师范大学2027年世界史学科博士研究生“申请-考核”制招生工作实施细则",
-                "url": "https://eshistory.tjnu.edu.cn/__local/E/35/19/CACE5C5C2D35524BCF3289AD92A_024C8FE4_BBB29.pdf"
+                "title": "天津师范大学2027年世界史博士研究生申请考核制招生工作实施细则",
+                "url": "https://eshistory.tjnu.edu.cn/info/1392/6819.htm"
               },
               "end": "2026-11-30",
-              "kind": "materials"
+              "kind": "materials",
+              "note": "按寄出邮戳计算。"
             },
             {
               "label": "世界史第一批材料审核结果公布",
@@ -22901,6 +22997,56 @@
               },
               "start": "2026-12-17",
               "kind": "review"
+            },
+            {
+              "label": "世界史第一批电子申请材料提交",
+              "source": {
+                "title": "天津师范大学2027年世界史博士研究生申请考核制招生工作实施细则",
+                "url": "https://eshistory.tjnu.edu.cn/info/1392/6819.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "按细则将材料扫描成一个 PDF 后通过指定渠道提交。"
+            },
+            {
+              "label": "世界史第一批报名考务费缴纳",
+              "source": {
+                "title": "天津师范大学2027年世界史博士研究生申请考核制招生工作实施细则",
+                "url": "https://eshistory.tjnu.edu.cn/info/1392/6819.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27",
+              "kind": "payment",
+              "note": "在研招网报名期间缴纳 140 元。"
+            },
+            {
+              "label": "世界史第一批复试费缴纳",
+              "source": {
+                "title": "天津师范大学2027年世界史博士研究生申请考核制招生工作实施细则",
+                "url": "https://eshistory.tjnu.edu.cn/info/1392/6819.htm"
+              },
+              "kind": "payment",
+              "note": "获综合考核资格的考生按通知缴纳 90 元。"
+            },
+            {
+              "label": "世界史第一批现场确认",
+              "source": {
+                "title": "天津师范大学2027年世界史博士研究生申请考核制招生工作实施细则",
+                "url": "https://eshistory.tjnu.edu.cn/info/1392/6819.htm"
+              },
+              "start": "2026-12-16",
+              "kind": "review",
+              "note": "以学院最终通知为准。到研究生办公室验核报名材料和证件。",
+              "tentative": true
+            },
+            {
+              "label": "世界史第一批拟录取结果公示",
+              "source": {
+                "title": "天津师范大学2027年世界史博士研究生申请考核制招生工作实施细则",
+                "url": "https://eshistory.tjnu.edu.cn/info/1392/6819.htm"
+              },
+              "kind": "review",
+              "note": "学院网站公示 10 个工作日。"
             }
           ],
           "source": {
@@ -23058,13 +23204,14 @@
               "end": "2026-11-27"
             },
             {
-              "label": "教育学学术学位第一批纸质及电子申请材料",
+              "label": "教育学学术学位第一批纸质申请材料寄出",
               "source": {
-                "title": "天津师范大学2027年教育学学科博士研究生“申请-考核”制招生工作实施细则",
-                "url": "https://jyxb.tjnu.edu.cn/__local/A/CC/AC/EE9D9BD45E7CAF2E2C60304BA19_64AE3342_779F8.pdf"
+                "title": "天津师范大学2027年教育学博士研究生申请考核制招生工作实施细则",
+                "url": "https://jyxb.tjnu.edu.cn/info/1134/5366.htm"
               },
               "end": "2026-11-30",
-              "kind": "materials"
+              "kind": "materials",
+              "note": "按寄出邮戳计算。"
             },
             {
               "label": "教育学学术学位第一批现场确认及综合考核",
@@ -23085,13 +23232,14 @@
               "end": "2026-11-27"
             },
             {
-              "label": "教育博士（学校课程与教学、教育领导与管理）第一批纸质及电子申请材料",
+              "label": "教育博士（学校课程与教学、教育领导与管理）第一批纸质申请材料寄出",
               "source": {
-                "title": "天津师范大学2027年教育博士专业学位研究生“申请-考核”制招生工作实施细则（学校课程与教学、教育领导与管理）",
-                "url": "https://jyxb.tjnu.edu.cn/__local/C/CD/85/EB6186B8AF73F998E361EA97710_F46CA418_74697.pdf"
+                "title": "天津师范大学2027年教育博士博士研究生申请考核制招生工作实施细则",
+                "url": "https://jyxb.tjnu.edu.cn/info/1134/5376.htm"
               },
               "end": "2026-11-30",
-              "kind": "materials"
+              "kind": "materials",
+              "note": "按寄出邮戳计算。"
             },
             {
               "label": "教育博士（学校课程与教学、教育领导与管理）第一批现场确认及综合考核",
@@ -23101,6 +23249,84 @@
               },
               "kind": "review",
               "note": "日期由教育学部另行通知。"
+            },
+            {
+              "label": "教育学学术学位第一批电子申请材料提交",
+              "source": {
+                "title": "天津师范大学2027年教育学博士研究生申请考核制招生工作实施细则",
+                "url": "https://jyxb.tjnu.edu.cn/info/1134/5366.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "按细则将材料扫描成一个 PDF 后通过指定渠道提交。"
+            },
+            {
+              "label": "教育学学术学位第一批报名考务费缴纳",
+              "source": {
+                "title": "天津师范大学2027年教育学博士研究生申请考核制招生工作实施细则",
+                "url": "https://jyxb.tjnu.edu.cn/info/1134/5366.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27",
+              "kind": "payment",
+              "note": "在研招网报名期间缴纳 140 元。"
+            },
+            {
+              "label": "教育学学术学位第一批复试费缴纳",
+              "source": {
+                "title": "天津师范大学2027年教育学博士研究生申请考核制招生工作实施细则",
+                "url": "https://jyxb.tjnu.edu.cn/info/1134/5366.htm"
+              },
+              "kind": "payment",
+              "note": "获综合考核资格的考生按通知缴纳 90 元。"
+            },
+            {
+              "label": "教育学学术学位第一批拟录取结果公示",
+              "source": {
+                "title": "天津师范大学2027年教育学博士研究生申请考核制招生工作实施细则",
+                "url": "https://jyxb.tjnu.edu.cn/info/1134/5366.htm"
+              },
+              "kind": "review",
+              "note": "学院网站公示 10 个工作日。"
+            },
+            {
+              "label": "教育博士（学校课程与教学、教育领导与管理）第一批电子申请材料提交",
+              "source": {
+                "title": "天津师范大学2027年教育博士博士研究生申请考核制招生工作实施细则",
+                "url": "https://jyxb.tjnu.edu.cn/info/1134/5376.htm"
+              },
+              "end": "2026-11-30",
+              "kind": "materials",
+              "note": "按细则将材料扫描成一个 PDF 后通过指定渠道提交。"
+            },
+            {
+              "label": "教育博士（学校课程与教学、教育领导与管理）第一批报名考务费缴纳",
+              "source": {
+                "title": "天津师范大学2027年教育博士博士研究生申请考核制招生工作实施细则",
+                "url": "https://jyxb.tjnu.edu.cn/info/1134/5376.htm"
+              },
+              "start": "2026-10-23",
+              "end": "2026-11-27",
+              "kind": "payment",
+              "note": "在研招网报名期间缴纳 140 元。"
+            },
+            {
+              "label": "教育博士（学校课程与教学、教育领导与管理）第一批复试费缴纳",
+              "source": {
+                "title": "天津师范大学2027年教育博士博士研究生申请考核制招生工作实施细则",
+                "url": "https://jyxb.tjnu.edu.cn/info/1134/5376.htm"
+              },
+              "kind": "payment",
+              "note": "获综合考核资格的考生按通知缴纳 90 元。"
+            },
+            {
+              "label": "教育博士（学校课程与教学、教育领导与管理）第一批拟录取结果公示",
+              "source": {
+                "title": "天津师范大学2027年教育博士博士研究生申请考核制招生工作实施细则",
+                "url": "https://jyxb.tjnu.edu.cn/info/1134/5376.htm"
+              },
+              "kind": "review",
+              "note": "学院网站公示 10 个工作日。"
             }
           ],
           "source": {
@@ -57472,6 +57698,36 @@
               },
               "kind": "system",
               "note": "查询报考单位的分组、资格材料和复试地点。学校统一安排见研究生院复试通知。"
+            },
+            {
+              "label": "秋季批次综合考核",
+              "source": {
+                "title": "大连理工大学环境学院2027年复试考核安排",
+                "url": "https://est.dlut.edu.cn/info/1025/15950.htm"
+              },
+              "start": "2026-12-08T13:00:00+08:00",
+              "kind": "review",
+              "note": "环境学院知渊楼。具体安排见学院通知。"
+            },
+            {
+              "label": "秋季批次思政考核表提交",
+              "source": {
+                "title": "大连理工大学环境学院2027年复试考核安排",
+                "url": "https://est.dlut.edu.cn/info/1025/15950.htm"
+              },
+              "end": "2026-12-03T17:00:00+08:00",
+              "kind": "materials",
+              "note": "通过博士网报系统提交。"
+            },
+            {
+              "label": "秋季批次心理测评",
+              "source": {
+                "title": "大连理工大学环境学院2027年复试考核安排",
+                "url": "https://est.dlut.edu.cn/info/1025/15950.htm"
+              },
+              "start": "2026-12-03T08:00:00+08:00",
+              "end": "2026-12-03T17:00:00+08:00",
+              "kind": "review"
             }
           ]
         },
@@ -57613,6 +57869,56 @@
               "end": "2026-12-14",
               "kind": "review",
               "note": "具体名单见学院原公告。"
+            },
+            {
+              "label": "秋季批次物理学复试面试",
+              "source": {
+                "title": "大连理工大学大连理工大学白俄罗斯国立大学联合学院2027年复试考核安排",
+                "url": "https://dbji.dlut.edu.cn/info/1005/14781.htm"
+              },
+              "start": "2026-12-07T08:30:00+08:00",
+              "kind": "review",
+              "note": "经管大楼 D263。"
+            },
+            {
+              "label": "秋季批次力学复试面试",
+              "source": {
+                "title": "大连理工大学大连理工大学白俄罗斯国立大学联合学院2027年复试考核安排",
+                "url": "https://dbji.dlut.edu.cn/info/1005/14781.htm"
+              },
+              "start": "2026-12-08T08:30:00+08:00",
+              "kind": "review",
+              "note": "经管大楼 D263。"
+            },
+            {
+              "label": "秋季批次经济系统分析与管理复试面试",
+              "source": {
+                "title": "大连理工大学大连理工大学白俄罗斯国立大学联合学院2027年复试考核安排",
+                "url": "https://dbji.dlut.edu.cn/info/1005/14781.htm"
+              },
+              "start": "2026-12-07T15:00:00+08:00",
+              "kind": "review",
+              "note": "经管大楼 D263。"
+            },
+            {
+              "label": "秋季批次思政考核表提交",
+              "source": {
+                "title": "大连理工大学大连理工大学白俄罗斯国立大学联合学院2027年复试考核安排",
+                "url": "https://dbji.dlut.edu.cn/info/1005/14781.htm"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "通过网报系统提交签字盖章版。"
+            },
+            {
+              "label": "秋季批次心理测评",
+              "source": {
+                "title": "大连理工大学大连理工大学白俄罗斯国立大学联合学院2027年复试考核安排",
+                "url": "https://dbji.dlut.edu.cn/info/1005/14781.htm"
+              },
+              "start": "2026-12-03T09:00:00+08:00",
+              "end": "2026-12-03T17:00:00+08:00",
+              "kind": "review"
             }
           ]
         },
@@ -58026,6 +58332,46 @@
               },
               "kind": "system",
               "note": "查询报考单位的分组、资格材料和复试地点。学校统一安排见研究生院复试通知。"
+            },
+            {
+              "label": "秋季批次综合考核",
+              "source": {
+                "title": "大连理工大学力学与航空航天学院2027年复试考核安排",
+                "url": "https://lihang.dlut.edu.cn/info/1050/32432.htm"
+              },
+              "start": "2026-12-06",
+              "kind": "review",
+              "note": "主校区 A 字楼。分组时点见学院通知。"
+            },
+            {
+              "label": "秋季批次思政考核表提交",
+              "source": {
+                "title": "大连理工大学力学与航空航天学院2027年复试考核安排",
+                "url": "https://lihang.dlut.edu.cn/info/1050/32432.htm"
+              },
+              "end": "2026-12-04T08:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次心理测评",
+              "source": {
+                "title": "大连理工大学力学与航空航天学院2027年复试考核安排",
+                "url": "https://lihang.dlut.edu.cn/info/1050/32432.htm"
+              },
+              "start": "2026-12-02T09:00:00+08:00",
+              "end": "2026-12-02T11:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次复试顺序抽签",
+              "source": {
+                "title": "大连理工大学力学与航空航天学院2027年复试考核安排",
+                "url": "https://lihang.dlut.edu.cn/info/1050/32432.htm"
+              },
+              "start": "2026-12-02T09:00:00+08:00",
+              "end": "2026-12-02T15:00:00+08:00",
+              "kind": "review",
+              "note": "在博士招生系统抽号。"
             }
           ]
         },
@@ -58065,6 +58411,47 @@
               },
               "kind": "system",
               "note": "查询报考单位的分组、资格材料和复试地点。学校统一安排见研究生院复试通知。"
+            },
+            {
+              "label": "秋季批次面试",
+              "source": {
+                "title": "大连理工大学船舶工程学院2027年复试考核安排",
+                "url": "https://naoe.dlut.edu.cn/info/1711/22502.htm"
+              },
+              "start": "2026-12-08T08:30:00+08:00",
+              "end": "2026-12-08T16:00:00+08:00",
+              "kind": "review",
+              "note": "A 字楼 101。"
+            },
+            {
+              "label": "秋季批次思政考核表提交",
+              "source": {
+                "title": "大连理工大学船舶工程学院2027年复试考核安排",
+                "url": "https://naoe.dlut.edu.cn/info/1711/22502.htm"
+              },
+              "end": "2026-12-02T17:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "秋季批次心理测评",
+              "source": {
+                "title": "大连理工大学船舶工程学院2027年复试考核安排",
+                "url": "https://naoe.dlut.edu.cn/info/1711/22502.htm"
+              },
+              "start": "2026-12-02T09:00:00+08:00",
+              "end": "2026-12-02T17:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "秋季批次复试顺序抽签",
+              "source": {
+                "title": "大连理工大学船舶工程学院2027年复试考核安排",
+                "url": "https://naoe.dlut.edu.cn/info/1711/22502.htm"
+              },
+              "start": "2026-12-07T08:00:00+08:00",
+              "end": "2026-12-07T10:00:00+08:00",
+              "kind": "review",
+              "note": "按学院通知在考生群内抽签。"
             }
           ]
         },
@@ -58411,6 +58798,37 @@
               },
               "kind": "system",
               "note": "查询报考单位的分组、资格材料和复试地点。学校统一安排见研究生院复试通知。"
+            },
+            {
+              "label": "秋季批次综合考核",
+              "source": {
+                "title": "大连理工大学人工智能学院2027年复试考核安排",
+                "url": "https://aihub.dlut.edu.cn/info/1024/5962.htm"
+              },
+              "start": "2026-12-07",
+              "end": "2026-12-08",
+              "kind": "review",
+              "note": "分组及具体场次见学院通知。"
+            },
+            {
+              "label": "秋季批次思政考核表提交",
+              "source": {
+                "title": "大连理工大学人工智能学院2027年复试考核安排",
+                "url": "https://aihub.dlut.edu.cn/info/1024/5962.htm"
+              },
+              "end": "2026-12-04T11:00:00+08:00",
+              "kind": "materials",
+              "note": "通过博士网报系统上传 PDF。"
+            },
+            {
+              "label": "秋季批次心理测评",
+              "source": {
+                "title": "大连理工大学人工智能学院2027年复试考核安排",
+                "url": "https://aihub.dlut.edu.cn/info/1024/5962.htm"
+              },
+              "start": "2026-12-04T09:00:00+08:00",
+              "end": "2026-12-04T11:00:00+08:00",
+              "kind": "review"
             }
           ]
         },
@@ -65451,14 +65869,14 @@
               "note": "该批仅面向地理学、中国语言文学、中国史、化学、生物学、智能药学。校级简章说明报名阶段暂不收取报名费。"
             },
             {
-              "label": "首批学院材料提交",
+              "label": "首批纸质申请材料送达",
               "source": {
-                "title": "江西师范大学地理与环境学院2027年博士研究生招生简章",
+                "title": "江西师范大学地理与环境学院2027年博士研究生招生简章（第一批次）",
                 "url": "https://dlxy.jxnu.edu.cn/_upload/article/files/92/47/1050fd9c4184b2bfa69892a097ee/e48abb26-10ea-4dd8-b062-68abaf537b50.pdf"
               },
               "end": "2026-12-22",
               "kind": "materials",
-              "note": "材料须在公告规定日期前寄达或送达。"
+              "note": "按院系简章用顺丰寄达或送达。"
             },
             {
               "label": "首批学院材料审核及综合考核",
@@ -65521,6 +65939,25 @@
               "end": "2027-06-20",
               "kind": "review",
               "note": "具体日期以研究生院公告为准。"
+            },
+            {
+              "label": "首批电子申请材料邮件提交",
+              "source": {
+                "title": "江西师范大学地理与环境学院2027年博士研究生招生简章（第一批次）",
+                "url": "https://dlxy.jxnu.edu.cn/_upload/article/files/92/47/1050fd9c4184b2bfa69892a097ee/e48abb26-10ea-4dd8-b062-68abaf537b50.pdf"
+              },
+              "end": "2026-12-22",
+              "kind": "materials",
+              "note": "按院系简章发至指定邮箱。"
+            },
+            {
+              "label": "首批拟录取名单公示",
+              "source": {
+                "title": "江西师范大学地理与环境学院2027年博士研究生招生简章（第一批次）",
+                "url": "https://dlxy.jxnu.edu.cn/_upload/article/files/92/47/1050fd9c4184b2bfa69892a097ee/e48abb26-10ea-4dd8-b062-68abaf537b50.pdf"
+              },
+              "kind": "review",
+              "note": "研究生院审核后公示，公示期不少于 7 个工作日。"
             }
           ],
           "source": {
@@ -65788,14 +66225,14 @@
               "note": "该批仅面向地理学、中国语言文学、中国史、化学、生物学、智能药学。校级简章说明报名阶段暂不收取报名费。"
             },
             {
-              "label": "首批学院材料提交",
+              "label": "首批纸质申请材料送达",
               "source": {
-                "title": "江西师范大学文学院2027年博士研究生招生简章",
+                "title": "江西师范大学文学院2027年博士研究生招生简章（第一批次）",
                 "url": "https://wxy.jxnu.edu.cn/_upload/article/files/ac/76/a46e8a3746af8bc22fe8ca413b27/3a3563c4-01b1-4a20-8c34-e18e3563d863.pdf"
               },
               "end": "2026-12-28",
               "kind": "materials",
-              "note": "材料须在公告规定日期前寄达或送达。 页面院系代码来自年度专业目录，首批通知表中代码有差异。报考时以研招网系统实际显示为准。"
+              "note": "按院系简章用顺丰寄达或送达。 院系代码以研招网实际显示为准。"
             },
             {
               "label": "首批学院材料审核及综合考核",
@@ -65858,6 +66295,25 @@
               "end": "2027-06-20",
               "kind": "review",
               "note": "具体日期以研究生院公告为准。"
+            },
+            {
+              "label": "首批电子申请材料邮件提交",
+              "source": {
+                "title": "江西师范大学文学院2027年博士研究生招生简章（第一批次）",
+                "url": "https://wxy.jxnu.edu.cn/_upload/article/files/ac/76/a46e8a3746af8bc22fe8ca413b27/3a3563c4-01b1-4a20-8c34-e18e3563d863.pdf"
+              },
+              "end": "2026-12-28",
+              "kind": "materials",
+              "note": "按院系简章发至指定邮箱。"
+            },
+            {
+              "label": "首批拟录取名单公示",
+              "source": {
+                "title": "江西师范大学文学院2027年博士研究生招生简章（第一批次）",
+                "url": "https://wxy.jxnu.edu.cn/_upload/article/files/ac/76/a46e8a3746af8bc22fe8ca413b27/3a3563c4-01b1-4a20-8c34-e18e3563d863.pdf"
+              },
+              "kind": "review",
+              "note": "研究生院审核后公示 7 个工作日。"
             }
           ],
           "source": {
@@ -65942,14 +66398,14 @@
               "note": "该批仅面向地理学、中国语言文学、中国史、化学、生物学、智能药学。校级简章说明报名阶段暂不收取报名费。"
             },
             {
-              "label": "首批学院材料提交",
+              "label": "首批纸质申请材料送达",
               "source": {
-                "title": "江西师范大学历史文化与旅游学院2027年博士研究生招生简章",
+                "title": "江西师范大学历史文化与旅游学院2027年博士研究生招生简章（第一批次）",
                 "url": "https://wlxy.jxnu.edu.cn/_upload/article/files/0e/00/543647734c0ab754b90fcd864eb1/b65dca31-362a-4586-86d4-4e95c2c4d629.pdf"
               },
               "end": "2026-12-28",
               "kind": "materials",
-              "note": "材料须在公告规定日期前寄达或送达。"
+              "note": "按院系简章用顺丰寄达或送达。"
             },
             {
               "label": "首批学院材料审核及综合考核",
@@ -66012,6 +66468,25 @@
               "end": "2027-06-20",
               "kind": "review",
               "note": "具体日期以研究生院公告为准。"
+            },
+            {
+              "label": "首批电子申请材料邮件提交",
+              "source": {
+                "title": "江西师范大学历史文化与旅游学院2027年博士研究生招生简章（第一批次）",
+                "url": "https://wlxy.jxnu.edu.cn/_upload/article/files/0e/00/543647734c0ab754b90fcd864eb1/b65dca31-362a-4586-86d4-4e95c2c4d629.pdf"
+              },
+              "end": "2026-12-28",
+              "kind": "materials",
+              "note": "按院系简章发至指定邮箱。"
+            },
+            {
+              "label": "首批拟录取名单公示",
+              "source": {
+                "title": "江西师范大学历史文化与旅游学院2027年博士研究生招生简章（第一批次）",
+                "url": "https://wlxy.jxnu.edu.cn/_upload/article/files/0e/00/543647734c0ab754b90fcd864eb1/b65dca31-362a-4586-86d4-4e95c2c4d629.pdf"
+              },
+              "kind": "review",
+              "note": "研究生院审核后公示 7 个工作日。"
             }
           ],
           "source": {
@@ -66250,14 +66725,14 @@
               "note": "该批仅面向地理学、中国语言文学、中国史、化学、生物学、智能药学。校级简章说明报名阶段暂不收取报名费。"
             },
             {
-              "label": "首批学院材料提交",
+              "label": "首批纸质申请材料送达",
               "source": {
-                "title": "江西师范大学生命科学学院2027年博士研究生招生简章",
+                "title": "江西师范大学生命科学学院2027年博士研究生招生简章（第一批次）",
                 "url": "https://yar.jxnu.edu.cn/_upload/article/files/0e/81/30e457cc46d986b934737d65aa54/af7c862b-8d36-401d-909f-fe817284e448.pdf"
               },
               "end": "2026-12-23",
               "kind": "materials",
-              "note": "材料须在公告规定日期前寄达或送达。"
+              "note": "按院系简章用顺丰寄达或送达。"
             },
             {
               "label": "首批学院材料审核及综合考核",
@@ -66320,6 +66795,25 @@
               "end": "2027-06-20",
               "kind": "review",
               "note": "具体日期以研究生院公告为准。"
+            },
+            {
+              "label": "首批电子申请材料邮件提交",
+              "source": {
+                "title": "江西师范大学生命科学学院2027年博士研究生招生简章（第一批次）",
+                "url": "https://yar.jxnu.edu.cn/_upload/article/files/0e/81/30e457cc46d986b934737d65aa54/af7c862b-8d36-401d-909f-fe817284e448.pdf"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "按院系简章发至指定邮箱。"
+            },
+            {
+              "label": "首批拟录取名单公示",
+              "source": {
+                "title": "江西师范大学生命科学学院2027年博士研究生招生简章（第一批次）",
+                "url": "https://yar.jxnu.edu.cn/_upload/article/files/0e/81/30e457cc46d986b934737d65aa54/af7c862b-8d36-401d-909f-fe817284e448.pdf"
+              },
+              "kind": "review",
+              "note": "研究生院审核后公示 7 个工作日。"
             }
           ],
           "source": {
@@ -66352,14 +66846,14 @@
               "note": "该批仅面向地理学、中国语言文学、中国史、化学、生物学、智能药学。校级简章说明报名阶段暂不收取报名费。"
             },
             {
-              "label": "首批学院材料提交",
+              "label": "首批纸质申请材料寄出",
               "source": {
-                "title": "江西师范大学药学院2027年博士研究生招生简章",
+                "title": "江西师范大学药学院2027年博士研究生招生简章（第一批次）",
                 "url": "https://pharm.jxnu.edu.cn/_upload/article/files/81/3c/ee18acf14020a8698db2873116f9/a5a22875-c276-4238-92d0-a5f226ba132e.pdf"
               },
               "end": "2026-12-24T17:00:00+08:00",
               "kind": "materials",
-              "note": "在截止时点前按学院要求用顺丰寄送纸质版并发送电子版。 页面院系代码来自年度专业目录，首批通知表中代码有差异。报考时以研招网系统实际显示为准。"
+              "note": "仅接收顺丰快递，按快递单记录的寄送时点计算。院系代码以研招网实际显示为准。"
             },
             {
               "label": "首批学院材料审核及综合考核",
@@ -66371,6 +66865,25 @@
               "kind": "review",
               "note": "学校原则上要求在 2027 年 1 月中旬前完成。各学院公布场次。",
               "tentative": true
+            },
+            {
+              "label": "首批电子申请材料邮件提交",
+              "source": {
+                "title": "江西师范大学药学院2027年博士研究生招生简章（第一批次）",
+                "url": "https://pharm.jxnu.edu.cn/_upload/article/files/81/3c/ee18acf14020a8698db2873116f9/a5a22875-c276-4238-92d0-a5f226ba132e.pdf"
+              },
+              "end": "2026-12-24T17:00:00+08:00",
+              "kind": "materials",
+              "note": "发至学院指定邮箱，以邮件接收记录为准。"
+            },
+            {
+              "label": "首批拟录取名单公示",
+              "source": {
+                "title": "江西师范大学药学院2027年博士研究生招生简章（第一批次）",
+                "url": "https://pharm.jxnu.edu.cn/_upload/article/files/81/3c/ee18acf14020a8698db2873116f9/a5a22875-c276-4238-92d0-a5f226ba132e.pdf"
+              },
+              "kind": "review",
+              "note": "研究生院审核后公示 7 个工作日。"
             }
           ],
           "source": {
