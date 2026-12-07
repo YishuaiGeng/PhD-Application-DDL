@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 295,
     "schoolsWithOfficialCandidates": 303,
     "currentListedDepartments": 3416,
-    "currentDepartmentsWithDates": 2942,
-    "confirmedRegistrationDeadlines": 3265,
+    "currentDepartmentsWithDates": 2952,
+    "confirmedRegistrationDeadlines": 3276,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -376,11 +376,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10080",
         "departmentCount": 10
       },
-      "siteCandidates": 13,
-      "sitesChecked": 23,
-      "verifiedSchoolTimeItems": 3,
+      "siteCandidates": 14,
+      "sitesChecked": 52,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 10,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 10,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367972.dhtml",
         "pagesChecked": 3
@@ -398,8 +398,10 @@
         "https://yjs.hebut.edu.cn/docs/2026-11/c6086bf3f0424539a5de57efa6a0d883.pdf",
         "https://yjs.hebut.edu.cn/zsgz/bsyjszszl/zsml1/6a38eea3336943a8bc85644ddd5310c7.htm",
         "https://yjs.hebut.edu.cn/zsgz/zsgztzgg/2800ec1498064da697a731bfd2a145c9.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://yjs.hebut.edu.cn/zsgz/zsgztzgg/f1c684d368ac4500b16e86c3d06f5bc0.htm"
+      ],
+      "reviewNote": "按当年十个学院的目录确认硕博连读专业，补录统一博士网报和材料报送安排。经济管理学院目录另明确列出管理科学与工程及工商管理学的直博名额，已关联研招网志愿填报时段。"
     },
     {
       "slug": "cn-42",
@@ -471,7 +473,7 @@
         "departmentCount": 28
       },
       "siteCandidates": 19,
-      "sitesChecked": 31,
+      "sitesChecked": 196,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 15,
       "departmentsWithDates": 15,
@@ -499,7 +501,8 @@
         "http://xinwen.hnu.edu.cn/info/1212/9061.htm",
         "http://xinwen.hnu.edu.cn/info/1242/9053.htm",
         "https://eeit.hnu.edu.cn/info/1184/11049.htm"
-      ]
+      ],
+      "reviewNote": "按校级通知与 15 个院系的直博相关公告关联全国正式志愿填报时段，各院系的具体预报名、材料、复试及独立轮次照原公告。"
     },
     {
       "slug": "cn-45",
@@ -2845,7 +2848,7 @@
         "departmentCount": 42
       },
       "siteCandidates": 19,
-      "sitesChecked": 29,
+      "sitesChecked": 83,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 17,
       "departmentsWithDates": 16,
@@ -2873,7 +2876,8 @@
         "https://gszs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1680431565&wbfileid=15646372",
         "https://www.gzlab.ac.cn/recruit/52.html",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "依据学校推免通知及 16 个院系直博细则关联研招网全国正式志愿时段。广州实验室联合培养专项沿用独立项目通知，实际志愿入口待核实。"
     },
     {
       "slug": "cn-128",
@@ -9570,8 +9574,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11415",
         "departmentCount": 15
       },
-      "siteCandidates": 18,
-      "sitesChecked": 22,
+      "siteCandidates": 19,
+      "sitesChecked": 122,
       "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 16,
       "departmentsWithDates": 16,
@@ -9597,8 +9601,10 @@
         "https://ss.cugb.edu.cn/upload/resources/file/2026/12/04/321053.pdf",
         "https://swre.cugb.edu.cn/upload/resources/file/2026/12/01/320900.docx",
         "https://yz.chsi.com.cn/tm/",
-        "https://zrwh.cugb.edu.cn/upload/resources/file/2026/12/02/320956.pdf"
-      ]
+        "https://zrwh.cugb.edu.cn/upload/resources/file/2026/12/02/320956.pdf",
+        "https://sos.cugb.edu.cn/c/2026-12-02/863587.shtml"
+      ],
+      "reviewNote": "对照当年博士目录及学校本科直博接收范围，补录 16 个招生单位的研招网全国志愿时段。海洋学院另用当年细则核实申请考核及电子材料日期，纸质原件提交时间和地点由学院群通知。"
     },
     {
       "slug": "cn-831",
