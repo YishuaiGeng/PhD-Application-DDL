@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 307,
-    "schoolsWithCurrentDates": 304,
-    "schoolsWithOfficialCandidates": 311,
-    "currentListedDepartments": 3679,
-    "currentDepartmentsWithDates": 3438,
-    "confirmedRegistrationDeadlines": 3882,
+    "schoolsWithCurrentRecords": 308,
+    "schoolsWithCurrentDates": 305,
+    "schoolsWithOfficialCandidates": 312,
+    "currentListedDepartments": 3685,
+    "currentDepartmentsWithDates": 3443,
+    "confirmedRegistrationDeadlines": 3916,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -25,10 +25,10 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10005",
         "departmentCount": 13
       },
-      "siteCandidates": 21,
-      "sitesChecked": 32,
+      "siteCandidates": 23,
+      "sitesChecked": 34,
       "verifiedSchoolTimeItems": 14,
-      "verifiedCurrentDepartments": 14,
+      "verifiedCurrentDepartments": 15,
       "departmentsWithDates": 14,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367882.dhtml",
@@ -55,9 +55,11 @@
         "https://yz.chsi.com.cn/tm/",
         "https://yanzhao.bjut.edu.cn/info/1709/18221.htm",
         "https://yanzhao.bjut.edu.cn/info/1709/18222.htm",
-        "https://yanzhao.bjut.edu.cn/info/1709/18225.htm"
+        "https://yanzhao.bjut.edu.cn/info/1709/18225.htm",
+        "https://yanzhao.bjut.edu.cn/info/1710/18223.htm",
+        "https://yanzhao.bjut.edu.cn/info/1710/18224.htm"
       ],
-      "reviewNote": "校级章程明确学术、工程专业以及少数民族骨干工程专博的首批系统开放时间。具体学院截止日期待学院细则公布。"
+      "reviewNote": "校级章程明确学术、工程专业以及少数民族骨干工程专博的首批系统开放时间。具体学院截止日期待学院细则公布。 已核对全日制学博 15 个招生单位和全日制工程类专博 5 个招生单位。补录经济与管理学院，其他实际报名及考核时间待学院公布。"
     },
     {
       "slug": "cn-31",
@@ -1483,9 +1485,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10247",
         "departmentCount": 27
       },
-      "siteCandidates": 15,
-      "sitesChecked": 23,
-      "verifiedSchoolTimeItems": 14,
+      "siteCandidates": 21,
+      "sitesChecked": 29,
+      "verifiedSchoolTimeItems": 24,
       "verifiedCurrentDepartments": 30,
       "departmentsWithDates": 30,
       "candidateSourceUrls": [
@@ -1503,13 +1505,19 @@
         "https://yz.tongji.edu.cn/__local/5/17/AA/DCA9D42212216E757C402CF1A76_45B95D5E_18098.pdf",
         "https://yz.tongji.edu.cn/info/1011/4291.htm",
         "https://yz.tongji.edu.cn/info/1017/4298.htm",
-        "https://yz.tongji.edu.cn/info/1017/4299.htm"
+        "https://yz.tongji.edu.cn/info/1017/4299.htm",
+        "https://yz.tongji.edu.cn/__local/5/AF/4E/E866D199F597F523538CCAD0362_A0FB03E6_20D33.pdf",
+        "https://yz.tongji.edu.cn/__local/5/DD/F2/8474E3F2E7A05A69188A7E5F59B_BD5659D8_46139.pdf",
+        "https://yz.tongji.edu.cn/__local/8/31/1E/A1CA8281DBA761FB72894A4B1CD_93D8BF43_2C7DA.pdf",
+        "https://yz.tongji.edu.cn/info/1017/4295.htm",
+        "https://yz.tongji.edu.cn/info/1017/4296.htm",
+        "https://yz.tongji.edu.cn/info/1017/4297.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368128.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "复核外国语学院及区域国别学交叉学科、口腔医学院、法学院、设计创意学院本年度独立细则。法学院材料审核结果月份的落款年份与网报阶段冲突，保留原文并标待核。 补核普通招考网报公告、12 个非全日制工程博士招生单位以及 6 个南科大联培招生学院。联培电子材料时限按报考结束后 3 日列示。"
+      "reviewNote": "复核外国语学院及区域国别学交叉学科、口腔医学院、法学院、设计创意学院本年度独立细则。法学院材料审核结果月份的落款年份与网报阶段冲突，保留原文并标待核。 补核普通招考网报公告、12 个非全日制工程博士招生单位以及 6 个南科大联培招生学院。联培电子材料时限按报考结束后 3 日列示。 补录三个博士专项。研招网骨干计划资格申请与外语初试日期已录，专职辅导员思政专项按目录关联至 9 个学院。"
     },
     {
       "slug": "cn-74",
@@ -2440,23 +2448,26 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10559",
         "departmentCount": 23
       },
-      "siteCandidates": 6,
-      "sitesChecked": 23,
-      "verifiedSchoolTimeItems": 16,
-      "verifiedCurrentDepartments": 22,
-      "departmentsWithDates": 22,
+      "siteCandidates": 8,
+      "sitesChecked": 25,
+      "verifiedSchoolTimeItems": 22,
+      "verifiedCurrentDepartments": 24,
+      "departmentsWithDates": 24,
       "candidateSourceUrls": [
         "http://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
         "https://yz.jnu.edu.cn/2026/1103/c33031a865958/page.htm",
         "https://yz.jnu.edu.cn/2026/1103/c33045a865959/page.htm",
         "https://yz.jnu.edu.cn/2026/1103/c652a865975/page.htm",
         "https://yz.jnu.edu.cn/_upload/article/files/09/e7/7b0c69144df5ae09c1cefb5da0f9/3b27e2b0-910d-4ba4-843b-b4d10ca988fc.pdf",
-        "https://ms.jnu.edu.cn/2026/0812/c13218a861680/page.htm"
+        "https://ms.jnu.edu.cn/2026/0812/c13218a861680/page.htm",
+        "https://yz.jnu.edu.cn/2026/1207/c33355a868560/page.htm",
+        "https://yz.jnu.edu.cn/2026/1208/c45035a868612/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368414.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "核实境内目录的 23 个招生单位和 12 月 8 日至 1 月 5 日的报名。014 按境内目录列为基础医学与公共卫生学院，并保留港澳台侨及来华留学批次已核记录。国际学院的当年记录适用于来华留学博士。"
     },
     {
       "slug": "cn-107",
@@ -6315,17 +6326,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10856",
         "departmentCount": 1
       },
-      "siteCandidates": 0,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 9,
+      "verifiedSchoolTimeItems": 8,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-677369.dhtml",
         "pagesChecked": 3
       },
       "schoolAdmissionsIndex": "https://ge.sues.edu.cn/bszsxx/list.htm",
-      "reviewNote": "复核校方博士招生栏目，可见 2026 年招生简章或专业目录。2027 年考生报名及院系日程待学校公告核实。"
+      "candidateSourceUrls": [
+        "https://ge.sues.edu.cn/9e/fb/c26716a302843/page.htm",
+        "https://ge.sues.edu.cn/bszsxx/list.htm"
+      ],
+      "reviewNote": "校方确认机械工程博士学位授权及 2027 年招生，已录入机械与汽车工程学院招生时间。院系代码以研招网目录核对。"
     },
     {
       "slug": "cn-309",
@@ -10476,11 +10491,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10107",
         "departmentCount": 5
       },
-      "siteCandidates": 9,
-      "sitesChecked": 18,
-      "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 5,
-      "departmentsWithDates": 5,
+      "siteCandidates": 18,
+      "sitesChecked": 27,
+      "verifiedSchoolTimeItems": 11,
+      "verifiedCurrentDepartments": 7,
+      "departmentsWithDates": 7,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367983.dhtml",
         "pagesChecked": 3
@@ -10494,9 +10509,18 @@
         "https://jxxynew.stdu.edu.cn/xygk/xyjj",
         "https://lxxnew.stdu.edu.cn/2008-09-18-15-14-37/11.html",
         "https://tmxy.stdu.edu.cn/shows/26/49.html",
-        "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10107"
+        "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10107",
+        "https://yjs.stdu.edu.cn/enrollment/phd-admission/enrollment-notifications/4002-2026012080005",
+        "https://yjs.stdu.edu.cn/images/%E5%8D%9A%E5%A3%AB%E6%8B%9B%E7%94%9F/2026/1shi%20jia%20zhuang%20tie%20dao%20da%20xue2027nian%20bo%20shi%20yan%20jiu%20sheng%20zhao%20sheng%20zhang%20cheng-fa%20bu%20gao.pdf",
+        "https://yjs.stdu.edu.cn/images/%E5%8D%9A%E5%A3%AB%E6%8B%9B%E7%94%9F/2026/yuanxishishixize/201%20tu%20mu%20gong%20cheng%20xue%20yuan%20bo%20shi%20zhao%20sheng%20shi%20shi%20xi%20ze-2027.pdf",
+        "https://yjs.stdu.edu.cn/images/%E5%8D%9A%E5%A3%AB%E6%8B%9B%E7%94%9F/2026/yuanxishishixize/202%20ji%20xie%20gong%20cheng%20xue%20yuan%20bo%20shi%20zhao%20sheng%20shi%20shi%20xi%20ze-2007.pdf",
+        "https://yjs.stdu.edu.cn/images/%E5%8D%9A%E5%A3%AB%E6%8B%9B%E7%94%9F/2026/yuanxishishixize/203%20guan%20li%20xue%20yuan%20bo%20shi%20zhao%20sheng%20shi%20shi%20xi%20ze-2027.pdf",
+        "https://yjs.stdu.edu.cn/images/%E5%8D%9A%E5%A3%AB%E6%8B%9B%E7%94%9F/2026/yuanxishishixize/206%20jiao%20tong%20yun%20shu%20xue%20yuan%20bo%20shi%20zhao%20sheng%20shi%20shi%20xi%20ze-2027.pdf",
+        "https://yjs.stdu.edu.cn/images/%E5%8D%9A%E5%A3%AB%E6%8B%9B%E7%94%9F/2026/yuanxishishixize/211an%20quan%20gong%20cheng%20yu%20ying%20ji%20guan%20li%20xue%20yuan%20bo%20shi%20zhao%20sheng%20shi%20shi%20xi%20ze-2027.pdf",
+        "https://yjs.stdu.edu.cn/images/%E5%8D%9A%E5%A3%AB%E6%8B%9B%E7%94%9F/2026/yuanxishishixize/261gong%20cheng%20li%20xue%20xi%20bo%20shi%20zhao%20sheng%20shi%20shi%20xi%20ze-2007.pdf",
+        "https://yjs.stdu.edu.cn/images/%E5%8D%9A%E5%A3%AB%E6%8B%9B%E7%94%9F/2026/yuanxishishixize/402%20da%20xing%20suo%20bo%20shi%20zhao%20sheng%20shi%20shi%20xi%20ze-2027.pdf"
       ],
-      "reviewNote": "核对 2027 年直博专业目录、校级报名办法及 5 个院系官网的学科归属。院系代码参照研招网 2026 年目录，志愿日期为校级统一时段。各院系独立复试日期及其他博士招生方式的目录待核实。"
+      "reviewNote": "核对 2027 年直博专业目录、校级报名办法及 5 个院系官网的学科归属。院系代码参照研招网 2026 年目录，志愿日期为校级统一时段。各院系独立复试日期及其他博士招生方式的目录待核实。 核对章程和 7 个院系实施细则，补录研招网报名、分类型缴费、材料和考核节点。电子材料上传的网页置顶提示与章程正文时限表述并列保留。"
     },
     {
       "slug": "cn-622",
@@ -11108,9 +11132,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10392",
         "departmentCount": 14
       },
-      "siteCandidates": 18,
-      "sitesChecked": 31,
-      "verifiedSchoolTimeItems": 8,
+      "siteCandidates": 19,
+      "sitesChecked": 32,
+      "verifiedSchoolTimeItems": 9,
       "verifiedCurrentDepartments": 14,
       "departmentsWithDates": 14,
       "chsiProfile": {
@@ -11135,10 +11159,11 @@
         "https://yxy.fjmu.edu.cn/2026/1109/c2837a221311/page.htm",
         "https://www.fjkqyy.com/show/7832.html",
         "https://yjsy.fjmu.edu.cn/2026/1204/c2438a222634/page.htm",
-        "https://yjsy.fjmu.edu.cn/_upload/article/files/6e/65/708425194781b139c54d5ef9de9d/5a37d77a-68f9-4c01-b5c9-8233328b848a.pdf"
+        "https://yjsy.fjmu.edu.cn/_upload/article/files/6e/65/708425194781b139c54d5ef9de9d/5a37d77a-68f9-4c01-b5c9-8233328b848a.pdf",
+        "https://yjsy.fjmu.edu.cn/2026/1208/c2438a223071/page.htm"
       ],
       "schoolAdmissionsIndex": "https://yjsy.fjmu.edu.cn/2438/list.htm",
-      "reviewNote": "按研究生院 12 月 4 日公告复核全日制 14 个招生单位和入围名单公示时间。口腔医学院已录入 12 月 8 日 18:00 的幻灯片提交、9 日技能考核和 10 日面试。其他面试小组具体场次按院校通知。 将入围名单按院系代码对应至公告所列 14 个招生单位，核实各单位的入围公示，名单共 597 条。"
+      "reviewNote": "按研究生院 12 月 4 日公告复核全日制 14 个招生单位和入围名单公示时间。口腔医学院已录入 12 月 8 日 18:00 的幻灯片提交、9 日技能考核和 10 日面试。其他面试小组具体场次按院校通知。 将入围名单按院系代码对应至公告所列 14 个招生单位，核实各单位的入围公示，名单共 597 条。 核对协和临床医学院外科学专业学位递补公示时间，原定面试时间继续执行。"
     },
     {
       "slug": "cn-1021",
