@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 311,
     "currentListedDepartments": 3679,
     "currentDepartmentsWithDates": 3438,
-    "confirmedRegistrationDeadlines": 3869,
+    "confirmedRegistrationDeadlines": 3882,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -67,8 +67,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10001",
         "departmentCount": 65
       },
-      "siteCandidates": 33,
-      "sitesChecked": 57,
+      "siteCandidates": 34,
+      "sitesChecked": 58,
       "verifiedSchoolTimeItems": 9,
       "verifiedCurrentDepartments": 41,
       "departmentsWithDates": 41,
@@ -109,9 +109,10 @@
         "https://sjc.pku.edu.cn/info/1038/15493.htm",
         "https://sjc.pku.edu.cn/info/1038/15503.htm",
         "https://www.history.pku.edu.cn/zsjx/zs/4290b1ff60354a27bb27663f14f1c052.htm",
-        "https://www.law.pku.edu.cn/xwzx/ggtz/zsjx/ea686e194140400a91e8571133a89932.htm"
+        "https://www.law.pku.edu.cn/xwzx/ggtz/zsjx/ea686e194140400a91e8571133a89932.htm",
+        "https://www.aais.pku.edu.cn/info/1350/20771.htm"
       ],
-      "reviewNote": "依据 16 个院系独立简章补录报名和材料截止，单独核实法学院、历史学系、新闻与传播学院、先进制造与机器人学院及新媒体研究院的提前网报截止。软件与微电子学院按项目列出材料寄达日期和有明示的时刻。 补录前沿交叉学科研究院与北京脑所联培直博。院方和研究所公布的校内网报最后时刻不一致，采用北大院方公告的 9 月 8 日 10:00，并注明研究所原文。 依校本部当年博士专业目录确认41个招生院系，其中38个同时见推免直博目录，补录校本部推免与申请考核流程。新增历史学系和新闻与传播学院具体复试时点、法学院非全日制法律博士及深圳研究生院两个联培项目时间。医学部另有独立招生记录。"
+      "reviewNote": "依据 16 个院系独立简章补录报名和材料截止，单独核实法学院、历史学系、新闻与传播学院、先进制造与机器人学院及新媒体研究院的提前网报截止。软件与微电子学院按项目列出材料寄达日期和有明示的时刻。 补录前沿交叉学科研究院与北京脑所联培直博。院方和研究所公布的校内网报最后时刻不一致，采用北大院方公告的 9 月 8 日 10:00，并注明研究所原文。 依校本部当年博士专业目录确认41个招生院系，其中38个同时见推免直博目录，补录校本部推免与申请考核流程。新增历史学系和新闻与传播学院具体复试时点、法学院非全日制法律博士及深圳研究生院两个联培项目时间。医学部另有独立招生记录。 补核前沿交叉学科研究院医学+X项目的报名、缴费和纸质材料送达时限，及复试预告和公示规则。"
     },
     {
       "slug": "cn-32",
@@ -1482,9 +1483,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10247",
         "departmentCount": 27
       },
-      "siteCandidates": 9,
-      "sitesChecked": 17,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 15,
+      "sitesChecked": 23,
+      "verifiedSchoolTimeItems": 14,
       "verifiedCurrentDepartments": 30,
       "departmentsWithDates": 30,
       "candidateSourceUrls": [
@@ -1496,13 +1497,19 @@
         "https://sfs.tongji.edu.cn/info/1009/4845.htm",
         "https://sfs.tongji.edu.cn/info/1009/4846.htm",
         "https://tjdi.tongji.edu.cn/NewsDetail.do?ID=6024",
-        "https://yz.tongji.edu.cn/info/1011/4279.htm"
+        "https://yz.tongji.edu.cn/info/1011/4279.htm",
+        "https://yz.tongji.edu.cn/__local/1/BB/1A/726E61A1D12656C0639ABE4F319_DAD245CF_42AD2.pdf",
+        "https://yz.tongji.edu.cn/__local/2/19/A2/017D86513B6359F4050F2079264_F4560530_390FF.pdf",
+        "https://yz.tongji.edu.cn/__local/5/17/AA/DCA9D42212216E757C402CF1A76_45B95D5E_18098.pdf",
+        "https://yz.tongji.edu.cn/info/1011/4291.htm",
+        "https://yz.tongji.edu.cn/info/1017/4298.htm",
+        "https://yz.tongji.edu.cn/info/1017/4299.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368128.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "复核外国语学院及区域国别学交叉学科、口腔医学院、法学院、设计创意学院本年度独立细则。法学院材料审核结果月份的落款年份与网报阶段冲突，保留原文并标待核。"
+      "reviewNote": "复核外国语学院及区域国别学交叉学科、口腔医学院、法学院、设计创意学院本年度独立细则。法学院材料审核结果月份的落款年份与网报阶段冲突，保留原文并标待核。 补核普通招考网报公告、12 个非全日制工程博士招生单位以及 6 个南科大联培招生学院。联培电子材料时限按报考结束后 3 日列示。"
     },
     {
       "slug": "cn-74",
@@ -2308,9 +2315,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10558",
         "departmentCount": 76
       },
-      "siteCandidates": 76,
-      "sitesChecked": 94,
-      "verifiedSchoolTimeItems": 7,
+      "siteCandidates": 79,
+      "sitesChecked": 97,
+      "verifiedSchoolTimeItems": 9,
       "verifiedCurrentDepartments": 76,
       "departmentsWithDates": 73,
       "candidateSourceUrls": [
@@ -2389,13 +2396,16 @@
         "https://mse.sysu.edu.cn/article/3834",
         "https://sph.sysu.edu.cn/article/3222",
         "https://www.sysu8h.com.cn/article/11507",
-        "https://www.sysush.com/content/b59467e9-f5ef-4594-bf5b-a81f8f842297"
+        "https://www.sysush.com/content/b59467e9-f5ef-4594-bf5b-a81f8f842297",
+        "https://graduate.sysu.edu.cn/zsw/article/545",
+        "https://graduate.sysu.edu.cn/zsw/article/554",
+        "https://graduate.sysu.edu.cn/zsw/sites/default/files/2026-11/%E5%B0%91%E6%95%B0%E6%B0%91%E6%97%8F%E9%AB%98%E5%B1%82%E6%AC%A1%E9%AA%A8%E5%B9%B2%E4%BA%BA%E6%89%8D%E8%AE%A1%E5%88%92%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E4%B8%93%E4%B8%9A.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368411.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "按研招办汇总复核 63 个招生单位的当年纸质材料节点，保留邮寄或送达口径、专业范围和精确时刻。修订大气科学学院网报起始时刻，并补录鹏城国家实验室、大湾区大学、广州国家实验室三项联培专项。 复核岭南学院考核日程和材料学院实施办法，补录公共卫生学院学术学位以及思政骨干在职专项。逐份核对代码 590 的校区和医院简章，深圳校区原件为 12 月 23 日前提交，第七和第八医院纸质材料均为 12 月 20 日前提交。"
+      "reviewNote": "按研招办汇总复核 63 个招生单位的当年纸质材料节点，保留邮寄或送达口径、专业范围和精确时刻。修订大气科学学院网报起始时刻，并补录鹏城国家实验室、大湾区大学、广州国家实验室三项联培专项。 复核岭南学院考核日程和材料学院实施办法，补录公共卫生学院学术学位以及思政骨干在职专项。逐份核对代码 590 的校区和医院简章，深圳校区原件为 12 月 23 日前提交，第七和第八医院纸质材料均为 12 月 20 日前提交。 补录少数民族骨干计划的资格确认与报考规则，按目录标注普通计划、定向广西医学及定向南疆教师专项对应招生单位。"
     },
     {
       "slug": "cn-105",
@@ -3149,8 +3159,8 @@
         "departmentCount": 16
       },
       "siteCandidates": 16,
-      "sitesChecked": 27,
-      "verifiedSchoolTimeItems": 8,
+      "sitesChecked": 32,
+      "verifiedSchoolTimeItems": 14,
       "verifiedCurrentDepartments": 16,
       "departmentsWithDates": 16,
       "candidateSourceUrls": [
@@ -3163,13 +3173,18 @@
         "http://yzb.hrbeu.edu.cn/2026/1111/c3275a353770/page.htm",
         "http://yzb.hrbeu.edu.cn/2026/1111/c3275a353773/page.htm",
         "http://yzb.hrbeu.edu.cn/_upload/article/files/dd/9b/af011a8a48f681473027bfb1e4d5/cf50407f-e471-40f3-a219-19a525038e07.pdf",
-        "https://yzb.hrbeu.edu.cn/_upload/article/files/69/ec/49e12695466cab765c3b2c8dc491/5facc847-34f6-47f5-9642-d299725db0ea.pdf"
+        "https://yzb.hrbeu.edu.cn/_upload/article/files/69/ec/49e12695466cab765c3b2c8dc491/5facc847-34f6-47f5-9642-d299725db0ea.pdf",
+        "http://yzb.hrbeu.edu.cn/2026/1112/c3275a353810/page.htm",
+        "http://yzb.hrbeu.edu.cn/2026/1116/c3275a353903/page.htm",
+        "http://yzb.hrbeu.edu.cn/_upload/article/files/c5/f9/cb0940784effaa32359a131597c7/81701b58-4b73-4ac5-95a4-3ab6a6c60185.pdf",
+        "http://yzb.hrbeu.edu.cn/_upload/article/files/c5/f9/cb0940784effaa32359a131597c7/98c0272c-4436-4a65-bf74-55e4bb318a99.pdf",
+        "http://yzb.hrbeu.edu.cn/_upload/article/files/c5/f9/cb0940784effaa32359a131597c7/ead46433-293b-43ce-8a53-a8b997736142.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368091.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "以 2027 年学术学位目录核实 16 个院系，并关联秋季申请考核和硕博连读的统一报名、材料及考核窗口。各单位独立复试场次仍待核实。"
+      "reviewNote": "以 2027 年学术学位目录核实 16 个院系，并关联秋季申请考核和硕博连读的统一报名、材料及考核窗口。各单位独立复试场次仍待核实。 补录优秀生源快响行动，以及军事科学院联培、南海研究院海南和学科突破先导三个专项的报考规则。海南专项按简章关联至四个依托学院。"
     },
     {
       "slug": "cn-125",
@@ -4030,9 +4045,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10336",
         "departmentCount": 9
       },
-      "siteCandidates": 7,
-      "sitesChecked": 19,
-      "verifiedSchoolTimeItems": 12,
+      "siteCandidates": 10,
+      "sitesChecked": 22,
+      "verifiedSchoolTimeItems": 13,
       "verifiedCurrentDepartments": 10,
       "departmentsWithDates": 10,
       "candidateSourceUrls": [
@@ -4042,13 +4057,16 @@
         "https://www.lingboyan.com/academicinfo-2-6459",
         "https://yz.chsi.com.cn/tm/",
         "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
-        "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm"
+        "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+        "https://grs.hdu.edu.cn/2026/1208/c13499a303584/page.htm",
+        "https://grs.hdu.edu.cn/2026/1208/c13500a303583/page.htm",
+        "https://grs.hdu.edu.cn/_upload/article/files/fb/44/0e147a31447c98e834c58e7ecdfb/dd67a7cd-10fb-463f-883f-5d0111096ef0.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368219.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "学校官网章程与当年直博专业目录确认 8 个本科直博招生单位。已录入研招网注册、全国志愿填报时段及校级复试工作节点。学院独立复试日程及普通招考日程待核查。 核实学术和专业学位章程的首批网报时段。校级章程列出 10 个学术学位和 6 个专业学位招生单位，合计 10 个。"
+      "reviewNote": "学校官网章程与当年直博专业目录确认 8 个本科直博招生单位。已录入研招网注册、全国志愿填报时段及校级复试工作节点。学院独立复试日程及普通招考日程待核查。 核实学术和专业学位章程的首批网报时段。校级章程列出 10 个学术学位和 6 个专业学位招生单位，合计 10 个。 补录首批报名缴费金额及截止日、纸质材料要求、1 月复试录取预告，并核实都柏林电子信息工程国际学院中外合作项目流程。"
     },
     {
       "slug": "cn-160",
@@ -11449,8 +11467,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=14430",
         "departmentCount": 138
       },
-      "siteCandidates": 199,
-      "sitesChecked": 529,
+      "siteCandidates": 200,
+      "sitesChecked": 530,
       "verifiedSchoolTimeItems": 11,
       "verifiedCurrentDepartments": 139,
       "departmentsWithDates": 139,
@@ -11653,13 +11671,14 @@
         "http://scce.ucas.ac.cn/index.php/zh-CN/2014-07-17-06-23-36/bszs/zsjz/3757-2027",
         "https://www.ynao.cas.cn/yjsjy/jydt/zs/202612/t20261206_8321862.html",
         "http://www.sioc.ac.cn/zs/202610/t20261019_8293685.html",
-        "http://www.sioc.ac.cn/zs/202611/t20261130_8317934.html"
+        "http://www.sioc.ac.cn/zs/202611/t20261130_8317934.html",
+        "https://www.kiz.ac.cn/yjsjy/zsgz/bszs/202611/t20261117_8310173.html"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367929.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "对照国科大全部 7 页 2027 年博士招生目录和 6 页直博目录，分别核实 139 和 120 个培养单位。补录 84 个单位的校级秋季网报系统开放时段和 119 个单位的直博全国志愿时段。单位提前截止以本单位公告为准。另核实云南天文台等 6 个单位的秋季报名及相关材料要求，以及电子电气与通信工程学院春季转博考核。 核实上海有机化学研究所春季硕博连读转博网报、书面材料及拟录取公示起止日。"
+      "reviewNote": "对照国科大全部 7 页 2027 年博士招生目录和 6 页直博目录，分别核实 139 和 120 个培养单位。补录 84 个单位的校级秋季网报系统开放时段和 119 个单位的直博全国志愿时段。单位提前截止以本单位公告为准。另核实云南天文台等 6 个单位的秋季报名及相关材料要求，以及电子电气与通信工程学院春季转博考核。 核实上海有机化学研究所春季硕博连读转博网报、书面材料及拟录取公示起止日。 核实昆明动物研究所春季入学硕博连读转博拟录取名单公布日期。"
     },
     {
       "slug": "cn-3151",
