@@ -51611,39 +51611,63 @@
             {
               "label": "普通招考及硕博连读院系批次报名",
               "source": {
-                "title": "关于重庆大学2027年博士研究生网上报名的公告",
-                "url": "https://yz.cqu.edu.cn/news/2026-11/2613.html",
+                "title": "重庆大学微电子与通信工程学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2612.html",
                 "publishedAt": "2026-11-27"
               },
-              "note": "学院按需要发布各批次报名通知。专项计划时间和要求见专项通知。"
+              "note": "学院在校内系统开放期间分批报名，每批开始前约 5 天在学院网站公布。"
             },
             {
               "label": "普通招考及硕博连读报名材料上传",
               "source": {
-                "title": "关于重庆大学2027年博士研究生网上报名的公告",
-                "url": "https://yz.cqu.edu.cn/news/2026-11/2613.html",
+                "title": "重庆大学微电子与通信工程学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2612.html",
                 "publishedAt": "2026-11-27"
               },
               "kind": "materials",
-              "note": "依学院的报名时限，将基本材料与学术申请材料分别整理为 PDF，在报名系统上传。"
+              "note": "按申请批次上传基本材料、英语水平证明及科研成果清单，代表作最多 5 篇。"
             },
             {
               "label": "博士考核前报名费缴纳",
               "source": {
-                "title": "重庆大学2027年博士研究生招生章程及分学院专业目录",
-                "url": "https://yz.cqu.edu.cn/bszyml/2027/index.html"
+                "title": "重庆大学微电子与通信工程学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2612.html",
+                "publishedAt": "2026-11-27"
               },
               "kind": "payment",
-              "note": "按章程在考核前缴纳 200 元，方式及时间见学院通知。"
+              "note": "各批次考核前按学院通知缴纳 200 元。"
             },
             {
               "label": "博士院系分批考核",
               "source": {
-                "title": "重庆大学2027年博士研究生招生章程及分学院专业目录",
-                "url": "https://yz.cqu.edu.cn/bszyml/2027/index.html"
+                "title": "重庆大学微电子与通信工程学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2612.html",
+                "publishedAt": "2026-11-27"
               },
               "kind": "review",
-              "note": "具体场次、地点与形式以报考院系公布为准。"
+              "note": "面试前按学院公告缴费，具体场次及地点见批次通知。"
+            },
+            {
+              "label": "普通招考及硕博连读成绩公示",
+              "source": {
+                "title": "重庆大学微电子与通信工程学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2612.html",
+                "publishedAt": "2026-11-27"
+              },
+              "kind": "review",
+              "note": "成绩公示至少 3 日，变动部分另行公示 3 日。"
+            },
+            {
+              "label": "普通招考及硕博连读院系网报系统开放区间",
+              "source": {
+                "title": "重庆大学微电子与通信工程学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2612.html",
+                "publishedAt": "2026-11-27"
+              },
+              "start": "2026-11-30",
+              "end": "2027-05-30",
+              "kind": "system",
+              "note": "各批次报名起止日由学院按批发布。"
             }
           ],
           "source": {
@@ -51897,39 +51921,51 @@
             {
               "label": "普通招考及硕博连读院系批次报名",
               "source": {
-                "title": "关于重庆大学2027年博士研究生网上报名的公告",
-                "url": "https://yz.cqu.edu.cn/news/2026-11/2613.html",
-                "publishedAt": "2026-11-27"
+                "title": "重庆大学环境与生态学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2609.html",
+                "publishedAt": "2026-11-26"
               },
-              "note": "学院按需要发布各批次报名通知。专项计划时间和要求见专项通知。"
+              "note": "按学院公布的各批次时段报名，报考前先向导师确认当批招生计划。"
             },
             {
               "label": "普通招考及硕博连读报名材料上传",
               "source": {
-                "title": "关于重庆大学2027年博士研究生网上报名的公告",
-                "url": "https://yz.cqu.edu.cn/news/2026-11/2613.html",
-                "publishedAt": "2026-11-27"
+                "title": "重庆大学环境与生态学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2609.html",
+                "publishedAt": "2026-11-26"
               },
               "kind": "materials",
-              "note": "依学院的报名时限，将基本材料与学术申请材料分别整理为 PDF，在报名系统上传。"
+              "note": "在当批次报名时上传基本材料和学术证明。纸质提交方式另行通知。"
             },
             {
               "label": "博士考核前报名费缴纳",
               "source": {
-                "title": "重庆大学2027年博士研究生招生章程及分学院专业目录",
-                "url": "https://yz.cqu.edu.cn/bszyml/2027/index.html"
+                "title": "重庆大学环境与生态学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2609.html",
+                "publishedAt": "2026-11-26"
               },
               "kind": "payment",
-              "note": "按章程在考核前缴纳 200 元，方式及时间见学院通知。"
+              "note": "各批次考核前按学院通知缴纳 200 元。"
             },
             {
               "label": "博士院系分批考核",
               "source": {
-                "title": "重庆大学2027年博士研究生招生章程及分学院专业目录",
-                "url": "https://yz.cqu.edu.cn/bszyml/2027/index.html"
+                "title": "重庆大学环境与生态学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2609.html",
+                "publishedAt": "2026-11-26"
               },
               "kind": "review",
-              "note": "具体场次、地点与形式以报考院系公布为准。"
+              "note": "各科目采用现场面试，时间和地点另行通知。"
+            },
+            {
+              "label": "普通招考及硕博连读成绩公示",
+              "source": {
+                "title": "重庆大学环境与生态学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2609.html",
+                "publishedAt": "2026-11-26"
+              },
+              "kind": "review",
+              "note": "通过重庆大学研究生招生服务系统按批公示，异议可在公示期间向学院反映。"
             }
           ],
           "source": {
@@ -55654,6 +55690,17 @@
               "end": "2026-09-18",
               "kind": "review",
               "tentative": true
+            },
+            {
+              "label": "本科直博及推免复试名单公示",
+              "source": {
+                "title": "山东大学管理学院2027年推荐免试硕士研究生和本科直博生复试名单公示",
+                "url": "https://glxyyjs.sdu.edu.cn/info/1013/1800.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-11",
+              "end": "2026-09-13",
+              "kind": "review"
             }
           ],
           "source": {
@@ -55729,6 +55776,36 @@
               "end": "2026-09-10T12:00:00+08:00",
               "kind": "materials",
               "note": "院系规定须在报名之前完成导师审核，时间以校内预报名截止为最后节点。需另交两份博士报考专家推荐信。"
+            },
+            {
+              "label": "本科直博入围考生确认复试群",
+              "source": {
+                "title": "山东大学材料科学与工程学院2027年预推荐免试研究生复试名单",
+                "url": "http://www.cmse.sdu.edu.cn/info/1662/29316.htm"
+              },
+              "end": "2026-09-15T18:00:00+08:00",
+              "kind": "review",
+              "note": "按复试名单顺序加入对应学院通知群，逾期视为放弃。"
+            },
+            {
+              "label": "本科直博及推免线上复试",
+              "source": {
+                "title": "山东大学材料科学与工程学院2027年推荐免试研究生复试和录取办法",
+                "url": "http://www.cmse.sdu.edu.cn/info/1662/29315.htm"
+              },
+              "start": "2026-09-19",
+              "kind": "review",
+              "note": "上午场 08:30、下午场 14:30 开始，考生以院系通知安排的场次为准。"
+            },
+            {
+              "label": "本科直博及推免拟录取名单公示",
+              "source": {
+                "title": "山东大学材料科学与工程学院2027年推荐免试硕士研究生及本科直博研究生拟录取名单公示",
+                "url": "https://www.cmse.sdu.edu.cn/info/1662/29415.htm"
+              },
+              "start": "2026-09-30",
+              "end": "2026-10-15",
+              "kind": "review"
             }
           ],
           "source": {
@@ -56138,6 +56215,91 @@
               "end": "2026-09-12T17:00:00+08:00",
               "kind": "materials",
               "note": "暂缺材料可在校内系统上传说明，参加考核时向学院补验。"
+            },
+            {
+              "label": "本科直博及推免复试名单公示",
+              "source": {
+                "title": "山东大学基础医学院2027年推免复试时间地点安排及名单公示",
+                "url": "http://www.bmsgrade.sdu.edu.cn/info/1004/9214.htm"
+              },
+              "start": "2026-09-14",
+              "end": "2026-09-15",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博及推免按组复试",
+              "source": {
+                "title": "山东大学基础医学院2027年推免复试工作通知",
+                "url": "http://www.bmsgrade.sdu.edu.cn/info/1004/9212.htm"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-19",
+              "kind": "review",
+              "note": "按学院分组参加现场面试，场次和地点见复试分组通知。"
+            },
+            {
+              "label": "本科直博及推免在复试现场递交原件",
+              "source": {
+                "title": "山东大学基础医学院2027年推免复试工作通知",
+                "url": "http://www.bmsgrade.sdu.edu.cn/info/1004/9212.htm"
+              },
+              "start": "2026-09-16",
+              "end": "2026-09-19",
+              "kind": "materials",
+              "note": "按本人分组场次递交思想政治素质和品德考核表、诚信承诺书原件。"
+            },
+            {
+              "label": "本科直博及推免复试结果公示",
+              "source": {
+                "title": "山东大学基础医学院2027年接收推荐免试研究生结果公示及研招网录取流程",
+                "url": "http://www.bmsgrade.sdu.edu.cn/info/1004/9224.htm",
+                "publishedAt": "2026-09-20"
+              },
+              "start": "2026-09-20",
+              "end": "2026-09-27",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "山东大学基础医学院2027年接收推荐免试研究生结果公示及研招网录取流程",
+                "url": "http://www.bmsgrade.sdu.edu.cn/info/1004/9224.htm",
+                "publishedAt": "2026-09-20"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "kind": "system",
+              "note": "在申请层次中选择博士，按学院公示信息选择专业。"
+            },
+            {
+              "label": "本科直博研招网复试通知发放",
+              "source": {
+                "title": "山东大学基础医学院2027年接收推荐免试研究生结果公示及研招网录取流程",
+                "url": "http://www.bmsgrade.sdu.edu.cn/info/1004/9224.htm",
+                "publishedAt": "2026-09-20"
+              },
+              "start": "2026-09-22T09:00:00+08:00",
+              "kind": "system"
+            },
+            {
+              "label": "本科直博研招网待录取通知发放",
+              "source": {
+                "title": "山东大学基础医学院2027年接收推荐免试研究生结果公示及研招网录取流程",
+                "url": "http://www.bmsgrade.sdu.edu.cn/info/1004/9224.htm",
+                "publishedAt": "2026-09-20"
+              },
+              "start": "2026-09-24T09:00:00+08:00",
+              "kind": "system"
+            },
+            {
+              "label": "本科直博研招网待录取通知确认",
+              "source": {
+                "title": "山东大学基础医学院2027年接收推荐免试研究生结果公示及研招网录取流程",
+                "url": "http://www.bmsgrade.sdu.edu.cn/info/1004/9224.htm",
+                "publishedAt": "2026-09-20"
+              },
+              "start": "2026-09-24T14:00:00+08:00",
+              "kind": "system",
+              "note": "拟录取考生按公告所列时点接收并确认。"
             }
           ],
           "source": {
@@ -155625,13 +155787,14 @@
           "tentative": true
         },
         {
-          "label": "院系博士综合考核",
+          "label": "普通招考综合考核预告",
           "source": {
-            "title": "南京师范大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6553"
+            "title": "南京师范大学2027年博士研究生招生章程及专业目录发布通知（转载）",
+            "url": "https://www.educity.cn/kbyy/5546086.html",
+            "publishedAt": "2026-10-23"
           },
           "kind": "review",
-          "note": "转载章程说明各院系在考前另行公布综合考核方案。",
+          "note": "转载的校方通知列出 2027 年 1 月，具体日程见后续公告。",
           "tentative": true
         }
       ],
@@ -155728,11 +155891,54 @@
               "kind": "review",
               "note": "院系名称来自招生章程的院系联系方式附表。具体招生方式、报名和考核日期见该院系的招生实施细则。",
               "tentative": true
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "南京师范大学商学院2027年普通招考博士研究生招生实施细则",
+                "url": "http://sxy.njnu.edu.cn/info/1082/11727.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "kind": "materials",
+              "note": "采用 EMS 或顺丰邮寄纸质材料，并按细则发送 PDF、科研成果及目录电子版。 校级日期见招生章程。"
+            },
+            {
+              "label": "普通招考院系综合考核",
+              "source": {
+                "title": "南京师范大学商学院2027年普通招考博士研究生招生实施细则",
+                "url": "http://sxy.njnu.edu.cn/info/1082/11727.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "kind": "review",
+              "note": "学院综合考核主要采取公开答辩。"
+            },
+            {
+              "label": "硕博连读综合考核入围名单公示",
+              "source": {
+                "title": "南京师范大学商学院2027年硕博连读博士综合考核入围名单公示",
+                "url": "https://sxy.njnu.edu.cn/info/1082/11837.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-25",
+              "end": "2026-11-27",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读入围公示异议反馈",
+              "source": {
+                "title": "南京师范大学商学院2027年硕博连读博士综合考核入围名单公示",
+                "url": "https://sxy.njnu.edu.cn/info/1082/11837.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-11-27T17:00:00+08:00",
+              "kind": "review",
+              "note": "公示期内向学院通过电话或电子邮件反馈。"
             }
           ],
           "source": {
-            "title": "南京师范大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6553"
+            "title": "南京师范大学商学院2027年普通招考博士研究生招生实施细则",
+            "url": "http://sxy.njnu.edu.cn/info/1082/11727.htm",
+            "publishedAt": "2026-10-28"
           },
           "code": "05"
         },
@@ -155768,11 +155974,32 @@
               "kind": "review",
               "note": "院系名称来自招生章程的院系联系方式附表。具体招生方式、报名和考核日期见该院系的招生实施细则。",
               "tentative": true
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "南京师范大学外国语学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://wy.njnu.edu.cn/info/1061/13826.htm",
+                "publishedAt": "2026-10-30"
+              },
+              "kind": "materials",
+              "note": "纸质材料使用顺丰，全部材料电子版合并为压缩包后发至院系指定邮箱。 校级日期见招生章程。"
+            },
+            {
+              "label": "普通招考院系综合考核",
+              "source": {
+                "title": "南京师范大学外国语学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://wy.njnu.edu.cn/info/1061/13826.htm",
+                "publishedAt": "2026-10-30"
+              },
+              "kind": "review",
+              "note": "综合考核场次见学院后续通知。"
             }
           ],
           "source": {
-            "title": "南京师范大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6553"
+            "title": "南京师范大学外国语学院2027年普通招考博士研究生招生实施细则",
+            "url": "https://wy.njnu.edu.cn/info/1061/13826.htm",
+            "publishedAt": "2026-10-30"
           },
           "code": "07"
         },
@@ -155828,11 +156055,32 @@
               "kind": "review",
               "note": "院系名称来自招生章程的院系联系方式附表。具体招生方式、报名和考核日期见该院系的招生实施细则。",
               "tentative": true
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "南京师范大学物理科学与技术学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://physics.njnu.edu.cn/info/1025/15021.htm",
+                "publishedAt": "2026-10-27"
+              },
+              "kind": "materials",
+              "note": "使用 EMS 邮寄纸质材料，同时向学院指定邮箱发送电子版。 校级日期见招生章程。"
+            },
+            {
+              "label": "普通招考院系综合考核",
+              "source": {
+                "title": "南京师范大学物理科学与技术学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://physics.njnu.edu.cn/info/1025/15021.htm",
+                "publishedAt": "2026-10-27"
+              },
+              "kind": "review",
+              "note": "学院综合考核采用 PPT 汇报和面试。"
             }
           ],
           "source": {
-            "title": "南京师范大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6553"
+            "title": "南京师范大学物理科学与技术学院2027年普通招考博士研究生招生实施细则",
+            "url": "https://physics.njnu.edu.cn/info/1025/15021.htm",
+            "publishedAt": "2026-10-27"
           },
           "code": "10"
         },
@@ -155888,11 +156136,22 @@
               "kind": "review",
               "note": "院系名称来自招生章程的院系联系方式附表。具体招生方式、报名和考核日期见该院系的招生实施细则。",
               "tentative": true
+            },
+            {
+              "label": "硕博连读院系综合考核",
+              "source": {
+                "title": "南京师范大学地理科学学院2027年硕博连读研究生选拔实施细则",
+                "url": "https://dky.njnu.edu.cn/info/1057/22578.htm",
+                "publishedAt": "2026-10-28"
+              },
+              "kind": "review",
+              "note": "面试包含 PPT 汇报和外国语水平考核。入围名单由学院公示。"
             }
           ],
           "source": {
-            "title": "南京师范大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6553"
+            "title": "南京师范大学地理科学学院2027年硕博连读研究生选拔实施细则",
+            "url": "https://dky.njnu.edu.cn/info/1057/22578.htm",
+            "publishedAt": "2026-10-28"
           },
           "code": "13"
         },
@@ -155908,11 +156167,32 @@
               "kind": "review",
               "note": "院系名称来自招生章程的院系联系方式附表。具体招生方式、报名和考核日期见该院系的招生实施细则。",
               "tentative": true
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "南京师范大学音乐学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://music.njnu.edu.cn/info/1073/6397.htm",
+                "publishedAt": "2026-10-29"
+              },
+              "kind": "materials",
+              "note": "按章程及院系细则准备材料，并将电子版发送至学院指定邮箱。 校级日期见招生章程。"
+            },
+            {
+              "label": "普通招考院系综合考核",
+              "source": {
+                "title": "南京师范大学音乐学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://music.njnu.edu.cn/info/1073/6397.htm",
+                "publishedAt": "2026-10-29"
+              },
+              "kind": "review",
+              "note": "面试包括音乐技术能力考核和 PPT 汇报。"
             }
           ],
           "source": {
-            "title": "南京师范大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6553"
+            "title": "南京师范大学音乐学院2027年普通招考博士研究生招生实施细则",
+            "url": "https://music.njnu.edu.cn/info/1073/6397.htm",
+            "publishedAt": "2026-10-29"
           },
           "code": "14"
         },
@@ -155928,11 +156208,32 @@
               "kind": "review",
               "note": "院系名称来自招生章程的院系联系方式附表。具体招生方式、报名和考核日期见该院系的招生实施细则。",
               "tentative": true
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "南京师范大学体育科学学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://tky.njnu.edu.cn/info/1097/12723.htm",
+                "publishedAt": "2026-10-22"
+              },
+              "kind": "materials",
+              "note": "纸质材料使用顺丰或 EMS，同时将电子版发送至指定邮箱。 校级日期见招生章程。"
+            },
+            {
+              "label": "普通招考院系综合考核",
+              "source": {
+                "title": "南京师范大学体育科学学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://tky.njnu.edu.cn/info/1097/12723.htm",
+                "publishedAt": "2026-10-22"
+              },
+              "kind": "review",
+              "note": "按学院后续通知参加综合考核。"
             }
           ],
           "source": {
-            "title": "南京师范大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6553"
+            "title": "南京师范大学体育科学学院2027年普通招考博士研究生招生实施细则",
+            "url": "https://tky.njnu.edu.cn/info/1097/12723.htm",
+            "publishedAt": "2026-10-22"
           },
           "code": "15"
         },
@@ -156008,11 +156309,54 @@
               "kind": "review",
               "note": "院系名称来自招生章程的院系联系方式附表。具体招生方式、报名和考核日期见该院系的招生实施细则。",
               "tentative": true
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "南京师范大学心理学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://xlxy.njnu.edu.cn/info/1161/100901.htm",
+                "publishedAt": "2026-10-29"
+              },
+              "kind": "materials",
+              "note": "装订申请表和硕士论文或初稿，按校方日程提交，并向学院发送电子版。 校级日期见招生章程。"
+            },
+            {
+              "label": "普通招考院系综合考核",
+              "source": {
+                "title": "南京师范大学心理学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://xlxy.njnu.edu.cn/info/1161/100901.htm",
+                "publishedAt": "2026-10-29"
+              },
+              "kind": "review",
+              "note": "具体场次按学院后续通知。"
+            },
+            {
+              "label": "硕博连读综合考核入围名单公示",
+              "source": {
+                "title": "南京师范大学心理学院2027年硕博连读博士综合考核入围名单公示",
+                "url": "https://xlxy.njnu.edu.cn/info/1161/101201.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-11-25",
+              "end": "2026-11-27",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读入围公示异议反馈",
+              "source": {
+                "title": "南京师范大学心理学院2027年硕博连读博士综合考核入围名单公示",
+                "url": "https://xlxy.njnu.edu.cn/info/1161/101201.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-11-27T17:00:00+08:00",
+              "kind": "review",
+              "note": "公示期内向学院通过电话或电子邮件反馈。"
             }
           ],
           "source": {
-            "title": "南京师范大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6553"
+            "title": "南京师范大学心理学院2027年普通招考博士研究生招生实施细则",
+            "url": "https://xlxy.njnu.edu.cn/info/1161/100901.htm",
+            "publishedAt": "2026-10-29"
           },
           "code": "23"
         },
@@ -156028,11 +156372,42 @@
               "kind": "review",
               "note": "院系名称来自招生章程的院系联系方式附表。具体招生方式、报名和考核日期见该院系的招生实施细则。",
               "tentative": true
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "南京师范大学马克思主义学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://marx.njnu.edu.cn/info/1057/11447.htm",
+                "publishedAt": "2026-10-29"
+              },
+              "kind": "materials",
+              "note": "按所报类别准备加附材料，纸质材料以邮戳为准，可通过 EMS 或顺丰寄出，并按细则提交电子版。 校级日期见招生章程。"
+            },
+            {
+              "label": "普通招考院系综合考核",
+              "source": {
+                "title": "南京师范大学马克思主义学院2027年普通招考博士研究生招生实施细则",
+                "url": "https://marx.njnu.edu.cn/info/1057/11447.htm",
+                "publishedAt": "2026-10-29"
+              },
+              "kind": "review",
+              "note": "普通招考及思政专项的考核要求见对应章节。"
+            },
+            {
+              "label": "硕博连读院系综合考核",
+              "source": {
+                "title": "南京师范大学马克思主义学院2027年硕博连读研究生选拔实施细则",
+                "url": "https://marx.njnu.edu.cn/info/1057/11457.htm",
+                "publishedAt": "2026-10-29"
+              },
+              "kind": "review",
+              "note": "考核以公开答辩为主，具体时段见学院通知。"
             }
           ],
           "source": {
-            "title": "南京师范大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6553"
+            "title": "南京师范大学马克思主义学院2027年普通招考博士研究生招生实施细则",
+            "url": "https://marx.njnu.edu.cn/info/1057/11447.htm",
+            "publishedAt": "2026-10-29"
           },
           "code": "24"
         },
@@ -156148,11 +156523,42 @@
               "kind": "review",
               "note": "院系名称来自招生章程的院系联系方式附表。具体招生方式、报名和考核日期见该院系的招生实施细则。",
               "tentative": true
+            },
+            {
+              "label": "普通招考报考材料提交",
+              "source": {
+                "title": "南京师范大学气候系统预测与变化应对全国重点实验室2027年普通招考博士研究生招生实施细则",
+                "url": "https://dky.njnu.edu.cn/info/1057/22678.htm",
+                "publishedAt": "2026-10-29"
+              },
+              "kind": "materials",
+              "note": "用顺丰或 EMS 寄出，按邮戳计算。无法以纸质呈现的材料按细则发送电子版。 校级日期见招生章程。"
+            },
+            {
+              "label": "普通招考院系综合考核",
+              "source": {
+                "title": "南京师范大学气候系统预测与变化应对全国重点实验室2027年普通招考博士研究生招生实施细则",
+                "url": "https://dky.njnu.edu.cn/info/1057/22678.htm",
+                "publishedAt": "2026-10-29"
+              },
+              "kind": "review",
+              "note": "按学院后续通知参加综合考核。"
+            },
+            {
+              "label": "硕博连读院系综合考核",
+              "source": {
+                "title": "南京师范大学气候系统预测与变化应对全国重点实验室2027年硕博连读研究生选拔实施细则",
+                "url": "https://dky.njnu.edu.cn/info/1057/22688.htm",
+                "publishedAt": "2026-10-29"
+              },
+              "kind": "review",
+              "note": "面试包含 PPT 汇报和外国语水平考核。入围名单由实验室公示。"
             }
           ],
           "source": {
-            "title": "南京师范大学2027年博士研究生招生章程（转载）",
-            "url": "https://www.lingboyan.com/academicinfo-2-6553"
+            "title": "南京师范大学气候系统预测与变化应对全国重点实验室2027年普通招考博士研究生招生实施细则",
+            "url": "https://dky.njnu.edu.cn/info/1057/22678.htm",
+            "publishedAt": "2026-10-29"
           },
           "code": "34"
         },
