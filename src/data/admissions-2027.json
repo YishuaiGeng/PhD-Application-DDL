@@ -169021,14 +169021,15 @@
           "note": "主要面向全日制非定向考生及公告所列专项计划。"
         },
         {
-          "label": "春季入学硕博连读及骨干计划硕博连读网报",
+          "label": "春季入学硕博连读及骨干计划硕博连读网报与缴费",
           "source": {
-            "title": "浙江大学2027年博士研究生招生简章",
-            "url": "http://www.grs.zju.edu.cn/yjszs/2026/1009/c28499a3212071/page.htm",
-            "publishedAt": "2026-10-09"
+            "title": "浙江大学2027年春季硕博连读考生网上报名通知",
+            "url": "http://www.grs.zju.edu.cn/yjszs/2026/1019/c28499a3216615/page.htm",
+            "publishedAt": "2026-10-19"
           },
           "start": "2026-10-20T09:00:00+08:00",
-          "end": "2026-11-20T20:00:00+08:00"
+          "end": "2026-11-20T20:00:00+08:00",
+          "note": "面向本校在读全日制硕士生，须在截止前完成填报和缴费。"
         },
         {
           "label": "符合资格的境外高校中国籍考生直博网报",
@@ -169059,6 +169060,167 @@
           },
           "note": "预计 2027 年 4 月上旬，涵盖简章所列非全日制专业学位博士和部分专项计划。",
           "tentative": true
+        },
+        {
+          "label": "外校推免直博校内预报名",
+          "source": {
+            "title": "浙江大学2027年各院系推免预报名起止时间",
+            "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+          },
+          "kind": "system",
+          "note": "在浙江大学研究生招生服务系统选择“免试生申请”，按报考院系的时段填报。推免直博须提交至少两名符合要求的专家推荐意见。"
+        },
+        {
+          "label": "推免直博研招网志愿填报",
+          "source": {
+            "title": "研招网2027年推免服务系统开放安排",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "全国推免服务系统开放时段，考生须按报考院系通知办理志愿填报、复试确认及待录取确认。"
+        },
+        {
+          "label": "推免直博研招网复试确认开放",
+          "source": {
+            "title": "研招网2027年推免服务系统开放安排",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-22T08:00:00+08:00",
+          "kind": "system",
+          "note": "全国平台开放时间，各院系可另设确认时段。"
+        },
+        {
+          "label": "推免直博研招网待录取确认开放",
+          "source": {
+            "title": "研招网2027年推免服务系统开放安排",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-24T14:00:00+08:00",
+          "kind": "system",
+          "note": "全国平台开放时间，各院系可另设确认时段。"
+        },
+        {
+          "label": "外校推免拟录取体检表寄送",
+          "source": {
+            "title": "浙江大学关于2027年接收外校推荐免试研究生工作安排的通知",
+            "url": "http://www.grs.zju.edu.cn/yjszs/2026/0805/c28498a3193539/page.htm",
+            "publishedAt": "2026-08-05"
+          },
+          "end": "2027-03-31",
+          "kind": "materials",
+          "note": "2027 年 3 月自行到当地二甲及以上医院体检，3 月 31 日前将体检表寄送至录取院系。"
+        },
+        {
+          "label": "春季硕博连读申请表递交",
+          "source": {
+            "title": "浙江大学2027年春季硕博连读考生网上报名通知",
+            "url": "http://www.grs.zju.edu.cn/yjszs/2026/1019/c28499a3216615/page.htm",
+            "publishedAt": "2026-10-19"
+          },
+          "kind": "materials",
+          "note": "经硕士导师和硕士所在院系审核通过后，从报名系统下载申请表并递交至报考博士的院系。"
+        },
+        {
+          "label": "春季硕博连读复试",
+          "source": {
+            "title": "浙江大学2027年春季硕博连读考生网上报名通知",
+            "url": "http://www.grs.zju.edu.cn/yjszs/2026/1019/c28499a3216615/page.htm",
+            "publishedAt": "2026-10-19"
+          },
+          "kind": "review",
+          "note": "由博士招生院系对材料审核通过的考生组织复试。骨干计划硕博连读考生与普通招考骨干计划考生一同考核。"
+        },
+        {
+          "label": "基础交叉博士生专项推免直博",
+          "source": {
+            "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+            "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+            "publishedAt": "2026-09-09"
+          },
+          "kind": "system",
+          "note": "简章列出 23 个专业条目，依托 21 个院系。按招生学科所在院系要求预报名、参加复试及办理录取。"
+        },
+        {
+          "label": "七项多学科交叉博士培养计划招生简章",
+          "source": {
+            "title": "浙江大学2027年多学科交叉博士研究生培养专项计划招生简章汇总",
+            "url": "http://www.grs.zju.edu.cn/yjszs/2026/0811/c28504a3194555/page.htm",
+            "publishedAt": "2026-08-11"
+          },
+          "kind": "system",
+          "note": "专项计划采用申请考核。报名时段按招生方式及报考院系通知执行。"
+        },
+        {
+          "label": "“理学+X”博士培养专项",
+          "source": {
+            "title": "浙江大学2027年“理学+X”博士培养专项计划招生简章",
+            "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ad639337-b5cf-40a2-8ecc-cb32e49fc1a7.pdf",
+            "publishedAt": "2026-08-11"
+          },
+          "kind": "system",
+          "note": "采用申请考核，仅招收直博生和硕博连读生。理学专项还列出物理高等研究院为主导师所在单位，考生按当年专业目录确认报考院系。"
+        },
+        {
+          "label": "“文科+X”博士培养专项",
+          "source": {
+            "title": "浙江大学2027年“文科+X”博士培养专项计划招生简章",
+            "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/854850dd-59ad-446d-9374-f9e10bb98d98.pdf",
+            "publishedAt": "2026-08-11"
+          },
+          "kind": "system",
+          "note": "采用申请考核，原则上招收直博生和硕博连读生。"
+        },
+        {
+          "label": "“海洋领域交叉人才培养平台”博士培养专项",
+          "source": {
+            "title": "浙江大学2027年“海洋领域交叉人才培养平台”博士培养专项计划招生简章",
+            "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/e772d472-f33d-4504-9162-b9b865864ba6.pdf",
+            "publishedAt": "2026-08-11"
+          },
+          "kind": "system",
+          "note": "采用申请考核，原则上招收直博生和硕博连读生。"
+        },
+        {
+          "label": "“农学+X”博士培养专项",
+          "source": {
+            "title": "浙江大学2027年“农学+X”博士培养专项计划招生简章",
+            "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ee485a93-e299-4f7d-9806-3234f4b9ad32.pdf",
+            "publishedAt": "2026-08-11"
+          },
+          "kind": "system",
+          "note": "采用申请考核，原则上招收直博生和硕博连读生。"
+        },
+        {
+          "label": "“工学+X”博士培养专项",
+          "source": {
+            "title": "浙江大学2027年“工学+X”博士培养专项计划招生简章",
+            "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/dee14902-9805-46da-9555-c061909506e2.pdf",
+            "publishedAt": "2026-08-11"
+          },
+          "kind": "system",
+          "note": "采用申请考核，原则上招收直博生和硕博连读生。"
+        },
+        {
+          "label": "“信息+X”博士培养专项",
+          "source": {
+            "title": "浙江大学2027年“信息+X”博士培养专项计划招生简章",
+            "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ef8da877-139d-499b-9b33-ba45db726894.pdf",
+            "publishedAt": "2026-08-11"
+          },
+          "kind": "system",
+          "note": "采用申请考核，原则上招收直博生和硕博连读生。"
+        },
+        {
+          "label": "“医药+X”博士培养专项",
+          "source": {
+            "title": "浙江大学2027年“医药+X”博士培养专项计划招生简章",
+            "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/77d1c666-4a16-4226-b85c-74828c43282d.pdf",
+            "publishedAt": "2026-08-11"
+          },
+          "kind": "system",
+          "note": "采用申请考核，仅招收直博生和硕博连读生。"
         }
       ],
       "departments": [
@@ -169083,6 +169245,17 @@
               "end": "2026-11-20",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T10:00:00+08:00",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
             }
           ],
           "source": {
@@ -169111,6 +169284,27 @@
               },
               "end": "2026-11-20T20:00:00+08:00",
               "kind": "materials"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-09T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 8 日 24:00。"
+            },
+            {
+              "label": "“文科+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“文科+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/854850dd-59ad-446d-9374-f9e10bb98d98.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169140,6 +169334,27 @@
               "end": "2026-11-20",
               "kind": "materials",
               "note": "简章要求纸质材料使用 EMS，以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
+            },
+            {
+              "label": "“文科+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“文科+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/854850dd-59ad-446d-9374-f9e10bb98d98.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169159,6 +169374,37 @@
               },
               "start": "2026-10-20T09:00:00+08:00",
               "end": "2026-11-20T20:00:00+08:00"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T10:00:00+08:00",
+              "end": "2026-09-04T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 3 日 24:00。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为生物学（071000）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“农学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“农学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ee485a93-e299-4f7d-9806-3234f4b9ad32.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169198,6 +169444,37 @@
               "end": "2026-12-01",
               "kind": "materials",
               "note": "扫描招生专题所附二维码填写。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T10:00:00+08:00",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为电气工程（080800）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“工学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“工学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/dee14902-9805-46da-9555-c061909506e2.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169227,6 +169504,37 @@
               "end": "2026-11-25",
               "kind": "materials",
               "note": "以寄出时间为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T10:00:00+08:00",
+              "end": "2026-09-07T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 6 日 24:00。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为土木工程（081400）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“工学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“工学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/dee14902-9805-46da-9555-c061909506e2.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169266,6 +169574,27 @@
               "start": "2026-10-20",
               "end": "2026-11-20",
               "kind": "materials"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-10",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "“农学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“农学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ee485a93-e299-4f7d-9806-3234f4b9ad32.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169295,6 +169624,37 @@
               "end": "2026-11-20",
               "kind": "materials",
               "note": "以 11 月 20 日及之前邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-10",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为农业资源与环境（090300）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“农学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“农学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ee485a93-e299-4f7d-9806-3234f4b9ad32.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169324,6 +169684,27 @@
               "end": "2026-11-30",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-10",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "“信息+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“信息+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ef8da877-139d-499b-9b33-ba45db726894.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169343,6 +169724,27 @@
               },
               "start": "2026-10-20T09:00:00+08:00",
               "end": "2026-11-20T20:00:00+08:00"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T08:00:00+08:00",
+              "end": "2026-09-10T20:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "“农学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“农学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ee485a93-e299-4f7d-9806-3234f4b9ad32.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169372,6 +169774,27 @@
               "end": "2026-12-10",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
+            },
+            {
+              "label": "“农学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“农学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ee485a93-e299-4f7d-9806-3234f4b9ad32.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169413,6 +169836,37 @@
               "end": "2026-12-01T12:00:00+08:00",
               "kind": "materials",
               "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T10:00:00+08:00",
+              "end": "2026-09-10T20:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为干细胞与再生医学、脑科学与脑医学（100100）、临床医学（100200）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“医药+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“医药+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/77d1c666-4a16-4226-b85c-74828c43282d.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，仅招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169432,6 +169886,37 @@
               },
               "start": "2026-10-20T09:00:00+08:00",
               "end": "2026-11-20T20:00:00+08:00"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-09T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 8 日 24:00。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为药学（100700）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“医药+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“医药+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/77d1c666-4a16-4226-b85c-74828c43282d.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，仅招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169461,6 +169946,27 @@
               "end": "2026-12-14",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T10:00:00+08:00",
+              "end": "2026-09-10T22:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "“文科+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“文科+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/854850dd-59ad-446d-9374-f9e10bb98d98.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169490,6 +169996,37 @@
               "end": "2026-11-25",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T09:00:00+08:00",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为计算机科学与技术（081200）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“信息+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“信息+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ef8da877-139d-499b-9b33-ba45db726894.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169519,6 +170056,27 @@
               "end": "2026-11-27",
               "kind": "materials",
               "note": "以寄出时间为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T08:00:00+08:00",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
+            },
+            {
+              "label": "“文科+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“文科+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/854850dd-59ad-446d-9374-f9e10bb98d98.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169557,6 +170115,28 @@
               "end": "2026-11-27",
               "kind": "materials",
               "note": "按寄出时间计算。"
+            },
+            {
+              "label": "“文科+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“文科+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/854850dd-59ad-446d-9374-f9e10bb98d98.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
+            },
+            {
+              "label": "社会工作全日制非定向博士综合考核名单公布",
+              "source": {
+                "title": "浙江大学社会学系2027年社会工作博士专业学位研究生（全日制非定向）招生综合考核名单",
+                "url": "http://sociology.zju.edu.cn/index.php/News/details.html?id=943&tid=0&sid=2",
+                "publishedAt": "2026-12-01"
+              },
+              "start": "2026-12-01",
+              "end": "2026-12-01",
+              "kind": "review",
+              "note": "资格审查、综合考核日程由学系通过钉钉通知。参加考核的考生按要求备齐原件及复印件。"
             }
           ],
           "source": {
@@ -169575,6 +170155,27 @@
               },
               "start": "2026-10-20T09:00:00+08:00",
               "end": "2026-11-20T20:00:00+08:00"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
+            },
+            {
+              "label": "“文科+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“文科+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/854850dd-59ad-446d-9374-f9e10bb98d98.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169604,6 +170205,37 @@
               "end": "2026-11-25",
               "kind": "materials",
               "note": "只接受 EMS，按邮戳计算。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-10T17:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为力学（080100）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“工学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“工学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/dee14902-9805-46da-9555-c061909506e2.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169633,6 +170265,37 @@
               "end": "2026-11-25",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T10:00:00+08:00",
+              "end": "2026-09-05T20:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为机械工程（080200）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“工学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“工学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/dee14902-9805-46da-9555-c061909506e2.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169652,6 +170315,37 @@
               },
               "start": "2026-10-20T09:00:00+08:00",
               "end": "2026-11-20T20:00:00+08:00"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-10T12:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为材料科学与工程（080500）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“工学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“工学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/dee14902-9805-46da-9555-c061909506e2.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169681,6 +170375,37 @@
               "end": "2026-11-20",
               "kind": "materials",
               "note": "以 11 月 20 日及之前邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为动力工程及工程热物理（080700）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“工学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“工学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/dee14902-9805-46da-9555-c061909506e2.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169700,6 +170425,37 @@
               },
               "start": "2026-10-20T09:00:00+08:00",
               "end": "2026-11-20T20:00:00+08:00"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为化学工程与技术（081700）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“工学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“工学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/dee14902-9805-46da-9555-c061909506e2.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169730,6 +170486,27 @@
               "end": "2026-12-05",
               "kind": "materials",
               "note": "以寄出时间为准，仅接收顺丰。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-10T12:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "“工学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“工学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/dee14902-9805-46da-9555-c061909506e2.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169759,6 +170536,37 @@
               "end": "2026-12-10",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T10:00:00+08:00",
+              "end": "2026-08-25T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 8 月 24 日 24:00。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为光学工程（080300）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“信息+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“信息+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ef8da877-139d-499b-9b33-ba45db726894.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169788,6 +170596,37 @@
               "end": "2026-12-10",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T09:00:00+08:00",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为电子科学与技术（080900）、信息与通信工程（081000）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“信息+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“信息+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ef8da877-139d-499b-9b33-ba45db726894.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169817,6 +170656,37 @@
               "end": "2026-11-30",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T08:00:00+08:00",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为控制科学与工程（081100）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“信息+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“信息+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ef8da877-139d-499b-9b33-ba45db726894.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169855,6 +170725,17 @@
               },
               "end": "2026-11-20T17:00:00+08:00",
               "kind": "materials"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T00:00:00+08:00",
+              "end": "2026-09-10T09:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
             }
           ],
           "source": {
@@ -169884,6 +170765,37 @@
               "end": "2026-12-10",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T09:00:00+08:00",
+              "end": "2026-09-10T20:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为海洋技术与工程（089902）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“海洋领域交叉人才培养平台”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“海洋领域交叉人才培养平台”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/e772d472-f33d-4504-9162-b9b865864ba6.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169914,6 +170826,143 @@
               "end": "2026-12-23",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T10:00:00+08:00",
+              "end": "2026-09-07T12:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为数学（070100）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“理学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“理学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ad639337-b5cf-40a2-8ecc-cb32e49fc1a7.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，仅招收直博生和硕博连读生。报名及考核按院系通知办理。"
+            },
+            {
+              "label": "推免直博电子材料上传",
+              "source": {
+                "title": "2027年浙江大学数学科学学院招收推免生综合考核实施细则",
+                "url": "http://www.math.zju.edu.cn/2026/0910/c38123a3201126/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "kind": "materials",
+              "note": "电子申请材料打包上传至报名系统，纸质材料在考核时提交。"
+            },
+            {
+              "label": "推免直博笔试及面试",
+              "source": {
+                "title": "2027年浙江大学数学科学学院招收推免生综合考核实施细则",
+                "url": "http://www.math.zju.edu.cn/2026/0910/c38123a3201126/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "kind": "review",
+              "note": "学院安排在 2026 年 9 月中下旬。笔试科目为数学分析和高等代数，具体安排见钉钉通知。",
+              "tentative": true
+            },
+            {
+              "label": "拟录取推免直博生研招网志愿填报",
+              "source": {
+                "title": "2027年浙江大学数学科学学院招收推免生综合考核实施细则",
+                "url": "http://www.math.zju.edu.cn/2026/0910/c38123a3201126/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-21",
+              "end": "2026-09-21",
+              "note": "同一时段适用于细则列明的国优计划考生。"
+            },
+            {
+              "label": "推免直博复试通知确认",
+              "source": {
+                "title": "2027年浙江大学数学科学学院招收推免生综合考核实施细则",
+                "url": "http://www.math.zju.edu.cn/2026/0910/c38123a3201126/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-22T09:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免直博待录取通知确认",
+              "source": {
+                "title": "2027年浙江大学数学科学学院招收推免生综合考核实施细则",
+                "url": "http://www.math.zju.edu.cn/2026/0910/c38123a3201126/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-24T14:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免直博拟录取名单公示",
+              "source": {
+                "title": "2027年浙江大学数学科学学院招收推免生综合考核实施细则",
+                "url": "http://www.math.zju.edu.cn/2026/0910/c38123a3201126/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "kind": "review",
+              "note": "研究生院公示不少于 7 日。"
+            },
+            {
+              "label": "推免拟录取体检表寄达数学科学学院",
+              "source": {
+                "title": "2027年浙江大学数学科学学院招收推免生综合考核实施细则",
+                "url": "http://www.math.zju.edu.cn/2026/0910/c38123a3201126/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2027-03-31",
+              "kind": "materials",
+              "note": "2027 年 3 月到当地二甲及以上医院体检，体检表须于 3 月 31 日前寄达学院。"
+            },
+            {
+              "label": "春季硕博连读纸质材料递交",
+              "source": {
+                "title": "浙江大学数学科学学院关于申请2027年春季入学硕博连读研究生的通知",
+                "url": "http://www.math.zju.edu.cn/2026/1021/c38123a3217487/page.htm",
+                "publishedAt": "2026-10-21"
+              },
+              "end": "2026-11-16",
+              "kind": "materials",
+              "note": "申请表、两份专家推荐书、成绩单和英语成绩证明交至海纳苑 2 幢 615 办公室。"
+            },
+            {
+              "label": "春季硕博连读网报与材料上传",
+              "source": {
+                "title": "浙江大学数学科学学院关于申请2027年春季入学硕博连读研究生的通知",
+                "url": "http://www.math.zju.edu.cn/2026/1021/c38123a3217487/page.htm",
+                "publishedAt": "2026-10-21"
+              },
+              "start": "2026-10-20T09:00:00+08:00",
+              "end": "2026-11-20T20:00:00+08:00",
+              "note": "在学校博士报名系统网报，并扫描上传推荐书、成绩单和英语成绩证明。"
+            },
+            {
+              "label": "春季硕博连读复试",
+              "source": {
+                "title": "浙江大学数学科学学院关于申请2027年春季入学硕博连读研究生的通知",
+                "url": "http://www.math.zju.edu.cn/2026/1021/c38123a3217487/page.htm",
+                "publishedAt": "2026-10-21"
+              },
+              "kind": "review",
+              "note": "学院预计在 2026 年 11 月下旬举行，实际复试时间见学院通知。",
+              "tentative": true
             }
           ],
           "source": {
@@ -169942,6 +170991,37 @@
               },
               "end": "2026-12-10",
               "kind": "materials"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-09T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 8 日 24:00。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为化学（070300）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“理学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“理学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ad639337-b5cf-40a2-8ecc-cb32e49fc1a7.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，仅招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -169980,6 +171060,37 @@
               },
               "end": "2027-03-30",
               "kind": "materials"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-10T12:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为地质学（070900）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“理学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“理学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ad639337-b5cf-40a2-8ecc-cb32e49fc1a7.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，仅招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -170009,6 +171120,27 @@
               "end": "2026-11-30",
               "kind": "materials",
               "note": "只接受 EMS，按邮戳计算。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T10:00:00+08:00",
+              "end": "2026-09-10T23:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "“理学+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“理学+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ad639337-b5cf-40a2-8ecc-cb32e49fc1a7.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，仅招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -170038,6 +171170,27 @@
               "end": "2026-11-30",
               "kind": "materials",
               "note": "邮寄以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
+            },
+            {
+              "label": "“文科+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“文科+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/854850dd-59ad-446d-9374-f9e10bb98d98.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -170067,6 +171220,17 @@
               "end": "2026-11-22",
               "kind": "materials",
               "note": "按寄出时间计算，只接受顺丰。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T00:00:00+08:00",
+              "end": "2026-09-07T12:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
             }
           ],
           "source": {
@@ -170096,6 +171260,17 @@
               "end": "2026-11-20",
               "kind": "materials",
               "note": "以寄出邮戳时间为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T09:00:00+08:00",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
             }
           ],
           "source": {
@@ -170125,6 +171300,17 @@
               "end": "2026-11-20",
               "kind": "materials",
               "note": "学院还注明邮寄以 11 月 25 日之前邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T00:00:00+08:00",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
             }
           ],
           "source": {
@@ -170154,6 +171340,100 @@
               "end": "2026-12-01",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T00:00:00+08:00",
+              "end": "2026-09-10T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 9 日 24:00。"
+            },
+            {
+              "label": "推免直博电子材料上传",
+              "source": {
+                "title": "浙江大学物理学院2027年招收推免生综合考核实施细则",
+                "url": "https://physics.zju.edu.cn/2026/0910/c69706a3201144/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "kind": "materials",
+              "note": "按院系细则上传申请材料及专家推荐书，面试时按要求提交纸质材料。"
+            },
+            {
+              "label": "推免直博面试",
+              "source": {
+                "title": "浙江大学物理学院2027年招收推免生综合考核实施细则",
+                "url": "https://physics.zju.edu.cn/2026/0910/c69706a3201144/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "kind": "review",
+              "note": "细则安排线下面试在 2026 年 9 月中下旬，具体时间和场地由学院在钉钉通知。",
+              "tentative": true
+            },
+            {
+              "label": "拟录取推免生研招网志愿填报",
+              "source": {
+                "title": "浙江大学物理学院2027年招收推免生综合考核实施细则",
+                "url": "https://physics.zju.edu.cn/2026/0910/c69706a3201144/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-21",
+              "end": "2026-09-21",
+              "note": "学院要求拟录取考生当日填报，具体操作以学院通知和系统消息为准。"
+            },
+            {
+              "label": "推免直博复试通知确认",
+              "source": {
+                "title": "浙江大学物理学院2027年招收推免生综合考核实施细则",
+                "url": "https://physics.zju.edu.cn/2026/0910/c69706a3201144/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-22T09:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免直博待录取通知确认",
+              "source": {
+                "title": "浙江大学物理学院2027年招收推免生综合考核实施细则",
+                "url": "https://physics.zju.edu.cn/2026/0910/c69706a3201144/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-24T14:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免直博拟录取名单公示",
+              "source": {
+                "title": "浙江大学物理学院2027年招收推免生综合考核实施细则",
+                "url": "https://physics.zju.edu.cn/2026/0910/c69706a3201144/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "kind": "review",
+              "note": "研究生院公示不少于 7 日。"
+            },
+            {
+              "label": "推免拟录取体检表寄达物理学院",
+              "source": {
+                "title": "浙江大学物理学院2027年招收推免生综合考核实施细则",
+                "url": "https://physics.zju.edu.cn/2026/0910/c69706a3201144/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "end": "2027-03-31",
+              "kind": "materials",
+              "note": "2027 年 3 月自行到当地二甲及以上医院体检，体检表须于 3 月 31 日前寄达学院。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为物理学（070200）。按本院系通知办理报名及复试。"
             }
           ],
           "source": {
@@ -170192,6 +171472,27 @@
               "start": "2026-10-20",
               "end": "2026-11-20",
               "kind": "materials"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T09:00:00+08:00",
+              "end": "2026-09-10T23:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "“文科+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“文科+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/854850dd-59ad-446d-9374-f9e10bb98d98.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -170221,6 +171522,27 @@
               "end": "2026-12-10",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-10",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "“信息+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“信息+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ef8da877-139d-499b-9b33-ba45db726894.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -170250,6 +171572,37 @@
               "end": "2026-11-25",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10T09:00:00+08:00",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
+            },
+            {
+              "label": "基础交叉博士生专项推免直博",
+              "source": {
+                "title": "浙江大学基础交叉研究院2027年基础交叉博士生专项（推荐免试）招生简章",
+                "url": "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+                "publishedAt": "2026-09-09"
+              },
+              "kind": "system",
+              "note": "本院系依托专业为人工智能（089901）。按本院系通知办理报名及复试。"
+            },
+            {
+              "label": "“信息+X”博士培养专项",
+              "source": {
+                "title": "浙江大学2027年“信息+X”博士培养专项计划招生简章",
+                "url": "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ef8da877-139d-499b-9b33-ba45db726894.pdf",
+                "publishedAt": "2026-08-11"
+              },
+              "kind": "system",
+              "note": "本院系列入专项简章，原则上招收直博生和硕博连读生。报名及考核按院系通知办理。"
             }
           ],
           "source": {
@@ -170269,6 +171622,17 @@
               },
               "start": "2026-10-20T09:00:00+08:00",
               "end": "2026-11-20T20:00:00+08:00"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-11T00:00:00+08:00",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。原公告截止为 9 月 10 日 24:00。"
             }
           ],
           "source": {
@@ -170298,6 +171662,74 @@
               "end": "2026-12-20",
               "kind": "materials",
               "note": "以邮戳为准。"
+            },
+            {
+              "label": "院系推免预报名",
+              "source": {
+                "title": "浙江大学2027年各院系推免预报名起止时间",
+                "url": "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2"
+              },
+              "start": "2026-08-10",
+              "end": "2026-09-10",
+              "kind": "system",
+              "note": "校内推免预报名时段，具体直博专业及材料要求见报考院系公告。"
+            },
+            {
+              "label": "推免直博电子材料上传",
+              "source": {
+                "title": "2027年浙江大学爱丁堡大学联合学院招收推免生综合考核实施细则",
+                "url": "https://zje.zju.edu.cn/2026/0914/c77408a3202046/page.htm"
+              },
+              "kind": "materials",
+              "note": "按院系细则上传申请材料及专家推荐书，面试时按要求提交纸质材料。"
+            },
+            {
+              "label": "推免直博面试",
+              "source": {
+                "title": "2027年浙江大学爱丁堡大学联合学院招收推免生综合考核实施细则",
+                "url": "https://zje.zju.edu.cn/2026/0914/c77408a3202046/page.htm"
+              },
+              "start": "2026-09-17",
+              "end": "2026-09-17",
+              "kind": "review",
+              "note": "具体地点由学院另行通知。"
+            },
+            {
+              "label": "拟录取推免生研招网志愿填报",
+              "source": {
+                "title": "2027年浙江大学爱丁堡大学联合学院招收推免生综合考核实施细则",
+                "url": "https://zje.zju.edu.cn/2026/0914/c77408a3202046/page.htm"
+              },
+              "start": "2026-09-21",
+              "end": "2026-09-21",
+              "note": "学院要求拟录取考生当日填报，具体操作以学院通知和系统消息为准。"
+            },
+            {
+              "label": "推免直博复试通知确认",
+              "source": {
+                "title": "2027年浙江大学爱丁堡大学联合学院招收推免生综合考核实施细则",
+                "url": "https://zje.zju.edu.cn/2026/0914/c77408a3202046/page.htm"
+              },
+              "start": "2026-09-22T09:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免直博待录取通知确认",
+              "source": {
+                "title": "2027年浙江大学爱丁堡大学联合学院招收推免生综合考核实施细则",
+                "url": "https://zje.zju.edu.cn/2026/0914/c77408a3202046/page.htm"
+              },
+              "start": "2026-09-24T14:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免直博拟录取名单公示",
+              "source": {
+                "title": "2027年浙江大学爱丁堡大学联合学院招收推免生综合考核实施细则",
+                "url": "https://zje.zju.edu.cn/2026/0914/c77408a3202046/page.htm"
+              },
+              "kind": "review",
+              "note": "研究生院公示不少于 7 日。"
             }
           ],
           "source": {

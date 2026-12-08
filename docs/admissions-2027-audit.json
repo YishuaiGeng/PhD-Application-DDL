@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 324,
     "currentListedDepartments": 3780,
     "currentDepartmentsWithDates": 3530,
-    "confirmedRegistrationDeadlines": 4089,
+    "confirmedRegistrationDeadlines": 4093,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2791,9 +2791,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10335",
         "departmentCount": 42
       },
-      "siteCandidates": 48,
-      "sitesChecked": 60,
-      "verifiedSchoolTimeItems": 5,
+      "siteCandidates": 66,
+      "sitesChecked": 80,
+      "verifiedSchoolTimeItems": 21,
       "verifiedCurrentDepartments": 43,
       "departmentsWithDates": 43,
       "chsiProfile": {
@@ -2848,8 +2848,27 @@
         "https://physics.zju.edu.cn/2026/1019/c69706a3216693/page.htm",
         "https://polymer.zju.edu.cn/2026/1020/c38014a3216974/page.htm",
         "https://zje.zju.edu.cn/2026/1022/c77408a3218020/page.htm",
-        "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm"
-      ]
+        "http://www.cmm.zju.edu.cn/2026/1125/c58749a3230814/page.htm",
+        "http://sociology.zju.edu.cn/index.php/News/details.html?id=943&tid=0&sid=2",
+        "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/77d1c666-4a16-4226-b85c-74828c43282d.pdf",
+        "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/854850dd-59ad-446d-9374-f9e10bb98d98.pdf",
+        "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ad639337-b5cf-40a2-8ecc-cb32e49fc1a7.pdf",
+        "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/dee14902-9805-46da-9555-c061909506e2.pdf",
+        "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/e772d472-f33d-4504-9162-b9b865864ba6.pdf",
+        "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ee485a93-e299-4f7d-9806-3234f4b9ad32.pdf",
+        "http://www.grs.zju.edu.cn/_upload/article/files/cc/c5/8752b78a4f15a4eed394bb6c1bb8/ef8da877-139d-499b-9b33-ba45db726894.pdf",
+        "http://www.grs.zju.edu.cn/yjszs/2026/0805/c28498a3193539/page.htm",
+        "http://www.grs.zju.edu.cn/yjszs/2026/0811/c28504a3194555/page.htm",
+        "http://www.grs.zju.edu.cn/yjszs/2026/1019/c28499a3216615/page.htm",
+        "http://www.math.zju.edu.cn/2026/0910/c38123a3201126/page.htm",
+        "http://www.math.zju.edu.cn/2026/1021/c38123a3217487/page.htm",
+        "https://futre.zju.edu.cn/2026/0909/c83566a3200343/page.htm",
+        "https://physics.zju.edu.cn/2026/0910/c69706a3201144/page.htm",
+        "https://yjsy.zju.edu.cn/open/zsss/ZsssBksmOpenList?nf=2027&bksmlx=2",
+        "https://yz.chsi.com.cn/tm/",
+        "https://zje.zju.edu.cn/2026/0914/c77408a3202046/page.htm"
+      ],
+      "reviewNote": "复核校方公开推免预报名表，共 43 条。将 42 条对应到本库当年博士招生单位，其中校区合列条目采用爱丁堡大学联合学院时段。工程师学院条目链接为专业学位硕士推免通知。录入物理学院、数学科学学院及爱丁堡大学联合学院的直博考核、研招网确认和公示信息。补核数学科学学院春季硕博连读纸质材料、网报及社会学系社会工作博士考核名单发布时间。按专项简章表 1 核对基础交叉直博专项 23 个专业条目及 21 个依托院系，并补录七项多学科交叉培养计划。理学专项名列物理高等研究院，独立报考代码待核实。春季硕博连读时点及审核流程以学校独立报名通知为据。"
     },
     {
       "slug": "cn-115",
