@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 308,
     "schoolsWithCurrentDates": 305,
     "schoolsWithOfficialCandidates": 312,
-    "currentListedDepartments": 3687,
-    "currentDepartmentsWithDates": 3445,
-    "confirmedRegistrationDeadlines": 3918,
+    "currentListedDepartments": 3692,
+    "currentDepartmentsWithDates": 3450,
+    "confirmedRegistrationDeadlines": 3928,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -4308,8 +4308,8 @@
         "departmentCount": 26
       },
       "siteCandidates": 9,
-      "sitesChecked": 45,
-      "verifiedSchoolTimeItems": 18,
+      "sitesChecked": 46,
+      "verifiedSchoolTimeItems": 19,
       "verifiedCurrentDepartments": 30,
       "departmentsWithDates": 30,
       "chsiProfile": {
@@ -4323,9 +4323,10 @@
         "https://yjszs.njmu.edu.cn/2026/1014/c21036a311629/page.htm",
         "https://yjszs.njmu.edu.cn/2026/1014/c21036a311630/page.htm",
         "https://yjszs.njmu.edu.cn/2026/1123/c21036a311628/page.htm",
-        "https://yjszs.njmu.edu.cn/_upload/article/files/98/bb/9e1fa89b49a085a91c4d2e5cb3d7/b9e2fcbb-6115-4ea4-8313-daf751cde40b.pdf"
+        "https://yjszs.njmu.edu.cn/_upload/article/files/98/bb/9e1fa89b49a085a91c4d2e5cb3d7/b9e2fcbb-6115-4ea4-8313-daf751cde40b.pdf",
+        "https://yjszs.njmu.edu.cn/2026/1014/c21042a311630/page.htm"
       ],
-      "reviewNote": "补录公共卫生学院（一）定向就业专业学位博士批次的报名、材料和考核方式。"
+      "reviewNote": "补录公共卫生学院（一）定向就业专业学位博士批次的报名、材料和考核方式。 将临床和口腔学硕校内优选试点网报、材料、资格评审和综合考核安排关联至公告中的 6 个学院。"
     },
     {
       "slug": "cn-169",
@@ -6375,11 +6376,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10264",
         "departmentCount": 9
       },
-      "siteCandidates": 3,
-      "sitesChecked": 13,
+      "siteCandidates": 10,
+      "sitesChecked": 20,
       "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 4,
+      "departmentsWithDates": 4,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368134.dhtml",
         "pagesChecked": 3
@@ -6387,8 +6388,16 @@
       "candidateSourceUrls": [
         "https://yjs.shou.edu.cn/2026/0916/c18604a355417/page.htm",
         "https://yjs.shou.edu.cn/2026/1127/c18604a357888/page.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://hyxy.shou.edu.cn/2026/0917/c7867a355475/page.htm",
+        "https://jmxy.shou.edu.cn/2026/0917/c864a355451/page.htm",
+        "https://jmxy.shou.edu.cn/_upload/article/files/e5/88/4797000a4e62bf19dacb0218bc92/30b90d66-b2dc-4158-87f0-3908890431fe.pdf",
+        "https://spxy.shou.edu.cn/2026/0916/c17577a355433/page.htm",
+        "https://spxy.shou.edu.cn/_upload/article/files/e1/78/649a07b646689ed6d8a6bce5fa95/7c4f99f0-b7a3-4d15-9563-2fef16b5e540.pdf",
+        "https://sthj.shou.edu.cn/2026/0918/c8789a355503/page.htm",
+        "https://sthj.shou.edu.cn/_upload/article/files/0d/24/add7fcb14845890cd2c02c47ba93/08cf7b57-8976-4210-b3a1-889fdda8b85a.pdf"
+      ],
+      "reviewNote": "已核到海洋生物资源与管理学院、海洋科学与生态环境学院、食品学院、经济管理学院 4 个直博招生单位及材料、复试规则。其他单位仍待核实。"
     },
     {
       "slug": "cn-310",
@@ -7561,9 +7570,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10534",
         "departmentCount": 10
       },
-      "siteCandidates": 8,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 6,
+      "siteCandidates": 20,
+      "sitesChecked": 31,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 10,
       "departmentsWithDates": 10,
       "chsiProfile": {
@@ -7571,8 +7580,28 @@
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
-        "https://graduate.hnust.edu.cn/docs/2026-11/5950eecd21a04b1f8cc0f0abe53ea7b6.pdf"
-      ]
+        "https://graduate.hnust.edu.cn/docs/2026-11/5950eecd21a04b1f8cc0f0abe53ea7b6.pdf",
+        "https://chem.hnust.edu.cn/sytzgg/2ba3be0665a54328b21ec9a121c98724.htm",
+        "https://chem.hnust.edu.cn/sytzgg/dc7279fb933345ff80a03800175513ce.htm",
+        "https://computer.hnust.edu.cn/tzgg/6511ed2709644674a7488d4c38770ba1.htm",
+        "https://computer.hnust.edu.cn/tzgg/baab75630c564c9b83f13e0cfe1d8296.htm",
+        "https://graduate.hnust.edu.cn/zsgz/bszs/21cc75cc34f24bc196c2e09c0a8bb389.htm",
+        "https://jd.hnust.edu.cn/tzgg/191c6054199e45609f138fe696ad0487.htm",
+        "https://jd.hnust.edu.cn/tzgg/e78b7775f0ea4836b9470be32ebe48d1.htm",
+        "https://marxism.hnust.edu.cn/yjsjy/yjszs/421b77515ca64279bbea542b4dbefe9b.htm",
+        "https://marxism.hnust.edu.cn/yjsjy/yjszs/a29e8fac292540b59067d4d3e91fb12d.htm",
+        "https://math.hnust.edu.cn/rcpy/yjsjy/zszx/5c39a2ddfc284510b1609197bc11bbb6.htm",
+        "https://math.hnust.edu.cn/rcpy/yjsjy/zszx/fe410a173e5045e8b685b34d7ffc6a36.htm",
+        "https://sxy.hnust.edu.cn/rcpy/bsjy/bsjwgg/388fa54abbbb4cef8a03b10f6ba45beb.htm",
+        "https://sxy.hnust.edu.cn/rcpy/bsjy/bsjwgg/b39be7705d024f189253a90d994e5d10.htm",
+        "https://tmxy.hnust.edu.cn/rcpy/yjsjy/zxtz/08111abd99e5434a989f719cc50a0af5.htm",
+        "https://tmxy.hnust.edu.cn/rcpy/yjsjy/zxtz/feef7d9960a0440481b2ca9071d0e2db.htm",
+        "https://xinxi.hnust.edu.cn/tzgg/13fb2869a00f4410b2e82d297e2c1540.htm",
+        "https://xinxi.hnust.edu.cn/tzgg/7415aa5443e04c74b28c67b9003f0f40.htm",
+        "https://zaxy.hnust.edu.cn/xwzx/tzgg/5298e60205d44c39b6c54c0ea7c77c3e.htm",
+        "https://zaxy.hnust.edu.cn/xwzx/tzgg/c91a872f589b4c4aaeffdb0b4e64d5c5.htm"
+      ],
+      "reviewNote": "核对 9 个学院的 18 份首批实施细则，按两种招生方式录入电子材料邮箱、1 月 8 至 10 日考核及地点。"
     },
     {
       "slug": "cn-389",
@@ -11890,10 +11919,10 @@
         "state": "unmatched"
       },
       "siteCandidates": 3,
-      "sitesChecked": 13,
+      "sitesChecked": 15,
       "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "status": "notMatched"
       },
@@ -11901,7 +11930,8 @@
         "https://www.gs.stu.edu.cn/list/11/post/b70c5001-c96f-45a4-8efc-cc1f015ed161",
         "https://www.gs.stu.edu.cn/list/81/post/f01d4367-8904-4c4c-a856-c77ce45e4e86",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "按学校推免简章及拟录取公示确认医学院眼科学本科直博，并补入已核报名、材料、复试和拟录取节点。"
     },
     {
       "slug": "cn-3825",
