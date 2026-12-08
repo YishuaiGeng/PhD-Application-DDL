@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 307,
     "schoolsWithCurrentDates": 304,
     "schoolsWithOfficialCandidates": 311,
-    "currentListedDepartments": 3640,
-    "currentDepartmentsWithDates": 3388,
-    "confirmedRegistrationDeadlines": 3802,
+    "currentListedDepartments": 3657,
+    "currentDepartmentsWithDates": 3405,
+    "confirmedRegistrationDeadlines": 3810,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1414,19 +1414,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10427",
         "departmentCount": 9
       },
-      "siteCandidates": 2,
-      "sitesChecked": 12,
+      "siteCandidates": 3,
+      "sitesChecked": 16,
       "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 11,
+      "departmentsWithDates": 11,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368278.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "http://yz.ujn.edu.cn/info/1011/4534.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+      ],
+      "reviewNote": "校方推免复试方案公示列出 11 个明确接收应届生推免硕博连读的单位，包含政法学院社会学。同期查询校方 2027 年博士普通招生专业目录尚无条目。"
     },
     {
       "slug": "cn-72",
@@ -4083,11 +4085,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10332",
         "departmentCount": 3
       },
-      "siteCandidates": 3,
-      "sitesChecked": 13,
+      "siteCandidates": 6,
+      "sitesChecked": 24,
       "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 3,
+      "departmentsWithDates": 3,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368152.dhtml",
         "pagesChecked": 3
@@ -4095,8 +4097,12 @@
       "candidateSourceUrls": [
         "https://yjsb.usts.edu.cn/info/1048/4694.htm",
         "https://yjsb.usts.edu.cn/info/1048/4706.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://aup.usts.edu.cn/info/1114/3358.htm",
+        "https://civil.usts.edu.cn/info/1044/3956.htm",
+        "https://ese.usts.edu.cn/info/1012/5932.htm"
+      ],
+      "reviewNote": "校方章程列出的 4 个本科直博学科均找到当年学院细则，共 3 个招生学院。学院名称按细则记录。"
     },
     {
       "slug": "cn-164",
@@ -6986,19 +6992,22 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10689",
         "departmentCount": 3
       },
-      "siteCandidates": 2,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 4,
+      "sitesChecked": 14,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 3,
+      "departmentsWithDates": 3,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368511.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "http://www.ynufe.edu.cn/__local/0/FF/71/86565F0EC2BCB19069D00E7DC00_CB3E952F_4294F.pdf",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://www.ynufe.edu.cn/__local/0/FF/71/86565F0EC2BCB19069D00E7DC00_CB3E952F_4294F.pdf",
+        "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm"
+      ],
+      "reviewNote": "核对校方章程附载目录的直博生行，确认商学院、统计与数学学院和经济学院三个招生单位。院系独立报考及考核场次待核实。"
     },
     {
       "slug": "cn-357",
@@ -8890,8 +8899,8 @@
         "departmentCount": 6
       },
       "siteCandidates": 2,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 2,
+      "sitesChecked": 11,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -8901,7 +8910,8 @@
       "candidateSourceUrls": [
         "https://graduate.imust.edu.cn/info/1134/5555.htm",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "校方明确 5 个本科直博专业，学院代码和具体考核场次待核实。目录附件需验证码。"
     },
     {
       "slug": "cn-506",
@@ -8952,8 +8962,8 @@
         "departmentCount": 15
       },
       "siteCandidates": 2,
-      "sitesChecked": 6,
-      "verifiedSchoolTimeItems": 2,
+      "sitesChecked": 8,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -10185,9 +10195,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10032",
         "departmentCount": 11
       },
-      "siteCandidates": 7,
-      "sitesChecked": 20,
-      "verifiedSchoolTimeItems": 9,
+      "siteCandidates": 8,
+      "sitesChecked": 23,
+      "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -10201,7 +10211,8 @@
         "http://yjsy.blcu.edu.cn/info/1071/9349.htm",
         "http://yjsy.blcu.edu.cn/info/1071/9489.htm",
         "http://yjsy.blcu.edu.cn/virtual_attach_file.vsb?afc=8UNUibUllDol-DMDNL8M7n7oRGaMRGssMmNDn7nkol7sLmN0gihFp2hmCIa0Lky8nkyiMkyZnRQfMNLYnRLin7QfUmGiUzT7MRQkoRvZU4TFMmG4MR78L46FL4vDLm9Jv2nto4OeosT/vYhXptQ0g47aM4G0ozUYoSbw62Z8c&oid=2070671048&tid=1070&nid=9429&e=.pdf",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "http://yjsy.blcu.edu.cn/info/1071/9499.htm"
       ],
       "reviewNote": "核验官网工作办法附件和直博目录。目录含 19 个专业，院系归属和复试场次仍待核实。"
     },

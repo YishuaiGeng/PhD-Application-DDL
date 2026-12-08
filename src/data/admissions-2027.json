@@ -169357,6 +169357,16 @@
           },
           "kind": "review",
           "note": "具体面试时间、地点由各学院通知。"
+        },
+        {
+          "label": "本科直博复试纸质申请材料提交",
+          "source": {
+            "title": "内蒙古工业大学2027年接收推荐免试研究生和直博生的办法",
+            "url": "http://yjsch.imut.edu.cn/info/1171/1802.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "materials",
+          "note": "A4 打印装订一份，于各学院复试期间提交。"
         }
       ],
       "departments": []
@@ -172230,8 +172240,9 @@
     },
     "cn-356": {
       "notice": {
-        "title": "云南财经大学2027年接收推免硕士研究生（含直博生）复试录取实施细则",
-        "url": "http://www.ynufe.edu.cn/__local/0/FF/71/86565F0EC2BCB19069D00E7DC00_CB3E952F_4294F.pdf"
+        "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+        "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+        "publishedAt": "2026-09-15"
       },
       "windows": [
         {
@@ -172247,16 +172258,240 @@
         {
           "label": "直博招生学院复试",
           "source": {
-            "title": "云南财经大学2027年接收推免硕士研究生（含直博生）复试录取实施细则",
-            "url": "http://www.ynufe.edu.cn/__local/0/FF/71/86565F0EC2BCB19069D00E7DC00_CB3E952F_4294F.pdf"
+            "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+            "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+            "publishedAt": "2026-09-15"
           },
           "start": "2026-09-23",
           "end": "2026-10-15",
           "kind": "review",
           "note": "实际复试方式和日期以各学院的实施细则为准。"
+        },
+        {
+          "label": "本科直博资格材料提交",
+          "source": {
+            "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+            "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "materials",
+          "note": "按报考学院细则提交导师审核表、两名专家的书面推荐意见及规定材料。"
+        },
+        {
+          "label": "本科直博复试费",
+          "source": {
+            "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+            "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "payment",
+          "note": "校方章程列明每名直博考生 150 元，缴纳时点以学院通知为准。"
+        },
+        {
+          "label": "本科直博待录取确认",
+          "source": {
+            "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+            "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "system",
+          "note": "按报考学院规定的时间在研招网推免服务系统确认。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "商学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "目录列出本院直博专业会计学（120201）、技术经济及管理（120204）。实际填报时段按报考学院复试录取实施细则。"
+            },
+            {
+              "label": "直博招生学院复试",
+              "source": {
+                "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+                "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "start": "2026-09-23",
+              "end": "2026-10-15",
+              "kind": "review",
+              "note": "实际复试方式和日期以各学院的实施细则为准。"
+            },
+            {
+              "label": "本科直博资格材料提交",
+              "source": {
+                "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+                "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "materials",
+              "note": "按报考学院细则提交导师审核表、两名专家的书面推荐意见及规定材料。"
+            },
+            {
+              "label": "本科直博复试费",
+              "source": {
+                "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+                "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "payment",
+              "note": "校方章程列明每名直博考生 150 元，缴纳时点以学院通知为准。"
+            },
+            {
+              "label": "本科直博待录取确认",
+              "source": {
+                "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+                "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "system",
+              "note": "按报考学院规定的时间在研招网推免服务系统确认。"
+            }
+          ],
+          "source": {
+            "title": "云南财经大学2027年接收推荐免试攻读研究生招生专业目录（含直博生）",
+            "url": "https://www.ynufe.edu.cn/__local/0/FF/71/86565F0EC2BCB19069D00E7DC00_CB3E952F_4294F.pdf",
+            "publishedAt": "2026-09-15"
+          },
+          "code": "303"
+        },
+        {
+          "name": "统计与数学学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "目录列出本院直博专业统计学（071400）。实际填报时段按报考学院复试录取实施细则。"
+            },
+            {
+              "label": "直博招生学院复试",
+              "source": {
+                "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+                "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "start": "2026-09-23",
+              "end": "2026-10-15",
+              "kind": "review",
+              "note": "实际复试方式和日期以各学院的实施细则为准。"
+            },
+            {
+              "label": "本科直博资格材料提交",
+              "source": {
+                "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+                "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "materials",
+              "note": "按报考学院细则提交导师审核表、两名专家的书面推荐意见及规定材料。"
+            },
+            {
+              "label": "本科直博复试费",
+              "source": {
+                "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+                "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "payment",
+              "note": "校方章程列明每名直博考生 150 元，缴纳时点以学院通知为准。"
+            },
+            {
+              "label": "本科直博待录取确认",
+              "source": {
+                "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+                "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "system",
+              "note": "按报考学院规定的时间在研招网推免服务系统确认。"
+            }
+          ],
+          "source": {
+            "title": "云南财经大学2027年接收推荐免试攻读研究生招生专业目录（含直博生）",
+            "url": "https://www.ynufe.edu.cn/__local/0/FF/71/86565F0EC2BCB19069D00E7DC00_CB3E952F_4294F.pdf",
+            "publishedAt": "2026-09-15"
+          },
+          "code": "307"
+        },
+        {
+          "name": "经济学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "目录列出本院直博专业西方经济学（020104）、世界经济（020105）、国民经济学（020201）、区域经济学（020202）、财政学（020203）、金融学（020204）。实际填报时段按报考学院复试录取实施细则。"
+            },
+            {
+              "label": "直博招生学院复试",
+              "source": {
+                "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+                "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "start": "2026-09-23",
+              "end": "2026-10-15",
+              "kind": "review",
+              "note": "实际复试方式和日期以各学院的实施细则为准。"
+            },
+            {
+              "label": "本科直博资格材料提交",
+              "source": {
+                "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+                "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "materials",
+              "note": "按报考学院细则提交导师审核表、两名专家的书面推荐意见及规定材料。"
+            },
+            {
+              "label": "本科直博复试费",
+              "source": {
+                "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+                "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "payment",
+              "note": "校方章程列明每名直博考生 150 元，缴纳时点以学院通知为准。"
+            },
+            {
+              "label": "本科直博待录取确认",
+              "source": {
+                "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
+                "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
+                "publishedAt": "2026-09-15"
+              },
+              "kind": "system",
+              "note": "按报考学院规定的时间在研招网推免服务系统确认。"
+            }
+          ],
+          "source": {
+            "title": "云南财经大学2027年接收推荐免试攻读研究生招生专业目录（含直博生）",
+            "url": "https://www.ynufe.edu.cn/__local/0/FF/71/86565F0EC2BCB19069D00E7DC00_CB3E952F_4294F.pdf",
+            "publishedAt": "2026-09-15"
+          },
+          "code": "327"
+        }
+      ]
     },
     "cn-263": {
       "notice": {
@@ -172345,7 +172580,27 @@
             "url": "https://graduate.imust.edu.cn/info/1134/5555.htm"
           },
           "kind": "review",
-          "note": "直博接收学科见学校公告，考核及确认时间以各招生学院通知为准。"
+          "note": "接收冶金工程（080600）、材料科学与工程（080500）、机械工程（080200）、矿业工程（081900）和矿业智能科学与工程（0819Z2）直博生。考核及确认以各招生学院通知为准。"
+        },
+        {
+          "label": "直博报名材料提交",
+          "source": {
+            "title": "内蒙古科技大学2027年接收推荐免试研究生（含直博生）招生录取工作办法",
+            "url": "https://graduate.imust.edu.cn/info/1134/5555.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "materials",
+          "note": "包括登记表、成绩单及至少两名本学科专家的书面推荐等，办理时点按学院通知。"
+        },
+        {
+          "label": "直博报名缴费",
+          "source": {
+            "title": "内蒙古科技大学2027年接收推荐免试研究生（含直博生）招生录取工作办法",
+            "url": "https://graduate.imust.edu.cn/info/1134/5555.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "payment",
+          "note": "学校要求在规定时间内完成缴费和材料审核，具体时点见有关通知。"
         }
       ],
       "departments": []
@@ -191062,6 +191317,17 @@
           },
           "kind": "system",
           "note": "目录列出 18 个学术学位专业和 1 个专业学位专业。报考专业和代码以研招网推免服务系统为准。"
+        },
+        {
+          "label": "本科直博预推免复试成绩开始公布",
+          "source": {
+            "title": "北京语言大学 2027 年接收推免研究生（含直博生）复试成绩（更新中）",
+            "url": "http://yjsy.blcu.edu.cn/info/1071/9499.htm",
+            "publishedAt": "2026-09-18"
+          },
+          "start": "2026-09-18",
+          "kind": "review",
+          "note": "成绩在学校预推免系统陆续更新。"
         }
       ],
       "departments": []
@@ -194613,7 +194879,173 @@
           "tentative": true
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "建筑与城市规划学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "本院接收直博专业为城乡规划学（0833）。此处为研招网全国系统时段。"
+            },
+            {
+              "label": "本科直博申请材料提交",
+              "source": {
+                "title": "苏州科技大学2027年接收推荐免试研究生（含直博生）预报名通知",
+                "url": "https://yjsb.usts.edu.cn/info/1048/4694.htm",
+                "publishedAt": "2026-09-03"
+              },
+              "end": "2026-09-17T16:00:00+08:00",
+              "kind": "materials",
+              "note": "校内系统上传材料，含个人作品集和两封推荐信。"
+            },
+            {
+              "label": "本科直博复试缴费",
+              "source": {
+                "title": "苏州科技大学2027年接收推荐免试研究生（含直博生）招生章程",
+                "url": "https://yjsb.usts.edu.cn/info/1048/4706.htm",
+                "publishedAt": "2026-09-16"
+              },
+              "kind": "payment",
+              "note": "学校章程规定推免生免收复试费。"
+            },
+            {
+              "label": "直博远程复试模拟测试",
+              "source": {
+                "title": "苏州科技大学建筑与城市规划学院2027年接收推荐免试研究生（含直博生）工作实施细则",
+                "url": "https://aup.usts.edu.cn/info/1114/3358.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-23T09:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博综合素质考核",
+              "source": {
+                "title": "苏州科技大学建筑与城市规划学院2027年接收推荐免试研究生（含直博生）工作实施细则",
+                "url": "https://aup.usts.edu.cn/info/1114/3358.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "start": "2026-09-23T13:30:00+08:00",
+              "kind": "review",
+              "note": "通过学信网平台进行远程复试。"
+            }
+          ],
+          "source": {
+            "title": "苏州科技大学建筑与城市规划学院2027年接收推荐免试研究生（含直博生）工作实施细则",
+            "url": "https://aup.usts.edu.cn/info/1114/3358.htm",
+            "publishedAt": "2026-09-17"
+          }
+        },
+        {
+          "name": "环境科学与工程学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "本院接收直博专业为环境科学与工程（0830）。此处为研招网全国系统时段。"
+            },
+            {
+              "label": "本科直博申请材料提交",
+              "source": {
+                "title": "苏州科技大学环境科学与工程学院2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作实施细则",
+                "url": "https://ese.usts.edu.cn/info/1012/5932.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "materials",
+              "note": "在校内报考服务系统上传审核材料，直博生另交两封专家推荐信。"
+            },
+            {
+              "label": "本科直博复试缴费",
+              "source": {
+                "title": "苏州科技大学2027年接收推荐免试研究生（含直博生）招生章程",
+                "url": "https://yjsb.usts.edu.cn/info/1048/4706.htm",
+                "publishedAt": "2026-09-16"
+              },
+              "kind": "payment",
+              "note": "学校章程规定推免生免收复试费。"
+            },
+            {
+              "label": "本科直博远程复试",
+              "source": {
+                "title": "苏州科技大学环境科学与工程学院2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作实施细则",
+                "url": "https://ese.usts.edu.cn/info/1012/5932.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "review",
+              "note": "具体时点由学院另行通知。"
+            }
+          ],
+          "source": {
+            "title": "苏州科技大学环境科学与工程学院2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作实施细则",
+            "url": "https://ese.usts.edu.cn/info/1012/5932.htm",
+            "publishedAt": "2026-09-17"
+          }
+        },
+        {
+          "name": "土木工程学院",
+          "windows": [
+            {
+              "label": "本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "本院接收直博专业为土木工程（081400）、低空技术与工程（0814Z1）。此处为研招网全国系统时段。"
+            },
+            {
+              "label": "本科直博申请材料提交",
+              "source": {
+                "title": "苏州科技大学土木工程学院2027年接收推荐免试研究生（含直博生）工作实施细则",
+                "url": "https://civil.usts.edu.cn/info/1044/3956.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "materials",
+              "note": "将签章齐全的申请材料合并为一个 PDF，通过学院规定的邮箱提交。"
+            },
+            {
+              "label": "本科直博复试缴费",
+              "source": {
+                "title": "苏州科技大学2027年接收推荐免试研究生（含直博生）招生章程",
+                "url": "https://yjsb.usts.edu.cn/info/1048/4706.htm",
+                "publishedAt": "2026-09-16"
+              },
+              "kind": "payment",
+              "note": "学校章程规定推免生免收复试费。"
+            },
+            {
+              "label": "本科直博远程复试",
+              "source": {
+                "title": "苏州科技大学土木工程学院2027年接收推荐免试研究生（含直博生）工作实施细则",
+                "url": "https://civil.usts.edu.cn/info/1044/3956.htm",
+                "publishedAt": "2026-09-17"
+              },
+              "kind": "review",
+              "note": "具体时点由学院另行通知。"
+            }
+          ],
+          "source": {
+            "title": "苏州科技大学土木工程学院2027年接收推荐免试研究生（含直博生）工作实施细则",
+            "url": "https://civil.usts.edu.cn/info/1044/3956.htm",
+            "publishedAt": "2026-09-17"
+          }
+        }
+      ]
     },
     "cn-354": {
       "notice": {
@@ -197131,7 +197563,698 @@
           "note": "各学院另行公布复试场次。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "建筑材料制备与测试技术重点实验室",
+          "windows": [
+            {
+              "label": "应届生推免硕博连读研招网填报",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-14",
+              "note": "接收学科为材料科学与工程（080500）。院系另有报名时段。"
+            },
+            {
+              "label": "推免硕博连读资格材料提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "materials",
+              "note": "在济南大学研究生招生管理系统按培养单位要求提交材料，包括硕博连读审核表及两份相关学科专家推荐信。"
+            },
+            {
+              "label": "推免硕博连读现场材料审核",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T08:30:00+08:00",
+              "end": "2026-10-15T09:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "推免硕博连读专业综合能力测试",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-16T09:00:00+08:00",
+              "end": "2026-10-16T10:00:00+08:00",
+              "kind": "review",
+              "note": "学术型笔试。"
+            },
+            {
+              "label": "推免硕博连读综合面试与外语测试",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-16T14:30:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+            "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+          },
+          "code": "301"
+        },
+        {
+          "name": "前沿交叉科学研究院",
+          "windows": [
+            {
+              "label": "应届生推免硕博连读研招网填报",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-09-22",
+              "end": "2026-10-15",
+              "note": "接收学科为化学（070300）。院系另有报名时段。"
+            },
+            {
+              "label": "推免硕博连读资格材料提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "materials",
+              "note": "在济南大学研究生招生管理系统按培养单位要求提交材料，包括硕博连读审核表及两份相关学科专家推荐信。"
+            },
+            {
+              "label": "推免硕博连读资格审查",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T08:30:00+08:00",
+              "end": "2026-10-15T11:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "推免硕博连读复试",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T15:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免硕博连读复试成绩公布",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T20:00:00+08:00",
+              "kind": "review",
+              "note": "公示时点随考核进度调整。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+            "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+          },
+          "code": "307"
+        },
+        {
+          "name": "智能材料与工程研究院",
+          "windows": [
+            {
+              "label": "应届生推免硕博连读研招网填报",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "note": "接收学科为化学、化学工程与技术。报名按校级章程执行。"
+            },
+            {
+              "label": "推免硕博连读资格材料提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "materials",
+              "note": "在济南大学研究生招生管理系统按培养单位要求提交材料，包括硕博连读审核表及两份相关学科专家推荐信。"
+            },
+            {
+              "label": "推免硕博连读复试报到",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T08:30:00+08:00",
+              "kind": "materials",
+              "note": "报到时携带复试材料。"
+            },
+            {
+              "label": "推免硕博连读复试",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T10:30:00+08:00",
+              "end": "2026-10-15T12:00:00+08:00",
+              "kind": "review",
+              "note": "含听力测试。"
+            },
+            {
+              "label": "推免硕博连读待录取确认",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T17:00:00+08:00",
+              "kind": "system",
+              "note": "院系安排表列出的网上确认时点。"
+            }
+          ],
+          "source": {
+            "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+            "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+          },
+          "code": "310"
+        },
+        {
+          "name": "人工智能研究院",
+          "windows": [
+            {
+              "label": "应届生推免硕博连读研招网填报",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-12",
+              "note": "接收学科为计算机科学与技术（081200）。院系另有报名时段。"
+            },
+            {
+              "label": "推免硕博连读资格材料提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "materials",
+              "note": "在济南大学研究生招生管理系统按培养单位要求提交材料，包括硕博连读审核表及两份相关学科专家推荐信。"
+            },
+            {
+              "label": "推免硕博连读资格审查",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T10:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "推免硕博连读复试",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-16T14:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免硕博连读复试成绩公布",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-16T20:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免硕博连读体检表提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "end": "2026-10-30",
+              "kind": "materials",
+              "note": "院系要求 10 月 30 日前提交。"
+            }
+          ],
+          "source": {
+            "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+            "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+          },
+          "code": "311"
+        },
+        {
+          "name": "物理科学与技术学院",
+          "windows": [
+            {
+              "label": "应届生推免硕博连读研招网填报",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "note": "接收学科为物理学（070200）。报名按校级章程执行。"
+            },
+            {
+              "label": "推免硕博连读资格材料提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "materials",
+              "note": "在济南大学研究生招生管理系统按培养单位要求提交材料，包括硕博连读审核表及两份相关学科专家推荐信。"
+            },
+            {
+              "label": "推免硕博连读资格审查",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T09:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "推免硕博连读复试",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T14:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免硕博连读复试成绩公布",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-16T14:00:00+08:00",
+              "kind": "review",
+              "note": "公示时点随考核进度调整。",
+              "tentative": true
+            },
+            {
+              "label": "推免硕博连读体检表提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "end": "2026-10-30",
+              "kind": "materials",
+              "note": "院系要求 10 月 30 日前提交。"
+            }
+          ],
+          "source": {
+            "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+            "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+          },
+          "code": "703"
+        },
+        {
+          "name": "政法学院",
+          "windows": [
+            {
+              "label": "应届生推免硕博连读研招网填报",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-11",
+              "note": "接收学科为社会学（030300）。院系另有报名时段。"
+            },
+            {
+              "label": "推免硕博连读资格材料提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "materials",
+              "note": "在济南大学研究生招生管理系统按培养单位要求提交材料，包括硕博连读审核表及两份相关学科专家推荐信。"
+            },
+            {
+              "label": "推免硕博连读复试缴费",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "payment",
+              "note": "进入复试后在学校招生管理系统提交预审材料并缴费。"
+            },
+            {
+              "label": "推免硕博连读专业笔试与面试",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "review",
+              "note": "场次及地点由学院另行通知。"
+            },
+            {
+              "label": "推免硕博连读复试成绩公示",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "review",
+              "note": "复试成绩在政法学院网站公示 3 天。"
+            },
+            {
+              "label": "推免硕博连读体检报告提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "materials",
+              "note": "复试结束后一周内交到政法学院。"
+            }
+          ],
+          "source": {
+            "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+            "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+          },
+          "code": "706"
+        },
+        {
+          "name": "材料科学与工程学院",
+          "windows": [
+            {
+              "label": "应届生推免硕博连读研招网填报",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-14",
+              "note": "接收学科为材料科学与工程（080500）。院系另有报名时段。"
+            },
+            {
+              "label": "推免硕博连读资格材料提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "materials",
+              "note": "在济南大学研究生招生管理系统按培养单位要求提交材料，包括硕博连读审核表及两份相关学科专家推荐信。"
+            },
+            {
+              "label": "推免硕博连读现场材料审核",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T08:30:00+08:00",
+              "end": "2026-10-15T09:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "推免硕博连读专业综合能力测试",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-16T09:00:00+08:00",
+              "end": "2026-10-16T10:00:00+08:00",
+              "kind": "review",
+              "note": "学术型笔试。"
+            },
+            {
+              "label": "推免硕博连读综合面试与外语测试",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-16T14:30:00+08:00",
+              "kind": "review"
+            }
+          ],
+          "source": {
+            "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+            "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+          },
+          "code": "708"
+        },
+        {
+          "name": "化学化工学院",
+          "windows": [
+            {
+              "label": "应届生推免硕博连读研招网填报",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "note": "接收学科为化学、化学工程与技术。报名按校级章程执行。"
+            },
+            {
+              "label": "推免硕博连读资格材料提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "materials",
+              "note": "在济南大学研究生招生管理系统按培养单位要求提交材料，包括硕博连读审核表及两份相关学科专家推荐信。"
+            },
+            {
+              "label": "推免硕博连读复试报到",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T08:30:00+08:00",
+              "kind": "materials",
+              "note": "报到时携带复试材料。"
+            },
+            {
+              "label": "推免硕博连读复试",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T10:30:00+08:00",
+              "end": "2026-10-15T12:00:00+08:00",
+              "kind": "review",
+              "note": "含听力测试。"
+            },
+            {
+              "label": "推免硕博连读待录取确认",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T17:00:00+08:00",
+              "kind": "system",
+              "note": "院系安排表列出的网上确认时点。"
+            }
+          ],
+          "source": {
+            "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+            "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+          },
+          "code": "709"
+        },
+        {
+          "name": "信息科学与工程学院",
+          "windows": [
+            {
+              "label": "应届生推免硕博连读研招网填报",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-12",
+              "note": "接收学科为计算机科学与技术（081200）。院系另有报名时段。"
+            },
+            {
+              "label": "推免硕博连读资格材料提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "materials",
+              "note": "在济南大学研究生招生管理系统按培养单位要求提交材料，包括硕博连读审核表及两份相关学科专家推荐信。"
+            },
+            {
+              "label": "推免硕博连读资格审查",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T10:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "推免硕博连读复试",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-16T14:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免硕博连读复试成绩公布",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-16T20:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免硕博连读体检表提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "end": "2026-10-30",
+              "kind": "materials",
+              "note": "院系要求 10 月 30 日前提交。"
+            }
+          ],
+          "source": {
+            "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+            "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+          },
+          "code": "713"
+        },
+        {
+          "name": "水利与环境学院",
+          "windows": [
+            {
+              "label": "应届生推免硕博连读研招网填报",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-15",
+              "note": "接收学科为水利工程（081500）。院系另有报名时段。"
+            },
+            {
+              "label": "推免硕博连读资格材料提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "materials",
+              "note": "在济南大学研究生招生管理系统按培养单位要求提交材料，包括硕博连读审核表及两份相关学科专家推荐信。"
+            },
+            {
+              "label": "推免硕博连读资格审查",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-16T09:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "推免硕博连读复试",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-16T14:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免硕博连读复试成绩公布",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-17T16:00:00+08:00",
+              "kind": "review",
+              "note": "公示时点随考核进度调整。",
+              "tentative": true
+            },
+            {
+              "label": "推免硕博连读体检表提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "end": "2026-10-21",
+              "kind": "materials",
+              "note": "院系要求 10 月 21 日前提交。"
+            }
+          ],
+          "source": {
+            "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+            "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+          },
+          "code": "714"
+        },
+        {
+          "name": "泛在智能计算重点实验室",
+          "windows": [
+            {
+              "label": "应届生推免硕博连读研招网填报",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-12",
+              "note": "接收学科为计算机科学与技术（081200）。院系另有报名时段。"
+            },
+            {
+              "label": "推免硕博连读资格材料提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "kind": "materials",
+              "note": "在济南大学研究生招生管理系统按培养单位要求提交材料，包括硕博连读审核表及两份相关学科专家推荐信。"
+            },
+            {
+              "label": "推免硕博连读资格审查",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-15T10:00:00+08:00",
+              "kind": "materials"
+            },
+            {
+              "label": "推免硕博连读复试",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-16T14:30:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免硕博连读复试成绩公布",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "start": "2026-10-16T20:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "推免硕博连读体检表提交",
+              "source": {
+                "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+                "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+              },
+              "end": "2026-10-30",
+              "kind": "materials",
+              "note": "院系要求 10 月 30 日前提交。"
+            }
+          ],
+          "source": {
+            "title": "济南大学2027年各招生单位接收推免生复试方案及安排",
+            "url": "https://yanzhao.ujn.edu.cn/zsFsFsfasbCltj/enterViewFsfa?nd=2027&fsfalx=2"
+          },
+          "code": "913"
+        }
+      ]
     },
     "cn-417": {
       "notice": {
