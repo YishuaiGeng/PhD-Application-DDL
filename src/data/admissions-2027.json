@@ -23178,7 +23178,67 @@
             "title": "005法学院",
             "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-005.html"
           },
-          "windows": [],
+          "windows": [
+            {
+              "label": "法学院学术学位博士网上报名",
+              "source": {
+                "title": "北京师范大学2027年博士研究生招生章程",
+                "url": "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5"
+              },
+              "start": "2026-11-10T10:00:00+08:00",
+              "end": "2026-12-01T16:00:00+08:00",
+              "note": "法学院实施办法规定按校级章程办理。"
+            },
+            {
+              "label": "法学院学术学位博士网上材料提交",
+              "source": {
+                "title": "北京师范大学法学院2027年学术学位博士研究生申请考核实施办法",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-005.html"
+              },
+              "end": "2026-12-01T16:00:00+08:00",
+              "kind": "materials",
+              "note": "按指定栏目上传硕士论文摘要、代表成果与个人自述等材料，其他材料压缩后上传。专家推荐信按要求随纸质材料寄出。"
+            },
+            {
+              "label": "法学院学术学位博士纸质材料寄出",
+              "source": {
+                "title": "北京师范大学法学院2027年学术学位博士研究生申请考核实施办法",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-005.html"
+              },
+              "end": "2026-12-03",
+              "kind": "materials",
+              "note": "须使用顺丰或 EMS，以寄出日期为准，含 12 月 3 日当天。"
+            },
+            {
+              "label": "法学院学术学位博士外语能力考试",
+              "source": {
+                "title": "北京师范大学法学院2027年学术学位博士研究生申请考核实施办法",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-005.html"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 1 月举行。初审合格且未获外语免试者须参加，具体时点见考生名单公告。",
+              "tentative": true
+            },
+            {
+              "label": "法学院学术学位博士复试考核",
+              "source": {
+                "title": "北京师范大学法学院2027年学术学位博士研究生申请考核实施办法",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-005.html"
+              },
+              "kind": "review",
+              "note": "预计 2027 年 2 至 3 月，包括专业笔试和面试。具体时点见复试名单公示。",
+              "tentative": true
+            },
+            {
+              "label": "法学院学术学位博士复试名单与成绩公示",
+              "source": {
+                "title": "北京师范大学法学院2027年学术学位博士研究生申请考核实施办法",
+                "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-005.html"
+              },
+              "kind": "review",
+              "note": "名单在外语考试结束后一周内公示 7 日，成绩在复试结束后 3 个工作日内公示 7 日。"
+            }
+          ],
           "code": "005"
         },
         {
@@ -89248,6 +89308,60 @@
               "start": "2026-07-01T10:00:00+08:00",
               "end": "2026-07-28T15:00:00+08:00",
               "note": "以院系开放的研究方向及单独简章为准。一般流程包括登记、缴费和材料提交。"
+            },
+            {
+              "label": "深圳医学科学院联培本科直博报名",
+              "source": {
+                "title": "清华大学-深圳医学科学院联合培养专项计划2027年博士研究生招生简章",
+                "url": "https://smart.org.cn/graduate-admission/1209.html",
+                "publishedAt": "2026-07-03"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "报考清华大学深圳国际研究生院生物学（071000），选择深圳医学科学院联合培养博士专项计划导师组。"
+            },
+            {
+              "label": "深圳医学科学院联培普通招考首轮报名",
+              "source": {
+                "title": "清华大学-深圳医学科学院联合培养专项计划2027年博士研究生招生简章",
+                "url": "https://smart.org.cn/graduate-admission/1209.html",
+                "publishedAt": "2026-07-03"
+              },
+              "start": "2026-07-01T10:00:00+08:00",
+              "end": "2026-07-28T15:00:00+08:00",
+              "note": "报考清华大学深圳国际研究生院生物学（071000），选择深圳医学科学院联合培养博士专项计划导师组。"
+            },
+            {
+              "label": "深圳医学科学院联培十一月普通招考报名",
+              "source": {
+                "title": "清华大学-深圳医学科学院联合培养博士专项计划2027年招生说明（十一月）",
+                "url": "https://smart.org.cn/graduate-admission/1404.html",
+                "publishedAt": "2026-11-02"
+              },
+              "start": "2026-11-01T10:00:00+08:00",
+              "end": "2026-11-30T15:00:00+08:00",
+              "note": "报考清华大学深圳国际研究生院生物学（071000），选择深圳医学科学院联合培养博士专项计划导师组。"
+            },
+            {
+              "label": "深圳医学科学院联培申请材料提交",
+              "source": {
+                "title": "清华大学-深圳医学科学院联合培养专项计划2027年博士研究生招生简章",
+                "url": "https://smart.org.cn/graduate-admission/1209.html",
+                "publishedAt": "2026-07-03"
+              },
+              "kind": "materials",
+              "note": "在对应报名时段内通过清华大学研究生申请服务系统提交。两位专家在线填写推荐书，纸质密封件按院系后续通知寄送。"
+            },
+            {
+              "label": "深圳医学科学院联培普通招考十一月批综合考核",
+              "source": {
+                "title": "清华大学-深圳医学科学院联合培养博士专项计划2027年招生说明（十一月）",
+                "url": "https://smart.org.cn/graduate-admission/1404.html",
+                "publishedAt": "2026-11-02"
+              },
+              "kind": "review",
+              "note": "预计于 2027 年 3 至 4 月安排，包含生物学闭卷笔试和综合面试。实际日期另行通知。",
+              "tentative": true
             }
           ],
           "source": {
@@ -235696,7 +235810,8 @@
             "publishedAt": "2026-08-03"
           },
           "start": "2026-08-03",
-          "end": "2026-08-31T10:00:00+08:00"
+          "end": "2026-08-31T10:00:00+08:00",
+          "note": "各学科及联合培养项目如有独立报名截止，按对应招生通知。"
         },
         {
           "label": "推免直博上传材料及提交推荐信",
@@ -235748,6 +235863,48 @@
           },
           "kind": "review",
           "note": "具体安排见各学院学科简章及后续通知。"
+        },
+        {
+          "label": "深圳医学科学院联培本科直博申请",
+          "source": {
+            "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年推荐免试直博生报名通知",
+            "url": "https://smart.org.cn/graduate-admission/1244.html",
+            "publishedAt": "2026-08-05"
+          },
+          "start": "2026-08-05",
+          "end": "2026-08-31T16:00:00+08:00",
+          "note": "报考生物学。西湖大学报名系统选择西湖大学-深圳医学科学院联培项目。"
+        },
+        {
+          "label": "深圳医学科学院联培普博第一轮网报",
+          "source": {
+            "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年普博生招生第一批报名通知",
+            "url": "https://smart.org.cn/graduate-admission/1266.html",
+            "publishedAt": "2026-08-14"
+          },
+          "start": "2026-08-14",
+          "end": "2026-08-31T16:00:00+08:00",
+          "note": "9 月批次。选择联培项目并在线提交材料。"
+        },
+        {
+          "label": "深圳医学科学院联培普博第二轮网报",
+          "source": {
+            "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年招生简章",
+            "url": "https://smart.org.cn/graduate-admission/1376.html",
+            "publishedAt": "2026-10-13"
+          },
+          "start": "2026-10-10T10:00:00+08:00",
+          "end": "2026-11-30T16:00:00+08:00"
+        },
+        {
+          "label": "深圳医学科学院联培普博第三轮网报",
+          "source": {
+            "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年招生简章",
+            "url": "https://smart.org.cn/graduate-admission/1376.html",
+            "publishedAt": "2026-10-13"
+          },
+          "start": "2026-12-01T10:00:00+08:00",
+          "end": "2027-03-31T16:00:00+08:00"
         }
       ],
       "departments": [
@@ -235994,18 +236151,136 @@
           "name": "西湖大学与深圳医学科学院联培项目",
           "windows": [
             {
-              "label": "联合培养项目报名及考核",
+              "label": "深圳医学科学院联培本科直博申请",
               "source": {
-                "title": "西湖大学2027年接收推荐免试直博生报名通知",
-                "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/recommended/202608/t20260803_68690.html",
-                "publishedAt": "2026-08-03"
+                "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年推荐免试直博生报名通知",
+                "url": "https://smart.org.cn/graduate-admission/1244.html",
+                "publishedAt": "2026-08-05"
               },
-              "note": "由深圳医学科学院组织，具体安排以联合培养项目通知为准。"
+              "start": "2026-08-05",
+              "end": "2026-08-31T16:00:00+08:00",
+              "note": "报考生物学。西湖大学报名系统选择西湖大学-深圳医学科学院联培项目。"
+            },
+            {
+              "label": "深圳医学科学院联培本科直博材料提交",
+              "source": {
+                "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年推荐免试直博生报名通知",
+                "url": "https://smart.org.cn/graduate-admission/1244.html",
+                "publishedAt": "2026-08-05"
+              },
+              "end": "2026-08-31T16:00:00+08:00",
+              "kind": "materials",
+              "note": "在西湖大学博士生招生申请系统上传材料，并按公告提交至少两封推荐信。"
+            },
+            {
+              "label": "深圳医学科学院联培本科直博面试",
+              "source": {
+                "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年推荐免试直博生报名通知",
+                "url": "https://smart.org.cn/graduate-admission/1244.html",
+                "publishedAt": "2026-08-05"
+              },
+              "kind": "review",
+              "note": "通过初审后须按通知确认面试。项目一般在面试综合考核结束后一周内在系统发布结果。"
+            },
+            {
+              "label": "深圳医学科学院联培本科直博研招网志愿填报",
+              "source": {
+                "title": "研招网2027年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "kind": "system",
+              "note": "项目拟录取者须在全国推免服务系统填报志愿、确认复试和待录取。"
+            },
+            {
+              "label": "深圳医学科学院联培普博第一轮网报",
+              "source": {
+                "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年普博生招生第一批报名通知",
+                "url": "https://smart.org.cn/graduate-admission/1266.html",
+                "publishedAt": "2026-08-14"
+              },
+              "start": "2026-08-14",
+              "end": "2026-08-31T16:00:00+08:00",
+              "note": "9 月批次。选择联培项目并在线提交材料。"
+            },
+            {
+              "label": "深圳医学科学院联培普博第二轮网报",
+              "source": {
+                "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年招生简章",
+                "url": "https://smart.org.cn/graduate-admission/1376.html",
+                "publishedAt": "2026-10-13"
+              },
+              "start": "2026-10-10T10:00:00+08:00",
+              "end": "2026-11-30T16:00:00+08:00"
+            },
+            {
+              "label": "深圳医学科学院联培普博第三轮网报",
+              "source": {
+                "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年招生简章",
+                "url": "https://smart.org.cn/graduate-admission/1376.html",
+                "publishedAt": "2026-10-13"
+              },
+              "start": "2026-12-01T10:00:00+08:00",
+              "end": "2027-03-31T16:00:00+08:00"
+            },
+            {
+              "label": "深圳医学科学院联培普博材料提交",
+              "source": {
+                "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年招生简章",
+                "url": "https://smart.org.cn/graduate-admission/1376.html",
+                "publishedAt": "2026-10-13"
+              },
+              "kind": "materials",
+              "note": "所报批次截止前在西湖大学报名系统提交材料及两封推荐信。"
+            },
+            {
+              "label": "深圳医学科学院联培普博第二轮面试",
+              "source": {
+                "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年招生简章",
+                "url": "https://smart.org.cn/graduate-admission/1376.html",
+                "publishedAt": "2026-10-13"
+              },
+              "kind": "review",
+              "note": "简章安排在 2026 年 12 月下旬，确切场次按申请系统通知。",
+              "tentative": true
+            },
+            {
+              "label": "深圳医学科学院联培普博第三轮面试",
+              "source": {
+                "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年招生简章",
+                "url": "https://smart.org.cn/graduate-admission/1376.html",
+                "publishedAt": "2026-10-13"
+              },
+              "kind": "review",
+              "note": "简章安排在 2027 年 4 月下旬，确切场次按申请系统通知。",
+              "tentative": true
+            },
+            {
+              "label": "深圳医学科学院联培普博资格预审及考核结果",
+              "source": {
+                "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年招生简章",
+                "url": "https://smart.org.cn/graduate-admission/1376.html",
+                "publishedAt": "2026-10-13"
+              },
+              "kind": "review",
+              "note": "通常在申请截止后一周内公布资格预审结果，在面试结束后一周内公布考核结果，均通过申请系统查询。"
+            },
+            {
+              "label": "深圳医学科学院联培普博拟录取公示",
+              "source": {
+                "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年招生简章",
+                "url": "https://smart.org.cn/graduate-admission/1376.html",
+                "publishedAt": "2026-10-13"
+              },
+              "kind": "review",
+              "note": "拟录取名单审批后公示。报考人员按系统要求确认并办理后续手续。"
             }
           ],
           "source": {
-            "title": "西湖大学2027年各学院学科招生简章汇总",
-            "url": "https://www.westlake.edu.cn/admissions/graduate/brochure/general/202610/t20261016_70454.html"
+            "title": "西湖大学-深圳医学科学院联合培养博士研究生项目2027年招生简章",
+            "url": "https://smart.org.cn/graduate-admission/1376.html",
+            "publishedAt": "2026-10-13"
           }
         }
       ]
