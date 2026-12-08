@@ -44418,6 +44418,90 @@
           },
           "kind": "system",
           "note": "在生命科学学院、草地农业科技学院招生，报名及考核按所报学院实施方案执行。"
+        },
+        {
+          "label": "本科直博校内预报名安排",
+          "source": {
+            "title": "兰州大学2027年接收推免生（直博生）简章",
+            "url": "https://yz.lzu.edu.cn/shuoshishengzhaosheng/tuijianmianshi/2026/0915/337199.html",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "system",
+          "note": "校方简章将预报名和预选拔安排在全国推免服务开通前，原文写明 9 月 20 日前。具体收件及考核按招生院系通知。"
+        },
+        {
+          "label": "本科直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "包括参加校内预选拔的考生。2027 年录取专业以全国推免服务系统确认结果为准。"
+        },
+        {
+          "label": "本科直博复试及待录取研招网确认",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-22T08:00:00+08:00",
+          "end": "2026-10-20",
+          "kind": "review",
+          "note": "复试通知自 9 月 22 日 08:00 起确认，待录取通知自 9 月 24 日 14:00 起确认，具体时限按招生单位通知。"
+        },
+        {
+          "label": "本科直博申请材料及专家推荐书",
+          "source": {
+            "title": "兰州大学2027年接收推免生（直博生）简章",
+            "url": "https://yz.lzu.edu.cn/shuoshishengzhaosheng/tuijianmianshi/2026/0915/337199.html",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "materials",
+          "note": "按招生院系要求提交成绩单等材料，并提供专家推荐书。未参加预选拔者也须向校内预接收系统提交材料。"
+        },
+        {
+          "label": "本科直博分批复试",
+          "source": {
+            "title": "兰州大学2027年接收推免生（直博生）简章",
+            "url": "https://yz.lzu.edu.cn/shuoshishengzhaosheng/tuijianmianshi/2026/0915/337199.html",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "review",
+          "note": "招生院系审核材料、组织面试及思想政治素质和品德考核。本批免复试报名考试费，具体时间以院系通知为准。"
+        },
+        {
+          "label": "普通招考及硕博连读补充报名预告",
+          "source": {
+            "title": "兰州大学2027年博士研究生报名须知",
+            "url": "https://yz.lzu.edu.cn/boshishengzhaosheng/boshibaoming/2026/1105/339796.html",
+            "publishedAt": "2026-11-05"
+          },
+          "kind": "system",
+          "note": "如有学院或专项计划生源不足，学校视申请于 2027 年 3 至 5 月开放补报名。日期以院系公告为准。",
+          "tentative": true
+        },
+        {
+          "label": "少数民族骨干计划研招网资格申请开放",
+          "source": {
+            "title": "兰州大学2027年少数民族高层次骨干人才计划研究生招生简章",
+            "url": "https://yz.lzu.edu.cn/shuoshishengzhaosheng/shuoshijianzhang/2026/1009/338209.html",
+            "publishedAt": "2026-10-09"
+          },
+          "start": "2026-10-08T09:00:00+08:00",
+          "kind": "system",
+          "note": "简章公布平台常规时段至 10 月 21 日 22:00，并说明博士资格审核按学校实际情况延长。提交后由生源地省级教育行政部门线上审核，通过后按报考院系批次网报。"
+        },
+        {
+          "label": "少数民族骨干计划博士报考与考核",
+          "source": {
+            "title": "兰州大学2027年少数民族高层次骨干人才计划研究生招生简章",
+            "url": "https://yz.lzu.edu.cn/shuoshishengzhaosheng/shuoshijianzhang/2026/1009/338209.html",
+            "publishedAt": "2026-10-09"
+          },
+          "kind": "system",
+          "note": "校级简章列 19 个博招名额，其中含南疆高校教师专项 3 个。可报专业须核对专项简章中的限制，网报与考核按各院系当年方案办理。"
         }
       ],
       "departments": [
@@ -44640,6 +44724,35 @@
               "kind": "materials",
               "note": "预计 2027 年 1 月上旬。",
               "tentative": true
+            },
+            {
+              "label": "博士资格审查与准考名单公布",
+              "source": {
+                "title": "兰州大学生命科学学院2027年博士研究生申请考核实施方案",
+                "url": "https://lifesc.lzu.edu.cn/info/1093/8590.htm"
+              },
+              "kind": "review",
+              "note": "资格审查通过后，由学院将准考名单报研究生院备案并在学院官网公布。"
+            },
+            {
+              "label": "首批博士预录取名单公示预告",
+              "source": {
+                "title": "兰州大学生命科学学院2027年博士研究生申请考核实施方案",
+                "url": "https://lifesc.lzu.edu.cn/info/1093/8590.htm"
+              },
+              "kind": "review",
+              "note": "实施方案详细条款预计 2027 年 1 月中旬前确定首批名单并公示，录取段概述另写 1 月底前确定。实际日期以学院公告为准。",
+              "tentative": true
+            },
+            {
+              "label": "补充批次博士拟录取名单确定与公示",
+              "source": {
+                "title": "兰州大学生命科学学院2027年博士研究生申请考核实施方案",
+                "url": "https://lifesc.lzu.edu.cn/info/1093/8590.htm"
+              },
+              "kind": "review",
+              "note": "学院预计于 2027 年 5 月底前根据剩余计划确定补充批次名单，确定后在学院官网公示。",
+              "tentative": true
             }
           ]
         },
@@ -44650,7 +44763,18 @@
             "title": "兰州大学资源环境学院2027年博士申请考核实施方案",
             "url": "https://geoscience.lzu.edu.cn/info/1034/8551.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "少数民族骨干计划博士专业限制",
+              "source": {
+                "title": "兰州大学2027年少数民族高层次骨干人才计划研究生招生简章",
+                "url": "https://yz.lzu.edu.cn/shuoshishengzhaosheng/shuoshijianzhang/2026/1009/338209.html",
+                "publishedAt": "2026-10-09"
+              },
+              "kind": "system",
+              "note": "专项简章的博士专业栏列明 资源与环境（085700）、文物科学与技术（0705J4） 不接收骨干计划考生。具体开放专业和批次按院系公告。"
+            }
+          ]
         },
         {
           "code": "022",
@@ -45317,6 +45441,16 @@
               },
               "start": "2027-01-10",
               "kind": "review"
+            },
+            {
+              "label": "少数民族骨干计划博士专业限制",
+              "source": {
+                "title": "兰州大学2027年少数民族高层次骨干人才计划研究生招生简章",
+                "url": "https://yz.lzu.edu.cn/shuoshishengzhaosheng/shuoshijianzhang/2026/1009/338209.html",
+                "publishedAt": "2026-10-09"
+              },
+              "kind": "system",
+              "note": "专项简章的博士专业栏列明 工商管理学（120200） 不接收骨干计划考生。具体开放专业和批次按院系公告。"
             }
           ]
         },
@@ -111279,7 +111413,55 @@
             "title": "食品科学技术学院2027年博士研究生招生实施细则",
             "url": "https://spxy.ynau.edu.cn/info/1566/9903.htm"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "普通计划首批硕博连读及申请考核研招网报名",
+              "source": {
+                "title": "云南农业大学2027年博士研究生招生章程",
+                "url": "https://yjs.ynau.edu.cn/__local/A/0E/68/BC20504ECCA072C2AE012EFFC95_A939AABF_606C1.pdf"
+              },
+              "start": "2026-11-19",
+              "end": "2027-02-25",
+              "note": "学院普通计划执行校级章程，本批面向非定向就业考生。"
+            },
+            {
+              "label": "普通计划首批电子材料上传",
+              "source": {
+                "title": "云南农业大学2027年博士研究生招生章程",
+                "url": "https://yjs.ynau.edu.cn/__local/A/0E/68/BC20504ECCA072C2AE012EFFC95_A939AABF_606C1.pdf"
+              },
+              "end": "2027-02-25",
+              "kind": "materials",
+              "note": "在校级网报截止前扫描章程二维码提交电子材料。按通知留存原件备查。"
+            },
+            {
+              "label": "普通计划首批报名费缴纳",
+              "source": {
+                "title": "云南农业大学2027年博士研究生招生章程",
+                "url": "https://yjs.ynau.edu.cn/__local/A/0E/68/BC20504ECCA072C2AE012EFFC95_A939AABF_606C1.pdf"
+              },
+              "kind": "payment",
+              "note": "网上报名结束后按章程附件办理，硕士生考生 135 元，同等学力考生 270 元。"
+            },
+            {
+              "label": "博士资格审查与考核入围公示",
+              "source": {
+                "title": "云南农业大学食品科学技术学院2027年博士研究生招生工作实施细则",
+                "url": "https://spxy.ynau.edu.cn/info/1566/9903.htm"
+              },
+              "kind": "review",
+              "note": "学院审核申请资格及报考材料，综合考核入围名单在学院网站公示 3 日。"
+            },
+            {
+              "label": "博士综合考核安排",
+              "source": {
+                "title": "云南农业大学食品科学技术学院2027年博士研究生招生工作实施细则",
+                "url": "https://spxy.ynau.edu.cn/info/1566/9903.htm"
+              },
+              "kind": "review",
+              "note": "包括思想政治品德、英语能力与专业综合考核。面试为必考环节，具体日期由学院通知。"
+            }
+          ]
         },
         {
           "name": "动物医学院",
