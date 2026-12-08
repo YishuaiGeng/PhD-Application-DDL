@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 305,
     "schoolsWithCurrentDates": 302,
     "schoolsWithOfficialCandidates": 308,
-    "currentListedDepartments": 3626,
-    "currentDepartmentsWithDates": 3375,
-    "confirmedRegistrationDeadlines": 3770,
+    "currentListedDepartments": 3627,
+    "currentDepartmentsWithDates": 3376,
+    "confirmedRegistrationDeadlines": 3771,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -441,7 +441,7 @@
         "departmentCount": 41
       },
       "siteCandidates": 75,
-      "sitesChecked": 100,
+      "sitesChecked": 101,
       "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 42,
       "departmentsWithDates": 40,
@@ -526,7 +526,7 @@
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368357.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "补录经济与管理学院、资源与环境科学学院普通招考和院系材料安排，核实经管及政治与公共管理学院直博考核，补录七个学院的硕博连读申请或考核节点。 补录新闻与传播学院普通招考及推免直博材料、复试和公示节点，保留普通招考考核预告。补录生命科学学院外语免试结果公示、卓工博士专项考核及政治与公共管理学院直博拟录取公示。 按招生办公室2027年细则汇总复核42个培养单位，新增材料递交、外语免试、普通招考考核和动力与机械学院硕博连读考核节点。凡学院原件只列月份、公示天数或计划时段，按原精度记录。个别学院细则链接无法直接取得，临床等培养单位的独立时间仍待核实。 找到艺术学院现行细则入口，并复核电子信息、人工智能、国家卓越工程师、地球与空间科学技术、集成电路及口腔医学院公告，补录材料、免试、考核及硕博连读时限。第一和第二临床学院的独立安排仍待查询。"
+      "reviewNote": "补录经济与管理学院、资源与环境科学学院普通招考和院系材料安排，核实经管及政治与公共管理学院直博考核，补录七个学院的硕博连读申请或考核节点。 补录新闻与传播学院普通招考及推免直博材料、复试和公示节点，保留普通招考考核预告。补录生命科学学院外语免试结果公示、卓工博士专项考核及政治与公共管理学院直博拟录取公示。 按招生办公室2027年细则汇总复核42个培养单位，新增材料递交、外语免试、普通招考考核和动力与机械学院硕博连读考核节点。凡学院原件只列月份、公示天数或计划时段，按原精度记录。个别学院细则链接无法直接取得，临床等培养单位的独立时间仍待核实。 找到艺术学院现行细则入口，并复核电子信息、人工智能、国家卓越工程师、地球与空间科学技术、集成电路及口腔医学院公告，补录材料、免试、考核及硕博连读时限。第一和第二临床学院的独立安排仍待查询。 依公共卫生学院细则补录统一外语考试的暂定日期及适用条件。"
     },
     {
       "slug": "cn-43",
@@ -1439,20 +1439,26 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10247",
         "departmentCount": 27
       },
-      "siteCandidates": 3,
-      "sitesChecked": 11,
+      "siteCandidates": 8,
+      "sitesChecked": 16,
       "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 30,
       "departmentsWithDates": 30,
       "candidateSourceUrls": [
         "https://yz.tongji.edu.cn/info/1011/4293.htm",
         "https://yz.tongji.edu.cn/info/1011/4294.htm",
-        "https://tjjt.tongji.edu.cn/info/1561/12034.htm"
+        "https://tjjt.tongji.edu.cn/info/1561/12034.htm",
+        "https://dent.tongji.edu.cn/info/1191/11919.htm",
+        "https://law.tongji.edu.cn/info/1113/8739.htm",
+        "https://sfs.tongji.edu.cn/info/1009/4845.htm",
+        "https://sfs.tongji.edu.cn/info/1009/4846.htm",
+        "https://tjdi.tongji.edu.cn/NewsDetail.do?ID=6024"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368128.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "复核外国语学院及区域国别学交叉学科、口腔医学院、法学院、设计创意学院本年度独立细则。法学院材料审核结果月份的落款年份与网报阶段冲突，保留原文并标待核。"
     },
     {
       "slug": "cn-74",
@@ -3400,11 +3406,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10246",
         "departmentCount": 52
       },
-      "siteCandidates": 27,
-      "sitesChecked": 39,
+      "siteCandidates": 34,
+      "sitesChecked": 46,
       "verifiedSchoolTimeItems": 12,
-      "verifiedCurrentDepartments": 17,
-      "departmentsWithDates": 17,
+      "verifiedCurrentDepartments": 18,
+      "departmentsWithDates": 18,
       "candidateSourceUrls": [
         "https://gsao.fudan.edu.cn/3e/79/c15014a802425/page.htm",
         "https://environment.fudan.edu.cn/17/e5/c26255a792549/page.htm",
@@ -3432,14 +3438,21 @@
         "https://life.fudan.edu.cn/04/59/c28139a787545/page.htm",
         "https://life.fudan.edu.cn/48/06/c28139a804870/page.htm",
         "https://www.chm.fudan.edu.cn/47/97/c11431a804759/page.htm",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://econ.fudan.edu.cn/info/1307/48779.htm",
+        "https://spfdu.fudan.edu.cn/0d/d4/c44279a789972/page.htm",
+        "https://spfdu.fudan.edu.cn/10/04/c44279a790532/page.htm",
+        "https://spfdu.fudan.edu.cn/10/7a/c44279a790650/page.htm",
+        "https://spfdu.fudan.edu.cn/_upload/article/files/06/00/9c0116804acdb493f9d70dc96a43/5e038be5-9bae-4d93-adb4-e538a7e06fcc.pdf",
+        "https://spfdu.fudan.edu.cn/_upload/article/files/1b/71/78cde7004da8aecf8de2ccd3937b/5586802a-5f76-45a2-b722-b20c2e679364.pdf",
+        "https://spfdu.fudan.edu.cn/_upload/article/files/f0/eb/2e2dceac4896a49335c1a77db6ef/bd26c44b-cb5c-4734-9d7d-0e353fc08578.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368127.dhtml",
         "pagesChecked": 3
       },
       "schoolAdmissionsIndex": "https://gsao.fudan.edu.cn/15005/list.htm",
-      "reviewNote": "新增 7 个 2027 年招生单位记录，并补充环境科学与工程系普通申请考核。按本年度招生咨询表核院系代码，历史学系页面收录共同发布的历史学系、文史研究院和全球史研究院细则。法学院学术型细则纸质表述有出入，已注明待校方核实。学校报名预告仍标为预计，全校其余院系按新公告补充。 按复旦研究生院及院系原件核实普通本科直博预报名、研招网确认、院系材料和拟录取公示。历史学系及文史研究院使用院系时段。生命科学学院广州国家实验室联培已确认招生归属，独立预报名时段待查。普通招考及硕博连读校级报名仍按预告标注，完整目录待核。"
+      "reviewNote": "新增 7 个 2027 年招生单位记录，并补充环境科学与工程系普通申请考核。按本年度招生咨询表核院系代码，历史学系页面收录共同发布的历史学系、文史研究院和全球史研究院细则。法学院学术型细则纸质表述有出入，已注明待校方核实。学校报名预告仍标为预计，全校其余院系按新公告补充。 按复旦研究生院及院系原件核实普通本科直博预报名、研招网确认、院系材料和拟录取公示。历史学系及文史研究院使用院系时段。生命科学学院广州国家实验室联培已确认招生归属，独立预报名时段待查。普通招考及硕博连读校级报名仍按预告标注，完整目录待核。 核实经济学院普通招考网报及电子材料提交的精确时点，并补录药学院工程硕博士专项三批次复试及候补名单发布时间。"
     },
     {
       "slug": "cn-133",
@@ -10325,7 +10338,7 @@
         "departmentCount": 6
       },
       "siteCandidates": 21,
-      "sitesChecked": 37,
+      "sitesChecked": 39,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 6,
       "departmentsWithDates": 6,
@@ -10355,7 +10368,8 @@
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368197.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "依据公共卫生学院申请考核和硕博连读两份细则，补录资格审核名单和院系拟录取名单各公示 3 日的规定，具体起止日待学院后续通知。"
     },
     {
       "slug": "cn-830",

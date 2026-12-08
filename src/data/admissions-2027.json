@@ -8840,6 +8840,18 @@
               },
               "kind": "review",
               "note": "院系细则安排在 2027 年 1 月，具体场次另行通知。"
+            },
+            {
+              "label": "普通招考校级外语综合水平考试",
+              "source": {
+                "title": "武汉大学公共卫生学院2027年招考博士研究生招生工作实施细则",
+                "url": "https://sph.whu.edu.cn/info/1045/25811.htm",
+                "publishedAt": "2026-10-30"
+              },
+              "start": "2026-12-20",
+              "kind": "review",
+              "note": "学校统一组织，考试时长 3 小时。符合条件者按细则申请免试，具体安排见后续通知。",
+              "tentative": true
             }
           ]
         },
@@ -22196,6 +22208,49 @@
                 "url": "https://yz.tongji.edu.cn/info/1011/4293.htm"
               },
               "end": "2026-12-16T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核报名费缴纳",
+              "source": {
+                "title": "同济大学外国语学院2027年申请考核制博士生招生实施办法",
+                "url": "https://sfs.tongji.edu.cn/info/1009/4846.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-16T17:00:00+08:00",
+              "kind": "payment",
+              "note": "在网报系统完成缴费。"
+            },
+            {
+              "label": "申请考核电子申请材料发送",
+              "source": {
+                "title": "同济大学外国语学院2027年申请考核制博士生招生实施办法",
+                "url": "https://sfs.tongji.edu.cn/info/1009/4846.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-16T17:00:00+08:00",
+              "kind": "materials",
+              "note": "合并为一份 PDF 并发送至细则所列邮箱。"
+            },
+            {
+              "label": "申请考核纸质申请材料寄出",
+              "source": {
+                "title": "同济大学外国语学院2027年申请考核制博士生招生实施办法",
+                "url": "https://sfs.tongji.edu.cn/info/1009/4846.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-16",
+              "kind": "materials",
+              "note": "以寄出日为准，将材料快递至外国语学院教务科。"
+            },
+            {
+              "label": "申请考核复试名单公示",
+              "source": {
+                "title": "同济大学外国语学院2027年申请考核制博士生招生实施办法",
+                "url": "https://sfs.tongji.edu.cn/info/1009/4846.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "在学院官网公示，入围者另收邮件或电话通知。"
             }
           ]
         },
@@ -22214,6 +22269,49 @@
                 "url": "https://yz.tongji.edu.cn/info/1011/4293.htm"
               },
               "end": "2026-12-16T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核报名费缴纳",
+              "source": {
+                "title": "同济大学外国语学院 · 区域国别学交叉学科2027年申请考核制博士生招生实施办法",
+                "url": "https://sfs.tongji.edu.cn/info/1009/4845.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-16T17:00:00+08:00",
+              "kind": "payment",
+              "note": "在网报系统完成缴费。"
+            },
+            {
+              "label": "申请考核电子申请材料发送",
+              "source": {
+                "title": "同济大学外国语学院 · 区域国别学交叉学科2027年申请考核制博士生招生实施办法",
+                "url": "https://sfs.tongji.edu.cn/info/1009/4845.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-16T17:00:00+08:00",
+              "kind": "materials",
+              "note": "合并为一份 PDF 并发送至细则所列邮箱。"
+            },
+            {
+              "label": "申请考核纸质申请材料寄出",
+              "source": {
+                "title": "同济大学外国语学院 · 区域国别学交叉学科2027年申请考核制博士生招生实施办法",
+                "url": "https://sfs.tongji.edu.cn/info/1009/4845.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-16",
+              "kind": "materials",
+              "note": "以寄出日为准，将材料快递至德国与欧洲研究院。"
+            },
+            {
+              "label": "申请考核复试名单公示",
+              "source": {
+                "title": "同济大学外国语学院 · 区域国别学交叉学科2027年申请考核制博士生招生实施办法",
+                "url": "https://sfs.tongji.edu.cn/info/1009/4845.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "在学院官网公示，入围者另收邮件或电话通知。"
             }
           ]
         },
@@ -22338,6 +22436,45 @@
                 "url": "https://yz.tongji.edu.cn/info/1011/4293.htm"
               },
               "end": "2026-12-23T17:00:00+08:00"
+            },
+            {
+              "label": "申请考核缴费截止",
+              "source": {
+                "title": "同济大学口腔医学院2027年申请考核制博士生招生实施办法",
+                "url": "https://dent.tongji.edu.cn/info/1191/11919.htm"
+              },
+              "end": "2026-12-23T17:00:00+08:00",
+              "kind": "payment",
+              "note": "通过报考服务系统缴纳。"
+            },
+            {
+              "label": "申请考核纸质申请材料寄达",
+              "source": {
+                "title": "同济大学口腔医学院2027年申请考核制博士生招生实施办法",
+                "url": "https://dent.tongji.edu.cn/info/1191/11919.htm"
+              },
+              "end": "2026-12-23T17:00:00+08:00",
+              "kind": "materials",
+              "note": "按学院实际收到材料的时间计算，仅接收 EMS 或顺丰。"
+            },
+            {
+              "label": "申请考核电子申请材料上传",
+              "source": {
+                "title": "同济大学口腔医学院2027年申请考核制博士生招生实施办法",
+                "url": "https://dent.tongji.edu.cn/info/1191/11919.htm"
+              },
+              "end": "2026-12-23T17:00:00+08:00",
+              "kind": "materials",
+              "note": "报名时上传，须与提交的纸质材料一致。"
+            },
+            {
+              "label": "申请考核两阶段复试",
+              "source": {
+                "title": "同济大学口腔医学院2027年申请考核制博士生招生实施办法",
+                "url": "https://dent.tongji.edu.cn/info/1191/11919.htm"
+              },
+              "kind": "review",
+              "note": "通过第一阶段外语水平考核者按学院公示和邮件参加第二阶段，具体时段待公布。"
             }
           ]
         },
@@ -22512,12 +22649,33 @@
           },
           "windows": [
             {
-              "label": "申请考核报名截止",
+              "label": "申请考核网上报名",
               "source": {
-                "title": "同济大学各学院2027年申请考核制博士生招生实施办法",
-                "url": "https://yz.tongji.edu.cn/info/1011/4293.htm"
+                "title": "同济大学法学院2027年申请考核制博士生招生实施办法",
+                "url": "https://law.tongji.edu.cn/info/1113/8739.htm"
               },
-              "end": "2026-12-20T17:00:00+08:00"
+              "end": "2026-12-20T17:00:00+08:00",
+              "start": "2026-11-20T08:00:00+08:00"
+            },
+            {
+              "label": "申请考核纸质申请材料寄出",
+              "source": {
+                "title": "同济大学法学院2027年申请考核制博士生招生实施办法",
+                "url": "https://law.tongji.edu.cn/info/1113/8739.htm"
+              },
+              "start": "2026-11-20T08:00:00+08:00",
+              "end": "2026-12-20T17:00:00+08:00",
+              "kind": "materials",
+              "note": "在报名时段通过 EMS 寄出，按细则以寄出时间为准。"
+            },
+            {
+              "label": "申请考核材料审核结果发布",
+              "source": {
+                "title": "同济大学法学院2027年申请考核制博士生招生实施办法",
+                "url": "https://law.tongji.edu.cn/info/1113/8739.htm"
+              },
+              "kind": "review",
+              "note": "学院细则写为 2026 年 1 月，与 2026 年 11 至 12 月报名时段冲突，具体日期以学院后续通知为准。"
             }
           ]
         },
@@ -22566,12 +22724,35 @@
           },
           "windows": [
             {
-              "label": "申请考核报名截止",
+              "label": "秋季入学申请考核网上报名",
               "source": {
-                "title": "同济大学各学院2027年申请考核制博士生招生实施办法",
-                "url": "https://yz.tongji.edu.cn/info/1011/4293.htm"
+                "title": "同济大学设计创意学院2027年申请考核制博士生招生实施办法",
+                "url": "https://tjdi.tongji.edu.cn/NewsDetail.do?ID=6024",
+                "publishedAt": "2026-11-18"
               },
-              "end": "2026-12-23T17:00:00+08:00"
+              "end": "2026-12-23T17:00:00+08:00",
+              "start": "2026-11-17T08:00:00+08:00"
+            },
+            {
+              "label": "秋季入学申请考核纸质申请材料寄出",
+              "source": {
+                "title": "同济大学设计创意学院2027年申请考核制博士生招生实施办法",
+                "url": "https://tjdi.tongji.edu.cn/NewsDetail.do?ID=6024",
+                "publishedAt": "2026-11-18"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "采用 EMS 或顺丰，按寄出日期计算。"
+            },
+            {
+              "label": "申请考核复试名单公示",
+              "source": {
+                "title": "同济大学设计创意学院2027年申请考核制博士生招生实施办法",
+                "url": "https://tjdi.tongji.edu.cn/NewsDetail.do?ID=6024",
+                "publishedAt": "2026-11-18"
+              },
+              "kind": "review",
+              "note": "由研究生院招生处统一公示，具体时间待通知。"
             }
           ]
         },
@@ -59692,6 +59873,71 @@
           "code": "054"
         },
         {
+          "name": "经济学院",
+          "windows": [
+            {
+              "label": "普通招考申请考核网上报名",
+              "source": {
+                "title": "复旦大学经济学院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://econ.fudan.edu.cn/info/1307/48779.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-10T10:00:00+08:00",
+              "end": "2027-01-20T17:00:00+08:00",
+              "note": "在复旦大学研究生报考服务系统填写意向导师并提交。"
+            },
+            {
+              "label": "普通招考申请材料及专家推荐信在线提交",
+              "source": {
+                "title": "复旦大学经济学院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://econ.fudan.edu.cn/info/1307/48779.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-10T10:00:00+08:00",
+              "end": "2027-01-20T17:00:00+08:00",
+              "kind": "materials",
+              "note": "在校内系统上传电子版。两封正高职称专家推荐信通过系统提交，学院可要求查验原件。"
+            },
+            {
+              "label": "普通招考复试入围名单公示",
+              "source": {
+                "title": "复旦大学经济学院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://econ.fudan.edu.cn/info/1307/48779.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "review",
+              "note": "在学院网站公布并以电子邮件通知入围考生。"
+            },
+            {
+              "label": "普通招考复试笔试及面试",
+              "source": {
+                "title": "复旦大学经济学院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://econ.fudan.edu.cn/info/1307/48779.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "review",
+              "note": "暂定 2027 年 3 月，含基本能力笔试和面试，实际日期另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "普通招考拟录取名单公示",
+              "source": {
+                "title": "复旦大学经济学院2027年博士研究生招生“申请-考核”制选拔办法",
+                "url": "https://econ.fudan.edu.cn/info/1307/48779.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "review",
+              "note": "由学校研究生院统一公示。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学经济学院2027年博士研究生招生“申请-考核”制选拔办法",
+            "url": "https://econ.fudan.edu.cn/info/1307/48779.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "code": "068"
+        },
+        {
           "name": "生命科学学院",
           "windows": [
             {
@@ -59888,6 +60134,39 @@
               },
               "end": "2026-09-21",
               "kind": "system"
+            },
+            {
+              "label": "工程硕博士专项推免第一批复试及候补名单发布",
+              "source": {
+                "title": "复旦大学药学院2027年工程硕博士培养改革专项推免复试及候补名单（第一批）",
+                "url": "https://spfdu.fudan.edu.cn/0d/d4/c44279a789972/page.htm",
+                "publishedAt": "2026-09-07"
+              },
+              "start": "2026-09-07",
+              "kind": "review",
+              "note": "药学院发布工程硕博士培养改革专项复试和候补名单。实际考核安排见后续通知。"
+            },
+            {
+              "label": "工程硕博士专项推免第二批复试及候补名单发布",
+              "source": {
+                "title": "复旦大学药学院2027年工程硕博士培养改革专项推免复试及候补名单（第二批）",
+                "url": "https://spfdu.fudan.edu.cn/10/04/c44279a790532/page.htm",
+                "publishedAt": "2026-09-10"
+              },
+              "start": "2026-09-10",
+              "kind": "review",
+              "note": "药学院发布工程硕博士培养改革专项复试和候补名单。实际考核安排见后续通知。"
+            },
+            {
+              "label": "工程硕博士专项推免第三批复试及候补名单发布",
+              "source": {
+                "title": "复旦大学药学院2027年工程硕博士培养改革专项推免复试及候补名单（第三批）",
+                "url": "https://spfdu.fudan.edu.cn/10/7a/c44279a790650/page.htm",
+                "publishedAt": "2026-09-11"
+              },
+              "start": "2026-09-11",
+              "kind": "review",
+              "note": "药学院发布工程硕博士培养改革专项复试和候补名单。实际考核安排见后续通知。"
             }
           ],
           "source": {
@@ -112431,6 +112710,42 @@
               },
               "kind": "review",
               "note": "具体日期与场次由招生单位另行通知。"
+            },
+            {
+              "label": "申请考核资格审核名单公示",
+              "source": {
+                "title": "南通大学公共卫生学院2027年申请考核博士研究生选拔工作实施细则",
+                "url": "https://gw.ntu.edu.cn/2026/1127/c784a303524/page.htm"
+              },
+              "kind": "review",
+              "note": "资格审核通过者名单在学院网站公示 3 日。"
+            },
+            {
+              "label": "申请考核院系拟录取名单公示",
+              "source": {
+                "title": "南通大学公共卫生学院2027年申请考核博士研究生选拔工作实施细则",
+                "url": "https://gw.ntu.edu.cn/2026/1127/c784a303524/page.htm"
+              },
+              "kind": "review",
+              "note": "院系拟录取名单在学院官网公示 3 日，具体日期以学院公告为准。"
+            },
+            {
+              "label": "硕博连读资格审核名单公示",
+              "source": {
+                "title": "南通大学公共卫生学院2027年硕博连读博士研究生选拔工作实施细则",
+                "url": "https://gw.ntu.edu.cn/2026/1127/c784a303571/page.htm"
+              },
+              "kind": "review",
+              "note": "资格审核通过者名单在学院网站公示 3 日。"
+            },
+            {
+              "label": "硕博连读院系拟录取名单公示",
+              "source": {
+                "title": "南通大学公共卫生学院2027年硕博连读博士研究生选拔工作实施细则",
+                "url": "https://gw.ntu.edu.cn/2026/1127/c784a303571/page.htm"
+              },
+              "kind": "review",
+              "note": "院系拟录取名单在学院官网公示 3 日，具体日期以学院公告为准。"
             }
           ],
           "code": "617"
