@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 320,
     "schoolsWithCurrentDates": 317,
     "schoolsWithOfficialCandidates": 323,
-    "currentListedDepartments": 3743,
-    "currentDepartmentsWithDates": 3487,
-    "confirmedRegistrationDeadlines": 3964,
+    "currentListedDepartments": 3753,
+    "currentDepartmentsWithDates": 3497,
+    "confirmedRegistrationDeadlines": 3974,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -9617,10 +9617,10 @@
         "departmentCount": 13
       },
       "siteCandidates": 3,
-      "sitesChecked": 13,
+      "sitesChecked": 15,
       "verifiedSchoolTimeItems": 5,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 10,
+      "departmentsWithDates": 10,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368273.dhtml",
         "pagesChecked": 3
@@ -9629,7 +9629,8 @@
         "http://yjszs.sdufe.edu.cn/info/1063/3069.htm",
         "http://yjszs.sdufe.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1601757823&wbfileid=AEB3A99382E36DA7EC6868FB15BFA5E5",
         "https://yz.chsi.com.cn/tm/"
-      ]
+      ],
+      "reviewNote": "已核实本校推免直接攻博的本博一体化招生专业目录及 10 个单位，关联学校公布的预报名、复试和研招网节点，各院系具体复试场次待核实。"
     },
     {
       "slug": "cn-537",
@@ -10436,9 +10437,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10032",
         "departmentCount": 11
       },
-      "siteCandidates": 8,
-      "sitesChecked": 23,
-      "verifiedSchoolTimeItems": 10,
+      "siteCandidates": 10,
+      "sitesChecked": 25,
+      "verifiedSchoolTimeItems": 13,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -10453,9 +10454,11 @@
         "http://yjsy.blcu.edu.cn/info/1071/9489.htm",
         "http://yjsy.blcu.edu.cn/virtual_attach_file.vsb?afc=8UNUibUllDol-DMDNL8M7n7oRGaMRGssMmNDn7nkol7sLmN0gihFp2hmCIa0Lky8nkyiMkyZnRQfMNLYnRLin7QfUmGiUzT7MRQkoRvZU4TFMmG4MR78L46FL4vDLm9Jv2nto4OeosT/vYhXptQ0g47aM4G0ozUYoSbw62Z8c&oid=2070671048&tid=1070&nid=9429&e=.pdf",
         "https://yz.chsi.com.cn/tm/",
-        "http://yjsy.blcu.edu.cn/info/1071/9499.htm"
+        "http://yjsy.blcu.edu.cn/info/1071/9499.htm",
+        "http://yjsy.blcu.edu.cn/info/1071/9569.htm",
+        "http://yjsy.blcu.edu.cn/info/1071/9909.htm"
       ],
-      "reviewNote": "核验官网工作办法附件和直博目录。目录含 19 个专业，院系归属和复试场次仍待核实。"
+      "reviewNote": "核验官网工作办法附件和直博目录。目录含 19 个专业，院系归属和复试场次仍待核实。 新增拟录取直博生申请保留入学资格的电子材料、EMS 寄出和公示安排。直博专业目录链接使用校方公开网页，按学院的对应关系待核实。"
     },
     {
       "slug": "cn-594",
