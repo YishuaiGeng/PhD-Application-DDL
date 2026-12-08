@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 321,
     "schoolsWithCurrentDates": 318,
     "schoolsWithOfficialCandidates": 324,
-    "currentListedDepartments": 3838,
-    "currentDepartmentsWithDates": 3630,
-    "confirmedRegistrationDeadlines": 4264,
+    "currentListedDepartments": 3839,
+    "currentDepartmentsWithDates": 3631,
+    "confirmedRegistrationDeadlines": 4268,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1390,11 +1390,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10358",
         "departmentCount": 32
       },
-      "siteCandidates": 9,
-      "sitesChecked": 23,
-      "verifiedSchoolTimeItems": 13,
-      "verifiedCurrentDepartments": 19,
-      "departmentsWithDates": 11,
+      "siteCandidates": 12,
+      "sitesChecked": 27,
+      "verifiedSchoolTimeItems": 20,
+      "verifiedCurrentDepartments": 20,
+      "departmentsWithDates": 12,
       "candidateSourceUrls": [
         "https://yz.ustc.edu.cn/article/2862/177?num=-1",
         "https://www.eitech.edu.cn/2026/0717/c457a6518/page.htm",
@@ -1404,13 +1404,16 @@
         "https://ic.ustc.edu.cn/?abroad=349",
         "https://ic.ustc.edu.cn/?abroad=3948",
         "https://ic.ustc.edu.cn/wp-content/uploads/2026/10/2027年中国科学技术大学国际博士研究生招生专业目录（中文授课）.pdf",
-        "https://ic.ustc.edu.cn/wp-content/uploads/2026/10/2027年中国科学技术大学国际博士研究生招生专业目录（英文授课）.pdf"
+        "https://ic.ustc.edu.cn/wp-content/uploads/2026/10/2027年中国科学技术大学国际博士研究生招生专业目录（英文授课）.pdf",
+        "https://yz.chsi.com.cn/tm/",
+        "https://yz.ustc.edu.cn/article/2850/202?num=-1",
+        "https://yz.ustc.edu.cn/article/2851/202?num=-1"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368237.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "核验生物医学工程学院代码 916 的校内直博预报名、材料上传截止和拟定面试日。 补录来华留学博士统一申请、线上考核和录取结果公布时段，及三类奖学金报名期限。中英文目录按一级学科和方向列出，国际博士各学科的具体报考院系待核。"
+      "reviewNote": "核验生物医学工程学院代码 916 的校内直博预报名、材料上传截止和拟定面试日。 补录来华留学博士统一申请、线上考核和录取结果公布时段，及三类奖学金报名期限。中英文目录按一级学科和方向列出，国际博士各学科的具体报考院系待核。 核对通计划简章附表、校方推免生接收办法和研招网填报时段，补录三个学院专项截止并新增网络空间安全学院代码 221。另按苏州国家实验室联培简章关联九个院系的网报、材料和考核流程。苏州专项各院系具体日期、通计划硕博连读是否启动及普通招考目录待校方通知。"
     },
     {
       "slug": "cn-67",
