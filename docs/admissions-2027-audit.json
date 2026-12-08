@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 317,
     "schoolsWithCurrentDates": 314,
     "schoolsWithOfficialCandidates": 320,
-    "currentListedDepartments": 3711,
-    "currentDepartmentsWithDates": 3469,
-    "confirmedRegistrationDeadlines": 3935,
+    "currentListedDepartments": 3743,
+    "currentDepartmentsWithDates": 3486,
+    "confirmedRegistrationDeadlines": 3954,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -4342,10 +4342,10 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10298",
         "departmentCount": 16
       },
-      "siteCandidates": 7,
-      "sitesChecked": 16,
-      "verifiedSchoolTimeItems": 13,
-      "verifiedCurrentDepartments": 0,
+      "siteCandidates": 9,
+      "sitesChecked": 34,
+      "verifiedSchoolTimeItems": 17,
+      "verifiedCurrentDepartments": 15,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368201.dhtml",
@@ -4358,9 +4358,12 @@
         "http://yz.njfu.edu.cn//tzgg/20260630/i360674.html",
         "http://yz.njfu.edu.cn//bszs/20260917/i364313.html",
         "http://yz.njfu.edu.cn//tzgg/20261207/i368714.html",
-        "https://yzbm.njfu.edu.cn/zsml/bszsml/index/2027"
+        "https://yzbm.njfu.edu.cn/zsml/bszsml/index/2027",
+        "https://yz.njfu.edu.cn/tzgg/20261208/i368876.html",
+        "https://yzbm.njfu.edu.cn/zsml/bszsml/zsmlZy/2027/000"
       ],
-      "reviewNote": "补录 12 月 7 日第二批硕博连读选拔通知中的考生申请、院系考核和院系报送时限，以及第一批拟录取公示。各院系的独立日期与第二批招生院系名单待核实。 学校博士报名系统的 2027 年专业目录页面显示尚未开放。第一批拟录取公告已到期，当前网页未提供名单附件，第一批及第二批实际招生单位待核实。"
+      "reviewNote": "校方 12 月 8 日公布学术与专业学位博士申请考核轮次，核准校级系统开放、报名费及电子材料要求。按 2027 年校方动态专业目录逐院确认 15 个招生单位。各单位本轮实际报名和考核时间待实施细则核实。",
+      "schoolAdmissionsIndex": "https://yz.njfu.edu.cn/"
     },
     {
       "slug": "cn-170",
@@ -6853,23 +6856,25 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10674",
         "departmentCount": 18
       },
-      "siteCandidates": 4,
-      "sitesChecked": 16,
-      "verifiedSchoolTimeItems": 10,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 6,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 14,
+      "verifiedCurrentDepartments": 17,
+      "departmentsWithDates": 17,
       "candidateSourceUrls": [
         "https://www.kmust.edu.cn/info/1167/58152.htm",
         "https://www.kmust.edu.cn/info/1166/57590.htm",
         "https://yz.chsi.com.cn/tm/",
-        "https://yjs.kmust.edu.cn/info/1253/4431.htm"
+        "https://yjs.kmust.edu.cn/info/1253/4431.htm",
+        "https://www.kmust.edu.cn/info/1167/58263.htm",
+        "https://yjs.kmust.edu.cn/info/1253/4432.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368512.dhtml",
         "pagesChecked": 3
       },
       "schoolAdmissionsIndex": "https://yjs.kmust.edu.cn/zs2/bszs.htm",
-      "reviewNote": "复核博士招生官方入口及当年章程，补录考前准考证下载、拟录取公示和体检要求。申请审核报名精确时间与全量招生院系目录仍待批次公告。"
+      "reviewNote": "按 12 月 8 日首批校方公告补录双系统报名、报名缴费、材料提交及补正时间，并按校方列出的招生学院落实 17 个单位。学院代码与往年研招网目录交叉核对。首批专业与导师目录附件暂需验证码，独立院系考核和后续批次待核实。"
     },
     {
       "slug": "cn-343",
@@ -8434,8 +8439,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10522",
         "departmentCount": 9
       },
-      "siteCandidates": 6,
-      "sitesChecked": 15,
+      "siteCandidates": 8,
+      "sitesChecked": 17,
       "verifiedSchoolTimeItems": 15,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -8445,13 +8450,15 @@
         "https://yjsy.whsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1165911597&wbfileid=71C44000C6C4B5219BC6EBD55CF7E429",
         "https://yjs.chaoxing.com/pp/",
         "https://yjsy.whsu.edu.cn/info/1050/25605.htm",
-        "https://yjsy.whsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1165911597&wbfileid=F591B49F2C5F610DA66C1B84B46CB477"
+        "https://yjsy.whsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1165911597&wbfileid=F591B49F2C5F610DA66C1B84B46CB477",
+        "https://yjsy.whsu.edu.cn/info/1099/10575.htm",
+        "https://yjsy.whsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2028143908&wbfileid=B51E6A5B3DB37723BE4E5D12FB450797"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368375.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "核对校级招生章程及 11 月 20 日报考须知。普通招考在 1 月网报和缴费，章程安排 3 月公布资格结果、4 月完成考核。2027 年目录附件取件页要求验证码，当年完整院系名单及独立日程待核实。 补录校内资格材料提交入口、报考模板和实施办法、普通招考复试原件核验及名单发布规则。目录附件仍需验证码，完整院系待核实。"
+      "reviewNote": "已在同一学校研究生院的另一发布入口核对当年博士专业目录原始附件。表格按专业和导师组发布，各专业对应的招生学院及院系独立考核日程待官方来源核实。校级日期已核对当年章程和报考须知。"
     },
     {
       "slug": "cn-450",
