@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 318,
     "schoolsWithOfficialCandidates": 324,
     "currentListedDepartments": 3838,
-    "currentDepartmentsWithDates": 3627,
-    "confirmedRegistrationDeadlines": 4260,
+    "currentDepartmentsWithDates": 3628,
+    "confirmedRegistrationDeadlines": 4262,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2960,11 +2960,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10319",
         "departmentCount": 23
       },
-      "siteCandidates": 35,
-      "sitesChecked": 41,
-      "verifiedSchoolTimeItems": 5,
+      "siteCandidates": 43,
+      "sitesChecked": 50,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 27,
-      "departmentsWithDates": 7,
+      "departmentsWithDates": 8,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368202.dhtml",
         "pagesChecked": 3
@@ -3004,9 +3004,17 @@
         "http://tky.njnu.edu.cn/info/1097/12703.htm",
         "http://tky.njnu.edu.cn/info/1097/12783.htm",
         "http://env.njnu.edu.cn/info/1047/17363.htm",
-        "http://env.njnu.edu.cn/info/1047/17883.htm"
+        "http://env.njnu.edu.cn/info/1047/17883.htm",
+        "http://hky.njnu.edu.cn/info/1100/18410.htm",
+        "https://hy.njnu.edu.cn/info/1049/13753.htm",
+        "https://physics.njnu.edu.cn/info/1025/15051.htm",
+        "https://spxy.njnu.edu.cn/info/1033/11872.htm",
+        "https://wxy.njnu.edu.cn/info/1096/21146.htm",
+        "https://wxy.njnu.edu.cn/info/1105/20676.htm",
+        "https://wxy.njnu.edu.cn/info/1105/20686.htm",
+        "https://wxy.njnu.edu.cn/info/1105/21026.htm"
       ],
-      "reviewNote": "核对九个院系的普通招考、硕博连读细则或名单，商学院和心理学院的 11 月入围公示有明确日程。校方章程通知及招生系统中的章程链接本次均返回 412，校级报名与考核日期仍按转载标为待定。外国语学院硕博连读细则标题为 2027 年，正文两处引用 2026 年通知，适用年度仍待复核。 补录化学与材料、体育、食品与制药和微生物改造实验室四个单位的硕博连读入围公示。补录五个普通招考单位的纸质及电子材料要求，以及各院系硕博连读考核要求。 核实环境学院硕博连读入围名单公示、异议反馈时限和考核方式。环境学院硕博连读实际考核日期待学院公告。"
+      "reviewNote": "核对九个院系的普通招考、硕博连读细则或名单，商学院和心理学院的 11 月入围公示有明确日程。校方章程通知及招生系统中的章程链接本次均返回 412，校级报名与考核日期仍按转载标为待定。外国语学院硕博连读细则标题为 2027 年，正文两处引用 2026 年通知，适用年度仍待复核。 补录化学与材料、体育、食品与制药和微生物改造实验室四个单位的硕博连读入围公示。补录五个普通招考单位的纸质及电子材料要求，以及各院系硕博连读考核要求。 核实环境学院硕博连读入围名单公示、异议反馈时限和考核方式。环境学院硕博连读实际考核日期待学院公告。 文学院官网的普通招考报名须知核实了全校普通招考报名、缴费、推荐信和材料寄送日期。学校完整章程目录入口复查仍无法读取，其他批次仍需核校方原文。补录文学院硕博连读公示、物理及海洋硕博连读考核、化学与材料及食品与制药（含实验室）普通招考细则。"
     },
     {
       "slug": "cn-116",
