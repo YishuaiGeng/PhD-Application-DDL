@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 318,
     "schoolsWithOfficialCandidates": 324,
     "currentListedDepartments": 3837,
-    "currentDepartmentsWithDates": 3623,
-    "confirmedRegistrationDeadlines": 4231,
+    "currentDepartmentsWithDates": 3624,
+    "confirmedRegistrationDeadlines": 4232,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2243,9 +2243,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10651",
         "departmentCount": 19
       },
-      "siteCandidates": 43,
-      "sitesChecked": 170,
-      "verifiedSchoolTimeItems": 10,
+      "siteCandidates": 46,
+      "sitesChecked": 177,
+      "verifiedSchoolTimeItems": 12,
       "verifiedCurrentDepartments": 23,
       "departmentsWithDates": 20,
       "chsiProfile": {
@@ -2295,9 +2295,12 @@
         "https://yz.swufe.edu.cn/info/1091/13431.htm",
         "https://yz.swufe.edu.cn/info/1091/13441.htm",
         "https://yz.swufe.edu.cn/info/1091/13451.htm",
-        "https://it.swufe.edu.cn/info/1166/23268.htm"
+        "https://it.swufe.edu.cn/info/1166/23268.htm",
+        "https://yz.swufe.edu.cn/bsyjszs.htm",
+        "https://yz.swufe.edu.cn/info/1101/13341.htm",
+        "https://yz.swufe.edu.cn/info/1101/13391.htm"
       ],
-      "reviewNote": "按校级硕博连读选拔通知、材料评议公告和各学院办法，确认 16 个单位的硕博连读报名及材料节点。按院系细则补录 6 个单位的面试日期，并保留经济学院提前交材料的截止。 复核 12 月 4 日校级硕博连读拟录取结果公告，将公示关联至公告表列的 14 个招生单位。 已核对计算机与人工智能学院硕博连读研招网报名、电子材料和 11 月 24 日笔试、面试。"
+      "reviewNote": "按校级硕博连读选拔通知、材料评议公告和各学院办法，确认 16 个单位的硕博连读报名及材料节点。按院系细则补录 6 个单位的面试日期，并保留经济学院提前交材料的截止。 复核 12 月 4 日校级硕博连读拟录取结果公告，将公示关联至公告表列的 14 个招生单位。 已核对计算机与人工智能学院硕博连读研招网报名、电子材料和 11 月 24 日笔试、面试。 核对学校本科直博拟录取公示与接收统计表，按 5 个培养单位的 9 个直博接收记录关联公示节点。补录外国语学院、体育学院及中国行为经济与行为金融研究中心普通招考材料和考核规则。第二批普通招考预计 2027 年 4 月考试，具体日期待校方通知。"
     },
     {
       "slug": "cn-102",
@@ -4782,11 +4785,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10631",
         "departmentCount": 22
       },
-      "siteCandidates": 8,
-      "sitesChecked": 18,
+      "siteCandidates": 11,
+      "sitesChecked": 21,
       "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 14,
-      "departmentsWithDates": 6,
+      "departmentsWithDates": 7,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368452.dhtml",
         "pagesChecked": 3
@@ -4799,9 +4802,12 @@
         "https://yjszs.cqmu.edu.cn/info/1105/2900.htm",
         "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
         "https://yjszs.cqmu.edu.cn/info/1119/2886.htm",
-        "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01"
+        "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01",
+        "https://www.cqsahcqmu.cn/index.php?c=show&id=25152",
+        "https://www.cqsahcqmu.cn/index.php?c=show&id=25178",
+        "https://www.cqsahcqmu.cn/index.php?c=show&id=25228"
       ],
-      "reviewNote": "按校级章程、三批次时间表及当年官方直博导师表核实 14 个招生单位。拟录取公告的直博附件列出 5 个院系，已添加其适用的公示信息。其他院系的独立时点待核。人工智能医学学院沿用学院的批次调整公告。"
+      "reviewNote": "按校级章程、三批次时间表及当年官方直博导师表核实 14 个招生单位。拟录取公告的直博附件列出 5 个院系，已添加其适用的公示信息。其他院系的独立时点待核。人工智能医学学院沿用学院的批次调整公告。 核实第二临床学院只开一批直博，补录校内报名和材料、资格审核、9 月 23 日分组复试、结果公示及研招网确认。"
     },
     {
       "slug": "cn-179",
