@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 317,
-    "schoolsWithCurrentDates": 314,
-    "schoolsWithOfficialCandidates": 320,
+    "schoolsWithCurrentRecords": 320,
+    "schoolsWithCurrentDates": 317,
+    "schoolsWithOfficialCandidates": 323,
     "currentListedDepartments": 3743,
-    "currentDepartmentsWithDates": 3486,
-    "confirmedRegistrationDeadlines": 3954,
+    "currentDepartmentsWithDates": 3487,
+    "confirmedRegistrationDeadlines": 3964,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -4298,9 +4298,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10320",
         "departmentCount": 3
       },
-      "siteCandidates": 0,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 4,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -4308,7 +4308,13 @@
         "pagesChecked": 3
       },
       "schoolAdmissionsIndex": "http://yjsy.jsnu.edu.cn/bszs/list.htm",
-      "reviewNote": "复核校方博士招生栏目，可见 2026 年招生简章或专业目录。2027 年考生报名及院系日程待学校公告核实。"
+      "reviewNote": "复核校方博士招生栏目，可见 2026 年招生简章或专业目录。2027 年考生报名及院系日程待学校公告核实。 校方两份简章均确认国际博士专业为语言学及应用语言学。简章未标注专业学院名称，境内批次及当年院系待核实。",
+      "candidateSourceUrls": [
+        "http://international.jsnu.edu.cn/7a/0d/c13968a424461/page.htm",
+        "http://international.jsnu.edu.cn/7c/21/c13968a424993/page.htm",
+        "http://international.jsnu.edu.cn/_upload/article/files/0b/71/6508fe3b40ddb3d2ff5ac0491b8e/1941f0dd-e535-4831-a1b4-0cb1311564fb.pdf",
+        "http://international.jsnu.edu.cn/_upload/article/files/34/89/198b00be4fc8b8756543b2d5014f/6f90aee5-41cc-41d1-950c-3f952bc1e97b.pdf"
+      ]
     },
     {
       "slug": "cn-168",
@@ -4347,11 +4353,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10298",
         "departmentCount": 16
       },
-      "siteCandidates": 9,
-      "sitesChecked": 34,
+      "siteCandidates": 10,
+      "sitesChecked": 36,
       "verifiedSchoolTimeItems": 17,
       "verifiedCurrentDepartments": 15,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368201.dhtml",
         "pagesChecked": 3
@@ -4365,9 +4371,10 @@
         "http://yz.njfu.edu.cn//tzgg/20261207/i368714.html",
         "https://yzbm.njfu.edu.cn/zsml/bszsml/index/2027",
         "https://yz.njfu.edu.cn/tzgg/20261208/i368876.html",
-        "https://yzbm.njfu.edu.cn/zsml/bszsml/zsmlZy/2027/000"
+        "https://yzbm.njfu.edu.cn/zsml/bszsml/zsmlZy/2027/000",
+        "https://sky.njfu.edu.cn/tzgg/20260708/i361291.html"
       ],
-      "reviewNote": "校方 12 月 8 日公布学术与专业学位博士申请考核轮次，核准校级系统开放、报名费及电子材料要求。按 2027 年校方动态专业目录逐院确认 15 个招生单位。各单位本轮实际报名和考核时间待实施细则核实。",
+      "reviewNote": "校方 12 月 8 日公布学术与专业学位博士申请考核轮次，核准校级系统开放、报名费及电子材料要求。按 2027 年校方动态专业目录逐院确认 15 个招生单位。各单位本轮实际报名和考核时间待实施细则核实。 生命科学学院首批硕博连读公示原文载明 7 月 8 日至 14 日，异议反馈至 7 月 14 日 17:00。",
       "schoolAdmissionsIndex": "https://yz.njfu.edu.cn/"
     },
     {
@@ -5381,8 +5388,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10345",
         "departmentCount": 15
       },
-      "siteCandidates": 10,
-      "sitesChecked": 23,
+      "siteCandidates": 20,
+      "sitesChecked": 34,
       "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 15,
       "departmentsWithDates": 15,
@@ -5396,13 +5403,23 @@
         "https://yzw.zjnu.edu.cn/_upload/article/files/32/f8/7fb99b0c4cc8b17d8fda1be116ee/f3fdc646-db05-4b4c-ab8c-635d72d91064.pdf",
         "https://cs.zjnu.edu.cn/2026/0918/c16776a581705/page.htm",
         "https://yzw.zjnu.edu.cn/2026/1023/c4966a592070/page.htm",
-        "https://yzw.zjnu.edu.cn/_upload/article/files/0e/27/3868faaa4a35927e3e4cd805b59d/a5e73dda-de50-48f2-ac83-a1e31f040294.pdf"
+        "https://yzw.zjnu.edu.cn/_upload/article/files/0e/27/3868faaa4a35927e3e4cd805b59d/a5e73dda-de50-48f2-ac83-a1e31f040294.pdf",
+        "https://dlhj.zjnu.edu.cn/2026/1208/c17821a595670/page.htm",
+        "https://flc.zjnu.edu.cn/2026/1208/c19549a595645/page.htm",
+        "https://gjxy.zjnu.edu.cn/2026/1208/c4648a595695/page.htm",
+        "https://hcxy.zjnu.edu.cn/2026/1208/c19953a595642/page.htm",
+        "https://ias.zjnu.edu.cn/2026/1208/c6142a595703/page.htm",
+        "https://my.zjnu.edu.cn/2026/1208/c3936a595665/page.htm",
+        "https://rw.zjnu.edu.cn/2026/1208/c2017a595632/page.htm",
+        "https://smxy.zjnu.edu.cn/2026/1208/c17165a595641/page.htm",
+        "https://sxxy.zjnu.edu.cn/2026/1208/c16670a595706/page.htm",
+        "https://wdxy.zjnu.edu.cn/2026/1208/c11643a595653/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368220.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "按 12 月 7 日新版申请考核办法补充校级材料寄送截止。计算机科学与技术学院官网细则明确纸质交送、邮寄前电子邮件提交和缴费时段。其余学院细则及具体考核场次继续核查。 补核计算机科学与技术学院直博材料、复试、成绩公布期限，并按当年推免公示补录 8 个单位的本科直博拟接收时段。"
+      "reviewNote": "按 12 月 7 日新版申请考核办法补充校级材料寄送截止。计算机科学与技术学院官网细则明确纸质交送、邮寄前电子邮件提交和缴费时段。其余学院细则及具体考核场次继续核查。 补核计算机科学与技术学院直博材料、复试、成绩公布期限，并按当年推免公示补录 8 个单位的本科直博拟接收时段。 逐院核对 10 份申请考核细则的网报、缴费、纸质材料及电子材料要求。非洲区域国别学院同一细则列出 3 月 8 日和 3 月 13 日两处材料日期，注明待学院确认。"
     },
     {
       "slug": "cn-242",
@@ -6994,15 +7011,24 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10678",
         "departmentCount": 1
       },
-      "siteCandidates": 0,
-      "sitesChecked": 13,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 6,
+      "sitesChecked": 19,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368515.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.kmmc.cn/Pages_1924_61734.aspx",
+        "https://www.kmmc.cn/Pages_1924_61736.aspx",
+        "https://www.kmmc.cn/Pages_1924_62004.aspx",
+        "https://www.kmmc.cn/Pages_1924_62006.aspx",
+        "https://www.kmmc.cn/upload/20261109/2026110909305117.pdf",
+        "https://www.kmmc.cn/upload/20261109/2026110909350064.pdf"
+      ],
+      "reviewNote": "核实昆明医科大学 2027 年国际博士自费及两类奖学金申请时段。国际目录按专业列示，国际批次院系对应关系与境内批次待核实。"
     },
     {
       "slug": "cn-348",
@@ -11436,9 +11462,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10369",
         "departmentCount": 4
       },
-      "siteCandidates": 0,
-      "sitesChecked": 27,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 29,
+      "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -11446,7 +11472,11 @@
         "pagesChecked": 3
       },
       "schoolAdmissionsIndex": "https://yjsb.ahtcm.edu.cn/zsgz/bszs.htm",
-      "reviewNote": "复核校方博士招生栏目，已公开的简章仍为 2026 年。2027 年博士报名与院系日程待公告。"
+      "reviewNote": "复核校方博士招生栏目，已公开的简章仍为 2026 年。2027 年博士报名与院系日程待公告。 核实 2027 年国际学生博士的网报起止和 3 个专业。简章未逐专业列出培养单位，境内批次待核实。",
+      "candidateSourceUrls": [
+        "https://rwxy.ahtcm.edu.cn/info/1051/30463.htm",
+        "https://yjsb.ahtcm.edu.cn/index/bssqd.htm"
+      ]
     },
     {
       "slug": "cn-1217",
