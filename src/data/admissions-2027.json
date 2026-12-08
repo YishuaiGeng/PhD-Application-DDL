@@ -19539,11 +19539,13 @@
             {
               "label": "学术学位第一批材料审核结果发布",
               "source": {
-                "title": "医学院2027年学术学位博士研究生申请考核实施细则",
-                "url": "https://medical.nankai.edu.cn/2026/1103/c28585a605886/page.htm"
+                "title": "南开大学医学院2027年学术学位博士第一批申请考核材料审核结果公示",
+                "url": "https://medical.nankai.edu.cn/2026/1130/c28585a607945/page.htm",
+                "publishedAt": "2026-11-30"
               },
-              "end": "2026-11-30",
-              "kind": "review"
+              "kind": "review",
+              "start": "2026-11-30",
+              "note": "按学院公告实际发布日期记录，审核结果和是否进入综合考核见原公告。"
             },
             {
               "label": "学术学位第二批申请考核网报",
@@ -19577,11 +19579,13 @@
             {
               "label": "专业学位第一批材料审核结果发布",
               "source": {
-                "title": "医学院2027年专业学位博士研究生申请考核实施细则",
-                "url": "https://medical.nankai.edu.cn/2026/1103/c28585a605887/page.htm"
+                "title": "南开大学医学院2027年专业学位博士第一批申请考核材料审核结果公示",
+                "url": "https://medical.nankai.edu.cn/2026/1130/c28585a607944/page.htm",
+                "publishedAt": "2026-11-30"
               },
-              "end": "2026-11-30",
-              "kind": "review"
+              "kind": "review",
+              "start": "2026-11-30",
+              "note": "按学院公告实际发布日期记录，审核结果和是否进入综合考核见原公告。"
             },
             {
               "label": "专业学位第二批申请考核网报",
@@ -20463,6 +20467,17 @@
               "end": "2027-05-20",
               "kind": "review",
               "note": "具体场次由学院通知。"
+            },
+            {
+              "label": "第一批申请考核综合成绩及拟录取名单公布",
+              "source": {
+                "title": "南开大学哲学院2027年博士申请考核第一批综合考核成绩及拟录取名单公示",
+                "url": "https://phil.nankai.edu.cn/2026/1208/c30145a608547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "kind": "review",
+              "note": "学院公布各专业综合考核成绩与拟录取结果。"
             }
           ],
           "source": {
@@ -84537,12 +84552,14 @@
         {
           "label": "申请考核缴费",
           "source": {
-            "title": "华南农业大学2027年博士研究生招生简章（研招网）",
-            "url": "https://yz.chsi.com.cn/sch/viewZszc--infoId-3583388081,categoryId-10461556,schId-368413,mindex-12.dhtml"
+            "title": "华南农业大学2027级博士生报名费缴费指南",
+            "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+            "publishedAt": "2026-12-07"
           },
           "start": "2026-12-08",
           "end": "2026-12-11",
-          "kind": "payment"
+          "kind": "payment",
+          "note": "通过学校统一支付平台缴纳 200 元，学校开具教育收费电子票据。"
         },
         {
           "label": "申请考核提交报考材料",
@@ -84568,13 +84585,14 @@
         {
           "label": "硕博连读缴费",
           "source": {
-            "title": "关于做好2027年硕博连读研究生招生选拔工作的通知",
-            "url": "https://yzb.scau.edu.cn/2026/1106/c2132a450781/page.htm",
-            "publishedAt": "2026-11-06"
+            "title": "华南农业大学2027级博士生报名费缴费指南",
+            "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+            "publishedAt": "2026-12-07"
           },
           "start": "2026-12-08",
           "end": "2026-12-11",
-          "kind": "payment"
+          "kind": "payment",
+          "note": "通过学校统一支付平台缴纳 200 元，学校开具教育收费电子票据。"
         },
         {
           "label": "硕博连读提交报考材料",
@@ -84605,12 +84623,14 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "华南农业大学经济管理学院2027年硕博连读研究生招生选拔工作通知",
-                "url": "https://cem.scau.edu.cn/2026/1113/c5593a451443/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
@@ -84634,12 +84654,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学经济管理学院 2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://cem.scau.edu.cn/2026/1113/c5593a451444/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -84672,12 +84694,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学生物质学院 2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://cfb.scau.edu.cn/2026/1113/c19631a451303/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -84701,12 +84725,14 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "华南农业大学生物质学院 2027年硕博连读研究生招生选拔工作通知",
-                "url": "https://cfb.scau.edu.cn/2026/1113/c19631a451316/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
@@ -84740,12 +84766,14 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "动物科学学院关于2027年硕博连读研究生招生选拔的通知",
-                "url": "https://dongke.scau.edu.cn/2026/1112/c10742a451261/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
@@ -84769,12 +84797,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "动物科学学院2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://dongke.scau.edu.cn/2026/1112/c10742a451262/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -84785,6 +84815,17 @@
               "start": "2026-12-08",
               "end": "2026-12-10",
               "kind": "materials"
+            },
+            {
+              "label": "申请考核报名信息表邮件提交",
+              "source": {
+                "title": "华南农业大学动物科学学院2027年申请考核制博士研究生招生实施细则",
+                "url": "https://dongke.scau.edu.cn/2026/1112/c10742a451262/page.htm",
+                "publishedAt": "2026-11-12"
+              },
+              "end": "2026-12-11",
+              "kind": "materials",
+              "note": "初选前填写学院报名信息表并发至细则指定邮箱，邮件主题为考生姓名加报考专业。"
             }
           ],
           "source": {
@@ -84807,12 +84848,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学人工智能与低空技术学院 2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://dzxy.scau.edu.cn/2026/1112/c9673a451179/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -84836,12 +84879,14 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "华南农业大学人工智能与低空技术学院2027年硕博连读研究生招生选拔工作通知",
-                "url": "https://dzxy.scau.edu.cn/2026/1112/c9673a451184/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
@@ -84875,12 +84920,14 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "华南农业大学工程学院2027年硕博连读研究生招生通知",
-                "url": "https://gcxy.scau.edu.cn/2026/1112/c2105a451253/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
@@ -84904,12 +84951,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学工程学院2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://gcxy.scau.edu.cn/2026/1112/c2105a451254/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -84943,12 +84992,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学海洋学院2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://hy.scau.edu.cn/2026/1112/c5384a451205/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -84981,12 +85032,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学数学与信息学院、软件学院2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://info.scau.edu.cn/2026/1112/c3773a451174/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -85010,12 +85063,14 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "华南农业大学数学与信息学院、软件学院2027年硕博连读研究生招生选拔工作通知",
-                "url": "https://info.scau.edu.cn/2026/1112/c3773a451175/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
@@ -85049,12 +85104,14 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "华南农业大学林学与风景园林学院2027年硕博连读研究生招生选拔工作通知",
-                "url": "https://lf.scau.edu.cn/2026/1112/c888a451200/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
@@ -85078,12 +85135,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学林学与风景园林学院2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://lf.scau.edu.cn/2026/1112/c888a451201/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -85117,12 +85176,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学生命科学学院2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://life.scau.edu.cn/2026/1113/c10678a451319/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -85146,12 +85207,14 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "华南农业大学生命科学学院2027年硕博连读研究生招生选拔工作通知",
-                "url": "https://life.scau.edu.cn/2026/1113/c10678a451320/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
@@ -85185,23 +85248,25 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "华南农业大学农学院2027年硕博连读研究生招生选拔工作通知",
-                "url": "https://nxy.scau.edu.cn/2026/1112/c18654a451241/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
               "source": {
-                "title": "华南农业大学农学院2027年硕博连读研究生招生选拔工作通知",
-                "url": "https://nxy.scau.edu.cn/2026/1112/c18654a451241/page.htm"
+                "title": "华南农业大学农学院2027年硕博连读研究生招生选拔工作通知（PDF）",
+                "url": "https://nxy.scau.edu.cn/_upload/article/files/63/35/f34b5b2c48c1aeffc5b287574136/c05d38f4-9b90-456e-9ec3-7b53da5a9da7.pdf"
               },
               "start": "2026-12-08",
               "end": "2026-12-10",
               "kind": "materials",
-              "note": "现场材料接收时间为 8:30—12:00、14:30—17:30。"
+              "note": "现场材料受理时段为每天 8:30 至 12:00、14:30 至 17:30。"
             },
             {
               "label": "申请考核网上报名",
@@ -85215,23 +85280,25 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学农学院2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://nxy.scau.edu.cn/2026/1112/c18654a451242/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
               "source": {
-                "title": "华南农业大学农学院2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://nxy.scau.edu.cn/2026/1112/c18654a451242/page.htm"
+                "title": "华南农业大学农学院2027年“申请-考核”制博士研究生招生实施细则（PDF）",
+                "url": "https://nxy.scau.edu.cn/_upload/article/files/49/ef/e73f7082467a92044ea5eeb3760e/2eae807e-b5ab-4f3f-8478-bda65585402b.pdf"
               },
               "start": "2026-12-08",
               "end": "2026-12-10",
               "kind": "materials",
-              "note": "现场材料接收时间为 8:30—12:00、14:30—17:30。"
+              "note": "现场材料受理时段为每天 8:30 至 12:00、14:30 至 17:30。邮寄材料须于 12 月 10 日前寄出。"
             }
           ],
           "source": {
@@ -85255,12 +85322,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学食品学院2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://spxy.scau.edu.cn/2026/1112/c10716a451177/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -85284,12 +85353,14 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "华南农业大学食品学院2027年硕博连读研究生招生选拔工作通知",
-                "url": "https://spxy.scau.edu.cn/2026/1112/c10716a451180/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
@@ -85332,12 +85403,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "兽医学院2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://vet.scau.edu.cn/2026/1112/c18287a451229/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -85361,12 +85434,14 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "兽医学院2027年硕博连读研究生招生选拔工作通知",
-                "url": "https://vet.scau.edu.cn/2026/1112/c18287a451230/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
@@ -85401,12 +85476,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学水利与土木工程学院2027年博士研究生招生实施细则",
-                "url": "https://wcce.scau.edu.cn/2026/1116/c4275a451505/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -85440,12 +85517,14 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "华南农业大学公共管理学院2027年硕博连读研究生招生选拔工作通知",
-                "url": "https://webplus.scau.edu.cn/_s84/2026/1112/c13179a451208/page.psp"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
@@ -85487,12 +85566,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学公共管理学院2027年博士生招生实施细则",
-                "url": "https://webplus.scau.edu.cn/_s84/2026/1112/c13179a451211/page.psp"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -85503,6 +85584,17 @@
               "start": "2026-12-08",
               "end": "2026-12-10",
               "kind": "materials"
+            },
+            {
+              "label": "硕博连读完成公示并报研究生院",
+              "source": {
+                "title": "华南农业大学公共管理学院2027年硕博连读研究生招生选拔工作通知",
+                "url": "https://webplus.scau.edu.cn/_s84/2026/1112/c13179a451208/page.psp",
+                "publishedAt": "2026-11-12"
+              },
+              "end": "2026-12-31",
+              "kind": "review",
+              "note": "由学院在期限内完成公示并报送学校。"
             }
           ],
           "source": {
@@ -85526,12 +85618,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学园艺学院2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://yy.scau.edu.cn/2026/1112/c2448a451204/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -85555,12 +85649,14 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "华南农业大学园艺学院2027年硕博连读研究生招生选拔工作通知",
-                "url": "https://yy.scau.edu.cn/2026/1112/c2448a451209/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
@@ -85594,12 +85690,14 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "华南农业大学植物保护学院2027年硕博连读研究生招生选拔工作通知",
-                "url": "https://zb.scau.edu.cn/2026/1112/c11946a451210/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
@@ -85623,12 +85721,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学植物保护学院2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://zb.scau.edu.cn/2026/1112/c11946a451215/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -85662,12 +85762,14 @@
             {
               "label": "申请考核报名费缴纳",
               "source": {
-                "title": "华南农业大学资源环境学院2027年“申请-考核”制博士研究生招生实施细则",
-                "url": "https://zyhjxy.scau.edu.cn/2026/1112/c19902a451195/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "申请考核报考材料提交",
@@ -85691,12 +85793,14 @@
             {
               "label": "硕博连读报名费缴纳",
               "source": {
-                "title": "华南农业大学资源环境学院2027年硕博连读研究生招生选拔工作通知",
-                "url": "https://zyhjxy.scau.edu.cn/2026/1112/c19902a451196/page.htm"
+                "title": "华南农业大学2027级博士生报名费缴费指南",
+                "url": "https://yzb.scau.edu.cn/2026/1207/c2137a453206/page.htm",
+                "publishedAt": "2026-12-07"
               },
               "start": "2026-12-08",
               "end": "2026-12-11",
-              "kind": "payment"
+              "kind": "payment",
+              "note": "通过学校统一支付平台缴纳 200 元。"
             },
             {
               "label": "硕博连读报考材料提交",
@@ -137495,9 +137599,10 @@
           "label": "秋季入学硕转博网上报名",
           "source": {
             "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
-            "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c9217a1130478/page.htm"
+            "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+            "publishedAt": "2026-12-02"
           },
-          "note": "各招生学院公布各自起止时间。"
+          "note": "校内学生在校园服务平台选择研究生招生业务，网报时段由各报考学院公布。"
         },
         {
           "label": "普通招考报名及上传材料",
@@ -137507,6 +137612,26 @@
             "publishedAt": "2026-11-09"
           },
           "note": "学校统一通过研究生招生报名系统办理。报名时间以各招生学院后续通知为准。"
+        },
+        {
+          "label": "秋季入学硕转博报考材料递交",
+          "source": {
+            "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+            "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+            "publishedAt": "2026-12-02"
+          },
+          "kind": "materials",
+          "note": "向所报考学院递交已确认网报、正式打印并由本人签名的报名信息表，其他材料按学院通知提交。"
+        },
+        {
+          "label": "秋季入学硕转博报名审核查询及补正",
+          "source": {
+            "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+            "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+            "publishedAt": "2026-12-02"
+          },
+          "kind": "system",
+          "note": "登录校内转博报名系统查询审核，审核未通过者按院系通知更正并重新提交。"
         }
       ],
       "departments": [
@@ -137548,6 +137673,35 @@
               },
               "kind": "review",
               "note": "按学院通知参加审核与综合考核。"
+            },
+            {
+              "label": "秋季入学硕转博网上报名",
+              "source": {
+                "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+                "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "note": "校内学生在校园服务平台选择研究生招生业务，网报时段由各报考学院公布。"
+            },
+            {
+              "label": "秋季入学硕转博报考材料递交",
+              "source": {
+                "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+                "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "kind": "materials",
+              "note": "向所报考学院递交已确认网报、正式打印并由本人签名的报名信息表，其他材料按学院通知提交。"
+            },
+            {
+              "label": "秋季入学硕转博报名审核查询及补正",
+              "source": {
+                "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+                "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "kind": "system",
+              "note": "登录校内转博报名系统查询审核，审核未通过者按院系通知更正并重新提交。"
             }
           ]
         },
@@ -137648,6 +137802,35 @@
               },
               "kind": "review",
               "note": "资格材料审核后组织综合考核，具体时间另行通知。"
+            },
+            {
+              "label": "秋季入学硕转博网上报名",
+              "source": {
+                "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+                "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "note": "校内学生在校园服务平台选择研究生招生业务，网报时段由各报考学院公布。"
+            },
+            {
+              "label": "秋季入学硕转博报考材料递交",
+              "source": {
+                "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+                "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "kind": "materials",
+              "note": "向所报考学院递交已确认网报、正式打印并由本人签名的报名信息表，其他材料按学院通知提交。"
+            },
+            {
+              "label": "秋季入学硕转博报名审核查询及补正",
+              "source": {
+                "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+                "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "kind": "system",
+              "note": "登录校内转博报名系统查询审核，审核未通过者按院系通知更正并重新提交。"
             }
           ],
           "source": {
@@ -137691,6 +137874,35 @@
               },
               "kind": "review",
               "note": "先审核材料，再安排综合考核。"
+            },
+            {
+              "label": "秋季入学硕转博网上报名",
+              "source": {
+                "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+                "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "note": "校内学生在校园服务平台选择研究生招生业务，网报时段由各报考学院公布。"
+            },
+            {
+              "label": "秋季入学硕转博报考材料递交",
+              "source": {
+                "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+                "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "kind": "materials",
+              "note": "向所报考学院递交已确认网报、正式打印并由本人签名的报名信息表，其他材料按学院通知提交。"
+            },
+            {
+              "label": "秋季入学硕转博报名审核查询及补正",
+              "source": {
+                "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+                "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "kind": "system",
+              "note": "登录校内转博报名系统查询审核，审核未通过者按院系通知更正并重新提交。"
             }
           ],
           "source": {
@@ -137710,6 +137922,35 @@
                 "publishedAt": "2026-11-09"
               },
               "note": "校级章程已列学院招生联系方式，报名和考核时间按后续院系通知。"
+            },
+            {
+              "label": "秋季入学硕转博网上报名",
+              "source": {
+                "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+                "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "note": "校内学生在校园服务平台选择研究生招生业务，网报时段由各报考学院公布。"
+            },
+            {
+              "label": "秋季入学硕转博报考材料递交",
+              "source": {
+                "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+                "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "kind": "materials",
+              "note": "向所报考学院递交已确认网报、正式打印并由本人签名的报名信息表，其他材料按学院通知提交。"
+            },
+            {
+              "label": "秋季入学硕转博报名审核查询及补正",
+              "source": {
+                "title": "上海科技大学2027年秋季入学博士生（硕转博）网上报名公告",
+                "url": "https://yanzhao.shanghaitech.edu.cn/2026/1202/c1622a1130478/page.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "kind": "system",
+              "note": "登录校内转博报名系统查询审核，审核未通过者按院系通知更正并重新提交。"
             }
           ],
           "source": {
