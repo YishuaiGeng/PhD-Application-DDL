@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 318,
     "schoolsWithOfficialCandidates": 324,
     "currentListedDepartments": 3837,
-    "currentDepartmentsWithDates": 3619,
-    "confirmedRegistrationDeadlines": 4186,
+    "currentDepartmentsWithDates": 3623,
+    "confirmedRegistrationDeadlines": 4231,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -3615,11 +3615,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10269",
         "departmentCount": 37
       },
-      "siteCandidates": 46,
-      "sitesChecked": 100,
-      "verifiedSchoolTimeItems": 2,
+      "siteCandidates": 52,
+      "sitesChecked": 109,
+      "verifiedSchoolTimeItems": 15,
       "verifiedCurrentDepartments": 39,
-      "departmentsWithDates": 35,
+      "departmentsWithDates": 39,
       "candidateSourceUrls": [
         "http://www.lps.ecnu.edu.cn/19/5a/c41792a792922/page.htm",
         "http://www.philo.ecnu.edu.cn/19/92/c36259a792978/page.htm",
@@ -3666,13 +3666,19 @@
         "https://yjszs.ecnu.edu.cn/18/d5/c43459a792789/page.htm",
         "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm",
         "https://zhwx.ecnu.edu.cn/17/f0/c28583a792560/page.htm",
-        "https://iqspm.ecnu.edu.cn/news/2027%E5%B9%B4%E5%8D%9A%E5%A3%AB%E7%94%9F%E6%8B%9B%E7%94%9F%E5%B7%A5%E4%BD%9C%E5%8A%9E%E6%B3%95.pdf"
+        "https://iqspm.ecnu.edu.cn/news/2027%E5%B9%B4%E5%8D%9A%E5%A3%AB%E7%94%9F%E6%8B%9B%E7%94%9F%E5%B7%A5%E4%BD%9C%E5%8A%9E%E6%B3%95.pdf",
+        "https://geo.ecnu.edu.cn/19/d1/c42634a793041/page.htm",
+        "https://geo.ecnu.edu.cn/_upload/article/files/b8/97/e301495b4955befffcd011aa480e/2c0211bf-2699-4291-a7cf-0dda409cdb47.pdf",
+        "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm",
+        "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm",
+        "https://phy.ecnu.edu.cn/19/73/c5679a792947/page.htm",
+        "https://yjszs.ecnu.edu.cn/18/ce/c43459a792782/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368137.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "复核 2027 年秋季批次院系公告，补录资格审核、结果查询与综合考核安排。公告仅写上旬、中旬、下旬或某日左右的，在备注保留原有精度。量子科学与精密测量研究院据官方细则补齐秋季网报与材料上传。"
+      "reviewNote": "复核 2027 年秋季批次院系公告，补录资格审核、结果查询与综合考核安排。公告仅写上旬、中旬、下旬或某日左右的，在备注保留原有精度。量子科学与精密测量研究院据官方细则补齐秋季网报与材料上传。 补录物理与地理科学学院秋季报名、电子材料、审核和考核，按校级骨干专项表关联列出的 10 个院系。核对国际学生研究生招生指南及其链接的博士目录，目录 37 个院系分组归入 29 个招生单位。国际自费截止 6 月 1 日。公共管理学院和河口海岸研究院的国内招生独立日程仍待核实。"
     },
     {
       "slug": "cn-132",

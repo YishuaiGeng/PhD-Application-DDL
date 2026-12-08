@@ -77148,6 +77148,126 @@
           },
           "start": "2026-11-13T09:00:00+08:00",
           "end": "2026-12-11T16:00:00+08:00"
+        },
+        {
+          "label": "秋季批次普通申请考核报考费缴纳",
+          "source": {
+            "title": "华东师范大学2027年博士研究生招生简章",
+            "url": "https://yjszs.ecnu.edu.cn/18/c8/c43265a792776/page.htm"
+          },
+          "start": "2026-11-13T09:00:00+08:00",
+          "end": "2026-12-11T16:00:00+08:00",
+          "kind": "payment",
+          "note": "应在正式网报期间在校内报考系统缴纳 250 元。"
+        },
+        {
+          "label": "秋季批次博士电子报考材料上传",
+          "source": {
+            "title": "华东师范大学2027年博士研究生网上报名提示",
+            "url": "https://yjszs.ecnu.edu.cn/18/ce/c43459a792782/page.htm"
+          },
+          "start": "2026-11-13T09:00:00+08:00",
+          "end": "2026-12-11T16:00:00+08:00",
+          "kind": "materials",
+          "note": "在校内报考系统上传 PDF，纸质材料按院系办法办理。"
+        },
+        {
+          "label": "博士专家推荐意见在线提交",
+          "source": {
+            "title": "华东师范大学2027年博士研究生网上报名提示",
+            "url": "https://yjszs.ecnu.edu.cn/18/ce/c43459a792782/page.htm"
+          },
+          "kind": "materials",
+          "note": "系统发出推荐邀请后有效期为 7 天。报名截止后，未成功提交推荐信的申请人无法再次发起邀请。"
+        },
+        {
+          "label": "少数民族骨干计划研招网资格前置审核",
+          "source": {
+            "title": "华东师范大学2027年少数民族高层次骨干人才计划博士研究生招生公告",
+            "url": "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm"
+          },
+          "kind": "system",
+          "note": "在研招网骨干计划资格申请平台提交信息，须经相关省级教育行政部门审核通过后方可在校内系统报名。"
+        },
+        {
+          "label": "少数民族骨干计划材料提交及考核",
+          "source": {
+            "title": "华东师范大学2027年少数民族高层次骨干人才计划博士研究生招生公告",
+            "url": "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm"
+          },
+          "kind": "review",
+          "note": "纸质材料寄送、考核流程依报考院系办法。学校在综合考核时复审资格，按专项单列排序。"
+        },
+        {
+          "label": "来华留学博士自费网上申请",
+          "source": {
+            "title": "华东师范大学2027年来华留学研究生招生指南",
+            "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+          },
+          "end": "2027-06-01",
+          "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+        },
+        {
+          "label": "来华留学博士上海市政府奖学金申请",
+          "source": {
+            "title": "华东师范大学2027年来华留学研究生招生指南",
+            "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+          },
+          "end": "2027-04-30"
+        },
+        {
+          "label": "来华留学博士中国政府奖学金高水平研究生项目申请",
+          "source": {
+            "title": "华东师范大学2027年来华留学研究生招生指南",
+            "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+          },
+          "end": "2027-03-01",
+          "note": "具体适用专业以该奖学金项目公告为准。"
+        },
+        {
+          "label": "来华留学博士新汉学计划申请",
+          "source": {
+            "title": "华东师范大学2027年来华留学研究生招生指南",
+            "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+          },
+          "end": "2027-02-28",
+          "note": "适用于新汉学计划博士项目，按学校及项目说明提交。"
+        },
+        {
+          "label": "来华留学博士电子申请材料与报名费",
+          "source": {
+            "title": "华东师范大学2027年来华留学研究生招生指南",
+            "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+          },
+          "kind": "payment",
+          "note": "在对应类别的截止日前上传申请材料并在线缴纳 800 元报名费。"
+        },
+        {
+          "label": "来华留学博士校级初审及院系评估",
+          "source": {
+            "title": "华东师范大学2027年来华留学研究生招生指南",
+            "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+          },
+          "kind": "review",
+          "note": "学校进行资格初审，通过后由院系评估，必要时安排面试。奖学金申请者预录取后须等待奖学金评审结果。"
+        },
+        {
+          "label": "来华留学博士报到与原件核验",
+          "source": {
+            "title": "华东师范大学2027年来华留学研究生招生指南",
+            "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+          },
+          "kind": "review",
+          "note": "计划 2027 年 9 月上旬入学，具体时间以录取通知书为准。按要求携带学位学历证明原件。"
+        },
+        {
+          "label": "来华留学博士专业目录",
+          "source": {
+            "title": "华东师范大学国际学生博士专业目录",
+            "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+          },
+          "kind": "system",
+          "note": "学校国际学生申请指南链接至此目录。按目录核对招生院系、专业、授课语言及校区。"
         }
       ],
       "departments": [
@@ -77202,6 +77322,24 @@
               "kind": "review",
               "note": "院系公告安排在 2026 年 12 月 30 日左右，具体日期见院系通知。",
               "tentative": true
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -77249,6 +77387,24 @@
               "end": "2026-12-31",
               "kind": "review",
               "note": "具体场次见系网站或电子邮件。"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -77299,6 +77455,24 @@
               "kind": "review",
               "note": "具体考核场次见院系通知。",
               "tentative": true
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -77349,6 +77523,24 @@
               "kind": "review",
               "note": "具体考核场次见院系通知。",
               "tentative": true
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -77435,6 +77627,24 @@
               "kind": "review",
               "note": "具体考核场次见院系通知。",
               "tentative": true
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -77534,6 +77744,34 @@
               "kind": "review",
               "note": "院系公告安排在 2027 年 1 月上旬，具体日期见院系通知。",
               "tentative": true
+            },
+            {
+              "label": "少数民族高层次骨干人才计划网报",
+              "source": {
+                "title": "华东师范大学2027年少数民族高层次骨干人才计划博士研究生招生公告",
+                "url": "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm"
+              },
+              "start": "2026-11-13T09:00:00+08:00",
+              "end": "2026-12-11T16:00:00+08:00",
+              "note": "专项表列 0352 社会工作。先取得研招网骨干计划资格审核通过，再按本院系要求报名与考核。"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -77591,6 +77829,24 @@
               "kind": "review",
               "note": "具体考核场次见院系通知。",
               "tentative": true
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -77639,6 +77895,34 @@
               "end": "2026-12-31",
               "kind": "review",
               "tentative": true
+            },
+            {
+              "label": "少数民族高层次骨干人才计划网报",
+              "source": {
+                "title": "华东师范大学2027年少数民族高层次骨干人才计划博士研究生招生公告",
+                "url": "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm"
+              },
+              "start": "2026-11-13T09:00:00+08:00",
+              "end": "2026-12-11T16:00:00+08:00",
+              "note": "专项表列 0453 国际中文教育。先取得研招网骨干计划资格审核通过，再按本院系要求报名与考核。"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -77667,6 +77951,34 @@
               },
               "end": "2026-12-12",
               "kind": "materials"
+            },
+            {
+              "label": "少数民族高层次骨干人才计划网报",
+              "source": {
+                "title": "华东师范大学2027年少数民族高层次骨干人才计划博士研究生招生公告",
+                "url": "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm"
+              },
+              "start": "2026-11-13T09:00:00+08:00",
+              "end": "2026-12-11T16:00:00+08:00",
+              "note": "专项表列 0454 应用心理。先取得研招网骨干计划资格审核通过，再按本院系要求报名与考核。"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -77695,6 +78007,34 @@
               },
               "start": "2026-11-13T09:00:00+08:00",
               "end": "2026-12-11T16:00:00+08:00"
+            },
+            {
+              "label": "少数民族高层次骨干人才计划网报",
+              "source": {
+                "title": "华东师范大学2027年少数民族高层次骨干人才计划博士研究生招生公告",
+                "url": "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm"
+              },
+              "start": "2026-11-13T09:00:00+08:00",
+              "end": "2026-12-11T16:00:00+08:00",
+              "note": "专项表列 0452 体育。先取得研招网骨干计划资格审核通过，再按本院系要求报名与考核。"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -77779,6 +78119,34 @@
               },
               "end": "2026-12-11",
               "kind": "materials"
+            },
+            {
+              "label": "少数民族高层次骨干人才计划网报",
+              "source": {
+                "title": "华东师范大学2027年少数民族高层次骨干人才计划博士研究生招生公告",
+                "url": "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm"
+              },
+              "start": "2026-11-13T09:00:00+08:00",
+              "end": "2026-12-11T16:00:00+08:00",
+              "note": "专项表列 1356 美术与书法。先取得研招网骨干计划资格审核通过，再按本院系要求报名与考核。"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -77807,6 +78175,24 @@
               },
               "end": "2026-12-11",
               "kind": "materials"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -77856,6 +78242,24 @@
               "end": "2026-12-31",
               "kind": "review",
               "note": "具体考核场次见院系通知。"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -77866,7 +78270,92 @@
         {
           "code": "129",
           "name": "物理学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季批次硕博连读及普通申请考核网报",
+              "source": {
+                "title": "华东师范大学物理学院2027年博士研究生招生工作办法",
+                "url": "https://phy.ecnu.edu.cn/19/73/c5679a792947/page.htm",
+                "publishedAt": "2026-11-12"
+              },
+              "start": "2026-11-13T09:00:00+08:00",
+              "end": "2026-12-11T16:00:00+08:00",
+              "note": "春季批次视秋季招生情况安排，以院系后续公告为准。"
+            },
+            {
+              "label": "秋季批次电子报考材料上传",
+              "source": {
+                "title": "华东师范大学物理学院2027年博士研究生招生工作办法",
+                "url": "https://phy.ecnu.edu.cn/19/73/c5679a792947/page.htm",
+                "publishedAt": "2026-11-12"
+              },
+              "start": "2026-11-13T09:00:00+08:00",
+              "end": "2026-12-11T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名期间通过校内博士报名系统上传电子材料，两位推荐专家在线提交推荐意见。"
+            },
+            {
+              "label": "秋季批次报考资格审核",
+              "source": {
+                "title": "华东师范大学物理学院2027年博士研究生招生工作办法",
+                "url": "https://phy.ecnu.edu.cn/19/73/c5679a792947/page.htm",
+                "publishedAt": "2026-11-12"
+              },
+              "kind": "review",
+              "note": "办法列为 2026 年 12 月上旬前完成。报名窗口至 12 月 11 日，审核进度以报名系统为准。",
+              "tentative": true
+            },
+            {
+              "label": "秋季批次普通申请考核专业资格审核",
+              "source": {
+                "title": "华东师范大学物理学院2027年博士研究生招生工作办法",
+                "url": "https://phy.ecnu.edu.cn/19/73/c5679a792947/page.htm",
+                "publishedAt": "2026-11-12"
+              },
+              "kind": "review",
+              "note": "办法列为 2026 年 12 月中旬前完成，考生可通过报名系统查询审核结果。",
+              "tentative": true
+            },
+            {
+              "label": "秋季批次综合面试",
+              "source": {
+                "title": "华东师范大学物理学院2027年博士研究生招生工作办法",
+                "url": "https://phy.ecnu.edu.cn/19/73/c5679a792947/page.htm",
+                "publishedAt": "2026-11-12"
+              },
+              "kind": "review",
+              "note": "预计 2026 年 12 月下旬完成，具体场次另行通知。按办法携带身份证、学位证明等原件备查。",
+              "tentative": true
+            },
+            {
+              "label": "秋季批次拟录取公示",
+              "source": {
+                "title": "华东师范大学物理学院2027年博士研究生招生工作办法",
+                "url": "https://phy.ecnu.edu.cn/19/73/c5679a792947/page.htm",
+                "publishedAt": "2026-11-12"
+              },
+              "kind": "review",
+              "note": "院系审核、学校审定后在华东师范大学研究生招生信息网公示。"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
+            }
+          ],
           "source": {
             "title": "华东师范大学2027年博士研究生招生学科专业目录",
             "url": "https://yjszs-ks.ecnu.edu.cn/zsml/bszsml/index/2027"
@@ -77894,7 +78383,91 @@
         {
           "code": "131",
           "name": "地理科学学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "秋季批次硕博连读及普通申请考核网报",
+              "source": {
+                "title": "华东师范大学地理科学学院2027年博士研究生招生工作办法",
+                "url": "https://geo.ecnu.edu.cn/_upload/article/files/b8/97/e301495b4955befffcd011aa480e/2c0211bf-2699-4291-a7cf-0dda409cdb47.pdf",
+                "publishedAt": "2026-11-12"
+              },
+              "start": "2026-11-13T09:00:00+08:00",
+              "end": "2026-12-11T16:00:00+08:00",
+              "note": "春季批次视秋季招生情况安排，以院系后续公告为准。"
+            },
+            {
+              "label": "秋季批次电子报考材料上传",
+              "source": {
+                "title": "华东师范大学地理科学学院2027年博士研究生招生工作办法",
+                "url": "https://geo.ecnu.edu.cn/_upload/article/files/b8/97/e301495b4955befffcd011aa480e/2c0211bf-2699-4291-a7cf-0dda409cdb47.pdf",
+                "publishedAt": "2026-11-12"
+              },
+              "start": "2026-11-13T09:00:00+08:00",
+              "end": "2026-12-11T16:00:00+08:00",
+              "kind": "materials",
+              "note": "报名期间通过校内博士报名系统上传电子材料，两位推荐专家在线提交推荐意见。"
+            },
+            {
+              "label": "秋季批次报考及专业资格审核",
+              "source": {
+                "title": "华东师范大学地理科学学院2027年博士研究生招生工作办法",
+                "url": "https://geo.ecnu.edu.cn/_upload/article/files/b8/97/e301495b4955befffcd011aa480e/2c0211bf-2699-4291-a7cf-0dda409cdb47.pdf",
+                "publishedAt": "2026-11-12"
+              },
+              "kind": "review",
+              "note": "两项审核预计于 2026 年 12 月下旬完成。专业资格审核仅适用于普通申请考核。",
+              "tentative": true
+            },
+            {
+              "label": "秋季批次综合考核",
+              "source": {
+                "title": "华东师范大学地理科学学院2027年博士研究生招生工作办法",
+                "url": "https://geo.ecnu.edu.cn/_upload/article/files/b8/97/e301495b4955befffcd011aa480e/2c0211bf-2699-4291-a7cf-0dda409cdb47.pdf",
+                "publishedAt": "2026-11-12"
+              },
+              "kind": "review",
+              "note": "预计于 2026 年 12 月底前完成。采取外国语笔试、面试和专业基础、综合测评面试。",
+              "tentative": true
+            },
+            {
+              "label": "秋季批次拟录取公示",
+              "source": {
+                "title": "华东师范大学地理科学学院2027年博士研究生招生工作办法",
+                "url": "https://geo.ecnu.edu.cn/_upload/article/files/b8/97/e301495b4955befffcd011aa480e/2c0211bf-2699-4291-a7cf-0dda409cdb47.pdf",
+                "publishedAt": "2026-11-12"
+              },
+              "kind": "review",
+              "note": "院系审核、学校审定后在华东师范大学研究生招生信息网公示。"
+            },
+            {
+              "label": "少数民族高层次骨干人才计划网报",
+              "source": {
+                "title": "华东师范大学2027年少数民族高层次骨干人才计划博士研究生招生公告",
+                "url": "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm"
+              },
+              "start": "2026-11-13T09:00:00+08:00",
+              "end": "2026-12-11T16:00:00+08:00",
+              "note": "专项表列 0751 气象。先取得研招网骨干计划资格审核通过，再按本院系要求报名与考核。"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
+            }
+          ],
           "source": {
             "title": "华东师范大学地理科学学院2027 年博士研究生招生工作办法（适用于硕博连读、普通申请-考核两种招生方式）",
             "url": "https://geo.ecnu.edu.cn/19/d1/c42720a793041/page.htm"
@@ -77951,6 +78524,34 @@
               "kind": "review",
               "note": "院系公告安排在 2026 年 12 月底至 2027 年 1 月上旬，具体日期见院系通知。",
               "tentative": true
+            },
+            {
+              "label": "少数民族高层次骨干人才计划网报",
+              "source": {
+                "title": "华东师范大学2027年少数民族高层次骨干人才计划博士研究生招生公告",
+                "url": "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm"
+              },
+              "start": "2026-11-13T09:00:00+08:00",
+              "end": "2026-12-11T16:00:00+08:00",
+              "note": "专项表列 0857 资源与环境。先取得研招网骨干计划资格审核通过，再按本院系要求报名与考核。"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -78000,6 +78601,24 @@
               "end": "2026-12-31",
               "kind": "review",
               "note": "具体考核场次见院系通知。"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -78028,6 +78647,24 @@
               },
               "end": "2026-12-14",
               "kind": "materials"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -78078,6 +78715,34 @@
               "kind": "review",
               "note": "具体考核场次见院系通知。",
               "tentative": true
+            },
+            {
+              "label": "少数民族高层次骨干人才计划网报",
+              "source": {
+                "title": "华东师范大学2027年少数民族高层次骨干人才计划博士研究生招生公告",
+                "url": "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm"
+              },
+              "start": "2026-11-13T09:00:00+08:00",
+              "end": "2026-12-11T16:00:00+08:00",
+              "note": "专项表列 0854 电子信息。先取得研招网骨干计划资格审核通过，再按本院系要求报名与考核。"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -78156,7 +78821,26 @@
         {
           "code": "142",
           "name": "河口海岸全国重点实验室（河口海岸科学研究院）",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
+            }
+          ],
           "source": {
             "title": "华东师范大学2027年博士研究生招生学科专业目录",
             "url": "https://yjszs-ks.ecnu.edu.cn/zsml/bszsml/index/2027"
@@ -78174,6 +78858,24 @@
               },
               "start": "2026-11-13T09:00:00+08:00",
               "end": "2026-12-11T16:00:00+08:00"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -78232,6 +78934,24 @@
               "end": "2026-12-31",
               "kind": "review",
               "note": "具体考核场次见院系通知。"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -78242,7 +78962,26 @@
         {
           "code": "158",
           "name": "公共管理学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
+            }
+          ],
           "source": {
             "title": "华东师范大学2027年博士研究生招生学科专业目录",
             "url": "https://yjszs-ks.ecnu.edu.cn/zsml/bszsml/index/2027"
@@ -78269,6 +79008,24 @@
               },
               "end": "2026-12-11",
               "kind": "materials"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -78297,6 +79054,34 @@
               },
               "end": "2026-12-12",
               "kind": "materials"
+            },
+            {
+              "label": "少数民族高层次骨干人才计划网报",
+              "source": {
+                "title": "华东师范大学2027年少数民族高层次骨干人才计划博士研究生招生公告",
+                "url": "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm"
+              },
+              "start": "2026-11-13T09:00:00+08:00",
+              "end": "2026-12-11T16:00:00+08:00",
+              "note": "专项表列 0854 电子信息。先取得研招网骨干计划资格审核通过，再按本院系要求报名与考核。"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -78355,6 +79140,16 @@
               "kind": "review",
               "note": "院系公告安排在 2027 年 1 月上旬，具体日期见院系通知。",
               "tentative": true
+            },
+            {
+              "label": "少数民族高层次骨干人才计划网报",
+              "source": {
+                "title": "华东师范大学2027年少数民族高层次骨干人才计划博士研究生招生公告",
+                "url": "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm"
+              },
+              "start": "2026-11-13T09:00:00+08:00",
+              "end": "2026-12-11T16:00:00+08:00",
+              "note": "专项表列 0451 教育。先取得研招网骨干计划资格审核通过，再按本院系要求报名与考核。"
             }
           ],
           "source": {
@@ -78402,6 +79197,24 @@
               },
               "end": "2026-12-11",
               "kind": "materials"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -78440,6 +79253,24 @@
               },
               "start": "2026-11-13T09:00:00+08:00",
               "end": "2026-12-11T16:00:00+08:00"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -78548,6 +79379,24 @@
               },
               "end": "2026-12-12T17:00:00+08:00",
               "kind": "materials"
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
@@ -78654,6 +79503,24 @@
               "kind": "review",
               "note": "院系公告安排在 2026 年 12 月下旬，具体日期见院系通知。",
               "tentative": true
+            },
+            {
+              "label": "来华留学博士自费网上申请",
+              "source": {
+                "title": "华东师范大学2027年来华留学研究生招生指南",
+                "url": "https://lxs.ecnu.edu.cn/en_admission_degree_programs_graduate_program/list.htm"
+              },
+              "end": "2027-06-01",
+              "note": "按国际学生博士目录核对专业与授课语言，通过学校国际学生在线申请系统办理。"
+            },
+            {
+              "label": "来华留学博士专业目录",
+              "source": {
+                "title": "华东师范大学国际学生博士专业目录",
+                "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/phd/programs/list.htm"
+              },
+              "kind": "system",
+              "note": "校方国际学生博士专业目录列有本单位，具体专业、校区、授课语言和开放的资助类别以对应目录及项目通知为准。"
             }
           ],
           "source": {
