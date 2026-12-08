@@ -97060,9 +97060,67 @@
           },
           "end": "2026-12-24T00:00:00+08:00",
           "kind": "materials"
+        },
+        {
+          "label": "本科直博及推免拟录取名单公示",
+          "source": {
+            "title": "河南科技大学2027年推荐免试研究生（含直博生）拟录取名单公示（公示正文及名单）",
+            "url": "https://yjsc.haust.edu.cn/__local/C/40/4B/82734D393EC968404CEA95DFF54_0CAED0FE_4095B.pdf",
+            "publishedAt": "2026-10-21"
+          },
+          "start": "2026-10-21",
+          "end": "2026-10-27",
+          "kind": "review",
+          "note": "公示名单列出机电工程学院、农业装备工程学院本科直博拟录取共 6 人。"
         }
       ],
       "departments": [
+        {
+          "name": "机电工程学院",
+          "windows": [
+            {
+              "label": "本科直博拟录取名单公示",
+              "source": {
+                "title": "河南科技大学2027年推荐免试研究生（含直博生）拟录取名单公示（公示正文及名单）",
+                "url": "https://yjsc.haust.edu.cn/__local/C/40/4B/82734D393EC968404CEA95DFF54_0CAED0FE_4095B.pdf",
+                "publishedAt": "2026-10-21"
+              },
+              "start": "2026-10-21",
+              "end": "2026-10-27",
+              "kind": "review",
+              "note": "机械（085500）本科直博拟录取 4 人。"
+            }
+          ],
+          "source": {
+            "title": "河南科技大学2027年推荐免试研究生（含直博生）拟录取名单公示（公示正文及名单）",
+            "url": "https://yjsc.haust.edu.cn/__local/C/40/4B/82734D393EC968404CEA95DFF54_0CAED0FE_4095B.pdf",
+            "publishedAt": "2026-10-21"
+          },
+          "code": "001"
+        },
+        {
+          "name": "农业装备工程学院",
+          "windows": [
+            {
+              "label": "本科直博拟录取名单公示",
+              "source": {
+                "title": "河南科技大学2027年推荐免试研究生（含直博生）拟录取名单公示（公示正文及名单）",
+                "url": "https://yjsc.haust.edu.cn/__local/C/40/4B/82734D393EC968404CEA95DFF54_0CAED0FE_4095B.pdf",
+                "publishedAt": "2026-10-21"
+              },
+              "start": "2026-10-21",
+              "end": "2026-10-27",
+              "kind": "review",
+              "note": "机械（085500）本科直博拟录取 2 人。"
+            }
+          ],
+          "source": {
+            "title": "河南科技大学2027年推荐免试研究生（含直博生）拟录取名单公示（公示正文及名单）",
+            "url": "https://yjsc.haust.edu.cn/__local/C/40/4B/82734D393EC968404CEA95DFF54_0CAED0FE_4095B.pdf",
+            "publishedAt": "2026-10-21"
+          },
+          "code": "026"
+        },
         {
           "code": "Z01",
           "name": "高温轻合金及应用技术全国重点实验室",
@@ -103963,6 +104021,79 @@
           "start": "2027-01-18",
           "end": "2027-01-22",
           "kind": "review"
+        },
+        {
+          "label": "本科直博校内预报名及上传材料",
+          "source": {
+            "title": "2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）的通知",
+            "url": "https://yz.sdfmu.edu.cn/info/1017/6335.htm",
+            "publishedAt": "2026-09-10"
+          },
+          "start": "2026-09-11T09:00:00+08:00",
+          "end": "2026-09-20T16:00:00+08:00",
+          "note": "在学校招生系统预推免模块填报。基础医学、临床医学学术学位博士专业接收直博申请。"
+        },
+        {
+          "label": "本科直博研招网志愿填报",
+          "source": {
+            "title": "中国研究生招生信息网 2027 年推免服务系统",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "按学校通知在开放时段提交志愿。未预报名者也可自 9 月 21 日 09:00 起在研招网申请。"
+        },
+        {
+          "label": "本科直博复试材料提交",
+          "source": {
+            "title": "2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）的通知",
+            "url": "https://yz.sdfmu.edu.cn/info/1017/6335.htm",
+            "publishedAt": "2026-09-10"
+          },
+          "kind": "materials",
+          "note": "复试前按报考单位通知提交全套材料。直博申请包括科研情况说明、研究计划书和两封专家推荐信。"
+        },
+        {
+          "label": "本科直博分批复试",
+          "source": {
+            "title": "2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）的通知",
+            "url": "https://yz.sdfmu.edu.cn/info/1017/6335.htm",
+            "publishedAt": "2026-09-10"
+          },
+          "kind": "review",
+          "note": "招生单位在审核后分批组织综合面试，具体场次和形式以报考单位通知为准。"
+        },
+        {
+          "label": "秋季批次硕博连读拟录取名单公示",
+          "source": {
+            "title": "2027年博士研究生硕博连读拟录取名单公示（秋季批次）",
+            "url": "https://yz.sdfmu.edu.cn/info/1072/6535.htm",
+            "publishedAt": "2026-12-02"
+          },
+          "start": "2026-12-02",
+          "kind": "review",
+          "note": "公示期为 7 日，名单涉及 5 个单位，共 9 人。"
+        },
+        {
+          "label": "春季第一批博士研究生报名预告",
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生招生章程",
+            "url": "https://yz.sdfmu.edu.cn/info/1162/6495.htm",
+            "publishedAt": "2026-11-05"
+          },
+          "note": "拟于 2027 年 1 月起开放报名，具体起止时间、招生专业及导师以学校通知为准。",
+          "tentative": true
+        },
+        {
+          "label": "春季第二批博士研究生报名预告",
+          "source": {
+            "title": "山东第一医科大学2027年博士研究生招生章程",
+            "url": "https://yz.sdfmu.edu.cn/info/1162/6495.htm",
+            "publishedAt": "2026-11-05"
+          },
+          "note": "预计于 2027 年 4 月报名，具体起止时间、招生专业及导师以学校通知为准。",
+          "tentative": true
         }
       ],
       "departments": [
@@ -104058,11 +104189,22 @@
             {
               "label": "招生单位录取工作细则",
               "source": {
-                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
-                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+                "title": "临床与基础医学院2027年博士研究生招生录取工作细则",
+                "url": "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=5AC0C57AB247FF6B34F4F143B68381EC&deal=1"
               },
               "kind": "review",
-              "note": "具体考核场次以招生单位通知为准。"
+              "note": "学校已发布该单位的附件，下载需验证码。具体考核场次以单位细则为准。"
+            },
+            {
+              "label": "秋季批次硕博连读拟录取名单公示",
+              "source": {
+                "title": "2027年博士研究生硕博连读拟录取名单公示（秋季批次）",
+                "url": "https://yz.sdfmu.edu.cn/info/1072/6535.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "start": "2026-12-02",
+              "kind": "review",
+              "note": "校方公示期为 7 日。根据公告附件，该单位拟录取 1 人。"
             }
           ],
           "source": {
@@ -104126,11 +104268,11 @@
             {
               "label": "招生单位录取工作细则",
               "source": {
-                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
-                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+                "title": "脑科学与类脑研究院2027年博士研究生招生录取细则",
+                "url": "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=E61CDFFA515FEFD413E4A4B033182875&deal=1"
               },
               "kind": "review",
-              "note": "具体考核场次以招生单位通知为准。"
+              "note": "学校已发布该单位的附件，下载需验证码。具体考核场次以单位细则为准。"
             }
           ],
           "source": {
@@ -104231,11 +104373,22 @@
             {
               "label": "招生单位录取工作细则",
               "source": {
-                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
-                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+                "title": "附属省立医院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=051E70B71F2755FC21635F3C212232B5&deal=1"
               },
               "kind": "review",
-              "note": "具体考核场次以招生单位通知为准。"
+              "note": "学校已发布该单位的附件，下载需验证码。具体考核场次以单位细则为准。"
+            },
+            {
+              "label": "秋季批次硕博连读拟录取名单公示",
+              "source": {
+                "title": "2027年博士研究生硕博连读拟录取名单公示（秋季批次）",
+                "url": "https://yz.sdfmu.edu.cn/info/1072/6535.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "start": "2026-12-02",
+              "kind": "review",
+              "note": "校方公示期为 7 日。根据公告附件，该单位拟录取 1 人。"
             }
           ],
           "source": {
@@ -104336,11 +104489,22 @@
             {
               "label": "招生单位录取工作细则",
               "source": {
-                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
-                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+                "title": "第一附属医院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=44B00F1C84BBC8C972CEB2EC4770D458&deal=1"
               },
               "kind": "review",
-              "note": "具体考核场次以招生单位通知为准。"
+              "note": "学校已发布该单位的附件，下载需验证码。具体考核场次以单位细则为准。"
+            },
+            {
+              "label": "秋季批次硕博连读拟录取名单公示",
+              "source": {
+                "title": "2027年博士研究生硕博连读拟录取名单公示（秋季批次）",
+                "url": "https://yz.sdfmu.edu.cn/info/1072/6535.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "start": "2026-12-02",
+              "kind": "review",
+              "note": "校方公示期为 7 日。根据公告附件，该单位拟录取 3 人。"
             }
           ],
           "source": {
@@ -104441,11 +104605,22 @@
             {
               "label": "招生单位录取工作细则",
               "source": {
-                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
-                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+                "title": "附属肿瘤医院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=BF447D60CA3383064C3FB5C5FC418631&deal=1"
               },
               "kind": "review",
-              "note": "具体考核场次以招生单位通知为准。"
+              "note": "学校已发布该单位的附件，下载需验证码。具体考核场次以单位细则为准。"
+            },
+            {
+              "label": "秋季批次硕博连读拟录取名单公示",
+              "source": {
+                "title": "2027年博士研究生硕博连读拟录取名单公示（秋季批次）",
+                "url": "https://yz.sdfmu.edu.cn/info/1072/6535.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "start": "2026-12-02",
+              "kind": "review",
+              "note": "校方公示期为 7 日。根据公告附件，该单位拟录取 3 人。"
             }
           ],
           "source": {
@@ -104509,11 +104684,11 @@
             {
               "label": "招生单位录取工作细则",
               "source": {
-                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
-                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+                "title": "附属皮肤病医院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=2E257A7E1C0DD3CECA8FA4E6A9AD48AA&deal=1"
               },
               "kind": "review",
-              "note": "具体考核场次以招生单位通知为准。"
+              "note": "学校已发布该单位的附件，下载需验证码。具体考核场次以单位细则为准。"
             }
           ],
           "source": {
@@ -104577,11 +104752,11 @@
             {
               "label": "招生单位录取工作细则",
               "source": {
-                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
-                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+                "title": "附属眼科研究所2027年博士研究生招生录取工",
+                "url": "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=0FE00F7DFFAF4229AF96C10D54DC8729&deal=1"
               },
               "kind": "review",
-              "note": "具体考核场次以招生单位通知为准。"
+              "note": "学校已发布该单位的附件，下载需验证码。具体考核场次以单位细则为准。"
             }
           ],
           "source": {
@@ -104633,11 +104808,22 @@
             {
               "label": "招生单位录取工作细则",
               "source": {
-                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
-                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+                "title": "附属中心医院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=E4004C4B23696880E7C5DB5BF3689A78&deal=1"
               },
               "kind": "review",
-              "note": "具体考核场次以招生单位通知为准。"
+              "note": "学校已发布该单位的附件，下载需验证码。具体考核场次以单位细则为准。"
+            },
+            {
+              "label": "秋季批次硕博连读拟录取名单公示",
+              "source": {
+                "title": "2027年博士研究生硕博连读拟录取名单公示（秋季批次）",
+                "url": "https://yz.sdfmu.edu.cn/info/1072/6535.htm",
+                "publishedAt": "2026-12-02"
+              },
+              "start": "2026-12-02",
+              "kind": "review",
+              "note": "校方公示期为 7 日。根据公告附件，该单位拟录取 1 人。"
             }
           ],
           "source": {
@@ -104701,11 +104887,11 @@
             {
               "label": "招生单位录取工作细则",
               "source": {
-                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
-                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+                "title": "医学科技创新中心2027年博士研究生招生录取工作实施细则",
+                "url": "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=125070EE540A1AAA8E07D60E3B0F987B&deal=1"
               },
               "kind": "review",
-              "note": "具体考核场次以招生单位通知为准。"
+              "note": "学校已发布该单位的附件，下载需验证码。具体考核场次以单位细则为准。"
             }
           ],
           "source": {
@@ -104769,11 +104955,11 @@
             {
               "label": "招生单位录取工作细则",
               "source": {
-                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
-                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+                "title": "生物医学科学学院2027年博士研究生招生录取工作实施细则",
+                "url": "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=5951F4030CCD70902CFD441772CF7D11&deal=1"
               },
               "kind": "review",
-              "note": "具体考核场次以招生单位通知为准。"
+              "note": "学校已发布该单位的附件，下载需验证码。具体考核场次以单位细则为准。"
             }
           ],
           "source": {
@@ -104836,11 +105022,11 @@
             {
               "label": "招生单位录取工作细则",
               "source": {
-                "title": "山东第一医科大学各招生单位2027年度博士研究生招生录取工作细则",
-                "url": "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
+                "title": "公共卫生与健康管理学院2027年博士研究生招生录取工作细则",
+                "url": "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=A1A153837616B06E69E8EDCF69316CC2&deal=1"
               },
               "kind": "review",
-              "note": "具体考核场次以招生单位通知为准。"
+              "note": "学校已发布该单位的附件，下载需验证码。具体考核场次以单位细则为准。"
             }
           ],
           "source": {

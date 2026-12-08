@@ -9,10 +9,10 @@
     "chsiListedDepartments": 5321,
     "schoolsWithCurrentRecords": 307,
     "schoolsWithCurrentDates": 304,
-    "schoolsWithOfficialCandidates": 310,
-    "currentListedDepartments": 3634,
-    "currentDepartmentsWithDates": 3383,
-    "confirmedRegistrationDeadlines": 3771,
+    "schoolsWithOfficialCandidates": 311,
+    "currentListedDepartments": 3636,
+    "currentDepartmentsWithDates": 3385,
+    "confirmedRegistrationDeadlines": 3772,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1420,8 +1420,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10366",
         "departmentCount": 9
       },
-      "siteCandidates": 0,
-      "sitesChecked": 18,
+      "siteCandidates": 3,
+      "sitesChecked": 21,
       "verifiedSchoolTimeItems": 0,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -1430,7 +1430,12 @@
         "pagesChecked": 3
       },
       "schoolAdmissionsIndex": "https://yjsxy.ahmu.edu.cn/bszs/list.htm",
-      "reviewNote": "复核校方博士招生栏目，已公开的简章仍为 2026 年。2027 年博士报名与院系日程待公告。"
+      "reviewNote": "核实校方 2027 年可招生专业表列有博士学位授权学科，表尾注明实际招生专业以专业目录为准。博士招生栏目目前可见的最近年度招生专业目录为 2026 年，2027 年报考时间和招生单位待核实。",
+      "candidateSourceUrls": [
+        "https://yjsxy.ahmu.edu.cn/2026/0930/c7773a204588/page.htm",
+        "https://yjsxy.ahmu.edu.cn/_upload/article/files/a6/38/9543533a4307a08eb451bb5b06ec/c30ac0bb-7bc0-4b53-955e-4cf9f9426123.xls",
+        "https://yjsxy.ahmu.edu.cn/bszs/list.htm"
+      ]
     },
     {
       "slug": "cn-73",
@@ -8260,20 +8265,24 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10464",
         "departmentCount": 11
       },
-      "siteCandidates": 3,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 2,
-      "verifiedCurrentDepartments": 1,
-      "departmentsWithDates": 1,
+      "siteCandidates": 6,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 3,
+      "departmentsWithDates": 3,
       "candidateSourceUrls": [
         "https://yjsc.haust.edu.cn/info/1053/8812.htm",
         "https://yjsc.haust.edu.cn/info/1034/8822.htm",
-        "https://yjsc.haust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1721696689&wbfileid=437A36B6A553EF133B427D44769D52D9"
+        "https://yjsc.haust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1721696689&wbfileid=437A36B6A553EF133B427D44769D52D9",
+        "https://yjsc.haust.edu.cn/__local/C/40/4B/82734D393EC968404CEA95DFF54_0CAED0FE_4095B.pdf",
+        "https://yjsc.haust.edu.cn/info/1031/8742.htm",
+        "https://yjsc.haust.edu.cn/info/1053/8732.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368326.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "按学校公示核实机电工程学院、农业装备工程学院当年有本科直博拟录取，保留高温轻合金及应用技术全国重点实验室的独立专项日程。学校普通批次招生目录、直博院系独立报名及考核日期待核实。"
     },
     {
       "slug": "cn-462",
@@ -9513,9 +9522,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10439",
         "departmentCount": 17
       },
-      "siteCandidates": 4,
-      "sitesChecked": 21,
-      "verifiedSchoolTimeItems": 9,
+      "siteCandidates": 20,
+      "sitesChecked": 38,
+      "verifiedSchoolTimeItems": 16,
       "verifiedCurrentDepartments": 11,
       "departmentsWithDates": 11,
       "chsiProfile": {
@@ -9526,8 +9535,25 @@
         "https://yz.sdfmu.edu.cn/__local/4/C9/5D/E235E4A4EB35A703E272BE56E74_E5C5EA11_17BC8.pdf",
         "https://yz.sdfmu.edu.cn/__local/B/F6/DC/0E2AD0CF1F94614FCD3C72645D9_606066A8_20648.pdf",
         "https://yz.sdfmu.edu.cn/info/1034/6515.htm",
-        "https://yz.sdfmu.edu.cn/info/1034/6525.htm"
-      ]
+        "https://yz.sdfmu.edu.cn/info/1034/6525.htm",
+        "https://yz.chsi.com.cn/tm/",
+        "https://yz.sdfmu.edu.cn/__local/A/B6/3B/D7ABD597579E76CB19877C4E608_F7CD17CD_150F4.pdf",
+        "https://yz.sdfmu.edu.cn/info/1017/6335.htm",
+        "https://yz.sdfmu.edu.cn/info/1072/6535.htm",
+        "https://yz.sdfmu.edu.cn/info/1162/6495.htm",
+        "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=051E70B71F2755FC21635F3C212232B5&deal=1",
+        "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=0FE00F7DFFAF4229AF96C10D54DC8729&deal=1",
+        "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=125070EE540A1AAA8E07D60E3B0F987B&deal=1",
+        "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=2E257A7E1C0DD3CECA8FA4E6A9AD48AA&deal=1",
+        "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=44B00F1C84BBC8C972CEB2EC4770D458&deal=1",
+        "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=5951F4030CCD70902CFD441772CF7D11&deal=1",
+        "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=5AC0C57AB247FF6B34F4F143B68381EC&deal=1",
+        "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=A1A153837616B06E69E8EDCF69316CC2&deal=1",
+        "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=BF447D60CA3383064C3FB5C5FC418631&deal=1",
+        "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=E4004C4B23696880E7C5DB5BF3689A78&deal=1",
+        "https://yz.sdfmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816840926&wbfileid=E61CDFFA515FEFD413E4A4B033182875&deal=1"
+      ],
+      "reviewNote": "补核本科直博预报名、材料和研招网报，秋季硕博连读拟录取名单覆盖 5 个单位，并录入学校的春季两个待定报名月份。秋招目录 11 个单位均已对应校方细则附件，下载需验证码，独立考核日期待核实。"
     },
     {
       "slug": "cn-556",
