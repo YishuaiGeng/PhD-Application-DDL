@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 309,
-    "schoolsWithCurrentDates": 306,
-    "schoolsWithOfficialCandidates": 313,
-    "currentListedDepartments": 3698,
-    "currentDepartmentsWithDates": 3456,
-    "confirmedRegistrationDeadlines": 3933,
+    "schoolsWithCurrentRecords": 317,
+    "schoolsWithCurrentDates": 314,
+    "schoolsWithOfficialCandidates": 320,
+    "currentListedDepartments": 3711,
+    "currentDepartmentsWithDates": 3469,
+    "confirmedRegistrationDeadlines": 3935,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1462,9 +1462,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10366",
         "departmentCount": 9
       },
-      "siteCandidates": 3,
-      "sitesChecked": 21,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 4,
+      "sitesChecked": 22,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -1472,11 +1472,12 @@
         "pagesChecked": 3
       },
       "schoolAdmissionsIndex": "https://yjsxy.ahmu.edu.cn/bszs/list.htm",
-      "reviewNote": "核实校方 2027 年可招生专业表列有博士学位授权学科，表尾注明实际招生专业以专业目录为准。博士招生栏目目前可见的最近年度招生专业目录为 2026 年，2027 年报考时间和招生单位待核实。",
+      "reviewNote": "核实校方 2027 年可招生专业表列有博士学位授权学科，表尾注明实际招生专业以专业目录为准。博士招生栏目目前可见的最近年度招生专业目录为 2026 年，2027 年报考时间和招生单位待核实。 已核实国际学生高水平研究生项目的博士网报截止，简章列出当年博士专业，未列各专业对应的博士招收单位。境内批次仍待复查。",
       "candidateSourceUrls": [
         "https://yjsxy.ahmu.edu.cn/2026/0930/c7773a204588/page.htm",
         "https://yjsxy.ahmu.edu.cn/_upload/article/files/a6/38/9543533a4307a08eb451bb5b06ec/c30ac0bb-7bc0-4b53-955e-4cf9f9426123.xls",
-        "https://yjsxy.ahmu.edu.cn/bszs/list.htm"
+        "https://yjsxy.ahmu.edu.cn/bszs/list.htm",
+        "https://gjy.ahmu.edu.cn/2026/1130/c6038a207516/page.htm"
       ]
     },
     {
@@ -6481,17 +6482,22 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10254",
         "departmentCount": 8
       },
-      "siteCandidates": 0,
-      "sitesChecked": 19,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 22,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 8,
+      "departmentsWithDates": 8,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368126.dhtml",
         "pagesChecked": 3
       },
       "schoolAdmissionsIndex": "https://yz.shmtu.edu.cn/yxzc/list.htm",
-      "reviewNote": "复核校方博士招生栏目，可见 2026 年招生简章或专业目录。2027 年考生报名及院系日程待学校公告核实。"
+      "reviewNote": "复核校方博士招生栏目，可见 2026 年招生简章或专业目录。2027 年考生报名及院系日程待学校公告核实。 国际学生简章和当年国际博士目录确认 8 个招生单位及三类申请时段。单位代码有往年研招网可对应时列出，物流工程学院等待核定代码。境内批次仍待复查。",
+      "candidateSourceUrls": [
+        "https://en.shmtu.edu.cn/2026/1023/c6284a333088/page.htm",
+        "https://smuiec.shmtu.edu.cn/2026/1125/c6983a334200/page.htm",
+        "https://smuiec.shmtu.edu.cn/_upload/article/files/72/44/9ae9a2344281b95dc2c42d5fbb34/11b2ae27-4228-4805-b5bb-ba99ea7a2938.pdf"
+      ]
     },
     {
       "slug": "cn-314",
@@ -6530,15 +6536,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10259",
         "departmentCount": 3
       },
-      "siteCandidates": 0,
-      "sitesChecked": 13,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 3,
+      "departmentsWithDates": 3,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368108.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://inter.sit.edu.cn/info/1041/9147.htm",
+        "https://inter.sit.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2147303259&wbfileid=A594C650FD350F605D0FE3775794639F"
+      ],
+      "reviewNote": "国际交流处指南确认国际学生博士申请时段及化学工程与技术专业的 3 个招收学部，单位代码与往年研招网目录一致。境内批次仍待复查。"
     },
     {
       "slug": "cn-317",
@@ -8243,17 +8254,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10495",
         "departmentCount": 2
       },
-      "siteCandidates": 0,
-      "sitesChecked": 17,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 19,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 2,
+      "departmentsWithDates": 2,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368362.dhtml",
         "pagesChecked": 3
       },
       "schoolAdmissionsIndex": "https://gs.wtu.edu.cn/zsgz/bszs/zsjz.htm",
-      "reviewNote": "复核校方博士招生栏目，可见 2026 年招生简章或专业目录。2027 年考生报名及院系日程待学校公告核实。"
+      "reviewNote": "复核校方博士招生栏目，可见 2026 年招生简章或专业目录。2027 年考生报名及院系日程待学校公告核实。 国际学生招生简章第 5 至 7 页确认 2 个博士招生学院、申请期限、报到截止和审核流程。创新设计学院名称采用当年简章，代码待核实。境内批次仍待复查。",
+      "candidateSourceUrls": [
+        "https://iec.wtu.edu.cn/__local/9/27/40/FFDCFD872A2BEDBE1B3341D1FEB_C35E822C_4D4750.pdf",
+        "https://iec.wtu.edu.cn/info/1321/14181.htm"
+      ]
     },
     {
       "slug": "cn-433",
@@ -9086,15 +9101,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10136",
         "departmentCount": 1
       },
-      "siteCandidates": 0,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368006.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://int.imun.edu.cn/info/1052/1912.htm"
+      ],
+      "reviewNote": "确认奖学金项目招收国际博士生，网报时段和审核流程见国际教育学院简章。项目简章将专业查询指向留学基金委申请系统，公开院系列表和境内批次待核实。"
     },
     {
       "slug": "cn-507",
@@ -9247,15 +9266,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10663",
         "departmentCount": 10
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368495.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://sie.gznu.edu.cn/info/1747/90355.htm",
+        "https://sie.gznu.edu.cn/info/1771/90415.htm"
+      ],
+      "reviewNote": "以中英文同页指南核对 2026 年 12 月 20 日截止。奖学金项目招生院系列表及境内批次待核实。"
     },
     {
       "slug": "cn-515",
@@ -9638,15 +9662,19 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10434",
         "departmentCount": 12
       },
-      "siteCandidates": 0,
-      "sitesChecked": 60,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 61,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368295.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://guojichu.sdau.edu.cn/2026/1207/c958a284686/page.htm"
+      ],
+      "reviewNote": "核实面向中国籍考生的中比合作博士项目两轮报名和材料要求。项目简章按 7 个学科领域招生，未公布各领域对应学院。山东农业大学校内普通博士招考待核实。"
     },
     {
       "slug": "cn-543",
@@ -10901,15 +10929,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10471",
         "departmentCount": 8
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
+      "siteCandidates": 2,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368323.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://www.hactcm.edu.cn/info/1024/442184.htm",
+        "https://www.hactcm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1487663088&wbfileid=B0C75B5115B93A18300BE31D4F23B9F1"
+      ],
+      "reviewNote": "奖学金项目的附件列出当年博士专业，未列院系对应关系，专业总数文字与表格行列有出入。境内批次仍待复查。"
     },
     {
       "slug": "cn-875",
