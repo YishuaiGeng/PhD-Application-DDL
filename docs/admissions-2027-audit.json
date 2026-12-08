@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 320,
-    "schoolsWithCurrentDates": 317,
-    "schoolsWithOfficialCandidates": 323,
-    "currentListedDepartments": 3760,
-    "currentDepartmentsWithDates": 3506,
-    "confirmedRegistrationDeadlines": 4027,
+    "schoolsWithCurrentRecords": 321,
+    "schoolsWithCurrentDates": 318,
+    "schoolsWithOfficialCandidates": 324,
+    "currentListedDepartments": 3767,
+    "currentDepartmentsWithDates": 3514,
+    "confirmedRegistrationDeadlines": 4085,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -69,9 +69,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10001",
         "departmentCount": 65
       },
-      "siteCandidates": 36,
-      "sitesChecked": 60,
-      "verifiedSchoolTimeItems": 9,
+      "siteCandidates": 40,
+      "sitesChecked": 66,
+      "verifiedSchoolTimeItems": 16,
       "verifiedCurrentDepartments": 41,
       "departmentsWithDates": 41,
       "chsiProfile": {
@@ -114,9 +114,13 @@
         "https://www.law.pku.edu.cn/xwzx/ggtz/zsjx/ea686e194140400a91e8571133a89932.htm",
         "https://www.aais.pku.edu.cn/info/1350/20771.htm",
         "https://phil.pku.edu.cn/xwgg/tzgg/4806f23fe8564443b754c4ac69b44b57.htm",
-        "https://phil.pku.edu.cn/xwgg/tzgg/ba274ff4d8ed44729cfe512617d51a31.htm"
+        "https://phil.pku.edu.cn/xwgg/tzgg/ba274ff4d8ed44729cfe512617d51a31.htm",
+        "https://admission.pku.edu.cn/docs/20261106140719031735.pdf",
+        "https://admission.pku.edu.cn/docs/20261110094424098944.pdf",
+        "https://admission.pku.edu.cn/zsxx/gatzs/gatzyml/2027/bs/zsml_bs_got.html",
+        "https://admission.pkusz.edu.cn/info/1025/1400.htm"
       ],
-      "reviewNote": "依据 16 个院系独立简章补录报名和材料截止，单独核实法学院、历史学系、新闻与传播学院、先进制造与机器人学院及新媒体研究院的提前网报截止。软件与微电子学院按项目列出材料寄达日期和有明示的时刻。 补录前沿交叉学科研究院与北京脑所联培直博。院方和研究所公布的校内网报最后时刻不一致，采用北大院方公告的 9 月 8 日 10:00，并注明研究所原文。 依校本部当年博士专业目录确认41个招生院系，其中38个同时见推免直博目录，补录校本部推免与申请考核流程。新增历史学系和新闻与传播学院具体复试时点、法学院非全日制法律博士及深圳研究生院两个联培项目时间。医学部另有独立招生记录。 补核前沿交叉学科研究院医学+X项目的报名、缴费和纸质材料送达时限，及复试预告和公示规则。 补录哲学系尼山儒学研究博士专项的网报和考核要求，报名时间沿用本系申请考核时段。"
+      "reviewNote": "依据 16 个院系独立简章补录报名和材料截止，单独核实法学院、历史学系、新闻与传播学院、先进制造与机器人学院及新媒体研究院的提前网报截止。软件与微电子学院按项目列出材料寄达日期和有明示的时刻。 补录前沿交叉学科研究院与北京脑所联培直博。院方和研究所公布的校内网报最后时刻不一致，采用北大院方公告的 9 月 8 日 10:00，并注明研究所原文。 依校本部当年博士专业目录确认41个招生院系，其中38个同时见推免直博目录，补录校本部推免与申请考核流程。新增历史学系和新闻与传播学院具体复试时点、法学院非全日制法律博士及深圳研究生院两个联培项目时间。医学部另有独立招生记录。 补核前沿交叉学科研究院医学+X项目的报名、缴费和纸质材料送达时限，及复试预告和公示规则。 补录哲学系尼山儒学研究博士专项的网报和考核要求，报名时间沿用本系申请考核时段。 按校本部正式港澳台博士目录复核 39 个招生单位。深圳研究生院独立说明中的 7 个培养学院及依托校本部招生的专业在单位 047 下标注。"
     },
     {
       "slug": "cn-32",
@@ -4613,15 +4617,22 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10406",
         "departmentCount": 7
       },
-      "siteCandidates": 0,
-      "sitesChecked": 16,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 4,
+      "sitesChecked": 24,
+      "verifiedSchoolTimeItems": 4,
+      "verifiedCurrentDepartments": 7,
+      "departmentsWithDates": 7,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368265.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://yjs.nchu.edu.cn/upload/yjs/contentmanage/article/file/2026/09/18/%E9%99%84%E4%BB%B61%EF%BC%9A%E5%8D%97%E6%98%8C%E8%88%AA%E7%A9%BA%E5%A4%A7%E5%AD%A62027%E5%B9%B4%E6%8E%A5%E6%94%B6%E4%BC%98%E7%A7%80%E5%BA%94%E5%B1%8A%E6%9C%AC%E7%A7%91%E6%AF%95%E4%B8%9A%E7%94%9F%E5%85%8D%E8%AF%95%E6%94%BB%E8%AF%BB%E7%A0%94%E7%A9%B6%E7%94%9F%E4%B8%93%E4%B8%9A%E7%9B%AE%E5%BD%95.pdf",
+        "https://yjs.nchu.edu.cn/zsgz/tmgz/content_195965",
+        "https://yjs.nchu.edu.cn/zsgz/tmgz/content_196714",
+        "https://yz.chsi.com.cn/tm/"
+      ],
+      "reviewNote": "按 2027 年推免章程与专业目录确认 7 个全日制直博招生学院。志愿起始时间见学校章程，10 月 18 日为研招网全国填报截止。普通招考和硕博连读安排待校方发布。"
     },
     {
       "slug": "cn-178",
@@ -8835,8 +8846,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10394",
         "departmentCount": 21
       },
-      "siteCandidates": 25,
-      "sitesChecked": 60,
+      "siteCandidates": 28,
+      "sitesChecked": 65,
       "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 21,
       "departmentsWithDates": 21,
@@ -8869,8 +8880,12 @@
         "https://tky.fjnu.edu.cn/_upload/article/files/36/d3/ba3baec644aeae9bdca5a8b8e352/24a17020-581c-49b7-bde9-efe7b1a4a0f7.pdf",
         "https://wxy.fjnu.edu.cn/_upload/article/files/e1/d7/80c0c0e54cf4920e02bffa8bb82f/e38d784e-65e2-4e65-8abc-4a7f820ad7a7.pdf",
         "https://yjsy.fjnu.edu.cn/_upload/article/files/e1/e1/6540f7714286b566e82ab3f6f7ee/54a7e03f-2dcc-4725-8870-542178b54288.pdf",
-        "https://yjsy.fjnu.edu.cn/f7/67/c17840a456551/page.htm"
-      ]
+        "https://yjsy.fjnu.edu.cn/f7/67/c17840a456551/page.htm",
+        "https://jjxy.fjnu.edu.cn/f8/f2/c16338a456946/page.htm",
+        "https://music.fjnu.edu.cn/f8/38/c8305a456760/page.htm",
+        "https://music.fjnu.edu.cn/f8/3a/c8305a456762/page.htm"
+      ],
+      "reviewNote": "核实经济学院学术学位和音乐学院学术、专业学位的材料审核合格名单公布时限及综合考核形式。"
     },
     {
       "slug": "cn-476",
@@ -11511,11 +11526,11 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 14,
-      "sitesChecked": 73,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 16,
+      "sitesChecked": 76,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 21,
-      "departmentsWithDates": 18,
+      "departmentsWithDates": 19,
       "chsiProfile": {
         "status": "notMatched"
       },
@@ -11533,9 +11548,11 @@
         "https://www.jst-hosp.com.cn/Html/News/Articles/49317.html",
         "https://www.pkufh.com/Html/News/Articles/71893.html",
         "https://www.pkuph.cn/jyjx_jxxw_info/29963.html",
-        "https://www.pkuszh.com.cn/xsb_jx_jxdt/010064200009823.html"
+        "https://www.pkuszh.com.cn/xsb_jx_jxdt/010064200009823.html",
+        "https://yjsy.bjmu.edu.cn/docs/2026-11/eac93734573d4e3c8108c11fd1675b46.pdf",
+        "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/e2a72415f6ff4957a75311a85ac6a128.htm"
       ],
-      "reviewNote": "复核多家临床医学院及研究院的申请考核细则，新增院系纸质材料、电子材料与预计复试时段。按原文区分接收和提交要求，第二临床医学院的网报按院方明确引用的医学部简章计。"
+      "reviewNote": "复核多家临床医学院及研究院的申请考核细则，新增院系纸质材料、电子材料与预计复试时段。按原文区分接收和提交要求，第二临床医学院的网报按院方明确引用的医学部简章计。 按医学部港澳台博士专业目录复核 9 个招生单位，补录校级及院系网报、缴费、材料、复试和拟录取公示时限。"
     },
     {
       "slug": "cn-1218",
