@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 317,
     "schoolsWithOfficialCandidates": 323,
     "currentListedDepartments": 3753,
-    "currentDepartmentsWithDates": 3497,
-    "confirmedRegistrationDeadlines": 3974,
+    "currentDepartmentsWithDates": 3499,
+    "confirmedRegistrationDeadlines": 3998,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2454,9 +2454,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10561",
         "departmentCount": 34
       },
-      "siteCandidates": 5,
-      "sitesChecked": 15,
-      "verifiedSchoolTimeItems": 12,
+      "siteCandidates": 6,
+      "sitesChecked": 16,
+      "verifiedSchoolTimeItems": 14,
       "verifiedCurrentDepartments": 35,
       "departmentsWithDates": 34,
       "candidateSourceUrls": [
@@ -2464,12 +2464,14 @@
         "https://www2.scut.edu.cn/graduate/2026/1022/c14562a638334/page.htm",
         "https://yanzhao.scut.edu.cn/Doctor/FsfaSbld.aspx",
         "https://yanzhao.scut.edu.cn/Doctor/SqkhfaOpen.aspx",
-        "https://yz.scut.edu.cn/_upload/article/files/96/b1/cf0a00624747949ae2296b9f622b/37098331-b44d-4c43-adc5-bc5bfe7f56d2.pdf"
+        "https://yz.scut.edu.cn/_upload/article/files/96/b1/cf0a00624747949ae2296b9f622b/37098331-b44d-4c43-adc5-bc5bfe7f56d2.pdf",
+        "https://yz.scut.edu.cn/2026/1012/c30108a637254/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368416.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "补录骨干计划博士在研招网提交资格申请、复试和公示要求，确认物理与光电学院物理学专业承担南疆高校教师专项。"
     },
     {
       "slug": "cn-106",
@@ -3152,22 +3154,29 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10183",
         "departmentCount": 53
       },
-      "siteCandidates": 8,
-      "sitesChecked": 17,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 11,
+      "sitesChecked": 23,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 52,
-      "departmentsWithDates": 50,
+      "departmentsWithDates": 52,
       "candidateSourceUrls": [
         "https://yzb.jlu.edu.cn/info/1051/3808.htm",
         "https://yzb.jlu.edu.cn/info/1051/3809.htm",
         "https://yzb.jlu.edu.cn/info/1051/3810.htm",
         "https://yzb.jlu.edu.cn/info/1051/3811.htm",
-        "https://yzb.jlu.edu.cn/info/1051/3812.htm"
+        "https://yzb.jlu.edu.cn/info/1051/3812.htm",
+        "http://marx.jlu.edu.cn/info/1046/10209.htm",
+        "http://marx.jlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2070939931&wbfileid=18245900",
+        "http://phy.jlu.edu.cn/info/1052/7379.htm",
+        "http://phy.jlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1935974547&wbfileid=18628540",
+        "https://yzb.jlu.edu.cn/info/1051/3732.htm",
+        "https://yzb.jlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2109433285&wbfileid=18213795"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368065.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "按官方骨干计划专业目录确认 21 个招生单位的网报及缴费，机械与航空航天工程学院对应南疆高校教师专项。按院系实施细则补录物理学院及高压与超硬材料全国重点实验室的材料时限、马克思主义学院的材料送达、名单、公示和考核日期。"
     },
     {
       "slug": "cn-123",
