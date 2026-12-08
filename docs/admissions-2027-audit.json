@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 324,
     "currentListedDepartments": 3837,
     "currentDepartmentsWithDates": 3616,
-    "confirmedRegistrationDeadlines": 4117,
+    "confirmedRegistrationDeadlines": 4126,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1338,9 +1338,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10358",
         "departmentCount": 32
       },
-      "siteCandidates": 5,
-      "sitesChecked": 19,
-      "verifiedSchoolTimeItems": 5,
+      "siteCandidates": 9,
+      "sitesChecked": 23,
+      "verifiedSchoolTimeItems": 13,
       "verifiedCurrentDepartments": 19,
       "departmentsWithDates": 11,
       "candidateSourceUrls": [
@@ -1348,13 +1348,17 @@
         "https://www.eitech.edu.cn/2026/0717/c457a6518/page.htm",
         "https://www.eitech.edu.cn/2026/0831/c457a9443/page.htm",
         "https://yz.ustc.edu.cn/column/177?sourceType=0&navigationId=143&num=1",
-        "http://bme.ustc.edu.cn/2026/0902/c28110a751858/page.htm"
+        "http://bme.ustc.edu.cn/2026/0902/c28110a751858/page.htm",
+        "https://ic.ustc.edu.cn/?abroad=349",
+        "https://ic.ustc.edu.cn/?abroad=3948",
+        "https://ic.ustc.edu.cn/wp-content/uploads/2026/10/2027年中国科学技术大学国际博士研究生招生专业目录（中文授课）.pdf",
+        "https://ic.ustc.edu.cn/wp-content/uploads/2026/10/2027年中国科学技术大学国际博士研究生招生专业目录（英文授课）.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368237.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "核验生物医学工程学院代码 916 的校内直博预报名、材料上传截止和拟定面试日。"
+      "reviewNote": "核验生物医学工程学院代码 916 的校内直博预报名、材料上传截止和拟定面试日。 补录来华留学博士统一申请、线上考核和录取结果公布时段，及三类奖学金报名期限。中英文目录按一级学科和方向列出，国际博士各学科的具体报考院系待核。"
     },
     {
       "slug": "cn-67",
@@ -1505,9 +1509,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10247",
         "departmentCount": 27
       },
-      "siteCandidates": 21,
-      "sitesChecked": 29,
-      "verifiedSchoolTimeItems": 24,
+      "siteCandidates": 28,
+      "sitesChecked": 37,
+      "verifiedSchoolTimeItems": 36,
       "verifiedCurrentDepartments": 30,
       "departmentsWithDates": 30,
       "candidateSourceUrls": [
@@ -1531,13 +1535,20 @@
         "https://yz.tongji.edu.cn/__local/8/31/1E/A1CA8281DBA761FB72894A4B1CD_93D8BF43_2C7DA.pdf",
         "https://yz.tongji.edu.cn/info/1017/4295.htm",
         "https://yz.tongji.edu.cn/info/1017/4296.htm",
-        "https://yz.tongji.edu.cn/info/1017/4297.htm"
+        "https://yz.tongji.edu.cn/info/1017/4297.htm",
+        "https://justcoolphd.cn/Admissions.htm",
+        "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Biology.htm",
+        "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Chemistry.htm",
+        "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Mathematics.htm",
+        "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Physics.htm",
+        "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm",
+        "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368128.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "复核外国语学院及区域国别学交叉学科、口腔医学院、法学院、设计创意学院本年度独立细则。法学院材料审核结果月份的落款年份与网报阶段冲突，保留原文并标待核。 补核普通招考网报公告、12 个非全日制工程博士招生单位以及 6 个南科大联培招生学院。联培电子材料时限按报考结束后 3 日列示。 补录三个博士专项。研招网骨干计划资格申请与外语初试日期已录，专职辅导员思政专项按目录关联至 9 个学院。"
+      "reviewNote": "复核外国语学院及区域国别学交叉学科、口腔医学院、法学院、设计创意学院本年度独立细则。法学院材料审核结果月份的落款年份与网报阶段冲突，保留原文并标待核。 补核普通招考网报公告、12 个非全日制工程博士招生单位以及 6 个南科大联培招生学院。联培电子材料时限按报考结束后 3 日列示。 补录三个博士专项。研招网骨干计划资格申请与外语初试日期已录，专职辅导员思政专项按目录关联至 9 个学院。 按三校联合招考官网补录国际学生数学、物理、化学、生物学本科起点博士选拔，逐学科关联项目官网列出的学院。网报延至 11 月 21 日 24:00，12 月 12 日笔试。面试后确认志愿院校。 按官方专业目录图表确认 26 个国际博士招生单位、95 个专业方向，并核对同济秋季两轮申请、网上缴费、院系面试及预录取后缴纳学费。英文授课化学和智能科学与技术按目录保留奖学金限制。"
     },
     {
       "slug": "cn-74",
@@ -3297,9 +3308,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10248",
         "departmentCount": 54
       },
-      "siteCandidates": 14,
-      "sitesChecked": 23,
-      "verifiedSchoolTimeItems": 15,
+      "siteCandidates": 19,
+      "sitesChecked": 28,
+      "verifiedSchoolTimeItems": 22,
       "verifiedCurrentDepartments": 38,
       "departmentsWithDates": 34,
       "candidateSourceUrls": [
@@ -3316,13 +3327,18 @@
         "https://yz.chsi.com.cn/tm/",
         "https://yzb.sjtu.edu.cn/post/3744",
         "https://yzb.sjtu.edu.cn/post/3775",
-        "https://yzb.sjtu.edu.cn/post/3777"
+        "https://yzb.sjtu.edu.cn/post/3777",
+        "https://justcoolphd.cn/Admissions.htm",
+        "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Biology.htm",
+        "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Chemistry.htm",
+        "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Mathematics.htm",
+        "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Physics.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368129.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "按校方2027年首批电子目录复核校本部38个院系代码及名称，同医学院记录合计56个。补录校级直博流程、明志荣誉计划、医工交叉专项、系统生物医学研究院和能源前沿学院的具体事项。"
+      "reviewNote": "按校方2027年首批电子目录复核校本部38个院系代码及名称，同医学院记录合计56个。补录校级直博流程、明志荣誉计划、医工交叉专项、系统生物医学研究院和能源前沿学院的具体事项。 按三校联合招考官网补录国际学生数学、物理、化学、生物学本科起点博士选拔，逐学科关联项目官网列出的学院。网报延至 11 月 21 日 24:00，12 月 12 日笔试。面试后确认志愿院校。"
     },
     {
       "slug": "cn-126",
@@ -3616,9 +3632,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10246",
         "departmentCount": 52
       },
-      "siteCandidates": 38,
-      "sitesChecked": 54,
-      "verifiedSchoolTimeItems": 19,
+      "siteCandidates": 43,
+      "sitesChecked": 59,
+      "verifiedSchoolTimeItems": 26,
       "verifiedCurrentDepartments": 46,
       "departmentsWithDates": 45,
       "candidateSourceUrls": [
@@ -3659,14 +3675,19 @@
         "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
         "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
         "https://iso.fudan.edu.cn/33/94/c51270a799636/page.htm",
-        "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm"
+        "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+        "https://justcoolphd.cn/Admissions.htm",
+        "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Biology.htm",
+        "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Chemistry.htm",
+        "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Mathematics.htm",
+        "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Physics.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368127.dhtml",
         "pagesChecked": 3
       },
       "schoolAdmissionsIndex": "https://gsao.fudan.edu.cn/15005/list.htm",
-      "reviewNote": "新增 7 个 2027 年招生单位记录，并补充环境科学与工程系普通申请考核。按本年度招生咨询表核院系代码，历史学系页面收录共同发布的历史学系、文史研究院和全球史研究院细则。法学院学术型细则纸质表述有出入，已注明待校方核实。学校报名预告仍标为预计，全校其余院系按新公告补充。 按复旦研究生院及院系原件核实普通本科直博预报名、研招网确认、院系材料和拟录取公示。历史学系及文史研究院使用院系时段。生命科学学院广州国家实验室联培已确认招生归属，独立预报名时段待查。普通招考及硕博连读校级报名仍按预告标注，完整目录待核。 核实经济学院普通招考网报及电子材料提交的精确时点，并补录药学院工程硕博士专项三批次复试及候补名单发布时间。 核对外国留学生博士项目两期网报、公示查询及院系考核。中文目录识别 41 个院系。英文目录 14 个招生单位，另附联合招考项目。在复旦条目保留西湖大学及联合项目目录出处，具体批次另核。"
+      "reviewNote": "新增 7 个 2027 年招生单位记录，并补充环境科学与工程系普通申请考核。按本年度招生咨询表核院系代码，历史学系页面收录共同发布的历史学系、文史研究院和全球史研究院细则。法学院学术型细则纸质表述有出入，已注明待校方核实。学校报名预告仍标为预计，全校其余院系按新公告补充。 按复旦研究生院及院系原件核实普通本科直博预报名、研招网确认、院系材料和拟录取公示。历史学系及文史研究院使用院系时段。生命科学学院广州国家实验室联培已确认招生归属，独立预报名时段待查。普通招考及硕博连读校级报名仍按预告标注，完整目录待核。 核实经济学院普通招考网报及电子材料提交的精确时点，并补录药学院工程硕博士专项三批次复试及候补名单发布时间。 核对外国留学生博士项目两期网报、公示查询及院系考核。中文目录识别 41 个院系。英文目录 14 个招生单位，另附联合招考项目。在复旦条目保留西湖大学及联合项目目录出处，具体批次另核。 按三校联合招考官网补录国际学生数学、物理、化学、生物学本科起点博士选拔，逐学科关联项目官网列出的学院。网报延至 11 月 21 日 24:00，12 月 12 日笔试。面试后确认志愿院校。"
     },
     {
       "slug": "cn-133",

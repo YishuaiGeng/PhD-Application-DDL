@@ -29944,6 +29944,125 @@
           },
           "kind": "review",
           "note": "按公告提交申请材料和两封推荐信。普通招考考生按学院要求参加综合考核。"
+        },
+        {
+          "label": "国际学生博士联合招考网上申请",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "start": "2026-09-28T10:00:00+08:00",
+          "end": "2026-11-22T00:00:00+08:00",
+          "note": "适用于数学、物理、化学及生物学。本科申请者网报时先选专业。原截止 11 月 14 日，延至北京时间 11 月 21 日 24:00。"
+        },
+        {
+          "label": "国际学生博士联合招考材料提交",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "start": "2026-09-28T10:00:00+08:00",
+          "end": "2026-11-22T00:00:00+08:00",
+          "kind": "materials",
+          "note": "在联合招考系统上传护照、本科学历或预计毕业证明、成绩单及两封推荐信等材料。"
+        },
+        {
+          "label": "国际学生博士联合招考资格初审",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "kind": "review",
+          "note": "计划于 2026 年 11 月底前完成初审，并通过申请系统或邮件通知笔试入围结果。",
+          "tentative": true
+        },
+        {
+          "label": "国际学生博士联合招考笔试",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "kind": "review",
+          "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
+        },
+        {
+          "label": "国际学生博士联合招考笔试成绩与面试资格查询",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "kind": "review",
+          "note": "计划于 2026 年 12 月底前开放查询。",
+          "tentative": true
+        },
+        {
+          "label": "国际学生博士联合招考面试与志愿选择",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "kind": "review",
+          "note": "计划于 2027 年 1 月安排面试。通过后填报意向院校，收到预录取通知后一周内确认。",
+          "tentative": true
+        },
+        {
+          "label": "国际学生博士联合招考正式录取通知",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "kind": "review",
+          "note": "项目公告安排于 2027 年 2 月由录取院校发放正式通知。",
+          "tentative": true
+        },
+        {
+          "label": "来华留学博士秋季入学第一轮网上申请及缴费",
+          "source": {
+            "title": "同济大学2027年国际学生博士招生简章",
+            "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+          },
+          "start": "2026-10-25",
+          "end": "2026-12-20",
+          "note": "适用中国政府奖学金高水平研究生项目及符合目录要求的自费申请。网报时支付 600 元报名费。"
+        },
+        {
+          "label": "来华留学博士秋季入学第二轮网上申请及缴费",
+          "source": {
+            "title": "同济大学2027年国际学生博士招生简章",
+            "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+          },
+          "start": "2027-01-10",
+          "end": "2027-03-20",
+          "note": "适用上海市政府奖学金、中国政府奖学金丝绸之路项目、同济大学国际学生卓越奖学金及符合目录要求的自费申请。"
+        },
+        {
+          "label": "来华留学博士电子申请材料提交",
+          "source": {
+            "title": "同济大学2027年国际学生博士招生简章",
+            "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+          },
+          "kind": "materials",
+          "note": "在所报批次截止前从同济大学申请系统上传电子材料。录取后，报到时核验纸质原件。"
+        },
+        {
+          "label": "来华留学博士院系线上面试",
+          "source": {
+            "title": "同济大学2027年国际学生博士招生简章",
+            "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+          },
+          "kind": "review",
+          "note": "学校初审通过后，由专业学院组织线上面试。"
+        },
+        {
+          "label": "来华留学博士自费预录取学费确认",
+          "source": {
+            "title": "同济大学2027年国际学生博士招生简章",
+            "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+          },
+          "kind": "payment",
+          "note": "自费申请人的第一学年学费须在预录取结果发布后两周内支付。"
         }
       ],
       "departments": [
@@ -29962,6 +30081,37 @@
                 "url": "https://yz.tongji.edu.cn/info/1011/4293.htm"
               },
               "end": "2026-12-15T17:00:00+08:00"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -29980,6 +30130,37 @@
                 "url": "https://yz.tongji.edu.cn/info/1011/4293.htm"
               },
               "end": "2026-12-22T17:00:00+08:00"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -30025,6 +30206,37 @@
               },
               "kind": "review",
               "note": "资格复审合格后参加笔试和面试，日期由招生单位通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -30106,6 +30318,37 @@
               },
               "kind": "review",
               "note": "通过资格复审后参加笔试与面试，具体日期见学院通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -30151,6 +30394,37 @@
               },
               "kind": "review",
               "note": "资格复审合格后参加笔试和面试，日期由招生单位通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -30196,6 +30470,37 @@
               },
               "kind": "review",
               "note": "资格复审合格后参加笔试和面试，日期由招生单位通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -30249,6 +30554,37 @@
               },
               "kind": "review",
               "note": "资格复审合格后参加笔试和面试，日期由招生单位通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -30336,6 +30672,37 @@
               },
               "kind": "review",
               "note": "通过资格复审后参加笔试与面试，具体日期见学院通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -30485,6 +30852,37 @@
               },
               "kind": "review",
               "note": "由两校共同组织，资格审查、材料审核和复试以同济大学相关学院安排为准。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -30538,6 +30936,68 @@
               },
               "kind": "review",
               "note": "由两校共同组织，资格审查、材料审核和复试以同济大学相关学院安排为准。"
+            },
+            {
+              "label": "国际学生博士联合招考数学专业及相关院系",
+              "source": {
+                "title": "国际学生博士联合招考数学学科介绍",
+                "url": "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Mathematics.htm"
+              },
+              "kind": "system",
+              "note": "联合项目官网列出本院系参与的学科。申请时选专业，通过面试后选目标院校。"
+            },
+            {
+              "label": "国际学生博士联合招考网报时段",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-09-28T10:00:00+08:00",
+              "end": "2026-11-22T00:00:00+08:00",
+              "kind": "system",
+              "note": "通过联合招考系统提交，官网原文截止 11 月 21 日 24:00。"
+            },
+            {
+              "label": "国际学生博士联合招考笔试",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -30618,6 +31078,68 @@
               },
               "kind": "review",
               "note": "由两校共同组织，资格审查、材料审核和复试以同济大学相关学院安排为准。"
+            },
+            {
+              "label": "国际学生博士联合招考物理专业及相关院系",
+              "source": {
+                "title": "国际学生博士联合招考物理学科介绍",
+                "url": "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Physics.htm"
+              },
+              "kind": "system",
+              "note": "联合项目官网列出本院系参与的学科。申请时选专业，通过面试后选目标院校。"
+            },
+            {
+              "label": "国际学生博士联合招考网报时段",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-09-28T10:00:00+08:00",
+              "end": "2026-11-22T00:00:00+08:00",
+              "kind": "system",
+              "note": "通过联合招考系统提交，官网原文截止 11 月 21 日 24:00。"
+            },
+            {
+              "label": "国际学生博士联合招考笔试",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -30679,6 +31201,68 @@
               },
               "kind": "review",
               "note": "由两校共同组织，资格审查、材料审核和复试以同济大学相关学院安排为准。"
+            },
+            {
+              "label": "国际学生博士联合招考化学专业及相关院系",
+              "source": {
+                "title": "国际学生博士联合招考化学学科介绍",
+                "url": "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Chemistry.htm"
+              },
+              "kind": "system",
+              "note": "联合项目官网列出本院系参与的学科。申请时选专业，通过面试后选目标院校。"
+            },
+            {
+              "label": "国际学生博士联合招考网报时段",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-09-28T10:00:00+08:00",
+              "end": "2026-11-22T00:00:00+08:00",
+              "kind": "system",
+              "note": "通过联合招考系统提交，官网原文截止 11 月 21 日 24:00。"
+            },
+            {
+              "label": "国际学生博士联合招考笔试",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "英文授课化学（070300）2027 年仅招上海市政府奖学金生，按第二轮申请。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。英文授课化学（070300）2027 年仅招上海市政府奖学金生，按第二轮申请。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。英文授课化学（070300）2027 年仅招上海市政府奖学金生，按第二轮申请。"
             }
           ]
         },
@@ -30723,6 +31307,37 @@
               },
               "kind": "review",
               "note": "通过资格复审后参加笔试与面试，具体日期见学院通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -30780,6 +31395,37 @@
               },
               "kind": "review",
               "note": "通过第一阶段外语水平考核者按学院公示和邮件参加第二阶段，具体时段待公布。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -30835,6 +31481,37 @@
               },
               "kind": "review",
               "note": "资格复审合格后参加笔试和面试，日期由招生单位通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -30950,6 +31627,68 @@
               },
               "kind": "review",
               "note": "通过资格复审后参加笔试与面试，具体日期见学院通知。"
+            },
+            {
+              "label": "国际学生博士联合招考生物学专业及相关院系",
+              "source": {
+                "title": "国际学生博士联合招考生物学学科介绍",
+                "url": "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Biology.htm"
+              },
+              "kind": "system",
+              "note": "联合项目官网列出本院系参与的学科。申请时选专业，通过面试后选目标院校。"
+            },
+            {
+              "label": "国际学生博士联合招考网报时段",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-09-28T10:00:00+08:00",
+              "end": "2026-11-22T00:00:00+08:00",
+              "kind": "system",
+              "note": "通过联合招考系统提交，官网原文截止 11 月 21 日 24:00。"
+            },
+            {
+              "label": "国际学生博士联合招考笔试",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -31003,6 +31742,37 @@
               },
               "kind": "review",
               "note": "资格复审合格后参加笔试和面试，日期由招生单位通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -31048,6 +31818,37 @@
               },
               "kind": "review",
               "note": "资格复审合格后参加笔试和面试，日期由招生单位通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -31128,6 +31929,37 @@
               },
               "kind": "review",
               "note": "由两校共同组织，资格审查、材料审核和复试以同济大学相关学院安排为准。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -31172,6 +32004,37 @@
               },
               "kind": "review",
               "note": "通过资格复审后参加笔试与面试，具体日期见学院通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -31281,6 +32144,37 @@
               },
               "kind": "review",
               "note": "通过资格复审后参加笔试与面试，具体日期见学院通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -31325,6 +32219,37 @@
               },
               "kind": "review",
               "note": "通过资格复审后参加笔试与面试，具体日期见学院通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -31366,6 +32291,37 @@
               },
               "kind": "review",
               "note": "由研究生院招生处统一公示，具体时间待通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -31419,6 +32375,37 @@
               },
               "kind": "review",
               "note": "资格复审合格后参加笔试和面试，日期由招生单位通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -31463,6 +32450,37 @@
               },
               "kind": "review",
               "note": "通过资格复审后参加笔试与面试，具体日期见学院通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "授课语言、学位类别及项目范围见本院系目录。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。"
             }
           ]
         },
@@ -31516,6 +32534,37 @@
               },
               "kind": "review",
               "note": "资格复审合格后参加笔试和面试，日期由招生单位通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "同济大学2027年国际学生博士研究生招生专业目录",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zyml.htm"
+              },
+              "kind": "system",
+              "note": "英文授课智能科学与技术（140500）2027 年仅招奖学金生，按对应奖学金项目期限办理。"
+            },
+            {
+              "label": "来华留学博士秋季入学第一轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2026-10-25",
+              "end": "2026-12-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。英文授课智能科学与技术（140500）2027 年仅招奖学金生，按对应奖学金项目期限办理。"
+            },
+            {
+              "label": "来华留学博士秋季入学第二轮校级申请时段",
+              "source": {
+                "title": "同济大学2027年国际学生博士招生简章",
+                "url": "https://study.tongji.edu.cn/lxsq/bsyjsxm/zsjz.htm"
+              },
+              "start": "2027-01-10",
+              "end": "2027-03-20",
+              "kind": "system",
+              "note": "校级申请开放时段。按目录核对本院系专业及申请资助类别。英文授课智能科学与技术（140500）2027 年仅招奖学金生，按对应奖学金项目期限办理。"
             }
           ]
         }
@@ -70070,6 +71119,78 @@
           },
           "kind": "system",
           "note": "招生简章列出第一导师所在单位及学科，按上交大当年本科直博办法和院系要求办理。"
+        },
+        {
+          "label": "国际学生博士联合招考网上申请",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "start": "2026-09-28T10:00:00+08:00",
+          "end": "2026-11-22T00:00:00+08:00",
+          "note": "适用于数学、物理、化学及生物学。本科申请者网报时先选专业。原截止 11 月 14 日，延至北京时间 11 月 21 日 24:00。"
+        },
+        {
+          "label": "国际学生博士联合招考材料提交",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "start": "2026-09-28T10:00:00+08:00",
+          "end": "2026-11-22T00:00:00+08:00",
+          "kind": "materials",
+          "note": "在联合招考系统上传护照、本科学历或预计毕业证明、成绩单及两封推荐信等材料。"
+        },
+        {
+          "label": "国际学生博士联合招考资格初审",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "kind": "review",
+          "note": "计划于 2026 年 11 月底前完成初审，并通过申请系统或邮件通知笔试入围结果。",
+          "tentative": true
+        },
+        {
+          "label": "国际学生博士联合招考笔试",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "kind": "review",
+          "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
+        },
+        {
+          "label": "国际学生博士联合招考笔试成绩与面试资格查询",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "kind": "review",
+          "note": "计划于 2026 年 12 月底前开放查询。",
+          "tentative": true
+        },
+        {
+          "label": "国际学生博士联合招考面试与志愿选择",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "kind": "review",
+          "note": "计划于 2027 年 1 月安排面试。通过后填报意向院校，收到预录取通知后一周内确认。",
+          "tentative": true
+        },
+        {
+          "label": "国际学生博士联合招考正式录取通知",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "kind": "review",
+          "note": "项目公告安排于 2027 年 2 月由录取院校发放正式通知。",
+          "tentative": true
         }
       ],
       "departments": [
@@ -70358,6 +71479,37 @@
                 "url": "https://www.eitech.edu.cn/2026/0824/c457a8952/page.htm"
               },
               "note": "本院系列有联培专业及导师。考生须提前确认招生专业、学位类型与名额，报名、缴费、材料和考核安排见校级联培公告与院系通知。"
+            },
+            {
+              "label": "国际学生博士联合招考数学专业及相关院系",
+              "source": {
+                "title": "国际学生博士联合招考数学学科介绍",
+                "url": "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Mathematics.htm"
+              },
+              "kind": "system",
+              "note": "联合项目官网列出本院系参与的学科。申请时选专业，通过面试后选目标院校。"
+            },
+            {
+              "label": "国际学生博士联合招考网报时段",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-09-28T10:00:00+08:00",
+              "end": "2026-11-22T00:00:00+08:00",
+              "kind": "system",
+              "note": "通过联合招考系统提交，官网原文截止 11 月 21 日 24:00。"
+            },
+            {
+              "label": "国际学生博士联合招考笔试",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
             }
           ]
         },
@@ -70394,6 +71546,37 @@
                 "url": "https://www.eitech.edu.cn/2026/0824/c457a8952/page.htm"
               },
               "note": "本院系列有联培专业及导师。考生须提前确认招生专业、学位类型与名额，报名、缴费、材料和考核安排见校级联培公告与院系通知。"
+            },
+            {
+              "label": "国际学生博士联合招考物理专业及相关院系",
+              "source": {
+                "title": "国际学生博士联合招考物理学科介绍",
+                "url": "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Physics.htm"
+              },
+              "kind": "system",
+              "note": "联合项目官网列出本院系参与的学科。申请时选专业，通过面试后选目标院校。"
+            },
+            {
+              "label": "国际学生博士联合招考网报时段",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-09-28T10:00:00+08:00",
+              "end": "2026-11-22T00:00:00+08:00",
+              "kind": "system",
+              "note": "通过联合招考系统提交，官网原文截止 11 月 21 日 24:00。"
+            },
+            {
+              "label": "国际学生博士联合招考笔试",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
             }
           ]
         },
@@ -70515,6 +71698,37 @@
               },
               "start": "2026-09-27",
               "kind": "review"
+            },
+            {
+              "label": "国际学生博士联合招考生物学专业及相关院系",
+              "source": {
+                "title": "国际学生博士联合招考生物学学科介绍",
+                "url": "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Biology.htm"
+              },
+              "kind": "system",
+              "note": "联合项目官网列出本院系参与的学科。申请时选专业，通过面试后选目标院校。"
+            },
+            {
+              "label": "国际学生博士联合招考网报时段",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-09-28T10:00:00+08:00",
+              "end": "2026-11-22T00:00:00+08:00",
+              "kind": "system",
+              "note": "通过联合招考系统提交，官网原文截止 11 月 21 日 24:00。"
+            },
+            {
+              "label": "国际学生博士联合招考笔试",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
             }
           ]
         },
@@ -70627,6 +71841,37 @@
                 "url": "https://www.eitech.edu.cn/2026/0824/c457a8952/page.htm"
               },
               "note": "本院系列有联培专业及导师。考生须提前确认招生专业、学位类型与名额，报名、缴费、材料和考核安排见校级联培公告与院系通知。"
+            },
+            {
+              "label": "国际学生博士联合招考化学专业及相关院系",
+              "source": {
+                "title": "国际学生博士联合招考化学学科介绍",
+                "url": "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Chemistry.htm"
+              },
+              "kind": "system",
+              "note": "联合项目官网列出本院系参与的学科。申请时选专业，通过面试后选目标院校。"
+            },
+            {
+              "label": "国际学生博士联合招考网报时段",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-09-28T10:00:00+08:00",
+              "end": "2026-11-22T00:00:00+08:00",
+              "kind": "system",
+              "note": "通过联合招考系统提交，官网原文截止 11 月 21 日 24:00。"
+            },
+            {
+              "label": "国际学生博士联合招考笔试",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
             }
           ]
         },
@@ -75995,7 +77240,79 @@
             "publishedAt": "2026-11-03"
           },
           "kind": "system",
-          "note": "目录还列出西湖大学数学博士及中国顶尖大学国际学生博士联合招考项目（JUSTCOOL:PhD）。按目录所列项目联系方式确认其具体报考时段。"
+          "note": "英文目录列出西湖大学数学博士和国际学生博士联合招考项目。联合招考网报及考核按项目官网日程，西湖大学数学博士按目录联系方式核实。"
+        },
+        {
+          "label": "国际学生博士联合招考网上申请",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "start": "2026-09-28T10:00:00+08:00",
+          "end": "2026-11-22T00:00:00+08:00",
+          "note": "适用于数学、物理、化学及生物学。本科申请者网报时先选专业。原截止 11 月 14 日，延至北京时间 11 月 21 日 24:00。"
+        },
+        {
+          "label": "国际学生博士联合招考材料提交",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "start": "2026-09-28T10:00:00+08:00",
+          "end": "2026-11-22T00:00:00+08:00",
+          "kind": "materials",
+          "note": "在联合招考系统上传护照、本科学历或预计毕业证明、成绩单及两封推荐信等材料。"
+        },
+        {
+          "label": "国际学生博士联合招考资格初审",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "kind": "review",
+          "note": "计划于 2026 年 11 月底前完成初审，并通过申请系统或邮件通知笔试入围结果。",
+          "tentative": true
+        },
+        {
+          "label": "国际学生博士联合招考笔试",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "kind": "review",
+          "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
+        },
+        {
+          "label": "国际学生博士联合招考笔试成绩与面试资格查询",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "kind": "review",
+          "note": "计划于 2026 年 12 月底前开放查询。",
+          "tentative": true
+        },
+        {
+          "label": "国际学生博士联合招考面试与志愿选择",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "kind": "review",
+          "note": "计划于 2027 年 1 月安排面试。通过后填报意向院校，收到预录取通知后一周内确认。",
+          "tentative": true
+        },
+        {
+          "label": "国际学生博士联合招考正式录取通知",
+          "source": {
+            "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+            "url": "https://justcoolphd.cn/Admissions.htm"
+          },
+          "kind": "review",
+          "note": "项目公告安排于 2027 年 2 月由录取院校发放正式通知。",
+          "tentative": true
         }
       ],
       "departments": [
@@ -76455,6 +77772,37 @@
               "end": "2027-03-31",
               "kind": "system",
               "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "国际学生博士联合招考化学专业及相关院系",
+              "source": {
+                "title": "国际学生博士联合招考化学学科介绍",
+                "url": "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Chemistry.htm"
+              },
+              "kind": "system",
+              "note": "联合项目官网列出本院系参与的学科。申请时选专业，通过面试后选目标院校。"
+            },
+            {
+              "label": "国际学生博士联合招考网报时段",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-09-28T10:00:00+08:00",
+              "end": "2026-11-22T00:00:00+08:00",
+              "kind": "system",
+              "note": "通过联合招考系统提交，官网原文截止 11 月 21 日 24:00。"
+            },
+            {
+              "label": "国际学生博士联合招考笔试",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
             }
           ],
           "source": {
@@ -76972,6 +78320,37 @@
               "end": "2027-03-31",
               "kind": "system",
               "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "国际学生博士联合招考生物学专业及相关院系",
+              "source": {
+                "title": "国际学生博士联合招考生物学学科介绍",
+                "url": "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Biology.htm"
+              },
+              "kind": "system",
+              "note": "联合项目官网列出本院系参与的学科。申请时选专业，通过面试后选目标院校。"
+            },
+            {
+              "label": "国际学生博士联合招考网报时段",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-09-28T10:00:00+08:00",
+              "end": "2026-11-22T00:00:00+08:00",
+              "kind": "system",
+              "note": "通过联合招考系统提交，官网原文截止 11 月 21 日 24:00。"
+            },
+            {
+              "label": "国际学生博士联合招考笔试",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
             }
           ],
           "source": {
@@ -78623,6 +80002,37 @@
               "end": "2027-03-31",
               "kind": "system",
               "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "国际学生博士联合招考数学专业及相关院系",
+              "source": {
+                "title": "国际学生博士联合招考数学学科介绍",
+                "url": "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Mathematics.htm"
+              },
+              "kind": "system",
+              "note": "联合项目官网列出本院系参与的学科。申请时选专业，通过面试后选目标院校。"
+            },
+            {
+              "label": "国际学生博士联合招考网报时段",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-09-28T10:00:00+08:00",
+              "end": "2026-11-22T00:00:00+08:00",
+              "kind": "system",
+              "note": "通过联合招考系统提交，官网原文截止 11 月 21 日 24:00。"
+            },
+            {
+              "label": "国际学生博士联合招考笔试",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
             }
           ],
           "source": {
@@ -78719,6 +80129,37 @@
               "end": "2027-03-31",
               "kind": "system",
               "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "国际学生博士联合招考物理专业及相关院系",
+              "source": {
+                "title": "国际学生博士联合招考物理学科介绍",
+                "url": "https://justcoolphd.cn/Research___Faculty/Explore_Disciplines/Physics.htm"
+              },
+              "kind": "system",
+              "note": "联合项目官网列出本院系参与的学科。申请时选专业，通过面试后选目标院校。"
+            },
+            {
+              "label": "国际学生博士联合招考网报时段",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-09-28T10:00:00+08:00",
+              "end": "2026-11-22T00:00:00+08:00",
+              "kind": "system",
+              "note": "通过联合招考系统提交，官网原文截止 11 月 21 日 24:00。"
+            },
+            {
+              "label": "国际学生博士联合招考笔试",
+              "source": {
+                "title": "复旦大学、上海交通大学、同济大学2027年国际学生博士联合招考",
+                "url": "https://justcoolphd.cn/Admissions.htm"
+              },
+              "start": "2026-12-12",
+              "end": "2026-12-12",
+              "kind": "review",
+              "note": "当天分上午和下午考两门闭卷科目，每门 2.5 小时。官网暂定远程线上方式，详细时段和考试通知见报名系统。"
             }
           ],
           "source": {
@@ -160096,6 +161537,81 @@
           },
           "kind": "system",
           "note": "按研招网推免服务系统规定填报志愿并完成复试和待录取确认。"
+        },
+        {
+          "label": "来华留学博士中国科学院—国际科学组织联盟奖学金申请",
+          "source": {
+            "title": "中国科学技术大学2027年博士留学项目奖学金",
+            "url": "https://ic.ustc.edu.cn/?abroad=349"
+          },
+          "start": "2026-11-17",
+          "end": "2027-02-28"
+        },
+        {
+          "label": "来华留学博士中国政府奖学金申请",
+          "source": {
+            "title": "中国科学技术大学2027年博士留学项目奖学金",
+            "url": "https://ic.ustc.edu.cn/?abroad=349"
+          },
+          "start": "2026-10-25",
+          "end": "2027-01-20"
+        },
+        {
+          "label": "来华留学博士中国科学技术大学奖学金申请",
+          "source": {
+            "title": "中国科学技术大学2027年博士留学项目奖学金",
+            "url": "https://ic.ustc.edu.cn/?abroad=349"
+          },
+          "start": "2026-11-17",
+          "end": "2027-02-28"
+        },
+        {
+          "label": "来华留学博士网上申请及材料提交",
+          "source": {
+            "title": "中国科学技术大学2027年国际博士研究生招生简章",
+            "url": "https://ic.ustc.edu.cn/?abroad=3948"
+          },
+          "start": "2026-10-25",
+          "end": "2027-03-31",
+          "note": "通过学校国际学生在线申请系统上传申请材料。"
+        },
+        {
+          "label": "来华留学博士院系线上考核",
+          "source": {
+            "title": "中国科学技术大学2027年国际博士研究生招生简章",
+            "url": "https://ic.ustc.edu.cn/?abroad=3948"
+          },
+          "kind": "review",
+          "note": "校方安排在 2027 年 1 至 4 月。部分院系另设笔试，具体时间和方式通过邮件通知。",
+          "tentative": true
+        },
+        {
+          "label": "来华留学博士录取结果",
+          "source": {
+            "title": "中国科学技术大学2027年国际博士研究生招生简章",
+            "url": "https://ic.ustc.edu.cn/?abroad=3948"
+          },
+          "kind": "review",
+          "note": "预计于 2027 年 6 月或 7 月发布。",
+          "tentative": true
+        },
+        {
+          "label": "来华留学博士中文授课专业目录",
+          "source": {
+            "title": "2027年中国科学技术大学国际博士研究生招生专业目录（中文授课）",
+            "url": "https://ic.ustc.edu.cn/wp-content/uploads/2026/10/2027年中国科学技术大学国际博士研究生招生专业目录（中文授课）.pdf"
+          },
+          "kind": "system",
+          "note": "按目录核对一级学科和研究方向，报考院系及考核时段以学校通知为准。"
+        },
+        {
+          "label": "来华留学博士英文授课专业目录",
+          "source": {
+            "title": "2027年中国科学技术大学国际博士研究生招生专业目录（英文授课）",
+            "url": "https://ic.ustc.edu.cn/wp-content/uploads/2026/10/2027年中国科学技术大学国际博士研究生招生专业目录（英文授课）.pdf"
+          },
+          "kind": "system",
+          "note": "按目录核对一级学科和研究方向，报考院系及考核时段以学校通知为准。"
         }
       ],
       "departments": [
