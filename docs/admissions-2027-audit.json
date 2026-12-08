@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 307,
     "schoolsWithCurrentDates": 304,
     "schoolsWithOfficialCandidates": 311,
-    "currentListedDepartments": 3675,
-    "currentDepartmentsWithDates": 3437,
-    "confirmedRegistrationDeadlines": 3866,
+    "currentListedDepartments": 3679,
+    "currentDepartmentsWithDates": 3438,
+    "confirmedRegistrationDeadlines": 3869,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1699,19 +1699,23 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10058",
         "departmentCount": 8
       },
-      "siteCandidates": 2,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 8,
+      "siteCandidates": 5,
+      "sitesChecked": 16,
+      "verifiedSchoolTimeItems": 12,
       "verifiedCurrentDepartments": 17,
       "departmentsWithDates": 17,
       "candidateSourceUrls": [
         "https://yjsb.tiangong.edu.cn/2026/1204/c2869a120069/page.htm",
-        "https://yjsb.tiangong.edu.cn/_upload/article/files/94/9f/2be100b54797ae7b41536bcb7c3c/ad07c1ac-386f-49ab-874c-3c6217454737.pdf"
+        "https://yjsb.tiangong.edu.cn/_upload/article/files/94/9f/2be100b54797ae7b41536bcb7c3c/ad07c1ac-386f-49ab-874c-3c6217454737.pdf",
+        "https://yjsb.tiangong.edu.cn/2026/0912/c2869a117332/page.htm",
+        "https://yjsb.tiangong.edu.cn/2026/0912/c2869a117333/page.htm",
+        "https://yjsb.tiangong.edu.cn/2026/1204/c2714a120068/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367948.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "核实 12 月 4 日博士目录所列的 17 个招生单位。9 月推免目录的 6 个直博单位已补录申请材料、考核及拟录取公示规则。"
     },
     {
       "slug": "cn-81",
@@ -2671,9 +2675,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10307",
         "departmentCount": 19
       },
-      "siteCandidates": 21,
-      "sitesChecked": 32,
-      "verifiedSchoolTimeItems": 2,
+      "siteCandidates": 22,
+      "sitesChecked": 35,
+      "verifiedSchoolTimeItems": 3,
       "verifiedCurrentDepartments": 19,
       "departmentsWithDates": 19,
       "chsiProfile": {
@@ -2700,8 +2704,11 @@
         "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245210",
         "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245211",
         "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245212",
-        "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245213"
-      ]
+        "https://zsgz.njau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970782062&wbfileid=18245213",
+        "https://zsgz.njau.edu.cn/info/1009/1781.htm",
+        "https://zsgz.njau.edu.cn/info/1009/1782.htm"
+      ],
+      "reviewNote": "已将校级及 19 个院系的研招网报名缴费截止更新至 12 月 11 日 17:00，按章程“网上报名期间”更新相应电子材料上传时段，并单列英语成绩证明和农学院联培专项。"
     },
     {
       "slug": "cn-114",
@@ -5267,10 +5274,10 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11646",
         "departmentCount": 12
       },
-      "siteCandidates": 12,
-      "sitesChecked": 25,
-      "verifiedSchoolTimeItems": 14,
-      "verifiedCurrentDepartments": 12,
+      "siteCandidates": 15,
+      "sitesChecked": 28,
+      "verifiedSchoolTimeItems": 19,
+      "verifiedCurrentDepartments": 15,
       "departmentsWithDates": 12,
       "candidateSourceUrls": [
         "https://yz.chsi.com.cn/sch/viewBulletin--schId-368207,infoId-3561194630,categoryId-479984,mindex-10.dhtml",
@@ -5284,7 +5291,10 @@
         "https://me.nbu.edu.cn/info/1741/49363.htm",
         "https://medicine.nbu.edu.cn/info/1502/63411.htm",
         "https://phys.nbu.edu.cn/info/1702/31893.htm",
-        "https://graduate.nbu.edu.cn/zsgz/bsyjszs.htm"
+        "https://graduate.nbu.edu.cn/zsgz/bsyjszs.htm",
+        "https://graduate.nbu.edu.cn/info/1072/30191.htm",
+        "https://graduate.nbu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1202972803&wbfileid=0DE235569EF111DC8450B2F94964C478",
+        "https://graduate.nbu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1202972803&wbfileid=F35935FEC43F680F8B927F0713385256"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368207.dhtml",
@@ -5296,7 +5306,7 @@
           }
         ]
       },
-      "reviewNote": "已用宁波大学在研招网发布的 2027 年招生日程补齐硕博连读、普通招考各批次审核、复试和拟录取计划，原表按月份列示。研究生招生网博士栏目本次返回 403，准确报名日和普通招考分院系安排待核实。"
+      "reviewNote": "研招网日程按月份列示。学校 12 月 8 日简章和两个专业目录已核到 13 个招生单位，其中专业学位 1 个、学术学位 12 个。力学与工程科学学院和人工智能学院有本年度直博来源，两个新目录未列其普通招考。简章预计普通招考在 2027 年 3 至 5 月综合考核，准确报名日与各学院考核场次待公布。"
     },
     {
       "slug": "cn-241",
@@ -10175,9 +10185,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10025",
         "departmentCount": 37
       },
-      "siteCandidates": 7,
-      "sitesChecked": 18,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 10,
+      "sitesChecked": 21,
+      "verifiedSchoolTimeItems": 12,
       "verifiedCurrentDepartments": 35,
       "departmentsWithDates": 35,
       "chsiProfile": {
@@ -10191,9 +10201,12 @@
         "https://cibr.ac.cn/detail/cibrPersonneladmissions/39fd65288a9f422cb32a146332c491c3",
         "https://cibr.ac.cn/detail/cibrPersonneladmissions/fc63bd9aeae34b1e9c97c599f3e60854",
         "https://yjsh.ccmu.edu.cn/zsgz/sszs/b3439edddac64b2ead7d07bf778d7983.htm",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://yjsh.ccmu.edu.cn/docs/2026-10/fe2cc08d73b443408a030ac623925eb3.pdf",
+        "https://yjsh.ccmu.edu.cn/zsgz/bszs/85b5f8ea2eef4dfba3d534d4431c4b0e.htm",
+        "https://yjsh.ccmu.edu.cn/zsgz/bszs/f26991b056994fdc90658523554f70d5.htm"
       ],
-      "reviewNote": "核对基础医学院与北京脑所联培。普通申请考核笔试为 12 月 9 日，面试为 12 月 10 日，并补齐联培直博报名及材料时点。"
+      "reviewNote": "核对基础医学院与北京脑所联培。普通申请考核笔试为 12 月 9 日，面试为 12 月 10 日，并补齐联培直博报名及材料时点。 已按首批硕博连读通知和目录补齐 19 个单位的申请材料、复试及公示日程，并补录申请考核补充批次英语考试的单独报名、缴费和考试时间。"
     },
     {
       "slug": "cn-589",
@@ -11236,11 +11249,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10441",
         "departmentCount": 13
       },
-      "siteCandidates": 3,
-      "sitesChecked": 13,
-      "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 4,
-      "departmentsWithDates": 4,
+      "siteCandidates": 5,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 9,
+      "verifiedCurrentDepartments": 5,
+      "departmentsWithDates": 5,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368300.dhtml",
         "pagesChecked": 3
@@ -11248,8 +11261,11 @@
       "candidateSourceUrls": [
         "https://yjs.sdutcm.edu.cn/__local/3/20/31/B00E98EFCD5DA62080B5FA90950_49273302_2248D.pdf",
         "https://yjs.sdutcm.edu.cn/zsgz/info/1012/1922.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://yjs.sdutcm.edu.cn/__local/A/AC/1B/8CD3C8E2D8A7EB4860E5E961578_5133722B_2BB4B.pdf",
+        "https://yjs.sdutcm.edu.cn/zsgz/info/1020/1961.htm"
+      ],
+      "reviewNote": "已将同等学力中医博士专业学位项目的报名、材料、缴费和外语初试时间关联至第一临床医学院和针灸推拿学院。"
     },
     {
       "slug": "cn-1196",
