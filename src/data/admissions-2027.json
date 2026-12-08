@@ -71436,12 +71436,104 @@
           },
           "kind": "materials",
           "note": "负责招生的院系在考核前复审报名材料原件及报考资格。时间和地点由各院系通知。"
+        },
+        {
+          "label": "来华留学博士自费网上申请",
+          "source": {
+            "title": "山东大学2027年国际学生（博士）招生简章",
+            "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+          },
+          "end": "2027-05-31",
+          "note": "在山东大学国际学生网上申请系统提交。"
+        },
+        {
+          "label": "来华留学博士中国政府奖学金 B 类申请",
+          "source": {
+            "title": "山东大学2027年国际学生（博士）招生简章",
+            "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+          },
+          "end": "2027-02-06",
+          "note": "须在国家留学基金委与山东大学的两个系统提交。A 类按生源国派遣部门通知办理。"
+        },
+        {
+          "label": "来华留学博士新汉学计划申请",
+          "source": {
+            "title": "山东大学2027年国际学生（博士）招生简章",
+            "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+          },
+          "end": "2027-02-28",
+          "note": "须在中外语言交流合作中心与山东大学的两个系统提交。"
+        },
+        {
+          "label": "来华留学博士济南市友城奖学金申请",
+          "source": {
+            "title": "山东大学2027年国际学生（博士）招生简章",
+            "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+          },
+          "end": "2027-03-01",
+          "note": "通过山东大学国际学生网上申请系统办理。"
+        },
+        {
+          "label": "来华留学博士山东大学优秀国际学生奖学金申请",
+          "source": {
+            "title": "山东大学2027年国际学生（博士）招生简章",
+            "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+          },
+          "end": "2027-04-01",
+          "note": "通过山东大学国际学生网上申请系统办理。"
+        },
+        {
+          "label": "来华留学博士网上提交申请材料",
+          "source": {
+            "title": "山东大学2027年国际学生（博士）招生简章",
+            "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+          },
+          "kind": "materials",
+          "note": "在对应类别的申请截止前上传学位证明、成绩单、推荐信和个人陈述等材料。"
+        },
+        {
+          "label": "来华留学博士预录取后缴纳报名费",
+          "source": {
+            "title": "山东大学2027年国际学生（博士）招生简章",
+            "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+          },
+          "kind": "payment",
+          "note": "收到预录取邮件后支付 400 元。"
+        },
+        {
+          "label": "来华留学博士材料评审和面试",
+          "source": {
+            "title": "山东大学2027年国际学生（博士）招生简章",
+            "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+          },
+          "kind": "review",
+          "note": "学校按申请材料评审、面试等结果择优录取。面试及如有统一笔试的安排另行通知。"
+        },
+        {
+          "label": "来华留学博士入学报到及原件核验",
+          "source": {
+            "title": "山东大学2027年国际学生（博士）招生简章",
+            "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+          },
+          "kind": "materials",
+          "note": "按录取通知书所列日期报到并核验学位、语言证明及体检表等原件。"
         }
       ],
       "departments": [
         {
           "name": "哲学与社会发展学院（含易学与中国古代哲学研究中心、犹太教与跨宗教研究中心）",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -71537,7 +71629,28 @@
         },
         {
           "name": "经济研究院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
+            },
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -71546,7 +71659,18 @@
         },
         {
           "name": "法学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -71555,7 +71679,28 @@
         },
         {
           "name": "政治学与公共管理学院（含当代社会主义研究所）",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
+            },
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -71593,6 +71738,16 @@
               "end": "2026-09-19",
               "kind": "review",
               "note": "全天复试，具体时点和地点由学院另行通知。"
+            },
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
             }
           ],
           "source": {
@@ -71603,7 +71758,18 @@
         },
         {
           "name": "国际教育学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -71612,7 +71778,18 @@
         },
         {
           "name": "儒学高等研究院（文史哲研究院）",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -71666,7 +71843,18 @@
         },
         {
           "name": "物理学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -71675,7 +71863,18 @@
         },
         {
           "name": "化学与化工学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -71684,7 +71883,18 @@
         },
         {
           "name": "集成电路学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -71702,7 +71912,18 @@
         },
         {
           "name": "微生物技术研究院（微生物改造技术全国重点实验室）",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -71711,7 +71932,18 @@
         },
         {
           "name": "信息科学与工程学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -71738,7 +71970,18 @@
         },
         {
           "name": "环境科学与工程学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -71747,7 +71990,18 @@
         },
         {
           "name": "环境研究院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -71828,7 +72082,18 @@
         },
         {
           "name": "新闻传播学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -71946,7 +72211,18 @@
         },
         {
           "name": "考古学院（含文化遗产研究院）",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -72005,6 +72281,16 @@
               "start": "2026-09-30",
               "end": "2026-10-15",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
             }
           ],
           "source": {
@@ -72015,7 +72301,18 @@
         },
         {
           "name": "高等技术研究院（热科学与工程研究中心）",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -72024,7 +72321,28 @@
         },
         {
           "name": "机械工程学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
+            },
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -72043,6 +72361,16 @@
               "start": "2026-09-01T09:00:00+08:00",
               "end": "2026-09-11T12:00:00+08:00",
               "note": "登录校内招生平台提交电子申请材料。"
+            },
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
             }
           ],
           "source": {
@@ -72062,7 +72390,18 @@
         },
         {
           "name": "控制科学与工程学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -72081,6 +72420,16 @@
               },
               "kind": "system",
               "note": "学院目录列出力学、土木工程、水利工程和交通运输四个专业。具体报名与考核日程待学院公告。"
+            },
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
             }
           ],
           "source": {
@@ -72221,6 +72570,16 @@
               "end": "2026-09-19",
               "kind": "review",
               "note": "全天，地点为山东大学软件园校区。"
+            },
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
             }
           ],
           "source": {
@@ -72231,7 +72590,18 @@
         },
         {
           "name": "体育学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -72259,6 +72629,26 @@
               "end": "2026-09-10T12:00:00+08:00",
               "kind": "materials",
               "note": "考生先交导师审阅。导师同意推荐后，于截止前将签名材料发送至学院。"
+            },
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
+            },
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
             }
           ],
           "source": {
@@ -72533,6 +72923,16 @@
               "start": "2026-09-24T14:00:00+08:00",
               "kind": "system",
               "note": "拟录取考生按公告所列时点接收并确认。"
+            },
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
             }
           ],
           "source": {
@@ -72586,6 +72986,16 @@
               "kind": "review",
               "note": "复试以面试为主。参加复试时向招生单位提出直博申请，具体场次见后续通知。",
               "tentative": true
+            },
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
             }
           ],
           "source": {
@@ -72615,6 +73025,16 @@
               },
               "kind": "review",
               "note": "复试采取现场考核，学院预报名通知安排 9 月中旬起通知入围考生。"
+            },
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
             }
           ],
           "source": {
@@ -72668,6 +73088,26 @@
               "start": "2026-09-19T08:00:00+08:00",
               "kind": "review",
               "note": "按抽取的场次和面试顺序参加考核。"
+            },
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
+            },
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
             }
           ],
           "source": {
@@ -72678,7 +73118,18 @@
         },
         {
           "name": "药学院",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -72717,6 +73168,16 @@
               "end": "2026-09-15T10:00:00+08:00",
               "kind": "system",
               "note": "收到通知后在校内系统确认。线上复试场次由研究院另行通知。"
+            },
+            {
+              "label": "来华留学博士英文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的英文授课专业表，奖学金按对应项目截止日办理。"
             }
           ],
           "source": {
@@ -72736,7 +73197,18 @@
         },
         {
           "name": "数学与交叉科学研究中心（教育部非线性期望前沿科学中心）",
-          "windows": [],
+          "windows": [
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
           "source": {
             "title": "山东大学2027年博士研究生招生专业目录查询",
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
@@ -72966,6 +73438,25 @@
             "url": "https://sduyjs.sdu.edu.cn/yjszs/plugins/zs/bszs/zsxxfb/index"
           },
           "code": "999"
+        },
+        {
+          "name": "文化遗产研究院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课自费申请",
+              "source": {
+                "title": "山东大学2027年国际学生（博士）招生简章",
+                "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+              },
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "适用专业见校方简章的中文授课专业表，奖学金按对应项目截止日办理。"
+            }
+          ],
+          "source": {
+            "title": "山东大学2027年国际学生（博士）招生简章",
+            "url": "https://www.istudy.sdu.edu.cn/info/1282/4051.htm"
+          }
         }
       ]
     },
@@ -85927,6 +86418,61 @@
           },
           "kind": "review",
           "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+        },
+        {
+          "label": "来华留学博士网上申请及缴费",
+          "source": {
+            "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+            "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+            "publishedAt": "2026-10-16"
+          },
+          "start": "2026-11-01",
+          "end": "2027-06-15",
+          "note": "在北京科技大学国际学生申请系统提交并支付 600 元。"
+        },
+        {
+          "label": "来华留学博士中国政府奖学金 B 类高水平研究生项目申请",
+          "source": {
+            "title": "北京科技大学2027年中国政府奖学金高水平研究生项目报名通知",
+            "url": "https://isc.ustb.edu.cn/tz/b0b4962559344f1c89e88ebffdd5b5b9.htm",
+            "publishedAt": "2026-10-28"
+          },
+          "start": "2026-11-01",
+          "end": "2027-03-10",
+          "note": "须在国家留学基金委和学校两个系统填报，并提前联系导师。申请按本年度专项通知办理。"
+        },
+        {
+          "label": "来华留学博士鼎新奖学金申请",
+          "source": {
+            "title": "北京科技大学2027年鼎新奖学金报名通知",
+            "url": "https://isc.ustb.edu.cn/tz/a888ec9a007048f49a68d2607c63b6a0.htm",
+            "publishedAt": "2026-10-28"
+          },
+          "start": "2026-11-01",
+          "end": "2027-04-30"
+        },
+        {
+          "label": "来华留学博士网上提交申请材料",
+          "source": {
+            "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+            "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+            "publishedAt": "2026-10-16"
+          },
+          "start": "2026-11-01",
+          "end": "2027-06-15",
+          "kind": "materials",
+          "note": "网上提交包括 1,500 字以上个人陈述及研究计划等材料。奖学金按各项目日程办理。"
+        },
+        {
+          "label": "来华留学博士录取结果及通知书",
+          "source": {
+            "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+            "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+            "publishedAt": "2026-10-16"
+          },
+          "kind": "review",
+          "note": "校方安排 2027 年 6 月底公布录取名单，7 月发送电子录取通知书。",
+          "tentative": true
         }
       ],
       "departments": [
@@ -85977,6 +86523,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为安全科学与工程、矿业工程、力学（工学）。"
             }
           ],
           "source": {
@@ -86032,6 +86600,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为土木工程。"
             }
           ],
           "source": {
@@ -86087,6 +86677,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为环境科学与工程、动力工程及工程热物理。"
             }
           ],
           "source": {
@@ -86142,6 +86754,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为冶金工程、储能化学与物理。"
             }
           ],
           "source": {
@@ -86197,6 +86831,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为材料科学与工程、纳米科学与工程。"
             }
           ],
           "source": {
@@ -86252,6 +86908,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为机械工程、物流工程。"
             }
           ],
           "source": {
@@ -86307,6 +86985,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为控制科学与工程、仪器科学与技术。"
             }
           ],
           "source": {
@@ -86362,6 +87062,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为人工智能科学与工程。"
             }
           ],
           "source": {
@@ -86417,6 +87139,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为计算机科学与技术、信息与通信工程。"
             }
           ],
           "source": {
@@ -86472,6 +87216,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为物理学、应用数学与工程科学、力学（理学）。"
             }
           ],
           "source": {
@@ -86527,6 +87293,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为化学。"
             }
           ],
           "source": {
@@ -86582,6 +87370,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为工商管理学、管理科学与工程。"
             }
           ],
           "source": {
@@ -86637,6 +87447,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为马克思主义理论。"
             }
           ],
           "source": {
@@ -86692,6 +87524,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为外国语言文学。"
             }
           ],
           "source": {
@@ -87077,6 +87931,28 @@
               },
               "kind": "review",
               "note": "初试为材料评议，复试为综合考核，具体安排以报考培养单位的招生办法为准。"
+            },
+            {
+              "label": "来华留学博士校级网上申请及缴费时段",
+              "source": {
+                "title": "北京科技大学2027年国际学生研究生申请方式及申请材料",
+                "url": "https://isc.ustb.edu.cn/bmsq/04a1f5c14a474d95a6a6d780e6978e95.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "start": "2026-11-01",
+              "end": "2027-06-15",
+              "kind": "system",
+              "note": "奖学金申请截止日见校级各专项通知。"
+            },
+            {
+              "label": "来华留学博士招生专业目录",
+              "source": {
+                "title": "北京科技大学2027年国际博士研究生专业目录",
+                "url": "https://isc.ustb.edu.cn/bmsq/a4becbd5bfc34703bd2bb5fe2fe0cc15.htm",
+                "publishedAt": "2026-10-16"
+              },
+              "kind": "system",
+              "note": "目录专业为科学技术史。"
             }
           ],
           "source": {
