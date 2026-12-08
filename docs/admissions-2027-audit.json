@@ -11,7 +11,7 @@
     "schoolsWithCurrentDates": 304,
     "schoolsWithOfficialCandidates": 311,
     "currentListedDepartments": 3657,
-    "currentDepartmentsWithDates": 3415,
+    "currentDepartmentsWithDates": 3419,
     "confirmedRegistrationDeadlines": 3826,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
@@ -1092,11 +1092,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10542",
         "departmentCount": 20
       },
-      "siteCandidates": 3,
-      "sitesChecked": 13,
-      "verifiedSchoolTimeItems": 7,
+      "siteCandidates": 7,
+      "sitesChecked": 20,
+      "verifiedSchoolTimeItems": 12,
       "verifiedCurrentDepartments": 1,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368396.dhtml",
         "pagesChecked": 3
@@ -1104,8 +1104,13 @@
       "candidateSourceUrls": [
         "http://wdy.hunnu.edu.cn/info/1058/9633.htm",
         "https://yjsy.hunnu.edu.cn/info/1027/16309.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://wdy.hunnu.edu.cn/info/1058/9897.htm",
+        "https://yjsy.hunnu.edu.cn/__local/B/18/C6/83CC17A4B3212FBD7B2B7E3583A_66A0D56E_1A3689.pdf",
+        "https://yjsy.hunnu.edu.cn/info/1028/16375.htm",
+        "https://yjsy.hunnu.edu.cn/info/1083/16465.htm"
+      ],
+      "reviewNote": "核对院通〔2026〕63号，确认 2026 年底硕博连读选拔占 2027 年招生计划。物理与电子科学学院材料截止为 12 月 14 日 17:00，12 月 17 日考试场次与校级 12 月 15 日前完成考试的要求有出入。校级直博名单附件确认物理学直博。"
     },
     {
       "slug": "cn-59",
@@ -4792,11 +4797,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10143",
         "departmentCount": 4
       },
-      "siteCandidates": 7,
-      "sitesChecked": 16,
+      "siteCandidates": 8,
+      "sitesChecked": 33,
       "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 3,
-      "departmentsWithDates": 0,
+      "departmentsWithDates": 3,
       "candidateSourceUrls": [
         "https://yjs.sau.edu.cn/info/1021/2121.htm",
         "https://yjs.sau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2130022187&wbfileid=18217976",
@@ -4804,13 +4809,14 @@
         "https://yz.chsi.com.cn/tm/",
         "https://bwc.sau.edu.cn/dkjjxy/info/1022/1194.htm",
         "https://cee.sau.edu.cn/info/1048/1821.htm",
-        "https://fae.sau.edu.cn/info/1036/1662.htm"
+        "https://fae.sau.edu.cn/info/1036/1662.htm",
+        "https://cee.sau.edu.cn/info/1048/1826.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368035.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "以校级推免通知中的学院代码和院系原文交叉确认航空宇航、能源与环境、低空经济三个本科直博招生院系。录入三个学院的直博申请材料和公示要求。首批综合考核时间见校级通知。普通招考和硕博连读完整目录及各学院独立场次待核实。"
+      "reviewNote": "以校级推免通知中的学院代码和院系原文交叉确认航空宇航、能源与环境、低空经济三个本科直博招生院系。录入三个学院的直博申请材料和公示要求。首批综合考核时间见校级通知。普通招考和硕博连读完整目录及各学院独立场次待核实。 校级通知确认直博材料于 9 月 15 日起可提交，并与三所学院细则交叉核实。能源与环境学院 9 月 22 日公布含 3 名博士申请者的首批面试名单。"
     },
     {
       "slug": "cn-211",
