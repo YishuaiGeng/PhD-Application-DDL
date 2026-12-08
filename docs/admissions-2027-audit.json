@@ -880,8 +880,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10613",
         "departmentCount": 25
       },
-      "siteCandidates": 24,
-      "sitesChecked": 31,
+      "siteCandidates": 25,
+      "sitesChecked": 32,
       "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 26,
       "departmentsWithDates": 26,
@@ -913,7 +913,8 @@
         "https://yz.swjtu.edu.cn/vatuu/WebAction?setAction=newsDetail&viewType=web&newsId=C86D9AE7D22C84A9",
         "https://yz.swjtu.edu.cn/vatuu/WebAction?setAction=newsDetail&viewType=web&newsId=D426CA49619157FE",
         "https://zzxy.swjtu.edu.cn/info/1067/24521.htm",
-        "https://sfl.swjtu.edu.cn/info/1271/40855.htm"
+        "https://sfl.swjtu.edu.cn/info/1271/40855.htm",
+        "https://clxy.swjtu.edu.cn/info/1110/33006.htm"
       ]
     },
     {
@@ -5830,8 +5831,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10590",
         "departmentCount": 25
       },
-      "siteCandidates": 25,
-      "sitesChecked": 36,
+      "siteCandidates": 26,
+      "sitesChecked": 37,
       "verifiedSchoolTimeItems": 1,
       "verifiedCurrentDepartments": 19,
       "departmentsWithDates": 19,
@@ -5860,7 +5861,8 @@
         "https://yz.szu.edu.cn/info/1042/15256.htm",
         "https://yz.szu.edu.cn/info/1042/15276.htm",
         "https://yz.chsi.com.cn/tm/",
-        "https://yz.szu.edu.cn/info/1041/15226.htm"
+        "https://yz.szu.edu.cn/info/1041/15226.htm",
+        "https://med.szu.edu.cn/yjspy/zsgz/bsyjszsjz/content_12024"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368417.dhtml",
@@ -6892,8 +6894,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10704",
         "departmentCount": 12
       },
-      "siteCandidates": 12,
-      "sitesChecked": 24,
+      "siteCandidates": 13,
+      "sitesChecked": 25,
       "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 12,
       "departmentsWithDates": 8,
@@ -6909,7 +6911,8 @@
         "http://nyxy.xust.edu.cn/info/1207/10081.htm",
         "http://txxy.xust.edu.cn/1795052351.html",
         "https://marx.xust.edu.cn/info/1002/7478.htm",
-        "https://marx.xust.edu.cn/info/1005/7473.htm"
+        "https://marx.xust.edu.cn/info/1005/7473.htm",
+        "https://nyxy.xust.edu.cn/info/1207/10084.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368560.dhtml",
@@ -7795,19 +7798,23 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10212",
         "departmentCount": 17
       },
-      "siteCandidates": 2,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 5,
+      "siteCandidates": 5,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 17,
       "departmentsWithDates": 17,
       "candidateSourceUrls": [
         "https://yjsy.hlju.edu.cn/info/1007/10282.htm",
-        "https://yjsy.hlju.edu.cn/__local/C/B7/C8/E2022F986F68C2EC02882587CE2_F98953FB_103973.pdf"
+        "https://yjsy.hlju.edu.cn/__local/C/B7/C8/E2022F986F68C2EC02882587CE2_F98953FB_103973.pdf",
+        "https://yjsy.hlju.edu.cn/info/1008/10293.htm",
+        "https://yjsy.hlju.edu.cn/info/1008/10294.htm",
+        "https://yjsy.hlju.edu.cn/info/1008/10297.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368090.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "核实首批外语考试、成绩复核、复试陆续开始和成绩公示时点。第二轮和普通招考预计 2027 年 3 月启动。"
     },
     {
       "slug": "cn-422",
@@ -8419,9 +8426,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10463",
         "departmentCount": 5
       },
-      "siteCandidates": 3,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 2,
+      "siteCandidates": 14,
+      "sitesChecked": 22,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 5,
       "departmentsWithDates": 5,
       "chsiProfile": {
@@ -8430,8 +8437,21 @@
       },
       "candidateSourceUrls": [
         "https://yjszs.haut.edu.cn/info/1064/9125.htm",
-        "https://yjszs.haut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1396336587&wbfileid=54285B33DC737CA19F87107F629AC89B"
-      ]
+        "https://yjszs.haut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1396336587&wbfileid=54285B33DC737CA19F87107F629AC89B",
+        "https://computer.haut.edu.cn/info/1008/34132.htm",
+        "https://hxhgyhjxy.haut.edu.cn/info/1064/30617.htm",
+        "https://hxhgyhjxy.haut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1373727481&wbfileid=F45446723EEE381B52A32ABDABFFFBE4",
+        "https://jdxy.haut.edu.cn/info/1072/41040.htm",
+        "https://lysp.haut.edu.cn/__local/7/8E/50/7D81464B183C33A28721B23B46A_D7504ADA_31B35.pdf",
+        "https://lysp.haut.edu.cn/info/1956/42788.htm",
+        "https://lysp.haut.edu.cn/info/1956/44318.htm",
+        "https://tj.haut.edu.cn/__local/9/8E/E0/EED24C99EC96EFE109F93F9793A_EED28156_32C12.pdf",
+        "https://tj.haut.edu.cn/info/1092/22863.htm",
+        "https://yjszs.haut.edu.cn/info/1114/9025.htm",
+        "https://yjszs.haut.edu.cn/info/1124/9015.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ],
+      "reviewNote": "按校级章程确认 5 个直博学院并录入研招网填报。核对 4 个学院的细则，补录粮油食品学院硕博连读材料安排。化学化工学院复试细则附件需验证码，独立日期待核实。"
     },
     {
       "slug": "cn-468",
