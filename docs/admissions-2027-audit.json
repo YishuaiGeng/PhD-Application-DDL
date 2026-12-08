@@ -10,8 +10,8 @@
     "schoolsWithCurrentRecords": 321,
     "schoolsWithCurrentDates": 318,
     "schoolsWithOfficialCandidates": 324,
-    "currentListedDepartments": 3779,
-    "currentDepartmentsWithDates": 3526,
+    "currentListedDepartments": 3780,
+    "currentDepartmentsWithDates": 3527,
     "confirmedRegistrationDeadlines": 4086,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
@@ -69,9 +69,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10001",
         "departmentCount": 65
       },
-      "siteCandidates": 40,
-      "sitesChecked": 66,
-      "verifiedSchoolTimeItems": 16,
+      "siteCandidates": 43,
+      "sitesChecked": 70,
+      "verifiedSchoolTimeItems": 24,
       "verifiedCurrentDepartments": 41,
       "departmentsWithDates": 41,
       "chsiProfile": {
@@ -118,9 +118,12 @@
         "https://admission.pku.edu.cn/docs/20261106140719031735.pdf",
         "https://admission.pku.edu.cn/docs/20261110094424098944.pdf",
         "https://admission.pku.edu.cn/zsxx/gatzs/gatzyml/2027/bs/zsml_bs_got.html",
-        "https://admission.pkusz.edu.cn/info/1025/1400.htm"
+        "https://admission.pkusz.edu.cn/info/1025/1400.htm",
+        "https://admission.pku.edu.cn/docs/20261023112449701207.pdf",
+        "https://admission.pku.edu.cn/zsxx/lxszs/lxszyml/2027/bs/zsml_bs_lxs_cn.html",
+        "https://admission.pku.edu.cn/zsxx/lxszs/lxszyml/2027/bs/zsml_bs_lxs_en.html"
       ],
-      "reviewNote": "依据 16 个院系独立简章补录报名和材料截止，单独核实法学院、历史学系、新闻与传播学院、先进制造与机器人学院及新媒体研究院的提前网报截止。软件与微电子学院按项目列出材料寄达日期和有明示的时刻。 补录前沿交叉学科研究院与北京脑所联培直博。院方和研究所公布的校内网报最后时刻不一致，采用北大院方公告的 9 月 8 日 10:00，并注明研究所原文。 依校本部当年博士专业目录确认41个招生院系，其中38个同时见推免直博目录，补录校本部推免与申请考核流程。新增历史学系和新闻与传播学院具体复试时点、法学院非全日制法律博士及深圳研究生院两个联培项目时间。医学部另有独立招生记录。 补核前沿交叉学科研究院医学+X项目的报名、缴费和纸质材料送达时限，及复试预告和公示规则。 补录哲学系尼山儒学研究博士专项的网报和考核要求，报名时间沿用本系申请考核时段。 按校本部正式港澳台博士目录复核 39 个招生单位。深圳研究生院独立说明中的 7 个培养学院及依托校本部招生的专业在单位 047 下标注。"
+      "reviewNote": "依据 16 个院系独立简章补录报名和材料截止，单独核实法学院、历史学系、新闻与传播学院、先进制造与机器人学院及新媒体研究院的提前网报截止。软件与微电子学院按项目列出材料寄达日期和有明示的时刻。 补录前沿交叉学科研究院与北京脑所联培直博。院方和研究所公布的校内网报最后时刻不一致，采用北大院方公告的 9 月 8 日 10:00，并注明研究所原文。 依校本部当年博士专业目录确认41个招生院系，其中38个同时见推免直博目录，补录校本部推免与申请考核流程。新增历史学系和新闻与传播学院具体复试时点、法学院非全日制法律博士及深圳研究生院两个联培项目时间。医学部另有独立招生记录。 补核前沿交叉学科研究院医学+X项目的报名、缴费和纸质材料送达时限，及复试预告和公示规则。 补录哲学系尼山儒学研究博士专项的网报和考核要求，报名时间沿用本系申请考核时段。 按校本部正式港澳台博士目录复核 39 个招生单位。深圳研究生院独立说明中的 7 个培养学院及依托校本部招生的专业在单位 047 下标注。 按来华留学博士中文授课与英文授课目录核对 39 个和 20 个招生单位，合并后为 40 个。补录网报、申请费、申请及拟录取材料、公示与复试预告。"
     },
     {
       "slug": "cn-32",
@@ -11531,9 +11534,9 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 16,
-      "sitesChecked": 76,
-      "verifiedSchoolTimeItems": 8,
+      "siteCandidates": 18,
+      "sitesChecked": 78,
+      "verifiedSchoolTimeItems": 14,
       "verifiedCurrentDepartments": 21,
       "departmentsWithDates": 19,
       "chsiProfile": {
@@ -11555,9 +11558,11 @@
         "https://www.pkuph.cn/jyjx_jxxw_info/29963.html",
         "https://www.pkuszh.com.cn/xsb_jx_jxdt/010064200009823.html",
         "https://yjsy.bjmu.edu.cn/docs/2026-11/eac93734573d4e3c8108c11fd1675b46.pdf",
-        "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/e2a72415f6ff4957a75311a85ac6a128.htm"
+        "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/e2a72415f6ff4957a75311a85ac6a128.htm",
+        "https://yjsy.bjmu.edu.cn/docs/2026-11/5ef72b16144d436ea54ab56059ad5518.pdf",
+        "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/751eb3bf442c446c95a9b3fa55cae60a.htm"
       ],
-      "reviewNote": "复核多家临床医学院及研究院的申请考核细则，新增院系纸质材料、电子材料与预计复试时段。按原文区分接收和提交要求，第二临床医学院的网报按院方明确引用的医学部简章计。 按医学部港澳台博士专业目录复核 9 个招生单位，补录校级及院系网报、缴费、材料、复试和拟录取公示时限。"
+      "reviewNote": "复核多家临床医学院及研究院的申请考核细则，新增院系纸质材料、电子材料与预计复试时段。按原文区分接收和提交要求，第二临床医学院的网报按院方明确引用的医学部简章计。 按医学部港澳台博士专业目录复核 9 个招生单位，补录校级及院系网报、缴费、材料、复试和拟录取公示时限。 按独立招生简章和中文授课博士专业目录确认 6 个国际学生招生单位，并补录日期和缴费、复试要求。"
     },
     {
       "slug": "cn-1218",
@@ -11692,11 +11697,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=14430",
         "departmentCount": 138
       },
-      "siteCandidates": 200,
-      "sitesChecked": 530,
-      "verifiedSchoolTimeItems": 11,
-      "verifiedCurrentDepartments": 139,
-      "departmentsWithDates": 139,
+      "siteCandidates": 204,
+      "sitesChecked": 536,
+      "verifiedSchoolTimeItems": 17,
+      "verifiedCurrentDepartments": 140,
+      "departmentsWithDates": 140,
       "candidateSourceUrls": [
         "https://www.ucas.edu.cn/tz/20b48af22ed54c7cb18fe3da7a01b4b9.htm",
         "https://admission.ucas.ac.cn/ShowArticle/Article/1beb211c-ea0d-4c97-b5ce-61efa7addfcd/1ce07edb-44cc-4973-a974-a5b84626e5e5",
@@ -11897,13 +11902,17 @@
         "https://www.ynao.cas.cn/yjsjy/jydt/zs/202612/t20261206_8321862.html",
         "http://www.sioc.ac.cn/zs/202610/t20261019_8293685.html",
         "http://www.sioc.ac.cn/zs/202611/t20261130_8317934.html",
-        "https://www.kiz.ac.cn/yjsjy/zsgz/bszs/202611/t20261117_8310173.html"
+        "https://www.kiz.ac.cn/yjsjy/zsgz/bszs/202611/t20261117_8310173.html",
+        "https://english.ucas.ac.cn/index.php/admission/international-students/deadline",
+        "https://english.ucas.ac.cn/index.php/admission/international-students/notice/6821-call-for-2027-master-s-doctoral-degree-programs-for-international-students",
+        "https://english.ucas.ac.cn/index.php/admission/international-students/notice/6830-list-of-majors-for-ucas-2027-master-s-doctoral-programs-for-international-students",
+        "https://english.ucas.ac.cn/index.php/admission/international-students/notice/6830-list-of-majors-for-ucas-2027-master-s-doctoral-programs-for-international-students?task=down&fid=GD%252Bya5kZMIF9YdMDv9b7FQ%253D%253D"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367929.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "对照国科大全部 7 页 2027 年博士招生目录和 6 页直博目录，分别核实 139 和 120 个培养单位。补录 84 个单位的校级秋季网报系统开放时段和 119 个单位的直博全国志愿时段。单位提前截止以本单位公告为准。另核实云南天文台等 6 个单位的秋季报名及相关材料要求，以及电子电气与通信工程学院春季转博考核。 核实上海有机化学研究所春季硕博连读转博网报、书面材料及拟录取公示起止日。 核实昆明动物研究所春季入学硕博连读转博拟录取名单公布日期。"
+      "reviewNote": "对照国科大全部 7 页 2027 年博士招生目录和 6 页直博目录，分别核实 139 和 120 个培养单位。补录 84 个单位的校级秋季网报系统开放时段和 119 个单位的直博全国志愿时段。单位提前截止以本单位公告为准。另核实云南天文台等 6 个单位的秋季报名及相关材料要求，以及电子电气与通信工程学院春季转博考核。 核实上海有机化学研究所春季硕博连读转博网报、书面材料及拟录取公示起止日。 核实昆明动物研究所春季入学硕博连读转博拟录取名单公布日期。 逐页核对国际学生博士目录的培养单位栏，确认 82 个招生单位，其中长春应用化学研究所依据当年国际学生目录新增。补录国际学生申请、材料、缴费、奖学金截止和入学考核。"
     },
     {
       "slug": "cn-3151",
