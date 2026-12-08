@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 304,
     "schoolsWithOfficialCandidates": 311,
     "currentListedDepartments": 3657,
-    "currentDepartmentsWithDates": 3407,
-    "confirmedRegistrationDeadlines": 3813,
+    "currentDepartmentsWithDates": 3413,
+    "confirmedRegistrationDeadlines": 3815,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -705,11 +705,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10006",
         "departmentCount": 31
       },
-      "siteCandidates": 46,
-      "sitesChecked": 206,
+      "siteCandidates": 52,
+      "sitesChecked": 219,
       "verifiedSchoolTimeItems": 2,
       "verifiedCurrentDepartments": 32,
-      "departmentsWithDates": 22,
+      "departmentsWithDates": 23,
       "candidateSourceUrls": [
         "https://yzb.buaa.edu.cn/info/1036/3677.htm",
         "https://iai.buaa.edu.cn/info/1168/2032.htm",
@@ -756,7 +756,13 @@
         "https://sem.buaa.edu.cn/__local/C/48/05/77A5DC622D32E81579425E26F2A_5F478365_22D08.pdf",
         "https://sem.buaa.edu.cn/__local/F/05/C7/29D4714CD341C335CB7B46C35E5_FDB77EF4_16163.pdf",
         "https://sem.buaa.edu.cn/info/1095/23232.htm",
-        "https://sem.buaa.edu.cn/info/1095/23233.htm"
+        "https://sem.buaa.edu.cn/info/1095/23233.htm",
+        "https://ase.buaa.edu.cn/info/1135/7320.htm",
+        "https://ase.buaa.edu.cn/info/1135/7321.htm",
+        "https://ase.buaa.edu.cn/info/1135/7323.htm",
+        "https://ase.buaa.edu.cn/info/1135/7324.htm",
+        "https://ase.buaa.edu.cn/info/1135/7325.htm",
+        "https://ase.buaa.edu.cn/info/1135/7326.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367883.dhtml",
@@ -776,7 +782,7 @@
           }
         ]
       },
-      "reviewNote": "复查北航 12 月 6 日校级汇总及院系原文，补齐大科学装置研究院本科直博复试确认、报到、开考和公示，以及网络空间安全学院考核名单预计公布、纸质材料和缴费要求。材料科学与工程学院方案已公布，报名和考核日待学院通知。"
+      "reviewNote": "复查北航 12 月 6 日校级汇总及院系原文，补齐大科学装置研究院本科直博复试确认、报到、开考和公示，以及网络空间安全学院考核名单预计公布、纸质材料和缴费要求。材料科学与工程学院方案已公布，报名和考核日待学院通知。 补录航空科学与工程学院本科直博电子材料、志愿、缴费、笔试面试和拟录取公示的时间。"
     },
     {
       "slug": "cn-48",
@@ -1299,21 +1305,23 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10358",
         "departmentCount": 32
       },
-      "siteCandidates": 4,
-      "sitesChecked": 16,
+      "siteCandidates": 5,
+      "sitesChecked": 19,
       "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 19,
-      "departmentsWithDates": 10,
+      "departmentsWithDates": 11,
       "candidateSourceUrls": [
         "https://yz.ustc.edu.cn/article/2862/177?num=-1",
         "https://www.eitech.edu.cn/2026/0717/c457a6518/page.htm",
         "https://www.eitech.edu.cn/2026/0831/c457a9443/page.htm",
-        "https://yz.ustc.edu.cn/column/177?sourceType=0&navigationId=143&num=1"
+        "https://yz.ustc.edu.cn/column/177?sourceType=0&navigationId=143&num=1",
+        "http://bme.ustc.edu.cn/2026/0902/c28110a751858/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368237.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "核验生物医学工程学院代码 916 的校内直博预报名、材料上传截止和拟定面试日。"
     },
     {
       "slug": "cn-67",
@@ -2754,11 +2762,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10319",
         "departmentCount": 23
       },
-      "siteCandidates": 18,
-      "sitesChecked": 23,
+      "siteCandidates": 33,
+      "sitesChecked": 39,
       "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 27,
-      "departmentsWithDates": 2,
+      "departmentsWithDates": 6,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368202.dhtml",
         "pagesChecked": 3
@@ -2781,9 +2789,24 @@
         "https://xlxy.njnu.edu.cn/info/1161/100901.htm",
         "https://xlxy.njnu.edu.cn/info/1161/101201.htm",
         "https://yjszs.njnu.edu.cn/info/1019/17752.htm",
-        "https://yz.njnu.edu.cn/pages/bszsml/bszsml_zsjz.jsp?nd=2027"
+        "https://yz.njnu.edu.cn/pages/bszsml/bszsml_zsjz.jsp?nd=2027",
+        "http://ceai.njnu.edu.cn/info/1551/21271.htm",
+        "http://ceai.njnu.edu.cn/info/1551/21281.htm",
+        "http://dky.njnu.edu.cn/info/1057/22608.htm",
+        "http://dky.njnu.edu.cn/info/1057/22688.htm",
+        "http://env.njnu.edu.cn/info/1047/17373.htm",
+        "http://hky.njnu.edu.cn/info/1100/18420.htm",
+        "http://hky.njnu.edu.cn/info/1100/18700.htm",
+        "http://hy.njnu.edu.cn/info/1028/13773.htm",
+        "http://msxy.njnu.edu.cn/info/1049/10052.htm",
+        "http://sky.njnu.edu.cn/info/1029/36921.htm",
+        "http://spxy.njnu.edu.cn/info/1033/11882.htm",
+        "http://spxy.njnu.edu.cn/info/1033/11962.htm",
+        "http://spxy.njnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1932937869&wbfileid=C9AAB4772A96E728B97C62AC5E011607",
+        "http://tky.njnu.edu.cn/info/1097/12703.htm",
+        "http://tky.njnu.edu.cn/info/1097/12783.htm"
       ],
-      "reviewNote": "核对九个院系的普通招考、硕博连读细则或名单，商学院和心理学院的 11 月入围公示有明确日程。校方章程通知及招生系统中的章程链接本次均返回 412，校级报名与考核日期仍按转载标为待定。外国语学院硕博连读细则标题为 2027 年，正文两处引用 2026 年通知，适用年度仍待复核。"
+      "reviewNote": "核对九个院系的普通招考、硕博连读细则或名单，商学院和心理学院的 11 月入围公示有明确日程。校方章程通知及招生系统中的章程链接本次均返回 412，校级报名与考核日期仍按转载标为待定。外国语学院硕博连读细则标题为 2027 年，正文两处引用 2026 年通知，适用年度仍待复核。 补录化学与材料、体育、食品与制药和微生物改造实验室四个单位的硕博连读入围公示。补录五个普通招考单位的纸质及电子材料要求，以及各院系硕博连读考核要求。"
     },
     {
       "slug": "cn-116",
