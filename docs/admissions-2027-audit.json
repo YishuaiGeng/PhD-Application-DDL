@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 311,
     "currentListedDepartments": 3640,
     "currentDepartmentsWithDates": 3388,
-    "confirmedRegistrationDeadlines": 3794,
+    "confirmedRegistrationDeadlines": 3800,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -630,9 +630,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10002",
         "departmentCount": 37
       },
-      "siteCandidates": 51,
-      "sitesChecked": 70,
-      "verifiedSchoolTimeItems": 3,
+      "siteCandidates": 54,
+      "sitesChecked": 73,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 40,
       "departmentsWithDates": 40,
       "chsiProfile": {
@@ -690,9 +690,12 @@
         "https://ai.ruc.edu.cn/xwgg/xygg/20261116008.html",
         "https://pgs.ruc.edu.cn/info/1044/3673.htm",
         "https://pgs.ruc.edu.cn/info/1044/3674.htm",
-        "https://www.rmbs.ruc.edu.cn/xwzx/zsxx/be7c897b26524773a2653ccf9576bb10.htm"
+        "https://www.rmbs.ruc.edu.cn/xwzx/zsxx/be7c897b26524773a2653ccf9576bb10.htm",
+        "https://pgs.ruc.edu.cn/info/1055/3622.htm",
+        "https://pgs.ruc.edu.cn/info/1055/3643.htm",
+        "https://yz.chsi.com.cn/tm/"
       ],
-      "reviewNote": "复核信息学院电子信息专业博士的纸质材料与考核名单，高瓴人工智能学院非全日制电子信息博士、商学院会计和学术学位报名材料，以及马克思主义学院三项专项。 核对哲学院、化学与生命资源学院及社会学院学术学位和专业学位的电子材料截止、纸质材料核验及综合考核预告。"
+      "reviewNote": "复核信息学院电子信息专业博士的纸质材料与考核名单，高瓴人工智能学院非全日制电子信息博士、商学院会计和学术学位报名材料，以及马克思主义学院三项专项。 核对哲学院、化学与生命资源学院及社会学院学术学位和专业学位的电子材料截止、纸质材料核验及综合考核预告。 补录三个学院工程硕博士培养改革专项直博日程，并核对信息学院北汽联培的另行报名、上传材料和缴费时限。 信息学院专项为电子信息（085400）专业学位，与信息学院专业学位招生条目对应。"
     },
     {
       "slug": "cn-47",
@@ -3576,8 +3579,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10255",
         "departmentCount": 14
       },
-      "siteCandidates": 9,
-      "sitesChecked": 20,
+      "siteCandidates": 10,
+      "sitesChecked": 21,
       "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 14,
       "departmentsWithDates": 14,
@@ -3590,7 +3593,8 @@
         "http://cmse.dhu.edu.cn/2026/0813/c14327a379720/page.htm",
         "https://maths.dhu.edu.cn/2026/0811/c23088a379698/page.htm",
         "https://yjszs.dhu.edu.cn/2026/0729/c7127a379339/page.htm",
-        "https://yjszs.dhu.edu.cn/2026/1016/c7127a382572/page.htm"
+        "https://yjszs.dhu.edu.cn/2026/1016/c7127a382572/page.htm",
+        "https://maths.dhu.edu.cn/2026/0811/c23131a379698/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368133.dhtml",
@@ -3944,9 +3948,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10313",
         "departmentCount": 15
       },
-      "siteCandidates": 4,
-      "sitesChecked": 14,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 7,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "chsiProfile": {
@@ -3957,8 +3961,12 @@
         "https://yjs.xzhmu.edu.cn/__local/1/50/3C/79F5C39A251A5CADDCE5FF3FA07_9C1AFD15_2DF19.pdf",
         "https://yjs.xzhmu.edu.cn/info/1250/7225.htm",
         "https://yjs.xzhmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1964998066&wbfileid=F3E46D2CBE8BBCABDC51AE2C7C2824E6",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://yjs.xzhmu.edu.cn/__local/D/85/D7/6DD0FADC57F403F5B2C83370C91_10399408_C8DF.pdf",
+        "https://yjs.xzhmu.edu.cn/info/1250/7247.htm",
+        "https://yjs.xzhmu.edu.cn/info/1293/7282.htm"
+      ],
+      "reviewNote": "官方本科直博专业目录可读取，仅列 106 麻醉学院的麻醉医学。补录校级推免公示期，附件暂未核实具体直博拟录取条目。在职医学博士外语公告的标题与正文年份冲突，考试时间待校方更正。"
     },
     {
       "slug": "cn-159",
@@ -4216,8 +4224,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10298",
         "departmentCount": 16
       },
-      "siteCandidates": 6,
-      "sitesChecked": 15,
+      "siteCandidates": 7,
+      "sitesChecked": 16,
       "verifiedSchoolTimeItems": 13,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
@@ -4231,9 +4239,10 @@
         "https://yz.chsi.com.cn/tm/",
         "http://yz.njfu.edu.cn//tzgg/20260630/i360674.html",
         "http://yz.njfu.edu.cn//bszs/20260917/i364313.html",
-        "http://yz.njfu.edu.cn//tzgg/20261207/i368714.html"
+        "http://yz.njfu.edu.cn//tzgg/20261207/i368714.html",
+        "https://yzbm.njfu.edu.cn/zsml/bszsml/index/2027"
       ],
-      "reviewNote": "补录 12 月 7 日第二批硕博连读选拔通知中的考生申请、院系考核和院系报送时限，以及第一批拟录取公示。各院系的独立日期与第二批招生院系名单待核实。"
+      "reviewNote": "补录 12 月 7 日第二批硕博连读选拔通知中的考生申请、院系考核和院系报送时限，以及第一批拟录取公示。各院系的独立日期与第二批招生院系名单待核实。 学校博士报名系统的 2027 年专业目录页面显示尚未开放。第一批拟录取公告已到期，当前网页未提供名单附件，第一批及第二批实际招生单位待核实。"
     },
     {
       "slug": "cn-170",
@@ -5893,9 +5902,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11845",
         "departmentCount": 17
       },
-      "siteCandidates": 3,
-      "sitesChecked": 13,
-      "verifiedSchoolTimeItems": 3,
+      "siteCandidates": 4,
+      "sitesChecked": 15,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "chsiProfile": {
@@ -5905,8 +5914,10 @@
       "candidateSourceUrls": [
         "https://yz.chsi.com.cn/tm/",
         "https://yzw.gdut.edu.cn/info/1018/3856.htm",
-        "https://yzw.gdut.edu.cn/info/1018/3871.htm"
-      ]
+        "https://yzw.gdut.edu.cn/info/1018/3871.htm",
+        "https://yzw.gdut.edu.cn/guangdonggongyedaxue2027niantuimianshengniluqumingdan.pdf"
+      ],
+      "reviewNote": "按拟录取名单的录取层次列核对管理学院的两个拟录取直博专业。"
     },
     {
       "slug": "cn-287",
@@ -6082,9 +6093,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10570",
         "departmentCount": 1
       },
-      "siteCandidates": 5,
-      "sitesChecked": 18,
-      "verifiedSchoolTimeItems": 7,
+      "siteCandidates": 6,
+      "sitesChecked": 19,
+      "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "candidateSourceUrls": [
@@ -6092,7 +6103,8 @@
         "https://www.gzlab.ac.cn/recruit/52.html",
         "https://yjs.gzhmu.edu.cn/info/1003/39532.htm",
         "https://yz.chsi.com.cn/tm/",
-        "https://yjs.gzhmu.edu.cn/info/1003/44592.htm"
+        "https://yjs.gzhmu.edu.cn/info/1003/44592.htm",
+        "https://yjs.gzhmu.edu.cn/info/1003/42252.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368419.dhtml",
@@ -8798,9 +8810,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11065",
         "departmentCount": 13
       },
-      "siteCandidates": 3,
-      "sitesChecked": 36,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 4,
+      "sitesChecked": 37,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 11,
       "departmentsWithDates": 11,
       "chsiProfile": {
@@ -8810,7 +8822,8 @@
       "candidateSourceUrls": [
         "https://grad.qdu.edu.cn/info/1126/4584.htm",
         "https://grad.qdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1918568246&wbfileid=15311839",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://grad.qdu.edu.cn/info/1118/4645.htm"
       ],
       "reviewNote": "按 2027 年直博专业目录中标注可招收直博生的 11 个单位补录研招网全国志愿时段和学校复试录取阶段。第二阶段限经学校审核后仍有剩余计划的专业，具体场次见学院通知。"
     },
