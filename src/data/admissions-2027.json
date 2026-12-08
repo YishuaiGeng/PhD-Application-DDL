@@ -61677,39 +61677,61 @@
             {
               "label": "普通招考及硕博连读院系批次报名",
               "source": {
-                "title": "关于重庆大学2027年博士研究生网上报名的公告",
-                "url": "https://yz.cqu.edu.cn/news/2026-11/2613.html",
-                "publishedAt": "2026-11-27"
+                "title": "重庆大学国家（重庆）卓越工程师学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2620.html",
+                "publishedAt": "2026-11-30"
               },
-              "note": "学院按需要发布各批次报名通知。专项计划时间和要求见专项通知。"
+              "note": "电子信息（085400）及机械（085500）分批招生。具体时段见学院官网学生公告。"
             },
             {
               "label": "普通招考及硕博连读报名材料上传",
               "source": {
-                "title": "关于重庆大学2027年博士研究生网上报名的公告",
-                "url": "https://yz.cqu.edu.cn/news/2026-11/2613.html",
-                "publishedAt": "2026-11-27"
+                "title": "重庆大学国家（重庆）卓越工程师学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2620.html",
+                "publishedAt": "2026-11-30"
               },
               "kind": "materials",
-              "note": "依学院的报名时限，将基本材料与学术申请材料分别整理为 PDF，在报名系统上传。"
+              "note": "基本材料和学术申请材料分别整理为 PDF，在校内系统的学院批次内提交。"
             },
             {
               "label": "博士考核前报名费缴纳",
               "source": {
-                "title": "重庆大学2027年博士研究生招生章程及分学院专业目录",
-                "url": "https://yz.cqu.edu.cn/bszyml/2027/index.html"
+                "title": "重庆大学国家（重庆）卓越工程师学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2620.html",
+                "publishedAt": "2026-11-30"
               },
               "kind": "payment",
-              "note": "按章程在考核前缴纳 200 元，方式及时间见学院通知。"
+              "note": "考核前缴纳 200 元。"
             },
             {
-              "label": "博士院系分批考核",
+              "label": "博士综合面试",
               "source": {
-                "title": "重庆大学2027年博士研究生招生章程及分学院专业目录",
-                "url": "https://yz.cqu.edu.cn/bszyml/2027/index.html"
+                "title": "重庆大学国家（重庆）卓越工程师学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2620.html",
+                "publishedAt": "2026-11-30"
               },
               "kind": "review",
-              "note": "具体场次、地点与形式以报考院系公布为准。"
+              "note": "面试不少于 30 分钟，准备 10 分钟 PPT，具体场次见学院通知。"
+            },
+            {
+              "label": "博士综合考核期间体检报告提交",
+              "source": {
+                "title": "重庆大学国家（重庆）卓越工程师学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2620.html",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "materials",
+              "note": "综合考核期间按校方要求体检，将报告提交给学院。"
+            },
+            {
+              "label": "博士材料审核及总成绩公示",
+              "source": {
+                "title": "重庆大学国家（重庆）卓越工程师学院2027年博士研究生考核录取实施细则",
+                "url": "https://yz.cqu.edu.cn/news/2026-11/2620.html",
+                "publishedAt": "2026-11-30"
+              },
+              "kind": "review",
+              "note": "申请材料审核成绩或结果及总成绩经学校系统公示 3 天。"
             }
           ],
           "source": {
@@ -166941,7 +166963,71 @@
           "note": "考生须在学院规定时限内通过推免服务系统确认。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "计算机科学与工程学院",
+          "windows": [
+            {
+              "label": "本科直博研招网正式报名",
+              "source": {
+                "title": "天津理工大学计算机科学与工程学院2027年本科直博工作办法",
+                "url": "https://cs.tjut.edu.cn/info/1062/2975.htm",
+                "publishedAt": "2026-09-23"
+              },
+              "start": "2026-09-21",
+              "end": "2026-10-18",
+              "note": "在研招网推免服务系统填报。招生专业为计算机科学与技术（081200）和低空技术与工程（0812J1）。"
+            },
+            {
+              "label": "本科直博复试材料提交",
+              "source": {
+                "title": "天津理工大学计算机科学与工程学院2027年本科直博工作办法",
+                "url": "https://cs.tjut.edu.cn/info/1062/2975.htm",
+                "publishedAt": "2026-09-23"
+              },
+              "kind": "materials",
+              "note": "参加复试须提交报名信息、学历和成绩、专家推荐信等原件扫描件，具体清单见学院办法。"
+            },
+            {
+              "label": "本科直博线下综合复试",
+              "source": {
+                "title": "天津理工大学计算机科学与工程学院2027年本科直博工作办法",
+                "url": "https://cs.tjut.edu.cn/info/1062/2975.htm",
+                "publishedAt": "2026-09-23"
+              },
+              "start": "2026-09-28T09:00:00+08:00",
+              "end": "2026-09-28T12:00:00+08:00",
+              "kind": "review"
+            },
+            {
+              "label": "本科直博研招网待录取确认",
+              "source": {
+                "title": "天津理工大学计算机科学与工程学院2027年本科直博工作办法",
+                "url": "https://cs.tjut.edu.cn/info/1062/2975.htm",
+                "publishedAt": "2026-09-23"
+              },
+              "kind": "system",
+              "note": "收到通知后按学院规定时限在研招网推免服务系统中确认。"
+            },
+            {
+              "label": "本科直博拟录取公示",
+              "source": {
+                "title": "天津理工大学计算机科学与工程学院2027年本科直博工作办法",
+                "url": "https://cs.tjut.edu.cn/info/1062/2975.htm",
+                "publishedAt": "2026-09-23"
+              },
+              "kind": "review",
+              "note": "经学校审核通过后公示不少于 7 日。"
+            }
+          ],
+          "source": {
+            "title": "天津理工大学计算机科学与工程学院2027年本科直博工作办法",
+            "url": "https://cs.tjut.edu.cn/info/1062/2975.htm",
+            "publishedAt": "2026-09-23"
+          },
+          "code": "007"
+        }
+      ]
     },
     "cn-110": {
       "notice": {
@@ -174430,9 +174516,620 @@
           },
           "kind": "review",
           "note": "学院按通知组织线上或现场复试。"
+        },
+        {
+          "label": "直博研招网复试及待录取确认",
+          "source": {
+            "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+            "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+          },
+          "kind": "system",
+          "note": "按报考学院发出的通知，在推免服务系统内确认复试及待录取。"
+        },
+        {
+          "label": "学术学位直博招生专业目录",
+          "source": {
+            "title": "西南石油大学2027年学术学位直博生招生专业目录",
+            "url": "https://www.swpu.edu.cn/gs/info/1074/8420.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "kind": "system"
+        },
+        {
+          "label": "专业学位直博招生专业目录",
+          "source": {
+            "title": "西南石油大学2027年专业学位直博生招生专业目录",
+            "url": "https://www.swpu.edu.cn/gs/info/1074/8400.htm"
+          },
+          "kind": "system"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "石油与天然气工程学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校要求通过研招网推免服务系统填报。实际接收专业及院系安排见学校和各招生学院。",
+              "kind": "system"
+            },
+            {
+              "label": "直博申请材料提交报考学院",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "materials",
+              "note": "完成网上报名后提交申请材料，含直博个人陈述和专家推荐信。"
+            },
+            {
+              "label": "直博招生学院复试",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "review",
+              "note": "学院按通知组织线上或现场复试。"
+            },
+            {
+              "label": "直博研招网复试及待录取确认",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "system",
+              "note": "按报考学院发出的通知，在推免服务系统内确认复试及待录取。"
+            },
+            {
+              "label": "专业学位直博招生专业目录",
+              "source": {
+                "title": "西南石油大学2027年专业学位直博生招生专业目录",
+                "url": "https://www.swpu.edu.cn/gs/info/1074/8400.htm"
+              },
+              "kind": "system",
+              "note": "该学院同时列入学术学位和专业学位直博目录。"
+            }
+          ],
+          "source": {
+            "title": "西南石油大学2027年学术学位直博生招生专业目录",
+            "url": "https://www.swpu.edu.cn/gs/info/1074/8420.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "code": "001"
+        },
+        {
+          "name": "地球科学与技术学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校要求通过研招网推免服务系统填报。实际接收专业及院系安排见学校和各招生学院。",
+              "kind": "system"
+            },
+            {
+              "label": "直博申请材料提交报考学院",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "materials",
+              "note": "完成网上报名后提交申请材料，含直博个人陈述和专家推荐信。"
+            },
+            {
+              "label": "直博招生学院复试",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "review",
+              "note": "学院按通知组织线上或现场复试。"
+            },
+            {
+              "label": "直博研招网复试及待录取确认",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "system",
+              "note": "按报考学院发出的通知，在推免服务系统内确认复试及待录取。"
+            },
+            {
+              "label": "专业学位直博招生专业目录",
+              "source": {
+                "title": "西南石油大学2027年专业学位直博生招生专业目录",
+                "url": "https://www.swpu.edu.cn/gs/info/1074/8400.htm"
+              },
+              "kind": "system",
+              "note": "该学院同时列入学术学位和专业学位直博目录。"
+            }
+          ],
+          "source": {
+            "title": "西南石油大学2027年学术学位直博生招生专业目录",
+            "url": "https://www.swpu.edu.cn/gs/info/1074/8420.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "code": "002"
+        },
+        {
+          "name": "机电工程学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校要求通过研招网推免服务系统填报。实际接收专业及院系安排见学校和各招生学院。",
+              "kind": "system"
+            },
+            {
+              "label": "直博申请材料提交报考学院",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "materials",
+              "note": "完成网上报名后提交申请材料，含直博个人陈述和专家推荐信。"
+            },
+            {
+              "label": "直博招生学院复试",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "review",
+              "note": "学院按通知组织线上或现场复试。"
+            },
+            {
+              "label": "直博研招网复试及待录取确认",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "system",
+              "note": "按报考学院发出的通知，在推免服务系统内确认复试及待录取。"
+            },
+            {
+              "label": "专业学位直博招生专业目录",
+              "source": {
+                "title": "西南石油大学2027年专业学位直博生招生专业目录",
+                "url": "https://www.swpu.edu.cn/gs/info/1074/8400.htm"
+              },
+              "kind": "system",
+              "note": "该学院同时列入学术学位和专业学位直博目录。"
+            }
+          ],
+          "source": {
+            "title": "西南石油大学2027年学术学位直博生招生专业目录",
+            "url": "https://www.swpu.edu.cn/gs/info/1074/8420.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "code": "003"
+        },
+        {
+          "name": "化学化工学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校要求通过研招网推免服务系统填报。实际接收专业及院系安排见学校和各招生学院。",
+              "kind": "system"
+            },
+            {
+              "label": "直博申请材料提交报考学院",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "materials",
+              "note": "完成网上报名后提交申请材料，含直博个人陈述和专家推荐信。"
+            },
+            {
+              "label": "直博招生学院复试",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "review",
+              "note": "学院按通知组织线上或现场复试。"
+            },
+            {
+              "label": "直博研招网复试及待录取确认",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "system",
+              "note": "按报考学院发出的通知，在推免服务系统内确认复试及待录取。"
+            },
+            {
+              "label": "专业学位直博招生专业目录",
+              "source": {
+                "title": "西南石油大学2027年专业学位直博生招生专业目录",
+                "url": "https://www.swpu.edu.cn/gs/info/1074/8400.htm"
+              },
+              "kind": "system",
+              "note": "该学院同时列入学术学位和专业学位直博目录。"
+            }
+          ],
+          "source": {
+            "title": "西南石油大学2027年学术学位直博生招生专业目录",
+            "url": "https://www.swpu.edu.cn/gs/info/1074/8420.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "code": "004"
+        },
+        {
+          "name": "新能源与材料学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校要求通过研招网推免服务系统填报。实际接收专业及院系安排见学校和各招生学院。",
+              "kind": "system"
+            },
+            {
+              "label": "直博申请材料提交报考学院",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "materials",
+              "note": "完成网上报名后提交申请材料，含直博个人陈述和专家推荐信。"
+            },
+            {
+              "label": "直博招生学院复试",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "review",
+              "note": "学院按通知组织线上或现场复试。"
+            },
+            {
+              "label": "直博研招网复试及待录取确认",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "system",
+              "note": "按报考学院发出的通知，在推免服务系统内确认复试及待录取。"
+            }
+          ],
+          "source": {
+            "title": "西南石油大学2027年学术学位直博生招生专业目录",
+            "url": "https://www.swpu.edu.cn/gs/info/1074/8420.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "code": "005"
+        },
+        {
+          "name": "计算机与软件学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校要求通过研招网推免服务系统填报。实际接收专业及院系安排见学校和各招生学院。",
+              "kind": "system"
+            },
+            {
+              "label": "直博申请材料提交报考学院",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "materials",
+              "note": "完成网上报名后提交申请材料，含直博个人陈述和专家推荐信。"
+            },
+            {
+              "label": "直博招生学院复试",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "review",
+              "note": "学院按通知组织线上或现场复试。"
+            },
+            {
+              "label": "直博研招网复试及待录取确认",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "system",
+              "note": "按报考学院发出的通知，在推免服务系统内确认复试及待录取。"
+            }
+          ],
+          "source": {
+            "title": "西南石油大学2027年学术学位直博生招生专业目录",
+            "url": "https://www.swpu.edu.cn/gs/info/1074/8420.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "code": "006"
+        },
+        {
+          "name": "电气信息学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校要求通过研招网推免服务系统填报。实际接收专业及院系安排见学校和各招生学院。",
+              "kind": "system"
+            },
+            {
+              "label": "直博申请材料提交报考学院",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "materials",
+              "note": "完成网上报名后提交申请材料，含直博个人陈述和专家推荐信。"
+            },
+            {
+              "label": "直博招生学院复试",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "review",
+              "note": "学院按通知组织线上或现场复试。"
+            },
+            {
+              "label": "直博研招网复试及待录取确认",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "system",
+              "note": "按报考学院发出的通知，在推免服务系统内确认复试及待录取。"
+            }
+          ],
+          "source": {
+            "title": "西南石油大学2027年学术学位直博生招生专业目录",
+            "url": "https://www.swpu.edu.cn/gs/info/1074/8420.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "code": "007"
+        },
+        {
+          "name": "土木工程与测绘学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校要求通过研招网推免服务系统填报。实际接收专业及院系安排见学校和各招生学院。",
+              "kind": "system"
+            },
+            {
+              "label": "直博申请材料提交报考学院",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "materials",
+              "note": "完成网上报名后提交申请材料，含直博个人陈述和专家推荐信。"
+            },
+            {
+              "label": "直博招生学院复试",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "review",
+              "note": "学院按通知组织线上或现场复试。"
+            },
+            {
+              "label": "直博研招网复试及待录取确认",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "system",
+              "note": "按报考学院发出的通知，在推免服务系统内确认复试及待录取。"
+            },
+            {
+              "label": "专业学位直博招生专业目录",
+              "source": {
+                "title": "西南石油大学2027年专业学位直博生招生专业目录",
+                "url": "https://www.swpu.edu.cn/gs/info/1074/8400.htm"
+              },
+              "kind": "system",
+              "note": "该学院同时列入学术学位和专业学位直博目录。"
+            }
+          ],
+          "source": {
+            "title": "西南石油大学2027年学术学位直博生招生专业目录",
+            "url": "https://www.swpu.edu.cn/gs/info/1074/8420.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "code": "008"
+        },
+        {
+          "name": "理学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校要求通过研招网推免服务系统填报。实际接收专业及院系安排见学校和各招生学院。",
+              "kind": "system"
+            },
+            {
+              "label": "直博申请材料提交报考学院",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "materials",
+              "note": "完成网上报名后提交申请材料，含直博个人陈述和专家推荐信。"
+            },
+            {
+              "label": "直博招生学院复试",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "review",
+              "note": "学院按通知组织线上或现场复试。"
+            },
+            {
+              "label": "直博研招网复试及待录取确认",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "system",
+              "note": "按报考学院发出的通知，在推免服务系统内确认复试及待录取。"
+            }
+          ],
+          "source": {
+            "title": "西南石油大学2027年学术学位直博生招生专业目录",
+            "url": "https://www.swpu.edu.cn/gs/info/1074/8420.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "code": "009"
+        },
+        {
+          "name": "经济管理学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校要求通过研招网推免服务系统填报。实际接收专业及院系安排见学校和各招生学院。",
+              "kind": "system"
+            },
+            {
+              "label": "直博申请材料提交报考学院",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "materials",
+              "note": "完成网上报名后提交申请材料，含直博个人陈述和专家推荐信。"
+            },
+            {
+              "label": "直博招生学院复试",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "review",
+              "note": "学院按通知组织线上或现场复试。"
+            },
+            {
+              "label": "直博研招网复试及待录取确认",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "system",
+              "note": "按报考学院发出的通知，在推免服务系统内确认复试及待录取。"
+            }
+          ],
+          "source": {
+            "title": "西南石油大学2027年学术学位直博生招生专业目录",
+            "url": "https://www.swpu.edu.cn/gs/info/1074/8420.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "code": "010"
+        },
+        {
+          "name": "法学院",
+          "windows": [
+            {
+              "label": "直博志愿填报的全国系统时段",
+              "source": {
+                "title": "研招网 2027 年推免服务系统说明",
+                "url": "https://yz.chsi.com.cn/tm/"
+              },
+              "start": "2026-09-21T09:00:00+08:00",
+              "end": "2026-10-18",
+              "note": "学校要求通过研招网推免服务系统填报。实际接收专业及院系安排见学校和各招生学院。",
+              "kind": "system"
+            },
+            {
+              "label": "直博申请材料提交报考学院",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "materials",
+              "note": "完成网上报名后提交申请材料，含直博个人陈述和专家推荐信。"
+            },
+            {
+              "label": "直博招生学院复试",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "review",
+              "note": "学院按通知组织线上或现场复试。"
+            },
+            {
+              "label": "直博研招网复试及待录取确认",
+              "source": {
+                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+              },
+              "kind": "system",
+              "note": "按报考学院发出的通知，在推免服务系统内确认复试及待录取。"
+            }
+          ],
+          "source": {
+            "title": "西南石油大学2027年学术学位直博生招生专业目录",
+            "url": "https://www.swpu.edu.cn/gs/info/1074/8420.htm",
+            "publishedAt": "2026-09-15"
+          },
+          "code": "011"
+        }
+      ]
     },
     "cn-866": {
       "notice": {
