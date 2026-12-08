@@ -10,8 +10,8 @@
     "schoolsWithCurrentRecords": 308,
     "schoolsWithCurrentDates": 305,
     "schoolsWithOfficialCandidates": 312,
-    "currentListedDepartments": 3696,
-    "currentDepartmentsWithDates": 3454,
+    "currentListedDepartments": 3697,
+    "currentDepartmentsWithDates": 3455,
     "confirmedRegistrationDeadlines": 3933,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
@@ -1641,8 +1641,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10062",
         "departmentCount": 1
       },
-      "siteCandidates": 9,
-      "sitesChecked": 17,
+      "siteCandidates": 11,
+      "sitesChecked": 20,
       "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 27,
       "departmentsWithDates": 27,
@@ -1655,13 +1655,15 @@
         "https://gs.tmu.edu.cn/_upload/article/files/01/4b/04c28b0c4d66b14dd67d8090c62a/d9baa674-6109-49a5-aeb3-2be34309792d.pdf",
         "https://gs.tmu.edu.cn/_upload/article/files/9e/fb/3dad3e064fc1ad41eee5b2c21880/187b4acc-6520-4be0-8b63-00d2a5516fd5.pdf",
         "https://gs.tmu.edu.cn/_upload/article/files/f5/9c/11349c3f443ab129c5da551c8e3d/0a7ff74f-b86d-484c-9d24-46b2c70a0f32.pdf",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://gs.tmu.edu.cn/2026/1203/c3112a91349/page.htm",
+        "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367938.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "补录全日制硕博连读和申请考核复试公示、复试费精确时限及预计复试完成日。按直博目录的导师单位列将预报名、材料与后续考核节点对应至 15 个培养单位。"
+      "reviewNote": "补录全日制硕博连读和申请考核复试公示、复试费精确时限及预计复试完成日。按直博目录的导师单位列将预报名、材料与后续考核节点对应至 15 个培养单位。 按招生专业代码和导师核对复试名单与当年招生目录，确认 27 个单位均有入围者。按实际入围招生方式关联缴费、公示和预计复试完成日期。"
     },
     {
       "slug": "cn-79",
@@ -5590,11 +5592,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11482",
         "departmentCount": 9
       },
-      "siteCandidates": 11,
-      "sitesChecked": 30,
+      "siteCandidates": 13,
+      "sitesChecked": 32,
       "verifiedSchoolTimeItems": 3,
-      "verifiedCurrentDepartments": 4,
-      "departmentsWithDates": 4,
+      "verifiedCurrentDepartments": 5,
+      "departmentsWithDates": 5,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368206.dhtml",
         "pagesChecked": 3
@@ -5610,9 +5612,11 @@
         "https://jrxy.zufe.edu.cn/info/1075/13716.htm",
         "https://som.zufe.edu.cn/info/1043/18508.htm",
         "https://som.zufe.edu.cn/info/1395/18425.htm",
-        "https://som.zufe.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2055067670&wbfileid=18221333"
+        "https://som.zufe.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2055067670&wbfileid=18221333",
+        "https://zjacc.zufe.edu.cn/info/1348/18149.htm",
+        "https://zjacc.zufe.edu.cn/info/1348/18187.htm"
       ],
-      "reviewNote": "财政税务、金融、管理学院的拟录取公告和数据科学学院的直博招生专业直接确认院系范围。管理和数据科学学院核实到小时分钟。完整直博目录和其他学院仍待核实。"
+      "reviewNote": "财政税务、金融、管理学院的拟录取公告和数据科学学院的直博招生专业直接确认院系范围。管理和数据科学学院核实到小时分钟。完整直博目录和其他学院仍待核实。 会计学院复试名单确认有会计学直博生，按学院细则补录复试通知、材料查验及综合面试时刻。"
     },
     {
       "slug": "cn-259",
@@ -6610,8 +6614,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10276",
         "departmentCount": 10
       },
-      "siteCandidates": 13,
-      "sitesChecked": 25,
+      "siteCandidates": 14,
+      "sitesChecked": 26,
       "verifiedSchoolTimeItems": 18,
       "verifiedCurrentDepartments": 11,
       "departmentsWithDates": 11,
@@ -6632,9 +6636,10 @@
         "https://gs.ecupl.edu.cn/2026/0909/c13333a227739/page.htm",
         "https://gs.ecupl.edu.cn/2026/0916/c13333a227870/page.htm",
         "https://gs.ecupl.edu.cn/2026/1116/c13333a229391/page.htm",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://gs.ecupl.edu.cn/2026/0909/c13333a227740/page.htm"
       ],
-      "reviewNote": "核实国际法学院、涉外法治学院专项直博的校内预报名、材料上传、分时复试、复试结果公示和研招网志愿流程，补录校级硕博连读拟推荐名单公示期。"
+      "reviewNote": "核实国际法学院、涉外法治学院专项直博的校内预报名、材料上传、分时复试、复试结果公示和研招网志愿流程，补录校级硕博连读拟推荐名单公示期。 核实国际法专业涉外法治专项直博复试名单的发布日期。"
     },
     {
       "slug": "cn-324",
