@@ -12,7 +12,7 @@
     "schoolsWithOfficialCandidates": 311,
     "currentListedDepartments": 3640,
     "currentDepartmentsWithDates": 3388,
-    "confirmedRegistrationDeadlines": 3800,
+    "confirmedRegistrationDeadlines": 3802,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1461,9 +1461,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10247",
         "departmentCount": 27
       },
-      "siteCandidates": 8,
-      "sitesChecked": 16,
-      "verifiedSchoolTimeItems": 3,
+      "siteCandidates": 9,
+      "sitesChecked": 17,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 30,
       "departmentsWithDates": 30,
       "candidateSourceUrls": [
@@ -1474,7 +1474,8 @@
         "https://law.tongji.edu.cn/info/1113/8739.htm",
         "https://sfs.tongji.edu.cn/info/1009/4845.htm",
         "https://sfs.tongji.edu.cn/info/1009/4846.htm",
-        "https://tjdi.tongji.edu.cn/NewsDetail.do?ID=6024"
+        "https://tjdi.tongji.edu.cn/NewsDetail.do?ID=6024",
+        "https://yz.tongji.edu.cn/info/1011/4279.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368128.dhtml",
@@ -4002,9 +4003,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10293",
         "departmentCount": 11
       },
-      "siteCandidates": 5,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 3,
+      "siteCandidates": 6,
+      "sitesChecked": 10,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 10,
       "departmentsWithDates": 10,
       "chsiProfile": {
@@ -4016,7 +4017,8 @@
         "http://yzb.njupt.edu.cn/2026/0917/c7797a308625/page.htm",
         "http://yzb.njupt.edu.cn/2026/0925/c7797a309195/page.htm",
         "https://yz.chsi.com.cn/tm/",
-        "https://yzb.njupt.edu.cn/_upload/article/files/19/0b/5a7858504fa7a0325f565d29d3c1/694f11de-8773-4e2a-85d3-2fc1d2cb9c17.pdf"
+        "https://yzb.njupt.edu.cn/_upload/article/files/19/0b/5a7858504fa7a0325f565d29d3c1/694f11de-8773-4e2a-85d3-2fc1d2cb9c17.pdf",
+        "https://yzb.njupt.edu.cn/2026/1021/c7797a310107/page.htm"
       ]
     },
     {
@@ -4252,9 +4254,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10299",
         "departmentCount": 19
       },
-      "siteCandidates": 11,
-      "sitesChecked": 131,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 13,
+      "sitesChecked": 133,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 16,
       "departmentsWithDates": 16,
       "candidateSourceUrls": [
@@ -4268,13 +4270,15 @@
         "https://eie.ujs.edu.cn/info/1143/21953.htm",
         "https://hanxy.ujs.edu.cn/info/1601/59271.htm",
         "https://material.ujs.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1359167388&wbfileid=2328CC1B4CE8C2E35FC581F08F0F6542",
-        "https://spswxy.ujs.edu.cn/info/2369/82286.htm"
+        "https://spswxy.ujs.edu.cn/info/2369/82286.htm",
+        "https://yz.ujs.edu.cn/info/1012/8987.htm",
+        "https://yz.ujs.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1347509089&wbfileid=C8E76EE86356EF9CE830572361A12730"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368200.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "据七个学院的实施细则补录硕博连读资格审核、材料评估与考核节点，以及普通招收和优秀导师自主招收的资格审核完成时限。具体场次按各学院后续通知。"
+      "reviewNote": "据七个学院的实施细则补录硕博连读资格审核、材料评估与考核节点，以及普通招收和优秀导师自主招收的资格审核完成时限。具体场次按各学院后续通知。 按校级拟录取公示及附件核实 3 个单位的本科直博名单和公示日期。"
     },
     {
       "slug": "cn-171",
@@ -5280,9 +5284,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10337",
         "departmentCount": 17
       },
-      "siteCandidates": 19,
-      "sitesChecked": 185,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 21,
+      "sitesChecked": 187,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 16,
       "departmentsWithDates": 16,
       "chsiProfile": {
@@ -5308,9 +5312,11 @@
         "https://sxkxxy.zjut.edu.cn/2026/0917/c8342a345463/page.htm",
         "https://yz.chsi.com.cn/tm/",
         "http://wlxy.zjut.edu.cn/index.php/Index/file_news_read?id=10339&pid=5&mid=49",
-        "https://sxkxxy.zjut.edu.cn/2026/0923/c8342a345978/page.htm"
+        "https://sxkxxy.zjut.edu.cn/2026/0923/c8342a345978/page.htm",
+        "http://www.yz.zjut.edu.cn/2026/1029/c4270a348309/page.htm",
+        "http://www.yz.zjut.edu.cn/_upload/article/files/f7/23/d2a60ca043209c398b890512b5be/5360a17b-25f6-4cf5-a734-a7e86ecb943e.pdf"
       ],
-      "reviewNote": "核对 16 个直博目录单位的研招网全国志愿时段。院系报名按实际批次截止。物理与光电学院用后发复试通知的 9 月 23 日 14:10，数学科学学院补录复试前的现场材料提交。"
+      "reviewNote": "核对 16 个直博目录单位的研招网全国志愿时段。院系报名按实际批次截止。物理与光电学院用后发复试通知的 9 月 23 日 14:10，数学科学学院补录复试前的现场材料提交。 按校级拟录取公示及附件核实 15 个单位的本科直博名单和公示日期。"
     },
     {
       "slug": "cn-243",
@@ -7445,9 +7451,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10536",
         "departmentCount": 12
       },
-      "siteCandidates": 30,
-      "sitesChecked": 98,
-      "verifiedSchoolTimeItems": 11,
+      "siteCandidates": 32,
+      "sitesChecked": 100,
+      "verifiedSchoolTimeItems": 12,
       "verifiedCurrentDepartments": 12,
       "departmentsWithDates": 12,
       "chsiProfile": {
@@ -7484,9 +7490,11 @@
         "https://www.csust.edu.cn/yjsy/info/1114/11921.htm",
         "https://www.csust.edu.cn/yjsy/info/1114/11935.htm",
         "https://www.csust.edu.cn/yjsy/info/1121/11920.htm",
-        "https://www.csust.edu.cn/yjsy/info/1121/11923.htm"
+        "https://www.csust.edu.cn/yjsy/info/1121/11923.htm",
+        "https://www.csust.edu.cn/__local/D/AB/AF/756B04FCB29AE691081AAABB6CE_3C632E8C_39929.pdf",
+        "https://www.csust.edu.cn/yjsy/info/1121/11867.htm"
       ],
-      "reviewNote": "复核第一批实施方案汇总，补充申请考核和硕博连读的网上材料和拟录取公示节点，并区分人工智能学院报送汇总表的时段和考生现场资格审查。"
+      "reviewNote": "复核第一批实施方案汇总，补充申请考核和硕博连读的网上材料和拟录取公示节点，并区分人工智能学院报送汇总表的时段和考生现场资格审查。 按校级拟录取公示及附件核实 2 个单位的本科直博名单和公示日期。"
     },
     {
       "slug": "cn-390",
@@ -7996,9 +8004,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10226",
         "departmentCount": 18
       },
-      "siteCandidates": 2,
-      "sitesChecked": 7,
-      "verifiedSchoolTimeItems": 3,
+      "siteCandidates": 4,
+      "sitesChecked": 9,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 12,
       "departmentsWithDates": 12,
       "chsiProfile": {
@@ -8007,8 +8015,11 @@
       },
       "candidateSourceUrls": [
         "http://yjsy.hrbmu.edu.cn/info/1024/3554.htm",
-        "http://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17827820"
-      ]
+        "http://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17827820",
+        "https://yjsy.hrbmu.edu.cn/info/1024/3563.htm",
+        "https://yjsy.hrbmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1703217425&wbfileid=17831024"
+      ],
+      "reviewNote": "按校级拟录取公示及附件核实 4 个单位的本科直博名单和公示日期。"
     },
     {
       "slug": "cn-430",
@@ -10041,9 +10052,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10041",
         "departmentCount": 1
       },
-      "siteCandidates": 7,
-      "sitesChecked": 15,
-      "verifiedSchoolTimeItems": 6,
+      "siteCandidates": 8,
+      "sitesChecked": 19,
+      "verifiedSchoolTimeItems": 10,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "chsiProfile": {
@@ -10055,9 +10066,12 @@
         "https://yzb.ppsuc.edu.cn/info/1004/6104.htm",
         "https://yzb.ppsuc.edu.cn/info/1004/6194.htm",
         "https://yzb.ppsuc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1397331361&wbfileid=791A4928FAEF5EB5F5A44D1F49B07BA3",
-        "https://yzb.ppsuc.edu.cn/info/1004/6034.htm"
+        "https://yzb.ppsuc.edu.cn/info/1004/6034.htm",
+        "https://yzb.ppsuc.edu.cn/info/1004/6184.htm",
+        "https://yzb.ppsuc.edu.cn/info/1004/6204.htm",
+        "https://yzb.ppsuc.edu.cn/info/1004/6224.htm"
       ],
-      "reviewNote": "按当年首批复试准备通知核实三类博士招生方式共同适用的心理测试、缴费、复试报到和资格材料提交日期。后续调剂按另发公告。"
+      "reviewNote": "按当年首批复试准备通知核实三类博士招生方式共同适用的心理测试、缴费、复试报到和资格材料提交日期。后续调剂按另发公告。 核实免初试三类招生首批拟录取公示、调剂志愿截止、复试名单公布和调剂结果公示。普通招考报名时间待后续公告。"
     },
     {
       "slug": "cn-581",
