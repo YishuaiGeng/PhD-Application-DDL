@@ -18299,6 +18299,35 @@
             "url": "https://yzb.buaa.edu.cn/info/1002/3701.htm"
           },
           "note": "院系公告汇总会持续更新。"
+        },
+        {
+          "label": "本科直博研招网全国志愿填报时段",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "kind": "system",
+          "note": "报考北航直博还须办理院系报名或资格审核，院系可设置更早截止。"
+        },
+        {
+          "label": "本科直博申请材料与复试安排",
+          "source": {
+            "title": "北航接收推荐免试攻读2027年研究生（含博士）相关要求",
+            "url": "https://yzb.buaa.edu.cn/info/1002/3602.htm"
+          },
+          "kind": "materials",
+          "note": "按意向院系发布的工作方案提交申请材料及参加复试。"
+        },
+        {
+          "label": "本科直博复试费缴纳",
+          "source": {
+            "title": "北航接收推荐免试攻读2027年研究生（含博士）相关要求",
+            "url": "https://yzb.buaa.edu.cn/info/1002/3602.htm"
+          },
+          "kind": "payment",
+          "note": "收到并接受复试通知后缴纳 100 元，时限与缴费方式见院系通知。"
         }
       ],
       "departments": [
@@ -18721,6 +18750,28 @@
               },
               "kind": "payment",
               "note": "通过材料审核后缴纳 200 元，具体操作见学院后续通知。"
+            },
+            {
+              "label": "硕博连读及申请考核材料审查结果公布",
+              "source": {
+                "title": "北京航空航天大学机械工程及自动化学院2027年博士研究生招生工作方案",
+                "url": "https://me.buaa.edu.cn/info/1074/11737.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "end": "2026-12-31",
+              "kind": "review",
+              "note": "在机械工程及自动化学院网站公布审查结果。"
+            },
+            {
+              "label": "硕博连读及申请考核现场报到预告",
+              "source": {
+                "title": "北京航空航天大学机械工程及自动化学院2027年博士研究生招生工作方案",
+                "url": "https://me.buaa.edu.cn/info/1074/11737.htm",
+                "publishedAt": "2026-11-26"
+              },
+              "kind": "review",
+              "note": "拟于 2027 年 1 月上旬报到，具体时间、地点及考试场次另行通知。",
+              "tentative": true
             }
           ],
           "source": {
@@ -18935,6 +18986,74 @@
               },
               "start": "2026-10-13",
               "kind": "review"
+            },
+            {
+              "label": "申请考核材料审核",
+              "source": {
+                "title": "北航经济管理学院2027年申请考核博士研究生招生工作方案",
+                "url": "https://sem.buaa.edu.cn/__local/8/6B/9B/4809E01C20D1B230281BA05CCC2_0BEB92CA_3A21B.pdf",
+                "publishedAt": "2026-12-01"
+              },
+              "start": "2026-12-29",
+              "end": "2026-12-30",
+              "kind": "review"
+            },
+            {
+              "label": "申请考核材料审核结果公布",
+              "source": {
+                "title": "北航经济管理学院2027年申请考核博士研究生招生工作方案",
+                "url": "https://sem.buaa.edu.cn/__local/8/6B/9B/4809E01C20D1B230281BA05CCC2_0BEB92CA_3A21B.pdf",
+                "publishedAt": "2026-12-01"
+              },
+              "start": "2026-12-31",
+              "kind": "review",
+              "note": "学院方案的审核结果发布时间，关注官网与邮件通知。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核综合考核结果公布",
+              "source": {
+                "title": "北航经济管理学院2027年申请考核博士研究生招生工作方案",
+                "url": "https://sem.buaa.edu.cn/__local/8/6B/9B/4809E01C20D1B230281BA05CCC2_0BEB92CA_3A21B.pdf",
+                "publishedAt": "2026-12-01"
+              },
+              "end": "2027-01-15",
+              "kind": "review",
+              "note": "按分组公布考核成绩，随后组织师生双选。"
+            },
+            {
+              "label": "硕博连读材料审核",
+              "source": {
+                "title": "北航经济管理学院2027年硕博连读博士研究生招生工作方案",
+                "url": "https://sem.buaa.edu.cn/__local/9/EB/81/2289C0F995E02BDA4B4F54164CB_231C9C18_35190.pdf",
+                "publishedAt": "2026-12-01"
+              },
+              "start": "2026-12-12",
+              "end": "2026-12-13",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读材料审核结果公布",
+              "source": {
+                "title": "北航经济管理学院2027年硕博连读博士研究生招生工作方案",
+                "url": "https://sem.buaa.edu.cn/__local/9/EB/81/2289C0F995E02BDA4B4F54164CB_231C9C18_35190.pdf",
+                "publishedAt": "2026-12-01"
+              },
+              "start": "2026-12-14",
+              "kind": "review",
+              "note": "学院方案的审核结果发布时间，关注官网与邮件通知。",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读综合考核结果公布",
+              "source": {
+                "title": "北航经济管理学院2027年硕博连读博士研究生招生工作方案",
+                "url": "https://sem.buaa.edu.cn/__local/9/EB/81/2289C0F995E02BDA4B4F54164CB_231C9C18_35190.pdf",
+                "publishedAt": "2026-12-01"
+              },
+              "end": "2026-12-20",
+              "kind": "review",
+              "note": "按分组公布考核成绩，随后组织师生双选。"
             }
           ],
           "source": {
@@ -19438,6 +19557,39 @@
                 "publishedAt": "2026-12-01"
               },
               "note": "学院通知说明具体时间另行公布。"
+            },
+            {
+              "label": "硕博连读材料审核结果公示",
+              "source": {
+                "title": "北京航空航天大学物理学院2027年博士研究生招生工作方案",
+                "url": "https://physics.buaa.edu.cn/info/1093/3084.htm",
+                "publishedAt": "2026-12-01"
+              },
+              "start": "2026-12-09",
+              "kind": "review",
+              "note": "12 月 10 日另行邮件通知缴费方式。"
+            },
+            {
+              "label": "硕博连读现场报到",
+              "source": {
+                "title": "北京航空航天大学物理学院2027年博士研究生招生工作方案",
+                "url": "https://physics.buaa.edu.cn/info/1093/3084.htm",
+                "publishedAt": "2026-12-01"
+              },
+              "start": "2026-12-11T09:00:00+08:00",
+              "kind": "review",
+              "note": "沙河校区沙河主楼 C511，当天另行邮件通知考核分组及地点。"
+            },
+            {
+              "label": "硕博连读师生双选",
+              "source": {
+                "title": "北京航空航天大学物理学院2027年博士研究生招生工作方案",
+                "url": "https://physics.buaa.edu.cn/info/1093/3084.htm",
+                "publishedAt": "2026-12-01"
+              },
+              "start": "2026-12-14",
+              "end": "2026-12-15",
+              "kind": "review"
             }
           ],
           "source": {
@@ -19543,6 +19695,60 @@
               "kind": "review",
               "note": "学院预计 2027 年 1 月中上旬，实际日期见后续通知。",
               "tentative": true
+            },
+            {
+              "label": "本科直博复试汇报材料上传",
+              "source": {
+                "title": "北航软件学院接收推荐免试攻读2027年研究生（含博士）面试时间安排",
+                "url": "https://soft.buaa.edu.cn/info/1095/2365.htm",
+                "publishedAt": "2026-09-19"
+              },
+              "end": "2026-09-19T20:30:00+08:00",
+              "kind": "materials",
+              "note": "报考博士者按分组通知在北航云盘提交面试 PPT。"
+            },
+            {
+              "label": "本科直博专业面试",
+              "source": {
+                "title": "北航软件学院接收推荐免试攻读2027年研究生（含博士）面试时间安排",
+                "url": "https://soft.buaa.edu.cn/info/1095/2365.htm",
+                "publishedAt": "2026-09-19"
+              },
+              "start": "2026-09-20T08:30:00+08:00",
+              "kind": "review",
+              "note": "学术学位博士按分组到学院路校区新主楼，地点和顺序见分组通知。"
+            },
+            {
+              "label": "本科直博复试结果和拟录取公示",
+              "source": {
+                "title": "北航软件学院接收推荐免试攻读2027年博士研究生复试总成绩及拟录取结果",
+                "url": "https://soft.buaa.edu.cn/info/1095/2364.htm",
+                "publishedAt": "2026-09-20"
+              },
+              "start": "2026-09-20",
+              "kind": "review",
+              "note": "公告说明公示不少于 7 日。"
+            },
+            {
+              "label": "本科直博纸质资格审查材料递交",
+              "source": {
+                "title": "北航软件学院接收推荐免试攻读2027年博士研究生复试总成绩及拟录取结果",
+                "url": "https://soft.buaa.edu.cn/info/1095/2364.htm",
+                "publishedAt": "2026-09-20"
+              },
+              "end": "2026-09-26",
+              "kind": "materials",
+              "note": "公告要求拟录取考生于 9 月 26 日前递交。"
+            },
+            {
+              "label": "本科直博研招网通知发放",
+              "source": {
+                "title": "北航软件学院接收推荐免试攻读2027年博士研究生复试总成绩及拟录取结果",
+                "url": "https://soft.buaa.edu.cn/info/1095/2364.htm",
+                "publishedAt": "2026-09-20"
+              },
+              "kind": "review",
+              "note": "学院安排 9 月 23 日 09:00 和 9 月 24 日 08:00 分时分类别推送复试及待录取通知。考生按研招网开放时段及系统通知完成确认。"
             }
           ],
           "source": {
@@ -193118,11 +193324,13 @@
         {
           "label": "直博研招网志愿填报",
           "source": {
-            "title": "河海大学2027年接收推荐免试研究生（含直博生）网上报名及复试录取有关事项的通知",
-            "url": "https://gs.hhu.edu.cn/2026/0917/c17277a335052/page.htm"
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
           },
           "start": "2026-09-21T09:00:00+08:00",
-          "note": "获得推免资格者可填报，院系复试及接收安排见相关单位通知。"
+          "note": "全国推免系统志愿填报时段。各招生单位通知另列批次和考核要求。",
+          "end": "2026-10-18",
+          "kind": "system"
         },
         {
           "label": "直博各单位发放复试通知",
@@ -193162,6 +193370,48 @@
           },
           "kind": "system",
           "note": "国际教育学院发布 17 个学院、20 个专业条目。该目录发布于 2026 年 10 月 10 日，申请时段待招生公告。"
+        },
+        {
+          "label": "少数民族骨干计划博士研招网资格审核",
+          "source": {
+            "title": "河海大学2027年少数民族高层次骨干人才计划研究生招生说明",
+            "url": "https://gs.hhu.edu.cn/2026/1009/c17277a335967/page.htm",
+            "publishedAt": "2026-10-09"
+          },
+          "start": "2026-10-08T09:00:00+08:00",
+          "end": "2026-10-21T22:00:00+08:00",
+          "kind": "system",
+          "note": "须在研招网提交资格申请并通过生源地省级教育行政部门审核。博士另开审核时段时，以后续通知为准。"
+        },
+        {
+          "label": "少数民族骨干计划博士报名预告",
+          "source": {
+            "title": "河海大学2027年少数民族高层次骨干人才计划研究生招生说明",
+            "url": "https://gs.hhu.edu.cn/2026/1009/c17277a335967/page.htm",
+            "publishedAt": "2026-10-09"
+          },
+          "kind": "system",
+          "note": "考生报名时间另行通知。克拉玛依专项原则上限理工类，南疆高校教师专项为土木水利。"
+        },
+        {
+          "label": "本科直博复试材料及资格核验",
+          "source": {
+            "title": "河海大学2027年推荐免试研究生（含直博生）招生录取工作办法",
+            "url": "https://gs.hhu.edu.cn/2026/0924/c17277a335395/page.htm",
+            "publishedAt": "2026-09-24"
+          },
+          "kind": "materials",
+          "note": "按报考单位细则提交材料及两份正高级专家亲笔签名的推荐书。"
+        },
+        {
+          "label": "本科直博拟录取校级审核及公示",
+          "source": {
+            "title": "河海大学2027年推荐免试研究生（含直博生）招生录取工作办法",
+            "url": "https://gs.hhu.edu.cn/2026/0924/c17277a335395/page.htm",
+            "publishedAt": "2026-09-24"
+          },
+          "kind": "review",
+          "note": "学校审核各招生单位建议录取名单后公示。公示日期见学校后续通知。"
         }
       ],
       "departments": [
