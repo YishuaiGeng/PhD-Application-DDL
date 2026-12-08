@@ -7,11 +7,11 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 308,
-    "schoolsWithCurrentDates": 305,
-    "schoolsWithOfficialCandidates": 312,
-    "currentListedDepartments": 3697,
-    "currentDepartmentsWithDates": 3455,
+    "schoolsWithCurrentRecords": 309,
+    "schoolsWithCurrentDates": 306,
+    "schoolsWithOfficialCandidates": 313,
+    "currentListedDepartments": 3698,
+    "currentDepartmentsWithDates": 3456,
     "confirmedRegistrationDeadlines": 3933,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
@@ -1849,17 +1849,20 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10068",
         "departmentCount": 1
       },
-      "siteCandidates": 0,
-      "sitesChecked": 12,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 1,
+      "sitesChecked": 13,
+      "verifiedSchoolTimeItems": 3,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367956.dhtml",
         "pagesChecked": 3
       },
       "schoolAdmissionsIndex": "https://grad.tjfsu.edu.cn/zsgz/bszs.htm",
-      "reviewNote": "复核校方博士招生栏目，可见 2026 年招生简章或专业目录。2027 年考生报名及院系日程待学校公告核实。"
+      "reviewNote": "校方留学生招生办公室发布 2027 年国际学生博士招生简章，确认中央文献翻译研究基地招生，院系代码沿用往年研招网目录。国际学生网报及材料提交于 2027 年 6 月 30 日截止，审核后组织笔试、面试，考核通过后缴纳报名费。境内批次的当年简章与时间待核实。",
+      "candidateSourceUrls": [
+        "https://isa.tjfsu.edu.cn/info/1040/1937.htm"
+      ]
     },
     {
       "slug": "cn-88",

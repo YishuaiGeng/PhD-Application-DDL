@@ -221430,6 +221430,90 @@
           "code": "001"
         }
       ]
+    },
+    "cn-87": {
+      "notice": {
+        "title": "天津外国语大学2027年国际学生博士研究生招生简章",
+        "url": "https://isa.tjfsu.edu.cn/info/1040/1937.htm",
+        "publishedAt": "2026-10-26"
+      },
+      "windows": [
+        {
+          "label": "国际学生博士网上申请及材料上传",
+          "source": {
+            "title": "天津外国语大学2027年国际学生博士研究生招生简章",
+            "url": "https://isa.tjfsu.edu.cn/info/1040/1937.htm",
+            "publishedAt": "2026-10-26"
+          },
+          "end": "2027-06-30",
+          "kind": "system",
+          "note": "符合简章条件的非中国籍申请人在天津外国语大学国际学生服务平台填报并上传材料。"
+        },
+        {
+          "label": "国际学生博士笔试和面试",
+          "source": {
+            "title": "天津外国语大学2027年国际学生博士研究生招生简章",
+            "url": "https://isa.tjfsu.edu.cn/info/1040/1937.htm",
+            "publishedAt": "2026-10-26"
+          },
+          "kind": "review",
+          "note": "材料审核通过后由学校组织笔试和面试，简章未公布考试日期。"
+        },
+        {
+          "label": "国际学生博士报名费缴纳",
+          "source": {
+            "title": "天津外国语大学2027年国际学生博士研究生招生简章",
+            "url": "https://isa.tjfsu.edu.cn/info/1040/1937.htm",
+            "publishedAt": "2026-10-26"
+          },
+          "kind": "payment",
+          "note": "通过笔试和面试后缴纳 500 元报名费。学校在缴费后发放录取通知书。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "中央文献翻译研究基地",
+          "windows": [
+            {
+              "label": "国际学生博士网上申请及材料上传",
+              "source": {
+                "title": "天津外国语大学2027年国际学生博士研究生招生简章",
+                "url": "https://isa.tjfsu.edu.cn/info/1040/1937.htm",
+                "publishedAt": "2026-10-26"
+              },
+              "end": "2027-06-30",
+              "kind": "system",
+              "note": "符合简章条件的非中国籍申请人在天津外国语大学国际学生服务平台填报并上传材料。 外国语言文学专业涵盖英语、日语和俄语三个研究方向。"
+            },
+            {
+              "label": "国际学生博士笔试和面试",
+              "source": {
+                "title": "天津外国语大学2027年国际学生博士研究生招生简章",
+                "url": "https://isa.tjfsu.edu.cn/info/1040/1937.htm",
+                "publishedAt": "2026-10-26"
+              },
+              "kind": "review",
+              "note": "材料审核通过后由学校组织笔试和面试，简章未公布考试日期。"
+            },
+            {
+              "label": "国际学生博士报名费缴纳",
+              "source": {
+                "title": "天津外国语大学2027年国际学生博士研究生招生简章",
+                "url": "https://isa.tjfsu.edu.cn/info/1040/1937.htm",
+                "publishedAt": "2026-10-26"
+              },
+              "kind": "payment",
+              "note": "通过笔试和面试后缴纳 500 元报名费。学校在缴费后发放录取通知书。"
+            }
+          ],
+          "source": {
+            "title": "天津外国语大学2027年国际学生博士研究生招生简章",
+            "url": "https://isa.tjfsu.edu.cn/info/1040/1937.htm",
+            "publishedAt": "2026-10-26"
+          },
+          "code": "011"
+        }
+      ]
     }
   }
 }
