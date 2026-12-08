@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 308,
     "schoolsWithCurrentDates": 305,
     "schoolsWithOfficialCandidates": 312,
-    "currentListedDepartments": 3692,
-    "currentDepartmentsWithDates": 3450,
-    "confirmedRegistrationDeadlines": 3928,
+    "currentListedDepartments": 3696,
+    "currentDepartmentsWithDates": 3454,
+    "confirmedRegistrationDeadlines": 3933,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -6376,11 +6376,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10264",
         "departmentCount": 9
       },
-      "siteCandidates": 10,
-      "sitesChecked": 20,
+      "siteCandidates": 15,
+      "sitesChecked": 25,
       "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 4,
-      "departmentsWithDates": 4,
+      "verifiedCurrentDepartments": 7,
+      "departmentsWithDates": 7,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368134.dhtml",
         "pagesChecked": 3
@@ -6395,9 +6395,14 @@
         "https://spxy.shou.edu.cn/2026/0916/c17577a355433/page.htm",
         "https://spxy.shou.edu.cn/_upload/article/files/e1/78/649a07b646689ed6d8a6bce5fa95/7c4f99f0-b7a3-4d15-9563-2fef16b5e540.pdf",
         "https://sthj.shou.edu.cn/2026/0918/c8789a355503/page.htm",
-        "https://sthj.shou.edu.cn/_upload/article/files/0d/24/add7fcb14845890cd2c02c47ba93/08cf7b57-8976-4210-b3a1-889fdda8b85a.pdf"
+        "https://sthj.shou.edu.cn/_upload/article/files/0d/24/add7fcb14845890cd2c02c47ba93/08cf7b57-8976-4210-b3a1-889fdda8b85a.pdf",
+        "https://smxy.shou.edu.cn/2026/0917/c2104a355488/page.htm",
+        "https://smxy.shou.edu.cn/2026/0918/c2104a355514/page.htm",
+        "https://smxy.shou.edu.cn/_upload/article/files/35/6a/44b698ce45d49145eb0aa4142d0c/2b54616c-75b7-45b7-8ee6-58a47dbf75d8.pdf",
+        "https://smxy.shou.edu.cn/_upload/article/files/89/7f/425a8490443b8ed6473d8ca5f489/43962b70-6b8a-4f17-9c21-30e79daff191.pdf",
+        "https://xxxy.shou.edu.cn/2026/0917/c17052a355443/page.psp"
       ],
-      "reviewNote": "已核到海洋生物资源与管理学院、海洋科学与生态环境学院、食品学院、经济管理学院 4 个直博招生单位及材料、复试规则。其他单位仍待核实。"
+      "reviewNote": "已核到海洋生物资源与管理学院、海洋科学与生态环境学院、食品学院、经济管理学院 4 个直博招生单位及材料、复试规则。其他单位仍待核实。 继续复核校方推免院系细则，新增水产与生命学院、信息学院和水产生物育种研究中心。已核到 7 个直博招生单位。"
     },
     {
       "slug": "cn-310",
@@ -8721,8 +8726,8 @@
         "departmentCount": 8
       },
       "siteCandidates": 3,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 5,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 0,
       "departmentsWithDates": 0,
       "chsiProfile": {
@@ -8733,7 +8738,8 @@
         "https://yz.chsi.com.cn/tm/",
         "https://zsb.jmu.edu.cn/info/1042/10185.htm",
         "https://zsb.jmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1344104716&wbfileid=CC1CB59F5CCA8A9F7E2C9A8356295CC9"
-      ]
+      ],
+      "reviewNote": "补录本科直博拟录取名单的公示期。校方公布准确日期后继续核对。"
     },
     {
       "slug": "cn-473",
@@ -11440,11 +11446,11 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 4,
-      "sitesChecked": 11,
-      "verifiedSchoolTimeItems": 7,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 6,
+      "sitesChecked": 14,
+      "verifiedSchoolTimeItems": 10,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "status": "notMatched"
       },
@@ -11452,8 +11458,11 @@
         "http://yjsc.hitwh.edu.cn/2026/0720/c2084a216138/page.htm",
         "http://yzb.hit.edu.cn/2026/0920/c22276a401841/page.htm",
         "https://yzb.hit.edu.cn/2026/0908/c22278a401201/page.htm",
-        "https://yzb.hit.edu.cn/2026/0923/c22272a401971/page.htm"
-      ]
+        "https://yzb.hit.edu.cn/2026/0923/c22272a401971/page.htm",
+        "https://yzb.hit.edu.cn/2026/0820/c22282a399832/page.htm",
+        "https://yzb.hit.edu.cn/2026/0920/c22276a401841/page.htm"
+      ],
+      "reviewNote": "按学校博士招生目录和威海校区推免公告，补列学校报考单位 902，并补录通过校区预选后研招网复试与待录取系统节点。校区各学院直博招生范围和考核场次继续待核。"
     },
     {
       "slug": "cn-2189",
