@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-08",
+  "checkedOn": "2026-12-09",
   "admissionYear": 2027,
   "chsiCatalogYear": 2026,
   "chsiDirectory": "https://yz.chsi.com.cn/bsmlcx/",
@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 320,
     "schoolsWithCurrentDates": 317,
     "schoolsWithOfficialCandidates": 323,
-    "currentListedDepartments": 3753,
-    "currentDepartmentsWithDates": 3499,
-    "confirmedRegistrationDeadlines": 3998,
+    "currentListedDepartments": 3760,
+    "currentDepartmentsWithDates": 3506,
+    "confirmedRegistrationDeadlines": 4027,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2233,8 +2233,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10384",
         "departmentCount": 70
       },
-      "siteCandidates": 51,
-      "sitesChecked": 315,
+      "siteCandidates": 55,
+      "sitesChecked": 320,
       "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 45,
       "departmentsWithDates": 44,
@@ -2289,13 +2289,17 @@
         "https://cjm.xmu.edu.cn/info/1047/1331.htm",
         "https://cm.xmu.edu.cn/info/1271/27055.htm",
         "https://coe.xmu.edu.cn/info/1641/231401.htm",
-        "https://zs.xmu.edu.cn/info/1174/37432.htm"
+        "https://zs.xmu.edu.cn/info/1174/37432.htm",
+        "https://sm.xmu.edu.cn/info/1053/65875.htm",
+        "https://sm.xmu.edu.cn/info/1053/66075.htm",
+        "https://sm.xmu.edu.cn/info/1085/65905.htm",
+        "https://www.gatzs.com.cn/z/gatyz/"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368256.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "按厦大院系当年选拔办法及五份官方附件补齐纸质与电子材料、审核、复试和考核时点。医学院独立专项初试另列。数学科学学院原公告将复试时限年份写作 2026，与同表 2026 年 12 月报名及审核节点冲突，复试时限待院系核实。 核实六个院系的硕博连读资格选拔流程，区分材料送交与寄出，保存明确的资格考核、复试和公示安排。补录骨干计划研招网资格审核及校内网报。完整博士专业目录附件仍要求验证码。"
+      "reviewNote": "按厦大院系当年选拔办法及五份官方附件补齐纸质与电子材料、审核、复试和考核时点。医学院独立专项初试另列。数学科学学院原公告将复试时限年份写作 2026，与同表 2026 年 12 月报名及审核节点冲突，复试时限待院系核实。 核实六个院系的硕博连读资格选拔流程，区分材料送交与寄出，保存明确的资格考核、复试和公示安排。补录骨干计划研招网资格审核及校内网报。完整博士专业目录附件仍要求验证码。 核对会计学系港澳台博士的全国网报、准考证、材料、复试、体检与公示，补录管理学院学术型及中国能源政策研究院的硕博连读节点。"
     },
     {
       "slug": "cn-103",
@@ -3774,8 +3778,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10141",
         "departmentCount": 27
       },
-      "siteCandidates": 47,
-      "sitesChecked": 75,
+      "siteCandidates": 48,
+      "sitesChecked": 76,
       "verifiedSchoolTimeItems": 15,
       "verifiedCurrentDepartments": 29,
       "departmentsWithDates": 29,
@@ -3830,9 +3834,10 @@
         "https://sem.dlut.edu.cn/info/1006/30901.htm",
         "https://spap.dlut.edu.cn/info/1441/10971.htm",
         "https://ss.dlut.edu.cn/info/1321/36092.htm",
-        "https://ss.dlut.edu.cn/info/1331/36262.htm"
+        "https://ss.dlut.edu.cn/info/1331/36262.htm",
+        "https://dbji.dlut.edu.cn/info/1208/14951.htm"
       ],
-      "reviewNote": "补录少数民族骨干计划博士的复试材料截止、外语加试、抽号与文管、理工医分组面试。 对照研究生院官方汇总确认秋季申请考核批次 29 个招生单位及院系复试链接。补录公开的心理测评、材料、复试和拟录取公示，部分院系正文或下载附件仍无法核实所有具体场次。 从环境学院、白俄罗斯国立大学联合学院、力学与航空航天学院、船舶工程学院和人工智能学院的正式复试办法补录分专业面试、抽签、心理测评和复试材料时点。部分其余院系附件的具体时间待核。",
+      "reviewNote": "补录少数民族骨干计划博士的复试材料截止、外语加试、抽号与文管、理工医分组面试。 对照研究生院官方汇总确认秋季申请考核批次 29 个招生单位及院系复试链接。补录公开的心理测评、材料、复试和拟录取公示，部分院系正文或下载附件仍无法核实所有具体场次。 从环境学院、白俄罗斯国立大学联合学院、力学与航空航天学院、船舶工程学院和人工智能学院的正式复试办法补录分专业面试、抽签、心理测评和复试材料时点。部分其余院系附件的具体时间待核。 补录联合学院秋季批次力学拟录取公示日期。",
       "schoolAdmissionsIndex": "https://gs.dlut.edu.cn/info/1173/52242.htm"
     },
     {
@@ -4097,8 +4102,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10336",
         "departmentCount": 9
       },
-      "siteCandidates": 10,
-      "sitesChecked": 22,
+      "siteCandidates": 11,
+      "sitesChecked": 24,
       "verifiedSchoolTimeItems": 13,
       "verifiedCurrentDepartments": 10,
       "departmentsWithDates": 10,
@@ -4112,13 +4117,14 @@
         "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
         "https://grs.hdu.edu.cn/2026/1208/c13499a303584/page.htm",
         "https://grs.hdu.edu.cn/2026/1208/c13500a303583/page.htm",
-        "https://grs.hdu.edu.cn/_upload/article/files/fb/44/0e147a31447c98e834c58e7ecdfb/dd67a7cd-10fb-463f-883f-5d0111096ef0.pdf"
+        "https://grs.hdu.edu.cn/_upload/article/files/fb/44/0e147a31447c98e834c58e7ecdfb/dd67a7cd-10fb-463f-883f-5d0111096ef0.pdf",
+        "https://grs.hdu.edu.cn/2026/1208/c13800a303584/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368219.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "学校官网章程与当年直博专业目录确认 8 个本科直博招生单位。已录入研招网注册、全国志愿填报时段及校级复试工作节点。学院独立复试日程及普通招考日程待核查。 核实学术和专业学位章程的首批网报时段。校级章程列出 10 个学术学位和 6 个专业学位招生单位，合计 10 个。 补录首批报名缴费金额及截止日、纸质材料要求、1 月复试录取预告，并核实都柏林电子信息工程国际学院中外合作项目流程。"
+      "reviewNote": "学校官网章程与当年直博专业目录确认 8 个本科直博招生单位。已录入研招网注册、全国志愿填报时段及校级复试工作节点。学院独立复试日程及普通招考日程待核查。 核实学术和专业学位章程的首批网报时段。校级章程列出 10 个学术学位和 6 个专业学位招生单位，合计 10 个。 补录首批报名缴费金额及截止日、纸质材料要求、1 月复试录取预告，并核实都柏林电子信息工程国际学院中外合作项目流程。 用项目指南核对都柏林电子信息工程国际学院的学位类别、招生专业及材料审核和考核适用细则。"
     },
     {
       "slug": "cn-160",
@@ -6017,11 +6023,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10590",
         "departmentCount": 25
       },
-      "siteCandidates": 26,
-      "sitesChecked": 37,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 19,
-      "departmentsWithDates": 19,
+      "siteCandidates": 30,
+      "sitesChecked": 42,
+      "verifiedSchoolTimeItems": 9,
+      "verifiedCurrentDepartments": 26,
+      "departmentsWithDates": 26,
       "candidateSourceUrls": [
         "https://gra.szu.edu.cn/info/1049/5096.htm",
         "http://www.ccsezr.org.cn/index.php?m=content&c=index&a=show&catid=96&id=320",
@@ -6048,13 +6054,17 @@
         "https://yz.szu.edu.cn/info/1042/15276.htm",
         "https://yz.chsi.com.cn/tm/",
         "https://yz.szu.edu.cn/info/1041/15226.htm",
-        "https://med.szu.edu.cn/yjspy/zsgz/bsyjszsjz/content_12024"
+        "https://med.szu.edu.cn/yjspy/zsgz/bsyjszsjz/content_12024",
+        "https://www.gatzs.com.cn/z/gatyz/",
+        "https://yz.szu.edu.cn/info/1007/15316.htm",
+        "https://yz.szu.edu.cn/info/1042/15686.htm",
+        "https://yz.szu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1484472099&wbfileid=05D78383F94F4DD06082B798F7545032"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368417.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "据校级章程和 20 份专业细则索引逐项核对 19 个直博招生单位，补录研招网志愿开放时段，并核实医学部纸质材料邮寄期限。计算机与软件学院与建筑与城市规划学院的独立材料和复试日期仍待核实。"
+      "reviewNote": "据校级章程和 20 份专业细则索引逐项核对 19 个直博招生单位，补录研招网志愿开放时段，并核实医学部纸质材料邮寄期限。计算机与软件学院与建筑与城市规划学院的独立材料和复试日期仍待核实。 核对港澳台目录中 47 条博士条目对应的 25 个招生单位，新增 7 个招生单位及 25 个招生单位的网报、确认、准考证和复试安排。简章初试段所写年份与招生年度冲突，初试时间待报考点公告。补录本科直博复试体检。"
     },
     {
       "slug": "cn-286",
@@ -7139,8 +7149,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10704",
         "departmentCount": 12
       },
-      "siteCandidates": 13,
-      "sitesChecked": 25,
+      "siteCandidates": 14,
+      "sitesChecked": 26,
       "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 12,
       "departmentsWithDates": 8,
@@ -7157,13 +7167,14 @@
         "http://txxy.xust.edu.cn/1795052351.html",
         "https://marx.xust.edu.cn/info/1002/7478.htm",
         "https://marx.xust.edu.cn/info/1005/7473.htm",
-        "https://nyxy.xust.edu.cn/info/1207/10084.htm"
+        "https://nyxy.xust.edu.cn/info/1207/10084.htm",
+        "https://nyxy.xust.edu.cn/info/1207/10083.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368560.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "已按校级通知列出的八个负责学院和当年目录核对第一批适用范围。四个同一级学科另列的目录单位未确认独立承办本批。地质与环境学院材料年份及马克思主义学院两份通知的具体时刻存在冲突，站内原样注明。"
+      "reviewNote": "已按校级通知列出的八个负责学院和当年目录核对第一批适用范围。四个同一级学科另列的目录单位未确认独立承办本批。地质与环境学院材料年份及马克思主义学院两份通知的具体时刻存在冲突，站内原样注明。 核实矿业工程首批申请考核及硕博连读复试名单为 11 月 29 日发布。"
     },
     {
       "slug": "cn-354",
@@ -9797,9 +9808,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10752",
         "departmentCount": 10
       },
-      "siteCandidates": 8,
-      "sitesChecked": 16,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 11,
+      "sitesChecked": 32,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 10,
       "departmentsWithDates": 10,
       "candidateSourceUrls": [
@@ -9810,12 +9821,16 @@
         "http://www.nxmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1673356690&wbfileid=18120345",
         "https://www.nxmu.edu.cn/__local/6/05/5B/2161A0C98F349676BC1C131BC18_6978CC69_4233D.pdf",
         "http://www.nxmu.edu.cn/__local/1/67/A6/B7723B74EDA99B7B5DB0E6A34B0_B968A3EF_2FD72.pdf",
-        "http://www.nxmu.edu.cn/yjsy/info/1009/3602.htm"
+        "http://www.nxmu.edu.cn/yjsy/info/1009/3602.htm",
+        "https://www.nxmu.edu.cn/__local/1/67/A6/B7723B74EDA99B7B5DB0E6A34B0_B968A3EF_2FD72.pdf",
+        "https://www.nxmu.edu.cn/__local/9/02/BC/4C5F9AF950A596653F0A1BB6EEC_2461D39A_3A59D.pdf",
+        "https://www.nxmu.edu.cn/yjsy/info/1009/3600.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368603.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "缴费流程第 3 页明确 12 月 8 日至 10 日，通过招生专业目录关联 10 个单位。复试日期由二级招生单位通知。"
     },
     {
       "slug": "cn-547",
