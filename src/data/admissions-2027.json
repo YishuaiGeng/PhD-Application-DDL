@@ -46360,6 +46360,73 @@
           },
           "kind": "materials",
           "note": "随申请材料提交，截止时间按报考院系通知。"
+        },
+        {
+          "label": "来华留学博士自费申请",
+          "source": {
+            "title": "厦门大学2027年来华留学博士招生简章",
+            "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+          },
+          "start": "2026-12-01",
+          "end": "2027-05-31",
+          "note": "在厦门大学来华留学申请系统提交。简章按北京时间列出日期。"
+        },
+        {
+          "label": "来华留学博士中国政府奖学金 B 类及新汉学计划申请",
+          "source": {
+            "title": "厦门大学2027年来华留学博士招生简章",
+            "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+          },
+          "start": "2026-12-01",
+          "end": "2027-02-20",
+          "note": "中国政府奖学金 B 类同时在国家留学基金委系统填报。A 类和国际中文教师奖学金的时限见其各自公告。"
+        },
+        {
+          "label": "来华留学博士省政府及厦门大学奖学金申请",
+          "source": {
+            "title": "厦门大学2027年来华留学博士招生简章",
+            "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+          },
+          "start": "2026-12-01",
+          "end": "2027-04-30",
+          "note": "此时段适用于福建省政府奖学金、厦门大学海岸带可持续发展奖学金和厦门大学新生奖学金。"
+        },
+        {
+          "label": "来华留学博士申请费缴纳",
+          "source": {
+            "title": "厦门大学2027年来华留学博士招生简章",
+            "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+          },
+          "kind": "payment",
+          "note": "网报时支付 400 元。各项目截止日期见对应申请时段。"
+        },
+        {
+          "label": "来华留学博士电子材料提交",
+          "source": {
+            "title": "厦门大学2027年来华留学博士招生简章",
+            "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+          },
+          "kind": "materials",
+          "note": "在对应申请截止前提交学位和成绩证明、语言能力材料、研究计划、推荐信、体检及其他要求的文件。"
+        },
+        {
+          "label": "来华留学博士院系考核",
+          "source": {
+            "title": "厦门大学2027年来华留学博士招生简章",
+            "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+          },
+          "kind": "review",
+          "note": "资格审核通过后，由报考院系审核材料并组织远程面试或笔试。具体场次在报名系统或邮件中通知。"
+        },
+        {
+          "label": "来华留学博士申请结果查询",
+          "source": {
+            "title": "厦门大学2027年来华留学博士招生简章",
+            "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+          },
+          "kind": "review",
+          "note": "学校预计于 2027 年 6 月或 7 月通过报名系统发布结果。",
+          "tentative": true
         }
       ],
       "departments": [
@@ -46389,6 +46456,26 @@
               "end": "2026-12-07",
               "kind": "materials",
               "note": "以寄到时间为准。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士英文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 020100、020200。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -46437,6 +46524,35 @@
               "end": "2027-01-12",
               "kind": "review",
               "note": "具体到场时间以院系通知为准。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 080900、085403、085408、085410、140100。考核方式和结果由学校及报考单位通知。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士英文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 080900。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -46482,6 +46598,35 @@
               },
               "end": "2026-12-30",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 070101、070102、070103、070104、071400。考核方式和结果由学校及报考单位通知。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士英文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 070101、070102、070103、070104、071400。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -46491,7 +46636,37 @@
             "title": "知识产权研究院2027年博士研究生申请考核选拔办法",
             "url": "http://www.iprixmu.com/page264.html?article_id=2155"
           },
-          "windows": []
+          "windows": [
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 0301Z1。考核方式和结果由学校及报考单位通知。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士英文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 0301Z1。考核方式和结果由学校及报考单位通知。"
+            }
+          ]
         },
         {
           "name": "材料学院",
@@ -46591,6 +46766,26 @@
               "end": "2027-01-12",
               "kind": "review",
               "note": "获复试资格的申请人按学院安排参加博士入学复试。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 080500、085601。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -46682,6 +46877,26 @@
               },
               "kind": "review",
               "note": "先参加资格选拔，获资格后与其他考生一同参加博士入学复试，具体安排见通知。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 120204。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -46728,6 +46943,26 @@
               },
               "end": "2027-01-12",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士英文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 120201、1202Z1。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -46821,6 +47056,35 @@
               "end": "2027-01-10",
               "kind": "review",
               "note": "获复试资格的申请人按学院安排参加博士入学复试。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 070701、070702、070703、070704、0707Z1、0707Z2、0707Z3。考核方式和结果由学校及报考单位通知。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士英文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 070701、070702、070703、070704、0707Z1、0707Z2、0707Z3。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -46867,6 +47131,26 @@
               "end": "2027-01-07",
               "kind": "review",
               "note": "考生具体场次按院系通知。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 140700。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -46916,6 +47200,26 @@
               "kind": "review",
               "note": "具体到场时间以院系通知为准。",
               "tentative": true
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 030501、030503、030505、030506。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -46953,6 +47257,26 @@
               },
               "end": "2027-01-12",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 085803、085807、085808、089901。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -46999,6 +47323,35 @@
               },
               "end": "2027-01-12",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 071300、083001、083002、0830Z1。考核方式和结果由学校及报考单位通知。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士英文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 0707J3、071300、083001、083002、0830J3、0830Z1。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47046,6 +47399,26 @@
               "end": "2027-01-10",
               "kind": "review",
               "note": "具体到场时间以院系通知为准。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 010100。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47115,6 +47488,26 @@
               },
               "kind": "review",
               "note": "院系按选拔细则公示通过名单。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 081200、085410、140500。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47153,6 +47546,26 @@
               "end": "2027-01-10",
               "kind": "review",
               "note": "考生具体场次按院系通知。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 0809Z2、081704、085601。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47251,6 +47664,26 @@
               },
               "end": "2026-12-12",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 060100、060200、060300。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47279,6 +47712,26 @@
               "end": "2026-12-07",
               "kind": "materials",
               "note": "邮寄采用 EMS 或顺丰，按寄出邮戳。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 030201、120401、120404、120405、1204Z1、1204Z2、1204Z3。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47324,6 +47777,26 @@
               },
               "end": "2027-01-10",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 080201、080202、080203、080204、085406、089902。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47378,6 +47851,35 @@
               },
               "end": "2027-01-12",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 050201、050202、050203、050204、050211。考核方式和结果由学校及报考单位通知。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士英文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 050201、050211。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47466,6 +47968,26 @@
               },
               "kind": "review",
               "note": "资格选拔含学术能力和思想品德考核。通过资格选拔者与申请考核考生一同参加博士复试。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 120100、120201、120202、120203、120204、1202Z1、1202Z2、1202Z3。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47611,6 +48133,26 @@
               "end": "2027-01-10",
               "kind": "review",
               "note": "具体到场时间以院系通知为准。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 081000、081200、085402、085404、085410。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47658,6 +48200,26 @@
               "end": "2027-01-10",
               "kind": "review",
               "note": "具体到场时间以院系通知为准。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 071010、0710J6、0802J1、0802J6、0812J6、086000、100208、1002J6、100401、100402、100404、100405、1004J6、105300。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47704,6 +48266,26 @@
               },
               "end": "2027-01-10",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 100700。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47778,6 +48360,26 @@
               "start": "2027-03-20",
               "end": "2027-03-21",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 0702J4、0710J4、0812J4、100100、100201、100204、100207、100208、100210、100211、100212、100213、100214、100215、100216、1002J4、105101、105102、105104、105107、105108、105109、105110、105111、105115、105116、105117、105118、105120、105121、105122、105123、105125。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47815,6 +48417,35 @@
               },
               "end": "2026-12-12",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 040102、040103、040104、040106、0401Z4。考核方式和结果由学校及报考单位通知。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士英文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 040106。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47898,6 +48529,26 @@
               },
               "end": "2027-01-10",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 030301、030302、030303。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47944,6 +48595,26 @@
               },
               "end": "2027-01-10",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 035200。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -47990,6 +48661,26 @@
               },
               "end": "2027-01-12",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 081200、130100、135400。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -48072,6 +48763,26 @@
               },
               "kind": "review",
               "note": "院系按选拔细则公示通过名单。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 050101、050102、050103、050105、050106、050108。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -48127,6 +48838,35 @@
               },
               "end": "2027-01-12",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 030101、030103、030104、030105、030106、030107、030108、030109、0301Z2、0301Z3。考核方式和结果由学校及报考单位通知。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士英文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 030109。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -48218,6 +48958,26 @@
               "end": "2027-01-12",
               "kind": "review",
               "note": "考生具体场次按院系通知。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 081300、0813Z2。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -48245,6 +49005,35 @@
               },
               "end": "2026-12-06T17:00:00+08:00",
               "kind": "materials"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 070301、070302、070303、070304、070305、0703Z1、0703Z2、0703Z3。考核方式和结果由学校及报考单位通知。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士英文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 070304。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -48272,6 +49061,26 @@
               },
               "end": "2026-12-06T17:00:00+08:00",
               "kind": "materials"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士英文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 081700。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -48299,6 +49108,26 @@
               },
               "end": "2026-12-06T17:00:00+08:00",
               "kind": "materials"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 085601、085602。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -48373,6 +49202,35 @@
               "end": "2027-01-05",
               "kind": "review",
               "note": "具体到场时间以院系通知为准。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 071001、071002、071005、071007、071008、071009、071010。考核方式和结果由学校及报考单位通知。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士英文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 071002、071007、071009、071010。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -48409,6 +49267,26 @@
               },
               "end": "2027-01-12",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 050301、050302、0503Z1。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -48530,6 +49408,26 @@
               "end": "2027-01-10",
               "kind": "review",
               "note": "考生具体场次按院系通知。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 070201、070205、070207、0702Z1、0702Z2、0702Z3、080903、085408。考核方式和结果由学校及报考单位通知。"
             }
           ]
         },
@@ -48634,6 +49532,26 @@
               },
               "kind": "review",
               "note": "院系按选拔细则公示通过名单。"
+            },
+            {
+              "label": "来华留学博士自费网报开放时段",
+              "source": {
+                "title": "厦门大学2027年来华留学博士招生简章",
+                "url": "https://admissions.xmu.edu.cn/info/1061/4640.htm"
+              },
+              "start": "2026-12-01",
+              "end": "2027-05-31",
+              "kind": "system",
+              "note": "校级自费申请时段。奖学金项目按学校另列的申请日期办理。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "厦门大学2027年来华留学博士中文授课专业目录",
+                "url": "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm"
+              },
+              "kind": "system",
+              "note": "校方目录所列适用专业代码为 082500。考核方式和结果由学校及报考单位通知。"
             }
           ]
         }
@@ -177791,18 +178709,50 @@
     "cn-54": {
       "notice": {
         "title": "河北大学2027年硕博连读研究生招生工作的通知",
-        "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm"
+        "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm",
+        "publishedAt": "2026-11-13"
       },
       "windows": [
         {
           "label": "硕博连读研招网报名",
           "source": {
             "title": "河北大学2027年硕博连读研究生招生工作的通知",
-            "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm"
+            "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm",
+            "publishedAt": "2026-11-13"
           },
           "start": "2026-11-16T08:00:00+08:00",
           "end": "2026-11-22T18:00:00+08:00",
-          "note": "适用于符合条件的河北大学在读全日制硕士研究生。报名后须按所报学院的实施细则提交材料。"
+          "note": "从研招网博士网报进入，免交考试报名费。完成网上报名并按院系要求提交申请材料后，报名有效。"
+        },
+        {
+          "label": "硕博连读向院系提交申请材料",
+          "source": {
+            "title": "河北大学2027年硕博连读研究生招生工作的通知",
+            "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm",
+            "publishedAt": "2026-11-13"
+          },
+          "kind": "materials",
+          "note": "按院系细则提交申请表、成绩单、两份专家推荐书和不少于 4,000 字的研修计划等材料。"
+        },
+        {
+          "label": "硕博连读院系资格审查及考核",
+          "source": {
+            "title": "河北大学2027年硕博连读研究生招生工作的通知",
+            "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm",
+            "publishedAt": "2026-11-13"
+          },
+          "kind": "review",
+          "note": "资格审查后在报考院系主页公布考核名单。外语、专业知识和综合能力的考核日程以院系通知为准。"
+        },
+        {
+          "label": "硕博连读拟录取名单校级公示",
+          "source": {
+            "title": "河北大学2027年硕博连读研究生招生工作的通知",
+            "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm",
+            "publishedAt": "2026-11-13"
+          },
+          "kind": "review",
+          "note": "研究生院主页公示不少于 10 个工作日。"
         }
       ],
       "departments": [
@@ -177826,6 +178776,18 @@
               },
               "start": "2026-11-25T15:00:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "硕博连读研招网校级报名时段",
+              "source": {
+                "title": "河北大学2027年硕博连读研究生招生工作的通知",
+                "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-16T08:00:00+08:00",
+              "end": "2026-11-22T18:00:00+08:00",
+              "kind": "system",
+              "note": "研招网填报和院系材料提交均须完成。院系材料和考核日期见下列时间。"
             }
           ],
           "source": {
@@ -177853,6 +178815,18 @@
               },
               "start": "2026-11-24T16:30:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "硕博连读研招网校级报名时段",
+              "source": {
+                "title": "河北大学2027年硕博连读研究生招生工作的通知",
+                "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-16T08:00:00+08:00",
+              "end": "2026-11-22T18:00:00+08:00",
+              "kind": "system",
+              "note": "研招网填报和院系材料提交均须完成。院系材料和考核日期见下列时间。"
             }
           ],
           "source": {
@@ -177889,6 +178863,18 @@
               },
               "start": "2026-11-27T14:00:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "硕博连读研招网校级报名时段",
+              "source": {
+                "title": "河北大学2027年硕博连读研究生招生工作的通知",
+                "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-16T08:00:00+08:00",
+              "end": "2026-11-22T18:00:00+08:00",
+              "kind": "system",
+              "note": "研招网填报和院系材料提交均须完成。院系材料和考核日期见下列时间。"
             }
           ],
           "source": {
@@ -177916,6 +178902,18 @@
               },
               "start": "2026-11-27T09:00:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "硕博连读研招网校级报名时段",
+              "source": {
+                "title": "河北大学2027年硕博连读研究生招生工作的通知",
+                "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-16T08:00:00+08:00",
+              "end": "2026-11-22T18:00:00+08:00",
+              "kind": "system",
+              "note": "研招网填报和院系材料提交均须完成。院系材料和考核日期见下列时间。"
             }
           ],
           "source": {
@@ -177943,6 +178941,18 @@
               },
               "start": "2026-11-27T09:00:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "硕博连读研招网校级报名时段",
+              "source": {
+                "title": "河北大学2027年硕博连读研究生招生工作的通知",
+                "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-16T08:00:00+08:00",
+              "end": "2026-11-22T18:00:00+08:00",
+              "kind": "system",
+              "note": "研招网填报和院系材料提交均须完成。院系材料和考核日期见下列时间。"
             }
           ],
           "source": {
@@ -177970,6 +178980,18 @@
               },
               "start": "2026-11-25T09:00:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "硕博连读研招网校级报名时段",
+              "source": {
+                "title": "河北大学2027年硕博连读研究生招生工作的通知",
+                "url": "https://yjsy.hbu.edu.cn/info/1112/4502.htm",
+                "publishedAt": "2026-11-13"
+              },
+              "start": "2026-11-16T08:00:00+08:00",
+              "end": "2026-11-22T18:00:00+08:00",
+              "kind": "system",
+              "note": "研招网填报和院系材料提交均须完成。院系材料和考核日期见下列时间。"
             }
           ],
           "source": {
@@ -183485,6 +184507,16 @@
           "start": "2026-09-24T14:00:00+08:00",
           "kind": "review",
           "note": "收到后按招生单位通知的时限确认。"
+        },
+        {
+          "label": "来华留学博士英文授课院系目录",
+          "source": {
+            "title": "河海大学2027年来华留学博士英文授课专业目录",
+            "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+            "publishedAt": "2026-10-10"
+          },
+          "kind": "system",
+          "note": "国际教育学院发布 17 个学院、20 个专业条目。该目录发布于 2026 年 10 月 10 日，申请时段待招生公告。"
         }
       ],
       "departments": [
@@ -183548,6 +184580,16 @@
               "end": "2026-09-18T18:00:00+08:00",
               "kind": "review",
               "note": "水电馆 401 候考。"
+            },
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为水利水电工程。申请时段待对应招生公告。"
             }
           ],
           "source": {
@@ -183611,6 +184653,16 @@
               },
               "start": "2026-09-17T09:00:00+08:00",
               "kind": "review"
+            },
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为港口、海岸及近海工程。申请时段待对应招生公告。"
             }
           ],
           "source": {
@@ -183654,6 +184706,16 @@
               "start": "2026-09-19T08:00:00+08:00",
               "kind": "review",
               "note": "考核为期一天，分组安排于报到时通知。"
+            },
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为环境科学与工程。申请时段待对应招生公告。"
             }
           ],
           "source": {
@@ -183684,6 +184746,16 @@
               },
               "kind": "review",
               "note": "细则将直博考核选拔安排列为单独通知。"
+            },
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为社会学、移民科学与工程。申请时段待对应招生公告。"
             }
           ],
           "source": {
@@ -183704,6 +184776,16 @@
               },
               "kind": "review",
               "note": "学院细则安排直博考核要求另行通知。"
+            },
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为工商管理学、管理科学与工程。申请时段待对应招生公告。"
             }
           ],
           "source": {
@@ -183809,6 +184891,16 @@
               "end": "2026-09-18T12:00:00+08:00",
               "kind": "review",
               "note": "江宁校区行政楼 401。"
+            },
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为农业工程。申请时段待对应招生公告。"
             }
           ],
           "source": {
@@ -183853,6 +184945,16 @@
               "end": "2026-09-18",
               "kind": "review",
               "note": "细则列 8:30 开始，实际场次在报到时通知。"
+            },
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为计算机科学与技术。申请时段待对应招生公告。"
             }
           ],
           "source": {
@@ -183949,6 +185051,16 @@
               "start": "2026-09-17T13:00:00+08:00",
               "kind": "review",
               "note": "江宁校区乐学楼 1108、1118。"
+            },
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为力学。申请时段待对应招生公告。"
             }
           ],
           "source": {
@@ -184045,6 +185157,16 @@
               "start": "2026-09-18T09:15:00+08:00",
               "kind": "review",
               "note": "考场地点见报到现场公告。"
+            },
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为信息与通信工程。目录标注常州校区。申请时段待对应招生公告。"
             }
           ],
           "source": {
@@ -184208,12 +185330,162 @@
               "kind": "review",
               "note": "公告预计于 9 月 24 日下午举行，具体时间以考生收到的通知为准。",
               "tentative": true
+            },
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为新能源科学与工程。目录标注常州校区。申请时段待对应招生公告。"
             }
           ],
           "source": {
             "title": "河海大学新能源学院2027年推免及直博首批综合考核细则",
             "url": "https://xny.hhu.edu.cn/_upload/article/files/a7/8a/c2bcad92494cbb8b5edcce07998a/e8031868-6427-4d38-bd80-fe25605639a3.pdf",
             "publishedAt": "2026-09-10"
+          }
+        },
+        {
+          "name": "水文水资源学院",
+          "windows": [
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为水文学及水资源。申请时段待对应招生公告。"
+            }
+          ],
+          "source": {
+            "title": "河海大学2027年来华留学博士英文授课专业目录",
+            "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+            "publishedAt": "2026-10-10"
+          }
+        },
+        {
+          "name": "土木与交通学院",
+          "windows": [
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为土木工程。申请时段待对应招生公告。"
+            }
+          ],
+          "source": {
+            "title": "河海大学2027年来华留学博士英文授课专业目录",
+            "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+            "publishedAt": "2026-10-10"
+          }
+        },
+        {
+          "name": "电气与动力工程学院",
+          "windows": [
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为电气工程。申请时段待对应招生公告。"
+            }
+          ],
+          "source": {
+            "title": "河海大学2027年来华留学博士英文授课专业目录",
+            "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+            "publishedAt": "2026-10-10"
+          }
+        },
+        {
+          "name": "地球科学与工程学院",
+          "windows": [
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为地质资源与地质工程、测绘科学与技术。申请时段待对应招生公告。"
+            }
+          ],
+          "source": {
+            "title": "河海大学2027年来华留学博士英文授课专业目录",
+            "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+            "publishedAt": "2026-10-10"
+          }
+        },
+        {
+          "name": "机电工程学院",
+          "windows": [
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为机械工程。目录标注常州校区。申请时段待对应招生公告。"
+            }
+          ],
+          "source": {
+            "title": "河海大学2027年来华留学博士英文授课专业目录",
+            "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+            "publishedAt": "2026-10-10"
+          }
+        },
+        {
+          "name": "海洋学院",
+          "windows": [
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为海洋科学。申请时段待对应招生公告。"
+            }
+          ],
+          "source": {
+            "title": "河海大学2027年来华留学博士英文授课专业目录",
+            "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+            "publishedAt": "2026-10-10"
+          }
+        },
+        {
+          "name": "马克思主义学院",
+          "windows": [
+            {
+              "label": "来华留学博士英文授课目录",
+              "source": {
+                "title": "河海大学2027年来华留学博士英文授课专业目录",
+                "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+                "publishedAt": "2026-10-10"
+              },
+              "kind": "system",
+              "note": "目录所列专业为马克思主义理论。申请时段待对应招生公告。"
+            }
+          ],
+          "source": {
+            "title": "河海大学2027年来华留学博士英文授课专业目录",
+            "url": "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm",
+            "publishedAt": "2026-10-10"
           }
         }
       ]

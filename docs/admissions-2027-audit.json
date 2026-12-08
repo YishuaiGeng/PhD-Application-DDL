@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 321,
     "schoolsWithCurrentDates": 318,
     "schoolsWithOfficialCandidates": 324,
-    "currentListedDepartments": 3780,
-    "currentDepartmentsWithDates": 3543,
-    "confirmedRegistrationDeadlines": 4093,
+    "currentListedDepartments": 3787,
+    "currentDepartmentsWithDates": 3544,
+    "confirmedRegistrationDeadlines": 4096,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1045,9 +1045,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10075",
         "departmentCount": 24
       },
-      "siteCandidates": 13,
-      "sitesChecked": 23,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 15,
+      "sitesChecked": 26,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 6,
       "departmentsWithDates": 6,
       "chsiProfile": {
@@ -1067,8 +1067,11 @@
         "https://wlxy.hbu.edu.cn/info/1040/3273.htm",
         "https://yjsy.hbu.edu.cn/info/1112/4502.htm",
         "https://zhijian.hbu.edu.cn/info/1037/3347.htm",
-        "https://zhijian.hbu.edu.cn/info/1037/3365.htm"
-      ]
+        "https://zhijian.hbu.edu.cn/info/1037/3365.htm",
+        "https://yjsy.hbu.edu.cn/info/1159/4503.htm",
+        "https://yjsy.hbu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1871155637&wbfileid=18208779"
+      ],
+      "reviewNote": "按校方通知补录硕博连读免交报名费、资格审查、材料和公示要求，关联到已有 6 个发布院系细则的单位。专业目录附件返回下载验证页，完整单位范围待核实。"
     },
     {
       "slug": "cn-57",
@@ -2241,11 +2244,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10384",
         "departmentCount": 70
       },
-      "siteCandidates": 55,
-      "sitesChecked": 320,
-      "verifiedSchoolTimeItems": 6,
+      "siteCandidates": 58,
+      "sitesChecked": 323,
+      "verifiedSchoolTimeItems": 13,
       "verifiedCurrentDepartments": 45,
-      "departmentsWithDates": 44,
+      "departmentsWithDates": 45,
       "candidateSourceUrls": [
         "https://zs.xmu.edu.cn/info/1174/37382.htm",
         "https://aerospace.xmu.edu.cn/info/1693/66264.htm",
@@ -2301,13 +2304,16 @@
         "https://sm.xmu.edu.cn/info/1053/65875.htm",
         "https://sm.xmu.edu.cn/info/1053/66075.htm",
         "https://sm.xmu.edu.cn/info/1085/65905.htm",
-        "https://www.gatzs.com.cn/z/gatyz/"
+        "https://www.gatzs.com.cn/z/gatyz/",
+        "https://admissions.xmu.edu.cn/Programs/Chinese_Medium_Doctoral.htm",
+        "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm",
+        "https://admissions.xmu.edu.cn/info/1061/4640.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368256.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "按厦大院系当年选拔办法及五份官方附件补齐纸质与电子材料、审核、复试和考核时点。医学院独立专项初试另列。数学科学学院原公告将复试时限年份写作 2026，与同表 2026 年 12 月报名及审核节点冲突，复试时限待院系核实。 核实六个院系的硕博连读资格选拔流程，区分材料送交与寄出，保存明确的资格考核、复试和公示安排。补录骨干计划研招网资格审核及校内网报。完整博士专业目录附件仍要求验证码。 核对会计学系港澳台博士的全国网报、准考证、材料、复试、体检与公示，补录管理学院学术型及中国能源政策研究院的硕博连读节点。"
+      "reviewNote": "按厦大院系当年选拔办法及五份官方附件补齐纸质与电子材料、审核、复试和考核时点。医学院独立专项初试另列。数学科学学院原公告将复试时限年份写作 2026，与同表 2026 年 12 月报名及审核节点冲突，复试时限待院系核实。 核实六个院系的硕博连读资格选拔流程，区分材料送交与寄出，保存明确的资格考核、复试和公示安排。补录骨干计划研招网资格审核及校内网报。完整博士专业目录附件仍要求验证码。 核对会计学系港澳台博士的全国网报、准考证、材料、复试、体检与公示，补录管理学院学术型及中国能源政策研究院的硕博连读节点。 核对校方来华留学博士简章与中英文目录。中文 187 行、英文 34 行，目录所列 38 个学院标签按专业和单位合并对应到站内 38 个单位条目。补录自费、奖学金分类网报及院系考核信息。"
     },
     {
       "slug": "cn-103",
@@ -2932,10 +2938,10 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10294",
         "departmentCount": 29
       },
-      "siteCandidates": 19,
-      "sitesChecked": 43,
-      "verifiedSchoolTimeItems": 6,
-      "verifiedCurrentDepartments": 14,
+      "siteCandidates": 20,
+      "sitesChecked": 45,
+      "verifiedSchoolTimeItems": 7,
+      "verifiedCurrentDepartments": 21,
       "departmentsWithDates": 13,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368177.dhtml",
@@ -2960,8 +2966,10 @@
         "https://ise.hhu.edu.cn/_upload/article/files/53/23/790fd92446a8a85f453c12eea011/772f84a5-23bc-4da1-ac9e-b63abed30f0d.pdf",
         "https://mse.hhu.edu.cn/_upload/article/files/be/54/0ac6b3ff467f8e512b7689379d10/190f161a-839f-4995-8b2c-28b63f68c451.pdf",
         "https://xny.hhu.edu.cn/2026/0923/c17725a335340/page.htm",
-        "https://xny.hhu.edu.cn/_upload/article/files/a7/8a/c2bcad92494cbb8b5edcce07998a/e8031868-6427-4d38-bd80-fe25605639a3.pdf"
-      ]
+        "https://xny.hhu.edu.cn/_upload/article/files/a7/8a/c2bcad92494cbb8b5edcce07998a/e8031868-6427-4d38-bd80-fe25605639a3.pdf",
+        "https://ie.hhu.edu.cn/2026/1010/c7339a336028/page.htm"
+      ],
+      "reviewNote": "核对国际教育学院发布的 2027 年英文授课来华博士原表，列出 17 个学院和 20 个专业。保留常州校区标注，申请时段待招生公告。"
     },
     {
       "slug": "cn-117",
