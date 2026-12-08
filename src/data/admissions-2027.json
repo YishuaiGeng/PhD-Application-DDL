@@ -25740,6 +25740,17 @@
           },
           "kind": "review",
           "note": "学院公示综合考核成绩和拟录取名单，两项公示均不少于 10 个工作日。"
+        },
+        {
+          "label": "广州国家实验室联培专项研招网报名及缴费",
+          "source": {
+            "title": "2027年广州国家实验室-南开大学联合培养博士研究生专项计划招生简章",
+            "url": "https://www.gzlab.ac.cn/recruit/53.html",
+            "publishedAt": "2026-11-03"
+          },
+          "start": "2026-11-05T09:00:00+08:00",
+          "end": "2026-11-16T00:00:00+08:00",
+          "note": "专项简章列为 11 月 15 日 24:00 截止。普通招考通过研招网选择特需人才专项通道。"
         }
       ],
       "departments": [
@@ -26085,6 +26096,47 @@
               },
               "end": "2027-04-22",
               "kind": "materials"
+            },
+            {
+              "label": "广州国家实验室联培专项研招网报名及缴费",
+              "source": {
+                "title": "2027年广州国家实验室-南开大学联合培养博士研究生专项计划招生简章",
+                "url": "https://www.gzlab.ac.cn/recruit/53.html",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-16T00:00:00+08:00",
+              "note": "专项简章列为 11 月 15 日 24:00 截止。普通招考通过研招网选择特需人才专项通道。"
+            },
+            {
+              "label": "广州国家实验室联培专项第一批纸质申请材料",
+              "source": {
+                "title": "电子信息与光学工程学院2027年博士研究生申请考核实施细则",
+                "url": "https://ceo.nankai.edu.cn/__local/6/E6/21/06FD8ACB03E0AA8692B6C57FA50_E7A6EA67_31BF3.pdf"
+              },
+              "end": "2026-11-17",
+              "kind": "materials",
+              "note": "专项简章要求将纸质材料寄至报考学院，按学院第一批申请考核细则执行。"
+            },
+            {
+              "label": "广州国家实验室联培专项电子材料提交",
+              "source": {
+                "title": "2027年广州国家实验室-南开大学联合培养博士研究生专项计划招生简章",
+                "url": "https://www.gzlab.ac.cn/recruit/53.html",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "materials",
+              "note": "按报考学院的实施细则办理。将材料合并为 PDF，同步发送至报考学院和实验室招生邮箱。"
+            },
+            {
+              "label": "广州国家实验室联培专项材料审核、综合考核及拟录取公示",
+              "source": {
+                "title": "2027年广州国家实验室-南开大学联合培养博士研究生专项计划招生简章",
+                "url": "https://www.gzlab.ac.cn/recruit/53.html",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "review",
+              "note": "报考学院进行材料审核和综合考核。具体批次及日期以学院通知为准，拟录取名单按校方程序公示。"
             }
           ],
           "source": {
@@ -26440,6 +26492,47 @@
               },
               "end": "2027-04-22",
               "kind": "materials"
+            },
+            {
+              "label": "广州国家实验室联培专项研招网报名及缴费",
+              "source": {
+                "title": "2027年广州国家实验室-南开大学联合培养博士研究生专项计划招生简章",
+                "url": "https://www.gzlab.ac.cn/recruit/53.html",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-16T00:00:00+08:00",
+              "note": "专项简章列为 11 月 15 日 24:00 截止。普通招考通过研招网选择特需人才专项通道。"
+            },
+            {
+              "label": "广州国家实验室联培专项第一批纸质申请材料",
+              "source": {
+                "title": "化学学院2027年博士研究生申请考核实施细则",
+                "url": "https://chem.nankai.edu.cn/_upload/article/files/29/01/5d6cf7504685b82f11888fabed77/4f63cd7d-2895-4902-a86b-9297e49ff740.pdf"
+              },
+              "end": "2026-11-17",
+              "kind": "materials",
+              "note": "专项简章要求将纸质材料寄至报考学院，按学院第一批申请考核细则执行。"
+            },
+            {
+              "label": "广州国家实验室联培专项电子材料提交",
+              "source": {
+                "title": "2027年广州国家实验室-南开大学联合培养博士研究生专项计划招生简章",
+                "url": "https://www.gzlab.ac.cn/recruit/53.html",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "materials",
+              "note": "按报考学院的实施细则办理。将材料合并为 PDF，同步发送至报考学院和实验室招生邮箱。"
+            },
+            {
+              "label": "广州国家实验室联培专项材料审核、综合考核及拟录取公示",
+              "source": {
+                "title": "2027年广州国家实验室-南开大学联合培养博士研究生专项计划招生简章",
+                "url": "https://www.gzlab.ac.cn/recruit/53.html",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "review",
+              "note": "报考学院进行材料审核和综合考核。具体批次及日期以学院通知为准，拟录取名单按校方程序公示。"
             }
           ],
           "source": {
@@ -26607,6 +26700,47 @@
               },
               "kind": "review",
               "note": "研究生院审核后在学院官网公布。"
+            },
+            {
+              "label": "广州国家实验室联培专项研招网报名及缴费",
+              "source": {
+                "title": "2027年广州国家实验室-南开大学联合培养博士研究生专项计划招生简章",
+                "url": "https://www.gzlab.ac.cn/recruit/53.html",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-16T00:00:00+08:00",
+              "note": "专项简章列为 11 月 15 日 24:00 截止。普通招考通过研招网选择特需人才专项通道。"
+            },
+            {
+              "label": "广州国家实验室联培专项第一批纸质申请材料",
+              "source": {
+                "title": "生命科学学院2027年博士研究生申请考核实施细则",
+                "url": "https://sky.nankai.edu.cn/2026/1103/c7809a605877/page.htm"
+              },
+              "end": "2026-11-17",
+              "kind": "materials",
+              "note": "专项简章要求将纸质材料寄至报考学院，按学院第一批申请考核细则执行。"
+            },
+            {
+              "label": "广州国家实验室联培专项电子材料提交",
+              "source": {
+                "title": "2027年广州国家实验室-南开大学联合培养博士研究生专项计划招生简章",
+                "url": "https://www.gzlab.ac.cn/recruit/53.html",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "materials",
+              "note": "按报考学院的实施细则办理。将材料合并为 PDF，同步发送至报考学院和实验室招生邮箱。"
+            },
+            {
+              "label": "广州国家实验室联培专项材料审核、综合考核及拟录取公示",
+              "source": {
+                "title": "2027年广州国家实验室-南开大学联合培养博士研究生专项计划招生简章",
+                "url": "https://www.gzlab.ac.cn/recruit/53.html",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "review",
+              "note": "报考学院进行材料审核和综合考核。具体批次及日期以学院通知为准，拟录取名单按校方程序公示。"
             }
           ],
           "source": {
@@ -26645,6 +26779,47 @@
               },
               "end": "2026-11-30",
               "kind": "review"
+            },
+            {
+              "label": "广州国家实验室联培专项研招网报名及缴费",
+              "source": {
+                "title": "2027年广州国家实验室-南开大学联合培养博士研究生专项计划招生简章",
+                "url": "https://www.gzlab.ac.cn/recruit/53.html",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05T09:00:00+08:00",
+              "end": "2026-11-16T00:00:00+08:00",
+              "note": "专项简章列为 11 月 15 日 24:00 截止。普通招考通过研招网选择特需人才专项通道。"
+            },
+            {
+              "label": "广州国家实验室联培专项第一批纸质申请材料",
+              "source": {
+                "title": "药学院2027年博士研究生申请考核实施细则",
+                "url": "https://pharmacy.nankai.edu.cn/__local/2/AF/91/946CC36A71B35F572DEC053D97E_17C12874_31E77.pdf"
+              },
+              "end": "2026-11-17",
+              "kind": "materials",
+              "note": "专项简章要求将纸质材料寄至报考学院，按学院第一批申请考核细则执行。"
+            },
+            {
+              "label": "广州国家实验室联培专项电子材料提交",
+              "source": {
+                "title": "2027年广州国家实验室-南开大学联合培养博士研究生专项计划招生简章",
+                "url": "https://www.gzlab.ac.cn/recruit/53.html",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "materials",
+              "note": "按报考学院的实施细则办理。将材料合并为 PDF，同步发送至报考学院和实验室招生邮箱。"
+            },
+            {
+              "label": "广州国家实验室联培专项材料审核、综合考核及拟录取公示",
+              "source": {
+                "title": "2027年广州国家实验室-南开大学联合培养博士研究生专项计划招生简章",
+                "url": "https://www.gzlab.ac.cn/recruit/53.html",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "review",
+              "note": "报考学院进行材料审核和综合考核。具体批次及日期以学院通知为准，拟录取名单按校方程序公示。"
             }
           ],
           "source": {
@@ -54504,6 +54679,36 @@
             "publishedAt": "2026-11-20"
           },
           "kind": "system"
+        },
+        {
+          "label": "广州国家实验室联培专项纸质材料邮寄",
+          "source": {
+            "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+            "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+            "publishedAt": "2026-11-23"
+          },
+          "kind": "materials",
+          "note": "寄至报考学院，截止时间与邮寄要求按学院通知。"
+        },
+        {
+          "label": "广州国家实验室联培专项资格审查及面试答辩",
+          "source": {
+            "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+            "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+            "publishedAt": "2026-11-23"
+          },
+          "kind": "review",
+          "note": "联合招生工作组先进行资格审查和材料评审，再通知入围考生参加面试答辩。具体日期按通知。"
+        },
+        {
+          "label": "广州国家实验室联培专项拟录取公示",
+          "source": {
+            "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+            "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+            "publishedAt": "2026-11-23"
+          },
+          "kind": "review",
+          "note": "拟录取名单报中山大学研究生院和实验室审核批准后公示。"
         }
       ],
       "departments": [
@@ -55560,6 +55765,68 @@
                 "publishedAt": "2026-11-20"
               },
               "kind": "system"
+            },
+            {
+              "label": "广州国家实验室联培专项网报及缴费",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "start": "2026-11-23",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "报名原文截止时间为 12 月 20 日 24:00。"
+            },
+            {
+              "label": "广州国家实验室联培专项电子材料提交",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-21T00:00:00+08:00",
+              "kind": "materials",
+              "note": "报名系统关闭前发送至实验室。纸质材料截止时间见报考学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项纸质材料邮寄",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "materials",
+              "note": "寄至报考学院，截止时间与邮寄要求按学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项资格审查及面试答辩",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "联合招生工作组先进行资格审查和材料评审，再通知入围考生参加面试答辩。具体日期按通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项拟录取公示",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "拟录取名单报中山大学研究生院和实验室审核批准后公示。"
+            },
+            {
+              "label": "广州国家实验室联培专项招生院系目录",
+              "source": {
+                "title": "中山大学与广州国家实验室联合培养博士专项计划招生目录",
+                "url": "https://www.gzlab.ac.cn/vancheerfile/Files/2026/11/20261123150519910.xlsx",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "system",
+              "note": "专项附件列出本招生单位（330 生命科学学院）。"
             }
           ]
         },
@@ -55688,6 +55955,68 @@
                 "publishedAt": "2026-11-20"
               },
               "kind": "system"
+            },
+            {
+              "label": "广州国家实验室联培专项网报及缴费",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "start": "2026-11-23",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "报名原文截止时间为 12 月 20 日 24:00。"
+            },
+            {
+              "label": "广州国家实验室联培专项电子材料提交",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-21T00:00:00+08:00",
+              "kind": "materials",
+              "note": "报名系统关闭前发送至实验室。纸质材料截止时间见报考学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项纸质材料邮寄",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "materials",
+              "note": "寄至报考学院，截止时间与邮寄要求按学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项资格审查及面试答辩",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "联合招生工作组先进行资格审查和材料评审，再通知入围考生参加面试答辩。具体日期按通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项拟录取公示",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "拟录取名单报中山大学研究生院和实验室审核批准后公示。"
+            },
+            {
+              "label": "广州国家实验室联培专项招生院系目录",
+              "source": {
+                "title": "中山大学与广州国家实验室联合培养博士专项计划招生目录",
+                "url": "https://www.gzlab.ac.cn/vancheerfile/Files/2026/11/20261123150519910.xlsx",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "system",
+              "note": "专项附件列出本招生单位（360 药学院（广州））。"
             }
           ]
         },
@@ -55983,6 +56312,68 @@
               },
               "kind": "system",
               "note": "校方目录所列专业为生物与医药（086000）。具体报名及考核要求见报考单位简章。"
+            },
+            {
+              "label": "广州国家实验室联培专项网报及缴费",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "start": "2026-11-23",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "报名原文截止时间为 12 月 20 日 24:00。"
+            },
+            {
+              "label": "广州国家实验室联培专项电子材料提交",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-21T00:00:00+08:00",
+              "kind": "materials",
+              "note": "报名系统关闭前发送至实验室。纸质材料截止时间见报考学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项纸质材料邮寄",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "materials",
+              "note": "寄至报考学院，截止时间与邮寄要求按学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项资格审查及面试答辩",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "联合招生工作组先进行资格审查和材料评审，再通知入围考生参加面试答辩。具体日期按通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项拟录取公示",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "拟录取名单报中山大学研究生院和实验室审核批准后公示。"
+            },
+            {
+              "label": "广州国家实验室联培专项招生院系目录",
+              "source": {
+                "title": "中山大学与广州国家实验室联合培养博士专项计划招生目录",
+                "url": "https://www.gzlab.ac.cn/vancheerfile/Files/2026/11/20261123150519910.xlsx",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "system",
+              "note": "专项附件列出本招生单位（500 中山医学院（广州））。"
             }
           ]
         },
@@ -56197,6 +56588,68 @@
               },
               "kind": "system",
               "note": "校方目录所列专业为公共卫生（105300）。具体报名及考核要求见报考单位简章。"
+            },
+            {
+              "label": "广州国家实验室联培专项网报及缴费",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "start": "2026-11-23",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "报名原文截止时间为 12 月 20 日 24:00。"
+            },
+            {
+              "label": "广州国家实验室联培专项电子材料提交",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-21T00:00:00+08:00",
+              "kind": "materials",
+              "note": "报名系统关闭前发送至实验室。纸质材料截止时间见报考学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项纸质材料邮寄",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "materials",
+              "note": "寄至报考学院，截止时间与邮寄要求按学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项资格审查及面试答辩",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "联合招生工作组先进行资格审查和材料评审，再通知入围考生参加面试答辩。具体日期按通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项拟录取公示",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "拟录取名单报中山大学研究生院和实验室审核批准后公示。"
+            },
+            {
+              "label": "广州国家实验室联培专项招生院系目录",
+              "source": {
+                "title": "中山大学与广州国家实验室联合培养博士专项计划招生目录",
+                "url": "https://www.gzlab.ac.cn/vancheerfile/Files/2026/11/20261123150519910.xlsx",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "system",
+              "note": "专项附件列出本招生单位（580 生物安全学院）。"
             }
           ]
         },
@@ -56285,6 +56738,68 @@
                 "publishedAt": "2026-11-20"
               },
               "kind": "system"
+            },
+            {
+              "label": "广州国家实验室联培专项网报及缴费",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "start": "2026-11-23",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "报名原文截止时间为 12 月 20 日 24:00。"
+            },
+            {
+              "label": "广州国家实验室联培专项电子材料提交",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-21T00:00:00+08:00",
+              "kind": "materials",
+              "note": "报名系统关闭前发送至实验室。纸质材料截止时间见报考学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项纸质材料邮寄",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "materials",
+              "note": "寄至报考学院，截止时间与邮寄要求按学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项资格审查及面试答辩",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "联合招生工作组先进行资格审查和材料评审，再通知入围考生参加面试答辩。具体日期按通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项拟录取公示",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "拟录取名单报中山大学研究生院和实验室审核批准后公示。"
+            },
+            {
+              "label": "广州国家实验室联培专项招生院系目录",
+              "source": {
+                "title": "中山大学与广州国家实验室联合培养博士专项计划招生目录",
+                "url": "https://www.gzlab.ac.cn/vancheerfile/Files/2026/11/20261123150519910.xlsx",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "system",
+              "note": "专项附件列出本招生单位（590 中山医学院（深圳））。"
             }
           ]
         },
@@ -56714,6 +57229,68 @@
               },
               "kind": "system",
               "note": "校方目录所列专业为人工智能（085410）。具体报名及考核要求见报考单位简章。"
+            },
+            {
+              "label": "广州国家实验室联培专项网报及缴费",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "start": "2026-11-23",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "报名原文截止时间为 12 月 20 日 24:00。"
+            },
+            {
+              "label": "广州国家实验室联培专项电子材料提交",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-21T00:00:00+08:00",
+              "kind": "materials",
+              "note": "报名系统关闭前发送至实验室。纸质材料截止时间见报考学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项纸质材料邮寄",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "materials",
+              "note": "寄至报考学院，截止时间与邮寄要求按学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项资格审查及面试答辩",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "联合招生工作组先进行资格审查和材料评审，再通知入围考生参加面试答辩。具体日期按通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项拟录取公示",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "拟录取名单报中山大学研究生院和实验室审核批准后公示。"
+            },
+            {
+              "label": "广州国家实验室联培专项招生院系目录",
+              "source": {
+                "title": "中山大学与广州国家实验室联合培养博士专项计划招生目录",
+                "url": "https://www.gzlab.ac.cn/vancheerfile/Files/2026/11/20261123150519910.xlsx",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "system",
+              "note": "专项附件列出本招生单位（724 人工智能学院）。"
             }
           ]
         },
@@ -57369,6 +57946,68 @@
                 "publishedAt": "2026-11-20"
               },
               "kind": "system"
+            },
+            {
+              "label": "广州国家实验室联培专项网报及缴费",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "start": "2026-11-23",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "报名原文截止时间为 12 月 20 日 24:00。"
+            },
+            {
+              "label": "广州国家实验室联培专项电子材料提交",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-21T00:00:00+08:00",
+              "kind": "materials",
+              "note": "报名系统关闭前发送至实验室。纸质材料截止时间见报考学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项纸质材料邮寄",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "materials",
+              "note": "寄至报考学院，截止时间与邮寄要求按学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项资格审查及面试答辩",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "联合招生工作组先进行资格审查和材料评审，再通知入围考生参加面试答辩。具体日期按通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项拟录取公示",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "拟录取名单报中山大学研究生院和实验室审核批准后公示。"
+            },
+            {
+              "label": "广州国家实验室联培专项招生院系目录",
+              "source": {
+                "title": "中山大学与广州国家实验室联合培养博士专项计划招生目录",
+                "url": "https://www.gzlab.ac.cn/vancheerfile/Files/2026/11/20261123150519910.xlsx",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "system",
+              "note": "专项附件列出本招生单位（762 电子与信息工程学院）。"
             }
           ]
         },
@@ -58002,6 +58641,68 @@
                 "publishedAt": "2026-11-20"
               },
               "kind": "system"
+            },
+            {
+              "label": "广州国家实验室联培专项网报及缴费",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "start": "2026-11-23",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "报名原文截止时间为 12 月 20 日 24:00。"
+            },
+            {
+              "label": "广州国家实验室联培专项电子材料提交",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-21T00:00:00+08:00",
+              "kind": "materials",
+              "note": "报名系统关闭前发送至实验室。纸质材料截止时间见报考学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项纸质材料邮寄",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "materials",
+              "note": "寄至报考学院，截止时间与邮寄要求按学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项资格审查及面试答辩",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "联合招生工作组先进行资格审查和材料评审，再通知入围考生参加面试答辩。具体日期按通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项拟录取公示",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "拟录取名单报中山大学研究生院和实验室审核批准后公示。"
+            },
+            {
+              "label": "广州国家实验室联培专项招生院系目录",
+              "source": {
+                "title": "中山大学与广州国家实验室联合培养博士专项计划招生目录",
+                "url": "https://www.gzlab.ac.cn/vancheerfile/Files/2026/11/20261123150519910.xlsx",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "system",
+              "note": "专项附件列出本招生单位（800 附属第一医院）。"
             }
           ]
         },
@@ -58368,6 +59069,68 @@
               },
               "kind": "system",
               "note": "校方目录所列专业为麻醉学（105118）、肿瘤学（105121）、放射肿瘤学（105122）、放射影像学（105123）、超声医学（105124）、医学技术（105800）。具体报名及考核要求见报考单位简章。"
+            },
+            {
+              "label": "广州国家实验室联培专项网报及缴费",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "start": "2026-11-23",
+              "end": "2026-12-21T00:00:00+08:00",
+              "note": "报名原文截止时间为 12 月 20 日 24:00。"
+            },
+            {
+              "label": "广州国家实验室联培专项电子材料提交",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-21T00:00:00+08:00",
+              "kind": "materials",
+              "note": "报名系统关闭前发送至实验室。纸质材料截止时间见报考学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项纸质材料邮寄",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "materials",
+              "note": "寄至报考学院，截止时间与邮寄要求按学院通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项资格审查及面试答辩",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "联合招生工作组先进行资格审查和材料评审，再通知入围考生参加面试答辩。具体日期按通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项拟录取公示",
+              "source": {
+                "title": "广州国家实验室与中山大学2027年联合培养博士专项招生简章",
+                "url": "https://graduate.sysu.edu.cn/zsw/article/552",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "拟录取名单报中山大学研究生院和实验室审核批准后公示。"
+            },
+            {
+              "label": "广州国家实验室联培专项招生院系目录",
+              "source": {
+                "title": "中山大学与广州国家实验室联合培养博士专项计划招生目录",
+                "url": "https://www.gzlab.ac.cn/vancheerfile/Files/2026/11/20261123150519910.xlsx",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "system",
+              "note": "专项附件列出本招生单位（840 肿瘤防治中心）。"
             }
           ]
         },
@@ -156525,6 +157288,48 @@
               },
               "kind": "system",
               "note": "目录按培养单位、专业和授课语言列出招生项目。"
+            },
+            {
+              "label": "广州国家实验室联培专项网报",
+              "source": {
+                "title": "广州国家实验室-中国科学院武汉病毒研究所2027年联合培养博士生专项计划招生简章",
+                "url": "https://whiov.cas.cn/yjsjy/zsxxyjs/bszsyjs/202611/t20261123_8312905.html",
+                "publishedAt": "2026-11-23"
+              },
+              "start": "2026-12-07",
+              "end": "2027-01-08",
+              "note": "在中国科学院大学博士报名系统按报考类别填报。"
+            },
+            {
+              "label": "广州国家实验室联培专项纸质及电子材料提交",
+              "source": {
+                "title": "广州国家实验室-中国科学院武汉病毒研究所2027年联合培养博士生专项计划招生简章",
+                "url": "https://whiov.cas.cn/yjsjy/zsxxyjs/bszsyjs/202611/t20261123_8312905.html",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2027-01-12",
+              "kind": "materials",
+              "note": "按简章要求于 1 月 12 日前向招生单位提交纸质及电子材料，并向联培方提交电子版。"
+            },
+            {
+              "label": "广州国家实验室联培专项材料审核结果公示",
+              "source": {
+                "title": "广州国家实验室-中国科学院武汉病毒研究所2027年联合培养博士生专项计划招生简章",
+                "url": "https://whiov.cas.cn/yjsjy/zsxxyjs/bszsyjs/202611/t20261123_8312905.html",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "联合招生工作组审核申请材料，通过名单在培养单位网站公示。"
+            },
+            {
+              "label": "广州国家实验室联培专项复试缴费及综合考核",
+              "source": {
+                "title": "广州国家实验室-中国科学院武汉病毒研究所2027年联合培养博士生专项计划招生简章",
+                "url": "https://whiov.cas.cn/yjsjy/zsxxyjs/bszsyjs/202611/t20261123_8312905.html",
+                "publishedAt": "2026-11-23"
+              },
+              "kind": "review",
+              "note": "进入综合考核的考生在复试时缴纳 200 元。考核时间由招生单位另行通知。"
             }
           ],
           "source": {
@@ -161441,6 +162246,24 @@
               },
               "kind": "system",
               "note": "目录按培养单位、专业和授课语言列出招生项目。"
+            },
+            {
+              "label": "广州国家实验室联培专项材料审查及综合考核",
+              "source": {
+                "title": "广州健康院与广州国家实验室2027年联合培养博士研究生专项计划招生简章",
+                "url": "https://gibh.cas.cn/yjs/zsxx/lpbszxzs/202611/t20261103_8302600.html"
+              },
+              "kind": "review",
+              "note": "由联合招生工作组组织材料审核及综合考核，具体时间按培养单位通知。"
+            },
+            {
+              "label": "广州国家实验室联培专项拟录取公示",
+              "source": {
+                "title": "广州健康院与广州国家实验室2027年联合培养博士研究生专项计划招生简章",
+                "url": "https://gibh.cas.cn/yjs/zsxx/lpbszxzs/202611/t20261103_8302600.html"
+              },
+              "kind": "review",
+              "note": "拟录取名单经广州健康院招生工作领导小组审核批准后公示。"
             }
           ],
           "source": {
