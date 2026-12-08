@@ -164783,7 +164783,46 @@
           "note": "学院审核报名并根据直博接收计划组织考核，具体时点以院系通知为准。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "管理与智能科学学院（智能商学院）",
+          "windows": [
+            {
+              "label": "本科直博志愿填报及复试确认",
+              "source": {
+                "title": "合肥工业大学管理与智能科学学院（智能商学院）2027年接收推荐免试研究生工作实施细则",
+                "url": "http://som.hfut.edu.cn/info/1004/8591.htm"
+              },
+              "kind": "system",
+              "note": "联系拟报考导师，按学院通知在研招网推免服务系统填报并确认复试。"
+            },
+            {
+              "label": "本科直博复试材料交验",
+              "source": {
+                "title": "合肥工业大学管理与智能科学学院（智能商学院）2027年接收推荐免试研究生工作实施细则",
+                "url": "http://som.hfut.edu.cn/info/1004/8591.htm"
+              },
+              "kind": "materials",
+              "note": "复试时按学院要求提交材料，已在预报名系统提交者可免交。直博申请需两名本领域教授或同等职称专家推荐。"
+            },
+            {
+              "label": "本科直博线上复试预告",
+              "source": {
+                "title": "合肥工业大学管理与智能科学学院（智能商学院）2027年接收推荐免试研究生工作实施细则",
+                "url": "http://som.hfut.edu.cn/info/1004/8591.htm"
+              },
+              "start": "2026-09-22",
+              "kind": "review",
+              "note": "学院计划在该日组织腾讯会议远程面试，实际场次以学院通知为准。",
+              "tentative": true
+            }
+          ],
+          "source": {
+            "title": "合肥工业大学管理与智能科学学院（智能商学院）2027年接收推荐免试研究生工作实施细则",
+            "url": "http://som.hfut.edu.cn/info/1004/8591.htm"
+          }
+        }
+      ]
     },
     "cn-120": {
       "notice": {
@@ -194172,6 +194211,284 @@
             "publishedAt": "2026-11-30"
           },
           "code": "123"
+        },
+        {
+          "name": "林学院",
+          "windows": [
+            {
+              "label": "硕博连读申请及材料提交",
+              "source": {
+                "title": "贵州大学林学院选拔2027年硕博连读研究生的实施细则",
+                "url": "http://fc.gzu.edu.cn/2026/1207/c19526a283421/page.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "end": "2026-12-10",
+              "note": "向林学院研究生科递交个人申请和相关材料。"
+            },
+            {
+              "label": "硕博连读报名缴费",
+              "source": {
+                "title": "贵州大学林学院选拔2027年硕博连读研究生的实施细则",
+                "url": "http://fc.gzu.edu.cn/2026/1207/c19526a283421/page.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "end": "2026-12-10",
+              "kind": "payment",
+              "note": "报名时须提供财务处系统 180 元缴费凭证。"
+            },
+            {
+              "label": "硕博连读资格审查完成及公示",
+              "source": {
+                "title": "贵州大学林学院选拔2027年硕博连读研究生的实施细则",
+                "url": "http://fc.gzu.edu.cn/2026/1207/c19526a283421/page.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "end": "2026-12-11",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读外国语水平统一考试",
+              "source": {
+                "title": "贵州大学林学院选拔2027年硕博连读研究生的实施细则",
+                "url": "http://fc.gzu.edu.cn/2026/1207/c19526a283421/page.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "review",
+              "note": "学校研究生院组织笔试，考试时间另行通知。符合条件的考生可申请免试。"
+            },
+            {
+              "label": "硕博连读专业能力考核",
+              "source": {
+                "title": "贵州大学林学院选拔2027年硕博连读研究生的实施细则",
+                "url": "http://fc.gzu.edu.cn/2026/1207/c19526a283421/page.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-17T14:30:00+08:00",
+              "kind": "review",
+              "note": "贵州大学西校区崇德楼 564 室。"
+            },
+            {
+              "label": "硕博连读专业能力考核成绩公示",
+              "source": {
+                "title": "贵州大学林学院选拔2027年硕博连读研究生的实施细则",
+                "url": "http://fc.gzu.edu.cn/2026/1207/c19526a283421/page.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "review",
+              "note": "考核成绩在林学院官网公示三天。"
+            },
+            {
+              "label": "获硕博连读资格后研招网报名",
+              "source": {
+                "title": "贵州大学林学院选拔2027年硕博连读研究生的实施细则",
+                "url": "http://fc.gzu.edu.cn/2026/1207/c19526a283421/page.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "system",
+              "note": "具体报名时间由学校另行通知。"
+            }
+          ],
+          "source": {
+            "title": "贵州大学林学院选拔2027年硕博连读研究生的实施细则",
+            "url": "http://fc.gzu.edu.cn/2026/1207/c19526a283421/page.htm",
+            "publishedAt": "2026-12-07"
+          }
+        },
+        {
+          "name": "大数据与信息工程学院",
+          "windows": [
+            {
+              "label": "硕博连读申请及材料提交",
+              "source": {
+                "title": "贵州大学大数据与信息工程学院2027年硕博连读研究生实施细则（试行）",
+                "url": "https://eie.gzu.edu.cn/2026/1207/c19137a283463/page.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "end": "2026-12-10",
+              "note": "提交至贵州大学西校区崇理楼 215 室，并按通知办理信息采集。"
+            },
+            {
+              "label": "硕博连读报名缴费",
+              "source": {
+                "title": "贵州大学大数据与信息工程学院2027年硕博连读研究生实施细则（试行）",
+                "url": "https://eie.gzu.edu.cn/2026/1207/c19137a283463/page.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "end": "2026-12-10",
+              "kind": "payment",
+              "note": "报名材料须附 180 元报名费收据复印件。"
+            },
+            {
+              "label": "硕博连读资格审查完成及公示",
+              "source": {
+                "title": "贵州大学大数据与信息工程学院2027年硕博连读研究生实施细则（试行）",
+                "url": "https://eie.gzu.edu.cn/2026/1207/c19137a283463/page.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "end": "2026-12-11",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读外国语水平统一考试",
+              "source": {
+                "title": "贵州大学大数据与信息工程学院2027年硕博连读研究生实施细则（试行）",
+                "url": "https://eie.gzu.edu.cn/2026/1207/c19137a283463/page.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-14",
+              "end": "2026-12-15",
+              "kind": "review",
+              "note": "学校研究生院组织，需要参加统考的考生以实际场次和地点通知为准。",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读专业能力考核",
+              "source": {
+                "title": "贵州大学大数据与信息工程学院2027年硕博连读研究生实施细则（试行）",
+                "url": "https://eie.gzu.edu.cn/2026/1207/c19137a283463/page.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "end": "2026-12-25",
+              "kind": "review",
+              "note": "学院于该日期前组织，具体开始时间和地点另行通知。"
+            },
+            {
+              "label": "硕博连读专业能力考核成绩公示",
+              "source": {
+                "title": "贵州大学大数据与信息工程学院2027年硕博连读研究生实施细则（试行）",
+                "url": "https://eie.gzu.edu.cn/2026/1207/c19137a283463/page.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "review",
+              "note": "考核结果及接收导师在学院网站公示三天。"
+            },
+            {
+              "label": "获硕博连读资格后研招网报名",
+              "source": {
+                "title": "贵州大学大数据与信息工程学院2027年硕博连读研究生实施细则（试行）",
+                "url": "https://eie.gzu.edu.cn/2026/1207/c19137a283463/page.htm",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "system",
+              "note": "具体报名时间由学校另行通知。"
+            }
+          ],
+          "source": {
+            "title": "贵州大学大数据与信息工程学院2027年硕博连读研究生实施细则（试行）",
+            "url": "https://eie.gzu.edu.cn/2026/1207/c19137a283463/page.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "code": "117"
+        },
+        {
+          "name": "矿业学院",
+          "windows": [
+            {
+              "label": "硕博连读申请及材料提交",
+              "source": {
+                "title": "贵州大学矿业学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://mnc.gzu.edu.cn/_upload/article/files/81/54/90f5fc424e8e80e6c165de1bc929/b79a4bc7-362e-47aa-a808-38daf67b1815.pdf",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-11",
+              "note": "向矿业学院研究生科 319 室提交，并按要求完成信息采集。"
+            },
+            {
+              "label": "硕博连读报名缴费",
+              "source": {
+                "title": "贵州大学矿业学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://mnc.gzu.edu.cn/_upload/article/files/81/54/90f5fc424e8e80e6c165de1bc929/b79a4bc7-362e-47aa-a808-38daf67b1815.pdf",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-11",
+              "kind": "payment",
+              "note": "在报名阶段通过贵州大学财务处缴纳 180 元。"
+            },
+            {
+              "label": "硕博连读资格审查完成及公示",
+              "source": {
+                "title": "贵州大学矿业学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://mnc.gzu.edu.cn/_upload/article/files/81/54/90f5fc424e8e80e6c165de1bc929/b79a4bc7-362e-47aa-a808-38daf67b1815.pdf",
+                "publishedAt": "2026-12-07"
+              },
+              "end": "2026-12-11",
+              "kind": "review"
+            },
+            {
+              "label": "硕博连读外国语水平统一考试",
+              "source": {
+                "title": "贵州大学矿业学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://mnc.gzu.edu.cn/_upload/article/files/81/54/90f5fc424e8e80e6c165de1bc929/b79a4bc7-362e-47aa-a808-38daf67b1815.pdf",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-14",
+              "end": "2026-12-15",
+              "kind": "review",
+              "note": "公告拟定时段，具体考试时间和地点另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "硕博连读专业能力考核",
+              "source": {
+                "title": "贵州大学矿业学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://mnc.gzu.edu.cn/_upload/article/files/81/54/90f5fc424e8e80e6c165de1bc929/b79a4bc7-362e-47aa-a808-38daf67b1815.pdf",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-17T14:00:00+08:00",
+              "kind": "review",
+              "note": "矿业学院 314 室，进行 5 至 10 分钟的 PPT 汇报。"
+            },
+            {
+              "label": "硕博连读专业考核纸质材料交验",
+              "source": {
+                "title": "贵州大学矿业学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://mnc.gzu.edu.cn/_upload/article/files/81/54/90f5fc424e8e80e6c165de1bc929/b79a4bc7-362e-47aa-a808-38daf67b1815.pdf",
+                "publishedAt": "2026-12-07"
+              },
+              "start": "2026-12-17",
+              "kind": "materials",
+              "note": "参加考核当天提交装订后的纸质材料一式六份。"
+            },
+            {
+              "label": "硕博连读专业能力考核成绩公示",
+              "source": {
+                "title": "贵州大学矿业学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://mnc.gzu.edu.cn/_upload/article/files/81/54/90f5fc424e8e80e6c165de1bc929/b79a4bc7-362e-47aa-a808-38daf67b1815.pdf",
+                "publishedAt": "2026-12-07"
+              },
+              "end": "2026-12-21",
+              "kind": "review",
+              "note": "考核成绩在矿业学院官网公示。"
+            },
+            {
+              "label": "硕博连读拟录取名单院内报送",
+              "source": {
+                "title": "贵州大学矿业学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://mnc.gzu.edu.cn/_upload/article/files/81/54/90f5fc424e8e80e6c165de1bc929/b79a4bc7-362e-47aa-a808-38daf67b1815.pdf",
+                "publishedAt": "2026-12-07"
+              },
+              "end": "2026-12-30",
+              "kind": "review",
+              "note": "由学院报送学校研究生招生办公室，校级审定后公示。"
+            },
+            {
+              "label": "获硕博连读资格后研招网报名",
+              "source": {
+                "title": "贵州大学矿业学院2027年硕博连读研究生招生工作实施细则",
+                "url": "https://mnc.gzu.edu.cn/_upload/article/files/81/54/90f5fc424e8e80e6c165de1bc929/b79a4bc7-362e-47aa-a808-38daf67b1815.pdf",
+                "publishedAt": "2026-12-07"
+              },
+              "kind": "system",
+              "note": "具体报名时间由学校另行通知。"
+            }
+          ],
+          "source": {
+            "title": "贵州大学矿业学院2027年硕博连读研究生招生工作实施细则",
+            "url": "https://mnc.gzu.edu.cn/_upload/article/files/81/54/90f5fc424e8e80e6c165de1bc929/b79a4bc7-362e-47aa-a808-38daf67b1815.pdf",
+            "publishedAt": "2026-12-07"
+          }
         }
       ]
     },
@@ -194569,8 +194886,9 @@
     },
     "cn-178": {
       "notice": {
-        "title": "重庆医科大学人工智能医学学院2027年接收直博生工作通知",
-        "url": "https://mi.cqmu.edu.cn/info/1193/6483.htm"
+        "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+        "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+        "publishedAt": "2026-09-18"
       },
       "windows": [
         {
@@ -194582,10 +194900,354 @@
           "start": "2026-09-21T09:00:00+08:00",
           "end": "2026-10-18",
           "kind": "system",
-          "note": "人工智能医学学院要求通过研招网填报专业，再在学校报考服务系统完成具体院系、方向选择和材料上传。"
+          "note": "国家推免系统只填专业。学院、专业方向和导师按学校报考服务系统及学院公告办理。"
+        },
+        {
+          "label": "本科直博校内报考系统上传材料",
+          "source": {
+            "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+            "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+            "publishedAt": "2026-09-18"
+          },
+          "kind": "materials",
+          "note": "每个志愿分别选择学院、专业和研究方向，按章程将申请材料合并为一份 PDF 后上传。"
+        },
+        {
+          "label": "本科直博研招网待录取通知确认",
+          "source": {
+            "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+            "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+            "publishedAt": "2026-09-18"
+          },
+          "kind": "system",
+          "note": "学校向通过考核且公示无异议的申请者发送待录取通知，考生须按系统规定确认。"
+        },
+        {
+          "label": "本科直博第一批校级申请时限预告",
+          "source": {
+            "title": "重庆医科大学2027年接收推免生和直博生工作时间安排",
+            "url": "https://yjszs.cqmu.edu.cn/info/1119/2886.htm",
+            "publishedAt": "2026-09-18"
+          },
+          "end": "2026-09-22T12:00:00+08:00",
+          "note": "学校列出大致安排，具体报名时间以申请学院通知为准。",
+          "tentative": true
+        },
+        {
+          "label": "本科直博第一批校级复试时限预告",
+          "source": {
+            "title": "重庆医科大学2027年接收推免生和直博生工作时间安排",
+            "url": "https://yjszs.cqmu.edu.cn/info/1119/2886.htm",
+            "publishedAt": "2026-09-18"
+          },
+          "end": "2026-09-28",
+          "kind": "review",
+          "note": "实际复试时段、方式及地点以各学院通知为准。",
+          "tentative": true
+        },
+        {
+          "label": "本科直博第二批校级申请时限预告",
+          "source": {
+            "title": "重庆医科大学2027年接收推免生和直博生工作时间安排",
+            "url": "https://yjszs.cqmu.edu.cn/info/1119/2886.htm",
+            "publishedAt": "2026-09-18"
+          },
+          "end": "2026-10-08T12:00:00+08:00",
+          "note": "学校列出大致安排，具体报名时间以申请学院通知为准。",
+          "tentative": true
+        },
+        {
+          "label": "本科直博第二批校级复试时限预告",
+          "source": {
+            "title": "重庆医科大学2027年接收推免生和直博生工作时间安排",
+            "url": "https://yjszs.cqmu.edu.cn/info/1119/2886.htm",
+            "publishedAt": "2026-09-18"
+          },
+          "end": "2026-10-11",
+          "kind": "review",
+          "note": "实际复试时段、方式及地点以各学院通知为准。",
+          "tentative": true
+        },
+        {
+          "label": "本科直博第三批校级申请时限预告",
+          "source": {
+            "title": "重庆医科大学2027年接收推免生和直博生工作时间安排",
+            "url": "https://yjszs.cqmu.edu.cn/info/1119/2886.htm",
+            "publishedAt": "2026-09-18"
+          },
+          "end": "2026-10-12T16:00:00+08:00",
+          "note": "学校列出大致安排，具体报名时间以申请学院通知为准。",
+          "tentative": true
+        },
+        {
+          "label": "本科直博第三批校级复试时限预告",
+          "source": {
+            "title": "重庆医科大学2027年接收推免生和直博生工作时间安排",
+            "url": "https://yjszs.cqmu.edu.cn/info/1119/2886.htm",
+            "publishedAt": "2026-09-18"
+          },
+          "end": "2026-10-16",
+          "kind": "review",
+          "note": "实际复试时段、方式及地点以各学院通知为准。",
+          "tentative": true
+        },
+        {
+          "label": "本科直博拟录取名单公示",
+          "source": {
+            "title": "重庆医科大学2027年拟录取直博生、推免生名单公示",
+            "url": "https://yjszs.cqmu.edu.cn/info/1105/2900.htm",
+            "publishedAt": "2026-10-20"
+          },
+          "start": "2026-10-20",
+          "kind": "review",
+          "note": "校方公告公示期为 7 天。"
         }
       ],
       "departments": [
+        {
+          "name": "基础医学院",
+          "windows": [
+            {
+              "label": "本科直博校内申请、材料及复试安排",
+              "source": {
+                "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+                "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "note": "已列入当年直博导师表。各批次的报名、材料和复试具体时点以院系公告为准。"
+            }
+          ],
+          "source": {
+            "title": "重庆医科大学2027年接收直博生导师一览表",
+            "url": "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01",
+            "publishedAt": "2026-09-18"
+          },
+          "code": "001"
+        },
+        {
+          "name": "第一临床学院",
+          "windows": [
+            {
+              "label": "本科直博校内申请、材料及复试安排",
+              "source": {
+                "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+                "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "note": "已列入当年直博导师表。各批次的报名、材料和复试具体时点以院系公告为准。"
+            },
+            {
+              "label": "本科直博拟录取名单公示",
+              "source": {
+                "title": "重庆医科大学2027年拟录取直博生、推免生名单公示",
+                "url": "https://yjszs.cqmu.edu.cn/info/1105/2900.htm",
+                "publishedAt": "2026-10-20"
+              },
+              "start": "2026-10-20",
+              "kind": "review",
+              "note": "院系列在学校公布的直博拟录取名单中，公示期为 7 天。"
+            }
+          ],
+          "source": {
+            "title": "重庆医科大学2027年接收直博生导师一览表",
+            "url": "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01",
+            "publishedAt": "2026-09-18"
+          },
+          "code": "002"
+        },
+        {
+          "name": "第二临床学院",
+          "windows": [
+            {
+              "label": "本科直博校内申请、材料及复试安排",
+              "source": {
+                "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+                "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "note": "已列入当年直博导师表。各批次的报名、材料和复试具体时点以院系公告为准。"
+            }
+          ],
+          "source": {
+            "title": "重庆医科大学2027年接收直博生导师一览表",
+            "url": "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01",
+            "publishedAt": "2026-09-18"
+          },
+          "code": "003"
+        },
+        {
+          "name": "儿科学院",
+          "windows": [
+            {
+              "label": "本科直博校内申请、材料及复试安排",
+              "source": {
+                "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+                "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "note": "已列入当年直博导师表。各批次的报名、材料和复试具体时点以院系公告为准。"
+            },
+            {
+              "label": "本科直博拟录取名单公示",
+              "source": {
+                "title": "重庆医科大学2027年拟录取直博生、推免生名单公示",
+                "url": "https://yjszs.cqmu.edu.cn/info/1105/2900.htm",
+                "publishedAt": "2026-10-20"
+              },
+              "start": "2026-10-20",
+              "kind": "review",
+              "note": "院系列在学校公布的直博拟录取名单中，公示期为 7 天。"
+            }
+          ],
+          "source": {
+            "title": "重庆医科大学2027年接收直博生导师一览表",
+            "url": "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01",
+            "publishedAt": "2026-09-18"
+          },
+          "code": "004"
+        },
+        {
+          "name": "口腔医学院",
+          "windows": [
+            {
+              "label": "本科直博校内申请、材料及复试安排",
+              "source": {
+                "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+                "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "note": "已列入当年直博导师表。各批次的报名、材料和复试具体时点以院系公告为准。"
+            }
+          ],
+          "source": {
+            "title": "重庆医科大学2027年接收直博生导师一览表",
+            "url": "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01",
+            "publishedAt": "2026-09-18"
+          },
+          "code": "005"
+        },
+        {
+          "name": "检验医学院",
+          "windows": [
+            {
+              "label": "本科直博校内申请、材料及复试安排",
+              "source": {
+                "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+                "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "note": "已列入当年直博导师表。各批次的报名、材料和复试具体时点以院系公告为准。"
+            }
+          ],
+          "source": {
+            "title": "重庆医科大学2027年接收直博生导师一览表",
+            "url": "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01",
+            "publishedAt": "2026-09-18"
+          },
+          "code": "007"
+        },
+        {
+          "name": "公共卫生学院",
+          "windows": [
+            {
+              "label": "本科直博校内申请、材料及复试安排",
+              "source": {
+                "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+                "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "note": "已列入当年直博导师表。各批次的报名、材料和复试具体时点以院系公告为准。"
+            },
+            {
+              "label": "本科直博拟录取名单公示",
+              "source": {
+                "title": "重庆医科大学2027年拟录取直博生、推免生名单公示",
+                "url": "https://yjszs.cqmu.edu.cn/info/1105/2900.htm",
+                "publishedAt": "2026-10-20"
+              },
+              "start": "2026-10-20",
+              "kind": "review",
+              "note": "院系列在学校公布的直博拟录取名单中，公示期为 7 天。"
+            }
+          ],
+          "source": {
+            "title": "重庆医科大学2027年接收直博生导师一览表",
+            "url": "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01",
+            "publishedAt": "2026-09-18"
+          },
+          "code": "008"
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "本科直博校内申请、材料及复试安排",
+              "source": {
+                "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+                "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "note": "已列入当年直博导师表。各批次的报名、材料和复试具体时点以院系公告为准。"
+            }
+          ],
+          "source": {
+            "title": "重庆医科大学2027年接收直博生导师一览表",
+            "url": "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01",
+            "publishedAt": "2026-09-18"
+          },
+          "code": "009"
+        },
+        {
+          "name": "感染性疾病分子生物学教育部重点实验室",
+          "windows": [
+            {
+              "label": "本科直博校内申请、材料及复试安排",
+              "source": {
+                "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+                "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "note": "已列入当年直博导师表。各批次的报名、材料和复试具体时点以院系公告为准。"
+            }
+          ],
+          "source": {
+            "title": "重庆医科大学2027年接收直博生导师一览表",
+            "url": "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01",
+            "publishedAt": "2026-09-18"
+          },
+          "code": "014"
+        },
+        {
+          "name": "护理学院",
+          "windows": [
+            {
+              "label": "本科直博校内申请、材料及复试安排",
+              "source": {
+                "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+                "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "note": "已列入当年直博导师表。各批次的报名、材料和复试具体时点以院系公告为准。"
+            },
+            {
+              "label": "本科直博拟录取名单公示",
+              "source": {
+                "title": "重庆医科大学2027年拟录取直博生、推免生名单公示",
+                "url": "https://yjszs.cqmu.edu.cn/info/1105/2900.htm",
+                "publishedAt": "2026-10-20"
+              },
+              "start": "2026-10-20",
+              "kind": "review",
+              "note": "院系列在学校公布的直博拟录取名单中，公示期为 7 天。"
+            }
+          ],
+          "source": {
+            "title": "重庆医科大学2027年接收直博生导师一览表",
+            "url": "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01",
+            "publishedAt": "2026-09-18"
+          },
+          "code": "016"
+        },
         {
           "name": "人工智能医学学院",
           "windows": [
@@ -194717,6 +195379,77 @@
             "url": "https://mi.cqmu.edu.cn/info/1193/6483.htm"
           },
           "code": "020"
+        },
+        {
+          "name": "第三临床学院",
+          "windows": [
+            {
+              "label": "本科直博校内申请、材料及复试安排",
+              "source": {
+                "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+                "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "note": "已列入当年直博导师表。各批次的报名、材料和复试具体时点以院系公告为准。"
+            }
+          ],
+          "source": {
+            "title": "重庆医科大学2027年接收直博生导师一览表",
+            "url": "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01",
+            "publishedAt": "2026-09-18"
+          },
+          "code": "022"
+        },
+        {
+          "name": "附属妇女儿童医院",
+          "windows": [
+            {
+              "label": "本科直博校内申请、材料及复试安排",
+              "source": {
+                "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+                "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "note": "已列入当年直博导师表。各批次的报名、材料和复试具体时点以院系公告为准。"
+            }
+          ],
+          "source": {
+            "title": "重庆医科大学2027年接收直博生导师一览表",
+            "url": "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01",
+            "publishedAt": "2026-09-18"
+          },
+          "code": "029"
+        },
+        {
+          "name": "超声医学工程国家重点实验室",
+          "windows": [
+            {
+              "label": "本科直博校内申请、材料及复试安排",
+              "source": {
+                "title": "重庆医科大学2027年接收推荐免试研究生及直博生招生章程",
+                "url": "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+                "publishedAt": "2026-09-18"
+              },
+              "note": "已列入当年直博导师表。各批次的报名、材料和复试具体时点以院系公告为准。"
+            },
+            {
+              "label": "本科直博拟录取名单公示",
+              "source": {
+                "title": "重庆医科大学2027年拟录取直博生、推免生名单公示",
+                "url": "https://yjszs.cqmu.edu.cn/info/1105/2900.htm",
+                "publishedAt": "2026-10-20"
+              },
+              "start": "2026-10-20",
+              "kind": "review",
+              "note": "院系列在学校公布的直博拟录取名单中，公示期为 7 天。"
+            }
+          ],
+          "source": {
+            "title": "重庆医科大学2027年接收直博生导师一览表",
+            "url": "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01",
+            "publishedAt": "2026-09-18"
+          },
+          "code": "031"
         }
       ]
     },

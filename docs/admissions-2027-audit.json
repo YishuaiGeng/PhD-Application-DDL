@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 305,
     "schoolsWithCurrentDates": 302,
     "schoolsWithOfficialCandidates": 308,
-    "currentListedDepartments": 3609,
-    "currentDepartmentsWithDates": 3366,
-    "confirmedRegistrationDeadlines": 3767,
+    "currentListedDepartments": 3626,
+    "currentDepartmentsWithDates": 3375,
+    "confirmedRegistrationDeadlines": 3770,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -1257,11 +1257,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10359",
         "departmentCount": 18
       },
-      "siteCandidates": 3,
-      "sitesChecked": 13,
+      "siteCandidates": 4,
+      "sitesChecked": 14,
       "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368238.dhtml",
         "pagesChecked": 3
@@ -1269,8 +1269,10 @@
       "candidateSourceUrls": [
         "http://yjszs.hfut.edu.cn/2026/0819/c13524a322884/page.htm",
         "http://yjszs.hfut.edu.cn/2026/0915/c13524a323292/page.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "http://som.hfut.edu.cn/info/1004/8591.htm"
+      ],
+      "reviewNote": "按管理与智能科学学院（智能商学院）当年细则确认可接收直博，补录复试材料要求及预计复试日。其他单位日程待核。"
     },
     {
       "slug": "cn-66",
@@ -4424,11 +4426,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10631",
         "departmentCount": 22
       },
-      "siteCandidates": 4,
-      "sitesChecked": 14,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 1,
-      "departmentsWithDates": 1,
+      "siteCandidates": 8,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 10,
+      "verifiedCurrentDepartments": 14,
+      "departmentsWithDates": 6,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368452.dhtml",
         "pagesChecked": 3
@@ -4437,8 +4439,13 @@
         "https://mi.cqmu.edu.cn/info/1193/6483.htm",
         "https://mi.cqmu.edu.cn/info/1193/6503.htm",
         "https://mi.cqmu.edu.cn/info/1193/6509.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://yjszs.cqmu.edu.cn/info/1105/2900.htm",
+        "https://yjszs.cqmu.edu.cn/info/1119/2884.htm",
+        "https://yjszs.cqmu.edu.cn/info/1119/2886.htm",
+        "https://yjszs.cqmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1537491340&wbfileid=8023E3B2F3331C92113E60F377495F01"
+      ],
+      "reviewNote": "按校级章程、三批次时间表及当年官方直博导师表核实 14 个招生单位。拟录取公告的直博附件列出 5 个院系，已添加其适用的公示信息。其他院系的独立时点待核。人工智能医学学院沿用学院的批次调整公告。"
     },
     {
       "slug": "cn-179",
@@ -10704,19 +10711,24 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10657",
         "departmentCount": 25
       },
-      "siteCandidates": 2,
-      "sitesChecked": 8,
+      "siteCandidates": 6,
+      "sitesChecked": 12,
       "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 1,
-      "departmentsWithDates": 1,
+      "verifiedCurrentDepartments": 4,
+      "departmentsWithDates": 4,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368502.dhtml",
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
         "https://agr.gzu.edu.cn/2026/1130/c17664a282946/page.htm",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "http://fc.gzu.edu.cn/2026/1207/c19526a283421/page.htm",
+        "https://eie.gzu.edu.cn/2026/1207/c19137a283463/page.htm",
+        "https://mnc.gzu.edu.cn/2026/1207/c19290a283434/page.htm",
+        "https://mnc.gzu.edu.cn/_upload/article/files/81/54/90f5fc424e8e80e6c165de1bc929/b79a4bc7-362e-47aa-a808-38daf67b1815.pdf"
+      ],
+      "reviewNote": "核实林学院、大数据与信息工程学院和矿业学院硕博连读选拔细则及材料、收费、考核、公示节点。林学院和矿业学院的细则正文以院系名称标识，院系页面暂沿用不带代码的当年记录。校级普通招考目录和获硕博连读资格后的研招网报名时间待核。"
     },
     {
       "slug": "cn-936",
