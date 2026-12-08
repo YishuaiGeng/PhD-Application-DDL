@@ -106517,6 +106517,36 @@
           "start": "2026-11-25T08:00:00+08:00",
           "end": "2026-12-06T22:00:00+08:00",
           "note": "校方简章说明缴费时间另行通知。"
+        },
+        {
+          "label": "博士复试前资格与材料原件核验",
+          "source": {
+            "title": "宁夏医科大学2027年博士研究生招生复试录取工作方案-宁夏医科大学研究生院",
+            "url": "http://www.nxmu.edu.cn/yjsy/info/1009/3602.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "kind": "materials",
+          "note": "提前备好身份证、学历学位证书、学历学籍核验结果及其他报名材料原件，按招生单位通知办理。"
+        },
+        {
+          "label": "博士现场面试",
+          "source": {
+            "title": "宁夏医科大学2027年博士研究生招生复试录取工作方案-宁夏医科大学研究生院",
+            "url": "http://www.nxmu.edu.cn/yjsy/info/1009/3602.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "kind": "review",
+          "note": "面试时间由各二级招生单位通知。技能测试仅面向专业学位博士考生。"
+        },
+        {
+          "label": "博士拟录取名单公示",
+          "source": {
+            "title": "宁夏医科大学2027年博士研究生招生复试录取工作方案-宁夏医科大学研究生院",
+            "url": "http://www.nxmu.edu.cn/yjsy/info/1009/3602.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "kind": "review",
+          "note": "拟录取名单经学校审核后在网上公示 7 日。"
         }
       ],
       "departments": [
@@ -138916,6 +138946,41 @@
           "start": "2027-01-07T09:00:00+08:00",
           "end": "2027-01-13T17:00:00+08:00",
           "kind": "review"
+        },
+        {
+          "label": "申请审核制英语初试准考证下载",
+          "source": {
+            "title": "关于北京中医药大学2027年“申请-审核制”博士研究生招生初试英语考试的通知",
+            "url": "https://yanjiusheng.bucm.edu.cn/zsjy/bszs/11c8206989f5445a89013aef794b5978.htm",
+            "publishedAt": "2026-12-04"
+          },
+          "start": "2026-12-08",
+          "end": "2026-12-13T08:30:00+08:00",
+          "kind": "system",
+          "note": "通过材料审核的考生登录校内博士研究生招生系统下载打印。"
+        },
+        {
+          "label": "申请审核制英语初试",
+          "source": {
+            "title": "关于北京中医药大学2027年“申请-审核制”博士研究生招生初试英语考试的通知",
+            "url": "https://yanjiusheng.bucm.edu.cn/zsjy/bszs/11c8206989f5445a89013aef794b5978.htm",
+            "publishedAt": "2026-12-04"
+          },
+          "start": "2026-12-13T08:30:00+08:00",
+          "end": "2026-12-13T11:30:00+08:00",
+          "kind": "review",
+          "note": "在和平街校区教学楼后楼教室举行，具体考场见准考证。"
+        },
+        {
+          "label": "申请审核制英语初试承诺书提交",
+          "source": {
+            "title": "关于北京中医药大学2027年“申请-审核制”博士研究生招生初试英语考试的通知",
+            "url": "https://yanjiusheng.bucm.edu.cn/zsjy/bszs/11c8206989f5445a89013aef794b5978.htm",
+            "publishedAt": "2026-12-04"
+          },
+          "start": "2026-12-13T08:30:00+08:00",
+          "kind": "materials",
+          "note": "考前打印并本人签字，进入考场后按现场要求交。"
         }
       ],
       "departments": [
@@ -159164,9 +159229,9 @@
     },
     "cn-159": {
       "notice": {
-        "title": "杭州电子科技大学2027年接收推荐免试攻读博士、硕士学位研究生章程",
-        "url": "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
-        "publishedAt": "2026-09-14"
+        "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+        "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+        "publishedAt": "2026-12-08"
       },
       "windows": [
         {
@@ -159211,6 +159276,86 @@
           "kind": "review",
           "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
           "tentative": true
+        },
+        {
+          "label": "学术学位博士首批网上报名",
+          "source": {
+            "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+            "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "start": "2026-12-08",
+          "end": "2027-01-06"
+        },
+        {
+          "label": "学术学位博士报名缴费",
+          "source": {
+            "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+            "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "kind": "payment",
+          "note": "网报时按报名须知完成缴费。"
+        },
+        {
+          "label": "学术学位博士申请材料提交",
+          "source": {
+            "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+            "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "kind": "materials",
+          "note": "按学院及报名须知要求寄送。"
+        },
+        {
+          "label": "学术学位博士申请考核",
+          "source": {
+            "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+            "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "kind": "review",
+          "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
+        },
+        {
+          "label": "专业学位博士首批网上报名",
+          "source": {
+            "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+            "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "start": "2026-12-08",
+          "end": "2027-01-06"
+        },
+        {
+          "label": "专业学位博士报名缴费",
+          "source": {
+            "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+            "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "kind": "payment",
+          "note": "网报时按报名须知完成缴费。"
+        },
+        {
+          "label": "专业学位博士申请材料提交",
+          "source": {
+            "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+            "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "kind": "materials",
+          "note": "按学院及报名须知要求寄送。"
+        },
+        {
+          "label": "专业学位博士申请考核",
+          "source": {
+            "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+            "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "kind": "review",
+          "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
         }
       ],
       "departments": [
@@ -159239,6 +159384,46 @@
               "kind": "review",
               "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
               "tentative": true
+            },
+            {
+              "label": "学术学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "学术学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "学术学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "学术学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
             }
           ],
           "source": {
@@ -159272,6 +159457,86 @@
               "kind": "review",
               "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
               "tentative": true
+            },
+            {
+              "label": "学术学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "学术学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "学术学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "学术学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
+            },
+            {
+              "label": "专业学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "专业学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "专业学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "专业学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
             }
           ],
           "source": {
@@ -159305,6 +159570,86 @@
               "kind": "review",
               "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
               "tentative": true
+            },
+            {
+              "label": "学术学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "学术学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "学术学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "学术学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
+            },
+            {
+              "label": "专业学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "专业学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "专业学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "专业学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
             }
           ],
           "source": {
@@ -159338,6 +159683,86 @@
               "kind": "review",
               "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
               "tentative": true
+            },
+            {
+              "label": "学术学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "学术学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "学术学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "学术学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
+            },
+            {
+              "label": "专业学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "专业学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "专业学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "专业学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
             }
           ],
           "source": {
@@ -159371,6 +159796,86 @@
               "kind": "review",
               "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
               "tentative": true
+            },
+            {
+              "label": "学术学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "学术学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "学术学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "学术学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
+            },
+            {
+              "label": "专业学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "专业学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "专业学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "专业学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
             }
           ],
           "source": {
@@ -159404,6 +159909,46 @@
               "kind": "review",
               "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
               "tentative": true
+            },
+            {
+              "label": "学术学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "学术学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "学术学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "学术学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
             }
           ],
           "source": {
@@ -159437,6 +159982,46 @@
               "kind": "review",
               "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
               "tentative": true
+            },
+            {
+              "label": "学术学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "学术学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "学术学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "学术学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
             }
           ],
           "source": {
@@ -159470,6 +160055,86 @@
               "kind": "review",
               "note": "学校原则上要求于 10 月 16 日前完成。具体日期和批次由报考学院公布。",
               "tentative": true
+            },
+            {
+              "label": "学术学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "学术学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "学术学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "学术学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
+            },
+            {
+              "label": "专业学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "专业学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "专业学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "专业学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
             }
           ],
           "source": {
@@ -159477,6 +160142,148 @@
             "url": "https://grs.hdu.edu.cn/_upload/article/files/b4/c9/e2174f0d464d9f6e48e0fdb4e066/07c032b6-ddd7-4064-b582-e18bcf7c0d2b.xlsx"
           },
           "code": "150"
+        },
+        {
+          "name": "微电子研究院",
+          "windows": [
+            {
+              "label": "学术学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "学术学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "学术学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "学术学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
+            },
+            {
+              "label": "专业学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "专业学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "专业学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "专业学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年专业学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
+            }
+          ],
+          "source": {
+            "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+            "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "180"
+        },
+        {
+          "name": "杭州电子科技大学都柏林电子信息工程国际学院",
+          "windows": [
+            {
+              "label": "学术学位博士首批网上报名",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "学术学位博士报名缴费",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "网报时按报名须知完成缴费。"
+            },
+            {
+              "label": "学术学位博士申请材料提交",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "按学院及报名须知要求寄送。"
+            },
+            {
+              "label": "学术学位博士申请考核",
+              "source": {
+                "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+                "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "学院审核申请材料并安排综合考核，具体日期由学院后续公布。"
+            }
+          ],
+          "source": {
+            "title": "杭州电子科技大学2027年学术学位博士研究生招生章程",
+            "url": "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "190"
         }
       ]
     },
@@ -169891,9 +170698,9 @@
     },
     "cn-100": {
       "notice": {
-        "title": "四川农业大学关于2027年接收推免研究生（含直博生）工作的通知",
-        "url": "https://yan.sicau.edu.cn/info/1025/18969.htm",
-        "publishedAt": "2026-09-17"
+        "title": "四川农业大学2027年博士研究生招生章程",
+        "url": "https://yan.sicau.edu.cn/info/1026/21009.htm",
+        "publishedAt": "2026-12-08"
       },
       "windows": [
         {
@@ -169937,9 +170744,156 @@
           },
           "kind": "payment",
           "note": "通过学校缴费平台缴纳 120 元，按报考单位通知办理。"
+        },
+        {
+          "label": "首批申请审核及硕博连读研招网报名",
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "start": "2026-12-08",
+          "end": "2026-12-21"
+        },
+        {
+          "label": "首批申请审核及硕博连读报名费缴纳",
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "start": "2026-12-08",
+          "end": "2026-12-21",
+          "kind": "payment",
+          "note": "在研招网上报名时缴纳 180 元。"
+        },
+        {
+          "label": "首批申请审核及硕博连读纸质材料递交",
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "end": "2026-12-23",
+          "kind": "materials",
+          "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+        },
+        {
+          "label": "首批申请审核及硕博连读电子材料提交",
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "kind": "materials",
+          "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+        },
+        {
+          "label": "首批申请审核及硕博连读复试费缴纳",
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "kind": "payment",
+          "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+        },
+        {
+          "label": "首批申请审核及硕博连读复试",
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "kind": "review",
+          "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+        },
+        {
+          "label": "后续普通招考报名预告",
+          "source": {
+            "title": "四川农业大学2027年博士研究生招生章程",
+            "url": "https://yan.sicau.edu.cn/info/1026/21009.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "note": "章程预计 2027 年 3 至 4 月，主要面向首批后仍有剩余计划的专业。",
+          "tentative": true
         }
       ],
       "departments": [
+        {
+          "name": "农学院",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "401"
+        },
         {
           "name": "动物科技学院",
           "windows": [
@@ -169965,13 +170919,373 @@
               "start": "2026-09-23T09:30:00+08:00",
               "kind": "review",
               "note": "可现场或线上参加，按通知提前 30 分钟。线下地点为成都校区科技园二期 C204-A 室。"
+            },
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
             }
           ],
           "source": {
             "title": "四川农业大学动物科技学院2027年推免及直博工作通知",
             "url": "https://dky.sicau.edu.cn/info/1096/15763.htm",
             "publishedAt": "2026-09-18"
-          }
+          },
+          "code": "402"
+        },
+        {
+          "name": "动物医学院",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "403"
+        },
+        {
+          "name": "林学院",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "404"
+        },
+        {
+          "name": "园艺学院",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "405"
+        },
+        {
+          "name": "资源学院",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "406"
         },
         {
           "name": "环境学院",
@@ -169998,13 +171312,299 @@
               "start": "2026-09-18",
               "kind": "review",
               "note": "9 月 18 日起组织，具体时间和地点另行通知。"
+            },
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
             }
           ],
           "source": {
             "title": "四川农业大学环境学院2027年推免及直博复试录取工作通知",
             "url": "https://hjxy.sicau.edu.cn/info/1281/16473.htm",
             "publishedAt": "2026-09-17"
-          }
+          },
+          "code": "407"
+        },
+        {
+          "name": "经济学院",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "408"
+        },
+        {
+          "name": "管理学院",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "409"
+        },
+        {
+          "name": "风景园林学院",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "410"
         },
         {
           "name": "水稻研究所",
@@ -170041,13 +171641,151 @@
               },
               "kind": "materials",
               "note": "报到时提交对应纸质材料，具体时段按研究所通知。"
+            },
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
             }
           ],
           "source": {
             "title": "四川农业大学水稻研究所2027年推免及直博复试录取工作通知",
             "url": "https://rice.sicau.edu.cn/info/1130/6717.htm",
             "publishedAt": "2026-09-17"
-          }
+          },
+          "code": "411"
+        },
+        {
+          "name": "小麦研究所",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "412"
         },
         {
           "name": "玉米研究所",
@@ -170073,13 +171811,77 @@
               },
               "kind": "review",
               "note": "具体时间及地点由研究所电话通知。"
+            },
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
             }
           ],
           "source": {
             "title": "四川农业大学玉米研究所2027年推免及直博工作通知",
             "url": "https://maize.sicau.edu.cn/info/1004/4039.htm",
             "publishedAt": "2026-09-18"
-          }
+          },
+          "code": "413"
         },
         {
           "name": "动物营养研究所",
@@ -170104,13 +171906,595 @@
               "start": "2026-09-23",
               "kind": "review",
               "note": "9 月 23 日起组织，具体场次另行通知，汇报材料按复试小组要求提交。"
+            },
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
             }
           ],
           "source": {
             "title": "四川农业大学动物营养研究所2027年推免及直博复试录取工作通知",
             "url": "https://yys.sicau.edu.cn/info/1030/10855.htm",
             "publishedAt": "2026-09-18"
-          }
+          },
+          "code": "414"
+        },
+        {
+          "name": "理学院",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "415"
+        },
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "416"
+        },
+        {
+          "name": "机电学院",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "417"
+        },
+        {
+          "name": "食品学院",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "418"
+        },
+        {
+          "name": "国家重点实验室",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "431"
+        },
+        {
+          "name": "草业科技学院",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "443"
+        },
+        {
+          "name": "水产学院",
+          "windows": [
+            {
+              "label": "首批申请审核及硕博连读研招网报名",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21"
+            },
+            {
+              "label": "首批申请审核及硕博连读报名费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-08",
+              "end": "2026-12-21",
+              "kind": "payment",
+              "note": "在研招网上报名时缴纳 180 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读纸质材料递交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-23",
+              "kind": "materials",
+              "note": "通知要求 12 月 23 日之前邮寄或直接交到报考单位。报名以递交纸质材料为准。"
+            },
+            {
+              "label": "首批申请审核及硕博连读电子材料提交",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "materials",
+              "note": "扫描成一个 PDF，通过公告中的链接或二维码同时提交电子版。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试费缴纳",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "payment",
+              "note": "复试名单公布后，通过学校网站缴纳 120 元。"
+            },
+            {
+              "label": "首批申请审核及硕博连读复试",
+              "source": {
+                "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+                "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "通过资格审核者参加复试，具体时间见报考单位通知。"
+            }
+          ],
+          "source": {
+            "title": "关于2027年申请审核制、硕博连读博士研究生招生的通知（第一批）",
+            "url": "https://yan.sicau.edu.cn/info/1026/21019.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "code": "449"
         }
       ]
     },
@@ -199557,9 +201941,9 @@
     },
     "cn-30": {
       "notice": {
-        "title": "北京工业大学2027年接收推荐免试研究生（含直博生）工作办法",
-        "url": "https://yanzhao.bjut.edu.cn/info/1723/18152.htm",
-        "publishedAt": "2026-09-06"
+        "title": "北京工业大学2027年学术学位博士研究生招生章程-北京工业大学研究生招生网",
+        "url": "https://yanzhao.bjut.edu.cn/info/1709/18221.htm",
+        "publishedAt": "2026-12-07"
       },
       "windows": [
         {
@@ -199613,6 +201997,102 @@
           },
           "kind": "system",
           "note": "收到通知后在学院规定的时间内确认。"
+        },
+        {
+          "label": "学术学位申请考核首批校级报名系统开放",
+          "source": {
+            "title": "北京工业大学2027年学术学位博士研究生招生章程-北京工业大学研究生招生网",
+            "url": "https://yanzhao.bjut.edu.cn/info/1709/18221.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "start": "2026-12-21",
+          "end": "2027-03-31",
+          "kind": "system",
+          "note": "各学院公布具体学科专业报名时间。"
+        },
+        {
+          "label": "学术学位申请考核网上缴费",
+          "source": {
+            "title": "北京工业大学2027年学术学位博士研究生招生章程-北京工业大学研究生招生网",
+            "url": "https://yanzhao.bjut.edu.cn/info/1709/18221.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "kind": "payment",
+          "note": "每批次通过网报系统缴纳 200 元，截止时间见学院细则。"
+        },
+        {
+          "label": "学术学位申请考核申请材料提交",
+          "source": {
+            "title": "北京工业大学2027年学术学位博士研究生招生章程-北京工业大学研究生招生网",
+            "url": "https://yanzhao.bjut.edu.cn/info/1709/18221.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "kind": "materials",
+          "note": "按学院指定方式提交，接收或寄出时限见学院细则。"
+        },
+        {
+          "label": "工程专业学位申请考核首批校级报名系统开放",
+          "source": {
+            "title": "北京工业大学2027年工程类专业学位博士研究生招生章程-北京工业大学研究生招生网",
+            "url": "https://yanzhao.bjut.edu.cn/info/1709/18222.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "start": "2026-12-21",
+          "end": "2027-03-31",
+          "kind": "system",
+          "note": "各学院公布具体学科专业报名时间。"
+        },
+        {
+          "label": "工程专业学位申请考核网上缴费",
+          "source": {
+            "title": "北京工业大学2027年工程类专业学位博士研究生招生章程-北京工业大学研究生招生网",
+            "url": "https://yanzhao.bjut.edu.cn/info/1709/18222.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "kind": "payment",
+          "note": "每批次通过网报系统缴纳 200 元，截止时间见学院细则。"
+        },
+        {
+          "label": "工程专业学位申请考核申请材料提交",
+          "source": {
+            "title": "北京工业大学2027年工程类专业学位博士研究生招生章程-北京工业大学研究生招生网",
+            "url": "https://yanzhao.bjut.edu.cn/info/1709/18222.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "kind": "materials",
+          "note": "按学院指定方式提交，接收或寄出时限见学院细则。"
+        },
+        {
+          "label": "少数民族骨干工程专业学位首批校级报名系统开放",
+          "source": {
+            "title": "北京工业大学2027年“少数民族高层次骨干人才计划”工程类专业学位博士研究生招生工作管理办法-北京工业大学研究生招生网",
+            "url": "https://yanzhao.bjut.edu.cn/info/1709/18225.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "start": "2026-12-21",
+          "end": "2027-03-31",
+          "kind": "system",
+          "note": "各学院公布具体学科专业报名时间。"
+        },
+        {
+          "label": "少数民族骨干工程专业学位网上缴费",
+          "source": {
+            "title": "北京工业大学2027年“少数民族高层次骨干人才计划”工程类专业学位博士研究生招生工作管理办法-北京工业大学研究生招生网",
+            "url": "https://yanzhao.bjut.edu.cn/info/1709/18225.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "kind": "payment",
+          "note": "每批次通过网报系统缴纳 200 元，截止时间见学院细则。"
+        },
+        {
+          "label": "少数民族骨干工程专业学位申请材料提交",
+          "source": {
+            "title": "北京工业大学2027年“少数民族高层次骨干人才计划”工程类专业学位博士研究生招生工作管理办法-北京工业大学研究生招生网",
+            "url": "https://yanzhao.bjut.edu.cn/info/1709/18225.htm",
+            "publishedAt": "2026-12-07"
+          },
+          "kind": "materials",
+          "note": "按学院指定方式提交，接收或寄出时限见学院细则。"
         }
       ],
       "departments": [

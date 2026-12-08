@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 307,
     "schoolsWithCurrentDates": 304,
     "schoolsWithOfficialCandidates": 311,
-    "currentListedDepartments": 3657,
-    "currentDepartmentsWithDates": 3419,
-    "confirmedRegistrationDeadlines": 3826,
+    "currentListedDepartments": 3675,
+    "currentDepartmentsWithDates": 3437,
+    "confirmedRegistrationDeadlines": 3866,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -25,9 +25,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10005",
         "departmentCount": 13
       },
-      "siteCandidates": 18,
-      "sitesChecked": 28,
-      "verifiedSchoolTimeItems": 5,
+      "siteCandidates": 21,
+      "sitesChecked": 32,
+      "verifiedSchoolTimeItems": 14,
       "verifiedCurrentDepartments": 14,
       "departmentsWithDates": 14,
       "chsiProfile": {
@@ -52,8 +52,12 @@
         "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=EC4FD873770E93A4F7884F3886703ADA",
         "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=F623679780C616D7F42BE058ED3B0DDF",
         "https://yanzhao.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1995908470&wbfileid=FF97ED5C419F92DEE2930DAE3661AE94",
-        "https://yz.chsi.com.cn/tm/"
-      ]
+        "https://yz.chsi.com.cn/tm/",
+        "https://yanzhao.bjut.edu.cn/info/1709/18221.htm",
+        "https://yanzhao.bjut.edu.cn/info/1709/18222.htm",
+        "https://yanzhao.bjut.edu.cn/info/1709/18225.htm"
+      ],
+      "reviewNote": "校级章程明确学术、工程专业以及少数民族骨干工程专博的首批系统开放时间。具体学院截止日期待学院细则公布。"
     },
     {
       "slug": "cn-31",
@@ -819,19 +823,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10026",
         "departmentCount": 18
       },
-      "siteCandidates": 2,
-      "sitesChecked": 8,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 3,
+      "sitesChecked": 9,
+      "verifiedSchoolTimeItems": 7,
       "verifiedCurrentDepartments": 19,
       "departmentsWithDates": 19,
       "candidateSourceUrls": [
         "https://yanjiusheng.bucm.edu.cn/docs/2026-11/b588594304a243159e6bc3ab43386114.pdf",
-        "https://yanjiusheng.bucm.edu.cn/docs/2026-12/4021bcaedd664705aea8412d9da10f43.pdf"
+        "https://yanjiusheng.bucm.edu.cn/docs/2026-12/4021bcaedd664705aea8412d9da10f43.pdf",
+        "https://yanjiusheng.bucm.edu.cn/zsjy/bszs/11c8206989f5445a89013aef794b5978.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367885.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "按学校公告补核申请审核制的英语初试时刻、准考证下载和考场承诺书要求。"
     },
     {
       "slug": "cn-50",
@@ -2082,11 +2088,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10626",
         "departmentCount": 20
       },
-      "siteCandidates": 8,
-      "sitesChecked": 18,
-      "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 5,
-      "departmentsWithDates": 5,
+      "siteCandidates": 10,
+      "sitesChecked": 21,
+      "verifiedSchoolTimeItems": 11,
+      "verifiedCurrentDepartments": 21,
+      "departmentsWithDates": 21,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368486.dhtml",
         "pagesChecked": 3
@@ -2099,8 +2105,11 @@
         "https://hjxy.sicau.edu.cn/info/1281/16473.htm",
         "https://maize.sicau.edu.cn/info/1004/4039.htm",
         "https://rice.sicau.edu.cn/info/1130/6717.htm",
-        "https://yys.sicau.edu.cn/info/1030/10855.htm"
-      ]
+        "https://yys.sicau.edu.cn/info/1030/10855.htm",
+        "https://yan.sicau.edu.cn/info/1026/21009.htm",
+        "https://yan.sicau.edu.cn/info/1026/21019.htm"
+      ],
+      "reviewNote": "首批申请审核和硕博连读公告附有 21 个二级招生单位代码，已补录共同的报名、缴费及材料时限。各招生单位复试场次仍待核。"
     },
     {
       "slug": "cn-101",
@@ -4014,23 +4023,25 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10336",
         "departmentCount": 9
       },
-      "siteCandidates": 5,
-      "sitesChecked": 16,
-      "verifiedSchoolTimeItems": 4,
-      "verifiedCurrentDepartments": 8,
-      "departmentsWithDates": 8,
+      "siteCandidates": 7,
+      "sitesChecked": 19,
+      "verifiedSchoolTimeItems": 12,
+      "verifiedCurrentDepartments": 10,
+      "departmentsWithDates": 10,
       "candidateSourceUrls": [
         "https://grs.hdu.edu.cn/2026/1026/c13269a302275/page.htm",
         "https://grs.hdu.edu.cn/2026/0914/c13800a300304/page.htm",
         "https://grs.hdu.edu.cn/_upload/article/files/b4/c9/e2174f0d464d9f6e48e0fdb4e066/07c032b6-ddd7-4064-b582-e18bcf7c0d2b.xlsx",
         "https://www.lingboyan.com/academicinfo-2-6459",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://grs.hdu.edu.cn/2026/1207/c13499a303543/page.htm",
+        "https://grs.hdu.edu.cn/2026/1207/c13499a303547/page.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368219.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "学校官网章程与当年直博专业目录确认 8 个本科直博招生单位。已录入研招网注册、全国志愿填报时段及校级复试工作节点。学院独立复试日程及普通招考日程待核查。"
+      "reviewNote": "学校官网章程与当年直博专业目录确认 8 个本科直博招生单位。已录入研招网注册、全国志愿填报时段及校级复试工作节点。学院独立复试日程及普通招考日程待核查。 核实学术和专业学位章程的首批网报时段。校级章程列出 10 个学术学位和 6 个专业学位招生单位，合计 10 个。"
     },
     {
       "slug": "cn-160",
@@ -9594,9 +9605,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10752",
         "departmentCount": 10
       },
-      "siteCandidates": 6,
-      "sitesChecked": 14,
-      "verifiedSchoolTimeItems": 1,
+      "siteCandidates": 8,
+      "sitesChecked": 16,
+      "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 10,
       "departmentsWithDates": 10,
       "candidateSourceUrls": [
@@ -9605,7 +9616,9 @@
         "https://www.nxmu.edu.cn/yjsy/info/1040/3585.htm",
         "https://www.nxmu.edu.cn/yjsy/info/1009/3586.htm",
         "http://www.nxmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1673356690&wbfileid=18120345",
-        "https://www.nxmu.edu.cn/__local/6/05/5B/2161A0C98F349676BC1C131BC18_6978CC69_4233D.pdf"
+        "https://www.nxmu.edu.cn/__local/6/05/5B/2161A0C98F349676BC1C131BC18_6978CC69_4233D.pdf",
+        "http://www.nxmu.edu.cn/__local/1/67/A6/B7723B74EDA99B7B5DB0E6A34B0_B968A3EF_2FD72.pdf",
+        "http://www.nxmu.edu.cn/yjsy/info/1009/3602.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368603.dhtml",
