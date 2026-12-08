@@ -11,8 +11,8 @@
     "schoolsWithCurrentDates": 318,
     "schoolsWithOfficialCandidates": 324,
     "currentListedDepartments": 3780,
-    "currentDepartmentsWithDates": 3527,
-    "confirmedRegistrationDeadlines": 4086,
+    "currentDepartmentsWithDates": 3530,
+    "confirmedRegistrationDeadlines": 4089,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -2366,11 +2366,11 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10558",
         "departmentCount": 76
       },
-      "siteCandidates": 79,
-      "sitesChecked": 97,
-      "verifiedSchoolTimeItems": 9,
+      "siteCandidates": 86,
+      "sitesChecked": 108,
+      "verifiedSchoolTimeItems": 13,
       "verifiedCurrentDepartments": 76,
-      "departmentsWithDates": 73,
+      "departmentsWithDates": 76,
       "candidateSourceUrls": [
         "https://graduate.sysu.edu.cn/zsw/article/548",
         "https://chinesezh.sysu.edu.cn/zh-hans/node/2478",
@@ -2450,13 +2450,20 @@
         "https://www.sysush.com/content/b59467e9-f5ef-4594-bf5b-a81f8f842297",
         "https://graduate.sysu.edu.cn/zsw/article/545",
         "https://graduate.sysu.edu.cn/zsw/article/554",
-        "https://graduate.sysu.edu.cn/zsw/sites/default/files/2026-11/%E5%B0%91%E6%95%B0%E6%B0%91%E6%97%8F%E9%AB%98%E5%B1%82%E6%AC%A1%E9%AA%A8%E5%B9%B2%E4%BA%BA%E6%89%8D%E8%AE%A1%E5%88%92%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E4%B8%93%E4%B8%9A.pdf"
+        "https://graduate.sysu.edu.cn/zsw/sites/default/files/2026-11/%E5%B0%91%E6%95%B0%E6%B0%91%E6%97%8F%E9%AB%98%E5%B1%82%E6%AC%A1%E9%AA%A8%E5%B9%B2%E4%BA%BA%E6%89%8D%E8%AE%A1%E5%88%92%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E4%B8%93%E4%B8%9A.pdf",
+        "https://graduate.sysu.edu.cn/zsw/article/551",
+        "https://graduate.sysu.edu.cn/zsw/sites/default/files/2026-11/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A62027%E5%B9%B4%E6%B5%B7%E5%A4%96%E7%9B%B4%E5%8D%9A%E6%8B%9B%E7%94%9F%E5%8D%95%E4%BD%8D%E9%80%9A%E8%AE%AF%E5%BD%95_0.pdf",
+        "https://graduate.sysu.edu.cn/zsw/sites/default/files/2026-11/1.%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A62027%E5%B9%B4%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0.pdf",
+        "https://graduate.sysu.edu.cn/zsw/sites/default/files/2026-11/3.%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A62027%E5%B9%B4%E9%9D%9E%E5%85%A8%E6%97%A5%E5%88%B6%E5%8D%9A%E5%A3%AB%E6%8B%9B%E7%94%9F%E4%B8%93%E4%B8%9A%E6%B8%85%E5%8D%95.pdf",
+        "https://saa.sysu.edu.cn/article/865",
+        "https://www.sysucc.org.cn/sites/cc.prod.sysucloud2.sysu.edu.cn/files/2026-12/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E8%82%BF%E7%98%A4%E9%98%B2%E6%B2%BB%E4%B8%AD%E5%BF%832027%E5%B9%B4%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0.pdf",
+        "https://www.zssy.com.cn/article/30741"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368411.dhtml",
         "pagesChecked": 3
       },
-      "reviewNote": "按研招办汇总复核 63 个招生单位的当年纸质材料节点，保留邮寄或送达口径、专业范围和精确时刻。修订大气科学学院网报起始时刻，并补录鹏城国家实验室、大湾区大学、广州国家实验室三项联培专项。 复核岭南学院考核日程和材料学院实施办法，补录公共卫生学院学术学位以及思政骨干在职专项。逐份核对代码 590 的校区和医院简章，深圳校区原件为 12 月 23 日前提交，第七和第八医院纸质材料均为 12 月 20 日前提交。 补录少数民族骨干计划的资格确认与报考规则，按目录标注普通计划、定向广西医学及定向南疆教师专项对应招生单位。"
+      "reviewNote": "按研招办汇总复核 63 个招生单位的当年纸质材料节点，保留邮寄或送达口径、专业范围和精确时刻。修订大气科学学院网报起始时刻，并补录鹏城国家实验室、大湾区大学、广州国家实验室三项联培专项。 复核岭南学院考核日程和材料学院实施办法，补录公共卫生学院学术学位以及思政骨干在职专项。逐份核对代码 590 的校区和医院简章，深圳校区原件为 12 月 23 日前提交，第七和第八医院纸质材料均为 12 月 20 日前提交。 补录少数民族骨干计划的资格确认与报考规则，按目录标注普通计划、定向广西医学及定向南疆教师专项对应招生单位。 补核航空航天学院、附属第三医院及肿瘤防治中心公开招考网报、材料、考核及公示要求。 非全日制清单按 48 个代码核对，代码 590 的专业按中山医学院（深圳）及第七、第八医院培养备注对应。 按 16 个代码对应海外高校本科毕业生直博招生单位，实际申请和考核场次以院系通知为准。"
     },
     {
       "slug": "cn-105",
