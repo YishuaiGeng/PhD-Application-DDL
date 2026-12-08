@@ -74985,6 +74985,79 @@
           },
           "kind": "review",
           "note": "院系原则上现场考核，公布进入考核名单。校研究生招生委员会审定拟录取名单后统一公示。"
+        },
+        {
+          "label": "来华留学博士第一阶段网上申请及缴费",
+          "source": {
+            "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+            "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+            "publishedAt": "2026-11-03"
+          },
+          "start": "2026-11-05",
+          "end": "2026-12-10",
+          "note": "本阶段可同步申请中国政府奖学金高水平研究生项目和上海市外国留学生政府奖学金。"
+        },
+        {
+          "label": "来华留学博士第二阶段网上申请及缴费",
+          "source": {
+            "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+            "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+            "publishedAt": "2026-11-03"
+          },
+          "start": "2027-03-01",
+          "end": "2027-03-31",
+          "note": "通过复旦大学外国留学生申请系统完成申请。"
+        },
+        {
+          "label": "来华留学博士英文授课申请简章",
+          "source": {
+            "title": "复旦大学2027年外国留学生研究生英文授课项目招生简章",
+            "url": "https://iso.fudan.edu.cn/33/94/c51270a799636/page.htm",
+            "publishedAt": "2026-11-03"
+          },
+          "kind": "system",
+          "note": "英文授课项目适用同一学校申请日程。联合项目的日程按项目官网及目录联系方式核实。"
+        },
+        {
+          "label": "来华留学博士联系导师和提交电子材料",
+          "source": {
+            "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+            "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+            "publishedAt": "2026-11-03"
+          },
+          "kind": "materials",
+          "note": "先联系导师，经导师同意后通过学校系统提交材料。报名费为 800 元。"
+        },
+        {
+          "label": "来华留学博士院系考核",
+          "source": {
+            "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+            "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+            "publishedAt": "2026-11-03"
+          },
+          "kind": "review",
+          "note": "由申请院系审核材料并安排考核。考核方式及场次由院系通知。"
+        },
+        {
+          "label": "来华留学博士两阶段录取结果查询",
+          "source": {
+            "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+            "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+            "publishedAt": "2026-11-03"
+          },
+          "kind": "review",
+          "note": "第一阶段结果自 2027 年 3 月上旬起查询，第二阶段结果自 2027 年 6 月下旬起查询。",
+          "tentative": true
+        },
+        {
+          "label": "英文授课博士校际联合项目目录",
+          "source": {
+            "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+            "publishedAt": "2026-11-03"
+          },
+          "kind": "system",
+          "note": "目录还列出西湖大学数学博士及中国顶尖大学国际学生博士联合招考项目（JUSTCOOL:PhD）。按目录所列项目联系方式确认其具体报考时段。"
         }
       ],
       "departments": [
@@ -75080,6 +75153,40 @@
               "kind": "review",
               "note": "暂定 2027 年 3 月上旬。具体场次另行通知。",
               "tentative": true
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 1 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -75179,6 +75286,40 @@
               },
               "kind": "review",
               "note": "学校研究生招生委员会审议后由研究生院统一公示。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 5 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -75243,6 +75384,49 @@
               },
               "end": "2026-09-27T12:00:00+08:00",
               "note": "研究所本轮另招收学术学位物理学直博生。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 13 页起。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -75299,6 +75483,40 @@
               },
               "end": "2026-09-21",
               "kind": "system"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 16 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -75468,6 +75686,40 @@
               "kind": "review",
               "note": "暂定 2027 年 3 月中旬前。具体场次另行通知。",
               "tentative": true
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 18 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -75527,6 +75779,40 @@
               },
               "kind": "review",
               "note": "学校研究生招生委员会审议后由研究生院统一公示。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 18 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -75591,6 +75877,40 @@
               },
               "kind": "review",
               "note": "由学校研究生院统一公示。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 19 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -75671,6 +75991,49 @@
               },
               "kind": "review",
               "note": "按选拔办法由研究生院统一公示。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 21 页起。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -75742,6 +76105,49 @@
               "kind": "review",
               "note": "暂定 2027 年 2 月下旬。具体场次另行通知。",
               "tentative": true
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 24 页起。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -75830,6 +76236,49 @@
               "start": "2026-09-11",
               "kind": "review",
               "note": "药学院发布工程硕博士培养改革专项复试和候补名单。实际考核安排见后续通知。"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 31 页起。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -75942,6 +76391,49 @@
               },
               "end": "2026-09-21",
               "kind": "system"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 39 页起。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -75998,6 +76490,40 @@
               },
               "end": "2026-09-21",
               "kind": "system"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 43 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -76054,6 +76580,49 @@
               },
               "end": "2026-09-21",
               "kind": "system"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 48 页起。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -76110,6 +76679,49 @@
               },
               "end": "2026-09-21",
               "kind": "system"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 53 页起。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -76166,6 +76778,49 @@
               },
               "end": "2026-09-21",
               "kind": "system"
+            },
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 55 页起。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
             }
           ],
           "source": {
@@ -76174,6 +76829,1248 @@
             "publishedAt": "2026-08-31"
           },
           "code": "309"
+        },
+        {
+          "name": "上海市生物医药技术研究院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 31 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "上海数学与交叉学科研究院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 57 页起。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "上海数学中心",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 26 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "中华古籍保护研究院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 25 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "中国语言文学系",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 2 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "临床医学院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 33 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "代谢与整合生物学研究院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 28 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "全球公共政策研究院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 28 页起。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "公共卫生学院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 30 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "历史地理研究中心",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 25 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "哲学学院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 6 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "国际关系与公共事务学院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 8 页起。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "基础医学院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 29 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "外国语言文学学院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 3 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "大数据学院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 29 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "大气与海洋科学系",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 36 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "护理学院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 32 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "放射医学研究所",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 31 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "数学科学学院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 10 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "新闻学院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 4 页起。"
+            },
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "物理学系",
+          "windows": [
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生英文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/94/c51270a799636/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生英文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/94/c51270a799636/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "生物医学研究院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 34 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "管理学院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 19 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "类脑智能科学与技术研究院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 28 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "脑科学研究院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 35 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "脑科学转化研究院",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 35 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "西湖大学",
+          "windows": [
+            {
+              "label": "来华留学博士英文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生英文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/33/87/c52157a799623/page.htm",
+            "publishedAt": "2026-11-03"
+          }
+        },
+        {
+          "name": "高等教育研究所",
+          "windows": [
+            {
+              "label": "来华留学博士中文授课专业目录",
+              "source": {
+                "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+                "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "kind": "system",
+              "note": "本院系见校方 PDF 目录第 18 页起。"
+            },
+            {
+              "label": "来华留学博士第一阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2026-11-05",
+              "end": "2026-12-10",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            },
+            {
+              "label": "来华留学博士第二阶段校级网报时段",
+              "source": {
+                "title": "复旦大学2027年外国留学生研究生中文授课项目招生简章",
+                "url": "https://iso.fudan.edu.cn/33/90/c51270a799632/page.htm",
+                "publishedAt": "2026-11-03"
+              },
+              "start": "2027-03-01",
+              "end": "2027-03-31",
+              "kind": "system",
+              "note": "网上提交材料并缴费。具体考核日程见报考院系通知。"
+            }
+          ],
+          "source": {
+            "title": "复旦大学2027年外国留学生中文授课博士研究生招生专业目录",
+            "url": "https://iso.fudan.edu.cn/46/cc/c51270a804556/page.htm",
+            "publishedAt": "2026-11-03"
+          }
         }
       ]
     },
@@ -202362,6 +204259,65 @@
           },
           "kind": "review",
           "note": "招生单位组织复试。复试合格者在研招网推免服务系统按通知确认待录取。"
+        },
+        {
+          "label": "来华留学博士网上申请",
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          },
+          "start": "2026-10-15",
+          "end": "2027-06-01",
+          "note": "面向北京和珠海校区目录所列专业，通过学校留学生申请系统提交。"
+        },
+        {
+          "label": "来华留学博士中国政府奖学金 B 类第一轮",
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          },
+          "start": "2026-10-15",
+          "end": "2027-02-15",
+          "note": "在国家留学基金委和学校留学生系统分别注册并提交。"
+        },
+        {
+          "label": "来华留学博士中国政府奖学金 B 类第二轮",
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          },
+          "start": "2027-02-16",
+          "end": "2027-04-15",
+          "note": "在国家留学基金委和学校留学生系统分别注册并提交。"
+        },
+        {
+          "label": "来华留学博士地方及校级奖学金申请截止",
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          },
+          "end": "2027-05-01",
+          "note": "北京政府奖学金适用于北京校区，广东政府奖学金适用于珠海校区。“留学北理”奖学金同日截止。"
+        },
+        {
+          "label": "来华留学博士电子材料提交",
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          },
+          "start": "2026-10-15",
+          "end": "2027-06-01",
+          "kind": "materials",
+          "note": "包括个人陈述和研究计划、两封推荐信及北京理工大学导师推荐表。奖学金申请依相应批次时限提交。"
+        },
+        {
+          "label": "来华留学博士报名费缴纳",
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          },
+          "kind": "payment",
+          "note": "报名费 600 元。"
         }
       ],
       "departments": [
@@ -202408,6 +204364,17 @@
               },
               "kind": "review",
               "note": "具体场次和地点由各系通知。"
+            },
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为机械工程、动力工程及工程热物理。授课语种及奖学金批次见校方简章。"
             }
           ],
           "source": {
@@ -202649,6 +204616,17 @@
               "start": "2026-09-15",
               "kind": "review",
               "note": "9 月 15 日起分方向组织，具体场次由各方向通知。"
+            },
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为网络空间安全。授课语种及奖学金批次见校方简章。"
             }
           ],
           "source": {
@@ -202679,12 +204657,443 @@
               },
               "kind": "review",
               "note": "各研究所根据实际情况确定具体日期。"
+            },
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为电子科学与技术、集成电路科学与工程。授课语种及奖学金批次见校方简章。"
             }
           ],
           "source": {
             "title": "北京理工大学集成电路与电子学院2027年推免及直博办法",
             "url": "https://ice.bit.edu.cn/xxfw/tzgg1/d7694cd94f5c4ceea018f72e5dbec71e.htm",
             "publishedAt": "2026-09-04"
+          }
+        },
+        {
+          "name": "空天科学与技术学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为航空宇航科学与技术、力学。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "机电学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为力学、安全科学与工程、机械工程。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "光电学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为光学工程、仪器科学与技术。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "信息与电子学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为信息与通信工程。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "自动化学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为控制科学与工程。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "计算机学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为计算机科学与技术。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "材料学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为材料科学与工程。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "化学与化工学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为化学、化学工程与技术。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "生命学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为生物学。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "医学技术学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为生物医学工程。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "物理学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为物理学。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "管理学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为管理科学与工程、工商管理学、国民经济动员学。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "国际组织创新学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为公共管理学、法学。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "经济学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为应用经济学、理论经济学。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "教育学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为教育学。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "法学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为法学。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "设计与艺术学院",
+          "windows": [
+            {
+              "label": "北京校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为设计学。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "珠海校区·空天信息学域",
+          "windows": [
+            {
+              "label": "珠海校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为计算机科学与技术、航空宇航科学与技术。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "珠海校区·能源交通学域",
+          "windows": [
+            {
+              "label": "珠海校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为机械工程、材料科学与工程、动力工程及工程热物理。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "珠海校区·海洋科技学域",
+          "windows": [
+            {
+              "label": "珠海校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为力学、控制科学与工程。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+          }
+        },
+        {
+          "name": "珠海校区·社会科学学域",
+          "windows": [
+            {
+              "label": "珠海校区来华留学博士网上申请",
+              "source": {
+                "title": "北京理工大学2027年国际学生研究生项目介绍",
+                "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
+              },
+              "start": "2026-10-15",
+              "end": "2027-06-01",
+              "kind": "system",
+              "note": "项目介绍列出的博士专业为工商管理学、应用经济学。授课语种及奖学金批次见校方简章。"
+            }
+          ],
+          "source": {
+            "title": "北京理工大学2027年国际学生研究生项目介绍",
+            "url": "https://isc.bit.edu.cn/docs/2026-11/496b02a70f4b4406a8d373578eb03d46.pdf"
           }
         }
       ]
