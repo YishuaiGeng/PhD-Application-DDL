@@ -7,11 +7,11 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 305,
-    "schoolsWithCurrentDates": 302,
-    "schoolsWithOfficialCandidates": 308,
-    "currentListedDepartments": 3627,
-    "currentDepartmentsWithDates": 3376,
+    "schoolsWithCurrentRecords": 307,
+    "schoolsWithCurrentDates": 304,
+    "schoolsWithOfficialCandidates": 310,
+    "currentListedDepartments": 3634,
+    "currentDepartmentsWithDates": 3383,
     "confirmedRegistrationDeadlines": 3771,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
@@ -143,9 +143,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10151",
         "departmentCount": 19
       },
-      "siteCandidates": 6,
-      "sitesChecked": 21,
-      "verifiedSchoolTimeItems": 11,
+      "siteCandidates": 7,
+      "sitesChecked": 22,
+      "verifiedSchoolTimeItems": 12,
       "verifiedCurrentDepartments": 1,
       "departmentsWithDates": 1,
       "candidateSourceUrls": [
@@ -154,14 +154,15 @@
         "https://nvc.dlmu.edu.cn/info/1049/13383.htm",
         "https://grs.dlmu.edu.cn/info/1139/34691.htm",
         "https://grs.dlmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2074486004&wbfileid=0DD7900B780948CBEE4593C684D2E139",
-        "https://grs.dlmu.edu.cn/zsgz/bsyjs.htm"
+        "https://grs.dlmu.edu.cn/zsgz/bsyjs.htm",
+        "https://grs.dlmu.edu.cn/info/1139/34821.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368030.dhtml",
         "pagesChecked": 3
       },
       "schoolAdmissionsIndex": "https://grs.dlmu.edu.cn/zsgz/bsyjs.htm",
-      "reviewNote": "核对 2027 年校级章程、实施细则入口及航海学院首批通知。补录学校拟录取公示预告。官方全日制目录下载需验证码，其他单位的首批具体日程待核实。"
+      "reviewNote": "核对 2027 年校级章程、实施细则入口及航海学院首批通知。补录学校拟录取公示预告。官方全日制目录下载需验证码，其他单位的首批具体日程待核实。 补录本科直博和硕士推免拟录取公示。院系实施细则压缩包及拟录取名单附件下载仍要求验证码。"
     },
     {
       "slug": "cn-34",
@@ -5609,15 +5610,21 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10113",
         "departmentCount": 10
       },
-      "siteCandidates": 0,
-      "sitesChecked": 15,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 3,
+      "sitesChecked": 18,
+      "verifiedSchoolTimeItems": 1,
+      "verifiedCurrentDepartments": 1,
+      "departmentsWithDates": 1,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367993.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://soft.sxau.edu.cn/__local/6/72/A6/07703C13FE232008638B3FC8E36_D801F25A_44F7F.pdf",
+        "https://soft.sxau.edu.cn/info/1047/5847.htm",
+        "https://yz.chsi.com.cn/tm/"
+      ],
+      "reviewNote": "按软件学院官网页面及 PDF 原文核实农业工程（082800）接收本科直博。具体复试日期和其他招生单位的当年安排待核实。"
     },
     {
       "slug": "cn-270",
@@ -8919,15 +8926,30 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=11658",
         "departmentCount": 10
       },
-      "siteCandidates": 0,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 12,
+      "sitesChecked": 23,
+      "verifiedSchoolTimeItems": 5,
+      "verifiedCurrentDepartments": 6,
+      "departmentsWithDates": 6,
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368440.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "candidateSourceUrls": [
+        "https://ai.hainnu.edu.cn/2026/0924/c1156a169903/page.htm",
+        "https://mksxy.hainnu.edu.cn/2026/0927/c405a169980/page.htm",
+        "https://mksxy.hainnu.edu.cn/_upload/article/files/9c/38/b700070b45f08d62d8b523a0eae8/5f2193a9-7417-4bee-8d8c-f2abc0a1fc94.pdf",
+        "https://smxy.hainnu.edu.cn/2026/0924/c3207a169916/page.htm",
+        "https://smxy.hainnu.edu.cn/_upload/article/files/b4/69/8b8e5c604be1a4877931773c9e4d/5ccf08fd-a24f-4dd8-b824-df9ca97951e7.pdf",
+        "https://wxy.hainnu.edu.cn/2026/0923/c693a169822/page.htm",
+        "https://wxy.hainnu.edu.cn/_upload/article/files/4f/1b/b81fda794d9f87d914a456075aa4/252150ed-f031-4d14-8529-b8669f5b992e.zip",
+        "https://wxy.hainnu.edu.cn/_upload/article/files/4f/1b/b81fda794d9f87d914a456075aa4/c5ed4cec-8d17-4fbe-9dbd-9da5dc07315a.pdf",
+        "https://yjsc.hainnu.edu.cn/2026/0914/c1830a169409/page.htm",
+        "https://yjsc.hainnu.edu.cn/2026/1016/c1779a170344/page.htm",
+        "https://yjsc.hainnu.edu.cn/_upload/article/files/85/46/4930c6f442f3b7a1906961941a6c/f047b642-e7e7-43e2-af05-348f337ef829.pdf",
+        "https://yz.chsi.com.cn/tm/"
+      ],
+      "reviewNote": "根据校方最新版推免直博办法及当年直博专业目录核实 6 个招生单位，录入文学院、马克思主义学院、生命科学学院、人工智能学院独立细则。化学与化工学院、物理与电子工程学院的独立时点及全校普通招考章程待核实。"
     },
     {
       "slug": "cn-512",
