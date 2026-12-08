@@ -10,9 +10,9 @@
     "schoolsWithCurrentRecords": 307,
     "schoolsWithCurrentDates": 304,
     "schoolsWithOfficialCandidates": 311,
-    "currentListedDepartments": 3636,
-    "currentDepartmentsWithDates": 3385,
-    "confirmedRegistrationDeadlines": 3772,
+    "currentListedDepartments": 3639,
+    "currentDepartmentsWithDates": 3387,
+    "confirmedRegistrationDeadlines": 3778,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -880,8 +880,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10613",
         "departmentCount": 25
       },
-      "siteCandidates": 23,
-      "sitesChecked": 30,
+      "siteCandidates": 24,
+      "sitesChecked": 31,
       "verifiedSchoolTimeItems": 8,
       "verifiedCurrentDepartments": 26,
       "departmentsWithDates": 26,
@@ -912,7 +912,8 @@
         "https://yz.swjtu.edu.cn/vatuu/WebAction?setAction=newsDetail&viewType=web&newsId=BD041C9469B0E28B",
         "https://yz.swjtu.edu.cn/vatuu/WebAction?setAction=newsDetail&viewType=web&newsId=C86D9AE7D22C84A9",
         "https://yz.swjtu.edu.cn/vatuu/WebAction?setAction=newsDetail&viewType=web&newsId=D426CA49619157FE",
-        "https://zzxy.swjtu.edu.cn/info/1067/24521.htm"
+        "https://zzxy.swjtu.edu.cn/info/1067/24521.htm",
+        "https://sfl.swjtu.edu.cn/info/1271/40855.htm"
       ]
     },
     {
@@ -1177,19 +1178,22 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10056",
         "departmentCount": 26
       },
-      "siteCandidates": 2,
-      "sitesChecked": 10,
-      "verifiedSchoolTimeItems": 4,
+      "siteCandidates": 4,
+      "sitesChecked": 12,
+      "verifiedSchoolTimeItems": 5,
       "verifiedCurrentDepartments": 30,
       "departmentsWithDates": 30,
       "candidateSourceUrls": [
         "https://sie.tju.edu.cn/lxtd/bs/202609/t20260930_324732.html",
-        "http://sie.tju.edu.cn/lxtd/bs/202609/t20260930_324732.html"
+        "http://sie.tju.edu.cn/lxtd/bs/202609/t20260930_324732.html",
+        "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202612/P020261202618894217184.pdf",
+        "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202612/t20261202_324848.htm"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367959.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "按校级公告和名单附件核实 25 个招生单位的 2027 年硕博连读拟录取公示。"
     },
     {
       "slug": "cn-61",
@@ -2836,8 +2840,8 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10285",
         "departmentCount": 30
       },
-      "siteCandidates": 11,
-      "sitesChecked": 21,
+      "siteCandidates": 12,
+      "sitesChecked": 22,
       "verifiedSchoolTimeItems": 4,
       "verifiedCurrentDepartments": 5,
       "departmentsWithDates": 5,
@@ -2856,7 +2860,8 @@
         "https://yjs.suda.edu.cn/0e/73/c8386a724595/page.htm",
         "https://yjs.suda.edu.cn/da/52/c8365a711250/page.htm",
         "https://yjs.suda.edu.cn/e4/0c/c8365a713740/page.htm",
-        "https://yz.chsi.com.cn/tm/"
+        "https://yz.chsi.com.cn/tm/",
+        "https://funsom.suda.edu.cn/12/f3/c5816a725747/page.htm"
       ]
     },
     {
@@ -10707,9 +10712,9 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=10635",
         "departmentCount": 40
       },
-      "siteCandidates": 45,
-      "sitesChecked": 156,
-      "verifiedSchoolTimeItems": 2,
+      "siteCandidates": 46,
+      "sitesChecked": 157,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 40,
       "departmentsWithDates": 40,
       "chsiProfile": {
@@ -10761,9 +10766,10 @@
         "https://xwcm.swu.edu.cn/info/1072/4011.htm",
         "https://yyyl.swu.edu.cn/info/1068/4811.htm",
         "https://zhibao.swu.edu.cn/info/1152/9403.htm",
-        "https://zihuan.swu.edu.cn/info/1051/13826.htm"
+        "https://zihuan.swu.edu.cn/info/1051/13826.htm",
+        "https://yz.swu.edu.cn/03-xinandaxue2027nianzhongguo-xilawenminghujianzhuanxiangboshiyanjiushengzhaoshengjianzhang.pdf"
       ],
-      "reviewNote": "逐项复核校级汇总中的 40 个招生单位、43 份细则，确认各单位材料期限并补录考核月份。另补录教育学部两类学位基本情况问卷和法学院拟录取后体检报告期限。学院具体考核场次待后续通知。"
+      "reviewNote": "逐项复核校级汇总中的 40 个招生单位、43 份细则，确认各单位材料期限并补录考核月份。另补录教育学部两类学位基本情况问卷和法学院拟录取后体检报告期限。学院具体考核场次待后续通知。 补录历史文化学院 民族学院中国－希腊文明互鉴专项秋季批次的报名、缴费和纸质及电子材料截止。"
     },
     {
       "slug": "cn-935",
@@ -10849,8 +10855,8 @@
         "departmentCount": 11
       },
       "siteCandidates": 5,
-      "sitesChecked": 15,
-      "verifiedSchoolTimeItems": 5,
+      "sitesChecked": 17,
+      "verifiedSchoolTimeItems": 6,
       "verifiedCurrentDepartments": 11,
       "departmentsWithDates": 11,
       "chsiProfile": {
@@ -10858,8 +10864,11 @@
         "pagesChecked": 3
       },
       "candidateSourceUrls": [
-        "https://yjs.cumtb.edu.cn/2027nianzhongguokuangyedaxuebeijingboshizhaoshengjianzhang11.27.pdf"
-      ]
+        "https://yjs.cumtb.edu.cn/2027nianzhongguokuangyedaxuebeijingboshizhaoshengjianzhang11.27.pdf",
+        "https://yjs.cumtb.edu.cn/2027jishuobolianduniluqugongshimingdan.pdf",
+        "https://yjs.cumtb.edu.cn/info/1013/16473.htm"
+      ],
+      "reviewNote": "按校级公告和名单附件核实 9 个招生单位的 2027 年硕博连读拟录取公示。"
     },
     {
       "slug": "cn-1007",
@@ -11491,18 +11500,31 @@
         "url": "https://yz.chsi.com.cn/bsmlcx/cx/zymlIndex?dwdm=14423",
         "departmentCount": 4
       },
-      "siteCandidates": 1,
-      "sitesChecked": 9,
-      "verifiedSchoolTimeItems": 1,
-      "verifiedCurrentDepartments": 1,
-      "departmentsWithDates": 1,
+      "siteCandidates": 13,
+      "sitesChecked": 24,
+      "verifiedSchoolTimeItems": 2,
+      "verifiedCurrentDepartments": 4,
+      "departmentsWithDates": 3,
       "candidateSourceUrls": [
-        "https://yanzhao.shanghaitech.edu.cn/2026/1202/c9217a1130478/page.htm"
+        "https://yanzhao.shanghaitech.edu.cn/2026/1202/c9217a1130478/page.htm",
+        "https://bme.shanghaitech.edu.cn/bsyjszs/list.htm",
+        "https://sist.shanghaitech.edu.cn/2026/1126/c2826a1130237/page.htm",
+        "https://slst.shanghaitech.edu.cn/2026/1127/c319a1130291/page.htm",
+        "https://spst.shanghaitech.edu.cn/2026/1126/c2413a1130254/page.htm",
+        "https://yanzhao.shanghaitech.edu.cn/2026/1109/c2420a1129704/page.htm",
+        "https://yanzhao.shanghaitech.edu.cn/2026/1125/c2420a1130214/page.htm",
+        "https://yanzhao.shanghaitech.edu.cn/2026/1126/c2420a1130230/page.htm",
+        "https://yanzhao.shanghaitech.edu.cn/2026/1127/c2420a1130289/page.htm",
+        "https://yanzhao.shanghaitech.edu.cn/_upload/article/files/06/d7/6716f3b346619097b77d59710262/3fcb105f-df88-49d8-a2a8-7d0818c1e6af.pdf",
+        "https://yanzhao.shanghaitech.edu.cn/_upload/article/files/4c/87/7fdae17d45f49ecce9c4072e291b/bf7d5b3b-ef89-4ae9-b8f9-ce5e26bd531d.pdf",
+        "https://yanzhao.shanghaitech.edu.cn/_upload/article/files/e9/1b/968c146649dc90da561a17ca9842/f81266fe-bc86-43ab-94b7-c0025d27f116.pdf",
+        "https://yanzhao.shanghaitech.edu.cn/_upload/article/files/fe/fa/5998647c4f54b2083d86dc7703f2/1302beea-b19a-4f0e-b365-76c8e92ab348.pdf"
       ],
       "chsiProfile": {
         "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-1725132009.dhtml",
         "pagesChecked": 3
-      }
+      },
+      "reviewNote": "按学校章程核对四个招生联系学院。补录生命、信息、物质三个学院的钱塘联培安排，并录入信息学院通计划、上海期智研究院未来学者计划。生物医学工程学院当年报名时间及各专项考核场次待核实。"
     },
     {
       "slug": "cn-3254",
