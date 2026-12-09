@@ -7,12 +7,12 @@
     "schools": 409,
     "chsiMatched": 397,
     "chsiListedDepartments": 5321,
-    "schoolsWithCurrentRecords": 321,
-    "schoolsWithCurrentDates": 318,
-    "schoolsWithOfficialCandidates": 324,
-    "currentListedDepartments": 3839,
-    "currentDepartmentsWithDates": 3631,
-    "confirmedRegistrationDeadlines": 4268,
+    "schoolsWithCurrentRecords": 322,
+    "schoolsWithCurrentDates": 319,
+    "schoolsWithOfficialCandidates": 325,
+    "currentListedDepartments": 3846,
+    "currentDepartmentsWithDates": 3638,
+    "confirmedRegistrationDeadlines": 4276,
     "chsiProfilesMatched": 401,
     "chsiProfilesChecked": 401
   },
@@ -11755,16 +11755,23 @@
       "chsiCatalog": {
         "state": "unmatched"
       },
-      "siteCandidates": 0,
-      "sitesChecked": 18,
-      "verifiedSchoolTimeItems": 0,
-      "verifiedCurrentDepartments": 0,
-      "departmentsWithDates": 0,
+      "siteCandidates": 6,
+      "sitesChecked": 25,
+      "verifiedSchoolTimeItems": 6,
+      "verifiedCurrentDepartments": 7,
+      "departmentsWithDates": 7,
       "chsiProfile": {
         "status": "notMatched"
       },
-      "candidateSourceUrls": [],
-      "reviewNote": "研招网未匹配到分校独立招生条目，东北大学以 10145 在研招网列出目录。分校适用的当年批次和招生院系待核实。 秦皇岛分院官网确认与东北大学共享博士学位点，分院博士招生栏目目前最新章程为 2026 年。已复查东北大学当年校级目录与报名须知，分校当年的博士报考批次及对应院系待核实。 秦皇岛分院硕士栏目已转载校级推免工作办法，分校院系当年博士招生安排待核实。",
+      "candidateSourceUrls": [
+        "https://graduate.neuq.edu.cn/dsxx/bssds.htm",
+        "https://graduate.neuq.edu.cn/fygk/yjsjygk.htm",
+        "https://yz.neu.edu.cn/2026/1103/c5945a482143/page.htm",
+        "https://yz.neu.edu.cn/2026/1103/c5945a482148/page.htm",
+        "https://yz.neu.edu.cn/2026/1104/c5946a482160/page.htm",
+        "https://zycl.neuq.edu.cn/info/1455/6535.htm"
+      ],
+      "reviewNote": "研招网未匹配到分校独立招生条目，东北大学以 10145 在研招网列出目录。分校适用的当年批次和招生院系待核实。 秦皇岛分院官网确认与东北大学共享博士学位点，分院博士招生栏目目前最新章程为 2026 年。已复查东北大学当年校级目录与报名须知，分校当年的博士报考批次及对应院系待核实。 秦皇岛分院硕士栏目已转载校级推免工作办法，分校院系当年博士招生安排待核实。 按分校研究生教育概况、分校官网导师名单和东北大学2027年博士目录逐条交叉，确认分校导师通过东北大学 10145 的七个招生院系列入当年目录。双优行动和普通招考预告使用东北大学校级来源，确认范围为已匹配导师所在院系。分校培养地点、名额和各院系具体考核日期仍待招考单位确认。",
       "schoolAdmissionsIndex": "https://graduate.neuq.edu.cn/zsxx/bszs.htm"
     },
     {
