@@ -260719,6 +260719,1285 @@
           "code": "017"
         }
       ]
+    },
+    "cn-250": {
+      "notice": {
+        "title": "浙江中医药大学2027年博士研究生招生简章",
+        "url": "https://yjsgl.zcmu.edu.cn/show/6168",
+        "publishedAt": "2026-12-09"
+      },
+      "windows": [
+        {
+          "label": "硕博连读及申请考核网上报名",
+          "source": {
+            "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+            "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+            "publishedAt": "2026-12-09"
+          },
+          "start": "2026-12-10T09:00:00+08:00",
+          "end": "2026-12-23T09:00:00+08:00",
+          "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+        },
+        {
+          "label": "硕博连读及申请考核电子材料上传",
+          "source": {
+            "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+            "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+            "publishedAt": "2026-12-09"
+          },
+          "end": "2026-12-23T09:00:00+08:00",
+          "kind": "materials",
+          "note": "在报名系统上传基本资料和学术成果类材料。"
+        },
+        {
+          "label": "硕博连读及申请考核缴费",
+          "source": {
+            "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+            "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+            "publishedAt": "2026-12-09"
+          },
+          "start": "2026-12-24",
+          "kind": "payment",
+          "note": "校方预计于 12 月 24 日启动，具体缴费时间和方式以另行通知为准。",
+          "tentative": true
+        },
+        {
+          "label": "本科直博第一批报名",
+          "source": {
+            "title": "浙江中医药大学2027年接收推荐免试攻读硕士学位研究生及本科直博生复试相关通知",
+            "url": "https://yjsgl.zcmu.edu.cn/show/6123",
+            "publishedAt": "2026-09-24"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-09-23T14:00:00+08:00"
+        },
+        {
+          "label": "本科直博第一批复试",
+          "source": {
+            "title": "浙江中医药大学2027年接收推荐免试攻读硕士学位研究生及本科直博生复试相关通知",
+            "url": "https://yjsgl.zcmu.edu.cn/show/6123",
+            "publishedAt": "2026-09-24"
+          },
+          "start": "2026-09-28",
+          "end": "2026-09-30",
+          "kind": "review",
+          "note": "校级通知列为预计时段，实际复试安排以学院通知为准。",
+          "tentative": true
+        },
+        {
+          "label": "本科直博第二批报名截止",
+          "source": {
+            "title": "浙江中医药大学2027年接收推荐免试攻读硕士学位及本科直博生招生报名名单公示（第二批）",
+            "url": "https://yjsgl.zcmu.edu.cn/show/6135",
+            "publishedAt": "2026-10-08"
+          },
+          "end": "2026-10-07"
+        }
+      ],
+      "departments": [
+        {
+          "name": "医学院（基础医学院）",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        },
+        {
+          "name": "医学院（第一临床医学院）",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        },
+        {
+          "name": "医学院（第三临床医学院）",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        },
+        {
+          "name": "人文与管理学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        },
+        {
+          "name": "医学院（联合培养基地）",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        },
+        {
+          "name": "中医药人工智能学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        },
+        {
+          "name": "公共卫生学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        },
+        {
+          "name": "生命科学学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        },
+        {
+          "name": "医学院（第二临床医学院）",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        },
+        {
+          "name": "护理学院",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        },
+        {
+          "name": "医学院（中西医结合临床医学院）",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        },
+        {
+          "name": "医学院（杭州临床医学院）",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        },
+        {
+          "name": "医学院（第四临床医学院）",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        },
+        {
+          "name": "医学院（第五临床医学院）",
+          "windows": [
+            {
+              "label": "硕博连读及申请考核网上报名",
+              "source": {
+                "title": "浙江中医药大学2027年硕博连读及“申请-考核制”博士研究生网上报名通知",
+                "url": "https://yjsgl.zcmu.edu.cn/show/6169",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-23T09:00:00+08:00",
+              "note": "报名系统关闭前提交报名信息并按通知上传电子申请材料。"
+            }
+          ],
+          "source": {
+            "title": "浙江中医药大学2027年博士研究生招生专业目录",
+            "url": "https://yjsgl.zcmu.edu.cn/storage/uploads/file/20261209/1796805908665140.xlsx"
+          }
+        }
+      ]
+    },
+    "cn-304": {
+      "notice": {
+        "title": "广州美术学院2027年面向香港、澳门、台湾地区招收博士学位研究生招生简章",
+        "url": "https://zs.gzarts.edu.cn/info/1038/4949.htm",
+        "publishedAt": "2026-12-09"
+      },
+      "windows": [
+        {
+          "label": "港澳台博士网上报名",
+          "source": {
+            "title": "广州美术学院2027年面向香港、澳门、台湾地区招收博士学位研究生招生简章",
+            "url": "https://zs.gzarts.edu.cn/info/1038/4949.htm",
+            "publishedAt": "2026-12-09"
+          },
+          "start": "2027-01-04T09:00:00+08:00",
+          "end": "2027-01-11T22:00:00+08:00",
+          "note": "港澳台招生信息网每日 09:00–22:00 开放。报考信息确认和缴费按报考点要求办理。"
+        },
+        {
+          "label": "港澳台博士报名材料与学术资料上传",
+          "source": {
+            "title": "广州美术学院2027年面向香港、澳门、台湾地区招收博士学位研究生招生简章",
+            "url": "https://zs.gzarts.edu.cn/info/1038/4949.htm",
+            "publishedAt": "2026-12-09"
+          },
+          "start": "2027-01-04T09:00:00+08:00",
+          "end": "2027-01-12T12:00:00+08:00",
+          "kind": "materials",
+          "note": "在广州美术学院研究生招生服务平台上传报名资格材料和学术资料。"
+        },
+        {
+          "label": "港澳台博士初审、统考和复试",
+          "source": {
+            "title": "广州美术学院2027年面向香港、澳门、台湾地区招收博士学位研究生招生简章",
+            "url": "https://zs.gzarts.edu.cn/info/1038/4949.htm",
+            "publishedAt": "2026-12-09"
+          },
+          "kind": "review",
+          "note": "通过学校初审后参加全国统考。初试安排见港澳台招生信息网，复试时间与地点由学校另行发布。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-274": {
+      "notice": {
+        "title": "西南医科大学2027年临床医学专业学位博士研究生招生章程",
+        "url": "https://yjs.swmu.edu.cn/info/1071/12209.htm",
+        "publishedAt": "2026-12-09"
+      },
+      "windows": [
+        {
+          "label": "临床医学专业学位博士第一批网上报名及缴费",
+          "source": {
+            "title": "西南医科大学2027年临床医学专业学位博士研究生招生章程",
+            "url": "https://yjs.swmu.edu.cn/info/1071/12209.htm",
+            "publishedAt": "2026-12-09"
+          },
+          "note": "章程安排 2027 年 1 月启动，具体报名日期和报名费缴纳时段另行通知。"
+        },
+        {
+          "label": "临床医学专业学位博士报名材料上传",
+          "source": {
+            "title": "西南医科大学2027年临床医学专业学位博士研究生招生章程",
+            "url": "https://yjs.swmu.edu.cn/info/1071/12209.htm",
+            "publishedAt": "2026-12-09"
+          },
+          "kind": "materials",
+          "note": "在研招网生成报名号后下载相关附件，按学校规定时间上传。"
+        },
+        {
+          "label": "临床医学专业学位博士网上确认和复试",
+          "source": {
+            "title": "西南医科大学2027年临床医学专业学位博士研究生招生章程",
+            "url": "https://yjs.swmu.edu.cn/info/1071/12209.htm",
+            "publishedAt": "2026-12-09"
+          },
+          "kind": "review",
+          "note": "资格审核通过后须完成网上确认。具体时间另行通知，进入复试后缴纳复试费。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-1021": {
+      "notice": {
+        "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+        "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+        "publishedAt": "2026-12-04"
+      },
+      "windows": [
+        {
+          "label": "普通招考网上报名",
+          "source": {
+            "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+            "publishedAt": "2026-12-04"
+          },
+          "start": "2026-12-10",
+          "end": "2026-12-30"
+        },
+        {
+          "label": "普通招考纸质材料送达",
+          "source": {
+            "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+            "publishedAt": "2026-12-04"
+          },
+          "end": "2027-01-04",
+          "kind": "materials",
+          "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+        },
+        {
+          "label": "普通招考初试",
+          "source": {
+            "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+            "publishedAt": "2026-12-04"
+          },
+          "start": "2027-03-13",
+          "kind": "review",
+          "note": "以国家医学考试中心公布的时间为准，变动另行通知。",
+          "tentative": true
+        },
+        {
+          "label": "申请考核网上报名",
+          "source": {
+            "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+            "publishedAt": "2026-12-04"
+          },
+          "start": "2026-12-10",
+          "end": "2026-12-27"
+        },
+        {
+          "label": "申请考核纸质材料送达",
+          "source": {
+            "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+            "publishedAt": "2026-12-04"
+          },
+          "end": "2026-12-31",
+          "kind": "materials",
+          "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+        },
+        {
+          "label": "申请考核考核",
+          "source": {
+            "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+            "publishedAt": "2026-12-04"
+          },
+          "kind": "review",
+          "note": "考核具体安排由学校另行通知。"
+        },
+        {
+          "label": "硕博连读网上报名",
+          "source": {
+            "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "start": "2026-12-10",
+          "end": "2026-12-27"
+        },
+        {
+          "label": "硕博连读纸质材料送达",
+          "source": {
+            "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "end": "2026-12-31",
+          "kind": "materials",
+          "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+        },
+        {
+          "label": "硕博连读考核",
+          "source": {
+            "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+            "publishedAt": "2026-12-08"
+          },
+          "kind": "review",
+          "note": "考核具体安排由学校另行通知。"
+        },
+        {
+          "label": "统招博士报名缴费",
+          "source": {
+            "title": "福建中医药大学2027年统招博士报名微信端缴费流程",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1209/c499a118112/page.htm",
+            "publishedAt": "2026-12-09"
+          },
+          "kind": "payment",
+          "note": "依各招生方式的简章缴费，缴费凭证随报考材料提交。"
+        }
+      ],
+      "departments": [
+        {
+          "name": "中医学院",
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-30"
+            },
+            {
+              "label": "普通招考纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "以国家医学考试中心公布的时间为准，变动另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-27"
+            },
+            {
+              "label": "申请考核纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "申请考核考核",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "kind": "review",
+              "note": "考核具体安排由学校另行通知。"
+            },
+            {
+              "label": "硕博连读网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-27"
+            },
+            {
+              "label": "硕博连读纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "硕博连读考核",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "考核具体安排由学校另行通知。"
+            }
+          ],
+          "source": {
+            "title": "福建中医药大学2027年招收统招博士研究生专业目录（普通招考）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118068/page.htm",
+            "publishedAt": "2026-12-08"
+          }
+        },
+        {
+          "name": "骨伤学院",
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-30"
+            },
+            {
+              "label": "普通招考纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "以国家医学考试中心公布的时间为准，变动另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-27"
+            },
+            {
+              "label": "申请考核纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "申请考核考核",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "kind": "review",
+              "note": "考核具体安排由学校另行通知。"
+            },
+            {
+              "label": "硕博连读网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-27"
+            },
+            {
+              "label": "硕博连读纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "硕博连读考核",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "考核具体安排由学校另行通知。"
+            }
+          ],
+          "source": {
+            "title": "福建中医药大学2027年招收统招博士研究生专业目录（普通招考）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118068/page.htm",
+            "publishedAt": "2026-12-08"
+          }
+        },
+        {
+          "name": "针灸推拿学院",
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-30"
+            },
+            {
+              "label": "普通招考纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "以国家医学考试中心公布的时间为准，变动另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-27"
+            },
+            {
+              "label": "申请考核纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "申请考核考核",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "kind": "review",
+              "note": "考核具体安排由学校另行通知。"
+            },
+            {
+              "label": "硕博连读网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-27"
+            },
+            {
+              "label": "硕博连读纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "硕博连读考核",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "考核具体安排由学校另行通知。"
+            }
+          ],
+          "source": {
+            "title": "福建中医药大学2027年招收统招博士研究生专业目录（普通招考）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118068/page.htm",
+            "publishedAt": "2026-12-08"
+          }
+        },
+        {
+          "name": "药学院",
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-30"
+            },
+            {
+              "label": "普通招考纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "以国家医学考试中心公布的时间为准，变动另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-27"
+            },
+            {
+              "label": "申请考核纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "申请考核考核",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "kind": "review",
+              "note": "考核具体安排由学校另行通知。"
+            },
+            {
+              "label": "硕博连读网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-27"
+            },
+            {
+              "label": "硕博连读纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "硕博连读考核",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "考核具体安排由学校另行通知。"
+            }
+          ],
+          "source": {
+            "title": "福建中医药大学2027年招收统招博士研究生专业目录（普通招考）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118068/page.htm",
+            "publishedAt": "2026-12-08"
+          }
+        },
+        {
+          "name": "中西医结合学院（中西医结合研究院）",
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-30"
+            },
+            {
+              "label": "普通招考纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "以国家医学考试中心公布的时间为准，变动另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-27"
+            },
+            {
+              "label": "申请考核纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "申请考核考核",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "kind": "review",
+              "note": "考核具体安排由学校另行通知。"
+            },
+            {
+              "label": "硕博连读网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-27"
+            },
+            {
+              "label": "硕博连读纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "硕博连读考核",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "考核具体安排由学校另行通知。"
+            }
+          ],
+          "source": {
+            "title": "福建中医药大学2027年招收统招博士研究生专业目录（普通招考）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118068/page.htm",
+            "publishedAt": "2026-12-08"
+          }
+        },
+        {
+          "name": "康复医学院",
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-30"
+            },
+            {
+              "label": "普通招考纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "以国家医学考试中心公布的时间为准，变动另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-27"
+            },
+            {
+              "label": "申请考核纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "申请考核考核",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "kind": "review",
+              "note": "考核具体安排由学校另行通知。"
+            },
+            {
+              "label": "硕博连读网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-27"
+            },
+            {
+              "label": "硕博连读纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "硕博连读考核",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（硕博连读）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118067/page.htm",
+                "publishedAt": "2026-12-08"
+              },
+              "kind": "review",
+              "note": "考核具体安排由学校另行通知。"
+            }
+          ],
+          "source": {
+            "title": "福建中医药大学2027年招收统招博士研究生专业目录（普通招考）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118068/page.htm",
+            "publishedAt": "2026-12-08"
+          }
+        },
+        {
+          "name": "第一临床医学院",
+          "windows": [
+            {
+              "label": "普通招考网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-30"
+            },
+            {
+              "label": "普通招考纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2027-01-04",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "普通招考初试",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（普通招考）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117969/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2027-03-13",
+              "kind": "review",
+              "note": "以国家医学考试中心公布的时间为准，变动另行通知。",
+              "tentative": true
+            },
+            {
+              "label": "申请考核网上报名",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "start": "2026-12-10",
+              "end": "2026-12-27"
+            },
+            {
+              "label": "申请考核纸质材料送达",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "end": "2026-12-31",
+              "kind": "materials",
+              "note": "按简章在所列日期前送达或寄达校研招办，按简章提交缴费凭证。"
+            },
+            {
+              "label": "申请考核考核",
+              "source": {
+                "title": "福建中医药大学2027年招收攻读统招博士学位研究生简章（申请考核）",
+                "url": "https://yjsy.fjtcm.edu.cn/2026/1204/c499a117975/page.htm",
+                "publishedAt": "2026-12-04"
+              },
+              "kind": "review",
+              "note": "考核具体安排由学校另行通知。"
+            }
+          ],
+          "source": {
+            "title": "福建中医药大学2027年招收统招博士研究生专业目录（普通招考）",
+            "url": "https://yjsy.fjtcm.edu.cn/2026/1208/c499a118068/page.htm",
+            "publishedAt": "2026-12-08"
+          }
+        }
+      ]
     }
   }
 }
