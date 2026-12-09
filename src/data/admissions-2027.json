@@ -261998,6 +261998,143 @@
           }
         }
       ]
+    },
+    "cn-543": {
+      "notice": {
+        "title": "广西民族大学首尔科大人工智能国际研究生院2027年3月中外合作办学招生简章",
+        "url": "https://igsai.gxmzu.edu.cn/info/1055/2363.htm",
+        "publishedAt": "2026-11-28"
+      },
+      "windows": [],
+      "departments": [
+        {
+          "name": "首尔科大人工智能国际研究生院",
+          "windows": [
+            {
+              "label": "中外合作办学人工智能战略管理博士网上申请及材料提交",
+              "source": {
+                "title": "广西民族大学首尔科大人工智能国际研究生院2027年3月中外合作办学招生日程",
+                "url": "https://igsai.gxmzu.edu.cn/info/1055/1933.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "end": "2026-12-01",
+              "note": "2027 年 3 月入学，首尔科学综合大学院大学授予学位。博士仅招一个批次，须在网申系统提交完整材料。"
+            },
+            {
+              "label": "中外合作办学人工智能战略管理博士联合初审",
+              "source": {
+                "title": "广西民族大学首尔科大人工智能国际研究生院2027年3月中外合作办学招生日程",
+                "url": "https://igsai.gxmzu.edu.cn/info/1055/1933.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2026-12-09",
+              "end": "2026-12-11",
+              "kind": "review",
+              "note": "中外双方进行线上视频初试。"
+            },
+            {
+              "label": "中外合作办学人工智能战略管理博士联合终审",
+              "source": {
+                "title": "广西民族大学首尔科大人工智能国际研究生院2027年3月中外合作办学招生日程",
+                "url": "https://igsai.gxmzu.edu.cn/info/1055/1933.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2027-01-21",
+              "end": "2027-01-22",
+              "kind": "review",
+              "note": "中外双方进行线上视频复试。"
+            },
+            {
+              "label": "中外合作办学人工智能战略管理博士预录取通知",
+              "source": {
+                "title": "广西民族大学首尔科大人工智能国际研究生院2027年3月中外合作办学招生日程",
+                "url": "https://igsai.gxmzu.edu.cn/info/1055/1933.htm",
+                "publishedAt": "2026-11-25"
+              },
+              "start": "2027-01-29",
+              "end": "2027-01-29",
+              "kind": "review",
+              "note": "合格者名单通过邮件通知。"
+            }
+          ],
+          "source": {
+            "title": "广西民族大学首尔科大人工智能国际研究生院2027年3月中外合作办学招生简章",
+            "url": "https://igsai.gxmzu.edu.cn/info/1055/2363.htm",
+            "publishedAt": "2026-11-28"
+          }
+        }
+      ]
+    },
+    "cn-622": {
+      "notice": {
+        "title": "山东师范大学2027年中国政府奖学金“高水平研究生”项目申请办法",
+        "url": "https://www.cie.sdnu.edu.cn/info/1109/16072.htm",
+        "publishedAt": "2026-10-27"
+      },
+      "windows": [
+        {
+          "label": "来华留学博士中国政府奖学金（高水平研究生项目）网上申请",
+          "source": {
+            "title": "山东师范大学2027年中国政府奖学金“高水平研究生”项目申请办法",
+            "url": "https://www.cie.sdnu.edu.cn/info/1109/16072.htm",
+            "publishedAt": "2026-10-27"
+          },
+          "end": "2027-02-10",
+          "note": "面向符合条件的外国申请者。先联系接收学院，取得接收函后通过国家留学基金委系统提交申请，机构代码为 10445。"
+        },
+        {
+          "label": "来华留学博士接收函申请及学院面试",
+          "source": {
+            "title": "山东师范大学2027年中国政府奖学金“高水平研究生”项目申请办法",
+            "url": "https://www.cie.sdnu.edu.cn/info/1109/16072.htm",
+            "publishedAt": "2026-10-27"
+          },
+          "kind": "review",
+          "note": "按简章要求向接收学院提交材料，学院审核后通知符合条件的申请者参加面试。"
+        },
+        {
+          "label": "来华留学博士校内系统登记及材料提交",
+          "source": {
+            "title": "山东师范大学2027年中国政府奖学金“高水平研究生”项目申请办法",
+            "url": "https://www.cie.sdnu.edu.cn/info/1109/16072.htm",
+            "publishedAt": "2026-10-27"
+          },
+          "kind": "materials",
+          "note": "学校初审后通知拟录取申请者登录学校国际学生在线服务系统补充报名材料。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-919": {
+      "notice": {
+        "title": "2027年山西中医药大学国际学生招生简章",
+        "url": "https://gjzx.sxtcm.edu.cn/info/1094/2058.htm",
+        "publishedAt": "2026-10-20"
+      },
+      "windows": [
+        {
+          "label": "来华留学博士申请及材料提交",
+          "source": {
+            "title": "2027年山西中医药大学国际学生招生简章",
+            "url": "https://gjzx.sxtcm.edu.cn/info/1094/2058.htm",
+            "publishedAt": "2026-10-20"
+          },
+          "start": "2026-10-20",
+          "end": "2027-07-31",
+          "note": "面向符合条件的外国申请者，涵盖中医学专业学位和中药学学术学位，可通过学校系统或邮箱提交。简章列为即日起至 2027 年 7 月 31 日。"
+        },
+        {
+          "label": "来华留学博士入学考试",
+          "source": {
+            "title": "2027年山西中医药大学国际学生招生简章",
+            "url": "https://gjzx.sxtcm.edu.cn/info/1094/2058.htm",
+            "publishedAt": "2026-10-20"
+          },
+          "kind": "review",
+          "note": "学校通过邮件通知通过材料初审的申请者。"
+        }
+      ],
+      "departments": []
     }
   }
 }
