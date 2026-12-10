@@ -1,0 +1,49 @@
+---
+import AdmissionsWindows from '@/components/AdmissionsWindows.astro';
+import { reviewFormats, reviewWindows, type AdmissionDepartment, type AdmissionWindow } from '@/data/admissions';
+import { panelClass } from '@/lib/ui';
+
+interface Props {
+  windows?: AdmissionWindow[];
+  departments?: AdmissionDepartment[];
+  scope: string;
+}
+const { windows, departments = [], scope } = Astro.props;
+const scopedWindows = reviewWindows(windows);
+const groups = departments.map((department) => ({ name: department.name, windows: reviewWindows(department.windows) }))
+  .filter((department) => department.windows.length);
+const hasEvidence = scopedWindows.length > 0 || groups.length > 0;
+const guidanceUrl = import.meta.env.PUBLIC_GUIDANCE_URL?.trim();
+const hasGuidanceLink = guidanceUrl && /^(https:\/\/|mailto:)/i.test(guidanceUrl);
+---
+<section id="assessment" aria-labelledby="assessment-heading" class={`${panelClass} divide-y divide-outline`}>
+  <header class="flex items-start gap-md p-lg sm:p-xl">
+    <span class="grid size-9 shrink-0 place-items-center rounded bg-primary-container text-primary">
+      <span class="material-symbols-outlined text-[19px]" aria-hidden="true">fact_check</span>
+    </span>
+    <div class="min-w-0">
+      <h2 id="assessment-heading" class="font-headline text-headline-md">考核机制</h2>
+      <p class="mt-xs text-body-sm text-on-surface-muted">{scope} · 笔试、面试与计分细则</p>
+    </div>
+  </header>
+  {scopedWindows.length > 0 && <div class="px-lg pb-lg sm:px-xl">
+    <AdmissionsWindows windows={scopedWindows} />
+  </div>}
+  {groups.length > 0 && <div class="divide-y divide-outline px-lg sm:px-xl">
+    {groups.map(({ name, windows: entries }) => {
+      const actions = reviewFormats(entries).map((format) => `涉及${format}`);
+      return (
+        <details class="py-md">
+          <summary class="cursor-pointer rounded-sm text-label-md font-semibold hover:text-primary">
+            {name}<span class="ml-sm font-normal text-on-surface-muted">{actions.join(' · ') || `${entries.length} 项考核安排`}</span>
+          </summary>
+          <AdmissionsWindows windows={entries} />
+        </details>
+      );
+    })}
+  </div>}
+  <footer class="flex flex-wrap items-center justify-between gap-md bg-surface/70 px-lg py-md text-body-sm text-on-surface-muted sm:px-xl">
+    <p>{hasEvidence ? '请按公告核对专业和批次。各环节占比、总成绩公式及合格线以原文为准。' : '考核环节、计分比例与合格线待核实，请查阅对应院系的招生通知。'}</p>
+    {hasGuidanceLink && <a href={guidanceUrl} class="ui-button-secondary">咨询选校或备考</a>}
+  </footer>
+</section>

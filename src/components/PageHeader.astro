@@ -5,12 +5,12 @@ interface Props {
 }
 const { title, desc } = Astro.props;
 ---
-<section class="flex flex-col sm:flex-row sm:items-end justify-between gap-lg">
+<section class="page-heading">
   <div class="flex flex-col gap-xs">
-    <h1 class="font-headline text-display-lg-mobile sm:text-headline-lg text-on-surface">{title}</h1>
+    <h1 class="font-headline text-display-lg-mobile sm:text-display-lg text-on-surface">{title}</h1>
     <p class="font-body text-body-md text-on-surface-muted text-pretty">{desc}</p>
   </div>
-  <div class="flex items-center gap-sm text-on-surface-muted">
+  {Astro.slots.has('default') && <div class="flex flex-wrap items-center gap-sm text-on-surface-muted">
     <slot />
-  </div>
+  </div>}
 </section>

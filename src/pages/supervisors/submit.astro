@@ -9,10 +9,11 @@ const labelClass = 'flex min-w-0 flex-col gap-xs font-label text-label-md text-o
 ---
 <BaseLayout title="提交博导招生信息" active="supervisors">
   <PageHeader title="提交博导招生信息" desc="请填写导师及招生信息。管理员核验通过后，信息将公开显示在博导招生列表。">
-    <a href={withBase('/supervisors')} class="text-primary hover:underline font-label text-label-md">返回博导招生</a>
+    <a href={withBase('/supervisors')} class="ui-button-secondary">返回博导招生</a>
   </PageHeader>
 
-  <form id="supervisor-submit-form" method="post" class={`${panelClass} max-w-3xl p-lg sm:p-2xl flex flex-col gap-lg`}>
+  <form id="supervisor-submit-form" method="post" class={`${panelClass} w-full max-w-4xl p-lg sm:p-2xl flex flex-col gap-lg`}>
+    <h2 class="border-b border-outline pb-md font-headline text-title-md">导师与招生信息</h2>
     <p id="supervisor-submit-status" role="status" class="font-body text-body-sm text-on-surface-subtle empty:hidden"></p>
     <noscript><p class="font-body text-body-sm">启用 JavaScript 后即可提交招生信息。</p></noscript>
     <fieldset id="supervisor-submit-fields" disabled class="grid grid-cols-1 sm:grid-cols-2 gap-lg disabled:opacity-60">
@@ -56,7 +57,7 @@ const labelClass = 'flex min-w-0 flex-col gap-xs font-label text-label-md text-o
         <input type="checkbox" required class={`${checkboxClass} mt-0.5 shrink-0`} />
         <span>我确认有权发布上述信息，并同意在审核通过后公开招生信息及联系邮箱。</span>
       </label>
-      <button type="submit" class="sm:col-span-2 justify-self-start rounded bg-primary text-on-primary px-lg py-sm font-label text-label-md hover:opacity-95">提交审核</button>
+      <button type="submit" class="ui-button sm:col-span-2 justify-self-start">提交审核</button>
     </fieldset>
   </form>
 </BaseLayout>

@@ -30,8 +30,8 @@ const quotaTotal = demoAdvisors.reduce((sum, a) => {
 }, 0);
 ---
 <BaseLayout title="博导招生 — 导师名额与课题组" active="supervisors">
-  <PageHeader title="博导招生宣传与名额动态" desc="查询高校及科研院所的博士招生信息、研究方向和报名截止日期。">
-    <a href={withBase('/supervisors/submit')} class="inline-flex items-center gap-xs rounded bg-primary px-lg py-sm text-on-primary font-label text-label-md hover:opacity-95">
+  <PageHeader title="博导招生" desc="查找研究方向、招生名额和联系信息。">
+    <a href={withBase('/supervisors/submit')} class="ui-button">
       <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
       发布招生信息
     </a>

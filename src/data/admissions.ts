@@ -44,6 +44,17 @@ export function admissionsOf(slug: string): SchoolAdmissions | undefined {
   return current[slug];
 }
 
+export function reviewWindows(windows: AdmissionWindow[] = []): AdmissionWindow[] {
+  return windows.filter((window) => window.kind === 'review');
+}
+
+export function reviewFormats(windows: AdmissionWindow[]): string[] {
+  const formats = [];
+  if (windows.some(({ label }) => label.includes('笔试'))) formats.push('笔试');
+  if (windows.some(({ label }) => label.includes('面试'))) formats.push('面试');
+  return formats;
+}
+
 export function catalogOf(slug: string): HistoricalCatalog | undefined {
   const record = historical[slug];
   return record && 'departments' in record ? record : undefined;

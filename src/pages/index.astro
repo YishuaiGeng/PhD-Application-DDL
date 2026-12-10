@@ -1,14 +1,15 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import PageHeader from '@/components/PageHeader.astro';
 import SearchInput from '@/components/SearchInput.astro';
 import EmptyState from '@/components/EmptyState.astro';
 import UniversityCard from '@/components/UniversityCard.astro';
+import DisciplineQuery from '@/components/DisciplineQuery.astro';
 import { overviewUniversities } from '@/data/universities';
 import disciplineCatalog from '@/data/chsi-disciplines.json';
 import { defaultRankingBoard, rankingBoards, schoolRankings } from '@/data/school-rankings';
 import { SITE } from '@/data/site';
 import { selectClass, checkboxClass, panelClass } from '@/lib/ui';
+import { withBase } from '@/lib/url';
 
 const byName = (left: string, right: string) => left.localeCompare(right, 'zh-CN');
 const citiesByRegion = new Map<string, Set<string>>();
@@ -26,65 +27,92 @@ const filterLabel = 'block min-w-0 font-label text-label-sm text-on-surface-mute
 const dependentSelect = `${selectClass} disabled:bg-surface-subtle disabled:text-on-surface-muted disabled:cursor-not-allowed`;
 ---
 <BaseLayout title="院校总览 — 博士招生院校" active="overview">
-  <PageHeader title="博士招生院校" desc="查看各院校及学院的申请时间、材料要求与最新通知。">
-    <span class="font-body text-body-sm">当前筛选结果：</span>
-    <span id="result-count" aria-live="polite" class="font-mono text-mono-md text-on-surface tabular-nums">{overviewUniversities.length} 所院校</span>
-  </PageHeader>
+  <section class="page-heading search-hero">
+    <div class="flex flex-col gap-sm">
+      <h1 id="overview-title" class="font-headline text-display-lg-mobile sm:text-display-lg">博士招生院校</h1>
+      <p class="text-body-md text-on-surface-subtle">按专业与城市找院校，查看院系考核安排、招生简章和关键日期。</p>
+    </div>
+    <a href={withBase('/deadlines')} class="ui-button-secondary hidden w-fit sm:inline-flex">
+      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+      查看截止总表
+    </a>
+  </section>
 
-  <section aria-label="院校搜索与筛选" class={`${panelClass} p-lg flex flex-col gap-md`}>
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-md items-center">
+  <section aria-labelledby="search-heading" class={`${panelClass} p-lg sm:p-xl flex flex-col gap-lg`}>
+    <h2 id="search-heading" class="font-headline text-title-md">院校检索</h2>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-md items-center">
       <SearchInput id="search-school" placeholder="搜索院校名称或城市" label="搜索院校名称或城市" class="col-span-2" />
-      <select id="filter-year" aria-label="招生年度" class={selectClass}>
-        <option value={SITE.year} selected>{SITE.year} 招生年度</option>
-      </select>
-      <select id="filter-status" aria-label="招生状态" class={selectClass}>
-        <option value="all">全部招生状态</option>
-        <option value="报名开放">报名开放</option>
-        <option value="尚未开始">尚未开始</option>
-        <option value="临近截止">临近截止</option>
-        <option value="紧急截止">紧急截止</option>
-        <option value="已过截止">已过截止</option>
-        <option value="待公布">信息待补充</option>
-      </select>
+      <div class="col-span-2"><DisciplineQuery /></div>
     </div>
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
-      <fieldset aria-label="地区筛选" class="grid min-w-0 grid-cols-2 gap-md">
-        <label class={filterLabel}>
-          <span class="block mb-xs">省份 / 地区</span>
-          <select id="filter-region" class={selectClass}>
-            <option value="all">全部省份 / 地区</option>
-            {regions.map((region) => <option value={region}>{region}</option>)}
+    <details id="advanced-school-filters" class="group rounded border border-outline lg:border-0">
+      <summary class="flex min-h-10 cursor-pointer list-none items-center justify-between gap-sm px-md text-label-md text-on-surface-subtle">
+        <span class="inline-flex items-center gap-sm">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">tune</span>
+          高级筛选
+        </span>
+        <span class="material-symbols-outlined text-[18px] group-open:rotate-180" aria-hidden="true">expand_more</span>
+      </summary>
+      <div class="flex flex-col gap-md px-md pb-md pt-xs lg:px-0 lg:pb-0">
+        <div class="grid grid-cols-2 lg:grid-cols-3 gap-md">
+          <select id="filter-year" aria-label="招生年度" class={selectClass}>
+            <option value={SITE.year} selected>{SITE.year} 招生年度</option>
           </select>
-        </label>
-        <label class={filterLabel}>
-          <span class="block mb-xs">城市</span>
-          <select id="filter-city" class={selectClass}>
-            <option value="all">全部城市</option>
-            {regions.flatMap((region) => [...citiesByRegion.get(region)!].sort(byName).map((city) => (
-              <option value={city} data-group={region}>{city}</option>
-            )))}
+          <select id="filter-status" aria-label="招生状态" class={selectClass}>
+            <option value="all">全部招生状态</option>
+            <option value="报名开放">报名开放</option>
+            <option value="尚未开始">尚未开始</option>
+            <option value="临近截止">临近截止</option>
+            <option value="紧急截止">紧急截止</option>
+            <option value="已过截止">已过截止</option>
+            <option value="待公布">信息待补充</option>
           </select>
-        </label>
-      </fieldset>
-      <fieldset aria-label="学科筛选" class="grid min-w-0 grid-cols-2 gap-md">
-        <label class={filterLabel}>
-          <span class="block mb-xs">学科大类</span>
-          <select id="filter-discipline-group" class={selectClass}>
-            <option value="all">全部学科大类</option>
-            {disciplineCatalog.groups.map((group) => <option value={group.code}>{group.name}</option>)}
+          <select id="filter-review-format" aria-label="考核线索" class={`${selectClass} col-span-2 lg:col-span-1`}>
+            <option value="all">全部考核线索</option>
+            <option value="笔试">有笔试记录</option>
+            <option value="面试">有面试记录</option>
+            <option value="pending">考核形式待核实</option>
           </select>
-        </label>
-        <label class={filterLabel}>
-          <span class="block mb-xs">学科小类</span>
-          <select id="filter-discipline" class={dependentSelect} disabled>
-            <option value="all">请先选择学科大类</option>
-            {disciplineCatalog.groups.flatMap((group) => group.disciplines.map((discipline) => (
-              <option value={discipline.code} data-group={group.code} data-name={discipline.name}>{discipline.name}</option>
-            )))}
-          </select>
-        </label>
-      </fieldset>
-    </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+          <fieldset aria-label="地区筛选" class="grid min-w-0 grid-cols-2 gap-md">
+            <label class={filterLabel}>
+              <span class="block mb-xs">省份 / 地区</span>
+              <select id="filter-region" class={selectClass}>
+                <option value="all">全部省份 / 地区</option>
+                {regions.map((region) => <option value={region}>{region}</option>)}
+              </select>
+            </label>
+            <label class={filterLabel}>
+              <span class="block mb-xs">城市</span>
+              <select id="filter-city" class={selectClass}>
+                <option value="all">全部城市</option>
+                {regions.flatMap((region) => [...citiesByRegion.get(region)!].sort(byName).map((city) => (
+                  <option value={city} data-group={region}>{city}</option>
+                )))}
+              </select>
+            </label>
+          </fieldset>
+          <fieldset aria-label="学科筛选" class="grid min-w-0 grid-cols-2 gap-md">
+            <label class={filterLabel}>
+              <span class="block mb-xs">学科大类</span>
+              <select id="filter-discipline-group" class={selectClass}>
+                <option value="all">全部学科大类</option>
+                {disciplineCatalog.groups.map((group) => <option value={group.code}>{group.name}</option>)}
+              </select>
+            </label>
+            <label class={filterLabel}>
+              <span class="block mb-xs">学科小类</span>
+              <select id="filter-discipline" class={dependentSelect} disabled>
+                <option value="all">请先选择学科大类</option>
+                {disciplineCatalog.groups.flatMap((group) => group.disciplines.map((discipline) => (
+                  <option value={discipline.code} data-group={group.code} data-name={discipline.name}>{discipline.name}</option>
+                )))}
+              </select>
+            </label>
+          </fieldset>
+        </div>
+      </div>
+    </details>
     <div class="flex flex-wrap items-center justify-between gap-md pt-sm border-t border-outline">
       <div class="flex flex-wrap items-center gap-x-lg gap-y-sm">
         <label class="inline-flex items-center gap-sm cursor-pointer select-none">
@@ -93,39 +121,75 @@ const dependentSelect = `${selectClass} disabled:bg-surface-subtle disabled:text
         </label>
         <a href={disciplineCatalog.source} class="font-body text-label-sm text-on-surface-muted hover:text-primary underline underline-offset-2">学科数据 · {disciplineCatalog.year} 年研招网博士专业目录</a>
       </div>
-      <button type="button" id="reset-filters-btn" class="font-label text-label-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change">
-        重置筛选条件
+      <button type="button" id="reset-filters-btn" class="ui-button-secondary">
+        清空筛选
       </button>
     </div>
   </section>
 
-  <section aria-label="院校列表">
-    <div class="flex flex-wrap items-end gap-x-lg gap-y-sm pb-lg">
-      <label class={`${filterLabel} w-full sm:w-auto`}>
-        <span class="block mb-xs">排名榜单</span>
-        <select id="school-ranking" class={selectClass} aria-describedby="ranking-note">
-          {rankingBoards.map(({ id, label, source }) => (
-            <option value={id} data-source={source} selected={id === defaultRankingBoard}>{label}</option>
-          ))}
-        </select>
-      </label>
-      <div class="flex flex-wrap gap-x-md gap-y-xs sm:pb-sm font-body text-body-sm text-on-surface-muted">
-        <span id="ranking-note">暂无排名的院校排在末尾</span>
-        <a id="ranking-source" href={rankingBoards[0].source} target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">官方榜单</a>
+  <section aria-labelledby="results-heading" class={panelClass}>
+    <div class="flex flex-wrap items-end justify-between gap-md p-lg sm:px-xl">
+      <div>
+        <h2 id="results-heading" tabindex="-1" class="font-headline text-title-md">院校列表</h2>
+        <p id="result-count" aria-live="polite" class="mt-xs text-body-sm text-on-surface-muted tabular-nums">{overviewUniversities.length} 所院校</p>
+      </div>
+      <div class="flex min-w-0 items-end gap-md">
+        <label class={`${filterLabel} w-[min(62vw,17rem)]`}>
+          <span class="block mb-xs">排名榜单</span>
+          <select id="school-ranking" class={selectClass} aria-describedby="ranking-note">
+            {rankingBoards.map(({ id, label, source }) => (
+              <option value={id} data-source={source} selected={id === defaultRankingBoard}>{label}</option>
+            ))}
+          </select>
+        </label>
+        <span id="ranking-note" class="sr-only">暂无排名的院校排在末尾</span>
+        <a id="ranking-source" href={rankingBoards.find(({ id }) => id === defaultRankingBoard)?.source} target="_blank" rel="noopener noreferrer" class="shrink-0 pb-sm text-body-sm text-primary hover:underline">榜单来源</a>
       </div>
     </div>
-    <div id="school-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-xl items-stretch">
-      {rankedSchools.map(({ u, rankings }) => (
-        <UniversityCard u={u} rankings={rankings} rankLabel={rankings[defaultRankingBoard]?.label} />
-      ))}
+    <div id="compare-toolbar" class="hidden top-[104px] z-10 min-h-10 flex-wrap items-center gap-sm border-y border-outline bg-surface-subtle px-lg py-xs data-[selected=true]:sticky data-[selected=true]:bg-primary-container sm:px-xl lg:top-0" aria-label="院校对比">
+      <p id="compare-status" class="mr-auto text-label-md text-on-primary-container" aria-live="polite"></p>
+      <button id="clear-comparison" type="button" class="ui-button-secondary hidden">清空选择</button>
+      <button id="open-comparison" type="button" class="ui-button hidden" aria-haspopup="dialog">查看对比</button>
     </div>
+    <table id="school-results" class="school-results-table" aria-labelledby="results-heading" role="table">
+      <thead role="rowgroup">
+        <tr role="row">
+          <th role="columnheader" scope="col">院校与城市</th>
+          <th role="columnheader" scope="col">排名</th>
+          <th role="columnheader" scope="col">考核安排</th>
+          <th role="columnheader" scope="col">简章与报名</th>
+          <th role="columnheader" scope="col" class="text-right">关注与对比</th>
+        </tr>
+      </thead>
+      <tbody id="school-grid" role="rowgroup">
+        {rankedSchools.map(({ u, rankings }) => (
+          <UniversityCard u={u} rankings={rankings} rankLabel={rankings[defaultRankingBoard]?.label} />
+        ))}
+      </tbody>
+    </table>
+    <nav id="school-pagination" aria-label="院校结果分页" class="hidden flex-wrap items-center justify-between gap-md border-t border-outline p-lg sm:px-xl">
+      <p id="school-page-label" aria-live="polite" class="text-body-sm text-on-surface-muted"></p>
+      <div class="flex gap-sm">
+        <button type="button" id="school-prev" class="ui-button-secondary">上一页</button>
+        <button type="button" id="school-next" class="ui-button-secondary">下一页</button>
+      </div>
+    </nav>
     <EmptyState id="empty-state" title="未找到符合当前筛选条件的院校" hint="请尝试更换关键词、放宽学科或地区条件。" />
   </section>
+  <dialog id="compare-dialog" aria-labelledby="compare-title" class={`${panelClass} m-auto max-h-[calc(100dvh_-_2rem)] w-[calc(100%_-_2rem)] max-w-4xl overflow-auto p-lg sm:p-xl backdrop:bg-slate-950/50`}>
+    <div class="flex flex-wrap items-center justify-between gap-sm">
+      <h2 id="compare-title" class="font-headline text-headline-md">院校招生信息对比</h2>
+      <form method="dialog"><button type="submit" class="ui-button-secondary">关闭</button></form>
+    </div>
+    <div id="compare-results" class="mt-lg grid gap-md sm:grid-cols-2 lg:grid-cols-3"></div>
+  </dialog>
 </BaseLayout>
 
 <script>
   import type { SchoolRankings } from '@/data/school-rankings';
   import { isFollowed, FOLLOW_EVENT } from '@/scripts/app';
+  import { bindDisciplineQuery } from '@/scripts/discipline-query';
+  import { bindSchoolComparison } from '@/scripts/school-comparison';
   import { byId, onAnyChange } from '@/scripts/dom';
 
   const search = byId<HTMLInputElement>('search-school');
@@ -135,11 +199,24 @@ const dependentSelect = `${selectClass} disabled:bg-surface-subtle disabled:text
   const disciplineGroup = byId<HTMLSelectElement>('filter-discipline-group');
   const discipline = byId<HTMLSelectElement>('filter-discipline');
   const status = byId<HTMLSelectElement>('filter-status');
+  const reviewFormat = byId<HTMLSelectElement>('filter-review-format');
   const followed = byId<HTMLInputElement>('filter-followed');
   const ranking = byId<HTMLSelectElement>('school-ranking');
   const rankingSource = byId<HTMLAnchorElement>('ranking-source');
   const grid = byId('school-grid');
-  let activeRanking = ranking.options[0].value;
+  const results = byId('school-results');
+  const advancedFilters = byId<HTMLDetailsElement>('advanced-school-filters');
+  const desktopLayout = matchMedia('(min-width: 1024px)');
+  advancedFilters.open = desktopLayout.matches;
+  desktopLayout.addEventListener('change', (event) => { advancedFilters.open = event.matches; });
+  const pagination = byId('school-pagination');
+  const pageLabel = byId('school-page-label');
+  const previousButton = byId<HTMLButtonElement>('school-prev');
+  const nextButton = byId<HTMLButtonElement>('school-next');
+  const pageSize = 24;
+  let page = 0;
+  let activeRanking = ranking.value;
+  let selectedProfessionalCodes: ReadonlySet<string> = new Set();
   const cityOptions = [...city.options].slice(1);
   const disciplineOptions = [...discipline.options].slice(1);
   const disciplinesByCode = new Map(disciplineOptions.map((option) => [option.value, option.dataset]));
@@ -148,6 +225,7 @@ const dependentSelect = `${selectClass} disabled:bg-surface-subtle disabled:text
     data: card.dataset,
     searchText: `${card.dataset.name} ${card.dataset.region} ${card.dataset.city ?? ''}`.toLowerCase(),
     disciplines: (card.dataset.disciplines || '').split(',').filter(Boolean),
+    formats: (card.dataset.formats || '').split(',').filter(Boolean),
     matchBox: card.querySelector<HTMLElement>('.discipline-match')!,
     rankings: JSON.parse(card.dataset.rankings!) as SchoolRankings,
     rankBadge: card.querySelector<HTMLElement>('[data-school-rank]')!,
@@ -169,6 +247,7 @@ const dependentSelect = `${selectClass} disabled:bg-surface-subtle disabled:text
       rankBadge.dataset.ranked = String(Boolean(label));
     });
     grid.append(...cards.map(({ card }) => card));
+    apply();
   }
 
   function updateOptions(select: HTMLSelectElement, options: HTMLOptionElement[], label: string) {
@@ -187,37 +266,57 @@ const dependentSelect = `${selectClass} disabled:bg-surface-subtle disabled:text
     updateOptions(discipline, options, discipline.disabled ? '请先选择学科大类' : '全部学科小类');
   }
 
-  function apply() {
+  function apply(resetPage = true) {
+    if (resetPage) page = 0;
     const query = search.value.trim().toLowerCase();
     const group = disciplineGroup.value;
     const selectedDiscipline = discipline.value;
+    const hasProfessionalQuery = selectedProfessionalCodes.size > 0;
     let visible = 0;
 
-    cards.forEach(({ card, data, searchText, disciplines, matchBox }) => {
+    cards.forEach(({ card, data, searchText, disciplines, formats, matchBox }) => {
       const matches = group === 'all' ? [] : disciplines.filter((code) => (
         disciplinesByCode.get(code)?.group === group && (selectedDiscipline === 'all' || selectedDiscipline === code)
       ));
+      const professionalMatches = hasProfessionalQuery ? disciplines.filter((code) => selectedProfessionalCodes.has(code)) : [];
       const show =
         searchText.includes(query) &&
         data.year === year.value &&
         (region.value === 'all' || data.region === region.value) &&
         (city.value === 'all' || data.city === city.value) &&
         (group === 'all' || matches.length > 0) &&
+        (!hasProfessionalQuery || professionalMatches.length > 0) &&
+        (reviewFormat.value === 'all' || (reviewFormat.value === 'pending' ? formats.length === 0 : formats.includes(reviewFormat.value))) &&
         (status.value === 'all' || data.status === status.value) &&
         (!followed.checked || isFollowed(data.followId!));
-      card.classList.toggle('hidden', !show);
+      const onPage = show && Math.floor(visible / pageSize) === page;
+      card.classList.toggle('hidden', !onPage);
       if (show) visible++;
 
-      matchBox.classList.toggle('hidden', !show || matches.length === 0);
-      if (show && matches.length) {
-        const names = matches.slice(0, 3).map((code) => disciplinesByCode.get(code)?.name);
-        matchBox.textContent = names.join('、') + (matches.length > 3 ? ` 等 ${matches.length} 项` : '');
+      const displayedMatches = hasProfessionalQuery ? professionalMatches : matches;
+      matchBox.classList.toggle('hidden', !show || displayedMatches.length === 0);
+      if (show && displayedMatches.length) {
+        const names = [...new Set(displayedMatches.map((code) => disciplinesByCode.get(code)?.name))];
+        const prefix = hasProfessionalQuery ? '匹配专业：' : '';
+        matchBox.textContent = prefix + names.slice(0, 3).join('、') + (names.length > 3 ? ` 等 ${names.length} 项` : '');
       }
     });
 
+    const pageCount = Math.ceil(visible / pageSize);
+    pageLabel.textContent = `第 ${page * pageSize + 1}–${Math.min((page + 1) * pageSize, visible)} 项 · 共 ${visible} 所`;
+    previousButton.disabled = page === 0;
+    nextButton.disabled = page + 1 >= pageCount;
+    pagination.classList.toggle('hidden', pageCount < 2);
+    pagination.classList.toggle('flex', pageCount > 1);
+    results.classList.toggle('hidden', visible === 0);
     byId('result-count').textContent = `${visible} 所院校`;
     byId('empty-state').classList.toggle('hidden', visible > 0);
   }
+
+  const resetDisciplineQuery = bindDisciplineQuery((codes) => {
+    selectedProfessionalCodes = codes;
+    apply();
+  });
 
   region.addEventListener('change', () => {
     updateCities();
@@ -227,16 +326,26 @@ const dependentSelect = `${selectClass} disabled:bg-surface-subtle disabled:text
     updateDisciplines();
     apply();
   });
-  onAnyChange(['search-school', 'filter-year', 'filter-city', 'filter-discipline', 'filter-status', 'filter-followed'], apply);
+  function movePage(offset: number) {
+    page += offset;
+    apply(false);
+    byId('results-heading').focus();
+    byId('results-heading').scrollIntoView({ block: 'start' });
+  }
+
+  previousButton.addEventListener('click', () => movePage(-1));
+  nextButton.addEventListener('click', () => movePage(1));
+  onAnyChange(['search-school', 'filter-year', 'filter-city', 'filter-discipline', 'filter-status', 'filter-review-format', 'filter-followed'], () => apply());
   ranking.addEventListener('change', applyRanking);
-  document.addEventListener(FOLLOW_EVENT, apply);
+  document.addEventListener(FOLLOW_EVENT, () => { if (followed.checked) apply(); });
 
   byId('reset-filters-btn').addEventListener('click', () => {
     search.value = '';
     year.selectedIndex = 0;
-    region.value = city.value = disciplineGroup.value = discipline.value = status.value = 'all';
+    region.value = city.value = disciplineGroup.value = discipline.value = status.value = reviewFormat.value = 'all';
     followed.checked = false;
     ranking.selectedIndex = 0;
+    selectedProfessionalCodes = resetDisciplineQuery();
     updateCities();
     updateDisciplines();
     applyRanking();
@@ -244,9 +353,26 @@ const dependentSelect = `${selectClass} disabled:bg-surface-subtle disabled:text
   });
 
   const params = new URLSearchParams(location.search);
-  if (params.get('followed') === '1') followed.checked = true;
+  const followNavigation = byId('follow-navigation');
+  function syncFollowNavigation() {
+    followNavigation.classList.toggle('nav-link-active', followed.checked);
+    const overviewLink = document.querySelector<HTMLElement>('[data-nav="overview"]');
+    overviewLink?.classList.toggle('nav-link-active', !followed.checked);
+    if (followed.checked) {
+      followNavigation.setAttribute('aria-current', 'page');
+      overviewLink?.removeAttribute('aria-current');
+    } else {
+      followNavigation.removeAttribute('aria-current');
+      overviewLink?.setAttribute('aria-current', 'page');
+    }
+  }
+  followed.checked = params.get('followed') === '1';
+  followed.addEventListener('change', syncFollowNavigation);
+  byId('reset-filters-btn').addEventListener('click', syncFollowNavigation);
+  syncFollowNavigation();
   updateCities();
   updateDisciplines();
   applyRanking();
   apply();
+  bindSchoolComparison(cards.map(({ card }) => card));
 </script>

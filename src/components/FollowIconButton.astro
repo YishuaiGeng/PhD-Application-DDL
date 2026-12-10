@@ -13,7 +13,7 @@ const { id, name } = Astro.props;
   data-follow-name={name}
   aria-label={`关注${name}`}
   aria-pressed="false"
-  class="inline-flex items-center justify-center w-8 h-8 rounded border border-outline bg-surface-card text-on-surface-muted hover:text-primary hover:border-outline-strong transition-colors duration-state-change shrink-0"
+  class="inline-flex items-center justify-center size-9 rounded border border-outline bg-surface-card text-on-surface-muted hover:text-primary hover:border-outline-strong aria-pressed:border-primary/30 aria-pressed:bg-primary-container transition-colors duration-state-change shrink-0"
 >
   <span class="material-symbols-outlined text-[18px]" aria-hidden="true">star</span>
 </button>

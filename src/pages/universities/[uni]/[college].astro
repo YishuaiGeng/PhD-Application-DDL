@@ -5,11 +5,14 @@ import FollowButton from '@/components/FollowButton.astro';
 import SegmentedTabs from '@/components/SegmentedTabs.astro';
 import Timeline from '@/components/Timeline.astro';
 import Pill from '@/components/Pill.astro';
+import AssessmentOverview from '@/components/AssessmentOverview.astro';
+import { admissionsOf } from '@/data/admissions';
 import { colleges } from '@/data/colleges';
 import { getUniversity } from '@/data/universities';
 import type { College, University } from '@/lib/types';
 import { daysUntil, remainText, urgencyOf } from '@/lib/time';
 import { panelClass, toneOfUrgency } from '@/lib/ui';
+import { withBase } from '@/lib/url';
 
 export function getStaticPaths() {
   return colleges.flatMap((c) => {
@@ -21,6 +24,8 @@ export function getStaticPaths() {
 const { c, u } = Astro.props as { c: College; u: University };
 const d = c.detail;
 const uniHref = `/universities/${u.slug}`;
+const admissions = admissionsOf(u.slug);
+const department = admissions?.departments.find(({ name }) => name === c.name);
 
 /** 标题区倒计时徽章：“距材料提交截止剩 N 天” */
 function headerBadge(label: string, deadline: string) {
@@ -35,7 +40,7 @@ const changeCount = d?.changes.length ?? 0;
 <BaseLayout title={`${u.name} · ${c.name} — 学院招生详情`} active="overview">
   <Breadcrumb items={[{ label: '院校总览', href: '/' }, { label: u.name, href: uniHref }, { label: c.name }]} />
 
-  <section class={`${panelClass} p-2xl flex flex-col gap-xl`}>
+  <section class={`${panelClass} detail-heading p-lg sm:p-2xl flex flex-col gap-xl`}>
     <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-lg">
       <div class="flex flex-col gap-sm">
         <div class="flex flex-wrap items-center gap-sm">
@@ -46,7 +51,7 @@ const changeCount = d?.changes.length ?? 0;
           )}
         </div>
         <div class="flex flex-wrap items-center gap-md font-body text-body-sm text-on-surface-muted tabular-nums">
-          <span>所属学校：<a href={uniHref} class="text-on-surface hover:text-primary underline decoration-outline-strong">{u.name}</a></span>
+          <span><a href={withBase(uniHref)} class="text-on-surface hover:text-primary underline decoration-outline-strong">{u.name}</a></span>
           <span>·</span>
           <span>{u.year} 招生年度</span>
           {d && (<><span>·</span><span>{d.publishedText}</span><span>·</span><span>{d.lastCheckedText}</span></>)}
@@ -54,7 +59,7 @@ const changeCount = d?.changes.length ?? 0;
       </div>
       <div class="flex flex-wrap items-center gap-sm">
         <FollowButton id={`c:${c.uniSlug}/${c.slug}`} name={c.name} noun="学院" />
-        <a href="#notices" class="inline-flex items-center gap-xs px-md py-sm rounded bg-surface-card border border-outline-strong text-on-surface hover:bg-surface-subtle font-label text-label-md transition-colors duration-state-change">
+        <a href="#notices" class="ui-button-secondary">
           <span>官方招生通知</span>
           <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
         </a>
@@ -80,6 +85,13 @@ const changeCount = d?.changes.length ?? 0;
       </div>
     )}
   </section>
+
+  <nav aria-label="院系详情导航" class="flex flex-wrap gap-sm">
+    <a href="#assessment" class="ui-button">考核机制</a>
+    <a href="#timeline" class="ui-button-secondary">关键日期</a>
+    <a href="#notices" class="ui-button-secondary">官方通知</a>
+  </nav>
+  <AssessmentOverview windows={department?.windows} scope={`${u.year} 年 · ${c.name}`} />
 
   {d ? (
     <>

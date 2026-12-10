@@ -50,13 +50,12 @@ const openCount = count('open');
 const urgentCount = rows.filter((r) => r.status === 'open' && r.urgent).length;
 ---
 <BaseLayout title="院校截止总表 — 简章发布与截止状态" active="deadlines">
-  <PageHeader title="院校招生简章与截止状态总表" desc={`一表对照 ${SITE.year} 级各高校招生简章发布日期、当前是否已过截止时间及最新批次安排。`}>
-    <span class="font-body text-body-sm">当前列表：</span>
-    <span id="table-count" class="font-mono text-mono-md text-on-surface tabular-nums">{rows.length} 所院校</span>
+  <PageHeader title="招生简章与截止总表" desc={`查看 ${SITE.year} 年招生简章的发布日期、适用批次与报名截止时间。`}>
+    <span id="table-count" aria-live="polite" class="rounded border border-outline bg-surface px-md py-sm font-mono text-mono-sm text-on-surface tabular-nums">{rows.length} 所院校</span>
   </PageHeader>
 
   <section aria-label="截止状态统计" class="grid grid-cols-1 sm:grid-cols-3 gap-lg">
-    <div class={`${panelClass} p-lg flex items-center justify-between`}>
+    <div class={`${panelClass} detail-heading p-lg flex gap-sm items-center justify-between`}>
       <div class="flex flex-col gap-xs">
         <span class="font-label text-label-sm text-on-surface-muted">尚未截止（可继续申请）</span>
         <span class="font-mono text-headline-lg text-primary tabular-nums">{openCount} 所</span>
@@ -90,40 +89,46 @@ const urgentCount = rows.filter((r) => r.status === 'open' && r.urgent).length;
         { value: 'pending', label: `日期待收录 (${count('pending')})` },
       ]}
     />
-    <SearchInput id="search-directory" placeholder="搜索院校或地区..." label="搜索院校名称" class="md:w-72" />
+    <SearchInput id="search-directory" placeholder="搜索院校或地区" label="搜索院校或地区" class="md:max-w-72" />
   </section>
 
   <section aria-label="院校截止总表" class={`${panelClass} overflow-hidden`}>
     <div class="overflow-x-auto">
-      <table class="w-full min-w-[880px] text-left border-collapse">
-        <thead>
-          <tr class="bg-surface-subtle border-b border-outline font-label text-label-sm text-on-surface-subtle">
-            <th class="py-md px-lg font-medium">院校名称与地区</th>
-            <th class="py-md px-lg font-medium">{SITE.year} 简章发布时间</th>
-            <th class="py-md px-lg font-medium">适用范围与代表批次</th>
-            <th class="py-md px-lg font-medium">报名时间（北京时间）</th>
-            <th class="py-md px-lg font-medium">是否已过截止</th>
-            <th class="py-md px-lg font-medium text-right">操作</th>
+      <table class="deadline-table w-full text-left border-collapse" role="table" aria-label="各校招生与截止时间">
+        <thead role="rowgroup">
+          <tr role="row" class="bg-surface-subtle border-b border-outline font-label text-label-sm text-on-surface-subtle">
+            <th role="columnheader" scope="col" class="py-md px-lg font-medium">院校与地区</th>
+            <th role="columnheader" scope="col" class="py-md px-lg font-medium">{SITE.year} 简章发布</th>
+            <th role="columnheader" scope="col" class="py-md px-lg font-medium">适用范围与代表批次</th>
+            <th role="columnheader" scope="col" class="py-md px-lg font-medium">报名时间（北京时间）</th>
+            <th role="columnheader" scope="col" class="py-md px-lg font-medium">报名状态</th>
+            <th role="columnheader" scope="col" class="py-md px-lg font-medium text-right">查看</th>
           </tr>
         </thead>
-        <tbody class="divide-y divide-outline font-body text-body-sm">
+        <tbody role="rowgroup" class="xl:divide-y xl:divide-outline font-body text-body-sm">
           {rows.map((r) => {
             const href = r.uniSlug ? withBase(`/universities/${r.uniSlug}`) : '#';
             const expired = r.status === 'expired';
             return (
-              <tr class="dir-row hover:bg-surface/60" data-status={r.status} data-name={`${r.name} ${r.region}`}>
-                <td class="py-lg px-lg align-middle">
+              <tr role="row" class="dir-row hover:bg-surface/60" data-status={r.status} data-name={`${r.name} ${r.region}`}>
+                <td role="cell" class="deadline-identity py-lg px-lg align-middle">
                   <div class={`font-headline text-title-md ${expired ? 'text-on-surface-muted' : 'text-on-surface'}`}>{r.name}</div>
                   <div class="font-body text-label-sm text-on-surface-muted">{r.region}{r.unitCount && ` · ${r.unitCount}`}</div>
                 </td>
-                <td class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">{r.guidePublishedText}</td>
-                <td class="py-lg px-lg align-middle text-on-surface-muted">{r.scopeText}</td>
-                <td class={`py-lg px-lg align-middle ${
+                <td role="cell" class="py-lg px-lg align-middle font-mono text-mono-sm text-on-surface tabular-nums">
+                  <span class="block font-body text-label-sm text-on-surface-muted xl:sr-only">简章发布</span>{r.guidePublishedText}
+                </td>
+                <td role="cell" class="py-lg px-lg align-middle text-on-surface-muted">
+                  <span class="block text-label-sm xl:sr-only">适用范围</span>{r.scopeText}
+                </td>
+                <td role="cell" class={`py-lg px-lg align-middle ${
                   !r.deadline ? 'font-body text-body-sm text-on-surface-muted'
                   : expired ? 'font-mono text-mono-sm text-on-surface-muted line-through tabular-nums'
-                  : 'font-mono text-mono-sm text-on-surface tabular-nums'}`}>{r.deadlineText}</td>
-                <td class="py-lg px-lg align-middle"><Pill tone={r.pill.tone}>{r.pill.text}</Pill></td>
-                <td class="py-lg px-lg align-middle text-right">
+                  : 'font-mono text-mono-sm text-on-surface tabular-nums'}`}>
+                  <span class="block font-body text-label-sm text-on-surface-muted xl:sr-only">报名时间（北京时间）</span>{r.deadlineText}
+                </td>
+                <td role="cell" class="deadline-status py-lg px-lg align-middle"><Pill tone={r.pill.tone}>{r.pill.text}</Pill></td>
+                <td role="cell" class="deadline-actions py-lg px-lg align-middle text-right">
                   <div class="inline-flex items-center gap-sm">
                     {r.guidePublishedText !== '待收录' && <a href={`${href}#school-guide`} class="text-on-surface-muted hover:text-on-surface font-label text-label-sm">简章</a>}
                     <a href={href} class="text-primary hover:underline font-label text-label-sm">{r.viewLabel}</a>

@@ -2,6 +2,116 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-primary;
+  }
+
+  main section[id], main h2[id] {
+    scroll-margin-top: 7rem;
+  }
+}
+
+@layer components {
+  .page-heading {
+    @apply flex flex-col justify-between gap-lg rounded-lg border border-outline bg-surface-card px-lg py-xl sm:flex-row sm:items-end sm:px-2xl sm:py-2xl;
+  }
+
+  .nav-link {
+    @apply inline-flex min-h-10 shrink-0 items-center gap-xs whitespace-nowrap rounded px-sm font-label text-label-sm text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface sm:gap-sm sm:px-md sm:text-label-md;
+  }
+
+  .nav-link-active {
+    @apply bg-primary-container font-semibold text-primary hover:bg-primary-container hover:text-primary;
+  }
+
+  .ui-button, .ui-button-secondary {
+    @apply inline-flex min-h-10 shrink-0 items-center justify-center gap-sm rounded border px-md font-label text-label-md transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .ui-button {
+    @apply border-primary bg-primary text-on-primary hover:bg-on-primary-container;
+  }
+
+  .ui-button-secondary {
+    @apply border-outline-strong bg-surface-card text-on-surface hover:bg-surface-subtle;
+  }
+
+  .search-hero {
+    background: radial-gradient(ellipse at 94% 5%, #dde7ff, transparent 56%), linear-gradient(110deg, #fff 48%, #f1f5ff);
+  }
+
+  .detail-heading {
+    @apply border-l-4 border-l-primary;
+  }
+
+  .school-results-table {
+    @apply w-full border-collapse text-left;
+  }
+
+  .school-results-table th {
+    @apply border-y border-outline bg-surface-subtle px-md py-sm text-label-sm font-semibold text-on-surface-subtle;
+  }
+
+  .school-results-table td {
+    @apply px-md py-md align-middle;
+  }
+
+  @media (max-width: 1279px) {
+    .deadline-table, .deadline-table tbody {
+      display: block;
+    }
+
+    .deadline-table thead {
+      @apply sr-only;
+    }
+
+    .deadline-table tbody {
+      @apply grid gap-md p-md sm:grid-cols-2;
+    }
+
+    .deadline-table .dir-row:not(.hidden) {
+      @apply grid grid-cols-2 items-start gap-md rounded-md border border-outline p-md;
+    }
+
+    .deadline-table td {
+      @apply block min-w-0 break-words p-0;
+    }
+
+    .deadline-table .deadline-identity { grid-area: 1 / 1; }
+    .deadline-table .deadline-status { grid-area: 1 / 2; justify-self: end; }
+    .deadline-table .deadline-actions { grid-column: span 2; }
+  }
+
+  @media (max-width: 1023px) {
+    .school-results-table, .school-results-table tbody {
+      display: block;
+    }
+
+    .school-results-table thead {
+      @apply sr-only;
+    }
+
+    .school-results-table tbody {
+      @apply grid gap-md p-md sm:grid-cols-2;
+    }
+
+    .school-results-table tr.school-card:not(.hidden) {
+      @apply grid grid-cols-[minmax(0,1fr)_auto] items-start gap-sm rounded-md border border-outline p-md;
+    }
+
+    .school-results-table td {
+      @apply block min-w-0 p-0;
+    }
+
+    .school-results-table .school-identity { grid-area: 1 / 1; }
+    .school-results-table .school-actions { grid-area: 1 / 2; }
+    .school-results-table .school-rank { grid-area: 2 / span 2; }
+    .school-results-table .school-review { grid-area: 3 / span 2; }
+    .school-results-table .school-notice { grid-area: 4 / span 2; }
+  }
+}
+
 .material-symbols-outlined {
   display: inline-block;
   width: 1em;

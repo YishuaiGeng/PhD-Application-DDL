@@ -33,12 +33,12 @@ export const tabClass = {
 };
 
 export const selectClass =
-  'w-full px-md py-sm rounded bg-surface-card border border-outline text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none';
+  'min-h-10 w-full px-md py-sm rounded bg-surface-card border border-outline-strong text-on-surface font-body text-body-md hover:border-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none';
 
 export const checkboxClass = 'rounded-sm border-outline-strong text-primary focus:ring-primary';
 
 export const cardClass =
-  'bg-surface-card border border-outline rounded-md p-xl shadow-sm hover:border-outline-strong hover:shadow transition-colors duration-state-change flex flex-col justify-between gap-lg h-full';
+  'bg-surface-card border border-outline rounded-md p-xl shadow-sm hover:border-primary/40 transition-colors duration-state-change flex flex-col justify-between gap-lg h-full';
 
 export const panelClass = 'bg-surface-card border border-outline rounded-md shadow-sm';
 
