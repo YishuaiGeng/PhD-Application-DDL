@@ -1,7 +1,11 @@
 import type { University } from '@/lib/types';
 import { SITE } from './site';
 import catalog from './university-catalog.json';
+import disciplineCatalog from './chsi-disciplines.json';
 import { admissionsOf, catalogOf, primaryWindow, windowText } from './admissions';
+
+const disciplinesBySchool: Record<string, string[]> = disciplineCatalog.schools;
+const regionNames: Record<string, string> = { 广东: '广东省', 甘肃: '甘肃省', 天津: '天津市' };
 
 export const universities: University[] = catalog.map((school) => {
   const points = school.doctoralPoints.slice(0, 2).map((item) => item.name + ' ' + item.count + ' 个');
@@ -9,12 +13,12 @@ export const universities: University[] = catalog.map((school) => {
   const key = primaryWindow(admissions);
   return {
     ...school,
+    region: regionNames[school.region] ?? school.region,
     doctoralCatalogUrl: catalogOf(school.slug)?.url ?? school.doctoralCatalogUrl,
     initial: school.name[0],
     year: SITE.year,
     inOverview: true,
-    disciplines: [],
-    relatedColleges: {},
+    disciplines: disciplinesBySchool[school.slug] ?? [],
     keyDate: key ? {
       scopeLabel: key.scope,
       title: key.window.label,

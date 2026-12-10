@@ -1,0 +1,123 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import { SITE } from '@/data/site';
+import { panelClass, selectClass, checkboxClass } from '@/lib/ui';
+import { withBase } from '@/lib/url';
+
+const labelClass = 'flex min-w-0 flex-col gap-xs font-label text-label-md text-on-surface';
+---
+<BaseLayout title="提交博导招生信息" active="supervisors">
+  <PageHeader title="提交博导招生信息" desc="请填写导师及招生信息。管理员核验通过后，信息将公开显示在博导招生列表。">
+    <a href={withBase('/supervisors')} class="text-primary hover:underline font-label text-label-md">返回博导招生</a>
+  </PageHeader>
+
+  <form id="supervisor-submit-form" method="post" class={`${panelClass} max-w-3xl p-lg sm:p-2xl flex flex-col gap-lg`}>
+    <p id="supervisor-submit-status" role="status" class="font-body text-body-sm text-on-surface-subtle empty:hidden"></p>
+    <noscript><p class="font-body text-body-sm">启用 JavaScript 后即可提交招生信息。</p></noscript>
+    <fieldset id="supervisor-submit-fields" disabled class="grid grid-cols-1 sm:grid-cols-2 gap-lg disabled:opacity-60">
+      <label class={labelClass}>
+        导师姓名
+        <input name="advisor_name" required maxlength="60" class={selectClass} />
+      </label>
+      <label class={labelClass}>
+        院校及学院 / 科研院所
+        <input name="affiliation" required maxlength="120" class={selectClass} />
+      </label>
+      <label class={labelClass}>
+        研究方向
+        <input name="field" required maxlength="80" class={selectClass} />
+      </label>
+      <label class={labelClass}>
+        招生年度
+        <input name="admission_year" type="number" min={SITE.year} max="2100" value={SITE.year} required class={selectClass} />
+      </label>
+      <label class={labelClass}>
+        招生名额
+        <input name="quota" type="number" min="1" max="99" required class={selectClass} />
+      </label>
+      <label class={labelClass}>
+        报名截止日期（北京时间）
+        <input id="supervisor-submit-deadline" name="deadline" type="date" required class={selectClass} />
+      </label>
+      <label class={`${labelClass} sm:col-span-2`}>
+        公开联系邮箱
+        <input name="contact_email" type="email" required maxlength="254" class={selectClass} />
+      </label>
+      <label class={`${labelClass} sm:col-span-2`}>
+        导师主页或官方招生链接
+        <input name="source_url" type="url" required maxlength="1000" placeholder="https://" class={selectClass} />
+      </label>
+      <label class={`${labelClass} sm:col-span-2`}>
+        招生说明
+        <textarea name="description" required maxlength="1500" rows="5" placeholder="可填写申请条件、课题方向和联系要求，最多 1500 字。" class={selectClass}></textarea>
+      </label>
+      <label class="sm:col-span-2 flex items-start gap-sm font-body text-body-sm text-on-surface-muted">
+        <input type="checkbox" required class={`${checkboxClass} mt-0.5 shrink-0`} />
+        <span>我确认有权发布上述信息，并同意在审核通过后公开招生信息及联系邮箱。</span>
+      </label>
+      <button type="submit" class="sm:col-span-2 justify-self-start rounded bg-primary text-on-primary px-lg py-sm font-label text-label-md hover:opacity-95">提交审核</button>
+    </fieldset>
+  </form>
+</BaseLayout>
+
+<script>
+  import { byId } from '@/scripts/dom';
+  import { sourceLink, SupervisorApiError, supervisorPostsEnabled, supervisorRpc, todayInShanghai } from '@/lib/supervisor-posts';
+
+  const form = byId<HTMLFormElement>('supervisor-submit-form');
+  const fields = byId<HTMLFieldSetElement>('supervisor-submit-fields');
+  const status = byId('supervisor-submit-status');
+  const deadline = byId<HTMLInputElement>('supervisor-submit-deadline');
+  let submissionId: string | undefined;
+
+  deadline.min = todayInShanghai();
+  fields.disabled = !supervisorPostsEnabled;
+  if (!supervisorPostsEnabled) status.textContent = '投稿服务尚未开通。';
+
+  form.addEventListener('input', () => { submissionId = undefined; });
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (fields.disabled) return;
+
+    const values = new FormData(form);
+    const value = (name: string) => String(values.get(name) ?? '').trim();
+    const source = sourceLink(value('source_url'));
+    if (!source) {
+      status.textContent = '请填写有效的 HTTP 或 HTTPS 招生来源链接。';
+      return;
+    }
+
+    submissionId ??= crypto.randomUUID();
+    fields.disabled = true;
+    status.textContent = '正在提交…';
+    try {
+      await supervisorRpc<void>('submit_supervisor_post', {
+        p_id: submissionId,
+        p_advisor_name: value('advisor_name'),
+        p_affiliation: value('affiliation'),
+        p_field: value('field'),
+        p_admission_year: Number(value('admission_year')),
+        p_quota: Number(value('quota')),
+        p_deadline: value('deadline'),
+        p_contact_email: value('contact_email'),
+        p_source_url: source,
+        p_description: value('description'),
+      });
+      form.reset();
+      submissionId = undefined;
+      status.textContent = '已提交审核。通过后将在博导招生列表公开显示。';
+    } catch (error) {
+      if (error instanceof SupervisorApiError && error.code === '22023') {
+        deadline.min = todayInShanghai();
+        status.textContent = '报名截止日期已过，请更新后重新提交。';
+      } else if (error instanceof SupervisorApiError && error.code === '23514') {
+        status.textContent = '请检查填写内容、联系邮箱和招生来源链接。';
+      } else {
+        status.textContent = '提交暂未确认，请重试。';
+      }
+    } finally {
+      fields.disabled = false;
+    }
+  });
+</script>

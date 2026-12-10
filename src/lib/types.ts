@@ -26,10 +26,8 @@ export interface University {
   year: number;
   /** 是否出现在首页院校总览 */
   inOverview: boolean;
-  /** 学科方向（用于筛选） */
+  /** 研招网目录对应的学科小类代码 */
   disciplines: string[];
-  /** 学科 → 相关学院文案 */
-  relatedColleges: Record<string, string>;
   stats?: {
     total: number;
     totalLabel: string; // 已收录学院 / 已收录院所
@@ -205,29 +203,4 @@ export interface DirectoryRow {
   opensAt?: string;
   deadlineText: string; // 展示文案；待公布时如 “官方日期待公布”
   viewLabel: string; // 查看学院 / 查看院所
-}
-
-/* ---------- 资料库 ---------- */
-
-export interface ResourceItem {
-  cat: 'template' | 'experience';
-  discipline: string;
-  searchText: string;
-  headerLeft: Pill;
-  headerRight?: string; // Word / LaTeX
-  views?: string; // 1,284 次浏览
-  title: string;
-  desc: string;
-  noteBox?: string; // 包含模块 …
-  updatedText: string;
-  link?: { href: string; text: string };
-  preview: { title: string; body: string; buttonText: string };
-}
-
-/* ---------- 更新动态 ---------- */
-
-export interface UpdateItem {
-  atText: string;
-  source: string;
-  text: string;
 }

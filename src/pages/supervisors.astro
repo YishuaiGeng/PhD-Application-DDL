@@ -5,11 +5,14 @@ import SearchInput from '@/components/SearchInput.astro';
 import EmptyState from '@/components/EmptyState.astro';
 import Pill from '@/components/Pill.astro';
 import { slides, advisors } from '@/data/supervisors';
-import { SITE } from '@/data/site';
 import { remainText, urgencyOf } from '@/lib/time';
 import { cardClass, panelClass, selectClass } from '@/lib/ui';
 import { withBase, htmlWithBase } from '@/lib/url';
+import { supervisorPostsEnabled } from '@/lib/supervisor-posts';
 
+const demoAdvisors = supervisorPostsEnabled ? [] : advisors;
+const demoSlides = supervisorPostsEnabled ? [] : slides;
+const fields = [...new Set(demoAdvisors.map((advisor) => advisor.field))];
 const iconBtn = 'inline-flex items-center justify-center w-8 h-8 rounded border border-outline bg-surface-card text-on-surface hover:border-outline-strong hover:bg-surface-subtle transition-colors duration-state-change';
 
 /** 截止节点数值颜色：≤3 天红、≤7 天橙、其余蓝 */
@@ -21,22 +24,24 @@ function nodeTone(deadline?: string) {
 }
 
 /** 名额数：从“尚余 2 名 / 招 1–2 名”等文案中取上限 */
-const quotaTotal = advisors.reduce((sum, a) => {
+const quotaTotal = demoAdvisors.reduce((sum, a) => {
   const nums = a.quota.text.match(/\d+/g);
   return sum + (nums ? Number(nums[nums.length - 1]) : 0);
 }, 0);
 ---
 <BaseLayout title="博导招生 — 导师名额与课题组" active="supervisors">
-  <PageHeader title="博导招生宣传与名额动态" desc={`聚焦各高校及科研院所仍有 ${SITE.year} 级博士招生名额的课题组与导师，支持轮播速览与方向检索。`}>
-    <span class="font-body text-body-sm">当前开放名额：</span>
-    <span class="font-mono text-mono-md text-primary tabular-nums">{advisors.length} 个课题组 · {quotaTotal} 个名额</span>
+  <PageHeader title="博导招生宣传与名额动态" desc="查询高校及科研院所的博士招生信息、研究方向和报名截止日期。">
+    <a href={withBase('/supervisors/submit')} class="inline-flex items-center gap-xs rounded bg-primary px-lg py-sm text-on-primary font-label text-label-md hover:opacity-95">
+      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+      发布招生信息
+    </a>
   </PageHeader>
 
-  <section aria-label="重点博导招生轮播" aria-roledescription="carousel" class={`${panelClass} p-xl sm:p-2xl flex flex-col gap-lg`}>
+  {demoSlides.length > 0 && <section aria-label="重点博导招生示例" aria-roledescription="carousel" class={`${panelClass} p-xl sm:p-2xl flex flex-col gap-lg`}>
     <div class="flex items-center justify-between gap-md">
       <div class="flex items-center gap-sm">
-        <Pill tone="primary">近期重点招收</Pill>
-        <span id="carousel-counter" class="font-mono text-mono-sm text-on-surface-muted tabular-nums">1 / {slides.length}</span>
+        <Pill tone="neutral">示例招生信息</Pill>
+        <span id="carousel-counter" class="font-mono text-mono-sm text-on-surface-muted tabular-nums">1 / {demoSlides.length}</span>
       </div>
       <div class="flex items-center gap-xs">
         <button type="button" id="carousel-prev" aria-label="上一位导师" class={iconBtn}>
@@ -52,8 +57,8 @@ const quotaTotal = advisors.reduce((sum, a) => {
     </div>
 
     <div id="carousel-slides" aria-live="polite">
-      {slides.map((s, i) => (
-        <article class={`carousel-slide grid grid-cols-1 lg:grid-cols-3 gap-xl items-center ${i > 0 ? 'hidden' : ''}`} aria-roledescription="slide" aria-label={`${i + 1} / ${slides.length}`}>
+      {demoSlides.map((s, i) => (
+        <article class={`carousel-slide grid grid-cols-1 lg:grid-cols-3 gap-xl items-center ${i > 0 ? 'hidden' : ''}`} aria-roledescription="slide" aria-label={`${i + 1} / ${demoSlides.length}`}>
           <div class="lg:col-span-2 flex flex-col gap-md">
             <div class="flex flex-wrap items-center gap-sm">
               <span class="font-headline text-headline-lg text-on-surface">{s.name}</span>
@@ -84,17 +89,17 @@ const quotaTotal = advisors.reduce((sum, a) => {
     </div>
 
     <div class="flex items-center justify-center gap-sm pt-sm border-t border-outline">
-      {slides.map((_, i) => (
+      {demoSlides.map((_, i) => (
         <button type="button" class={`carousel-dot h-2 rounded-full transition-colors duration-state-change ${i === 0 ? 'w-6 bg-primary' : 'w-2 bg-outline-strong'}`} data-index={i} aria-label={`切换到第 ${i + 1} 位导师`}></button>
       ))}
     </div>
-  </section>
+  </section>}
 
   <section aria-label="博导筛选" class={`${panelClass} p-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-md items-center`}>
     <SearchInput id="search-advisor" placeholder="搜索导师姓名、课题组方向或院校..." label="搜索导师姓名或研究方向" class="sm:col-span-2" />
     <select id="filter-advisor-field" aria-label="学科方向" class={selectClass}>
       <option value="all">全部学科方向</option>
-      {SITE.disciplines.map((d) => <option value={d}>{d}</option>)}
+      {fields.map((field) => <option value={field}>{field}</option>)}
     </select>
     <select id="filter-advisor-quota" aria-label="名额状态" class={selectClass}>
       <option value="all">全部名额状态</option>
@@ -104,8 +109,14 @@ const quotaTotal = advisors.reduce((sum, a) => {
   </section>
 
   <section aria-label="在招博导列表">
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-xl items-stretch">
-      {advisors.map((a) => {
+    <div class="mb-lg flex flex-wrap items-center justify-between gap-sm font-body text-body-sm text-on-surface-muted">
+      <p id="supervisor-list-status" role="status">
+        {supervisorPostsEnabled ? '正在加载招生信息…' : `示例 · ${demoAdvisors.length} 个课题组 · ${quotaTotal} 个名额`}
+      </p>
+      <a href={withBase('/supervisors/review')} class="text-primary hover:underline">管理员审核</a>
+    </div>
+    <div id="advisor-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-xl items-stretch">
+      {demoAdvisors.map((a) => {
         const urgent = urgencyOf(a.node.deadline) === 'urgent';
         return (
           <article class={`advisor-card ${cardClass}`} data-field={a.field} data-quota={a.quotaFilter} data-text={a.searchText}>
@@ -131,60 +142,88 @@ const quotaTotal = advisors.reduce((sum, a) => {
         );
       })}
     </div>
-    <EmptyState id="advisor-empty" title="未找到符合条件的导师" hint="请更换关键词或放宽学科、名额条件。" />
+    <EmptyState id="advisor-empty" title="暂无符合条件的招生信息" hint="可更换关键词或调整筛选条件。" />
   </section>
+
+  <template id="published-advisor-card">
+    <article class={`advisor-card min-w-0 ${cardClass}`}>
+      <div class="flex flex-col gap-md">
+        <header class="flex items-start justify-between gap-sm">
+          <div class="min-w-0 break-words">
+            <h2 data-post-name class="font-headline text-headline-md text-on-surface"></h2>
+            <p data-post-affiliation class="font-body text-body-sm text-on-surface-muted"></p>
+          </div>
+          <Pill tone="success" class="shrink-0"><span data-post-quota></span></Pill>
+        </header>
+        <div class="flex flex-wrap gap-xs break-words">
+          <Pill tone="neutral" class="max-w-full"><span data-post-field class="min-w-0"></span></Pill>
+          <Pill tone="neutral"><span data-post-year></span></Pill>
+        </div>
+        <p data-post-description class="whitespace-pre-wrap break-words font-body text-body-sm text-on-surface-muted"></p>
+        <p data-post-deadline class="rounded bg-surface-subtle p-sm font-mono text-mono-sm text-on-surface-subtle tabular-nums"></p>
+      </div>
+      <footer class="flex flex-wrap items-center justify-between gap-sm border-t border-outline pt-md">
+        <span data-post-email class="break-all font-mono text-mono-sm text-on-surface-muted"></span>
+        <a data-post-source target="_blank" rel="noopener noreferrer" class="shrink-0 font-label text-label-sm text-primary hover:underline">查看招生来源</a>
+      </footer>
+    </article>
+  </template>
 </BaseLayout>
 
 <script>
   import { byId, onAnyChange } from '@/scripts/dom';
+  import { sourceLink, supervisorPostsEnabled, supervisorRpc, todayInShanghai, type SupervisorPost } from '@/lib/supervisor-posts';
 
   /* ---- 轮播 ---- */
   const slides = [...document.querySelectorAll<HTMLElement>('.carousel-slide')];
   const dots = [...document.querySelectorAll<HTMLElement>('.carousel-dot')];
-  const toggle = byId('carousel-toggle');
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let current = 0;
-  let playing = !reduced;
-  let timer: ReturnType<typeof setInterval> | undefined;
+  if (slides.length) {
+    const toggle = byId('carousel-toggle');
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let current = 0;
+    let playing = !reduced;
+    let timer: ReturnType<typeof setInterval> | undefined;
 
-  const show = (i: number) => {
-    current = (i + slides.length) % slides.length;
-    slides.forEach((s, k) => s.classList.toggle('hidden', k !== current));
-    dots.forEach((d, k) => {
-      const on = k === current;
-      d.classList.toggle('w-6', on);
-      d.classList.toggle('bg-primary', on);
-      d.classList.toggle('w-2', !on);
-      d.classList.toggle('bg-outline-strong', !on);
-    });
-    byId('carousel-counter').textContent = `${current + 1} / ${slides.length}`;
-  };
-  const restart = () => {
-    clearInterval(timer);
-    if (playing) timer = setInterval(() => show(current + 1), 5000);
-  };
-  const renderToggle = () => {
-    byId('carousel-toggle-icon').textContent = playing ? 'pause' : 'play_arrow';
-    toggle.setAttribute('aria-label', playing ? '暂停轮播' : '继续轮播');
-  };
+    const show = (index: number) => {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((slide, index) => slide.classList.toggle('hidden', index !== current));
+      dots.forEach((dot, index) => {
+        const selected = index === current;
+        dot.classList.toggle('w-6', selected);
+        dot.classList.toggle('bg-primary', selected);
+        dot.classList.toggle('w-2', !selected);
+        dot.classList.toggle('bg-outline-strong', !selected);
+      });
+      byId('carousel-counter').textContent = `${current + 1} / ${slides.length}`;
+    };
+    const restart = () => {
+      clearInterval(timer);
+      if (playing) timer = setInterval(() => show(current + 1), 5000);
+    };
+    const renderToggle = () => {
+      byId('carousel-toggle-icon').textContent = playing ? 'pause' : 'play_arrow';
+      toggle.setAttribute('aria-label', playing ? '暂停轮播' : '继续轮播');
+    };
 
-  byId('carousel-prev').addEventListener('click', () => { show(current - 1); restart(); });
-  byId('carousel-next').addEventListener('click', () => { show(current + 1); restart(); });
-  dots.forEach((d) => d.addEventListener('click', () => { show(Number(d.dataset.index)); restart(); }));
-  toggle.addEventListener('click', () => { playing = !playing; renderToggle(); restart(); });
-  renderToggle();
-  restart();
+    byId('carousel-prev').addEventListener('click', () => { show(current - 1); restart(); });
+    byId('carousel-next').addEventListener('click', () => { show(current + 1); restart(); });
+    dots.forEach((dot) => dot.addEventListener('click', () => { show(Number(dot.dataset.index)); restart(); }));
+    toggle.addEventListener('click', () => { playing = !playing; renderToggle(); restart(); });
+    renderToggle();
+    restart();
+  }
 
   /* ---- 筛选 ---- */
   const search = byId<HTMLInputElement>('search-advisor');
   const field = byId<HTMLSelectElement>('filter-advisor-field');
   const quota = byId<HTMLSelectElement>('filter-advisor-quota');
-  const cards = [...document.querySelectorAll<HTMLElement>('.advisor-card')];
+  const grid = byId('advisor-grid');
+  let listReady = !supervisorPostsEnabled;
 
   const apply = () => {
     const q = search.value.trim().toLowerCase();
     let visible = 0;
-    cards.forEach((c) => {
+    grid.querySelectorAll<HTMLElement>('.advisor-card').forEach((c) => {
       const ok =
         (!q || c.dataset.text!.toLowerCase().includes(q)) &&
         (field.value === 'all' || c.dataset.field === field.value) &&
@@ -192,7 +231,51 @@ const quotaTotal = advisors.reduce((sum, a) => {
       c.classList.toggle('hidden', !ok);
       if (ok) visible++;
     });
-    byId('advisor-empty').classList.toggle('hidden', visible > 0);
+    byId('advisor-empty').classList.toggle('hidden', !listReady || visible > 0);
   };
   onAnyChange(['search-advisor', 'filter-advisor-field', 'filter-advisor-quota'], apply);
+
+  async function loadPublishedPosts() {
+    const status = byId('supervisor-list-status');
+    const template = byId<HTMLTemplateElement>('published-advisor-card');
+    try {
+      const posts = await supervisorRpc<SupervisorPost[]>('list_approved_supervisor_posts');
+      const today = todayInShanghai();
+      const fieldNames = new Set<string>();
+      let seats = 0;
+      for (const post of posts) {
+        const fragment = template.content.cloneNode(true) as DocumentFragment;
+        const card = fragment.querySelector<HTMLElement>('article')!;
+        const days = (Date.parse(post.deadline) - Date.parse(today)) / 86_400_000;
+        card.dataset.field = post.field;
+        card.dataset.quota = days <= 3 ? '急招' : '尚有名额';
+        card.dataset.text = `${post.advisor_name} ${post.affiliation} ${post.field} ${post.description}`;
+        card.querySelector('[data-post-name]')!.textContent = post.advisor_name;
+        card.querySelector('[data-post-affiliation]')!.textContent = post.affiliation;
+        card.querySelector('[data-post-quota]')!.textContent = `招 ${post.quota} 名`;
+        card.querySelector('[data-post-field]')!.textContent = post.field;
+        card.querySelector('[data-post-year]')!.textContent = `${post.admission_year} 级`;
+        card.querySelector('[data-post-description]')!.textContent = post.description;
+        card.querySelector('[data-post-deadline]')!.textContent = `${post.deadline} 截止（北京时间）`;
+        card.querySelector('[data-post-email]')!.textContent = post.contact_email;
+        const source = card.querySelector<HTMLAnchorElement>('[data-post-source]')!;
+        const href = sourceLink(post.source_url);
+        if (href) source.href = href;
+        else source.classList.add('hidden');
+        grid.append(fragment);
+        fieldNames.add(post.field);
+        seats += post.quota;
+      }
+      for (const name of [...fieldNames].sort((left, right) => left.localeCompare(right, 'zh-CN'))) {
+        field.add(new Option(name, name));
+      }
+      status.textContent = posts.length ? `${posts.length} 条招生信息 · ${seats} 个名额` : '';
+      listReady = true;
+      apply();
+    } catch {
+      status.textContent = '招生信息暂未加载成功，请刷新页面重试。';
+    }
+  }
+
+  if (supervisorPostsEnabled) void loadPublishedPosts();
 </script>

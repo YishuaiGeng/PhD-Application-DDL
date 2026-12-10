@@ -2,6 +2,7 @@
 import Pill from '@/components/Pill.astro';
 import FollowIconButton from '@/components/FollowIconButton.astro';
 import type { University } from '@/lib/types';
+import type { SchoolRankings } from '@/data/school-rankings';
 import { countdownText, statusLabelOf, urgencyOf } from '@/lib/time';
 import { registrationState } from '@/data/admissions';
 import { cardClass, toneOfUrgency } from '@/lib/ui';
@@ -9,9 +10,12 @@ import { withBase } from '@/lib/url';
 
 interface Props {
   u: University;
+  rankings: SchoolRankings;
+  rankLabel?: string;
 }
-const { u } = Astro.props;
+const { u, rankings, rankLabel } = Astro.props;
 const { keyDate: k } = u;
+const location = u.city && u.city !== u.region ? `${u.region} · ${u.city}` : u.region;
 const href = withBase(`/universities/${u.slug}`);
 const phase = registrationState(k.opensAt, k.deadline);
 const status = phase === 'upcoming' ? '尚未开始' : phase === 'expired' ? '已过截止'
@@ -24,11 +28,12 @@ const badge = phase === 'upcoming' ? '尚未开始' : phase === 'expired' ? '已
   data-card-href={href}
   data-name={u.name}
   data-region={u.region}
+  data-city={u.city}
   data-year={u.year}
   data-status={status}
   data-disciplines={u.disciplines.join(',')}
-  data-related={JSON.stringify(u.relatedColleges)}
   data-follow-id={`u:${u.slug}`}
+  data-rankings={JSON.stringify(rankings)}
 >
   <div class="flex flex-col gap-lg">
     <header class="flex items-start justify-between gap-md">
@@ -40,7 +45,10 @@ const badge = phase === 'upcoming' ? '尚未开始' : phase === 'expired' ? '已
         )}
         <div>
           <h2 class="font-headline text-headline-md text-on-surface-card">{u.name}</h2>
-          <p class="font-body text-body-sm text-on-surface-muted tabular-nums">{u.region} · {u.year} 招生年度</p>
+          <p class="mt-xs font-body text-body-sm text-on-surface-muted">{location} · {u.year} 招生年度</p>
+          <span data-school-rank data-ranked={Boolean(rankLabel)} class="mt-xs inline-block max-w-full rounded-sm bg-surface-subtle px-sm py-0.5 font-label text-label-sm text-on-surface-muted tabular-nums data-[ranked=true]:bg-primary-container data-[ranked=true]:text-on-primary-container">
+            {rankLabel ? `排名 ${rankLabel}` : '暂无排名'}
+          </span>
         </div>
       </div>
       <FollowIconButton id={`u:${u.slug}`} name={u.name} />

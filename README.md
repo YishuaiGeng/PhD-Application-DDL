@@ -1,6 +1,6 @@
 # 数智申博 · ShenBo DDL
 
-面向中国大陆博士申请者的**招生时间节点与资料聚合工具**：汇总高校/科研院所的博士招生通知、各学院各批次时间线、材料清单、在招博导与申请文书资料。
+面向中国大陆博士申请者的**招生时间与报考信息查询工具**，汇总高校和科研院所的博士招生通知、各学院各批次时间线、材料清单与在招博导。
 
 > 项目代号 `shenbo-ddl`：申博（申请博士）+ DDL（deadline，截止时间）。
 > 视觉规范见 [`stitch_ddl/design_system.md`](stitch_ddl/design_system.md)，原始设计稿保留在 `stitch_ddl/` 目录。
@@ -28,6 +28,20 @@ SHENBO_NOW=2026-12-04T14:00:00+08:00 pnpm build
 - 每天北京时间 00:05 定时重建一次，保证"距截止 N 天"倒计时按当天计算；
 - 站点部署在 `/PhD-Application-DDL/` 子路径下，`astro.config.mjs` 中配置了 `base`，所有根相对链接经 `src/lib/url.ts` 的 `withBase()` 统一补前缀——新增页面或数据时请沿用该约定。
 
+## 开通博导投稿与审核
+
+前端继续由 GitHub Pages 托管，Supabase 保存投稿并检查审核权限。导师可免注册投稿。管理员核验招生来源后，可通过并发布或拒绝。公开接口只返回通过审核且仍在报名期内的记录，按北京时间判断截止日期。
+
+1. 在 Supabase 项目的 SQL Editor 中执行 `supabase/migrations/20261210000000_supervisor_moderation.sql`。
+2. 在 Supabase Authentication 中创建启用邮箱密码登录的管理员账号。复制该用户的 UUID，在 SQL Editor 中执行以下语句授予审核权限。
+
+   ```sql
+   insert into supervisor_moderation.reviewers (user_id) values ('替换为管理员用户 UUID');
+   ```
+
+3. 在 GitHub 仓库的 `Settings → Secrets and variables → Actions → Variables` 中填入 `PUBLIC_SUPABASE_URL`（Project URL）和 `PUBLIC_SUPABASE_PUBLISHABLE_KEY`（以 `sb_publishable_` 开头的可公开密钥）。本地开发时将同名变量填入 `.env`。
+4. 重新部署 GitHub Pages。在「博导招生」中可进入「发布招生信息」和「管理员审核」。配置缺失时，投稿与审核页面显示服务尚未开通，招生列表保留标注为示例的演示内容。
+
 ## 技术选型
 
 | 层 | 选择 | 理由 |
@@ -42,13 +56,14 @@ SHENBO_NOW=2026-12-04T14:00:00+08:00 pnpm build
 ```
 src/
 ├── data/                 # 数据层（唯一需要日常维护的地方）
-│   ├── site.ts           # 站点名、导航、学科列表、默认关注
+│   ├── site.ts           # 站点名、导航、默认关注
 │   ├── universities.ts   # 院校（首页卡片 + 学校详情）
+│   ├── chsi-disciplines.json # 研招网博士专业目录的学科筛选索引
+│   ├── school-rankings.ts # 榜单名称、官方来源和默认榜单
+│   ├── school-ranking-2026.json # 站内院校的榜单名次，保持官方榜单顺序
 │   ├── colleges.ts       # 学院（卡片 + 时间线/材料/通知/变更记录）
 │   ├── directory.ts      # 截止总表
-│   ├── supervisors.ts    # 博导轮播 + 博导名录
-│   ├── resources.ts      # 模板与经验帖
-│   └── updates.ts        # 全站更新动态
+│   └── supervisors.ts    # 博导轮播 + 博导名录
 ├── lib/
 │   ├── types.ts          # 全部数据模型
 │   ├── time.ts           # 北京时间倒计时 / 截止状态推导（核心业务逻辑）
@@ -62,7 +77,6 @@ src/
 │   ├── index.astro                        # /                  院校总览
 │   ├── deadlines.astro                    # /deadlines         截止总表
 │   ├── supervisors.astro                  # /supervisors       博导招生
-│   ├── resources.astro                    # /resources         资料库
 │   └── universities/[uni]/
 │       ├── index.astro                    # /universities/:uni           学校详情
 │       └── [college].astro                # /universities/:uni/:college  学院详情
