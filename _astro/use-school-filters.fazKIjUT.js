@@ -1,1 +1,0 @@
-import{u as n}from"./school-filters.DkdwY8aw.js";import{n as c}from"./url.DqfeKmCI.js";function u(l,r){const{filters:t,set:o,reset:i}=n(l),a=r.some(({tags:s})=>s.includes(t.tag)),e=a?{...t,extraTag:t.tag,tag:"all"}:t;return{filters:e,tagFilters:c(r,e.extraTag),set:s=>o(a?{...e,...s}:s),reset:i}}export{u};
