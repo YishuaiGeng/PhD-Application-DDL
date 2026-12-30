@@ -8,7 +8,6 @@ import { cx } from '@/utils/cx';
 import { quietButton } from './styles';
 
 const LEVELS = ['985', '211', '双一流', 'C9', '强基', '101计划'];
-const REGION_PREVIEW = 10;
 
 interface FilterRowProps {
   label: string;
@@ -64,10 +63,11 @@ interface SchoolFilterRowsProps {
   schools: readonly DeadlineSchool[];
   filters: Pick<SchoolFilters, 'region' | 'tag' | 'type'>;
   onChange: (patch: Partial<Pick<SchoolFilters, 'region' | 'tag' | 'type'>>) => void;
+  collapsible?: boolean;
 }
 
 /** 地区、院校层次和院校类型，截止列表、专业搜索和院校库共用 */
-export function SchoolFilterRows({ schools, filters, onChange }: SchoolFilterRowsProps) {
+export function SchoolFilterRows({ schools, filters, onChange, collapsible = false }: SchoolFilterRowsProps) {
   const counts = new Map<string, number>();
   for (const { region } of schools) counts.set(region, (counts.get(region) ?? 0) + 1);
   // 当前结果中没有的已选地区也要保留，否则无法取消
@@ -76,8 +76,8 @@ export function SchoolFilterRows({ schools, filters, onChange }: SchoolFilterRow
   return (
     <div className="flex flex-col gap-2.5">
       <FilterRow label="院校层次" options={LEVELS} value={filters.tag} onChange={(tag) => onChange({ tag })} />
-      <FilterRow label="地区" multiple options={regions} preview={REGION_PREVIEW} format={shortRegion} value={filters.region} onChange={(region) => onChange({ region })} />
-      <FilterRow label="院校类型" options={SCHOOL_TYPES} preview={6} value={filters.type} onChange={(type) => onChange({ type })} />
+      <FilterRow label="地区" multiple options={regions} preview={collapsible ? 10 : undefined} format={shortRegion} value={filters.region} onChange={(region) => onChange({ region })} />
+      <FilterRow label="院校类型" options={SCHOOL_TYPES} preview={collapsible ? 6 : undefined} value={filters.type} onChange={(type) => onChange({ type })} />
     </div>
   );
 }

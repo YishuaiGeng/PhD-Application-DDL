@@ -122,7 +122,7 @@ export function SchoolBrowser({ data, subjects, boards, moreTags, initialNow }: 
           </Button>
           <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
         </div>
-        <SchoolFilterRows schools={schools} filters={filters} onChange={(patch) => update('region' in patch ? { ...patch, city: 'all' } : patch)} />
+        <SchoolFilterRows collapsible schools={schools} filters={filters} onChange={(patch) => update('region' in patch ? { ...patch, city: 'all' } : patch)} />
         {showFilters && (
           <div className="flex flex-col gap-4 rounded-2xl bg-background-secondary-default p-4">
             <div className="flex flex-col gap-2.5">
