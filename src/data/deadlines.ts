@@ -19,6 +19,9 @@ const schools = admissionsJson.schools as Record<string, SchoolAdmissions>;
 /** 最近一次逐校核验官方来源的日期 */
 export const dataCheckedOn = audit.checkedOn;
 
+/** 之后补录新通知的日期，未逐校复核 */
+export const dataAddedOn = audit.partialUpdate.checkedOn;
+
 /** “医1 · 参考 14”这类专科榜名次取参考名次 */
 export function rankNumber(label: string | undefined): number | undefined {
   const value = label?.match(/(\d+)$/)?.[1];

@@ -14,11 +14,13 @@ import {
   type DeadlineItem, type DeadlineSchool,
 } from '@/lib/deadline';
 import { buildIcs, downloadIcs } from '@/lib/ics';
+import { relatedSubjects } from '@/lib/major';
 import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
 import { DeadlineDetails } from './deadline-details';
 import { DeadlineRow } from './deadline-row';
 import { FilterSelect, SubjectPicker } from './filters';
+import { MajorResults } from './major-results';
 import { Providers } from './providers';
 import { outlinedField, panel, quietButton } from './styles';
 
@@ -49,6 +51,11 @@ export function DeadlineBoard({ data, subjects, initialNow }: Props) {
   const [showFilters, setShowFilters] = useState(false);
   const [opened, setOpened] = useState<DeadlineItem>();
   const listRef = useRef<HTMLElement>(null);
+
+  const chosen = useMemo(() => {
+    const ids = new Set(filters.subjects.split(','));
+    return subjects.filter(({ id }) => ids.has(id)).map(({ id, name }) => ({ id, name }));
+  }, [subjects, filters.subjects]);
 
   const regions = useMemo(() => {
     const names = [...new Set([...schools.values()].map(({ region }) => region))];
@@ -86,8 +93,35 @@ export function DeadlineBoard({ data, subjects, initialNow }: Props) {
     setPage(1);
   };
 
+  const relatedIds = relatedSubjects(chosen.map(({ id }) => id));
+  const related = subjects.filter(({ id }) => relatedIds.includes(id));
+  const picker = (
+    <section aria-label="按专业查找" className="flex flex-col gap-2">
+      <SubjectPicker label="想报什么专业？" options={subjects} value={filters.subjects} onChange={(value) => update({ subjects: value, state: 'all' })} />
+      {related.length > 0 ? (
+        <div className="flex flex-wrap items-center gap-2 text-body-2-regular text-text-secondary">
+          相近学科
+          {related.map(({ id, name }) => (
+            <Button key={id} variant="secondary" size="xs" onClick={() => update({ subjects: `${filters.subjects},${id}` })}>＋ {name}</Button>
+          ))}
+        </div>
+      ) : !chosen.length && (
+        <p className="text-body-2-regular text-text-secondary">选择学科后，列出招生的院校、学院和 2027 级报名时间。可多选。</p>
+      )}
+    </section>
+  );
+  if (chosen.length) {
+    return (
+      <Providers>
+        {picker}
+        <MajorResults subjects={chosen} filters={filters} now={now} isFollowed={isFollowed} onChange={set} onReset={() => { reset(); setPage(1); }} />
+      </Providers>
+    );
+  }
+
   return (
     <Providers>
+      {picker}
       <div role="group" aria-label="按剩余时间筛选" className="grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-4">
         {WINDOWS.map(([days, label]) => {
           const matched = inWindow(days);
@@ -124,7 +158,6 @@ export function DeadlineBoard({ data, subjects, initialNow }: Props) {
             onChange={(q) => update({ q })}
             className={cx(outlinedField, 'sm:w-auto sm:flex-1')}
           />
-          <SubjectPicker options={subjects} value={filters.subjects} onChange={(value) => update({ subjects: value })} className="w-full sm:w-auto sm:flex-1" />
           <Button variant="secondary" leadingIcon={RiFilter3Line} aria-expanded={showFilters} onClick={() => setShowFilters(!showFilters)}>
             {extraFilters ? `筛选 ${extraFilters}` : '筛选'}
           </Button>
@@ -139,12 +172,7 @@ export function DeadlineBoard({ data, subjects, initialNow }: Props) {
             <FilterSelect label="考生类型" value={filters.audience} options={AUDIENCES} onChange={(audience) => update({ audience })} />
           </div>
         )}
-        {(filters.subjects || filters.route !== 'all') && (
-          <p className="text-body-2-regular text-text-secondary">
-            {filters.subjects && '学科按院校 2026 年研招网博士目录匹配，具体招生院系请看通知。'}
-            {filters.route !== 'all' && '名称未注明招生方式的批次也会列出。'}
-          </p>
-        )}
+        {filters.route !== 'all' && <p className="text-body-2-regular text-text-secondary">名称未注明招生方式的批次也会列出。</p>}
       </section>
 
       <section ref={listRef} aria-label="截止日期" className={cx(panel, 'scroll-mt-20')}>

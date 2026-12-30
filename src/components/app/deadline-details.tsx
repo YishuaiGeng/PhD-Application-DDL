@@ -5,7 +5,7 @@ import { Button, ButtonLink } from '@/components/base/buttons/button';
 import { Modal, ModalBody, ModalFooter, ModalHeader } from '@/components/base/modal/modal';
 import { ProgressTrack } from '@/components/base/progress/progress';
 import {
-  elapsedPercent, formatEnd, formatStart, KIND_LABEL, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
+  elapsedPercent, formatEnd, formatStart, isReposted, KIND_LABEL, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
 } from '@/lib/deadline';
 import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
@@ -70,13 +70,14 @@ export function DeadlineDetails({ item, school, now, onClose }: Props) {
                     <ul className="flex flex-col gap-2">{item.notes.map((note) => <li key={note}>{note}</li>)}</ul>
                   </Field>
                 )}
-                <Field wide label="官方来源">
+                <Field wide label="来源">
                   <ul className="flex flex-col gap-2">
                     {item.sources.map(({ title, url }) => (
                       <li key={url}>
                         <a href={url} target="_blank" rel="noopener noreferrer" className="text-link">
                           {title}<RiExternalLinkLine aria-hidden className="ms-1 inline size-3.5" />
                         </a>
+                        {isReposted(url) && <p className="text-body-2-regular text-status-orange-text">第三方转载，请到院校官网核对。</p>}
                       </li>
                     ))}
                   </ul>

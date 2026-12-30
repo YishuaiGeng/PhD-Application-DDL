@@ -79,6 +79,17 @@ export function formatEnd(value: string) {
   return clock === '00:00' ? parts(at - 1, '24:00') : parts(at, clock);
 }
 
+/** 起止时间的一行文字，没有日期时返回 undefined */
+export function formatRange({ start, end }: { start?: string; end?: string }) {
+  const text = ({ date, time }: ReturnType<typeof formatEnd>) => (time ? `${date} ${time}` : date);
+  if (start && end) return `${text(formatStart(start))} 至 ${text(formatEnd(end))}`;
+  if (end) return `截止 ${text(formatEnd(end))}`;
+  return start ? `${text(formatStart(start))} 开始` : undefined;
+}
+
+/** 日期取自考试资讯类网站的转载，不是院校官网 */
+export const isReposted = (url: string) => /lingboyan\.com|gaodun\.com|educity\.cn|zhinengdayi\.com|163\.com|clewm\.net/.test(url);
+
 /** 距截止的日历天数。0 = 今天截止，负数 = 已过 N 天 */
 export const daysLeft = (end: string, now: number) => beijingDay(endInstant(end) - 1) - beijingDay(now);
 
@@ -148,6 +159,8 @@ export interface DeadlineFilters {
   followed: string;
   /** 距今天数上限，all 表示不限 */
   within: string;
+  /** 专业搜索结果的报名状态 */
+  state: string;
 }
 
 export const DEFAULT_FILTERS: DeadlineFilters = {
@@ -161,6 +174,7 @@ export const DEFAULT_FILTERS: DeadlineFilters = {
   subjects: '',
   followed: '',
   within: 'all',
+  state: 'all',
 };
 
 /** 学科小类代码以所属大类的两位代码开头，如 0812、08x016 */

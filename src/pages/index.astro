@@ -1,6 +1,6 @@
 ---
 import { DeadlineBoard } from '@/components/app/deadline-board';
-import { currentDeadlines, dataCheckedOn, deadlineSchools, subjectOptions } from '@/data/deadlines';
+import { currentDeadlines, dataAddedOn, dataCheckedOn, deadlineSchools, subjectOptions } from '@/data/deadlines';
 import { SITE } from '@/data/site';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { buildNow } from '@/lib/clock';
@@ -14,7 +14,7 @@ const data = JSON.stringify({ items, schools: deadlineSchools.filter(({ slug }) 
   <header class="flex flex-col gap-2">
     <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">{SITE.year} 年博士招生截止日期</h1>
     <p class="text-body-regular text-text-secondary">
-      均为北京时间，点批次名称可看官方来源。数据核验至 {dataCheckedOn}（{daysSince(dataCheckedOn, buildNow)} 天前），报名前请到官网确认。
+      均为北京时间，点批次名称可看官方来源。数据核验至 {dataCheckedOn}（{daysSince(dataCheckedOn, buildNow)} 天前），{dataAddedOn.slice(5)} 补录了部分新通知，报名前请到官网确认。
     </p>
   </header>
   <DeadlineBoard client:load data={data} subjects={subjectOptions} initialNow={buildNow} />

@@ -7,6 +7,7 @@ import { ButtonLink } from '@/components/base/buttons/button';
 import WindowList from '@/components/WindowList.astro';
 import { admissionsOf, catalogOf, reviewFormats, reviewWindows } from '@/data/admissions';
 import { currentDeadlinesOf, deadlineSchools } from '@/data/deadlines';
+import { catalogOfCollege } from '@/data/major-index';
 import { universities } from '@/data/universities';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { buildNow } from '@/lib/clock';
@@ -24,6 +25,7 @@ const departments = (admissions?.departments ?? []).map((department, index) => (
   ...department,
   anchor: `dept-${index + 1}`,
   reviews: reviewWindows(department.windows),
+  catalog: catalogOfCollege(u.slug, department.name),
 }));
 const schoolReviews = reviewWindows(admissions?.windows);
 const schoolWindows = (admissions?.windows ?? []).filter(({ kind }) => kind !== 'review');
@@ -102,6 +104,12 @@ const heading = 'px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6'
               <span class="text-body-2-regular text-text-secondary">{department.windows.length ? `${department.windows.length} 项` : '日期待收录'}</span>
               <RiArrowDownSLine className="ms-auto size-5 shrink-0 text-foreground-icon-secondary transition-transform duration-150 group-open:rotate-180" aria-hidden="true" />
             </summary>
+            {department.catalog && (
+              <p class="pb-2 text-body-2-regular text-text-secondary">
+                招生专业：{department.catalog.majors.map(([code, name]) => `${name} ${code}`).join('、')}
+                <a href={department.catalog.source.url} target="_blank" rel="noopener noreferrer" class="text-link ms-1">目录原文</a>
+              </p>
+            )}
             {department.windows.length > 0 && <WindowList windows={department.windows} />}
             {department.source && <a href={department.source.url} target="_blank" rel="noopener noreferrer" class="text-link mb-3 inline-block text-body-2-regular">{department.source.title}</a>}
           </details>

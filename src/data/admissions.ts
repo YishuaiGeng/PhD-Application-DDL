@@ -11,6 +11,10 @@ export interface AdmissionWindow {
   label: string;
   kind?: 'materials' | 'review' | 'payment' | 'system';
   tentative?: boolean;
+  /** 学位类型。名称能识别时不填，识别不了或识别错误时人工填写 */
+  degree?: 'academic' | 'professional' | 'both';
+  /** 联培、骨干计划等有特殊条件的专项，默认由名称识别 */
+  special?: boolean;
   start?: string;
   end?: string;
   note?: string;

@@ -4,6 +4,12 @@
 - 配套文档：[需求设计](major-search-requirements.md)
 - 前提：沿用当前 Astro + React + BoardUI 的静态站点，不引入后端。
 
+> **实施调整（2026-12-30）**：学信网[版权声明](https://www.chsi.com.cn/about/copyright.shtml)要求，未经同意不得将其内容用于其他用途。因此**没有采集研招网的“学院 × 专业”目录**，第 2.1 节和第 5.1 节的方案暂停，取得许可后才能恢复。
+>
+> 第一阶段改用院校自己公布的 2027 年招生目录，由 `scripts/parse_catalogs.py` 解析，存入 `college-majors-2027.json`。版式无法确定学院归属的目录整份放弃。没有目录的学校，学院按名称推测并在页面注明；推测不出时只显示学校的报名时间。
+>
+> 已在使用的 `chsi-departments.json` 和 `chsi-disciplines.json` 同样来自研招网，是否继续使用需要项目负责人决定。
+
 ## 1. 总体方案
 
 ```
