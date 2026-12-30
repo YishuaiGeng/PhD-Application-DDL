@@ -1,12 +1,12 @@
 ---
+import { ButtonLink } from '@/components/base/buttons/button';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { withBase } from '@/lib/url';
 ---
 <BaseLayout title="页面未找到">
-  <section class="bg-surface-card border border-outline rounded-md shadow-sm p-3xl text-center flex flex-col items-center gap-md">
-    <span class="material-symbols-outlined text-[36px] text-on-surface-muted" aria-hidden="true">travel_explore</span>
-    <h1 class="font-headline text-headline-lg text-on-surface">页面未找到</h1>
-    <p class="font-body text-body-md text-on-surface-muted">该院校或学院信息可能尚未收录，或链接已调整。</p>
-    <a href={withBase('/')} class="ui-button">返回院校总览</a>
+  <section class="flex flex-col items-center gap-3 rounded-3xl border border-border-button-default bg-background-primary-default px-5 py-16 text-center">
+    <h1 class="text-title-1-semibold text-text-primary">页面未找到</h1>
+    <p class="text-body-regular text-text-secondary">链接可能已调整，或该院校尚未收录。</p>
+    <ButtonLink href={withBase('/schools')} variant="secondary">打开院校库</ButtonLink>
   </section>
 </BaseLayout>

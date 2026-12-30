@@ -1,0 +1,112 @@
+/** 把逐院系的招生窗口合并成截止项。仅在构建时运行，避免把 12 MB 原始数据发给浏览器。 */
+import { createHash } from 'node:crypto';
+import admissionsJson from './admissions-2027.json';
+import disciplineCatalog from './chsi-disciplines.json';
+import audit from '../../docs/admissions-2027-audit.json';
+import type { AdmissionWindow, SchoolAdmissions } from './admissions';
+import { schoolRankings } from './school-rankings';
+import { universities } from './universities';
+import {
+  audienceOf, endInstant, routesOf, startInstant, windowState,
+  type DeadlineItem, type DeadlineSchool,
+} from '@/lib/deadline';
+
+/** 截止后仍保留的天数，方便核对刚错过的批次 */
+const KEEP_CLOSED_DAYS = 14;
+
+const schools = admissionsJson.schools as Record<string, SchoolAdmissions>;
+
+/** 最近一次逐校核验官方来源的日期 */
+export const dataCheckedOn = audit.checkedOn;
+
+/** “医1 · 参考 14”这类专科榜名次取参考名次 */
+export function rankNumber(label: string | undefined): number | undefined {
+  const value = label?.match(/(\d+)$/)?.[1];
+  return value ? Number(value) : undefined;
+}
+
+export const deadlineSchools: DeadlineSchool[] = universities.map((u) => ({
+  slug: u.slug,
+  name: u.name,
+  region: u.region,
+  city: u.city,
+  rank: rankNumber(schoolRankings.get(u.slug)?.bcur?.label),
+  disciplines: u.disciplines,
+}));
+
+function mergeWindows(school: string, { windows, departments }: SchoolAdmissions): DeadlineItem[] {
+  const merged = new Map<string, DeadlineItem>();
+  const add = (window: AdmissionWindow, department?: string) => {
+    const { label, start, note, source, tentative } = window;
+    // 不少考核只公布了开始日期，同样需要提醒。
+    const end = window.end ?? (window.kind === 'review' ? start : undefined);
+    if (!end || window.kind === 'system') return;
+    const kind = window.kind ?? 'registration';
+    const key = [school, kind, label, start, end, tentative].join('|');
+    let item = merged.get(key);
+    if (!item) {
+      item = {
+        id: createHash('sha1').update(key).digest('hex').slice(0, 10),
+        school, label, kind, start, end, tentative,
+        audience: audienceOf(label),
+        routes: routesOf(label),
+        schoolWide: false,
+        departments: [], notes: [], sources: [],
+      };
+      merged.set(key, item);
+    }
+    if (!department) item.schoolWide = true;
+    else if (!item.departments.includes(department)) item.departments.push(department);
+    if (note && !item.notes.includes(note)) item.notes.push(note);
+    if (!item.sources.some(({ url }) => url === source.url)) item.sources.push({ title: source.title, url: source.url });
+  };
+  windows.forEach((window) => add(window));
+  departments.forEach(({ name, windows: own }) => own.forEach((window) => add(window, name)));
+  return [...merged.values()].sort((a, b) => endInstant(a.end) - endInstant(b.end));
+}
+
+const itemsBySchool = new Map(Object.entries(schools).map(([slug, record]) => [slug, mergeWindows(slug, record)]));
+
+export function currentDeadlinesOf(slug: string, now: number): DeadlineItem[] {
+  const since = now - KEEP_CLOSED_DAYS * 86_400_000;
+  return (itemsBySchool.get(slug) ?? []).filter(({ end }) => endInstant(end) >= since);
+}
+
+export const currentDeadlines = (now: number) =>
+  universities.flatMap(({ slug }) => currentDeadlinesOf(slug, now));
+
+/** 院校列表展示的报名批次：国内考生最近的进行中批次，其次即将开始，最后是刚结束的 */
+export function keyRegistrationOf(slug: string, now: number): DeadlineItem | undefined {
+  const items = (itemsBySchool.get(slug) ?? [])
+    .filter(({ kind, audience, tentative }) => kind === 'registration' && audience === 'domestic' && !tentative);
+  const upcoming = items
+    .filter(({ start, end }) => windowState(start, end, now) === 'upcoming')
+    .sort((a, b) => startInstant(a.start!) - startInstant(b.start!));
+  return items.find(({ start, end }) => windowState(start, end, now) === 'open') ?? upcoming[0] ?? items.at(-1);
+}
+
+const ALIASES: Record<string, string> = {
+  计算机科学与技术: '计科 CS 计算机科学',
+  人工智能: 'AI',
+  软件工程: '软工',
+  信息与通信工程: '通信工程 信通',
+  数据科学与工程: '大数据 数据科学',
+};
+
+export interface SubjectOption {
+  id: string;
+  name: string;
+  /** 供搜索匹配的文字：名称、简称、代码 */
+  text: string;
+  group: string;
+}
+
+export const subjectOptions: SubjectOption[] = disciplineCatalog.groups.flatMap((group) => [
+  { id: `g:${group.code}`, name: `${group.name}（全部）`, text: `${group.name}（全部） ${group.code}`, group: group.name },
+  ...group.disciplines.map(({ code, name }) => ({
+    id: code,
+    name,
+    text: [name, ALIASES[name], /^\d{4}$/.test(code) ? code : ''].filter(Boolean).join(' '),
+    group: group.name,
+  })),
+]);

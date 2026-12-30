@@ -3,7 +3,7 @@
 面向中国大陆博士申请者的**招生时间与报考信息查询工具**，汇总高校和科研院所的博士招生通知、各学院各批次时间线、材料清单与在招博导。
 
 > 项目代号 `shenbo-ddl`：申博（申请博士）+ DDL（deadline，截止时间）。
-> 视觉规范见 [`stitch_ddl/design_system.md`](stitch_ddl/design_system.md)，原始设计稿保留在 `stitch_ddl/` 目录。
+> 界面使用 [BoardUI](https://www.boardui.com/)（React + Tailwind CSS 4），编写约定见 [`AGENTS.md`](AGENTS.md)。`stitch_ddl/` 保留的是上一版设计稿。
 
 ## 快速开始
 
@@ -12,6 +12,8 @@ pnpm install
 pnpm dev        # http://localhost:4321
 pnpm build      # 输出静态站点到 dist/
 pnpm preview
+pnpm check      # 类型检查
+pnpm test       # 截止时间、筛选和日历导出的单元测试
 ```
 
 固定"当前时间"演示（倒计时按该时刻计算）：
@@ -42,64 +44,66 @@ SHENBO_NOW=2026-12-04T14:00:00+08:00 pnpm build
 3. 在 GitHub 仓库的 `Settings → Secrets and variables → Actions → Variables` 中填入 `PUBLIC_SUPABASE_URL`（Project URL）和 `PUBLIC_SUPABASE_PUBLISHABLE_KEY`（以 `sb_publishable_` 开头的可公开密钥）。本地开发时将同名变量填入 `.env`。
 4. 重新部署 GitHub Pages。在「博导招生」中可进入「发布招生信息」和「管理员审核」。配置缺失时，投稿与审核页面显示服务尚未开通，招生列表保留标注为示例的演示内容。
 
+## 页面
+
+| 路径 | 内容 |
+| --- | --- |
+| `/` | 截止日期：按时间排序的批次列表，带倒计时、筛选、关注和日历导出 |
+| `/schools` | 院校库：全部院校，含尚未公布日期的，可按榜单排序和对比 |
+| `/universities/:uni` | 院校详情：未截止事项、校级安排、考核安排、各院系时间 |
+| `/supervisors` | 博导招生：列表、投稿、审核 |
+| `/contact` | 申博咨询：微信二维码和咨询表单入口，只在页脚和院校详情页有链接 |
+
+`/deadlines` 已并入首页，旧地址会自动跳转。
+
 ## 技术选型
 
-| 层 | 选择 | 理由 |
+| 层 | 选择 | 说明 |
 | --- | --- | --- |
-| 框架 | **Astro 5（SSG 静态生成）** | 资源聚合站以“读”为主，静态 HTML 首屏快、SEO 友好、可直接部署到任意 CDN / 对象存储 |
-| 样式 | Tailwind CSS 3 | 设计稿本身由 Tailwind 写成，design tokens 原样迁入 `tailwind.config.cjs` |
-| 交互 | 原生 TypeScript 小脚本 | 只有筛选、标签切换、轮播、关注、弹窗，无需引入前端框架；全站 JS 约 8 KB |
-| 数据 | `src/data/*.ts` 类型化数据 | 第一阶段手工维护即可上线；接口与类型已抽好，后续可替换为 CMS / 数据库 |
+| 框架 | Astro 5（静态生成） | 首屏是完整 HTML，可直接部署到 GitHub Pages |
+| 交互 | React 19 | 只有需要交互的区域加载 React（`client:load`） |
+| 组件与样式 | BoardUI + Tailwind CSS 4 | 组件源码在 `src/components/base/`，用 `npx @collectui/bdui add <name>` 添加 |
+| 数据 | `src/data/` 下的 JSON 与 TypeScript | 构建时合并筛选，浏览器只拿到近期截止项 |
 
 ## 目录结构
 
 ```
 src/
-├── data/                 # 数据层（唯一需要日常维护的地方）
-│   ├── site.ts           # 站点名、导航、默认关注
-│   ├── universities.ts   # 院校（首页卡片 + 学校详情）
-│   ├── chsi-disciplines.json # 研招网博士专业目录的学科筛选索引
-│   ├── school-rankings.ts # 榜单名称、官方来源和默认榜单
-│   ├── school-ranking-2026.json # 站内院校的榜单名次，保持官方榜单顺序
-│   ├── colleges.ts       # 学院（卡片 + 时间线/材料/通知/变更记录）
-│   ├── directory.ts      # 截止总表
-│   └── supervisors.ts    # 博导轮播 + 博导名录
+├── data/
+│   ├── admissions-2027.json   # 各校、各院系的招生时间窗口与官方来源
+│   ├── deadlines.ts           # 把逐院系窗口合并成截止项（仅构建时运行）
+│   ├── school-records.ts      # 院校库列表数据
+│   └── university-catalog.json
 ├── lib/
-│   ├── types.ts          # 全部数据模型
-│   ├── time.ts           # 北京时间倒计时 / 截止状态推导（核心业务逻辑）
-│   └── ui.ts             # 语义色调 → 样式类映射、共享样式常量
-├── components/           # 可复用 UI（Pill、卡片、时间线、标签页、搜索框…）
+│   ├── deadline.ts            # 北京时间倒计时、筛选、排序（纯函数，有测试）
+│   └── ics.ts                 # 日历导出
+├── hooks/                     # 时钟、关注、地址栏筛选同步
+├── components/
+│   ├── app/                   # 本站的 React 组件
+│   └── base/                  # BoardUI 组件源码
 ├── layouts/BaseLayout.astro
-├── scripts/
-│   ├── app.ts            # 全站：关注（localStorage）、北京时间时钟、整卡点击
-│   └── dom.ts            # 标签页绑定、表单监听等小工具
-├── pages/                # 路由
-│   ├── index.astro                        # /                  院校总览
-│   ├── deadlines.astro                    # /deadlines         截止总表
-│   ├── supervisors.astro                  # /supervisors       博导招生
-│   └── universities/[uni]/
-│       ├── index.astro                    # /universities/:uni           学校详情
-│       └── [college].astro                # /universities/:uni/:college  学院详情
-└── styles/global.css
+├── pages/
+└── styles/app.css             # 样式入口
+tests/                         # 单元测试
 ```
 
 ## 关键设计决策
 
-1. **截止状态由数据推导，不手写。** 数据里只存截止时刻（ISO + `+08:00`）。“距材料截止 6 天”“已过截止 · 逾期 9 天”这类文案，以及红/橙/蓝/绿的状态色，都在构建时由 `lib/time.ts` 按北京时间日历天计算：≤3 天红色、≤7 天橙色、≤14 天蓝色，更远为绿色，已截止灰色，未公布日期显示描边灰。截止总表的分组、统计和排序也由此得出。
-2. **静态站要每天重新构建。** 倒计时在构建时算好，所以需要每天定时构建一次（例如在北京时间 00:05 触发 CI），数字才保持准确。页头时钟和页脚“数据构建于…”会显示当前时间和数据时间。
-3. **关注功能不需要后端。** 关注 ID 规则是学校 `u:<slug>`、学院 `c:<uni>/<slug>`，保存在 localStorage，首页的“仅看关注”和导航计数都读它。以后接入账号系统时，只需替换 `scripts/app.ts` 里的 `load/save` 两个函数。
-4. **详情数据可以逐步补齐。** 学院的 `detail` 字段是可选的。没有详情的学院会生成降级页面，展示关键节点和材料摘要；没有学院数据的学校会显示“信息整理中”。页面不会出现 404，补齐数据后重新构建即可。
+1. **倒计时在浏览器里实时计算。** 首屏先用构建时刻渲染，加载后切换为访问者的当前时间，统一按北京时间计。每日定时构建用来更新近期截止项的范围。
+2. **官方没写时刻就不显示时刻。** 只有日期的截止按当天结束计算，并标注“未写明时刻”。数据中的次日 `00:00` 显示为前一天 `24:00`。
+3. **同一批次只占一行。** 名称和时间相同的院系窗口合并显示，院系名单在详情中查看。
+4. **招生方式和考生类型从官方名称识别。** 按招生方式筛选时，名称未注明方式的批次也会列出，避免漏掉。默认只显示国内考生的批次。
+5. **关注保存在浏览器本地。** 键名为 `shenbo:follows`，无需登录，不跨设备同步。
 
-## 新增一所院校
+## 更新数据
 
-1. 在 `universities.ts` 中加一条记录（`inOverview: true` 时出现在首页）；
-2. 如果需要学院页，在 `colleges.ts` 中加学院，`uniSlug` 指向该校；
-3. 如果需要出现在截止总表，在 `directory.ts` 中加一行；
-4. 运行 `pnpm build`，路由会自动生成。
+1. 新增院校：在 `university-catalog.json` 中加一条记录，校徽放入 `public/college-logos/`；
+2. 更新招生时间：在 `admissions-2027.json` 对应院校的 `windows` 或 `departments` 中填写，每条都要有官方来源链接；
+3. 完成一轮核验后，更新 `docs/admissions-2027-audit.json` 的 `checkedOn`，页面上的“数据核验至”读取该日期；
+4. 运行 `pnpm test && pnpm build`。
 
 ## 后续演进路线
 
 - **数据层**：把 `src/data` 换成 Headless CMS（如 Strapi / Directus）或 Supabase，`getStaticPaths` 改为在构建时拉取数据，类型定义保持不变。
 - **采集**：增加爬虫和人工审核流程，监测研招网及各学院通知页，比对差异后自动写入“变更记录”。
-- **提醒**：关注后支持邮件或微信订阅提醒，例如截止前 7 天、3 天、1 天各提醒一次，以及导出日历（ICS）。
-- **搜索**：院校数量上百后，接入 Pagefind 做全站静态搜索。
+- **提醒**：目前可导出日历文件，内含截止前 7 天、3 天、1 天的提醒。后续可提供能自动更新的日历订阅地址，以及邮件或微信提醒。

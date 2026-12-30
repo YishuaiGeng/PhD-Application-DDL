@@ -1,0 +1,17 @@
+---
+import { SchoolBrowser } from '@/components/app/school-browser';
+import { subjectOptions } from '@/data/deadlines';
+import { rankingBoards } from '@/data/school-rankings';
+import { schoolRecords } from '@/data/school-records';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { buildNow } from '@/lib/clock';
+
+const schools = schoolRecords(buildNow);
+---
+<BaseLayout title="博士招生院校库" active="overview">
+  <header class="flex flex-col gap-2">
+    <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">院校库</h1>
+    <p class="text-body-regular text-text-secondary">{schools.length} 所博士招生单位，含尚未公布日期的院校。学科来自 2026 年研招网博士专业目录。</p>
+  </header>
+  <SchoolBrowser client:load data={JSON.stringify(schools)} subjects={subjectOptions} boards={[...rankingBoards]} initialNow={buildNow} />
+</BaseLayout>

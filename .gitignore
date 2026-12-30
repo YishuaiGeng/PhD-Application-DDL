@@ -6,3 +6,6 @@ dist/
 *.log
 __pycache__/
 .DS_Store
+
+# BoardUI MCP config (contains your license key)
+.mcp.json

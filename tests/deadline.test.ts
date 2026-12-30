@@ -1,0 +1,108 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import {
+  audienceOf, bucketOf, compareDeadlines, countdown, daysLeft, DEFAULT_FILTERS, dueOf, elapsedPercent, formatEnd,
+  matchesDeadline, offersSubject, routesOf, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
+} from '../src/lib/deadline.ts';
+import { buildIcs } from '../src/lib/ics.ts';
+
+const at = (value: string) => Date.parse(`${value}+08:00`);
+const item = (over: Partial<DeadlineItem> = {}): DeadlineItem => ({
+  id: 'a1', school: 'cn-1', label: '网上报名', kind: 'registration', audience: 'domestic', routes: [],
+  end: '2026-12-30T17:00:00+08:00', schoolWide: true, departments: [], notes: [], sources: [], ...over,
+});
+const school: DeadlineSchool = { slug: 'cn-1', name: '示例大学', region: '北京市', rank: 30, disciplines: ['0812', '08x016'] };
+const match = (over: Partial<DeadlineItem>, filters = {}, now = at('2026-12-30T12:00:00')) =>
+  matchesDeadline(item(over), school, { ...DEFAULT_FILTERS, ...filters }, now, () => false);
+
+test('次日 00:00 显示为前一天 24:00，天数也按前一天算', () => {
+  const end = '2026-12-22T00:00:00+08:00';
+  assert.deepEqual(formatEnd(end), { date: '2026-12-21', weekday: '周一', time: '24:00' });
+  assert.equal(daysLeft(end, at('2026-12-21T09:00:00')), 0);
+  assert.equal(windowState(undefined, end, at('2026-12-21T23:59:59')), 'open');
+  assert.equal(windowState(undefined, end, at('2026-12-22T00:00:00')), 'closed');
+});
+
+test('只有日期的截止到当天结束才算过期', () => {
+  assert.equal(formatEnd('2026-12-30').time, undefined);
+  assert.equal(windowState(undefined, '2026-12-30', at('2026-12-30T23:59:00')), 'open');
+  assert.equal(windowState(undefined, '2026-12-30', at('2026-12-31T00:00:00')), 'closed');
+});
+
+test('天数按北京时间的日历日计算，与访问者时区无关', () => {
+  assert.equal(daysLeft('2026-12-31T17:00:00+08:00', Date.parse('2026-12-30T16:30:00Z')), 0);
+  assert.equal(daysLeft('2026-12-31T17:00:00+08:00', Date.parse('2026-12-30T15:30:00Z')), 1);
+});
+
+test('倒计时、紧急程度与分组', () => {
+  const now = at('2026-12-28T15:58:57');
+  assert.deepEqual(countdown('2026-12-30T17:00:00+08:00', now), { days: 2, clock: '01:01:03' });
+  assert.equal(urgencyOf('2026-12-30T17:00:00+08:00', now), 'urgent');
+  assert.equal(urgencyOf('2027-01-04', now), 'warning');
+  assert.equal(bucketOf('2026-12-28', now), '今天');
+  assert.equal(bucketOf('2027-01-20', now), '一个月内');
+  assert.equal(elapsedPercent(undefined, '2026-12-30', now), undefined);
+  assert.equal(elapsedPercent('2027-01-01', '2027-01-10', now), 0);
+});
+
+test('招生方式与考生类型识别', () => {
+  assert.deepEqual(routesOf('全日制非定向硕博连读及申请考核研招网报名'), ['申请考核', '硕博连读']);
+  assert.deepEqual(routesOf('申请审核制研招网报名与缴费'), ['申请考核']);
+  assert.deepEqual(routesOf('网上报名及缴费'), []);
+  assert.equal(audienceOf('来华留学博士网上申请'), 'international');
+  assert.equal(audienceOf('汉语国际教育方向教育博士网上报名'), 'domestic');
+  assert.equal(audienceOf('海外高校中国籍本科毕业生直博网报'), 'domestic');
+});
+
+test('按招生方式筛选时保留未注明方式的批次', () => {
+  assert.equal(match({ routes: [] }, { route: '申请考核' }), true);
+  assert.equal(match({ routes: ['硕博连读'] }, { route: '申请考核' }), false);
+});
+
+test('缺少开始时间但未到截止的批次仍然显示', () => {
+  assert.equal(match({ start: undefined }), true);
+  assert.equal(match({ start: undefined }, { status: 'open' }), true);
+});
+
+test('其余筛选条件', () => {
+  assert.equal(match({}, {}, at('2026-12-30T17:00:00')), false);
+  assert.equal(match({}, { within: '0' }), true);
+  assert.equal(match({ end: '2027-01-03' }, { within: '3' }), false);
+  assert.equal(match({}, { rank: '50' }), true);
+  assert.equal(match({}, { rank: '10' }), false);
+  assert.equal(match({}, { followed: '1' }), false);
+  assert.equal(match({ audience: 'international' }), false);
+  assert.equal(match({ departments: ['计算机学院'] }, { q: '示例 计算机' }), true);
+  assert.equal(match({ departments: ['计算机学院'] }, { q: '示例 化学' }), false);
+  assert.equal(offersSubject(['0812'], 'g:08'), true);
+  assert.equal(offersSubject(['0812'], '0835,0812'), true);
+  assert.equal(offersSubject(['0812'], '0835'), false);
+});
+
+test('排序：未截止由近到远，已截止排在最后', () => {
+  const now = at('2026-12-30T12:00:00');
+  const ends = ['2026-12-20', '2027-01-05', '2026-12-29', '2026-12-31'];
+  const sorted = ends.map((end) => item({ id: end, end })).sort((a, b) => compareDeadlines(a, b, now));
+  assert.deepEqual(sorted.map(({ end }) => end), ['2026-12-31', '2027-01-05', '2026-12-29', '2026-12-20']);
+});
+
+test('日历文件：24:00 落在当天、每行不超过 75 字节、内容可还原', () => {
+  const ics = buildIcs([
+    item({ end: '2026-12-22T00:00:00+08:00', notes: ['纸质版须于 12 月 21 日 24:00 前寄出，以邮戳为准；逾期不予受理, 请提前安排。'.repeat(3)] }),
+    item({ id: 'b2', end: '2026-12-30' }),
+  ], () => '示例大学', 0);
+  assert.match(ics, /DTSTART:20261221T155900Z/);
+  assert.match(ics, /DTSTART;VALUE=DATE:20261230/);
+  for (const line of ics.split('\r\n')) assert.ok(new TextEncoder().encode(line).length <= 75, line);
+  assert.match(ics.replaceAll('\r\n ', ''), /逾期不予受理\\, 请提前安排/);
+  assert.equal(ics.match(/BEGIN:VALARM/g)?.length, 6);
+});
+
+test('考核按开始日期倒计时，报名按截止日期倒计时', () => {
+  const now = at('2026-12-30T12:00:00');
+  const window = { start: '2027-01-07', end: '2027-01-09' };
+  assert.equal(dueOf({ kind: 'review', ...window }, now), '2027-01-07');
+  assert.equal(dueOf({ kind: 'registration', ...window }, now), '2027-01-09');
+  assert.equal(dueOf({ kind: 'review', ...window }, at('2027-01-08T12:00:00')), '2027-01-09');
+  assert.match(buildIcs([item({ kind: 'review', label: '综合面试', ...window })], () => '示例大学', 0), /DTSTART;VALUE=DATE:20270107/);
+});

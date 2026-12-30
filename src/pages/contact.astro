@@ -1,0 +1,24 @@
+---
+import { RiExternalLinkLine } from '@remixicon/react';
+import { ButtonLink } from '@/components/base/buttons/button';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { withBase } from '@/lib/url';
+
+/** 数智升学门户的咨询表单，已预选“博士申请” */
+const formUrl = `https://gaokao.whalestack.cn/portal?interestDirection=${encodeURIComponent('博士申请')}#consult`;
+---
+<BaseLayout title="申博咨询" description="选校、研究计划、联系导师和面试准备咨询">
+  <section class="mx-auto flex w-full max-w-md flex-col items-center gap-5 rounded-3xl border border-border-button-default bg-background-primary-default px-6 py-8 text-center">
+    <header class="flex flex-col gap-2">
+      <h1 class="text-title-1-semibold text-text-primary">申博咨询</h1>
+      <p class="text-body-regular text-text-secondary">选校、研究计划、联系导师和面试准备，都可以问。</p>
+    </header>
+    <img src={withBase('/contact/wechat-qr.png')} alt="耿博士的微信二维码" width="208" height="208" class="size-52 rounded-2xl border border-border-button-default object-contain" />
+    <p class="text-body-medium text-text-primary">
+      微信扫码添加耿博士
+      <span class="block text-body-2-regular text-text-secondary">手机上可先保存图片，再用微信扫一扫从相册识别</span>
+    </p>
+    <ButtonLink href={formUrl} target="_blank" rel="noopener noreferrer" variant="secondary" trailingIcon={RiExternalLinkLine}>填写咨询表单</ButtonLink>
+    <p class="border-t border-separator-border pt-4 text-body-2-regular text-text-secondary">咨询由数智升学提供，不影响本站的招生信息和排序。</p>
+  </section>
+</BaseLayout>

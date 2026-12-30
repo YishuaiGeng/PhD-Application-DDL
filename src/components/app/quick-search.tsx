@@ -1,0 +1,74 @@
+import { RiBuilding2Line, RiCalendarTodoLine, RiSearchLine, RiStarLine, RiUserSearchLine } from '@remixicon/react';
+import { useEffect, useState } from 'react';
+import { Button } from '@/components/base/buttons/button';
+import { CommandPalette, CommandPaletteItem, CommandPaletteSection } from '@/components/base/command-palette/command-palette';
+import { Kbd } from '@/components/base/kbd/kbd';
+import { withBase } from '@/lib/url';
+
+interface SchoolEntry {
+  slug: string;
+  name: string;
+  place: string;
+}
+
+const PAGES = [
+  { path: '/', name: '截止日期', icon: RiCalendarTodoLine },
+  { path: '/schools', name: '院校库', icon: RiBuilding2Line },
+  { path: '/supervisors', name: '博导招生', icon: RiUserSearchLine },
+  { path: '/?followed=1', name: '我的关注', icon: RiStarLine },
+];
+const LIMIT = 8;
+
+/** ⌘K / Ctrl+K 直达院校 */
+export function QuickSearch() {
+  const [open, setOpen] = useState(false);
+  const [query, setQuery] = useState('');
+  const [schools, setSchools] = useState<SchoolEntry[]>();
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    if (!open || schools) return;
+    setFailed(false);
+    fetch(withBase('/school-index.json'))
+      .then((response) => (response.ok ? response.json() : Promise.reject(new Error(response.statusText))))
+      .then(setSchools, () => setFailed(true));
+  }, [open, schools]);
+
+  const words = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const matches = (text: string) => words.every((word) => text.toLowerCase().includes(word));
+  const found = (schools ?? []).filter(({ name, place }) => matches(`${name} ${place}`)).slice(0, LIMIT);
+  const pages = PAGES.filter(({ name }) => matches(name));
+
+  return (
+    <>
+      <Button variant="secondary" size="small" leadingIcon={RiSearchLine} onClick={() => setOpen(true)} aria-label="搜索院校">
+        <span className="flex items-center gap-2 text-text-secondary max-md:hidden">搜索院校<Kbd>Ctrl K</Kbd></span>
+      </Button>
+      <CommandPalette
+        isOpen={open}
+        onOpenChange={setOpen}
+        aria-label="搜索院校"
+        placeholder="输入院校或城市"
+        inputValue={query}
+        onInputChange={setQuery}
+        filter={null}
+        emptyState={failed ? '院校列表加载失败，请关闭后重试' : schools ? '没有匹配的院校' : '正在加载…'}
+        footer={<span>方向键选择，Enter 打开，Esc 关闭</span>}
+        onAction={(path) => { window.location.href = withBase(String(path)); }}
+      >
+        {found.length > 0 && (
+          <CommandPaletteSection title="院校">
+            {found.map(({ slug, name, place }) => (
+              <CommandPaletteItem key={slug} id={`/universities/${slug}`} icon={RiBuilding2Line} description={place}>{name}</CommandPaletteItem>
+            ))}
+          </CommandPaletteSection>
+        )}
+        {pages.length > 0 && (
+          <CommandPaletteSection title="页面">
+            {pages.map(({ path, name, icon }) => <CommandPaletteItem key={path} id={path} icon={icon}>{name}</CommandPaletteItem>)}
+          </CommandPaletteSection>
+        )}
+      </CommandPalette>
+    </>
+  );
+}

@@ -1,0 +1,22 @@
+import { RiStarLine } from '@remixicon/react';
+import { Counter } from '@/components/base/badges/counter';
+import { ButtonLink } from '@/components/base/buttons/button';
+import { ThemeToggle } from '@/components/application/theme/theme-toggle';
+import { useFollows } from '@/hooks/use-follows';
+import { withBase } from '@/lib/url';
+import { Providers } from './providers';
+import { QuickSearch } from './quick-search';
+import { quietButton } from './styles';
+
+export function HeaderActions() {
+  const { count } = useFollows();
+  return (
+    <Providers>
+      <QuickSearch />
+      <ButtonLink href={withBase('/?followed=1')} variant="ghost" size="small" leadingIcon={RiStarLine} aria-label={`我的关注，${count} 所`} className={quietButton}>
+        <span className="flex items-center gap-1.5"><span className="max-lg:hidden">关注</span><Counter>{count}</Counter></span>
+      </ButtonLink>
+      <ThemeToggle collapsed />
+    </Providers>
+  );
+}

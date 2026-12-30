@@ -1,3 +1,5 @@
+import react from '@astrojs/react';
+import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'astro/config';
 
 // GitHub Pages 项目站点：https://yishuaigeng.github.io/PhD-Application-DDL/
@@ -6,4 +8,6 @@ export default defineConfig({
   site: 'https://yishuaigeng.github.io',
   base: '/PhD-Application-DDL',
   trailingSlash: 'ignore',
+  integrations: [react()],
+  vite: { plugins: [tailwindcss()] },
 });

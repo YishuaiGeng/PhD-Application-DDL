@@ -1,9 +1,13 @@
 ---
-import '@/styles/global.css';
-import SiteHeader from '@/components/SiteHeader.astro';
+import '@fontsource-variable/inter/wght.css';
+import '@/styles/app.css';
+import { RiGraduationCapFill } from '@remixicon/react';
+import { HeaderActions } from '@/components/app/header-actions';
+import { dataCheckedOn } from '@/data/deadlines';
 import { SITE, type NavKey } from '@/data/site';
-import { nowText } from '@/lib/time';
+import { fixedNow } from '@/lib/clock';
 import { withBase } from '@/lib/url';
+import { cx } from '@/utils/cx';
 
 interface Props {
   title: string;
@@ -11,49 +15,55 @@ interface Props {
   description?: string;
 }
 const { title, active, description = SITE.tagline } = Astro.props;
-const fullTitle = `${title} | ${SITE.name}`;
 ---
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-now={fixedNow}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{fullTitle}</title>
+    <title>{`${title} | ${SITE.name}`}</title>
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#F5F6F8" />
     <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
-  </head>
-  <body class="bg-surface text-on-surface font-body antialiased">
-    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:left-lg focus:top-lg focus:z-50 ui-button">跳到主要内容</a>
-    <div class="min-h-screen lg:grid lg:grid-cols-[218px_minmax(0,1fr)]">
-      <SiteHeader active={active} />
-      <div class="min-w-0 flex flex-col">
-        <div class="hidden lg:flex items-center justify-between gap-lg border-b border-outline bg-surface-card px-3xl min-h-16">
-          <div class="flex items-center gap-sm text-label-md text-on-surface-muted">
-            <span>博士招生</span>
-            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
-            <span class="font-semibold text-on-surface">{SITE.nav.find((item) => item.key === active)?.label ?? SITE.name}</span>
-          </div>
-          <span data-bjt-clock class="font-mono text-mono-sm tabular-nums text-on-surface-muted">北京时间</span>
-        </div>
-        <main id="main-content" class="flex-1 w-full max-w-[1500px] mx-auto px-lg sm:px-2xl lg:px-3xl py-lg sm:py-3xl flex flex-col gap-lg sm:gap-2xl">
-          <slot />
-        </main>
-        <footer class="border-t border-outline bg-surface-card">
-          <div class="max-w-[1280px] mx-auto px-lg sm:px-2xl py-xl flex flex-col sm:flex-row sm:items-center justify-between gap-sm font-body text-body-sm text-on-surface-muted">
-            <span>{SITE.name} · 招生信息以各院校官方通知为准</span>
-            <span class="font-mono text-mono-sm tabular-nums">数据构建于 {nowText()}</span>
-          </div>
-        </footer>
-      </div>
-    </div>
-    <script>
-      import { initApp } from '@/scripts/app';
-      initApp();
+    <script is:inline>
+      try {
+        if (localStorage.getItem('boardui:theme') === 'dark') document.documentElement.classList.add('dark');
+      } catch {}
     </script>
+  </head>
+  <body class="flex min-h-dvh flex-col font-sans">
+    <a href="#main-content" class="sr-only text-body-medium focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50 focus:rounded-xl focus:bg-background-primary-default focus:p-3">跳到主要内容</a>
+    <header class="sticky top-0 z-30 border-b border-separator-border bg-background-full/85 backdrop-blur-md">
+      <div class="mx-auto grid max-w-6xl grid-cols-[1fr_auto] items-center gap-x-4 px-4 sm:grid-cols-[1fr_auto_1fr] sm:px-6">
+        <a href={withBase('/')} class="flex h-14 items-center gap-2 text-headline-semibold text-text-primary sm:h-16">
+          <RiGraduationCapFill className="size-6 text-accent-500" aria-hidden="true" />
+          {SITE.name}
+        </a>
+        <nav aria-label="主导航" class="flex rounded-full bg-background-secondary-default p-1 max-sm:order-last max-sm:col-span-2 max-sm:mb-3">
+          {SITE.nav.map((item) => (
+            <a
+              href={withBase(item.href)}
+              aria-current={item.key === active ? 'page' : undefined}
+              class={cx(
+                'rounded-full px-4 py-1.5 text-center text-body-medium transition-colors duration-150 max-sm:flex-1',
+                item.key === active ? 'bg-background-primary-default text-text-primary shadow-xs' : 'text-text-secondary hover:text-text-primary',
+              )}
+            >{item.label}</a>
+          ))}
+        </nav>
+        <div class="flex items-center justify-self-end gap-1"><HeaderActions client:load /></div>
+      </div>
+    </header>
+    <main id="main-content" class="mx-auto flex w-full max-w-6xl flex-1 flex-col gap-5 px-4 py-8 sm:gap-6 sm:px-6 sm:py-12">
+      <slot />
+    </main>
+    <footer class="border-t border-separator-border">
+      <div class="mx-auto flex max-w-6xl flex-wrap justify-between gap-2 px-4 py-5 text-body-2-regular text-text-secondary sm:px-6">
+        <span>招生信息以各院校官方通知为准</span>
+        <span class="flex gap-4 tabular-nums">
+          <a href={withBase('/contact')} class="hover:text-text-primary hover:underline">申博咨询</a>
+          <span>数据核验至 {dataCheckedOn}</span>
+        </span>
+      </div>
+    </footer>
   </body>
 </html>

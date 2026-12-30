@@ -1,0 +1,41 @@
+@import "./globals.css";
+
+/* 招生数据和设计稿不含样式类名，跳过扫描 */
+@source not "../data";
+@source not "../../docs";
+@source not "../../stitch_ddl";
+
+:root {
+  --font-inter: "Inter Variable", "PingFang SC", "Microsoft YaHei", "Noto Sans SC";
+}
+
+/* BoardUI 深色模式的分隔线与卡片同色、次要文字偏暗，密集列表里看不清 */
+.dark {
+  --color-separator-border: var(--color-neutral-700);
+  --color-text-secondary: var(--color-neutral-400);
+}
+
+@layer base {
+  :target {
+    scroll-margin-top: 5rem;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+/* 静态页面里的正文链接 */
+@utility text-link {
+  color: var(--color-accent-600);
+  text-underline-offset: 2px;
+  overflow-wrap: anywhere;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  .dark & {
+    color: var(--color-accent-400);
+  }
+}
