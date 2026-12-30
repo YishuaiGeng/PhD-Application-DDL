@@ -1,0 +1,1 @@
+import{r as a}from"./index.CTzwYdaF.js";import{u as l}from"./use-url-filters.Cej5oMy6.js";import{n as i,k as c}from"./deadline.YSf_3UHx.js";function u(s,t){const e=a.useCallback(o=>({...o,...i(o,t)}),[t]),r=l(s,e);return{...r,tagFilters:c(t,r.filters.extraTag)}}export{u};

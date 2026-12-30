@@ -1,1 +1,0 @@
-import{r as a}from"./index.CTzwYdaF.js";import{u as l}from"./school-filters.BgPzaYeb.js";import{n as i,l as c}from"./url.8O9obieT.js";function u(s,t){const e=a.useCallback(o=>({...o,...i(o,t)}),[t]),r=l(s,e);return{...r,tagFilters:c(t,r.filters.extraTag)}}export{u};
