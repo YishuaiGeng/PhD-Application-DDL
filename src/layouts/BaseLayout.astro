@@ -3,7 +3,7 @@ import '@fontsource-variable/inter/wght.css';
 import '@/styles/app.css';
 import { RiGraduationCapFill } from '@remixicon/react';
 import { HeaderActions } from '@/components/app/header-actions';
-import { dataCheckedOn } from '@/data/deadlines';
+import { dataAddedOn, dataCheckedOn } from '@/data/deadlines';
 import { SITE, type NavKey } from '@/data/site';
 import { fixedNow } from '@/lib/clock';
 import { withBase } from '@/lib/url';
@@ -56,15 +56,19 @@ const { title, active, description = SITE.tagline, consultation = Boolean(active
         <div class="flex items-center justify-self-end sm:gap-1"><HeaderActions client:load consultation={consultation} /></div>
       </div>
     </header>
-    <main id="main-content" class="mx-auto flex w-full max-w-6xl flex-1 flex-col gap-5 px-4 py-8 sm:gap-6 sm:px-6 sm:py-12">
+    <main id="main-content" class={cx(
+      'mx-auto flex w-full max-w-6xl flex-1 flex-col gap-5 px-4 pb-8 sm:gap-6 sm:px-6 sm:pb-12',
+      active === 'deadlines' ? 'pt-4 sm:pt-6' : 'pt-8 sm:pt-12',
+    )}>
       <slot />
     </main>
     <footer class="border-t border-separator-border">
       <div class="mx-auto flex max-w-6xl flex-wrap justify-between gap-2 px-4 py-5 text-body-2-regular text-text-secondary sm:px-6">
-        <span>招生信息以各院校官方通知为准</span>
-        <span class="flex gap-4 tabular-nums">
+        <span>{active === 'deadlines' && '时间均为北京时间 · '}招生信息以各院校官方通知为准</span>
+        <span class="flex flex-wrap gap-x-4 gap-y-1 tabular-nums">
           <a href={withBase('/contact')} class="hover:text-text-primary hover:underline">申博咨询</a>
           <span>数据核验至 {dataCheckedOn}</span>
+          {active === 'deadlines' && <span>{dataAddedOn} 补录部分通知</span>}
         </span>
       </div>
     </footer>

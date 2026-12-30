@@ -27,16 +27,13 @@ interface SubjectPickerProps {
   /** 逗号分隔的学科代码 */
   value: string;
   onChange: (value: string) => void;
-  /** 显示在输入框上方的标题 */
-  label?: string;
   className?: string;
 }
 
-export function SubjectPicker({ options, value, onChange, label, className }: SubjectPickerProps) {
+export function SubjectPicker({ options, value, onChange, className }: SubjectPickerProps) {
   return (
     <ComboBox
-      label={label}
-      aria-label={label ? undefined : '学科专业'}
+      aria-label="学科专业"
       placeholder={value ? '继续添加' : '输入学科名称、简称或代码，如计算机、AI、0812'}
       selectionMode="multiple"
       menuTrigger="focus"

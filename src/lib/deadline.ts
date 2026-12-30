@@ -133,8 +133,6 @@ export const isReposted = (url: string) => /lingboyan\.com|gaodun\.com|educity\.
 /** 距截止的日历天数。0 = 今天截止，负数 = 已过 N 天 */
 export const daysLeft = (end: string, now: number) => beijingDay(endInstant(end) - 1) - beijingDay(now);
 
-export const daysSince = (date: string, now: number) => beijingDay(now) - beijingDay(startInstant(date));
-
 export function windowState(start: string | undefined, end: string, now: number): WindowState {
   if (endInstant(end) <= now) return 'closed';
   return start && startInstant(start) > now ? 'upcoming' : 'open';

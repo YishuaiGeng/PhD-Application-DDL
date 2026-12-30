@@ -7,6 +7,7 @@ import { SegmentedControl, SegmentedControlItem } from '@/components/base/segmen
 import { Switch } from '@/components/base/switch/switch';
 import type { SubjectOption } from '@/data/deadlines';
 import type { InstituteEntry } from '@/data/institute-partners';
+import { SITE } from '@/data/site';
 import { useFollows } from '@/hooks/use-follows';
 import { useNow } from '@/hooks/use-now';
 import { useSchoolFilters } from '@/hooks/use-school-filters';
@@ -95,42 +96,41 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
     setPage(1);
   };
 
-  const relatedIds = relatedSubjects(chosen.map(({ id }) => id));
-  const related = subjects.filter(({ id }) => relatedIds.includes(id));
   const picker = (
-    <section aria-label="按专业查找" className="flex flex-col gap-2">
-      <SubjectPicker label="想报什么专业？" options={subjects} value={filters.subjects} onChange={(value) => update({ subjects: value, state: 'all', catalog: value ? filters.catalog : '' })} />
-      {chosen.length === 1 && !chosen[0].id.startsWith('g:') && (
-        <a href={withBase(`/majors/${chosen[0].id}/`)} className="w-fit text-body-2-medium text-link">查看{chosen[0].name}专业介绍</a>
-      )}
-      {related.length > 0 ? (
-        <div className="flex flex-wrap items-center gap-2 text-body-2-regular text-text-secondary">
-          相近学科
-          {related.map(({ id, name }) => (
-            <Button key={id} variant="secondary" size="xs" onClick={() => update({ subjects: `${filters.subjects},${id}` })}>＋ {name}</Button>
-          ))}
-        </div>
-      ) : !chosen.length && (
-        <p className="text-body-2-regular text-text-secondary">选择学科查看相关院校、学院和 2027 级报名时间。可多选。<a className="ms-1 text-link" href={withBase('/majors/')}>浏览专业库</a></p>
-      )}
-    </section>
+    <SubjectPicker options={subjects} value={filters.subjects}
+      onChange={(value) => update({ subjects: value, state: 'all', catalog: value ? filters.catalog : '' })} />
   );
   if (chosen.length) {
+    const relatedIds = relatedSubjects(chosen.map(({ id }) => id));
+    const related = subjects.filter(({ id }) => relatedIds.includes(id));
     return (
       <Providers>
-        {picker}
+        <section aria-label="按专业查找" className="flex flex-col gap-2">
+          {picker}
+          {chosen.length === 1 && !chosen[0].id.startsWith('g:') && (
+            <a href={withBase(`/majors/${chosen[0].id}/`)} className="w-fit text-body-2-medium text-link">查看{chosen[0].name}专业介绍</a>
+          )}
+          {related.length > 0 && (
+            <div className="flex flex-wrap items-center gap-2 text-body-2-regular text-text-secondary">
+              相近学科
+              {related.map(({ id, name }) => (
+                <Button key={id} variant="secondary" size="xs" onClick={() => update({ subjects: `${filters.subjects},${id}` })}>＋ {name}</Button>
+              ))}
+            </div>
+          )}
+        </section>
         <InstituteHint subjects={filters.subjects} entries={institutes} now={now} />
-        <MajorResults subjects={chosen} regions={regions} filters={filters} tagFilters={tagFilters} now={now} isFollowed={isFollowed} onChange={set} onReset={() => { reset(); setPage(1); }} />
+        <MajorResults subjects={chosen} regions={regions} filters={filters} tagFilters={tagFilters} now={now} isFollowed={isFollowed} onChange={set} onReset={() => { reset(); setPage(1); setShowFilters(false); }} />
       </Providers>
     );
   }
 
   return (
     <Providers>
-      {picker}
-      <div role="group" aria-label="按剩余时间筛选" className="grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-4">
+      <div role="group" aria-label="按剩余时间筛选" className="grid auto-rows-fr grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-4">
         {WINDOWS.map(([days, label]) => {
           const matched = inWindow(days);
+          const schoolTotal = new Set(matched.map(({ school }) => school)).size;
           const active = filters.within === days;
           return (
             <button
@@ -139,15 +139,16 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
               aria-pressed={active}
               onClick={() => update({ within: active ? 'all' : days })}
               className={cx(
-                'flex cursor-pointer flex-col gap-1 rounded-2xl p-4 text-start ring-inset outline-none transition-colors duration-150 sm:p-5',
+                'flex cursor-pointer flex-col gap-1 rounded-2xl px-2.5 py-3 text-start ring-inset outline-none transition-colors duration-150 sm:p-4',
                 'focus-visible:ring-2 focus-visible:ring-border-focus-ring',
                 active ? 'bg-background-primary-default ring-2 ring-accent-500' : 'bg-background-secondary-default hover:bg-background-secondary-hover',
               )}
             >
-              <span className="text-body-medium text-text-secondary">{label}</span>
-              <span className="flex flex-wrap items-baseline gap-x-2">
-                <span className="text-display-4-semibold text-text-primary tabular-nums">{matched.length}</span>
-                <span className="text-body-2-regular text-text-secondary tabular-nums">{new Set(matched.map(({ school }) => school)).size} 所院校</span>
+              <span className="text-body-medium text-text-secondary">{label}{filters.kind !== 'review' && filters.kind !== 'all' && '截止'}</span>
+              <span className="flex flex-wrap items-baseline gap-x-1 sm:gap-x-2">
+                <span className="text-title-1-semibold text-text-primary tabular-nums sm:text-display-4-semibold">{matched.length}</span>
+                <span className="text-caption-1-regular text-text-secondary tabular-nums sm:hidden">批次 · {schoolTotal} 校</span>
+                <span className="hidden text-body-2-regular text-text-secondary tabular-nums sm:inline">个批次 · {schoolTotal} 所院校</span>
               </span>
             </button>
           );
@@ -169,15 +170,16 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
           </Button>
           <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
         </div>
-        <SchoolFilterRows regions={regions} filters={filters} tagFilters={tagFilters} onChange={update} />
         {showFilters && (
           <div className="grid grid-cols-2 gap-3 rounded-2xl bg-background-secondary-default p-4 lg:grid-cols-4">
+            <div className="col-span-full min-w-0">{picker}</div>
             <FilterSelect label="招生方式" value={filters.route} options={ROUTE_OPTIONS} onChange={(route) => update({ route })} />
             <FilterSelect label="软科排名" value={filters.rank} options={RANKS} onChange={(rank) => update({ rank })} />
             <FilterSelect label="状态" value={filters.status} options={STATUSES} onChange={(status) => update({ status, within: 'all' })} />
             <FilterSelect label="考生类型" value={filters.audience} options={AUDIENCES} onChange={(audience) => update({ audience })} />
           </div>
         )}
+        <SchoolFilterRows regions={regions} filters={filters} tagFilters={tagFilters} onChange={update} />
         {filters.route !== 'all' && <p className="text-body-2-regular text-text-secondary">名称未注明招生方式的批次也会列出。</p>}
       </section>
 
@@ -190,7 +192,7 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
           >
             {KINDS.map(([id, label]) => <SegmentedControlItem key={id} id={id}>{label}</SegmentedControlItem>)}
           </SegmentedControl>
-          <p role="status" className="me-auto text-body-regular text-text-secondary tabular-nums">{results.length} 个批次 · {schoolCount} 所院校</p>
+          <p role="status" className="me-auto text-body-regular text-text-secondary tabular-nums">{SITE.year} 级 · {results.length} 个批次 · {schoolCount} 所院校</p>
           <div className="flex items-center gap-2">
             {changed && (
               <Button variant="ghost" size="small" leadingIcon={RiRefreshLine} className={quietButton} onClick={() => { reset(); setPage(1); }}>重置</Button>
