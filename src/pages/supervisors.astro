@@ -4,30 +4,27 @@ import { SupervisorBoard } from '@/components/app/supervisor-board';
 import { quietButton } from '@/components/app/styles';
 import { ButtonLink } from '@/components/base/buttons/button';
 import { advisors } from '@/data/supervisors';
+import { institutes } from '@/data/institutes';
+import { SITE } from '@/data/site';
+import { universities } from '@/data/universities';
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import { buildNow } from '@/lib/clock';
 import { supervisorPostsEnabled } from '@/lib/supervisor-posts';
 import { withBase } from '@/lib/url';
 
-const samples = supervisorPostsEnabled ? [] : advisors.map((advisor) => ({
-  id: advisor.name,
-  name: advisor.name,
-  affiliation: advisor.affiliation,
-  field: advisor.field,
-  quota: advisor.quota,
-  tags: advisor.tags,
-  description: advisor.requirement,
-  deadline: advisor.deadline,
-  email: advisor.email,
-}));
+const schools = supervisorPostsEnabled ? [...universities, ...institutes]
+  .filter(({ logoUrl }) => logoUrl)
+  .map((unit) => ({ name: unit.name, slug: unit.slug, logoKind: 'logoKind' in unit ? unit.logoKind : undefined }))
+  .sort((a, b) => b.name.length - a.name.length) : [];
 ---
 <BaseLayout title="博导招生" active="supervisors">
   <header class="flex flex-wrap items-center gap-3">
     <div class="me-auto flex flex-col gap-1">
       <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">博导招生</h1>
-      <p class="text-body-regular text-text-secondary">导师投稿的招生名额，经管理员核验来源后发布。</p>
+      <p class="text-body-regular text-text-secondary">导师或课题组提交招生信息，经管理员核验来源后发布。截止日期按北京时间计算。</p>
     </div>
     <ButtonLink href={withBase('/supervisors/review')} variant="ghost" className={quietButton}>管理员审核</ButtonLink>
     <ButtonLink href={withBase('/supervisors/submit')} leadingIcon={RiAddLine}>发布招生信息</ButtonLink>
   </header>
-  <SupervisorBoard client:load samples={samples} />
+  <SupervisorBoard client:load samples={supervisorPostsEnabled ? [] : advisors} schools={schools} year={SITE.year} initialNow={buildNow} />
 </BaseLayout>

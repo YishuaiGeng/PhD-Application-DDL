@@ -16,6 +16,10 @@ export interface University {
   sources?: { title: string; url: string; disciplines: string[] }[];
   type?: string;
   logoSource?: string;
+  /** 官方招生资料中使用校方供稿中的标志时注明归属。 */
+  logoKind?: 'group' | 'publication';
+  logoEvidence?: string;
+  logoCrop?: { left: number; top: number; width: number; height: number };
   /** 学科目录、招生简章或学位授权名单可核实的学科代码 */
   disciplines: string[];
 }
@@ -24,10 +28,10 @@ export interface University {
 export interface Advisor {
   name: string;
   affiliation: string;
-  quota: string;
+  quota: number;
   tags: string[];
   requirement: string;
-  deadline: string;
+  deadlineInDays: number;
   email: string;
   field: string;
 }

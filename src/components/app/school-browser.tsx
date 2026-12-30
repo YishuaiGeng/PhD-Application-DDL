@@ -161,7 +161,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
               <li key={school.slug} className={cx('relative flex flex-col gap-2.5 px-4 py-4 transition-colors duration-150 hover:bg-background-primary-hover sm:px-6', GRID)}>
                 <div className="flex min-w-0 flex-col gap-1.5">
                   <div className="flex min-w-0 items-center gap-2.5 max-lg:pe-28">
-                    <SchoolLogo slug={school.slug} noLogo={school.noLogo} />
+                    <SchoolLogo slug={school.slug} logoKind={school.logoKind} noLogo={school.noLogo} />
                     <div className="min-w-0">
                       <a href={href} className="text-headline-semibold text-text-primary hover:underline">{school.name}</a>
                       <p className="text-body-2-regular text-text-secondary">

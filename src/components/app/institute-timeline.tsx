@@ -78,7 +78,7 @@ function PartnerGroups({ partners, joint, now }: { partners: Partner[]; joint: b
             <li key={school.slug} className="grid gap-x-6 gap-y-3 px-4 py-4 sm:px-6 lg:grid-cols-[15rem_minmax(0,1fr)]">
               <div className="flex min-w-0 flex-col gap-1.5 self-start">
                 <div className="flex items-center gap-3">
-                  <SchoolLogo slug={school.slug} />
+                  <SchoolLogo slug={school.slug} logoKind={school.logoKind} />
                   <div className="min-w-0">
                     <a href={withBase(schoolPath(school))} className="text-body-semibold text-text-primary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring">{school.name}</a>
                     <p className="text-body-2-regular text-text-secondary">{schoolSummary(school, { showLevel: false })}</p>

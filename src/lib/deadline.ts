@@ -43,6 +43,7 @@ export interface DeadlineSchool {
   institute?: boolean;
   /** 没有取得官方标志 */
   noLogo?: boolean;
+  logoKind?: 'group' | 'publication';
 }
 
 export const schoolPath = ({ slug, institute }: Pick<DeadlineSchool, 'slug' | 'institute'>) =>

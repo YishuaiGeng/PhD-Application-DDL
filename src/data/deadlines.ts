@@ -51,6 +51,7 @@ export const deadlineSchools: DeadlineSchool[] = universities.map((u) => ({
   tags: tagsBySchool[u.slug]?.tags.filter((tag) => visibleTags.has(tag)) ?? [],
   type: tagsBySchool[u.slug]?.type ?? u.type ?? '',
   noLogo: !u.logoUrl,
+  logoKind: u.logoKind,
   category: u.category,
   evidence: u.evidence,
 }));

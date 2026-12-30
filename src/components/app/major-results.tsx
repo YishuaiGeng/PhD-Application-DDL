@@ -97,7 +97,7 @@ function SchoolCard({ result, now }: { result: SchoolResult; now: number }) {
   return (
     <li className="flex flex-col gap-1 px-4 py-4 sm:px-6">
       <div className="flex items-center gap-3">
-        <SchoolLogo slug={school.slug} noLogo={school.noLogo} className="size-10" />
+        <SchoolLogo slug={school.slug} logoKind={school.logoKind} noLogo={school.noLogo} className="size-10" />
         <div className="me-auto min-w-0">
           <a href={withBase(`/universities/${school.slug}`)} className="text-headline-semibold text-text-primary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring">{school.name}</a>
           <p className="text-body-2-regular text-text-secondary">{schoolSummary(school, { showLevel: false })}</p>

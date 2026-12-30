@@ -34,7 +34,7 @@ SHENBO_NOW=2026-12-04T14:00:00+08:00 pnpm build
 
 前端继续由 GitHub Pages 托管，Supabase 保存投稿并检查审核权限。导师可免注册投稿。管理员核验招生来源后，可通过并发布或拒绝。公开接口只返回通过审核且仍在报名期内的记录，按北京时间判断截止日期。
 
-1. 在 Supabase 项目的 SQL Editor 中执行 `supabase/migrations/20261210000000_supervisor_moderation.sql`。
+1. 在 Supabase 项目的 SQL Editor 中依次执行 `supabase/migrations/20261210000000_supervisor_moderation.sql` 和 `supabase/migrations/20261231000000_supervisor_directory.sql`。已开通审核功能的项目只需执行第二份，启用每页 12 条的数据库分页查询。
 2. 在 Supabase Authentication 中创建启用邮箱密码登录的管理员账号。复制该用户的 UUID，在 SQL Editor 中执行以下语句授予审核权限。
 
    ```sql
@@ -43,6 +43,8 @@ SHENBO_NOW=2026-12-04T14:00:00+08:00 pnpm build
 
 3. 在 GitHub 仓库的 `Settings → Secrets and variables → Actions → Variables` 中填入 `PUBLIC_SUPABASE_URL`（Project URL）和 `PUBLIC_SUPABASE_PUBLISHABLE_KEY`（以 `sb_publishable_` 开头的可公开密钥）。本地开发时将同名变量填入 `.env`。
 4. 重新部署 GitHub Pages。在「博导招生」中可进入「发布招生信息」和「管理员审核」。配置缺失时，投稿与审核页面显示服务尚未开通，招生列表保留标注为示例的演示内容。
+
+博导列表可用空格组合关键词，按方向、年度和距截止天数筛选，按发布时间、截止日期或名额排序。筛选、排序、视图和页码保存在网址中，收藏保存在当前浏览器。开启「只看收藏」时，查询仅提交已收藏的投稿编号和筛选条件。若数据库只运行了第一份迁移，页面会在检测到分页函数缺失后使用原有公开接口，在浏览器内分页。
 
 ## 页面
 

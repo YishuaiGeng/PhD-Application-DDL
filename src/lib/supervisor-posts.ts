@@ -1,16 +1,4 @@
-export interface SupervisorPost {
-  id: string;
-  advisor_name: string;
-  affiliation: string;
-  field: string;
-  admission_year: number;
-  quota: number;
-  deadline: string;
-  contact_email: string;
-  source_url: string;
-  description: string;
-  created_at: string;
-}
+export type { SupervisorPost } from './supervisor-directory';
 
 const baseUrl = import.meta.env.PUBLIC_SUPABASE_URL?.trim().replace(/\/+$/, '');
 const publishableKey = import.meta.env.PUBLIC_SUPABASE_PUBLISHABLE_KEY?.trim();
@@ -22,10 +10,11 @@ export class SupervisorApiError extends Error {
   }
 }
 
-async function request<Result>(path: string, body: Record<string, unknown>, token?: string): Promise<Result> {
+async function request<Result>(path: string, body: Record<string, unknown>, token?: string, signal?: AbortSignal): Promise<Result> {
   if (!baseUrl || !publishableKey) throw new Error('Supervisor API is not configured');
   const response = await fetch(`${baseUrl}${path}`, {
     method: 'POST',
+    signal,
     headers: {
       apikey: publishableKey,
       'Content-Type': 'application/json',
@@ -41,8 +30,8 @@ async function request<Result>(path: string, body: Record<string, unknown>, toke
   return (text ? JSON.parse(text) : null) as Result;
 }
 
-export function supervisorRpc<Result>(name: string, args: Record<string, unknown> = {}, token?: string) {
-  return request<Result>(`/rest/v1/rpc/${name}`, args, token);
+export function supervisorRpc<Result>(name: string, args: Record<string, unknown> = {}, token?: string, signal?: AbortSignal) {
+  return request<Result>(`/rest/v1/rpc/${name}`, args, token, signal);
 }
 
 export async function signInReviewer(email: string, password: string) {

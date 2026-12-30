@@ -97,7 +97,7 @@ export function DeadlineRow({ item, school, now, onOpen, hideSchool = false, sho
       {!hideSchool && (
         <div className="contents lg:flex lg:min-w-0 lg:flex-col lg:gap-1.5">
           <div className="order-1 flex min-w-0 items-center gap-3">
-            <SchoolLogo slug={school.slug} noLogo={school.noLogo} className="size-10" />
+            <SchoolLogo slug={school.slug} logoKind={school.logoKind} noLogo={school.noLogo} className="size-10" />
             <div className="min-w-0">
               <a
                 href={withBase(schoolPath(school))}

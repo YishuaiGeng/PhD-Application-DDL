@@ -6,10 +6,15 @@ import { institutes } from '@/data/institutes';
 import { universities } from '@/data/universities';
 
 export const getStaticPaths = () =>
-  [...universities, ...institutes].flatMap(({ slug, logoUrl }) => (logoUrl ? [{ params: { slug }, props: { logoUrl } }] : []));
+  [...universities, ...institutes].flatMap((unit) => unit.logoUrl ? [{
+    params: { slug: unit.slug },
+    props: { logoUrl: unit.logoUrl, crop: 'logoCrop' in unit ? unit.logoCrop : undefined },
+  }] : []);
 
 export const GET: APIRoute = async ({ props }) => {
-  const image = await sharp(join(process.cwd(), 'public', props.logoUrl))
+  const original = sharp(join(process.cwd(), 'public', props.logoUrl));
+  if (props.crop) original.extract(props.crop);
+  const image = await original
     .resize(96, 96, { fit: 'inside', withoutEnlargement: true })
     .webp({ quality: 82 })
     .toBuffer();

@@ -42,11 +42,14 @@ const heading = 'px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6'
     <a href={withBase('/schools')} class="hover:underline">院校库</a> / <span aria-current="page">{u.name}</span>
   </nav>
   <header class="flex flex-wrap items-center gap-4">
-    <SchoolLogo slug={u.slug} noLogo={!u.logoUrl} className="size-14" />
+    <SchoolLogo slug={u.slug} noLogo={!u.logoUrl} logoKind={u.logoKind} className="size-14" />
     <div class="me-auto min-w-0">
       <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">{u.name}</h1>
       <p class="text-body-regular text-text-secondary">
         {[u.region, u.city !== u.region && u.city, u.collegeCode && `单位代码 ${u.collegeCode}`].filter(Boolean).join(' · ')}
+        {u.logoKind && <span> · <a href={u.logoEvidence} class="text-link" target="_blank" rel="noopener noreferrer">
+          {u.logoKind === 'group' ? '使用所属集团标志' : '使用校方供稿中的标志'}
+        </a></span>}
       </p>
     </div>
     <SchoolBadges school={school} className="w-full lg:order-last" />

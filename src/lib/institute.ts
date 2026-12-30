@@ -13,7 +13,7 @@ export interface PartnerBatch {
 }
 
 export interface Partner {
-  school: Pick<DeadlineSchool, 'slug' | 'name' | 'region' | 'rank' | 'tags' | 'type'>;
+  school: Pick<DeadlineSchool, 'slug' | 'name' | 'region' | 'rank' | 'tags' | 'type' | 'logoKind'>;
   batches: PartnerBatch[];
 }
 
@@ -41,8 +41,8 @@ function collect(
     ...batch,
     colleges: batch.schoolWide ? [] : batch.colleges.sort((a, b) => Number(relatedColleges.has(b)) - Number(relatedColleges.has(a))),
   }));
-  const { slug, name, region, rank, tags, type } = school;
-  return { school: { slug, name, region, rank, tags, type }, batches };
+  const { slug, name, region, rank, tags, type, logoKind } = school;
+  return { school: { slug, name, region, rank, tags, type, logoKind }, batches };
 }
 
 /** 专项另有报考条件，非全日制不能到机构全程培养，都不列入 */

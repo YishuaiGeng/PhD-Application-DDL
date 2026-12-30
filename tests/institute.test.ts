@@ -108,10 +108,9 @@ test('学位授权补录均有出处，未核实招生资格的单位不进入�
     for (const source of row.sources) assert.ok(source.title && /^https?:\/\//.test(source.url), row.name);
     for (const code of row.disciplines) assert.ok(codes.has(code) && provided.has(code), row.name + code);
     if (row.evidence === 'conditional' || row.category === 'joint') assert.deepEqual(row.disciplines, []);
-    if (row.logoUrl) {
-      assert.ok(existsSync(new URL(`../public${row.logoUrl}`, import.meta.url)), row.name);
-      assert.ok(row.logoSource, row.name);
-    }
+    assert.ok(row.logoUrl && existsSync(new URL(`../public${row.logoUrl}`, import.meta.url)), row.name);
+    assert.match(row.logoSource, /^https?:\/\//, row.name);
+    if (row.logoKind) assert.match(row.logoEvidence, /^https?:\/\//, row.name);
   }
 });
 

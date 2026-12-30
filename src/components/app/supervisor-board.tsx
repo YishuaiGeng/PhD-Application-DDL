@@ -1,94 +1,127 @@
-import { RiExternalLinkLine } from '@remixicon/react';
-import { useEffect, useState } from 'react';
-import { Chip } from '@/components/base/badges/chip';
+import { RiInformationLine, RiRefreshLine } from '@remixicon/react';
+import { useMemo, useRef } from 'react';
+import { Button } from '@/components/base/buttons/button';
+import { Checkbox } from '@/components/base/checkbox/checkbox';
+import { ComboBox, ComboBoxItem } from '@/components/base/combobox/combobox';
+import { Pagination } from '@/components/base/pagination/pagination';
 import { SearchField } from '@/components/base/search-field/search-field';
-import { sourceLink, supervisorPostsEnabled, supervisorRpc, type SupervisorPost } from '@/lib/supervisor-posts';
+import { SegmentedControl, SegmentedControlItem } from '@/components/base/segmented-control/segmented-control';
+import { Spinner } from '@/components/base/spinner/spinner';
+import { useNow } from '@/hooks/use-now';
+import { useSavedPosts, useSupervisorDirectory } from '@/hooks/use-supervisor-directory';
+import { useUrlFilters } from '@/hooks/use-url-filters';
+import { beijingDate, DIRECTORY_DEFAULTS, directoryFilters, PAGE_SIZE, type DirectoryFilters } from '@/lib/supervisor-directory';
+import { supervisorPostsEnabled } from '@/lib/supervisor-posts';
+import type { Advisor } from '@/lib/types';
+import { cx } from '@/utils/cx';
 import { FilterSelect } from './filters';
 import { Providers } from './providers';
-import { outlinedField } from './styles';
+import { outlinedField, panel, quietButton } from './styles';
+import { SupervisorEntry } from './supervisor-post';
 
-export interface SupervisorCard {
-  id: string;
-  name: string;
-  affiliation: string;
-  field: string;
-  quota: string;
-  tags: string[];
-  description: string;
-  deadline: string;
-  email: string;
-  source?: string;
+interface Props {
+  samples: Advisor[];
+  schools: { name: string; slug: string; logoKind?: 'group' | 'publication' }[];
+  initialNow: number;
+  year: number;
 }
 
-const toCard = (post: SupervisorPost): SupervisorCard => ({
-  id: post.id,
-  name: post.advisor_name,
-  affiliation: post.affiliation,
-  field: post.field,
-  quota: `招 ${post.quota} 名`,
-  tags: [post.field, `${post.admission_year} 级`],
-  description: post.description,
-  deadline: `${post.deadline} 截止（北京时间）`,
-  email: post.contact_email,
-  source: sourceLink(post.source_url),
-});
-
-/** 投稿服务未开通时展示 samples，并逐条标注“示例” */
-export function SupervisorBoard({ samples }: { samples: SupervisorCard[] }) {
-  const [cards, setCards] = useState(supervisorPostsEnabled ? [] : samples);
-  const [status, setStatus] = useState(supervisorPostsEnabled ? '正在加载招生信息…' : '投稿服务尚未开通，以下均为虚构示例，请勿联系。');
-  const [query, setQuery] = useState('');
-  const [field, setField] = useState('all');
-
-  useEffect(() => {
-    if (!supervisorPostsEnabled) return;
-    supervisorRpc<SupervisorPost[]>('list_approved_supervisor_posts').then(
-      (posts) => {
-        setCards(posts.map(toCard));
-        setStatus(posts.length ? `${posts.length} 条招生信息` : '暂无已发布的招生信息。');
-      },
-      () => setStatus('招生信息加载失败，请刷新页面重试。'),
-    );
-  }, []);
-
-  const fields = [...new Set(cards.map((card) => card.field))].sort((a, b) => a.localeCompare(b, 'zh-CN'));
-  const words = query.trim().toLowerCase();
-  const shown = cards.filter((card) => (
-    (field === 'all' || card.field === field)
-    && [card.name, card.affiliation, card.field, card.description, ...card.tags].join(' ').toLowerCase().includes(words)
-  ));
+export function SupervisorBoard({ samples, schools, year, initialNow }: Props) {
+  const today = beijingDate(useNow(initialNow, 60_000));
+  const { filters, set } = useUrlFilters(DIRECTORY_DEFAULTS, directoryFilters);
+  const { ids, toggle } = useSavedPosts();
+  const { results, status, retry } = useSupervisorDirectory(filters, ids, samples, year, today);
+  const top = useRef<HTMLElement>(null);
+  const list = filters.view === 'list';
+  const loading = status === 'loading';
+  const pages = Math.ceil((results?.total ?? 0) / PAGE_SIZE);
+  const update = (patch: Partial<DirectoryFilters>) => set({ page: '1', ...patch });
+  const reset = () => set({ ...DIRECTORY_DEFAULTS, view: filters.view });
+  const fields = useMemo(() => [...new Set([...(results?.fields ?? []), filters.field])]
+    .filter(Boolean).sort((a, b) => a.localeCompare(b, 'zh-CN')).map((name) => ({ name })), [results?.fields, filters.field]);
+  const years = [...new Set([...(results?.years ?? []).map(String), filters.year])].filter(Boolean);
+  const changed = filters.q || filters.field || filters.year || filters.within || filters.saved || filters.sort !== 'latest';
 
   return (
     <Providers>
-      <div className="flex flex-wrap items-end gap-3">
-        <SearchField aria-label="搜索导师、方向或院校" placeholder="搜索导师、方向或院校" shape="rounded" value={query} onChange={setQuery} className={`${outlinedField} sm:max-w-80`} />
-        <FilterSelect hideLabel label="研究方向" value={field} options={[['all', '全部研究方向'], ...fields.map((name) => [name, name] as const)]} onChange={setField} />
-      </div>
-      <p role="status" className="text-body-regular text-text-secondary">{status}</p>
-      <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-        {shown.map((card) => (
-          <li key={card.id} className="flex min-w-0 flex-col gap-3 rounded-3xl border border-border-button-default bg-background-primary-default p-5">
-            <div className="flex items-start justify-between gap-3">
-              <div className="min-w-0">
-                <h2 className="text-headline-semibold text-text-primary">{card.name}</h2>
-                <p className="text-body-2-regular text-text-secondary">{card.affiliation}</p>
+      {!supervisorPostsEnabled && (
+        <p className="flex items-start gap-2 rounded-xl bg-status-yellow-background px-4 py-3 text-body-2-regular text-status-yellow-text">
+          <RiInformationLine aria-hidden className="size-4 shrink-0" />
+          投稿服务尚未开通。以下导师、名额和日期均为虚构示例，请勿联系。
+        </p>
+      )}
+      <section aria-label="筛选招生信息" className={cx(panel, 'grid grid-cols-2 gap-3 p-4 sm:grid-cols-4 lg:grid-cols-12')}>
+        <SearchField
+          aria-label="搜索导师、方向或院校" placeholder="搜索导师、方向或院校，可用空格组合"
+          value={filters.q} onChange={(q) => update({ q })} maxLength={120}
+          className={cx(outlinedField, 'col-span-2 min-w-0 sm:col-span-4 lg:col-span-5')}
+        />
+        <ComboBox
+          aria-label="研究方向" placeholder="全部研究方向" menuTrigger="focus"
+          defaultItems={fields} value={filters.field || null} onChange={(key) => update({ field: key ? String(key) : '' })}
+          emptyMessage="没有匹配的方向" className={cx(outlinedField, 'col-span-2 min-w-0 lg:col-span-3')}
+        >
+          {({ name }) => <ComboBoxItem id={name} textValue={name}><span className="truncate">{name}</span></ComboBoxItem>}
+        </ComboBox>
+        <FilterSelect hideLabel label="招生年度" className="min-w-0 lg:col-span-2" value={filters.year || 'all'}
+          onChange={(value) => update({ year: value === 'all' ? '' : value })}
+          options={[['all', '全部年度'], ...years.map((value) => [value, `${value} 级`] as const)]} />
+        <FilterSelect hideLabel label="报名截止" className="min-w-0 lg:col-span-2" value={filters.within || 'all'}
+          onChange={(value) => update({ within: value === 'all' ? '' : value })}
+          options={[['all', '不限截止日期'], ['7', '7 天内截止'], ['14', '14 天内截止'], ['30', '30 天内截止']]} />
+      </section>
+      <section aria-label="博导招生列表" ref={top} className="flex scroll-mt-20 flex-col gap-4">
+        <div className="flex flex-wrap items-center gap-3">
+          <p role="status" className="me-auto text-body-medium text-text-primary tabular-nums">
+            {loading ? '正在加载招生信息…' : status === 'failed' ? '招生信息加载失败' :
+              results && `${results.total} 条${supervisorPostsEnabled ? '招生信息' : '示例'} · 共招 ${results.quota} 名`}
+          </p>
+          <Checkbox isSelected={Boolean(filters.saved)} onChange={(checked) => update({ saved: checked ? '1' : '' })}>只看收藏</Checkbox>
+          <div className="flex w-full flex-wrap items-center justify-between gap-1 sm:w-auto sm:gap-3">
+            <Button variant="ghost" size="small" leadingIcon={RiRefreshLine} className={quietButton} disabled={!changed} onClick={reset}>重置</Button>
+            <FilterSelect hideLabel label="排序方式" value={filters.sort} onChange={(sort) => update({ sort })}
+              options={[['latest', '最新发布'], ['deadline', '最早截止'], ['quota', '名额最多']]} />
+            <SegmentedControl aria-label="展示方式" selectedKeys={[filters.view]} onSelectionChange={(keys) => {
+              if (keys.size) set({ view: String([...keys][0]) });
+            }}>
+              <SegmentedControlItem id="cards">卡片</SegmentedControlItem>
+              <SegmentedControlItem id="list">列表</SegmentedControlItem>
+            </SegmentedControl>
+          </div>
+        </div>
+        {loading && <div className="flex justify-center py-16"><Spinner size="lg" aria-label="加载中" /></div>}
+        {status === 'failed' && (
+          <div className="flex flex-col items-center gap-3 py-12">
+            <p className="text-body-regular text-text-secondary">未能读取招生信息，请稍后重试。</p>
+            <Button variant="secondary" onClick={retry}>重新加载</Button>
+          </div>
+        )}
+        {status === 'ready' && results && (results.total ? (
+          <>
+            <ul className={list ? cx(panel, 'divide-y divide-separator-border') : 'grid gap-4 md:grid-cols-2 xl:grid-cols-3'}>
+              {results.items.map((post) => (
+                <SupervisorEntry key={post.id} post={post} list={list} sample={!supervisorPostsEnabled} today={today}
+                  school={schools.find(({ name }) => post.affiliation.startsWith(name))}
+                  saved={ids.includes(post.id)} toggle={() => toggle(post.id)} />
+              ))}
+            </ul>
+            {pages > 1 && (
+              <div className="flex justify-center">
+                <Pagination aria-label="招生分页" page={results.page} totalPages={pages} previousLabel="上一页" nextLabel="下一页"
+                  onChange={(page) => { set({ page: String(page) }); top.current?.scrollIntoView(); }} />
               </div>
-              <Chip variant="caption" color="lime">{card.quota}</Chip>
-            </div>
-            <div className="flex flex-wrap gap-1.5">
-              {!supervisorPostsEnabled && <Chip variant="caption" color="yellow">示例</Chip>}
-              {card.tags.map((tag) => <Chip key={tag} variant="caption" color="soft">{tag}</Chip>)}
-            </div>
-            <p className="text-body-regular break-words whitespace-pre-wrap text-text-primary">{card.description}</p>
-            <div className="mt-auto flex flex-col gap-1 border-t border-separator-border pt-3 text-body-2-regular text-text-secondary">
-              <span className="tabular-nums">{card.deadline}</span>
-              <span className="break-all">{card.email}</span>
-              {card.source && <a href={card.source} target="_blank" rel="noopener noreferrer" className="text-link w-fit">招生来源<RiExternalLinkLine aria-hidden className="ms-1 inline size-3.5" /></a>}
-            </div>
-          </li>
+            )}
+          </>
+        ) : (
+          <div className={cx(panel, 'flex flex-col items-center gap-3 px-4 py-14 text-center')}>
+            <p className="text-body-regular text-text-secondary">
+              {filters.saved ? '没有符合条件且仍在报名的收藏。点击星标即可在本机收藏招生信息。' :
+                changed ? '没有符合条件的招生信息。' : '暂无已发布的招生信息。'}
+            </p>
+            {changed && <Button size="small" variant="secondary" onClick={reset}>清空筛选</Button>}
+          </div>
         ))}
-      </ul>
-      {cards.length > 0 && !shown.length && <p className="py-10 text-center text-body-regular text-text-secondary">没有符合条件的招生信息。</p>}
+      </section>
     </Providers>
   );
 }

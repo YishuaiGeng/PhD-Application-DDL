@@ -373,7 +373,9 @@
         ]
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-10693.png",
+    "logoSource": "https://static-data.gaokao.cn/upload/logo/3407.jpg"
   },
   {
     "slug": "degree-11406",
@@ -811,7 +813,9 @@
     ],
     "disciplines": [
       "0859"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-82305.png",
+    "logoSource": "http://www.crsri.cn/Images/home_03_01.png"
   },
   {
     "slug": "degree-craes",
@@ -866,7 +870,10 @@
     ],
     "disciplines": [
       "0854"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-83001.png",
+    "logoSource": "https://static2.17youhui.com.cn/uploads/sites/26/2023/12/57fa1b8eb18b05fbebd1b267302d5762.png",
+    "logoEvidence": "https://www.ncse.com.cn/707.html"
   },
   {
     "slug": "degree-83241",
@@ -892,7 +899,11 @@
       "0854",
       "0855",
       "0858"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-83241.png",
+    "logoSource": "https://www.casic.cn/dbsource/13788592/13788624.png",
+    "logoEvidence": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367814.dhtml",
+    "logoKind": "group"
   },
   {
     "slug": "degree-83256",
@@ -916,7 +927,11 @@
     "disciplines": [
       "0856",
       "0858"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-83256.jpg",
+    "logoSource": "https://2011.spacechina.com/n25/n142/n353157/n353159/c353323/part/2460514.jpg",
+    "logoEvidence": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368532.dhtml",
+    "logoKind": "group"
   },
   {
     "slug": "degree-84601",
@@ -996,7 +1011,11 @@
     ],
     "disciplines": [
       "0854"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-83285.jpg",
+    "logoSource": "https://2011.spacechina.com/n25/n142/n353157/n353159/c353323/part/2460514.jpg",
+    "logoEvidence": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368101.dhtml",
+    "logoKind": "group"
   },
   {
     "slug": "degree-80000",
@@ -1228,7 +1247,16 @@
       "0825",
       "0854",
       "0855"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-82901.jpg",
+    "logoSource": "https://wx.qlogo.cn/mmhead/iaRlzG8zy7BuxiaN3t6nQkDFSEV8NiaicwrmCr95PJXj791op7KHasuZXLN4HUvicAnkGqqAfCutqOhc/0",
+    "logoEvidence": "https://mp.weixin.qq.com/s/j6x4IqbNNniKA8pi_kE3eg",
+    "logoCrop": {
+      "left": 0,
+      "top": 45,
+      "width": 589,
+      "height": 339
+    }
   },
   {
     "slug": "degree-83100",
@@ -1270,7 +1298,11 @@
       "0854",
       "0855",
       "0856"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-83100.png",
+    "logoSource": "https://mmbiz.qpic.cn/mmbiz_png/FuvQQ3hdtjLzCnemicQ3YYyMeOfuDrIXnry3o52M04XSQyvewkVuKYGcf8UFFbCEVaiawia2GWpINDic8KjVaeEZsQ/0?wx_fmt=png",
+    "logoEvidence": "https://mp.weixin.qq.com/s/1wuVJ-PBsqo_E7JCvjASXw",
+    "logoKind": "group"
   },
   {
     "slug": "degree-83201",
@@ -1302,7 +1334,11 @@
       "0804",
       "0809",
       "0854"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-83201.jpg",
+    "logoSource": "https://2011.spacechina.com/n25/n142/n353157/n353159/c353323/part/2460514.jpg",
+    "logoEvidence": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367811.dhtml",
+    "logoKind": "group"
   },
   {
     "slug": "degree-82817",
@@ -1371,7 +1407,11 @@
     ],
     "disciplines": [
       "0812"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-83276.jpg",
+    "logoSource": "https://2011.spacechina.com/n25/n142/n353157/n353159/c353323/part/2460514.jpg",
+    "logoEvidence": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368539.dhtml",
+    "logoKind": "group"
   },
   {
     "slug": "degree-82301",
@@ -1401,7 +1441,9 @@
     "disciplines": [
       "0815",
       "0859"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-82301.jpg",
+    "logoSource": "https://t1.chei.com.cn/common/xh/82301.jpg"
   },
   {
     "slug": "degree-82302",
@@ -1431,7 +1473,17 @@
     "disciplines": [
       "0808",
       "0858"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-82302.png",
+    "logoSource": "https://campus.51job.com/epri2024/images/logo.png",
+    "logoKind": "group",
+    "logoEvidence": "https://campus.51job.com/epri2024/about.html",
+    "logoCrop": {
+      "left": 16,
+      "top": 16,
+      "width": 36,
+      "height": 36
+    }
   },
   {
     "slug": "degree-82401",
@@ -1461,7 +1513,9 @@
     "disciplines": [
       "0814",
       "0859"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-82401.jpg",
+    "logoSource": "https://t1.chei.com.cn/common/xh/82401.jpg"
   },
   {
     "slug": "degree-82715",
@@ -1483,7 +1537,9 @@
     ],
     "disciplines": [
       "0855"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-82715.jpg",
+    "logoSource": "https://t1.chei.com.cn/common/xh/82715.jpg"
   },
   {
     "slug": "degree-82806",
@@ -1513,7 +1569,11 @@
     "disciplines": [
       "0818",
       "0857"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-82806.jpg",
+    "logoSource": "https://t1.chei.com.cn/common/xh/82806.jpg",
+    "logoKind": "group",
+    "logoEvidence": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367857.dhtml"
   },
   {
     "slug": "degree-83000",
@@ -1535,7 +1595,11 @@
     ],
     "disciplines": [
       "0854"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-83000.png",
+    "logoSource": "https://mmbiz.qpic.cn/mmbiz_png/0icibVJe5mKK59VxjY2Gdlw7CzUM0lICkz26G4ku1dSfZX6l9j0d4UJA3rQ81ROAeLqPDQTP7YIUSohDUiaU3mx1A/0?wx_fmt=png",
+    "logoEvidence": "https://www.cetc.com.cn/zgdk/1593022/1592495/2110804/index.html",
+    "logoKind": "group"
   },
   {
     "slug": "degree-83221",
@@ -1565,7 +1629,11 @@
     "disciplines": [
       "0811",
       "0854"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-83221.png",
+    "logoSource": "https://www.casic.cn/dbsource/13788592/13788624.png",
+    "logoEvidence": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367812.dhtml",
+    "logoKind": "group"
   },
   {
     "slug": "degree-83266",
@@ -1589,7 +1657,11 @@
     "disciplines": [
       "0854",
       "0855"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-83266.jpg",
+    "logoSource": "https://2011.spacechina.com/n25/n142/n353157/n353159/c353323/part/2460514.jpg",
+    "logoEvidence": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367815.dhtml",
+    "logoKind": "group"
   },
   {
     "slug": "degree-83401",
@@ -1627,7 +1699,11 @@
       "0818",
       "0820",
       "0857"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-83401.jpg",
+    "logoSource": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM7Tj2aTn4aJEAfD04dqHdH5icQ5YNNq4356on5R2LwUukg/0",
+    "logoEvidence": "http://riped.cnpc.com.cn/",
+    "logoKind": "group"
   },
   {
     "slug": "degree-84201",
@@ -1753,7 +1829,11 @@
       "0855",
       "0856",
       "0858"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-86201.png",
+    "logoSource": "https://mmbiz.qpic.cn/mmbiz_png/ZficyhoP8HQs62c5YHIIpibuqE3FJLx7TicxSiaIvribWIz43yd9HzHeuu0fLMpXkRMBiaI5dUKIKIyF0EiapO7ld9ACA/0?wx_fmt=png",
+    "logoEvidence": "http://www.cssc.net.cn/n9/n63/c28164/content.html",
+    "logoKind": "group"
   },
   {
     "slug": "degree-86301",
@@ -1775,7 +1855,11 @@
     ],
     "disciplines": [
       "0856"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-86301.jpg",
+    "logoSource": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM6dQqqoZuYzd4Z9b1nxGhZtN4TyyH7H6WibdzuSDICjq0Q/0",
+    "logoEvidence": "https://mp.weixin.qq.com/s/NeiTzv8GJODBH6nfuV8NDg",
+    "logoKind": "group"
   },
   {
     "slug": "degree-87903",
@@ -1846,7 +1930,9 @@
       "0814",
       "0815",
       "0859"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-82306.jpg",
+    "logoSource": "https://t1.chei.com.cn/common/xh/82306.jpg"
   },
   {
     "slug": "degree-88911",
@@ -1868,7 +1954,9 @@
     ],
     "disciplines": [
       "1002"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-88911.jpg",
+    "logoSource": "https://t1.chei.com.cn/common/xh/88911.jpg"
   },
   {
     "slug": "degree-82501",
@@ -1898,7 +1986,9 @@
     "disciplines": [
       "0709",
       "0818"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-82501.jpg",
+    "logoSource": "https://t1.chei.com.cn/common/xh/82501.jpg"
   },
   {
     "slug": "degree-82601",
@@ -1928,7 +2018,17 @@
     "disciplines": [
       "0805",
       "0806"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-82601.png",
+    "logoSource": "https://www.cisri.com.cn/picture/logo.png",
+    "logoKind": "group",
+    "logoEvidence": "https://www.cisri.com.cn/rlzy/yjs/gk/yjsjygs.htm",
+    "logoCrop": {
+      "left": 0,
+      "top": 0,
+      "width": 73,
+      "height": 64
+    }
   },
   {
     "slug": "degree-82801",
@@ -1958,7 +2058,11 @@
     "disciplines": [
       "0702",
       "0827"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-82801.jpg",
+    "logoSource": "https://t1.chei.com.cn/common/xh/82801.jpg",
+    "logoKind": "group",
+    "logoEvidence": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367850.dhtml"
   },
   {
     "slug": "degree-83301",
@@ -1988,7 +2092,10 @@
     "disciplines": [
       "0819",
       "0837"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-83301.jpg",
+    "logoSource": "https://wx.qlogo.cn/mmhead/rLpHsVF9HCUkA8X6tYLc0ZvnlghXlZpdSicBPlvPJp0Q6VneDR0dvJnTUAjX04mPIbPZzaV4oczs/0",
+    "logoEvidence": "https://mp.weixin.qq.com/s/vzznKDlWGrjW_go7vQhSqA"
   },
   {
     "slug": "degree-83801",
@@ -2097,7 +2204,17 @@
     "disciplines": [
       "0805",
       "0806"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-86403.png",
+    "logoSource": "https://www.grinm.com/yyjt/lib/home/picture/2.png",
+    "logoKind": "group",
+    "logoEvidence": "https://www.grinm.com/yyjt/yjsjy/yjsjygk/yjsjygs/A007007001001Gone1.html",
+    "logoCrop": {
+      "left": 0,
+      "top": 0,
+      "width": 73,
+      "height": 41
+    }
   },
   {
     "slug": "degree-82802",
@@ -2119,7 +2236,11 @@
     ],
     "disciplines": [
       "0827"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-82802.jpg",
+    "logoSource": "https://t1.chei.com.cn/common/xh/82802.jpg",
+    "logoKind": "group",
+    "logoEvidence": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368464.dhtml"
   },
   {
     "slug": "degree-82809",
@@ -2141,7 +2262,11 @@
     ],
     "disciplines": [
       "0827"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-82809.jpg",
+    "logoSource": "https://t1.chei.com.cn/common/xh/82809.jpg",
+    "logoKind": "group",
+    "logoEvidence": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368478.dhtml"
   },
   {
     "slug": "degree-85401",
@@ -2264,7 +2389,9 @@
     ],
     "disciplines": [
       "0802"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-82701.jpg",
+    "logoSource": "https://t1.chei.com.cn/common/xh/82701.jpg"
   },
   {
     "slug": "degree-84506",
@@ -2287,7 +2414,11 @@
     ],
     "disciplines": [
       "1001"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-84506.png",
+    "logoSource": "http://www.wibp.com.cn/images/favicon.png",
+    "logoKind": "group",
+    "logoEvidence": "http://www.wibp.com.cn/"
   },
   {
     "slug": "degree-84901",
@@ -2310,7 +2441,11 @@
     ],
     "disciplines": [
       "0805"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-84901.png",
+    "logoSource": "https://www.cbma.com.cn/favicon.ico",
+    "logoKind": "group",
+    "logoEvidence": "https://www.cbma.com.cn/"
   },
   {
     "slug": "degree-87112",
@@ -2341,7 +2476,9 @@
     "disciplines": [
       "1001",
       "1002"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-87112.jpg",
+    "logoSource": "https://www.bjxkyy.cn/Content/Areas/Common/images/logo/wxShare.jpg"
   },
   {
     "slug": "degree-81301",
@@ -2364,7 +2501,9 @@
     ],
     "disciplines": [
       "0302"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-81301.jpg",
+    "logoSource": "http://www.cicir.ac.cn/NEW/img/logo_fav.jpg"
   },
   {
     "slug": "degree-81601",
@@ -2395,7 +2534,9 @@
     "disciplines": [
       "0202",
       "1202"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-81601.jpg",
+    "logoSource": "https://t1.chei.com.cn/common/xh/81601.jpg"
   },
   {
     "slug": "degree-92001",
@@ -2414,7 +2555,15 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92001.jpg",
+    "logoSource": "https://www.sunzistudies.com/upload/upcot/202411181208384958.jpg",
+    "logoCrop": {
+      "left": 216,
+      "top": 76,
+      "width": 462,
+      "height": 462
+    }
   },
   {
     "slug": "degree-army-command",
@@ -2432,7 +2581,15 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-army-command.jpg",
+    "logoSource": "https://www.sunzistudies.com/upload/upcot/202411181211265568.jpg",
+    "logoCrop": {
+      "left": 216,
+      "top": 45,
+      "width": 486,
+      "height": 486
+    }
   },
   {
     "slug": "degree-92004",
@@ -2455,7 +2612,9 @@
     ],
     "disciplines": [
       "0854"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-92004.jpg",
+    "logoSource": "https://static-data.gaokao.cn/upload/logo/1312.jpg"
   },
   {
     "slug": "degree-92005",
@@ -2474,7 +2633,9 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92005.jpg",
+    "logoSource": "https://t1.chei.com.cn/common/xh/92005.jpg"
   },
   {
     "slug": "degree-92010",
@@ -2493,7 +2654,9 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92010.jpg",
+    "logoSource": "https://static-data.gaokao.cn/upload/logo/1309.jpg"
   },
   {
     "slug": "degree-92011",
@@ -2537,7 +2700,9 @@
       "1009",
       "1011",
       "1051"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-92011.jpg",
+    "logoSource": "https://static-data.gaokao.cn/upload/logo/1227.jpg"
   },
   {
     "slug": "degree-92012",
@@ -2556,7 +2721,15 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92012.jpg",
+    "logoSource": "https://www.sunzistudies.com/upload/upcot/202411181237504943.jpg",
+    "logoCrop": {
+      "left": 222,
+      "top": 58,
+      "width": 450,
+      "height": 450
+    }
   },
   {
     "slug": "degree-92013",
@@ -2584,7 +2757,9 @@
     ],
     "disciplines": [
       "0858"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-92013.jpg",
+    "logoSource": "https://static-data.gaokao.cn/upload/logo/2622.jpg"
   },
   {
     "slug": "degree-92014",
@@ -2603,7 +2778,9 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92014.jpg",
+    "logoSource": "https://static-data.gaokao.cn/upload/logo/2621.jpg"
   },
   {
     "slug": "degree-92015",
@@ -2622,7 +2799,9 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92015.jpg",
+    "logoSource": "https://static-data.gaokao.cn/upload/logo/2978.jpg"
   },
   {
     "slug": "degree-92016",
@@ -2646,7 +2825,9 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92016.jpg",
+    "logoSource": "https://static-data.gaokao.cn/upload/logo/1321.jpg"
   },
   {
     "slug": "degree-92022",
@@ -2665,7 +2846,9 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92022.jpg",
+    "logoSource": "https://static-data.gaokao.cn/upload/logo/1230.jpg"
   },
   {
     "slug": "degree-92023",
@@ -2684,7 +2867,9 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92023.jpg",
+    "logoSource": "https://static-data.gaokao.cn/upload/logo/1160.jpg"
   },
   {
     "slug": "degree-92030",
@@ -2703,7 +2888,15 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92030.jpg",
+    "logoSource": "https://www.sunzistudies.com/upload/upcot/202411181310035550.jpg",
+    "logoCrop": {
+      "left": 218,
+      "top": 78,
+      "width": 460,
+      "height": 460
+    }
   },
   {
     "slug": "degree-92031",
@@ -2722,7 +2915,9 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92031.jpg",
+    "logoSource": "https://static-data.gaokao.cn/upload/logo/1231.jpg"
   },
   {
     "slug": "degree-92033",
@@ -2741,7 +2936,9 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92033.png",
+    "logoSource": "https://static-data.gaokao.cn/upload/logo/1311.jpg"
   },
   {
     "slug": "degree-92034",
@@ -2760,7 +2957,9 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92034.jpg",
+    "logoSource": "https://static-data.gaokao.cn/upload/logo/1222.jpg"
   },
   {
     "slug": "degree-92036",
@@ -2779,7 +2978,17 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92036.png",
+    "logoKind": "publication",
+    "logoSource": "https://imgpai.thepaper.cn/pphimage/20260123/d8b74869-4d2e-4a3b-8f6d-b4aeb3c5f592.jpg",
+    "logoEvidence": "https://m.thepaper.cn/newsDetail_forward_32449917",
+    "logoCrop": {
+      "left": 20,
+      "top": 0,
+      "width": 425,
+      "height": 390
+    }
   },
   {
     "slug": "degree-92038",
@@ -2798,7 +3007,9 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92038.jpg",
+    "logoSource": "https://static-data.gaokao.cn/upload/logo/1213.jpg"
   },
   {
     "slug": "degree-92101",
@@ -2823,7 +3034,15 @@
     "disciplines": [
       "0811",
       "0825"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-92101.jpg",
+    "logoSource": "https://bkimg.cdn.bcebos.com/pic/d53f8794a4c27d1ed21b1e41b29fba6eddc451da9256?x-bce-process=image/format,f_auto/quality,Q_80/resize,m_lfit,limit_1,h_700",
+    "logoCrop": {
+      "left": 194,
+      "top": 35,
+      "width": 570,
+      "height": 570
+    }
   },
   {
     "slug": "degree-92104",
@@ -2842,7 +3061,9 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92104.png",
+    "logoSource": "https://xuebao.301hospital.com.cn/style/images/custom/301_logo.png"
   },
   {
     "slug": "degree-83277",
@@ -2865,7 +3086,11 @@
     ],
     "disciplines": [
       "0801"
-    ]
+    ],
+    "logoUrl": "/college-logos/degree-83277.jpg",
+    "logoSource": "https://2011.spacechina.com/n25/n142/n353157/n353159/c353323/part/2460514.jpg",
+    "logoEvidence": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367807.dhtml",
+    "logoKind": "group"
   },
   {
     "slug": "degree-92020",
@@ -2884,7 +3109,15 @@
         "disciplines": []
       }
     ],
-    "disciplines": []
+    "disciplines": [],
+    "logoUrl": "/college-logos/degree-92020.jpg",
+    "logoSource": "https://www.sunzistudies.com/upload/upcot/202411181304341823.jpg",
+    "logoCrop": {
+      "left": 188,
+      "top": 50,
+      "width": 520,
+      "height": 520
+    }
   },
   {
     "slug": "cn-16301",
