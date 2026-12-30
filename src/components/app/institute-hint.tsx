@@ -30,9 +30,9 @@ export function InstituteHint({ subjects, entries, now }: Props) {
     .sort((a, b) => compareBatches(a.next, b.next, now));
   if (!open.length) return null;
   return (
-    <section aria-label="相关联培机构" className="flex flex-col gap-1 rounded-2xl bg-background-secondary-default p-2">
+    <section aria-label="相关培养单位" className="flex flex-col gap-1 rounded-2xl bg-background-secondary-default p-2">
       <header className="flex min-h-7 items-center justify-between gap-3 px-2">
-        <h2 className="text-body-2-medium text-text-secondary">正在报名的相关联培机构 {open.length}</h2>
+        <h2 className="text-body-2-medium text-text-secondary">正在报名的相关培养单位 {open.length}</h2>
         {open.length > PREVIEW && (
           <Button variant="ghost" size="xs" className={quietButton} aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>{expanded ? '收起' : '全部显示'}</Button>
         )}

@@ -12,13 +12,18 @@ interface SchoolEntry {
   name: string;
   place: string;
   institute?: boolean;
+  path?: string;
 }
 
 const PAGES = [
   { path: '/', name: '截止日期', icon: RiCalendarTodoLine },
   { path: '/schools', name: '院校库', icon: RiBuilding2Line },
   { path: '/majors', name: '专业库', icon: RiBookOpenLine },
-  { path: '/institutes', name: '联培机构', icon: RiFlaskLine },
+  { path: '/institutes/', name: '博士培养单位', icon: RiFlaskLine },
+  { path: '/institutes/labs/', name: '实验室', icon: RiFlaskLine },
+  { path: '/institutes/research/', name: '研究院所', icon: RiFlaskLine },
+  { path: '/institutes/academies/', name: '新型高校与学院', icon: RiBuilding2Line },
+  { path: '/institutes/units/', name: '院系检索', icon: RiFlaskLine },
   { path: '/supervisors', name: '博导招生', icon: RiUserSearchLine },
   { path: '/?followed=1', name: '我的关注', icon: RiStarLine },
 ];
@@ -62,7 +67,7 @@ export function QuickSearch() {
         isOpen={open}
         onOpenChange={setOpen}
         aria-label="搜索院校和专业"
-        placeholder="输入院校、城市、专业名称或代码"
+        placeholder="输入院校、实验室、专业名称或代码"
         inputValue={query}
         onInputChange={setQuery}
         filter={null}
@@ -71,9 +76,9 @@ export function QuickSearch() {
         onAction={(path) => { window.location.href = withBase(String(path)); }}
       >
         {found.length > 0 && (
-          <CommandPaletteSection title="院校">
-            {found.map(({ slug, name, place, institute }) => (
-              <CommandPaletteItem key={slug} id={schoolPath({ slug, institute })} icon={institute ? RiFlaskLine : RiBuilding2Line} description={place}>{name}</CommandPaletteItem>
+          <CommandPaletteSection title="院校与机构">
+            {found.map(({ slug, name, place, institute, path }) => (
+              <CommandPaletteItem key={slug} id={path ?? schoolPath({ slug, institute })} icon={institute || path ? RiFlaskLine : RiBuilding2Line} description={place}>{name}</CommandPaletteItem>
             ))}
           </CommandPaletteSection>
         )}

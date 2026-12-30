@@ -37,7 +37,9 @@ export interface DeadlineSchool {
   tags: string[];
   /** 综合类、理工类等 */
   type: string;
-  /** 联培机构，详情页不在院校库 */
+  category?: 'university' | 'institute' | 'joint';
+  evidence?: 'admissions' | 'approved' | 'conditional' | 'joint';
+  /** 详情页位于培养单位栏目 */
   institute?: boolean;
   /** 没有取得官方标志 */
   noLogo?: boolean;
@@ -46,7 +48,7 @@ export interface DeadlineSchool {
 export const schoolPath = ({ slug, institute }: Pick<DeadlineSchool, 'slug' | 'institute'>) =>
   `/${institute ? 'institutes' : 'universities'}/${slug}`;
 
-export const SCHOOL_TYPES = ['综合类', '理工类', '医药类', '师范类', '农林类', '财经类', '政法类', '语言类', '艺术类', '体育类', '民族类', '军事类'];
+export const SCHOOL_TYPES = ['综合类', '理工类', '医药类', '师范类', '农林类', '财经类', '政法类', '语言类', '艺术类', '体育类', '民族类', '军事类', '科研院所', '合作办学'];
 
 /** 按院校数量降序排列地区，数量相同时按中文名称排序。 */
 export function regionsBySchoolCount(schools: readonly Pick<DeadlineSchool, 'region'>[]): string[] {
@@ -69,7 +71,7 @@ export const topLevel = (tags: readonly string[]) => PRIMARY_LEVELS.find((level)
 export const schoolSummary = (
   { region, tags, rank, institute }: Pick<DeadlineSchool, 'region' | 'tags' | 'rank' | 'institute'>,
   { showLevel = true } = {},
-) => [region, showLevel && topLevel(tags), rank && `软科 ${rank}`, institute && '联培机构'].filter(Boolean).join(' · ');
+) => [region, showLevel && topLevel(tags), rank && `软科 ${rank}`, institute && '培养单位'].filter(Boolean).join(' · ');
 
 export const KIND_LABEL: Record<DeadlineKind, string> = {
   registration: '报名',

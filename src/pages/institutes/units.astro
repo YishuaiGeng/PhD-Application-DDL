@@ -1,0 +1,15 @@
+---
+import InstituteNav from '@/components/InstituteNav.astro';
+import { TrainingUnits } from '@/components/app/training-units';
+import { trainingUnits } from '@/data/training-units';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { buildNow } from '@/lib/clock';
+---
+<BaseLayout title="校内实验室与博士培养单位" active="institutes" description="查找高校实验室、国科大各培养单位和科研院所下属单位，按专业筛选并查看报考单位。">
+  <header class="flex flex-col gap-2">
+    <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">博士培养单位</h1>
+    <p class="text-body-regular text-text-secondary">培养单位按所属院校或研究院的招生目录及院系资料列出。点击名称可查看院系安排。学校统一网报和院系截止时间可能不同。</p>
+  </header>
+  <InstituteNav section="units" />
+  <TrainingUnits client:load units={trainingUnits} initialNow={buildNow} />
+</BaseLayout>

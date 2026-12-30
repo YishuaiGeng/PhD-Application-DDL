@@ -1,4 +1,4 @@
-/** 联培机构：新型学院、实验室、研究院和新型大学。只收录有官方招生通知的机构 */
+/** 机构资料。历史培养依据与本年度招生信息分开显示。 */
 import type { AdmissionSource, AdmissionWindow } from './admissions';
 import institutesJson from './institutes.json';
 import type { DeadlineSchool } from '@/lib/deadline';
@@ -12,6 +12,8 @@ export interface Institute {
   logoSource?: string;
   /** academy：自行选拔，再由合作高校录取。其余类型直接报合作高校的联培专项 */
   type: 'academy' | 'lab' | 'research' | 'university';
+  evidence?: 'reference';
+  enrollmentMode?: 'department';
   region: string;
   city: string;
   /** 研究领域，用于列表筛选 */

@@ -97,7 +97,7 @@ function SchoolCard({ result, now }: { result: SchoolResult; now: number }) {
   return (
     <li className="flex flex-col gap-1 px-4 py-4 sm:px-6">
       <div className="flex items-center gap-3">
-        <SchoolLogo slug={school.slug} className="size-10" />
+        <SchoolLogo slug={school.slug} noLogo={school.noLogo} className="size-10" />
         <div className="me-auto min-w-0">
           <a href={withBase(`/universities/${school.slug}`)} className="text-headline-semibold text-text-primary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring">{school.name}</a>
           <p className="text-body-2-regular text-text-secondary">{schoolSummary(school, { showLevel: false })}</p>
@@ -116,7 +116,10 @@ function SchoolCard({ result, now }: { result: SchoolResult; now: number }) {
             {expanded ? '收起' : `显示全部 ${colleges.length} 个学院`}
           </Button>
         )}
-        {catalog ? <a href={catalog.url} target="_blank" rel="noopener noreferrer" className="text-link">{BASIS_NOTE.catalog}</a> : <span>{BASIS_NOTE[basis]}</span>}
+        {catalog ? <a href={catalog.url} target="_blank" rel="noopener noreferrer" className="text-link">{BASIS_NOTE.catalog}</a>
+          : school.evidence === 'approved'
+            ? <a href={withBase(`/universities/${school.slug}/#basis-heading`)} className="text-link">有博士授权记录，查看来源并核实当年招生范围</a>
+            : <span>{BASIS_NOTE[basis]}</span>}
         {!catalog && school.notice && <a href={school.notice.url} target="_blank" rel="noopener noreferrer" className="text-link">{school.notice.title}</a>}
       </div>
     </li>

@@ -109,6 +109,7 @@ interface Props {
   school: DeadlineSchool;
   /** 新型学院自己办选拔；其他机构只通过合作高校的联培专项招生 */
   selects: boolean;
+  department?: boolean;
   items: DeadlineItem[];
   applyUrl?: string;
   warning: string;
@@ -122,7 +123,7 @@ interface Props {
 }
 
 /** 新型学院有两条时间线：自己的选拔，以及合作高校的录取报名。其他机构只有后一条 */
-export function InstituteTimeline({ school, selects, items, applyUrl, warning, partnerLabel, partners, complete, checkedOn, initialNow }: Props) {
+export function InstituteTimeline({ school, selects, department, items, applyUrl, warning, partnerLabel, partners, complete, checkedOn, initialNow }: Props) {
   const now = useNow(initialNow, 60_000);
   return (
     <Providers>
@@ -134,7 +135,7 @@ export function InstituteTimeline({ school, selects, items, applyUrl, warning, p
       </section>}
       <section aria-labelledby="partner-heading" className={panel}>
         <header className="flex flex-col gap-3 px-4 py-4 sm:px-6">
-          <h2 id="partner-heading" className="text-title-3-semibold text-text-primary">{partnerLabel}{selects ? '录取' : '联培报名'}</h2>
+          <h2 id="partner-heading" className="text-title-3-semibold text-text-primary">{partnerLabel}{selects ? '录取' : department ? '报名' : '联培报名'}</h2>
           <p className="rounded-xl bg-status-yellow-background p-3 text-body-regular text-status-yellow-text">{warning}</p>
           {selects && (
             <p className="text-body-2-regular text-text-secondary">
@@ -144,7 +145,8 @@ export function InstituteTimeline({ school, selects, items, applyUrl, warning, p
           <p className="text-body-2-regular text-text-secondary">
             {selects
               ? `每所高校只列一个批次，优先显示未截止和与学院方向相关的，不含联培等专项和非全日制批次。高校数据核验至 ${checkedOn}。`
-              : `只列写明本机构的联培专项。${complete ? '' : '机构没有公布完整的 2027 级合作名单，可能还有其他高校招生。'}`}
+              : department ? '按高校招生目录中的培养单位报考。具体专业和名额请核对当年目录。'
+                : `只列写明本机构的联培专项。${complete ? '' : '目前收录的 2027 级合作名单可能不完整。'}`}
           </p>
         </header>
         <PartnerGroups partners={partners} joint={!selects} now={now} />

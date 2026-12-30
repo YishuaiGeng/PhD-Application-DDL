@@ -3273,6 +3273,34 @@
                 "0812",
                 "1401"
               ]
+            },
+            {
+              "label": "深圳湾实验室联培项目申请考核网上报名及材料上传",
+              "start": "2026-10-26T09:00:00+08:00",
+              "end": "2026-12-25T17:00:00+08:00",
+              "note": "仅限化学（化学基因组学）专业。须在登记表首页用铅笔注明项目名及意向课题组。",
+              "special": true,
+              "subjects": [
+                "0703"
+              ],
+              "source": {
+                "title": "北京大学深圳研究生院 2027 年“申请-考核制”博士研究生招生说明",
+                "url": "https://admission.pkusz.edu.cn/info/1020/1389.htm"
+              }
+            },
+            {
+              "label": "深圳湾实验室联培项目纸质申请材料寄达",
+              "kind": "materials",
+              "end": "2027-01-07T17:00:00+08:00",
+              "note": "须先完成网报，材料寄达化学生物学与生物技术学院。邮寄使用 EMS 或顺丰。",
+              "special": true,
+              "subjects": [
+                "0703"
+              ],
+              "source": {
+                "title": "北京大学深圳研究生院 2027 年“申请-考核制”博士研究生招生说明",
+                "url": "https://admission.pkusz.edu.cn/info/1020/1389.htm"
+              }
             }
           ],
           "source": {
@@ -9524,6 +9552,95 @@
           "subjects": [
             "0805",
             "0856"
+          ]
+        },
+        {
+          "label": "苏州高等研究院专项秋季申请考核及硕博连读网上报名",
+          "start": "2026-09-10",
+          "end": "2026-10-07",
+          "special": true,
+          "degree": "professional",
+          "note": "专项计划选择“苏州研究院”，按学校 9 月 23 日延期公告由 9 月 29 日延至 10 月 7 日。",
+          "source": {
+            "title": "哈尔滨工业大学 2027 年博士研究生秋季招生苏州高等研究院专项招生简介",
+            "url": "https://sri.hit.edu.cn/2026/0921/c17770a401891/page.htm"
+          },
+          "subjects": [
+            "0854",
+            "0855",
+            "0856",
+            "0858",
+            "0859",
+            "0861"
+          ]
+        },
+        {
+          "label": "郑州高等研究院专项秋季申请考核及硕博连读网上报名",
+          "start": "2026-09-10",
+          "end": "2026-10-07",
+          "special": true,
+          "degree": "professional",
+          "note": "专项计划选择“郑州高等研究院”，按学校 9 月 23 日延期公告由 9 月 29 日延至 10 月 7 日。",
+          "source": {
+            "title": "郑州高等研究院 2027 年秋季博士专项招生简介",
+            "url": "https://zri.hit.edu.cn/2026/0918/c19336a401768/page.htm"
+          },
+          "subjects": [
+            "0854",
+            "0855",
+            "0856",
+            "0858"
+          ]
+        },
+        {
+          "label": "郑州高等研究院新材料班专项秋季申请考核及硕博连读网上报名",
+          "start": "2026-09-10",
+          "end": "2026-10-07",
+          "special": true,
+          "degree": "professional",
+          "note": "专项计划选择“郑高院新材料”，按学校 9 月 23 日延期公告由 9 月 29 日延至 10 月 7 日。",
+          "source": {
+            "title": "郑州高等研究院 2027 年新材料班专项招生简介",
+            "url": "https://zri.hit.edu.cn/2026/0921/c19336a401859/page.htm"
+          },
+          "subjects": [
+            "0856"
+          ]
+        },
+        {
+          "label": "郑州高等研究院医工班专项秋季申请考核及硕博连读网上报名",
+          "start": "2026-09-10",
+          "end": "2026-10-07",
+          "special": true,
+          "degree": "professional",
+          "note": "专项计划选择“郑高院医工”，按学校 9 月 23 日延期公告由 9 月 29 日延至 10 月 7 日。",
+          "source": {
+            "title": "郑州高等研究院 2027 年医工班专项招生简介",
+            "url": "https://zri.hit.edu.cn/2026/0918/c19336a401769/page.htm"
+          },
+          "subjects": [
+            "0854",
+            "0856"
+          ]
+        },
+        {
+          "label": "哈尔滨工业大学重庆研究院专项秋季申请考核及硕博连读网上报名",
+          "start": "2026-09-10",
+          "end": "2026-10-07",
+          "special": true,
+          "degree": "professional",
+          "note": "专项计划选择“重庆研究院”，按学校 9 月 23 日延期公告由 9 月 29 日延至 10 月 7 日。",
+          "source": {
+            "title": "哈尔滨工业大学 2027 年博士研究生秋季招生重庆研究院专项招生简介",
+            "url": "https://cri.hit.edu.cn/2026/0920/c15729a401851/page.htm"
+          },
+          "subjects": [
+            "0854",
+            "0855",
+            "0856",
+            "0858",
+            "0859",
+            "0861"
           ]
         }
       ],
@@ -19660,6 +19777,22 @@
               "kind": "review",
               "note": "初步安排，以学院通知为准。",
               "tentative": true
+            },
+            {
+              "label": "新疆昆仑实验室专项申请考核网上报名",
+              "start": "2026-12-02T09:00:00+08:00",
+              "end": "2026-12-17T12:00:00+08:00",
+              "note": "交通运输（086100）专业。须签订专项知情同意书，并于 12 月 17 日 17:00 前在学院系统提交电子材料。",
+              "subjects": [
+                "0861"
+              ],
+              "degree": "professional",
+              "special": true,
+              "source": {
+                "title": "北京航空航天大学交通科学与工程学院 2027 年博士研究生招生工作方案",
+                "url": "https://transportation.buaa.edu.cn/info/1152/6453.htm",
+                "publishedAt": "2026-12-01"
+              }
             }
           ],
           "source": {
@@ -38234,6 +38367,32 @@
             "publishedAt": "2026-11-30"
           },
           "code": "042"
+        },
+        {
+          "name": "国家卓越工程师学院",
+          "windows": [
+            {
+              "label": "东海实验室联培专项硕博连读（限校内）",
+              "note": "学院须在 1 月 6 日前汇总提交，个人申请时间请向本学院确认。仅限南京航空航天大学硕博连读批次。",
+              "subjects": [
+                "0854",
+                "0855",
+                "0856"
+              ],
+              "degree": "professional",
+              "special": true,
+              "source": {
+                "title": "南航与东海实验室 2027 级博士研究生联合招生通知（硕博连读批次）",
+                "url": "https://ngcee.nuaa.edu.cn/2026/1224/c19448a421263/page.htm",
+                "publishedAt": "2026-12-24"
+              }
+            }
+          ],
+          "source": {
+            "title": "南航与东海实验室 2027 级博士研究生联合招生通知（硕博连读批次）",
+            "url": "https://ngcee.nuaa.edu.cn/2026/1224/c19448a421263/page.htm",
+            "publishedAt": "2026-12-24"
+          }
         }
       ]
     },
@@ -168079,6 +168238,18 @@
               "end": "2026-12-01T12:00:00+08:00",
               "kind": "materials",
               "note": "还须在博士报名系统完成网报及硕士导师网上审核。"
+            },
+            {
+              "label": "良渚实验室第一次普通招考博士网上报名",
+              "start": "2026-10-20T09:00:00+08:00",
+              "end": "2026-11-20T20:00:00+08:00",
+              "note": "浙江大学医学院二级招生单位，按医学院统一报名时间。",
+              "special": false,
+              "source": {
+                "title": "良渚实验室 · 2027 年浙江大学博士研究生招生简章发布",
+                "url": "https://liangzhulab.zju.edu.cn/index.php?m=content&c=index&a=show&catid=249&id=2906",
+                "publishedAt": "2026-10-16"
+              }
             }
           ],
           "source": {
@@ -217190,6 +217361,22 @@
               },
               "kind": "review",
               "note": "根据研招网系统报名进度安排，具体场次以院系通知为准。"
+            },
+            {
+              "label": "天健先进生物医学实验室推免直博意向采集及材料提交",
+              "start": "2026-09-15",
+              "end": "2026-09-19T18:00:00+08:00",
+              "note": "仅为生物化学与分子生物学（071010）推免直博意向采集及材料提交，正式志愿还须在推免系统填报。",
+              "subjects": [
+                "0710"
+              ],
+              "degree": "academic",
+              "special": true,
+              "source": {
+                "title": "郑州大学医学前沿交叉学院、天健先进生物医学实验室 2027 年推免与直博意向采集及材料提交安排",
+                "url": "https://www5.zzu.edu.cn/yxkxy/info/1210/3285.htm",
+                "publishedAt": "2026-09-15"
+              }
             }
           ],
           "source": {
@@ -250855,19 +251042,42 @@
     },
     "cn-412": {
       "notice": {
-        "title": "吉林财经大学2027年统计学博士生指导教师招生资格认定公示",
-        "url": "https://yjsy.jlufe.edu.cn/info/1008/1744.htm",
-        "publishedAt": "2026-12-03"
+        "title": "吉林财经大学 2027 年博士研究生招生章程",
+        "url": "https://yzb.jlufe.edu.cn/info/1009/1749.htm"
       },
       "windows": [
         {
-          "label": "统计学博士报考安排",
+          "label": "统计学博士申请考核网上报名",
+          "start": "2027-01-05",
+          "end": "2027-02-28",
           "source": {
-            "title": "吉林财经大学2027年统计学博士生指导教师招生资格认定公示",
-            "url": "https://yjsy.jlufe.edu.cn/info/1008/1744.htm",
-            "publishedAt": "2026-12-03"
+            "title": "吉林财经大学 2027 年博士研究生申请考核报名公告",
+            "url": "https://yjsy.jlufe.edu.cn/info/1009/1750.htm",
+            "publishedAt": "2026-12-28"
           },
-          "note": "学校已公示通过 2027 年统计学一级学科博士生招生评审的导师。考生报名时段仍待招生公告确认。"
+          "note": "报名前须取得意向导师明确同意。"
+        },
+        {
+          "label": "申请材料电子版发送",
+          "kind": "materials",
+          "end": "2027-03-01",
+          "source": {
+            "title": "吉林财经大学 2027 年博士研究生申请考核报名公告",
+            "url": "https://yjsy.jlufe.edu.cn/info/1009/1750.htm",
+            "publishedAt": "2026-12-28"
+          },
+          "note": "通知要求 3 月 1 日前发送。"
+        },
+        {
+          "label": "纸质材料顺丰寄出",
+          "kind": "materials",
+          "end": "2027-03-05",
+          "source": {
+            "title": "吉林财经大学 2027 年博士研究生申请考核报名公告",
+            "url": "https://yjsy.jlufe.edu.cn/info/1009/1750.htm",
+            "publishedAt": "2026-12-28"
+          },
+          "note": "3 月 5 日前寄出，以寄出时间为准。"
         }
       ],
       "departments": [
@@ -250875,19 +251085,43 @@
           "name": "统计与数据科学学院",
           "windows": [
             {
-              "label": "统计学博士报考安排",
+              "label": "统计学博士申请考核网上报名",
+              "start": "2027-01-05",
+              "end": "2027-02-28",
               "source": {
-                "title": "吉林财经大学2027年统计学博士生指导教师招生资格认定公示",
-                "url": "https://yjsy.jlufe.edu.cn/info/1008/1744.htm",
-                "publishedAt": "2026-12-03"
+                "title": "吉林财经大学 2027 年博士研究生申请考核报名公告",
+                "url": "https://yjsy.jlufe.edu.cn/info/1009/1750.htm",
+                "publishedAt": "2026-12-28"
               },
-              "note": "学校已公示通过 2027 年统计学一级学科博士生招生评审的导师。考生报名时段仍待招生公告确认。"
+              "note": "报名前须取得意向导师明确同意。"
+            },
+            {
+              "label": "申请材料电子版发送",
+              "kind": "materials",
+              "end": "2027-03-01",
+              "source": {
+                "title": "吉林财经大学 2027 年博士研究生申请考核报名公告",
+                "url": "https://yjsy.jlufe.edu.cn/info/1009/1750.htm",
+                "publishedAt": "2026-12-28"
+              },
+              "note": "通知要求 3 月 1 日前发送。"
+            },
+            {
+              "label": "纸质材料顺丰寄出",
+              "kind": "materials",
+              "end": "2027-03-05",
+              "source": {
+                "title": "吉林财经大学 2027 年博士研究生申请考核报名公告",
+                "url": "https://yjsy.jlufe.edu.cn/info/1009/1750.htm",
+                "publishedAt": "2026-12-28"
+              },
+              "note": "3 月 5 日前寄出，以寄出时间为准。"
             }
           ],
           "source": {
-            "title": "吉林财经大学2027年统计学博士生指导教师招生资格认定公示",
-            "url": "https://yjsy.jlufe.edu.cn/info/1008/1744.htm",
-            "publishedAt": "2026-12-03"
+            "title": "吉林财经大学 2027 年博士研究生申请考核报名公告",
+            "url": "https://yjsy.jlufe.edu.cn/info/1009/1750.htm",
+            "publishedAt": "2026-12-28"
           }
         }
       ]
@@ -267561,6 +267795,1370 @@
             "title": "空军军医大学（第四军医大学）2027年博士研究生招生简章",
             "url": "https://www.fmmu.edu.cn/yjsy/info/1057/4420.htm",
             "publishedAt": "2026-11-19"
+          }
+        }
+      ]
+    },
+    "degree-caas": {
+      "notice": {
+        "title": "中国农业科学院 2027 年博士研究生招生章程",
+        "url": "https://gs.caas.cn/zsgz/bszs/45998fb0db1048d09ecefa2963881b13.htm"
+      },
+      "windows": [
+        {
+          "label": "普通招考首次网上报名",
+          "start": "2026-11-27",
+          "end": "2027-01-08",
+          "note": "网上报名时一并提交电子材料。补充报名预计在 2027 年 3 至 5 月，具体时间另行通知。",
+          "source": {
+            "title": "中国农业科学院 2027 年博士研究生招生章程",
+            "url": "https://gs.caas.cn/zsgz/bszs/45998fb0db1048d09ecefa2963881b13.htm"
+          }
+        }
+      ],
+      "departments": [
+        {
+          "name": "作科所",
+          "code": "001",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "资划所",
+          "code": "002",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "环发所",
+          "code": "003",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "蔬菜所",
+          "code": "004",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "饲料所",
+          "code": "005",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "生物所",
+          "code": "006",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "农经所",
+          "code": "007",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "信息所",
+          "code": "008",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "质标所",
+          "code": "009",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "植保所",
+          "code": "010",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "牧医所",
+          "code": "011",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "加工所",
+          "code": "012",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "蜜蜂所",
+          "code": "013",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "环保所",
+          "code": "014",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "灌溉所",
+          "code": "015",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "郑果所",
+          "code": "016",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "棉花所",
+          "code": "017",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "油料所",
+          "code": "018",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "麻类所",
+          "code": "019",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "水稻所",
+          "code": "020",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "茶叶所",
+          "code": "021",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "基因组所",
+          "code": "022",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "都市所",
+          "code": "023",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "沼科所",
+          "code": "024",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "烟草所",
+          "code": "025",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "特产所",
+          "code": "026",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "果树所",
+          "code": "028",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "上兽研",
+          "code": "029",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "哈兽研",
+          "code": "030",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "兰兽研",
+          "code": "031",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "兰牧药",
+          "code": "032",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "草原所",
+          "code": "033",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "农机化所",
+          "code": "034",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "营养所",
+          "code": "035",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "研究生院",
+          "code": "036",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        },
+        {
+          "name": "热科院",
+          "code": "040",
+          "source": {
+            "title": "中国农业科学院 2027 年博士招生专业目录",
+            "url": "https://gs.caas.cn/docs/2026-11/a315abac2b354deab33eb1d5242ec0c7.pdf"
+          },
+          "windows": []
+        }
+      ]
+    },
+    "degree-cacms": {
+      "notice": {
+        "title": "中国中医科学院 2027 年博士研究生招生简章",
+        "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+      },
+      "windows": [
+        {
+          "label": "申请考核报名缴费",
+          "start": "2026-11-20",
+          "end": "2026-12-06",
+          "note": "网上确认截止 12 月 7 日。",
+          "source": {
+            "title": "中国中医科学院 2027 年博士研究生招生简章",
+            "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+          }
+        },
+        {
+          "label": "普通招考报名缴费",
+          "start": "2026-12-10",
+          "end": "2027-01-08",
+          "note": "仅限普通招考目录名额及按规定转入的空缺，请先核对专业、方向和导师。",
+          "source": {
+            "title": "中国中医科学院 2027 年博士研究生招生简章",
+            "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+          }
+        },
+        {
+          "label": "普通招考网上确认",
+          "start": "2026-12-25",
+          "end": "2027-01-09",
+          "source": {
+            "title": "中国中医科学院 2027 年博士研究生招生简章",
+            "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+          },
+          "kind": "materials"
+        },
+        {
+          "label": "普通招考纸质材料寄送",
+          "end": "2027-01-11",
+          "note": "以当地邮戳为准。",
+          "source": {
+            "title": "中国中医科学院 2027 年博士研究生招生简章",
+            "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+          },
+          "kind": "materials"
+        }
+      ],
+      "departments": [
+        {
+          "name": "中药研究所",
+          "code": "001",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            },
+            {
+              "label": "普通招考报名缴费",
+              "start": "2026-12-10",
+              "end": "2027-01-08",
+              "note": "仅限普通招考目录名额及按规定转入的空缺，请先核对专业、方向和导师。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              },
+              "subjects": [
+                "1008"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "针灸研究所",
+          "code": "002",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            }
+          ]
+        },
+        {
+          "name": "中医基础理论研究所",
+          "code": "003",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            },
+            {
+              "label": "普通招考报名缴费",
+              "start": "2026-12-10",
+              "end": "2027-01-08",
+              "note": "仅限普通招考目录名额及按规定转入的空缺，请先核对专业、方向和导师。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              },
+              "subjects": [
+                "1005"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "中医药信息研究所",
+          "code": "004",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            },
+            {
+              "label": "普通招考报名缴费",
+              "start": "2026-12-10",
+              "end": "2027-01-08",
+              "note": "仅限普通招考目录名额及按规定转入的空缺，请先核对专业、方向和导师。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              },
+              "subjects": [
+                "1005"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "中国医史文献研究所",
+          "code": "005",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            },
+            {
+              "label": "普通招考报名缴费",
+              "start": "2026-12-10",
+              "end": "2027-01-08",
+              "note": "仅限普通招考目录名额及按规定转入的空缺，请先核对专业、方向和导师。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              },
+              "subjects": [
+                "1005"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "中医临床基础医学研究所",
+          "code": "006",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            },
+            {
+              "label": "普通招考报名缴费",
+              "start": "2026-12-10",
+              "end": "2027-01-08",
+              "note": "仅限普通招考目录名额及按规定转入的空缺，请先核对专业、方向和导师。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              },
+              "subjects": [
+                "1057"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "医学实验中心",
+          "code": "007",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            }
+          ]
+        },
+        {
+          "name": "西苑医院",
+          "code": "008",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            }
+          ]
+        },
+        {
+          "name": "广安门医院",
+          "code": "009",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            },
+            {
+              "label": "普通招考报名缴费",
+              "start": "2026-12-10",
+              "end": "2027-01-08",
+              "note": "仅限普通招考目录名额及按规定转入的空缺，请先核对专业、方向和导师。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              },
+              "subjects": [
+                "1057"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "望京医院",
+          "code": "010",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            },
+            {
+              "label": "普通招考报名缴费",
+              "start": "2026-12-10",
+              "end": "2027-01-08",
+              "note": "仅限普通招考目录名额及按规定转入的空缺，请先核对专业、方向和导师。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              },
+              "subjects": [
+                "1057"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "眼科医院",
+          "code": "011",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            },
+            {
+              "label": "普通招考报名缴费",
+              "start": "2026-12-10",
+              "end": "2027-01-08",
+              "note": "仅限普通招考目录名额及按规定转入的空缺，请先核对专业、方向和导师。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              },
+              "subjects": [
+                "1057"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "中医药健康产业研究所",
+          "code": "012",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            }
+          ]
+        },
+        {
+          "name": "中国中医药循证医学中心",
+          "code": "013",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            },
+            {
+              "label": "普通招考报名缴费",
+              "start": "2026-12-10",
+              "end": "2027-01-08",
+              "note": "仅限普通招考目录名额及按规定转入的空缺，请先核对专业、方向和导师。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              },
+              "subjects": [
+                "1006"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "中药资源中心",
+          "code": "014",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            }
+          ]
+        },
+        {
+          "name": "青蒿素研究中心",
+          "code": "015",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            }
+          ]
+        },
+        {
+          "name": "数据中心",
+          "code": "016",
+          "source": {
+            "title": "中国中医科学院 2027 年博士招生专业目录",
+            "url": "https://www.cacms.ac.cn/Uploads/Picture/2026/11/13/u6af679b530c47.docx"
+          },
+          "windows": [
+            {
+              "label": "申请考核报名缴费",
+              "start": "2026-11-20",
+              "end": "2026-12-06",
+              "note": "网上确认截止 12 月 7 日。",
+              "source": {
+                "title": "中国中医科学院 2027 年博士研究生招生简章",
+                "url": "https://www.cacms.ac.cn/announcements/detail/5706.html"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "degree-craes": {
+      "notice": {
+        "title": "中国环境科学研究院 2027 年博士研究生招生简章",
+        "url": "https://www.craes.cn/yjsy_sy/zsjy/zsjy_ssszs/202611/t20261104_1185534.html"
+      },
+      "windows": [
+        {
+          "label": "环境工程专业博士申请考核报名",
+          "start": "2026-11-15T10:00:00+08:00",
+          "end": "2026-12-15T16:00:00+08:00",
+          "note": "报名期间须完成缴费。",
+          "source": {
+            "title": "中国环境科学研究院 2027 年博士研究生招生简章",
+            "url": "https://www.craes.cn/yjsy_sy/zsjy/zsjy_ssszs/202611/t20261104_1185534.html"
+          },
+          "degree": "professional"
+        },
+        {
+          "label": "申请材料邮寄及电子版提交",
+          "end": "2026-12-20",
+          "note": "纸质材料以邮戳为准，请同时按简章提交电子版。",
+          "source": {
+            "title": "中国环境科学研究院 2027 年博士研究生招生简章",
+            "url": "https://www.craes.cn/yjsy_sy/zsjy/zsjy_ssszs/202611/t20261104_1185534.html"
+          },
+          "kind": "materials"
+        }
+      ],
+      "departments": []
+    },
+    "degree-caf": {
+      "notice": {
+        "title": "中国林业科学研究院林业研究所 2027 年博士招生申请考核通知",
+        "url": "https://rif.caf.ac.cn/info/1086/6834.htm"
+      },
+      "windows": [],
+      "departments": [
+        {
+          "name": "林业研究所",
+          "source": {
+            "title": "中国林业科学研究院林业研究所 2027 年博士招生申请考核通知",
+            "url": "https://rif.caf.ac.cn/info/1086/6834.htm"
+          },
+          "windows": [
+            {
+              "label": "林业研究所申请考核网上报名",
+              "start": "2026-12-11",
+              "end": "2026-12-31",
+              "note": "仅适用于林业研究所。",
+              "source": {
+                "title": "中国林业科学研究院林业研究所 2027 年博士招生申请考核通知",
+                "url": "https://rif.caf.ac.cn/info/1086/6834.htm"
+              }
+            },
+            {
+              "label": "电子版材料提交",
+              "start": "2026-12-11",
+              "end": "2027-01-10",
+              "source": {
+                "title": "中国林业科学研究院林业研究所 2027 年博士招生申请考核通知",
+                "url": "https://rif.caf.ac.cn/info/1086/6834.htm"
+              },
+              "kind": "materials"
+            },
+            {
+              "label": "纸质版材料提交",
+              "start": "2026-12-13",
+              "end": "2027-01-12",
+              "source": {
+                "title": "中国林业科学研究院林业研究所 2027 年博士招生申请考核通知",
+                "url": "https://rif.caf.ac.cn/info/1086/6834.htm"
+              },
+              "kind": "materials"
+            }
+          ]
+        }
+      ]
+    },
+    "degree-10585": {
+      "notice": {
+        "title": "广州体育学院 2027 年博士研究生招生简章",
+        "url": "https://grad.gzsport.edu.cn/uploads/file/20261212/1f6bff2a5a0ccd557376caa3d44b265e.pdf#page=5"
+      },
+      "windows": [
+        {
+          "label": "体育学申请考核网上报名",
+          "start": "2026-12-16",
+          "end": "2026-12-30",
+          "degree": "academic",
+          "source": {
+            "title": "广州体育学院 2027 年博士研究生招生简章",
+            "url": "https://grad.gzsport.edu.cn/uploads/file/20261212/1f6bff2a5a0ccd557376caa3d44b265e.pdf#page=5"
+          }
+        },
+        {
+          "label": "体育学普通招考网上报名",
+          "start": "2027-04-01",
+          "end": "2027-04-20",
+          "degree": "academic",
+          "source": {
+            "title": "广州体育学院 2027 年博士研究生招生简章",
+            "url": "https://grad.gzsport.edu.cn/uploads/file/20261212/1f6bff2a5a0ccd557376caa3d44b265e.pdf#page=5"
+          }
+        }
+      ],
+      "departments": []
+    },
+    "cn-16301": {
+      "notice": {
+        "title": "宁波诺丁汉大学博士研究生项目招生简介",
+        "url": "https://www.nottingham.edu.cn/cn/graduateschool/phd.aspx"
+      },
+      "windows": [
+        {
+          "label": "甬江实验室联合培养博士项目春季入学申请",
+          "end": "2026-09-30",
+          "note": "春季入学申请截止日为暂定日期，申请前须联系双方导师。",
+          "tentative": true,
+          "special": true,
+          "source": {
+            "title": "甬江实验室与宁波诺丁汉大学 2027 年春季联培博士招生开启",
+            "url": "https://www.ylab.ac.cn/news/yJ_news/08-21/1412150113.html",
+            "publishedAt": "2026-08-21"
+          }
+        }
+      ],
+      "departments": [
+        {
+          "name": "理工学院",
+          "windows": [
+            {
+              "label": "2027 年 2 月入学的博士项目申请",
+              "end": "2026-10-31",
+              "note": "学校列出的该批次申请截止日。项目接受全年申请，其他入学时间和奖学金申请期限请单独确认。",
+              "source": {
+                "title": "宁波诺丁汉大学理工学院博士项目",
+                "url": "https://www.nottingham.edu.cn/cn/study-with-us/postgraduate-research/programmes/phd.aspx?id=5c96e60f-219e-4742-93bf-549464f4be0e&language=zh"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "cn-16401": {
+      "notice": {
+        "title": "北师香港浸会大学 2027 年研究型硕博课程招生简章",
+        "url": "https://gs.bnbu.edu.cn/graduate/info/1021/3121.htm",
+        "publishedAt": "2026-11-09"
+      },
+      "windows": [
+        {
+          "label": "研究型博士课程申请",
+          "start": "2026-11-01",
+          "note": "各专业分别规定截止时间，须向所申请项目确认。",
+          "source": {
+            "title": "北师香港浸会大学 2027 年研究型硕博课程招生简章",
+            "url": "https://gs.bnbu.edu.cn/graduate/info/1021/3121.htm",
+            "publishedAt": "2026-11-09"
+          }
+        },
+        {
+          "label": "深圳理工大学联合培养博士 2027 年春季申请",
+          "end": "2026-11-25T12:00:00+08:00",
+          "note": "生物学、计算机科学与技术、概率论与数理统计，2027 年 2 月入学，由香港浸会大学授予博士学位。",
+          "source": {
+            "title": "深圳理工大学与北师香港浸会大学 2027 年春季博士合作项目招生公告",
+            "url": "https://yz.suat-sz.edu.cn/info/1008/1353.htm",
+            "publishedAt": "2026-10-09"
+          },
+          "special": true
+        }
+      ],
+      "departments": []
+    },
+    "cn-16403": {
+      "notice": {
+        "title": "西交利物浦大学博士研究生招生",
+        "url": "https://www.xjtlu.edu.cn/zh/admissions/doctoral"
+      },
+      "windows": [
+        {
+          "label": "已有奖学金资助的博士项目申请（3 月入学）",
+          "end": "2026-10-30",
+          "note": "学校全年开放申请，请先确认意向导师。时间表仅供参考，实际入学时间取决于材料完整度和审核进度。",
+          "source": {
+            "title": "西交利物浦大学博士研究生申请方式及截止日期",
+            "url": "https://www.xjtlu.edu.cn/zh/admissions/domestic/doctoral/how-to-apply"
+          },
+          "tentative": true
+        },
+        {
+          "label": "已有奖学金资助的博士项目申请（6 月入学）",
+          "end": "2027-01-15",
+          "note": "学校全年开放申请，请先确认意向导师。时间表仅供参考，实际入学时间取决于材料完整度和审核进度。",
+          "source": {
+            "title": "西交利物浦大学博士研究生申请方式及截止日期",
+            "url": "https://www.xjtlu.edu.cn/zh/admissions/domestic/doctoral/how-to-apply"
+          },
+          "tentative": true
+        },
+        {
+          "label": "已有奖学金资助的博士项目申请（9 月入学）",
+          "end": "2027-04-30",
+          "note": "学校全年开放申请，请先确认意向导师。时间表仅供参考，实际入学时间取决于材料完整度和审核进度。",
+          "source": {
+            "title": "西交利物浦大学博士研究生申请方式及截止日期",
+            "url": "https://www.xjtlu.edu.cn/zh/admissions/domestic/doctoral/how-to-apply"
+          },
+          "tentative": true
+        },
+        {
+          "label": "自费博士或优秀博士生入学奖学金申请（3 月入学）",
+          "end": "2026-07-30",
+          "note": "学校全年开放申请，请先确认意向导师。时间表仅供参考，实际入学时间取决于材料完整度和审核进度。",
+          "source": {
+            "title": "西交利物浦大学博士研究生申请方式及截止日期",
+            "url": "https://www.xjtlu.edu.cn/zh/admissions/domestic/doctoral/how-to-apply"
+          },
+          "tentative": true
+        },
+        {
+          "label": "自费博士或优秀博士生入学奖学金申请（9 月入学）",
+          "end": "2027-01-15",
+          "note": "学校全年开放申请，请先确认意向导师。时间表仅供参考，实际入学时间取决于材料完整度和审核进度。",
+          "source": {
+            "title": "西交利物浦大学博士研究生申请方式及截止日期",
+            "url": "https://www.xjtlu.edu.cn/zh/admissions/domestic/doctoral/how-to-apply"
+          },
+          "tentative": true
+        }
+      ],
+      "departments": []
+    },
+    "cn-16404": {
+      "notice": {
+        "title": "上海纽约大学博士研究生项目与申请入口",
+        "url": "https://shanghai.nyu.edu/page/phd-programs"
+      },
+      "windows": [],
+      "departments": [
+        {
+          "name": "化学博士项目",
+          "windows": [
+            {
+              "label": "2027 年秋季博士申请",
+              "end": "2026-12-01",
+              "note": "官网仅标明日期，请向项目确认具体时区与截止时刻。",
+              "source": {
+                "title": "上海纽约大学化学博士项目招生说明",
+                "url": "https://shanghai.nyu.edu/academics/graduate/chemistry-phd-program"
+              }
+            }
+          ]
+        },
+        {
+          "name": "计算机科学博士项目",
+          "windows": [
+            {
+              "label": "2027 年秋季博士申请",
+              "end": "2026-12-12",
+              "note": "官网仅标明日期，请向项目确认具体时区与截止时刻。",
+              "source": {
+                "title": "上海纽约大学计算机科学博士项目招生说明",
+                "url": "https://shanghai.nyu.edu/academics/graduate/computer-science-phd-program"
+              }
+            }
+          ]
+        },
+        {
+          "name": "数据科学博士项目",
+          "windows": [
+            {
+              "label": "2027 年秋季博士申请",
+              "end": "2026-12-03",
+              "note": "官网仅标明日期，请向项目确认具体时区与截止时刻。",
+              "source": {
+                "title": "上海纽约大学数据科学博士项目招生说明",
+                "url": "https://shanghai.nyu.edu/academics/graduate/data-science-phd-program"
+              }
+            }
+          ]
+        },
+        {
+          "name": "电气工程博士项目",
+          "windows": [
+            {
+              "label": "2027 年秋季博士申请",
+              "end": "2026-12-01",
+              "note": "官网仅标明日期，请向项目确认具体时区与截止时刻。",
+              "source": {
+                "title": "上海纽约大学电气工程博士项目招生说明",
+                "url": "https://shanghai.nyu.edu/page/electrical-engineering-phd-program"
+              }
+            }
+          ]
+        },
+        {
+          "name": "数学博士项目",
+          "windows": [
+            {
+              "label": "2027 年秋季博士申请",
+              "end": "2027-01-06",
+              "note": "请在纽约大学 GSAS 系统选择数学博士，并勾选上海纽约大学意向。官网仅标明日期，请向项目确认具体时区与截止时刻。",
+              "source": {
+                "title": "上海纽约大学数学博士项目招生说明",
+                "url": "https://shanghai.nyu.edu/graduate/math-phd-program"
+              }
+            }
+          ]
+        },
+        {
+          "name": "神经科学博士项目",
+          "windows": [
+            {
+              "label": "2027 年秋季博士申请",
+              "end": "2026-12-01",
+              "note": "官网仅标明日期，请向项目确认具体时区与截止时刻。",
+              "source": {
+                "title": "上海纽约大学神经科学博士项目招生说明",
+                "url": "https://shanghai.nyu.edu/academics/graduate/neural-science-phd-program"
+              }
+            }
+          ]
+        },
+        {
+          "name": "物理学博士项目",
+          "windows": [
+            {
+              "label": "2027 年秋季博士申请",
+              "end": "2026-12-30",
+              "note": "官网仅标明日期，请向项目确认具体时区与截止时刻。",
+              "source": {
+                "title": "上海纽约大学物理学博士项目招生说明",
+                "url": "https://shanghai.nyu.edu/academics/graduate/physics-phd-program"
+              }
+            }
+          ]
+        },
+        {
+          "name": "公共管理博士项目",
+          "windows": [
+            {
+              "label": "2027 年秋季博士申请",
+              "end": "2026-11-30",
+              "note": "官网仅标明日期，请向项目确认具体时区与截止时刻。",
+              "source": {
+                "title": "上海纽约大学公共管理博士项目招生说明",
+                "url": "https://shanghai.nyu.edu/academics/graduate/public-administration-phd-program"
+              }
+            }
+          ]
+        },
+        {
+          "name": "社会学博士项目",
+          "windows": [
+            {
+              "label": "2027 年秋季博士申请",
+              "end": "2026-12-15",
+              "note": "官网仅标明日期，请向项目确认具体时区与截止时刻。",
+              "source": {
+                "title": "上海纽约大学社会学博士项目招生说明",
+                "url": "https://shanghai.nyu.edu/academics/graduate/sociology-phd-program"
+              }
+            }
+          ]
+        },
+        {
+          "name": "交通系统博士项目",
+          "windows": [
+            {
+              "label": "2027 年秋季博士申请",
+              "end": "2026-12-01",
+              "note": "官网仅标明日期，请向项目确认具体时区与截止时刻。",
+              "source": {
+                "title": "上海纽约大学交通系统博士项目招生说明",
+                "url": "https://shanghai.nyu.edu/academics/graduate/transportation-planning-and-engineering-phd-program"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "cn-16405": {
+      "notice": {
+        "title": "温州肯恩大学 2027 年研究生招生简章",
+        "url": "https://www.wku.edu.cn/zh-hans/node/5711",
+        "publishedAt": "2026-10-19"
+      },
+      "windows": [],
+      "departments": [
+        {
+          "name": "教育学院",
+          "windows": [
+            {
+              "label": "教育领导学专业博士申请",
+              "end": "2027-06-15",
+              "note": "2027 年秋季入学，滚动录取，完成学业后获美国肯恩大学教育学博士学位。",
+              "source": {
+                "title": "温州肯恩大学 2027 年研究生招生简章",
+                "url": "https://www.wku.edu.cn/zh-hans/node/5711",
+                "publishedAt": "2026-10-19"
+              },
+              "degree": "professional"
+            }
+          ]
+        }
+      ]
+    },
+    "cn-16407": {
+      "notice": {
+        "title": "香港中文大学（深圳）数据科学学院 2027 年秋季博士项目招生",
+        "url": "https://sds.cuhk.edu.cn/article/2476",
+        "publishedAt": "2026-09-28"
+      },
+      "windows": [],
+      "departments": [
+        {
+          "name": "数据科学学院",
+          "windows": [
+            {
+              "label": "数据科学、计算机科学博士申请",
+              "start": "2026-09-01",
+              "end": "2027-05-31",
+              "note": "限本学院 2027 年秋季两个博士项目，滚动录取，额满即止。",
+              "source": {
+                "title": "香港中文大学（深圳）数据科学学院 2027 年秋季博士项目招生",
+                "url": "https://sds.cuhk.edu.cn/article/2476",
+                "publishedAt": "2026-09-28"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "cn-16410": {
+      "notice": {
+        "title": "广东以色列理工学院 2027 年硕博研究生招生简章",
+        "url": "https://www.gtiit.edu.cn/viewNews.aspx?flowNo=7723",
+        "publishedAt": "2026-09-30"
+      },
+      "windows": [
+        {
+          "label": "博士项目申请",
+          "note": "官网说明博士入学时间全年灵活，未列统一申请截止日。请向意向导师与研究生院确认。",
+          "source": {
+            "title": "广东以色列理工学院 2027 年硕博研究生招生简章",
+            "url": "https://www.gtiit.edu.cn/viewNews.aspx?flowNo=7723",
+            "publishedAt": "2026-09-30"
+          }
+        }
+      ],
+      "departments": []
+    },
+    "cn-16412": {
+      "notice": {
+        "title": "香港科技大学（广州）研究生院博士申请时间表",
+        "url": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/admission-timeline"
+      },
+      "windows": [
+        {
+          "label": "春季博士项目申请（中国申请人）",
+          "start": "2026-07-21",
+          "end": "2026-12-25T23:59:00+08:00",
+          "note": "2027 年 1 月开学。",
+          "source": {
+            "title": "香港科技大学（广州）研究生院博士申请时间表",
+            "url": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/admission-timeline"
+          }
+        },
+        {
+          "label": "秋季博士项目申请（中国申请人）",
+          "start": "2026-07-21",
+          "end": "2027-07-15T23:59:00+08:00",
+          "note": "各项目滚动录取，2027 年 9 月开学。国际申请人截止时间另见原文。",
+          "source": {
+            "title": "香港科技大学（广州）研究生院博士申请时间表",
+            "url": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/admission-timeline"
+          }
+        }
+      ],
+      "departments": []
+    },
+    "degree-83285": {
+      "notice": {
+        "title": "上海航天技术研究院 2027 年博士研究生招生简章",
+        "url": "https://yz.chsi.com.cn/sch/viewZszc--infoId-3577424768%2CcategoryId-10462357%2CschId-368101%2Cmindex-12.dhtml"
+      },
+      "departments": [],
+      "windows": [
+        {
+          "label": "电子信息专业博士第一批网上报名",
+          "start": "2026-11-01",
+          "end": "2026-12-15",
+          "note": "纸质申请材料同日截止寄出。",
+          "degree": "professional",
+          "source": {
+            "title": "上海航天技术研究院 2027 年博士研究生招生简章",
+            "url": "https://yz.chsi.com.cn/sch/viewZszc--infoId-3577424768%2CcategoryId-10462357%2CschId-368101%2Cmindex-12.dhtml"
+          }
+        },
+        {
+          "label": "电子信息专业博士第二批网上报名（视第一批录取情况）",
+          "start": "2027-03-15",
+          "end": "2027-04-20",
+          "note": "仅在第一批未完成招生计划时启动，请先向院方确认。",
+          "tentative": true,
+          "degree": "professional",
+          "source": {
+            "title": "上海航天技术研究院 2027 年博士研究生招生简章",
+            "url": "https://yz.chsi.com.cn/sch/viewZszc--infoId-3577424768%2CcategoryId-10462357%2CschId-368101%2Cmindex-12.dhtml"
+          }
+        }
+      ]
+    },
+    "degree-92011": {
+      "notice": {
+        "title": "陆军军医大学 2027 年招收攻读地方博士学位研究生简章",
+        "url": "https://zs.tmmu.edu.cn/zsjy/news_show.aspx?newsid=3316&master=y"
+      },
+      "departments": [],
+      "windows": [
+        {
+          "label": "地方博士研究生网上报名",
+          "start": "2026-11-26",
+          "end": "2026-12-15",
+          "note": "仅列面向地方考生的招生信息。",
+          "source": {
+            "title": "陆军军医大学 2027 年招收攻读地方博士学位研究生简章",
+            "url": "https://zs.tmmu.edu.cn/zsjy/news_show.aspx?newsid=3316&master=y"
           }
         }
       ]

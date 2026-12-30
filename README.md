@@ -53,8 +53,10 @@ SHENBO_NOW=2026-12-04T14:00:00+08:00 pnpm build
 | `/majors` | 博士专业库，按名称、代码、简称或研究方向检索，可筛选学科门类、学位类别和报名状态 |
 | `/majors/:code` | 专业简介、研究方向、相关院校和各学院的报名时间，可单独查看当年招生目录已确认的院校 |
 | `/universities/:uni` | 院校详情：未截止事项、校级安排、考核安排、各院系时间 |
-| `/institutes` | 联培机构：新型学院、实验室、研究院所和新型大学，可按类型、领域、地区筛选 |
-| `/institutes/:slug` | 机构详情：新型学院显示自己的选拔和合作高校报名，其他机构显示合作高校的联培专项，另有报考须知 |
+| `/institutes` | 博士培养单位，可按名称、类型、报考渠道、领域和地区查找 |
+| `/institutes/labs`、`/institutes/research`、`/institutes/academies` | 实验室、研究院所、高校与学院的分类入口 |
+| `/institutes/units` | 院系检索，按所属院校、培养单位或专业代码查找院系，点击名称直达院系招生安排 |
+| `/institutes/:slug` | 培养单位详情，列出选拔或申请流程、报考单位、学籍归属与资料来源 |
 | `/supervisors` | 博导招生：列表、投稿、审核 |
 | `/contact` | 申博咨询：微信二维码和咨询表单入口，只在页脚和院校详情页有链接 |
 
@@ -83,6 +85,9 @@ src/
 │   ├── major-index.ts         # 专业搜索的数据（仅构建时运行）
 │   ├── discipline-guides.json # 按站内学科编号维护简介和三个研究方向示例
 │   ├── major-catalog.ts       # 将简介、专业与招生批次关联，生成专业库列表和详情
+│   ├── degree-units.json      # 补录高校、科研院所及合作办学项目，附可追溯来源
+│   ├── discipline-sources.json # 既有院校的学科补录依据
+│   ├── training-units.ts      # 从院系记录生成实验室、研究院所和培养单位检索
 │   ├── deadlines.ts           # 把逐院系窗口合并成截止项（仅构建时运行）
 │   ├── institutes.json        # 联培机构的选拔时间、合作高校和报考须知
 │   ├── institute-partners.ts  # 从院校数据提取合作高校的报名批次（仅构建时运行）
@@ -116,7 +121,7 @@ tests/                         # 单元测试
 
 1. 新增院校：在 `university-catalog.json` 中加一条记录，校徽放入 `public/college-logos/`；
 2. 更新招生时间：在 `admissions-2027.json` 对应院校的 `windows` 或 `departments` 中填写，每条都要有官方来源链接；
-3. 新增联培机构：在 `institutes.json` 中加一条记录，`slug` 不能与院校重复。标志从官方网站取得，只截取图形部分放入 `public/institute-logos/`，并填写 `logoUrl` 和 `logoSource`；找不到可靠来源时不填；没有官方通知的机构不收录，合作高校名单不完整时 `complete` 填 `false`。实验室的联培专项写在合作高校的 `admissions-2027.json` 里，批次名称须含机构名，通知限定专业时用 `subjects` 填四位学科代码；
+3. 在 `institutes.json` 中新增培养单位时，确保 `slug` 不与院校重复。标志放入 `public/institute-logos/`，填写 `logoUrl` 和 `logoSource`。缺少可靠来源时留空。合作名单不完整时 `complete` 填 `false`。联培专项写在合作高校的 `admissions-2027.json` 里，批次名称须含单位名，限定专业时用 `subjects` 填四位学科代码。高校目录按院系招生的实验室使用 `enrollmentMode: "department"`。只有历史培养依据时使用 `evidence: "reference"`，当年合作高校和报名窗口均为空。
 4. 完成一轮核验后，更新 `docs/admissions-2027-audit.json` 的 `checkedOn`，页面上的“数据核验至”读取该日期；
 5. 运行 `pnpm test && pnpm build`。
 
@@ -124,7 +129,9 @@ tests/                         # 单元测试
 
 国防科技大学和空军军医大学不在数智升学院校库中，院校资料、标签和学科由人工按两校官网的 2027 年招生简章与专业目录录入，只收录面向地方考生的全日制专业。
 
-日期只采用院校官网。考试资讯类网站的转载会在页面上标出，应尽快换成官方来源。
+博士培养单位可能由合作院校授予学位。院校库包含单列校区和部分科研院所，两个栏目存在交叉，院系检索也会列出校内单位。各页记录数不能相加作为全国博士学位授予单位数。学位授权名单仅用于关联学科，仍须通过核查的记录标记为 `conditional`，不据此推断报名日期或招生专业。合作办学项目请核对实际授位方。
+
+报名日期优先采用招生单位公开的原文。考试资讯类网站的转载会在页面上标出，应尽快换成官方来源。
 
 ## 后续演进路线
 

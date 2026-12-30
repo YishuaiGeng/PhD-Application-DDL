@@ -37,16 +37,16 @@ const reviewed = departments.filter(({ reviews }) => reviews.length);
 const panel = 'overflow-hidden rounded-3xl border border-border-button-default bg-background-primary-default';
 const heading = 'px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6';
 ---
-<BaseLayout title={`${u.name} ${u.year} 年博士招生`} active="overview">
+<BaseLayout title={`${u.name} · 博士培养与招生信息`} active="overview">
   <nav aria-label="面包屑" class="text-body-2-regular text-text-secondary">
     <a href={withBase('/schools')} class="hover:underline">院校库</a> / <span aria-current="page">{u.name}</span>
   </nav>
   <header class="flex flex-wrap items-center gap-4">
-    <SchoolLogo slug={u.slug} className="size-14" />
+    <SchoolLogo slug={u.slug} noLogo={!u.logoUrl} className="size-14" />
     <div class="me-auto min-w-0">
       <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">{u.name}</h1>
       <p class="text-body-regular text-text-secondary">
-        {[u.region, u.city !== u.region && u.city, u.collegeCode && `院校代码 ${u.collegeCode}`].filter(Boolean).join(' · ')}
+        {[u.region, u.city !== u.region && u.city, u.collegeCode && `单位代码 ${u.collegeCode}`].filter(Boolean).join(' · ')}
       </p>
     </div>
     <SchoolBadges school={school} className="w-full lg:order-last" />
@@ -56,6 +56,22 @@ const heading = 'px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6'
       {u.doctoralCatalogUrl && <ButtonLink href={u.doctoralCatalogUrl} variant="secondary" trailingIcon={RiExternalLinkLine}>研招网目录</ButtonLink>}
     </div>
   </header>
+
+  {u.sources && (
+    <section id="basis-heading" aria-labelledby="basis-title" class={panel}>
+      <h2 id="basis-title" class={heading}>{u.category === 'joint' ? '合作办学与学位授予' : '收录依据'}</h2>
+      <div class="flex flex-col gap-2 px-4 pb-4 text-body-2-regular text-text-secondary sm:px-6">
+        {u.introduction && <p>{u.introduction}</p>}
+        {u.evidence === 'conditional' && <p class="text-status-yellow-text">该批授权名单要求通过核查后方可招生。尚未核实后续核查结果和当年招生资格。</p>}
+        {u.evidence === 'approved' && <p>以下为学位授权或博士培养记录。当前授权范围和 2027 级实际招生专业请向该单位核实。</p>}
+        {u.sources.map(({ title, url, disciplines }) => (
+          <p><a href={url} target="_blank" rel="noopener noreferrer" class="text-link">{title}</a>
+            {disciplines.length > 0 && <span class="ms-2">涉及学科 {disciplines.join('、')}</span>}
+          </p>
+        ))}
+      </div>
+    </section>
+  )}
 
   <section aria-labelledby="deadlines-heading" class={panel}>
     <h2 id="deadlines-heading" class={heading}>未截止事项</h2>
@@ -103,7 +119,7 @@ const heading = 'px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6'
       <h2 id="departments-heading" class={heading}>院系招生（{departments.length}）</h2>
       <div class="divide-y divide-separator-border">
         {departments.map((department) => (
-          <details id={department.anchor} class="group px-4 sm:px-6">
+          <details id={department.anchor} class="group scroll-mt-32 px-4 sm:px-6">
             <summary class="flex cursor-pointer items-center gap-2 py-3 text-body-medium text-text-primary">
               {department.name}
               <span class="text-body-2-regular text-text-secondary">{department.windows.length ? `${department.windows.length} 项` : '日期待收录'}</span>
@@ -148,7 +164,7 @@ const heading = 'px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6'
     </details>
   )}
 
-  {u.introduction && (
+  {u.introduction && !u.sources && (
     <section aria-labelledby="profile-heading" class={panel}>
       <h2 id="profile-heading" class={heading}>院校档案</h2>
       <div class="flex flex-col gap-3 px-4 pb-4 text-body-regular text-text-primary sm:px-6">
@@ -159,6 +175,18 @@ const heading = 'px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6'
     </section>
   )}
 </BaseLayout>
+<script>
+  function openDepartment() {
+    if (!/^#dept-\d+$/.test(location.hash)) return;
+    const target = document.getElementById(location.hash.slice(1));
+    if (target instanceof HTMLDetailsElement) {
+      target.open = true;
+      target.scrollIntoView();
+    }
+  }
+  openDepartment();
+  addEventListener('hashchange', openDepartment);
+</script>
 
 <script>
   // 从考核安排跳到院系时，自动展开对应条目

@@ -44,7 +44,7 @@ const related = catalog.map(({ entry }) => entry).filter(({ id }) => relatedIds.
   <div class="flex flex-col gap-1 border-t border-separator-border pt-5">
     <h2 class="text-title-3-semibold text-text-primary">{SITE.year} 级相关院校</h2>
     <p class="text-body-2-regular text-text-secondary">
-      共 {entry.total} 所，{entry.confirmed ? `其中 ${entry.confirmed} 所已通过当年招生目录核实专业与学院。其余参考往年学科记录。` : '目前仅有相关学科记录，尚未核实当年招生学院。'}
+      共 {entry.total} 所，{entry.confirmed ? `其中 ${entry.confirmed} 所已通过当年招生目录核实专业与学院。其余参考学科记录及学位授权名单。` : '目前仅有相关学科记录，尚未核实当年招生学院。'}
       学校或学院开放报名时，请再核对具体专业和导师名额。
       {!standard && '自设方向按名称匹配，代码与学位类型以各校目录为准。'}
     </p>

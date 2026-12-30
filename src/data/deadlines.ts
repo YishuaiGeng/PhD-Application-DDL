@@ -23,7 +23,7 @@ const schools = admissionsJson.schools as Record<string, SchoolAdmissions>;
 export const dataCheckedOn = audit.checkedOn;
 
 /** 之后补录新通知的日期，未逐校复核 */
-export const dataAddedOn = audit.partialUpdate.checkedOn;
+export const dataAddedOn = audit.directoryUpdate.checkedOn;
 
 /** “医1 · 参考 14”这类专科榜名次取参考名次 */
 export function rankNumber(label: string | undefined): number | undefined {
@@ -44,7 +44,10 @@ export const deadlineSchools: DeadlineSchool[] = universities.map((u) => ({
   rank: rankNumber(schoolRankings.get(u.slug)?.bcur?.label),
   disciplines: u.disciplines,
   tags: tagsBySchool[u.slug]?.tags ?? [],
-  type: tagsBySchool[u.slug]?.type ?? '',
+  type: tagsBySchool[u.slug]?.type ?? u.type ?? '',
+  noLogo: !u.logoUrl,
+  category: u.category,
+  evidence: u.evidence,
 }));
 
 /** 三处筛选共用完整院校库的地区，即使当前没有匹配的批次或专业也保留。 */

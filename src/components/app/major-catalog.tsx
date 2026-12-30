@@ -62,7 +62,7 @@ export function MajorCatalog({ data, groups, initialNow }: { data: string; group
           <FilterSelect hideLabel label="专业排序" options={SORTS} value={filters.sort} onChange={(sort) => update({ sort })} />
         </header>
         <p className="border-y border-separator-border bg-background-secondary-default px-4 py-2 text-body-2-regular text-text-secondary sm:px-6">
-          相关院校含往年目录记录。“报名中”按相关学院或学校的普通批次统计，具体专业是否招生请核对当年目录。
+          相关院校含往年目录及学位授权记录。“报名中”按相关学院或学校的普通批次统计，具体专业是否招生请核对当年目录。
         </p>
         <ul className="divide-y divide-separator-border">
           {rows.slice((current - 1) * PAGE_SIZE, current * PAGE_SIZE).map(({ entry, open }) => {

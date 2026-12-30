@@ -5,13 +5,15 @@ import { rankingBoards } from '@/data/school-rankings';
 import { schoolRecords } from '@/data/school-records';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { buildNow } from '@/lib/clock';
+import { withBase } from '@/lib/url';
 
 const schools = schoolRecords(buildNow);
 ---
 <BaseLayout title="博士招生院校库" active="overview">
   <header class="flex flex-col gap-2">
     <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">院校库</h1>
-    <p class="text-body-regular text-text-secondary">{schools.length} 所博士招生单位，含尚未公布日期的院校。学科来自 2026 年研招网博士专业目录。</p>
+    <p class="text-body-regular text-text-secondary">收录 {schools.length} 条院校、校区与科研院所记录。学科参考学位授权名单、往年目录及当年招生简章。合作办学项目的学位授予方见详情。</p>
+    <p class="text-body-2-regular text-text-secondary">有博士授权记录的单位未必当年招生。也可按<a class="text-link" href={withBase('/institutes/labs/')}>实验室</a>、<a class="text-link" href={withBase('/institutes/research/')}>研究院所</a>或<a class="text-link" href={withBase('/institutes/academies/')}>新型高校与学院</a>查找。</p>
   </header>
   <SchoolBrowser client:load data={JSON.stringify(schools)} regions={schoolRegions} subjects={subjectOptions} boards={[...rankingBoards]} moreTags={moreTagGroups} initialNow={buildNow} />
 </BaseLayout>

@@ -63,9 +63,11 @@ export function partnerOf(school: SearchSchool, subjects: readonly Subject[]): P
  * 实验室等：只取名称或招生单位中写明本机构的专项，不看备注，避免把顺带提到的算进来。
  * 直博在 10 月推免结束后不再报名，没有日期的不列。
  */
-export function jointPartnerOf(school: SearchSchool, match: readonly string[]): Partner {
+export function jointPartnerOf(school: SearchSchool, match: readonly string[], department = false): Partner {
   const names = (text: string) => match.some((word) => text.includes(word));
-  return collect(school, (window, colleges) =>
+  // 院系独立报考时，一份统一通知可能被多个院系引用，只保留对应实验室的院系名。
+  const scoped = department ? { ...school, colleges: school.colleges.filter(({ name }) => names(name)) } : school;
+  return collect(scoped, (window, colleges) =>
     (names(window.label) || (colleges.length > 0 && colleges.every(names))) && Boolean(window.end || window.start || !window.label.includes('直博')), undefined, undefined, true);
 }
 

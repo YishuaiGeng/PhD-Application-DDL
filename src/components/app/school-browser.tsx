@@ -161,7 +161,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
               <li key={school.slug} className={cx('relative flex flex-col gap-2.5 px-4 py-4 transition-colors duration-150 hover:bg-background-primary-hover sm:px-6', GRID)}>
                 <div className="flex min-w-0 flex-col gap-1.5">
                   <div className="flex min-w-0 items-center gap-2.5 max-lg:pe-28">
-                    <SchoolLogo slug={school.slug} />
+                    <SchoolLogo slug={school.slug} noLogo={school.noLogo} />
                     <div className="min-w-0">
                       <a href={href} className="text-headline-semibold text-text-primary hover:underline">{school.name}</a>
                       <p className="text-body-2-regular text-text-secondary">
@@ -186,7 +186,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
                   </div>
                   {school.notice
                     ? <a href={school.notice.url} target="_blank" rel="noopener noreferrer" className="text-link text-body-2-regular">{school.notice.title}<RiExternalLinkLine aria-hidden className="ms-1 inline size-3.5" /></a>
-                    : <span className="text-body-2-regular text-text-secondary">校级简章待收录</span>}
+                    : <span className="text-body-2-regular text-text-secondary">{school.evidence === 'conditional' ? '名单要求通过核查后方可招生' : school.evidence === 'approved' ? '有博士培养记录，当年招生待核实' : school.category === 'joint' ? '授位及报考要求见项目说明' : '校级简章待收录'}</span>}
                 </div>
                 <div className="flex items-center justify-end gap-2 max-lg:absolute max-lg:end-3 max-lg:top-3">
                   <FollowButton compact slug={school.slug} name={school.name} />

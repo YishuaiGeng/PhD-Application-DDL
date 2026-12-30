@@ -64,7 +64,7 @@ test('合作高校只列普通批次，相同批次合并，相关学院排在�
 const read = (name: string) => JSON.parse(readFileSync(new URL(`../src/data/${name}`, import.meta.url), 'utf8'));
 
 test('机构数据：引用的高校都存在且不重复，日期可解析，来源是 https', () => {
-  const known = new Set(read('university-catalog.json').map(({ slug }: { slug: string }) => slug));
+  const known = new Set([...read('university-catalog.json'), ...read('degree-units.json')].map(({ slug }) => slug));
   const slugs = new Set();
   for (const { slug, type, match, partners, windows, sources } of read('institutes.json')) {
     assert.ok(!known.has(slug) && !slugs.has(slug));
@@ -78,6 +78,51 @@ test('机构数据：引用的高校都存在且不重复，日期可解析，�
     assert.ok(sources.length > 0, slug);
     for (const { url } of sources) assert.match(url, /^https:/);
   }
+});
+
+test('往年参考条目不能生成当年批次或报考单位', () => {
+  const labs = read('institutes.json');
+  for (const name of ['之江实验室', '紫金山实验室', '临港实验室']) {
+    const entry = labs.find((item: { name: string }) => item.name === name);
+    assert.ok(entry?.sources.length && entry.logoUrl, name);
+  }
+  for (const row of labs) {
+    if (row.evidence !== 'reference') continue;
+    assert.deepEqual(row.windows, [], row.slug);
+    assert.deepEqual(row.partners.slugs, [], row.slug);
+    assert.ok(!row.applyUrl);
+  }
+});
+
+test('学位授权补录均有出处，未核实招生资格的单位不进入专业结果', () => {
+  const known = read('university-catalog.json') as { name: string; slug: string }[];
+  const ids = new Set(known.map((u) => u.slug));
+  const names = new Set(known.map((u) => u.name));
+  const codes = new Set(read('chsi-disciplines.json').groups.flatMap((g: { disciplines: { code: string }[] }) => g.disciplines.map((s) => s.code)));
+  for (const row of read('degree-units.json')) {
+    assert.ok(row.name && row.region && row.sources.length > 0 && !names.has(row.name), row.name);
+    assert.ok(!ids.has(row.slug) && /^[a-z0-9]+(-[a-z0-9]+)+$/.test(row.slug), row.slug);
+    names.add(row.name);
+    ids.add(row.slug);
+    const provided = new Set(row.sources.flatMap((source: { disciplines: string[] }) => source.disciplines));
+    for (const source of row.sources) assert.ok(source.title && /^https?:\/\//.test(source.url), row.name);
+    for (const code of row.disciplines) assert.ok(codes.has(code) && provided.has(code), row.name + code);
+    if (row.evidence === 'conditional' || row.category === 'joint') assert.deepEqual(row.disciplines, []);
+    if (row.logoUrl) {
+      assert.ok(existsSync(new URL(`../public${row.logoUrl}`, import.meta.url)), row.name);
+      assert.ok(row.logoSource, row.name);
+    }
+  }
+});
+
+test('院系报考可匹配多院系共用的网报通知，联培专项仍要求名称明确', () => {
+  const example = {
+    ...school, windows: [window('普通招考网上报名')], shared: [],
+    colleges: [{ name: '示例实验室', windows: [0] }, { name: '其他学院', windows: [0] }],
+  };
+  assert.equal(jointPartnerOf(example, ['示例实验室']).batches.length, 0);
+  const only = jointPartnerOf(example, ['示例实验室'], true);
+  assert.deepEqual(only.batches.map((item) => item.colleges), [['示例实验室']]);
 });
 
 test('机构标志：文件都存在、写明来源，且没有多余的文件', () => {
@@ -216,5 +261,5 @@ test('限定学科的专项不会出现在其他学科的结果里', () => {
 test('机构链接到自己的详情页', () => {
   assert.equal(schoolPath({ slug: 'bza', institute: true }), '/institutes/bza');
   assert.equal(schoolPath({ slug: 'cn-1' }), '/universities/cn-1');
-  assert.equal(schoolSummary({ region: '北京市', tags: [], institute: true }), '北京市 · 联培机构');
+  assert.equal(schoolSummary({ region: '北京市', tags: [], institute: true }), '北京市 · 培养单位');
 });

@@ -5,16 +5,18 @@ import { cx } from '@/utils/cx';
 const programs = ['强基', '101计划'];
 
 interface Props {
-  school: Pick<DeadlineSchool, 'tags' | 'type'>;
+  school: Pick<DeadlineSchool, 'tags' | 'type' | 'category' | 'evidence'>;
   className?: string;
 }
 
 /** 先列院校层次和类型，再列该校实际收录的项目、联盟和特色。 */
-export function SchoolBadges({ school: { tags, type }, className }: Props) {
-  if (!tags.length && !type) return null;
+export function SchoolBadges({ school: { tags, type, category, evidence }, className }: Props) {
+  const categoryTag = category === 'institute' ? '科研院所' : category === 'joint' ? '合作办学' : '';
+  if (!tags.length && !type && !categoryTag && !evidence) return null;
   const groups: [ChipColor, string[]][] = [
     ['blue', PRIMARY_LEVELS.filter((tag) => tags.includes(tag))],
-    ['soft', [type, ...programs.filter((tag) => tags.includes(tag))].filter(Boolean)],
+    ['soft', [categoryTag !== type ? categoryTag : '', type, ...programs.filter((tag) => tags.includes(tag))].filter(Boolean)],
+    ['yellow', evidence === 'conditional' ? ['招生资格待核实'] : []],
     ['purple', tags.filter((tag) => !PRIMARY_LEVELS.includes(tag) && !programs.includes(tag))],
   ];
 

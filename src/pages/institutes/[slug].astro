@@ -18,10 +18,13 @@ export const getStaticPaths = () => institutes.map((institute) => ({ params: { s
 const { institute } = Astro.props as { institute: Institute };
 const { slug, name, logoUrl, type, city, summary, officialUrl, applyUrl, enrollment, warning, sources, partners, details, checkedOn } = institute;
 const facts = [{ label: '学籍与证书', items: [enrollment] }, ...details];
+const [section, sectionPath] = type === 'lab' ? ['实验室', '/institutes/labs/'] :
+  type === 'research' ? ['研究院所', '/institutes/research/'] : ['高校与学院', '/institutes/academies/'];
 ---
-<BaseLayout title={`${name} ${SITE.year} 年博士${type === 'academy' ? '选拔' : '联培招生'}`} active="institutes" description={`${name}：${summary}。${partners.label}的报名时间、报考须知和官方通知`}>
+<BaseLayout title={institute.evidence === 'reference' ? `${name} · 博士培养资料` : `${name} ${SITE.year} 级博士培养与招生`} active="institutes" description={summary}>
   <nav aria-label="面包屑" class="text-body-2-regular text-text-secondary">
-    <a href={withBase('/institutes')} class="hover:underline">联培机构</a> / <span aria-current="page">{name}</span>
+    <a href={withBase('/institutes/')} class="hover:underline">培养单位</a> /
+    <a href={withBase(sectionPath)} class="hover:underline">{section}</a> / <span aria-current="page">{name}</span>
   </nav>
   <header class="flex flex-wrap items-center gap-4">
     <SchoolLogo slug={slug} noLogo={!logoUrl} className="size-14" />
@@ -30,15 +33,22 @@ const facts = [{ label: '学籍与证书', items: [enrollment] }, ...details];
       <p class="text-body-regular text-text-secondary">{city} · {summary}</p>
     </div>
     <div class="flex flex-wrap gap-2">
-      <FollowButton client:load slug={slug} name={name} noun="机构" />
-      {officialUrl && <ButtonLink href={officialUrl} target="_blank" rel="noopener noreferrer" variant="secondary" trailingIcon={RiExternalLinkLine}>机构网站</ButtonLink>}
+      <FollowButton client:load slug={slug} name={name} noun={type === 'lab' ? '实验室' : '机构'} />
+      {officialUrl && <ButtonLink href={officialUrl} target="_blank" rel="noopener noreferrer" variant="secondary" trailingIcon={RiExternalLinkLine}>{type === 'lab' ? '实验室官网' : '官方网站'}</ButtonLink>}
     </div>
   </header>
 
-  <InstituteTimeline
+  {institute.evidence === 'reference' ? (
+    <section aria-labelledby="reference-heading" class="flex flex-col gap-3 rounded-3xl border border-border-button-default bg-background-primary-default p-4 sm:p-6">
+      <h2 id="reference-heading" class="text-title-3-semibold text-text-primary">往年培养资料</h2>
+      <p class="rounded-xl bg-status-yellow-background p-3 text-body-regular text-status-yellow-text">{warning}</p>
+      <p class="text-body-2-regular text-text-secondary">尚未核实 {SITE.year} 级招生安排，未计入可报名批次。历史合作院校、学籍和招生方向仅供参考。</p>
+    </section>
+  ) : <InstituteTimeline
     client:load
     school={instituteSchools.find((school) => school.slug === slug)!}
     selects={type === 'academy'}
+    department={institute.enrollmentMode === 'department'}
     items={deadlinesOf(slug)}
     applyUrl={applyUrl}
     warning={warning}
@@ -47,7 +57,7 @@ const facts = [{ label: '学籍与证书', items: [enrollment] }, ...details];
     complete={partners.complete}
     checkedOn={dataCheckedOn}
     initialNow={buildNow}
-  />
+  />}
 
   <section aria-labelledby="facts-heading" class="overflow-hidden rounded-3xl border border-border-button-default bg-background-primary-default">
     <h2 id="facts-heading" class="px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6">报考须知</h2>

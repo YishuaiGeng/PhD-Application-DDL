@@ -11,7 +11,12 @@ export interface University {
   doctoralCatalogUrl?: string;
   sourceUrl?: string;
   year: number;
-  /** 研招网目录对应的学科小类代码 */
+  category?: 'university' | 'institute' | 'joint';
+  evidence?: 'admissions' | 'approved' | 'conditional' | 'joint';
+  sources?: { title: string; url: string; disciplines: string[] }[];
+  type?: string;
+  logoSource?: string;
+  /** 学科目录、招生简章或学位授权名单可核实的学科代码 */
   disciplines: string[];
 }
 
