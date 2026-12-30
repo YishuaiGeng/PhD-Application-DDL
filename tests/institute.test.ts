@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import type { AdmissionWindow } from '../src/data/admissions.ts';
 import { schoolPath, schoolSummary, windowState } from '../src/lib/deadline.ts';
 import {
-  activeCount, batchOffers, compareBatches, jointPartnerOf, partnerOf, pickBatch, stateOfBatch, trimPartner, viaOf, visibleBatches, type PartnerBatch,
+  activeCount, batchOffers, compareBatches, jointPartnerOf, partnerOf, pickBatch, stateOfBatch, stateOfInstitute, trimPartner, viaOf, visibleBatches, type PartnerBatch,
 } from '../src/lib/institute.ts';
 import { searchSchool, windowsFor, type SearchSchool } from '../src/lib/major.ts';
 
@@ -80,6 +80,18 @@ test('机构数据：引用的高校都存在且不重复，日期可解析，�
   }
 });
 
+test('实验室的专项批次能对上合作高校，且没有遗漏的合作高校', () => {
+  const schools = read('admissions-2027.json').schools as Record<string, { windows: AdmissionWindow[]; departments: { windows: AdmissionWindow[] }[] }>;
+  for (const { slug, match, partners } of read('institutes.json')) {
+    if (!match.length) continue;
+    for (const [school, { windows, departments }] of Object.entries(schools)) {
+      const named = [...windows, ...departments.flatMap((department) => department.windows)]
+        .some(({ kind, label }) => !kind && match.some((word: string) => label.includes(word)));
+      if (named) assert.ok(partners.slugs.includes(school), `${slug} 缺少合作高校 ${school}`);
+    }
+  }
+});
+
 test('中关村学院冬令营 1 月 4 日 14:00 截止，共 31 所共建高校', () => {
   const [bza] = read('institutes.json');
   const [{ start, end }] = bza.windows;
@@ -111,6 +123,28 @@ test('专项有未截止的批次时不列已截止的，全部截止时只留�
   assert.deepEqual(labels(old, batch('春季批', { start: '2027-04-30', end: '2027-05-15' }), recent, batch('秋季批', { end: '2027-01-08' })), ['秋季批', '春季批']);
   assert.deepEqual(labels(old, recent), ['第二轮']);
   assert.deepEqual(labels(recent, batch('时间待定')), ['时间待定']);
+});
+
+test('多数合作高校没有收录时，不把机构标成已截止', () => {
+  const closed = [{ end: '2026-11-20' }];
+  assert.equal(stateOfInstitute(closed, { total: 12, missing: 11 }, now), 'undated');
+  assert.equal(stateOfInstitute(closed, { total: 5, missing: 1 }, now), 'closed');
+  assert.equal(stateOfInstitute(closed, { total: 0, missing: 0 }, now), 'closed');
+  assert.equal(stateOfInstitute([...closed, { end: '2027-01-08' }], { total: 12, missing: 11 }, now), 'open');
+  assert.equal(stateOfInstitute([], { total: 3, missing: 3 }, now), 'undated');
+});
+
+test('不同研究所的同名专项分开列，各自保留来源', () => {
+  const notice = (label: string, url: string) => window(label, { end: '2027-01-08', source: { title: '通知', url } });
+  const lab: SearchSchool = {
+    ...school,
+    windows: [notice('甲实验室联培专项', 'https://a.example.cn/'), notice('甲实验室联培专项', 'https://b.example.cn/')],
+    shared: [],
+    colleges: [{ name: '第一研究所', windows: [0] }, { name: '第二研究所', windows: [1] }],
+  };
+  assert.deepEqual(jointPartnerOf(lab, ['甲实验室']).batches.map(({ window: { source: { url } }, colleges }) => [url, colleges]), [
+    ['https://a.example.cn/', ['第一研究所']], ['https://b.example.cn/', ['第二研究所']],
+  ]);
 });
 
 test('没有收录批次的机构算时间未定，排在可报名之后', () => {

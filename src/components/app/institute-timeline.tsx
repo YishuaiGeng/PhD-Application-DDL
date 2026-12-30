@@ -86,7 +86,7 @@ function PartnerGroups({ partners, joint, now }: { partners: Partner[]; joint: b
                 ? (
                   <ul className="flex flex-col gap-3">
                     {shown.map(({ window, colleges, schoolWide }) => (
-                      <li key={`${window.label}${window.end}`}>
+                      <li key={`${window.label}${window.end}${colleges.join()}`}>
                         <WindowLine window={window} now={now} remarks={[scopeText({ departments: colleges, schoolWide }), ...(more > 0 ? [`另有 ${more} 个未截止批次，见院校页`] : [])]} />
                       </li>
                     ))}

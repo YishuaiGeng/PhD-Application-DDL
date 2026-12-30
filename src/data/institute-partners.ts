@@ -34,6 +34,8 @@ export interface InstituteEntry {
   fields: string[];
   summary: string;
   batches: InstituteBatch[];
+  /** 合作高校总数，以及其中还没有收录专项时间的数量。新型学院看自己的选拔，都记为 0 */
+  partners: { total: number; missing: number };
 }
 
 /** 机构列表和专业搜索提示共用的精简数据 */
@@ -43,4 +45,7 @@ export const instituteEntries = (now: number): InstituteEntry[] => institutes.ma
   fields: institute.fields,
   summary: institute.summary,
   batches: batchesOf(institute, now),
+  partners: institute.type === 'academy'
+    ? { total: 0, missing: 0 }
+    : { total: institute.partners.slugs.length, missing: partnersOf(institute, now).filter(({ batches }) => !batches.length).length },
 }));

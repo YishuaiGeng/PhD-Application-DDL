@@ -17,18 +17,19 @@ export interface Partner {
   batches: PartnerBatch[];
 }
 
-/** 名称和时间相同的批次合并为一个，备注和来源取相关学院的 */
+/** 名称和时间相同的批次合并为一个，备注和来源取相关学院的。bySource：来源不同时不合并 */
 function collect(
   school: SearchSchool,
   keep: (window: AdmissionWindow, colleges: string[]) => boolean,
   relatedWindows: ReadonlySet<AdmissionWindow> = new Set(),
   relatedColleges: ReadonlySet<string> = new Set(),
+  bySource = false,
 ): Partner {
   const merged = new Map<string, PartnerBatch>();
   school.windows.forEach((window, index) => {
     const colleges = school.colleges.filter(({ windows }) => windows.includes(index)).map(({ name }) => name);
     if (!keep(window, colleges)) return;
-    const key = [window.label, window.start, window.end, window.tentative, window.subjects].join('|');
+    const key = [window.label, window.start, window.end, window.tentative, window.subjects, bySource && window.source.url].join('|');
     const related = relatedWindows.has(window);
     const batch = merged.get(key) ?? { window, schoolWide: false, colleges: [], related };
     if (related && !batch.related) Object.assign(batch, { window, related });
@@ -65,7 +66,7 @@ export function partnerOf(school: SearchSchool, subjects: readonly Subject[]): P
 export function jointPartnerOf(school: SearchSchool, match: readonly string[]): Partner {
   const names = (text: string) => match.some((word) => text.includes(word));
   return collect(school, (window, colleges) =>
-    (names(window.label) || (colleges.length > 0 && colleges.every(names))) && Boolean(window.end || window.start || !window.label.includes('直博')));
+    (names(window.label) || (colleges.length > 0 && colleges.every(names))) && Boolean(window.end || window.start || !window.label.includes('直博')), undefined, undefined, true);
 }
 
 const isActive = (state: string) => state === 'open' || state === 'upcoming';
@@ -139,6 +140,12 @@ export const viaOf = ({ name }: Pick<DeadlineSchool, 'name'>, colleges: readonly
 /** 自设学科（如 08x001 人工智能）很少写进专项简章，按机构的学科判断；其余按专项招收的学科判断 */
 export const batchOffers = (batch: InstituteBatch, disciplines: readonly string[], subjects: string) =>
   subjects.split(',').some((id) => offersSubject(/x/.test(id) ? disciplines : batch.subjects ?? disciplines, id));
+
+/** 机构在列表中的状态。没有收录任何批次，或已收录的都截止、但多数合作高校还没有收录时，算“时间未定” */
+export function stateOfInstitute(batches: readonly Dated[], partners: { total: number; missing: number }, now: number) {
+  const [state] = batches.map((batch) => stateOfBatch(batch, now)).sort(compareStates);
+  return !state || (state === 'closed' && partners.missing * 2 > partners.total) ? 'undated' : state;
+}
 
 /** 没有收录任何批次的机构归入“时间未定” */
 export const stateOfBatch = (batch: Dated | undefined, now: number): Exclude<RowState, 'none'> => {
