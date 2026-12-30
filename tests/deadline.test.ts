@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
   audienceOf, bucketOf, compareDeadlines, countdown, daysLeft, DEFAULT_FILTERS, dueOf, elapsedPercent, formatEnd,
-  matchesDeadline, matchesSchool, offersSubject, regionsBySchoolCount, routesOf, schoolSummary, shortRegion, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
+  matchesDeadline, matchesSchool, offersSubject, regionsBySchoolCount, routesOf, schoolSummary, schoolTagFilters, shortRegion, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
 } from '../src/lib/deadline.ts';
 import { buildIcs } from '../src/lib/ics.ts';
 
@@ -126,6 +126,36 @@ test('地区、层次、类型各自匹配任一选项，三栏需同时满足',
   assert.equal(match({}, { ...filters, type: '综合类,医药类' }), false);
   assert.equal(match({}, { ...filters, region: '江苏省,上海市' }), false);
   assert.equal(match({}, { ...filters, rank: '10' }), false);
+});
+
+const moreTags = [
+  { label: '高校联盟', tags: ['E9', '两电一邮'] },
+  { label: '工科特色', tags: ['国防七子', '机械五虎'] },
+  { label: '艺术医药', tags: ['八大美院', '军地四医'] },
+];
+
+test('院校库附加标签同栏取并集，跨栏取交集，按生效栏数计数', () => {
+  const filters = schoolTagFilters(moreTags, 'E9,两电一邮,国防七子,机械五虎');
+  assert.equal(filters.activeCount, 2);
+  assert.equal(filters.matches(['E9', '国防七子']), true);
+  assert.equal(filters.matches(['机械五虎', '两电一邮']), true);
+  assert.equal(filters.matches(['E9', '两电一邮']), false);
+  assert.equal(filters.matches(['国防七子']), false);
+  assert.deepEqual(filters.rows[2].selected, []);
+});
+
+test('从单选链接追加多选，清空一栏保留其他栏，全部清空恢复不限', () => {
+  const initial = schoolTagFilters(moreTags, '两电一邮');
+  const combined = initial.withSelection('艺术医药', '八大美院,军地四医');
+  assert.equal(combined, '两电一邮,八大美院,军地四医');
+  const remaining = schoolTagFilters(moreTags, combined).withSelection('高校联盟', 'all');
+  const filters = schoolTagFilters(moreTags, remaining);
+  assert.equal(filters.activeCount, 1);
+  assert.equal(filters.matches(['八大美院']), true);
+  assert.equal(filters.matches(['军地四医']), true);
+  assert.equal(filters.matches(['两电一邮']), false);
+  assert.equal(filters.withSelection('艺术医药', 'all'), 'all');
+  assert.equal(schoolTagFilters(moreTags, 'all').matches([]), true);
 });
 
 test('地区按院校数降序去重，同数按中文名称排序', () => {

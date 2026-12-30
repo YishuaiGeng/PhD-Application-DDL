@@ -13,7 +13,7 @@ import type { SchoolRankings } from '@/data/school-rankings';
 import { useFollows } from '@/hooks/use-follows';
 import { useNow } from '@/hooks/use-now';
 import { useUrlFilters } from '@/hooks/use-url-filters';
-import { daysLeft, formatEnd, formatStart, matchesSchool, offersSubject, topLevel, windowState } from '@/lib/deadline';
+import { daysLeft, formatEnd, formatStart, matchesSchool, offersSubject, schoolTagFilters, topLevel, windowState } from '@/lib/deadline';
 import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
 import { FilterSelect, SubjectPicker } from './filters';
@@ -70,6 +70,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
   const filters = moreTags.some(({ tags }) => tags.includes(params.tag))
     ? { ...params, extraTag: params.tag, tag: 'all' }
     : params;
+  const tagFilters = schoolTagFilters(moreTags, filters.extraTag);
   const { isFollowed } = useFollows();
   const [page, setPage] = useState(1);
   const [selected, setSelected] = useState<string[]>([]);
@@ -87,7 +88,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
   const results = schools.filter((school) => (
     `${school.name} ${school.region} ${school.city ?? ''}`.toLowerCase().includes(query)
     && matchesSchool(school, { ...filters, rank: 'all' })
-    && (filters.extraTag === 'all' || school.tags.includes(filters.extraTag))
+    && tagFilters.matches(school.tags)
     && (filters.city === 'all' || school.city === filters.city)
     && offersSubject(school.disciplines, filters.subjects)
     && (filters.status === 'all' || registrationOf(school, now).state === filters.status)
@@ -102,7 +103,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
   const current = Math.min(page, pages);
   const compared = selected.flatMap((slug) => schools.find((school) => school.slug === slug) ?? []);
 
-  const extraFilters = (['city', 'status', 'review', 'extraTag'] as const).filter((key) => filters[key] !== 'all').length;
+  const extraFilters = tagFilters.activeCount + (['city', 'status', 'review'] as const).filter((key) => filters[key] !== 'all').length;
   const changed = extraFilters > 0 || [filters.region, filters.tag, filters.type].some((value) => value !== 'all') || Boolean(filters.q || filters.subjects || filters.followed);
 
   const update = (patch: Partial<typeof DEFAULTS>) => {
@@ -132,7 +133,16 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
         {showFilters && (
           <div className="flex flex-col gap-4 rounded-2xl bg-background-secondary-default p-4">
             <div className="flex flex-col gap-2.5">
-              {moreTags.map(({ label, tags }) => <FilterRow key={label} label={label} options={tags} value={filters.extraTag} onChange={(extraTag) => update({ extraTag })} />)}
+              {tagFilters.rows.map(({ label, tags, selected }) => (
+                <FilterRow
+                  key={label}
+                  label={label}
+                  multiple
+                  options={tags}
+                  value={selected.join(',') || 'all'}
+                  onChange={(value) => update({ extraTag: tagFilters.withSelection(label, value) })}
+                />
+              ))}
             </div>
             <div className="grid grid-cols-2 gap-3 lg:grid-cols-3">
             <FilterSelect label="城市" value={filters.city} options={cities} onChange={(city) => update({ city })} />

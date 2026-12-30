@@ -194,6 +194,22 @@ export function matchesSchool(school: Pick<DeadlineSchool, 'region' | 'rank' | '
     && (type === 'all' || type.split(',').includes(school.type));
 }
 
+/** 院校库的附加标签共用 extraTag 网址参数，按所属栏分别多选。 */
+export function schoolTagFilters(groups: readonly { label: string; tags: readonly string[] }[], extraTag: string) {
+  const chosen = new Set(extraTag.split(','));
+  const rows = groups.map(({ label, tags }) => ({ label, tags, selected: tags.filter((tag) => chosen.has(tag)) }));
+  const active = rows.filter(({ selected }) => selected.length > 0);
+  return {
+    rows,
+    activeCount: active.length,
+    matches: (tags: readonly string[]) => active.every(({ selected }) => selected.some((tag) => tags.includes(tag))),
+    withSelection(label: string, value: string) {
+      const next = value === 'all' ? [] : value.split(',');
+      return rows.flatMap((row) => row.label === label ? next : row.selected).join(',') || 'all';
+    },
+  };
+}
+
 export interface DeadlineFilters extends SchoolFilters {
   q: string;
   kind: string;
