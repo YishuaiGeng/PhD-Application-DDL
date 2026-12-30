@@ -1,7 +1,7 @@
 /** 联培机构的合作高校报名批次。纯函数，构建时与浏览器共用。 */
 import type { AdmissionWindow } from '../data/admissions.ts';
-import { endInstant, startInstant, type DeadlineSchool } from './deadline.ts';
-import { isSpecial, searchSchool, stateOf, type SearchSchool, type Subject } from './major.ts';
+import { endInstant, offersSubject, startInstant, type DeadlineSchool } from './deadline.ts';
+import { compareStates, isSpecial, searchSchool, stateOf, type RowState, type SearchSchool, type Subject } from './major.ts';
 
 export interface PartnerBatch {
   window: AdmissionWindow;
@@ -17,25 +17,23 @@ export interface Partner {
   batches: PartnerBatch[];
 }
 
-/** 专项另有报考条件，非全日制不能到机构全程培养，都不列入 */
-const isOrdinary = (window: AdmissionWindow) => !isSpecial(window) && !window.label.includes('非全日制');
-
 /** 名称和时间相同的批次合并为一个，备注和来源取相关学院的 */
-export function partnerOf(school: SearchSchool, subjects: readonly Subject[]): Partner {
-  const matched = searchSchool(school, subjects)?.colleges ?? [];
-  const relatedColleges = new Set(matched.map(({ name }) => name));
-  const relatedWindows = new Set(matched.flatMap(({ windows }) => windows.map(({ window }) => window)));
+function collect(
+  school: SearchSchool,
+  keep: (window: AdmissionWindow, colleges: string[]) => boolean,
+  relatedWindows: ReadonlySet<AdmissionWindow> = new Set(),
+  relatedColleges: ReadonlySet<string> = new Set(),
+): Partner {
   const merged = new Map<string, PartnerBatch>();
   school.windows.forEach((window, index) => {
-    if (!isOrdinary(window)) return;
-    const key = [window.label, window.start, window.end, window.tentative].join('|');
+    const colleges = school.colleges.filter(({ windows }) => windows.includes(index)).map(({ name }) => name);
+    if (!keep(window, colleges)) return;
+    const key = [window.label, window.start, window.end, window.tentative, window.subjects].join('|');
     const related = relatedWindows.has(window);
     const batch = merged.get(key) ?? { window, schoolWide: false, colleges: [], related };
     if (related && !batch.related) Object.assign(batch, { window, related });
     batch.schoolWide ||= school.shared.includes(index);
-    for (const { name, windows } of school.colleges) {
-      if (windows.includes(index) && !batch.colleges.includes(name)) batch.colleges.push(name);
-    }
+    batch.colleges = [...new Set([...batch.colleges, ...colleges])];
     merged.set(key, batch);
   });
   const batches = [...merged.values()].map((batch) => ({
@@ -44,6 +42,30 @@ export function partnerOf(school: SearchSchool, subjects: readonly Subject[]): P
   }));
   const { slug, name, region, rank, tags } = school;
   return { school: { slug, name, region, rank, tags }, batches };
+}
+
+/** 专项另有报考条件，非全日制不能到机构全程培养，都不列入 */
+const isOrdinary = (window: AdmissionWindow) => !isSpecial(window) && !window.label.includes('非全日制');
+
+/** 新型学院：没有专门的高校批次，考生报的是高校普通批次 */
+export function partnerOf(school: SearchSchool, subjects: readonly Subject[]): Partner {
+  const matched = searchSchool(school, subjects)?.colleges ?? [];
+  return collect(
+    school,
+    isOrdinary,
+    new Set(matched.flatMap(({ windows }) => windows.map(({ window }) => window))),
+    new Set(matched.map(({ name }) => name)),
+  );
+}
+
+/**
+ * 实验室等：只取名称或招生单位中写明本机构的专项，不看备注，避免把顺带提到的算进来。
+ * 直博在 10 月推免结束后不再报名，没有日期的不列。
+ */
+export function jointPartnerOf(school: SearchSchool, match: readonly string[]): Partner {
+  const names = (text: string) => match.some((word) => text.includes(word));
+  return collect(school, (window, colleges) =>
+    (names(window.label) || (colleges.length > 0 && colleges.every(names))) && Boolean(window.end || window.start || !window.label.includes('直博')));
 }
 
 const isActive = (state: string) => state === 'open' || state === 'upcoming';
@@ -73,9 +95,53 @@ export function pickBatch(batches: readonly PartnerBatch[], now: number): Partne
 export const activeCount = (batches: readonly PartnerBatch[], now: number) =>
   batches.filter(({ window }) => isActive(stateOf(window, now))).length;
 
+type Dated = Pick<AdmissionWindow, 'start' | 'end'>;
+
+/** 可报名的按截止、未开始的按开始由近到远，已截止的由新到旧 */
+export function compareBatches(a: Dated, b: Dated, now: number) {
+  const state = stateOf(a, now);
+  const at = ({ start, end }: Dated) => {
+    if (state === 'upcoming') return startInstant(start!);
+    if (!end) return 0;
+    return state === 'closed' ? -endInstant(end) : endInstant(end);
+  };
+  return compareStates(state, stateOf(b, now)) || at(a) - at(b);
+}
+
+/** 专项批次的显示顺序。还有未截止或时间未定的批次时，不列已截止的 */
+export function visibleBatches(batches: readonly PartnerBatch[], now: number): PartnerBatch[] {
+  const sorted = [...batches].sort((a, b) => compareBatches(a.window, b.window, now));
+  const pending = sorted.filter(({ window }) => stateOf(window, now) !== 'closed');
+  return pending.length ? pending : sorted.slice(0, 1);
+}
+
 /** 已截止的批次不会再开放，只留最近的一个，减少发给浏览器的数据 */
 export function trimPartner({ school, batches }: Partner, now: number): Partner {
   const closed = batches.filter(({ window }) => stateOf(window, now) === 'closed');
   const last = pickBatch(closed, now);
   return { school, batches: batches.filter((batch) => batch === last || !closed.includes(batch)) };
 }
+
+/** 机构列表和专业搜索提示用的报名批次 */
+export interface InstituteBatch extends Dated {
+  label: string;
+  tentative?: boolean;
+  /** 通过哪所高校、哪个院系报名，机构自己的选拔不填 */
+  via?: string;
+  /** 专项只招这些学科。省略时按机构的学科判断 */
+  subjects?: string[];
+}
+
+/** 国科大和多学院的高校要写明院系，否则考生不知道报哪里 */
+export const viaOf = ({ name }: Pick<DeadlineSchool, 'name'>, colleges: readonly string[]) =>
+  colleges.length === 1 && !colleges[0].startsWith(name) ? `${name} ${colleges[0]}` : colleges.length === 1 ? colleges[0] : name;
+
+/** 自设学科（如 08x001 人工智能）很少写进专项简章，按机构的学科判断；其余按专项招收的学科判断 */
+export const batchOffers = (batch: InstituteBatch, disciplines: readonly string[], subjects: string) =>
+  subjects.split(',').some((id) => offersSubject(/x/.test(id) ? disciplines : batch.subjects ?? disciplines, id));
+
+/** 没有收录任何批次的机构归入“时间未定” */
+export const stateOfBatch = (batch: Dated | undefined, now: number): Exclude<RowState, 'none'> => {
+  const state = batch ? stateOf(batch, now) : 'undated';
+  return state === 'none' ? 'undated' : state;
+};

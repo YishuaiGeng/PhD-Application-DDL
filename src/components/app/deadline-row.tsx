@@ -22,7 +22,7 @@ export const URGENCY_TEXT: Record<Urgency, string> = {
 };
 
 interface CountdownProps {
-  item: DeadlineItem;
+  item: Pick<DeadlineItem, 'kind' | 'start' | 'end'>;
   initialNow: number;
   large?: boolean;
 }

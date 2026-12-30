@@ -3,8 +3,10 @@ import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import type { AdmissionWindow } from '../src/data/admissions.ts';
 import { schoolPath, schoolSummary, windowState } from '../src/lib/deadline.ts';
-import { activeCount, partnerOf, pickBatch, trimPartner, type PartnerBatch } from '../src/lib/institute.ts';
-import type { SearchSchool } from '../src/lib/major.ts';
+import {
+  activeCount, batchOffers, compareBatches, jointPartnerOf, partnerOf, pickBatch, stateOfBatch, trimPartner, viaOf, visibleBatches, type PartnerBatch,
+} from '../src/lib/institute.ts';
+import { searchSchool, windowsFor, type SearchSchool } from '../src/lib/major.ts';
 
 const now = Date.parse('2026-12-30T12:00:00+08:00');
 const source = { title: '通知', url: 'https://example.edu.cn/' };
@@ -63,12 +65,18 @@ const read = (name: string) => JSON.parse(readFileSync(new URL(`../src/data/${na
 
 test('机构数据：引用的高校都存在且不重复，日期可解析，来源是 https', () => {
   const known = new Set(read('university-catalog.json').map(({ slug }: { slug: string }) => slug));
-  for (const { slug, partners, windows, source: { url } } of read('institutes.json')) {
-    assert.ok(!known.has(slug));
+  const slugs = new Set();
+  for (const { slug, type, match, partners, windows, sources } of read('institutes.json')) {
+    assert.ok(!known.has(slug) && !slugs.has(slug));
+    slugs.add(slug);
+    // 新型学院有自己的选拔时间，其他机构靠关键词关联高校专项
+    assert.equal(type === 'academy', windows.length > 0, slug);
+    assert.equal(type === 'academy', match.length === 0, slug);
     assert.equal(new Set(partners.slugs).size, partners.slugs.length);
     for (const partner of partners.slugs) assert.ok(known.has(partner), partner);
     for (const { start, end } of windows) assert.ok(Date.parse(start) < Date.parse(end));
-    assert.match(url, /^https:/);
+    assert.ok(sources.length > 0, slug);
+    for (const { url } of sources) assert.match(url, /^https:/);
   }
 });
 
@@ -78,6 +86,87 @@ test('中关村学院冬令营 1 月 4 日 14:00 截止，共 31 所共建高校
   assert.equal(bza.partners.slugs.length, 31);
   assert.equal(windowState(start, end, Date.parse('2027-01-04T13:59:59+08:00')), 'open');
   assert.equal(windowState(start, end, Date.parse('2027-01-04T14:00:00+08:00')), 'closed');
+});
+
+test('实验室只列写明本机构的专项，直博没有日期时不列', () => {
+  const lab: SearchSchool = {
+    ...school,
+    windows: [
+      window('学校统一报名', { end: '2027-01-10', note: '甲实验室专项另见通知' }),
+      window('甲实验室联培专项报名', { end: '2027-01-08' }),
+      window('甲实验室联培直博预报名'),
+      window('申请考核报名', { end: '2027-01-20' }),
+      window('乙实验室联培专项报名', { end: '2027-01-09' }),
+    ],
+    shared: [0, 1],
+    colleges: [{ name: '甲实验室联合培养专项', windows: [2, 3] }, { name: '文学院', windows: [4] }],
+  };
+  assert.deepEqual(jointPartnerOf(lab, ['甲实验室']).batches.map(({ window: { label } }) => label), ['甲实验室联培专项报名', '申请考核报名']);
+});
+
+test('专项有未截止的批次时不列已截止的，全部截止时只留最近一个', () => {
+  const labels = (...batches: PartnerBatch[]) => visibleBatches(batches, now).map(({ window: { label } }) => label);
+  const old = batch('首轮', { end: '2026-07-28' });
+  const recent = batch('第二轮', { end: '2026-11-30' });
+  assert.deepEqual(labels(old, batch('春季批', { start: '2027-04-30', end: '2027-05-15' }), recent, batch('秋季批', { end: '2027-01-08' })), ['秋季批', '春季批']);
+  assert.deepEqual(labels(old, recent), ['第二轮']);
+  assert.deepEqual(labels(recent, batch('时间待定')), ['时间待定']);
+});
+
+test('没有收录批次的机构算时间未定，排在可报名之后', () => {
+  assert.equal(stateOfBatch(undefined, now), 'undated');
+  assert.equal(stateOfBatch({ start: '2026-12-14' }, now), 'undated');
+  assert.ok(compareBatches({ end: '2027-01-04' }, { end: '2027-01-08' }, now) < 0);
+  assert.ok(compareBatches({ end: '2027-01-08' }, {}, now) < 0);
+  assert.ok(compareBatches({ end: '2026-12-28' }, { end: '2026-11-13' }, now) < 0);
+});
+
+test('专业搜索按专项实际招收的学科提示机构', () => {
+  const disciplines = ['0710', '0812', '08x001'];
+  const biology = { label: '联培专项', subjects: ['0710'] };
+  assert.equal(batchOffers(biology, disciplines, '0812'), false);
+  assert.equal(batchOffers(biology, disciplines, '0812,0710'), true);
+  assert.equal(batchOffers(biology, disciplines, 'g:07'), true);
+  assert.equal(batchOffers({ label: '联培专项' }, disciplines, '0812'), true);
+  assert.equal(batchOffers({ label: '联培专项', subjects: ['0812'] }, disciplines, '08x001'), true);
+});
+
+test('报名单位写明院系，院系名已含校名时不重复', () => {
+  assert.equal(viaOf({ name: '中国科学院大学' }, ['深圳先进技术研究院']), '中国科学院大学 深圳先进技术研究院');
+  assert.equal(viaOf({ name: '清华大学' }, ['清华大学深圳国际研究生院']), '清华大学深圳国际研究生院');
+  assert.equal(viaOf({ name: '中山大学' }, ['数学学院', '物理学院']), '中山大学');
+});
+
+test('学院只有专项时，仍显示学校的普通批次', () => {
+  const shared = window('学校统一报名', { end: '2027-01-08' });
+  const special = window('某实验室联培专项', { end: '2027-01-08' });
+  assert.deepEqual(windowsFor([special], [shared]).map(({ window: { label } }) => label), ['某实验室联培专项', '学校统一报名']);
+  assert.deepEqual(windowsFor([window('学院报名')], [shared]).map(({ window: { label } }) => label), ['学院报名']);
+});
+
+test('学校的普通批次适用于重点实验室，不适用于联培专项', () => {
+  const units: SearchSchool = {
+    ...school,
+    disciplines: ['0710'],
+    windows: [window('学校统一报名', { end: '2027-01-08' })],
+    shared: [0],
+    colleges: [{ name: '生物医药重点实验室', windows: [] }, { name: '某实验室生物联合培养专项', windows: [] }],
+  };
+  const { colleges } = searchSchool(units, [{ id: '0710', name: '生物学' }])!;
+  assert.deepEqual(colleges.map(({ windows }) => windows.length), [1, 0]);
+});
+
+test('限定学科的专项不会出现在其他学科的结果里', () => {
+  const limited: SearchSchool = {
+    ...school,
+    disciplines: ['0812', '0501'],
+    windows: [window('学校统一报名', { end: '2027-01-08' }), window('某实验室联培专项', { end: '2027-01-08', subjects: ['0812'] })],
+    shared: [0, 1],
+    colleges: [],
+  };
+  const found = (id: string, name: string) => searchSchool(limited, [{ id, name }])!.colleges[0].windows.map(({ window: { label } }) => label);
+  assert.deepEqual(found('0812', '计算机科学与技术'), ['学校统一报名', '某实验室联培专项']);
+  assert.deepEqual(found('0501', '中国语言文学'), ['学校统一报名']);
 });
 
 test('机构链接到自己的详情页', () => {

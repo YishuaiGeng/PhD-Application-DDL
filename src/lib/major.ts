@@ -1,6 +1,6 @@
 /** 按专业查学院报名时间的规则。纯函数，构建时与浏览器共用。 */
 import type { AdmissionDepartment, AdmissionWindow } from '../data/admissions.ts';
-import { audienceOf, endInstant, startInstant, type DeadlineSchool } from './deadline.ts';
+import { audienceOf, endInstant, offersSubject, startInstant, type DeadlineSchool } from './deadline.ts';
 
 export type MajorDegree = 'academic' | 'professional';
 export type WindowDegree = MajorDegree | 'both' | 'unknown';
@@ -49,7 +49,7 @@ export interface AppliedWindow {
   scope: 'college' | 'school';
 }
 
-/** 某学院某专业适用的批次。学院没有报名批次时使用校级批次 */
+/** 某学院某专业适用的批次。学院没有普通批次时使用校级批次，学院自己的专项仍然保留 */
 export function windowsFor(
   college: readonly AdmissionWindow[],
   school: readonly AdmissionWindow[],
@@ -58,7 +58,10 @@ export function windowsFor(
 ): AppliedWindow[] {
   const own = registrationWindows(college);
   const shared = registrationWindows(school);
-  return (own.length ? own : shared)
+  const applied = own.some((window) => !isSpecial(window))
+    ? own
+    : [...own, ...shared.filter((window) => !own.some((other) => sameWindow(other, window)))];
+  return applied
     .filter((window) => !degree || degreeApplies(degreeOfWindow(window), degree))
     .map((window) => ({ window, scope: shared.some((other) => sameWindow(other, window)) ? 'school' : 'college' }));
 }
@@ -193,13 +196,16 @@ export function degreeOfSubjects(subjects: readonly Subject[]): MajorDegree | un
 }
 
 export function searchSchool(school: SearchSchool, subjects: readonly Subject[]): SchoolResult | undefined {
-  const at = (indexes: readonly number[]) => indexes.map((index) => school.windows[index]);
+  const at = (indexes: readonly number[]) => indexes.map((index) => school.windows[index])
+    .filter(({ subjects: limit }) => !limit || subjects.some(({ id }) => offersSubject(limit, id)));
   const shared = at(school.shared);
+  // 有的“学院”本身就是联培专项，普通批次对它不适用。重点实验室等是普通招生单位，不在此列
+  const sharedFor = (college: string) => (/联培|联合培养|专项/.test(college) ? [] : shared);
   const listed = school.colleges.flatMap(({ name, majors = [], source, windows }) => {
     const matched = majors.filter((major) => subjects.some((subject) => matchesSubject(subject, major)));
     return (['academic', 'professional'] as const).flatMap((degree) => {
       const own = matched.filter(([code]) => degreeOfMajor(code) === degree);
-      return own.length ? [{ name, majors: own, degree, source, windows: windowsFor(at(windows), shared, degree) }] : [];
+      return own.length ? [{ name, majors: own, degree, source, windows: windowsFor(at(windows), sharedFor(name), degree) }] : [];
     });
   });
   if (listed.length) return { school, basis: 'catalog', colleges: listed };
@@ -209,7 +215,7 @@ export function searchSchool(school: SearchSchool, subjects: readonly Subject[])
   const degree = degreeOfSubjects(offered);
   const similar = school.colleges
     .filter(({ name, majors }) => !majors && offered.some((subject) => resemblesCollege(subject, name)))
-    .map(({ name, windows }) => ({ name, majors: [], degree, windows: windowsFor(at(windows), shared, degree) }));
+    .map(({ name, windows }) => ({ name, majors: [], degree, windows: windowsFor(at(windows), sharedFor(name), degree) }));
   if (similar.length) return { school, basis: 'name', colleges: similar };
   return { school, basis: 'school', colleges: [{ name: '', majors: [], degree, windows: windowsFor([], shared, degree) }] };
 }

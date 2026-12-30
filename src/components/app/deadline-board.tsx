@@ -6,6 +6,7 @@ import { SearchField } from '@/components/base/search-field/search-field';
 import { SegmentedControl, SegmentedControlItem } from '@/components/base/segmented-control/segmented-control';
 import { Switch } from '@/components/base/switch/switch';
 import type { SubjectOption } from '@/data/deadlines';
+import type { InstituteEntry } from '@/data/institute-partners';
 import { useFollows } from '@/hooks/use-follows';
 import { useNow } from '@/hooks/use-now';
 import { useUrlFilters } from '@/hooks/use-url-filters';
@@ -38,10 +39,11 @@ interface Props {
   /** JSON 字符串，体积比 Astro 逐字段序列化小得多 */
   data: string;
   subjects: SubjectOption[];
+  institutes: InstituteEntry[];
   initialNow: number;
 }
 
-export function DeadlineBoard({ data, subjects, initialNow }: Props) {
+export function DeadlineBoard({ data, subjects, institutes, initialNow }: Props) {
   const { items, schools } = useMemo(() => {
     const parsed = JSON.parse(data) as { items: DeadlineItem[]; schools: DeadlineSchool[] };
     return { items: parsed.items, schools: new Map(parsed.schools.map((school) => [school.slug, school])) };
@@ -113,7 +115,7 @@ export function DeadlineBoard({ data, subjects, initialNow }: Props) {
     return (
       <Providers>
         {picker}
-        <InstituteHint subjects={filters.subjects} items={items} schools={schools} now={now} />
+        <InstituteHint subjects={filters.subjects} entries={institutes} now={now} />
         <MajorResults subjects={chosen} filters={filters} now={now} isFollowed={isFollowed} onChange={set} onReset={() => { reset(); setPage(1); }} />
       </Providers>
     );

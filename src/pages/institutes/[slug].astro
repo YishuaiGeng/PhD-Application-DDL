@@ -16,10 +16,10 @@ import { withBase } from '@/lib/url';
 export const getStaticPaths = () => institutes.map((institute) => ({ params: { slug: institute.slug }, props: { institute } }));
 
 const { institute } = Astro.props as { institute: Institute };
-const { slug, name, type, city, summary, officialUrl, applyUrl, enrollment, warning, source, partners, details, checkedOn } = institute;
+const { slug, name, type, city, summary, officialUrl, applyUrl, enrollment, warning, sources, partners, details, checkedOn } = institute;
 const facts = [{ label: '学籍与证书', items: [enrollment] }, ...details];
 ---
-<BaseLayout title={`${name} ${SITE.year} 年博士选拔`} active="institutes" description={`${name}：${summary}。选拔时间、报名入口和${partners.label}的报名时间`}>
+<BaseLayout title={`${name} ${SITE.year} 年博士${type === 'academy' ? '选拔' : '联培招生'}`} active="institutes" description={`${name}：${summary}。${partners.label}的报名时间、报考须知和官方通知`}>
   <nav aria-label="面包屑" class="text-body-2-regular text-text-secondary">
     <a href={withBase('/institutes')} class="hover:underline">联培机构</a> / <span aria-current="page">{name}</span>
   </nav>
@@ -31,18 +31,20 @@ const facts = [{ label: '学籍与证书', items: [enrollment] }, ...details];
     </div>
     <div class="flex flex-wrap gap-2">
       <FollowButton client:load slug={slug} name={name} noun="机构" />
-      <ButtonLink href={officialUrl} target="_blank" rel="noopener noreferrer" variant="secondary" trailingIcon={RiExternalLinkLine}>机构网站</ButtonLink>
+      {officialUrl && <ButtonLink href={officialUrl} target="_blank" rel="noopener noreferrer" variant="secondary" trailingIcon={RiExternalLinkLine}>机构网站</ButtonLink>}
     </div>
   </header>
 
   <InstituteTimeline
     client:load
     school={instituteSchools.find((school) => school.slug === slug)!}
+    selects={type === 'academy'}
     items={deadlinesOf(slug)}
     applyUrl={applyUrl}
     warning={warning}
     partnerLabel={partners.label}
     partners={partnersOf(institute, buildNow)}
+    complete={partners.complete}
     checkedOn={dataCheckedOn}
     initialNow={buildNow}
   />
@@ -58,7 +60,12 @@ const facts = [{ label: '学籍与证书', items: [enrollment] }, ...details];
       ))}
     </dl>
     <p class="border-t border-separator-border px-4 py-4 text-body-2-regular text-text-secondary sm:px-6">
-      以上内容摘自<a href={source.url} target="_blank" rel="noopener noreferrer" class="text-link">《{source.title}》</a>{source.publishedAt && `（${source.publishedAt} 发布）`}，{checkedOn} 核对。报名前请看原文。
+      以上内容摘自下列官方页面，{checkedOn} 核对。报名前请看原文。
     </p>
+    <ul class="flex flex-col gap-1.5 px-4 pb-4 text-body-2-regular text-text-secondary sm:px-6">
+      {sources.map(({ title, url, publishedAt }) => (
+        <li><a href={url} target="_blank" rel="noopener noreferrer" class="text-link">{title}</a>{publishedAt && ` · ${publishedAt} 发布`}</li>
+      ))}
+    </ul>
   </section>
 </BaseLayout>

@@ -1,19 +1,16 @@
 ---
 import { InstituteList } from '@/components/app/institute-list';
-import { deadlinesOf } from '@/data/deadlines';
-import { institutes, instituteSchools, INSTITUTE_TYPE } from '@/data/institutes';
+import { instituteEntries } from '@/data/institute-partners';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { buildNow } from '@/lib/clock';
 
-const entries = institutes.map(({ slug, type, summary }, index) => ({
-  school: instituteSchools[index], typeLabel: INSTITUTE_TYPE[type], summary, items: deadlinesOf(slug),
-}));
+const entries = instituteEntries(buildNow);
 ---
-<BaseLayout title="博士联培机构" active="institutes" description="新型学院和联培实验室的选拔时间、报名入口和合作高校">
+<BaseLayout title="博士联培机构" active="institutes" description="新型学院、实验室和研究院的博士联培报名时间与合作高校">
   <header class="flex flex-col gap-2">
     <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">联培机构</h1>
-    <p class="text-body-regular text-text-secondary">与高校联合培养博士的学院和实验室，学籍在合作高校。入选机构不等于录取，还要通过高校的考核。</p>
+    <p class="text-body-regular text-text-secondary">与高校联合培养博士的学院、实验室和研究院。新型学院自己办选拔营，入选后仍需高校录取；其余机构直接报合作高校的联培专项。</p>
   </header>
   <InstituteList client:load entries={entries} initialNow={buildNow} />
-  <p class="text-body-2-regular text-text-secondary">目前收录 {institutes.length} 家，其他机构核实官方通知后陆续加入。</p>
+  <p class="text-body-2-regular text-text-secondary">只收录查到官方招生通知的机构，之江、紫金山、临港等实验室尚未查到 2027 级联培通知。</p>
 </BaseLayout>

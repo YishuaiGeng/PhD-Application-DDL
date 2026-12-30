@@ -15,6 +15,8 @@ export interface AdmissionWindow {
   degree?: 'academic' | 'professional' | 'both';
   /** 联培、骨干计划等有特殊条件的专项，默认由名称识别 */
   special?: boolean;
+  /** 专项只招这些学科（四位代码）。省略表示通知未限定 */
+  subjects?: string[];
   start?: string;
   end?: string;
   note?: string;

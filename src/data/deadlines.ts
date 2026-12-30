@@ -12,6 +12,7 @@ import {
   audienceOf, endInstant, routesOf, startInstant, windowState,
   type DeadlineItem, type DeadlineSchool,
 } from '@/lib/deadline';
+import { isSpecial } from '@/lib/major';
 
 /** 截止后仍保留的天数，方便核对刚错过的批次 */
 const KEEP_CLOSED_DAYS = 14;
@@ -94,10 +95,11 @@ export function currentDeadlinesOf(slug: string, now: number): DeadlineItem[] {
 export const currentDeadlines = (now: number) =>
   [...universities, ...institutes].flatMap(({ slug }) => currentDeadlinesOf(slug, now));
 
-/** 院校列表展示的报名批次：国内考生最近的进行中批次，其次即将开始，最后是刚结束的 */
+/** 院校列表展示的报名批次：国内考生最近的进行中批次，其次即将开始，最后是刚结束的。联培等专项不代表学校的报名状态，只有专项时才使用 */
 export function keyRegistrationOf(slug: string, now: number): DeadlineItem | undefined {
-  const items = deadlinesOf(slug)
-    .filter(({ kind, audience, tentative }) => kind === 'registration' && audience === 'domestic' && !tentative);
+  const registrations = deadlinesOf(slug).filter(({ kind, audience }) => kind === 'registration' && audience === 'domestic');
+  const ordinary = registrations.filter((item) => !isSpecial(item));
+  const items = (ordinary.length ? ordinary : registrations).filter(({ tentative }) => !tentative);
   const upcoming = items
     .filter(({ start, end }) => windowState(start, end, now) === 'upcoming')
     .sort((a, b) => startInstant(a.start!) - startInstant(b.start!));
