@@ -79,7 +79,7 @@ export function SupervisorEntry({ post, school, list, sample, today, saved, togg
     </div>
   );
   return (
-    <li className={cx('flex min-w-0 flex-col gap-3 p-4 sm:p-5', list ? 'lg:grid lg:grid-cols-12 lg:items-center' : panel)}>
+    <li className={cx('flex min-w-0 flex-col p-4 sm:p-5', list ? 'gap-3 lg:grid lg:grid-cols-12 lg:items-center' : [panel, 'gap-2'])}>
       <div className={cx('flex min-w-0 items-center justify-between gap-2', list && 'lg:col-span-4')}>
         {initials}
         <Button
@@ -99,16 +99,16 @@ export function SupervisorEntry({ post, school, list, sample, today, saved, togg
           <p className="line-clamp-2 text-body-regular break-words text-text-secondary">{post.description}</p>
         </div>
       )}
-      <div className={cx('flex items-center gap-2', list ? 'lg:col-span-5' : 'mt-auto border-t border-separator-border pt-3')}>
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="inline-flex items-center gap-1 text-body-2-regular text-text-secondary tabular-nums">
-            <RiCalendarLine aria-hidden className="size-4" />
-            <time dateTime={post.deadline}>{post.deadline}</time> 截止
+      <div className={cx('@container flex items-start gap-1', list ? 'lg:col-span-5' : 'mt-auto border-t border-separator-border pt-2')}>
+        <div className="flex flex-wrap items-center gap-1 @2xs:gap-2">
+          <span className="inline-flex min-h-8 items-center gap-1 text-caption-1-regular whitespace-nowrap text-text-secondary tabular-nums @2xs:text-body-2-regular">
+            <RiCalendarLine aria-hidden className="hidden size-4 @2xs:block" />
+            <time dateTime={post.deadline}>{post.deadline}</time>{days !== 0 && '截止'}
           </span>
           {days <= 7 && <Chip variant="caption" color={days <= 3 ? 'rose' : 'orange'}>{days === 0 ? '今天截止' : `剩 ${days} 天`}</Chip>}
         </div>
         <ModalTrigger>
-          <Button size="small" variant="secondary" className="ms-auto" aria-label={`查看${post.advisor_name}的招生详情`}>查看详情</Button>
+          <Button size="small" variant="secondary" className="ms-auto shrink-0 px-1 @2xs:px-2" aria-label={`查看${post.advisor_name}的招生详情`}>查看详情</Button>
           <Modal size="lg">
             <ModalHeader title={<AdvisorName name={post.advisor_name} href={source} />} closeLabel="关闭" />
             <ModalBody>
