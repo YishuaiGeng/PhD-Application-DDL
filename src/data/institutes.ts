@@ -6,6 +6,10 @@ import type { DeadlineSchool } from '@/lib/deadline';
 export interface Institute {
   slug: string;
   name: string;
+  /** 官方标志，只截取图形部分。没有可靠来源时不填，页面显示通用图标 */
+  logoUrl?: string;
+  /** 标志取自哪里，更新时核对用 */
+  logoSource?: string;
   /** academy：自行选拔，再由合作高校录取。其余类型直接报合作高校的联培专项 */
   type: 'academy' | 'lab' | 'research' | 'university';
   region: string;
@@ -47,6 +51,6 @@ export const windowsOfInstitute = ({ windows, sources: [source] }: Institute): A
   windows.map((window) => ({ source, ...window }));
 
 /** 与院校结构一致，截止日期列表、日历和命令面板可以直接使用 */
-export const instituteSchools: DeadlineSchool[] = institutes.map(({ slug, name, region, city, subjects }) => ({
-  slug, name, region, city, disciplines: subjects, tags: [], type: '', institute: true,
+export const instituteSchools: DeadlineSchool[] = institutes.map(({ slug, name, region, city, subjects, logoUrl }) => ({
+  slug, name, region, city, disciplines: subjects, tags: [], type: '', institute: true, noLogo: !logoUrl,
 }));

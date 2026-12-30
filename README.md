@@ -108,7 +108,7 @@ tests/                         # 单元测试
 
 1. 新增院校：在 `university-catalog.json` 中加一条记录，校徽放入 `public/college-logos/`；
 2. 更新招生时间：在 `admissions-2027.json` 对应院校的 `windows` 或 `departments` 中填写，每条都要有官方来源链接；
-3. 新增联培机构：在 `institutes.json` 中加一条记录，`slug` 不能与院校重复。没有官方通知的机构不收录，合作高校名单不完整时 `complete` 填 `false`。实验室的联培专项写在合作高校的 `admissions-2027.json` 里，批次名称须含机构名，通知限定专业时用 `subjects` 填四位学科代码；
+3. 新增联培机构：在 `institutes.json` 中加一条记录，`slug` 不能与院校重复。标志从官方网站取得，只截取图形部分放入 `public/institute-logos/`，并填写 `logoUrl` 和 `logoSource`；找不到可靠来源时不填；没有官方通知的机构不收录，合作高校名单不完整时 `complete` 填 `false`。实验室的联培专项写在合作高校的 `admissions-2027.json` 里，批次名称须含机构名，通知限定专业时用 `subjects` 填四位学科代码；
 4. 完成一轮核验后，更新 `docs/admissions-2027-audit.json` 的 `checkedOn`，页面上的“数据核验至”读取该日期；
 5. 运行 `pnpm test && pnpm build`。
 

@@ -95,7 +95,7 @@ export function DeadlineRow({ item, school, now, onOpen, hideSchool = false, sho
     <li className={cx('group/row relative py-4 transition-colors duration-150 hover:bg-background-primary-hover', hideSchool ? SCHOOL_ROW_GRID : ROW_GRID)}>
       {!hideSchool && (
         <div className="order-1 flex min-w-0 items-center gap-3 lg:order-none">
-          <SchoolLogo slug={school.slug} institute={school.institute} className="size-10" />
+          <SchoolLogo slug={school.slug} noLogo={school.noLogo} className="size-10" />
           <div className="min-w-0">
             <a
               href={withBase(schoolPath(school))}

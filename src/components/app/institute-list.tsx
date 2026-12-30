@@ -60,7 +60,7 @@ export function InstituteList({ entries, initialNow }: { entries: InstituteEntry
                 {group.map(({ school, typeLabel, summary, next, more, partners }) => (
                   <li key={school.slug} className="relative grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-3 px-4 py-4 transition-colors duration-150 hover:bg-background-primary-hover sm:px-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_9.5rem_1.25rem] lg:gap-x-6">
                     <div className="flex min-w-0 items-center gap-3 max-lg:col-span-2">
-                      <SchoolLogo institute slug={school.slug} className="size-10" />
+                      <SchoolLogo slug={school.slug} noLogo={school.noLogo} className="size-10" />
                       <div className="min-w-0">
                         <h3 className="flex flex-wrap items-center gap-2">
                           <a href={withBase(schoolPath(school))} className="text-headline-semibold text-text-primary outline-none after:absolute after:inset-0 focus-visible:after:ring-2 focus-visible:after:ring-inset focus-visible:after:ring-border-focus-ring">{school.name}</a>

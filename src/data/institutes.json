@@ -2,6 +2,8 @@
   {
     "slug": "bza",
     "name": "北京中关村学院",
+    "logoUrl": "/institute-logos/bza.png",
+    "logoSource": "https://www.bza.edu.cn/adminapi/public/default/logo.png",
     "type": "academy",
     "region": "北京市",
     "city": "北京市",
@@ -150,6 +152,8 @@
   {
     "slug": "sii",
     "name": "上海创智学院",
+    "logoUrl": "/institute-logos/sii.png",
+    "logoSource": "https://www.sii.edu.cn/_upload/tpl/00/09/9/template9/images/logo.svg",
     "type": "academy",
     "region": "上海市",
     "city": "上海市",
@@ -312,6 +316,8 @@
   {
     "slug": "slai",
     "name": "深圳河套学院",
+    "logoUrl": "/institute-logos/slai.png",
+    "logoSource": "https://www.slai.edu.cn/sites/default/files/LOGO-05.png",
     "type": "academy",
     "region": "广东省",
     "city": "深圳市",
@@ -475,6 +481,8 @@
   {
     "slug": "pcl",
     "name": "鹏城国家实验室",
+    "logoUrl": "/institute-logos/pcl.png",
+    "logoSource": "https://www.pcl.ac.cn/attachment/core/2022_11/18_09/4a16785fa2699e0d.png",
     "type": "lab",
     "region": "广东省",
     "city": "深圳市",
@@ -566,6 +574,8 @@
   {
     "slug": "szlab",
     "name": "苏州国家实验室",
+    "logoUrl": "/institute-logos/szlab.png",
+    "logoSource": "https://omo-oss-image.thefastimg.com/portal-saas/new2024030117341408467/cms/image/3f70f54a-72e9-4c30-b62a-c509af989128.png_1920xaf.png",
     "type": "lab",
     "region": "江苏省",
     "city": "苏州市",
@@ -650,6 +660,8 @@
   {
     "slug": "gzlab",
     "name": "广州国家实验室",
+    "logoUrl": "/institute-logos/gzlab.png",
+    "logoSource": "https://www.gzlab.ac.cn/vancheerfile/images/2025/5/20250520162326032.png",
     "type": "lab",
     "region": "广东省",
     "city": "广州市",
@@ -733,6 +745,8 @@
   {
     "slug": "yzwlab",
     "name": "崖州湾国家实验室",
+    "logoUrl": "/institute-logos/yzwlab.png",
+    "logoSource": "https://yzwgjsys.iguopin.com/job",
     "type": "lab",
     "region": "海南省",
     "city": "三亚市",
@@ -815,6 +829,8 @@
   {
     "slug": "qiyuan",
     "name": "启元实验室",
+    "logoUrl": "/institute-logos/qiyuan.png",
+    "logoSource": "https://portal-oss.zhiye.com/607793/image/ddc3e99b-eb3c-4e38-8093-562956fd2394.png",
     "type": "lab",
     "region": "北京市",
     "city": "北京市",
@@ -892,6 +908,8 @@
   {
     "slug": "qianyuan",
     "name": "乾元国家实验室",
+    "logoUrl": "/institute-logos/qianyuan.png",
+    "logoSource": "https://wecruit-cdn.hotjob.cn/files/oline/qianyuanlab/2df30bbf-aea7-4bd4-9865-1adcb0f29f83.png",
     "type": "lab",
     "region": "浙江省",
     "city": "杭州市",
@@ -1033,6 +1051,8 @@
   {
     "slug": "cpl",
     "name": "昌平实验室",
+    "logoUrl": "/institute-logos/cpl.png",
+    "logoSource": "https://www.cpl.ac.cn/favicon.ico",
     "type": "lab",
     "region": "北京市",
     "city": "北京市",
@@ -1099,6 +1119,8 @@
   {
     "slug": "hrl",
     "name": "怀柔实验室",
+    "logoUrl": "/institute-logos/hrl.png",
+    "logoSource": "https://www.hrl.ac.cn/upload/2026-08/178711212088872700.png",
     "type": "lab",
     "region": "北京市",
     "city": "北京市",
@@ -1211,6 +1233,8 @@
   {
     "slug": "shlab",
     "name": "上海人工智能实验室",
+    "logoUrl": "/institute-logos/shlab.png",
+    "logoSource": "https://www.shlab.org.cn/static/asset/2025/imgs/logo.webp",
     "type": "lab",
     "region": "上海市",
     "city": "上海市",
@@ -1300,6 +1324,8 @@
   {
     "slug": "lam",
     "name": "辽宁材料实验室",
+    "logoUrl": "/institute-logos/lam.png",
+    "logoSource": "https://www.lam.ln.cn/uiFramework/commonResource/image/2026082410245412152.jpg",
     "type": "lab",
     "region": "辽宁省",
     "city": "沈阳市",
@@ -1370,6 +1396,8 @@
   {
     "slug": "smart",
     "name": "深圳医学科学院",
+    "logoUrl": "/institute-logos/smart.png",
+    "logoSource": "https://smart.org.cn/favicon.ico",
     "type": "research",
     "region": "广东省",
     "city": "深圳市",
@@ -1431,6 +1459,8 @@
   {
     "slug": "cibr",
     "name": "北京脑科学与类脑研究所",
+    "logoUrl": "/institute-logos/cibr.png",
+    "logoSource": "https://cibr.ac.cn/logo.svg",
     "type": "research",
     "region": "北京市",
     "city": "北京市",
@@ -1493,6 +1523,8 @@
   {
     "slug": "bigai",
     "name": "北京通用人工智能研究院",
+    "logoUrl": "/institute-logos/bigai.png",
+    "logoSource": "https://www.bigai.ai/wp-content/uploads/2022/10/cropped-80x80-1-192x192.png",
     "type": "research",
     "region": "北京市",
     "city": "北京市",
@@ -1562,6 +1594,8 @@
   {
     "slug": "sqz",
     "name": "上海期智研究院",
+    "logoUrl": "/institute-logos/sqz.png",
+    "logoSource": "https://www.sqz.ac.cn/Public/Uploads/uploadfile/images/20211102/qizhilogo1.svg",
     "type": "research",
     "region": "上海市",
     "city": "上海市",
@@ -1634,6 +1668,8 @@
   {
     "slug": "tias",
     "name": "浙江钱塘高等研究院",
+    "logoUrl": "/institute-logos/tias.png",
+    "logoSource": "https://www.tias.ac.cn/favicon.ico",
     "type": "research",
     "region": "浙江省",
     "city": "杭州市",
@@ -1704,6 +1740,8 @@
   {
     "slug": "eitech",
     "name": "宁波东方理工大学",
+    "logoUrl": "/institute-logos/eitech.png",
+    "logoSource": "https://www.eitech.edu.cn/_upload/tpl/00/31/49/template49/favicon.ico",
     "type": "university",
     "region": "浙江省",
     "city": "宁波市",
@@ -1776,6 +1814,8 @@
   {
     "slug": "gbu",
     "name": "大湾区大学",
+    "logoUrl": "/institute-logos/gbu.png",
+    "logoSource": "https://www.gbu.edu.cn/Uploads/Picture/2026/05/20/s6a0d4d67ef57a_compress.png",
     "type": "university",
     "region": "广东省",
     "city": "东莞市",
@@ -1835,6 +1875,8 @@
   {
     "slug": "hfnl",
     "name": "合肥国家实验室",
+    "logoUrl": "/institute-logos/hfnl.png",
+    "logoSource": "https://www.hfnl.cn/favicon.ico",
     "type": "lab",
     "region": "安徽省",
     "city": "合肥市",
@@ -1906,6 +1948,8 @@
   {
     "slug": "zjlab",
     "name": "张江实验室",
+    "logoUrl": "/institute-logos/zjlab.png",
+    "logoSource": "https://www.zjlab.ac.cn/resources/zjlabgw/images/zjgw-favicon.png",
     "type": "lab",
     "region": "上海市",
     "city": "上海市",
@@ -1985,6 +2029,8 @@
   {
     "slug": "suat",
     "name": "深圳理工大学",
+    "logoUrl": "/institute-logos/suat.png",
+    "logoSource": "https://www.suat-sz.edu.cn/images/logo0605.png",
     "type": "university",
     "region": "广东省",
     "city": "深圳市",

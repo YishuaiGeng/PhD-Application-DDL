@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import type { AdmissionWindow } from '../src/data/admissions.ts';
 import { schoolPath, schoolSummary, windowState } from '../src/lib/deadline.ts';
@@ -78,6 +78,16 @@ test('机构数据：引用的高校都存在且不重复，日期可解析，�
     assert.ok(sources.length > 0, slug);
     for (const { url } of sources) assert.match(url, /^https:/);
   }
+});
+
+test('机构标志：文件都存在、写明来源，且没有多余的文件', () => {
+  const logos = read('institutes.json').filter(({ logoUrl }: { logoUrl?: string }) => logoUrl);
+  for (const { slug, logoUrl, logoSource } of logos) {
+    assert.equal(logoUrl, `/institute-logos/${slug}.png`);
+    assert.ok(existsSync(new URL(`../public${logoUrl}`, import.meta.url)), slug);
+    assert.match(logoSource, /^https:/);
+  }
+  assert.equal(readdirSync(new URL('../public/institute-logos/', import.meta.url)).length, logos.length);
 });
 
 test('实验室的专项批次能对上合作高校，且没有遗漏的合作高校', () => {

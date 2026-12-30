@@ -5,6 +5,7 @@ import type { InstituteEntry } from '@/data/institute-partners';
 import { daysLeft, formatEnd, schoolPath } from '@/lib/deadline';
 import { batchOffers, compareBatches, stateOfBatch } from '@/lib/institute';
 import { withBase } from '@/lib/url';
+import { SchoolLogo } from './school-logo';
 import { quietButton } from './styles';
 
 const PREVIEW = 2;
@@ -43,6 +44,7 @@ export function InstituteHint({ subjects, entries, now }: Props) {
           return (
             <li key={school.slug}>
               <a href={withBase(schoolPath(school))} className="flex items-center gap-3 rounded-xl px-2 py-1.5 outline-none transition-colors duration-150 hover:bg-background-secondary-hover focus-visible:ring-2 focus-visible:ring-border-focus-ring">
+                <SchoolLogo slug={school.slug} noLogo={school.noLogo} className="size-7" />
                 <span className="min-w-0 flex-1 sm:flex sm:items-baseline sm:gap-3">
                   <span className="block shrink-0 text-body-medium text-text-primary">{school.name}</span>
                   <span className="block min-w-0 text-body-2-regular text-text-secondary">{next.via ? `报考 ${next.via}` : `${next.label}，入选后仍需高校录取`}</span>

@@ -39,6 +39,8 @@ export interface DeadlineSchool {
   type: string;
   /** 联培机构，详情页不在院校库 */
   institute?: boolean;
+  /** 没有取得官方标志 */
+  noLogo?: boolean;
 }
 
 export const schoolPath = ({ slug, institute }: Pick<DeadlineSchool, 'slug' | 'institute'>) =>

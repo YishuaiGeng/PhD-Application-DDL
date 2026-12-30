@@ -16,7 +16,7 @@ import { withBase } from '@/lib/url';
 export const getStaticPaths = () => institutes.map((institute) => ({ params: { slug: institute.slug }, props: { institute } }));
 
 const { institute } = Astro.props as { institute: Institute };
-const { slug, name, type, city, summary, officialUrl, applyUrl, enrollment, warning, sources, partners, details, checkedOn } = institute;
+const { slug, name, logoUrl, type, city, summary, officialUrl, applyUrl, enrollment, warning, sources, partners, details, checkedOn } = institute;
 const facts = [{ label: '学籍与证书', items: [enrollment] }, ...details];
 ---
 <BaseLayout title={`${name} ${SITE.year} 年博士${type === 'academy' ? '选拔' : '联培招生'}`} active="institutes" description={`${name}：${summary}。${partners.label}的报名时间、报考须知和官方通知`}>
@@ -24,7 +24,7 @@ const facts = [{ label: '学籍与证书', items: [enrollment] }, ...details];
     <a href={withBase('/institutes')} class="hover:underline">联培机构</a> / <span aria-current="page">{name}</span>
   </nav>
   <header class="flex flex-wrap items-center gap-4">
-    <SchoolLogo institute slug={slug} className="size-14" />
+    <SchoolLogo slug={slug} noLogo={!logoUrl} className="size-14" />
     <div class="min-w-0 flex-1 basis-56">
       <h1 class="flex flex-wrap items-center gap-2 text-title-1-semibold text-text-primary sm:text-display-4-semibold">{name}<Chip variant="caption" color="soft">{INSTITUTE_TYPE[type]}</Chip></h1>
       <p class="text-body-regular text-text-secondary">{city} · {summary}</p>
