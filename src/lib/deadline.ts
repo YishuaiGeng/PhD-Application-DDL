@@ -178,8 +178,8 @@ export const audienceOf = (label: string): Audience =>
 
 /* ---------- 筛选与分组 ---------- */
 
+/** 地区、院校层次和类型都可用逗号分隔多选，同一栏匹配任一项，all 表示不限。 */
 export interface SchoolFilters {
-  /** 逗号分隔的地区，all 表示不限 */
   region: string;
   /** 软科排名上限 */
   rank: string;
@@ -190,8 +190,8 @@ export interface SchoolFilters {
 export function matchesSchool(school: Pick<DeadlineSchool, 'region' | 'rank' | 'tags' | 'type'>, { region, rank, tag, type }: SchoolFilters) {
   return (region === 'all' || region.split(',').includes(school.region))
     && (rank === 'all' || Boolean(school.rank && school.rank <= Number(rank)))
-    && (tag === 'all' || school.tags.includes(tag))
-    && (type === 'all' || school.type === type);
+    && (tag === 'all' || tag.split(',').some((level) => school.tags.includes(level)))
+    && (type === 'all' || type.split(',').includes(school.type));
 }
 
 export interface DeadlineFilters extends SchoolFilters {

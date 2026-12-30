@@ -107,7 +107,7 @@ test('考核按开始日期倒计时，报名按截止日期倒计时', () => {
   assert.match(buildIcs([item({ kind: 'review', label: '综合面试', ...window })], () => '示例大学', 0), /DTSTART;VALUE=DATE:20270107/);
 });
 
-test('院校筛选：地区可多选，层次与类型单选', () => {
+test('院校筛选兼容单选和原有地区多选链接', () => {
   const pass = (over = {}) => matchesSchool(school, { region: 'all', rank: 'all', tag: 'all', type: 'all', ...over });
   assert.equal(pass({ region: '江苏省,北京市' }), true);
   assert.equal(pass({ region: '江苏省,上海市' }), false);
@@ -116,6 +116,16 @@ test('院校筛选：地区可多选，层次与类型单选', () => {
   assert.equal(pass({ type: '理工类', tag: '双一流', region: '北京市' }), true);
   assert.equal(pass({ type: '综合类' }), false);
   assert.equal(match({}, { tag: '985' }), false);
+});
+
+test('地区、层次、类型各自匹配任一选项，三栏需同时满足', () => {
+  const filters = { region: '江苏省,北京市', tag: '985,211', type: '综合类,理工类' };
+  assert.equal(match({}, filters), true);
+  assert.equal(match({}, { ...filters, tag: '211,双一流' }), true);
+  assert.equal(match({}, { ...filters, tag: '985,C9' }), false);
+  assert.equal(match({}, { ...filters, type: '综合类,医药类' }), false);
+  assert.equal(match({}, { ...filters, region: '江苏省,上海市' }), false);
+  assert.equal(match({}, { ...filters, rank: '10' }), false);
 });
 
 test('地区按院校数降序去重，同数按中文名称排序', () => {

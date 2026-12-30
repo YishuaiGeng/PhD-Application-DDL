@@ -54,9 +54,9 @@ interface SchoolFilterRowsProps {
 export function SchoolFilterRows({ regions, filters, onChange }: SchoolFilterRowsProps) {
   return (
     <div className="flex flex-col gap-2.5">
-      <FilterRow label="院校层次" options={LEVELS} value={filters.tag} onChange={(tag) => onChange({ tag })} />
+      <FilterRow label="院校层次" multiple options={LEVELS} value={filters.tag} onChange={(tag) => onChange({ tag })} />
       <FilterRow label="地区" multiple options={regions} format={shortRegion} value={filters.region} onChange={(region) => onChange({ region })} />
-      <FilterRow label="院校类型" options={SCHOOL_TYPES} value={filters.type} onChange={(type) => onChange({ type })} />
+      <FilterRow label="院校类型" multiple options={SCHOOL_TYPES} value={filters.type} onChange={(type) => onChange({ type })} />
     </div>
   );
 }

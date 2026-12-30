@@ -25,7 +25,7 @@ import { outlinedField, panel, quietButton } from './styles';
 
 const PAGE_SIZE = 24;
 const COMPARE_LIMIT = 3;
-const DEFAULTS = { q: '', subjects: '', region: 'all', city: 'all', tag: 'all', type: 'all', status: 'all', review: 'all', board: 'bcur', followed: '' };
+const DEFAULTS = { q: '', subjects: '', region: 'all', city: 'all', tag: 'all', type: 'all', extraTag: 'all', status: 'all', review: 'all', board: 'bcur', followed: '' };
 const STATUSES = [['all', '不限'], ['open', '报名中'], ['upcoming', '尚未开始'], ['closed', '已截止'], ['pending', '日期待收录']] as const;
 const REVIEWS = [['all', '不限'], ['笔试', '有笔试记录'], ['面试', '有面试记录'], ['pending', '考核待核实']] as const;
 const GRID = 'lg:grid lg:grid-cols-[minmax(0,13rem)_5.5rem_9.5rem_minmax(0,1fr)_6.5rem] lg:items-center lg:gap-x-5';
@@ -65,7 +65,11 @@ interface Props {
 export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initialNow }: Props) {
   const schools = useMemo(() => JSON.parse(data) as SchoolRecord[], [data]);
   const now = useNow(initialNow, 60_000);
-  const { filters, set, reset } = useUrlFilters(DEFAULTS);
+  const { filters: params, set, reset } = useUrlFilters(DEFAULTS);
+  // 旧分享链接将高校联盟等附加标签也放在 tag 中。单独保留它，避免覆盖已选院校层次。
+  const filters = moreTags.some(({ tags }) => tags.includes(params.tag))
+    ? { ...params, extraTag: params.tag, tag: 'all' }
+    : params;
   const { isFollowed } = useFollows();
   const [page, setPage] = useState(1);
   const [selected, setSelected] = useState<string[]>([]);
@@ -83,6 +87,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
   const results = schools.filter((school) => (
     `${school.name} ${school.region} ${school.city ?? ''}`.toLowerCase().includes(query)
     && matchesSchool(school, { ...filters, rank: 'all' })
+    && (filters.extraTag === 'all' || school.tags.includes(filters.extraTag))
     && (filters.city === 'all' || school.city === filters.city)
     && offersSubject(school.disciplines, filters.subjects)
     && (filters.status === 'all' || registrationOf(school, now).state === filters.status)
@@ -97,11 +102,11 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
   const current = Math.min(page, pages);
   const compared = selected.flatMap((slug) => schools.find((school) => school.slug === slug) ?? []);
 
-  const extraFilters = (['city', 'status', 'review'] as const).filter((key) => filters[key] !== 'all').length + Number(moreTags.some(({ tags }) => tags.includes(filters.tag)));
+  const extraFilters = (['city', 'status', 'review', 'extraTag'] as const).filter((key) => filters[key] !== 'all').length;
   const changed = extraFilters > 0 || [filters.region, filters.tag, filters.type].some((value) => value !== 'all') || Boolean(filters.q || filters.subjects || filters.followed);
 
   const update = (patch: Partial<typeof DEFAULTS>) => {
-    set(patch);
+    set({ ...filters, ...patch });
     setPage(1);
   };
 
@@ -127,7 +132,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
         {showFilters && (
           <div className="flex flex-col gap-4 rounded-2xl bg-background-secondary-default p-4">
             <div className="flex flex-col gap-2.5">
-              {moreTags.map(({ label, tags }) => <FilterRow key={label} label={label} options={tags} value={filters.tag} onChange={(tag) => update({ tag })} />)}
+              {moreTags.map(({ label, tags }) => <FilterRow key={label} label={label} options={tags} value={filters.extraTag} onChange={(extraTag) => update({ extraTag })} />)}
             </div>
             <div className="grid grid-cols-2 gap-3 lg:grid-cols-3">
             <FilterSelect label="城市" value={filters.city} options={cities} onChange={(city) => update({ city })} />
