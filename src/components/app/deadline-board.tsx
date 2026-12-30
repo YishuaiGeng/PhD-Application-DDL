@@ -99,7 +99,10 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
   const related = subjects.filter(({ id }) => relatedIds.includes(id));
   const picker = (
     <section aria-label="按专业查找" className="flex flex-col gap-2">
-      <SubjectPicker label="想报什么专业？" options={subjects} value={filters.subjects} onChange={(value) => update({ subjects: value, state: 'all' })} />
+      <SubjectPicker label="想报什么专业？" options={subjects} value={filters.subjects} onChange={(value) => update({ subjects: value, state: 'all', catalog: value ? filters.catalog : '' })} />
+      {chosen.length === 1 && !chosen[0].id.startsWith('g:') && (
+        <a href={withBase(`/majors/${chosen[0].id}/`)} className="w-fit text-body-2-medium text-link">查看{chosen[0].name}专业介绍</a>
+      )}
       {related.length > 0 ? (
         <div className="flex flex-wrap items-center gap-2 text-body-2-regular text-text-secondary">
           相近学科
@@ -108,7 +111,7 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
           ))}
         </div>
       ) : !chosen.length && (
-        <p className="text-body-2-regular text-text-secondary">选择学科后，列出招生的院校、学院和 2027 级报名时间。可多选。</p>
+        <p className="text-body-2-regular text-text-secondary">选择学科查看相关院校、学院和 2027 级报名时间。可多选。<a className="ms-1 text-link" href={withBase('/majors/')}>浏览专业库</a></p>
       )}
     </section>
   );

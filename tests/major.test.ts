@@ -1,10 +1,12 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import type { AdmissionWindow } from '../src/data/admissions.ts';
 import {
   degreeOfMajor, degreeOfWindow, degreeOfSubjects, matchDepartment, matchesMajor, matchesSubject, rankWindows, relatedSubjects, resemblesCollege, searchSchool, stateOfSchool,
   stateOfWindows, windowsFor, type SearchSchool,
 } from '../src/lib/major.ts';
+import { catalogMatch, openSchools, schoolForDetail, schoolPeriods, type CatalogEntry } from '../src/lib/major-catalog.ts';
 
 const now = Date.parse('2026-12-30T12:00:00+08:00');
 const source = { title: '通知', url: 'https://example.edu.cn/' };
@@ -76,14 +78,72 @@ const school = (over: Partial<SearchSchool> = {}): SearchSchool => ({
   windows: [first, second], shared: [0, 1], colleges: [], ...over,
 });
 
-test('学科匹配：代码前缀或同名专业', () => {
+test('标准学科按代码前缀匹配，自设方向按名称查找', () => {
   assert.equal(matchesSubject(computing, ['0812J1', '智慧治理']), true);
   assert.equal(matchesSubject(ai, ['085410', '人工智能']), true);
   assert.equal(matchesSubject({ id: 'g:08', name: '工学（全部）' }, ['0812J1', '智慧治理']), true);
   assert.equal(matchesSubject(computing, ['085400', '电子信息']), false);
+  assert.equal(matchesSubject({ id: '1002', name: '临床医学' }, ['105100', '临床医学']), false);
+  assert.equal(matchesSubject({ id: '1051', name: '临床医学（专业学位）' }, ['100200', '临床医学']), false);
   assert.equal(degreeOfSubjects([computing]), 'academic');
   assert.equal(degreeOfSubjects([computing, { id: '0854', name: '电子信息' }]), undefined);
   assert.equal(degreeOfSubjects([ai]), undefined);
+});
+
+test('专业库每条学科记录都有独立简介及三个方向', () => {
+  const read = (file: string) => JSON.parse(readFileSync(new URL(`../src/data/${file}.json`, import.meta.url), 'utf8'));
+  const groups: { disciplines: { code: string }[] }[] = read('chsi-disciplines').groups;
+  const ids = groups.flatMap(({ disciplines }) => disciplines.map(({ code }) => code));
+  const guides = read('discipline-guides');
+  assert.deepEqual(Object.keys(guides).sort(), ids.sort());
+  assert.equal(new Set(ids.map((id) => guides[id].intro)).size, ids.length);
+  for (const id of ids) {
+    assert.ok(guides[id].intro.length > 20, id);
+    assert.equal(new Set(guides[id].topics).size, 3, id);
+  }
+});
+
+test('专业库搜索支持编号、简称和研究方向，按完整匹配优先排序', () => {
+  const entry: CatalogEntry = {
+    ...computing, group: '工学', degree: '学术学位', intro: '机器学习', total: 1, confirmed: 1, periods: [],
+    text: '计算机科学与技术 计科 CS 0812', topics: ['人工智能', '计算机系统', '算法与理论'],
+  };
+  assert.equal(catalogMatch(entry, ' 0812 '), 0);
+  assert.equal(catalogMatch(entry, 'cs'), 0);
+  assert.equal(catalogMatch(entry, '计算机'), 1);
+  assert.equal(catalogMatch(entry, '计科 人工智能'), 2);
+  assert.equal(catalogMatch(entry, '计科 机器学习'), 3);
+  assert.equal(catalogMatch(entry, '天文学'), -1);
+});
+
+test('专业库时段按学校去重，忽略专项和未定日期，精确到开始与截止时刻', () => {
+  const active = window('报名', { start: '2026-12-30T12:00:00+08:00', end: '2026-12-30T12:30:00+08:00' });
+  const result = searchSchool(school({
+    windows: [active, active, window('联合培养专项', { end: '2027-01-31' }), window('第二批')],
+    shared: [0, 1, 2, 3],
+  }), [computing])!;
+  const periods = schoolPeriods(result);
+  assert.equal(periods.length, 1);
+  assert.equal(openSchools([periods], now - 1), 0);
+  assert.equal(openSchools([[...periods, ...periods]], now), 1);
+  assert.equal(openSchools([periods], now + 30 * 60_000), 0);
+});
+
+test('专业详情只携带相关院系，保留校级批次及院系时间', () => {
+  const candidate = school({
+    windows: [second, first, window('计算机学院报名', { end: '2027-01-01' })], shared: [1],
+    colleges: [
+      { name: '其他学院', majors: [['070100', '数学']], windows: [0] },
+      { name: '计算机学院', majors: [['081200', '计算机科学与技术']], windows: [2] },
+    ],
+  });
+  const result = searchSchool(candidate, [computing])!;
+  const compact = schoolForDetail(result);
+  assert.equal(compact.colleges.length, 1);
+  assert.deepEqual(compact.shared, [0]);
+  assert.deepEqual(compact.colleges[0].windows, [1]);
+  assert.deepEqual(compact.originalIndexes, [1, 2]);
+  assert.deepEqual(searchSchool(compact, [computing])!.colleges, result.colleges);
 });
 
 test('按名称推测学院', () => {

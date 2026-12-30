@@ -1,0 +1,61 @@
+---
+import { MajorDetail } from '@/components/app/major-detail';
+import { Chip } from '@/components/base/badges/chip';
+import { catalog } from '@/data/major-catalog';
+import { dataAddedOn, dataCheckedOn, moreTagGroups, schoolRegions } from '@/data/deadlines';
+import { SITE } from '@/data/site';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { buildNow } from '@/lib/clock';
+import { relatedSubjects } from '@/lib/major';
+import { withBase } from '@/lib/url';
+
+export function getStaticPaths() {
+  return catalog.map(({ entry, schools }) => ({ params: { code: entry.id }, props: { entry, schools } }));
+}
+const { entry, schools } = Astro.props as (typeof catalog)[number];
+const standard = /^\d{4}$/.test(entry.id);
+const relatedIds = relatedSubjects([entry.id]);
+const related = catalog.map(({ entry }) => entry).filter(({ id }) => relatedIds.includes(id));
+---
+<BaseLayout active="majors" title={`${entry.name}${standard ? ' ' + entry.id : ''} · ${entry.group}博士招生院校`} description={entry.intro}>
+  <nav aria-label="面包屑" class="text-body-2-regular text-text-secondary">
+    <a href={withBase('/majors/')} class="hover:underline">专业库</a> /
+    <a href={withBase(`/majors/?group=${encodeURIComponent(entry.group)}`)} class="hover:underline">{entry.group}</a> /
+    <span aria-current="page">{entry.name}</span>
+  </nav>
+  <header class="flex flex-col gap-3">
+    <div class="flex flex-wrap items-center gap-2">
+      <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">{entry.name}</h1>
+      {standard && <bdi dir="ltr" class="text-headline-medium text-text-secondary tabular-nums">{entry.id}</bdi>}
+      <Chip variant="caption" color="blue">{entry.degree}</Chip>
+    </div>
+    <p class="text-body-regular text-text-primary">{entry.intro}</p>
+    <div class="flex flex-wrap items-center gap-2 text-body-2-regular text-text-secondary">
+      研究方向举例
+      {entry.topics.map((topic) => <Chip variant="caption" color="soft">{topic}</Chip>)}
+    </div>
+    {related.length > 0 && (
+      <div class="flex flex-wrap gap-x-3 gap-y-1 text-body-2-regular text-text-secondary">
+        相近专业
+        {related.map(({ id, name }) => <a class="text-link" href={withBase(`/majors/${id}/`)}>{name}</a>)}
+      </div>
+    )}
+  </header>
+  <div class="flex flex-col gap-1 border-t border-separator-border pt-5">
+    <h2 class="text-title-3-semibold text-text-primary">{SITE.year} 级相关院校</h2>
+    <p class="text-body-2-regular text-text-secondary">
+      共 {entry.total} 所，{entry.confirmed ? `其中 ${entry.confirmed} 所已通过当年招生目录核实专业与学院。其余参考往年学科记录。` : '目前仅有相关学科记录，尚未核实当年招生学院。'}
+      学校或学院开放报名时，请再核对具体专业和导师名额。
+      {!standard && '自设方向按名称匹配，代码与学位类型以各校目录为准。'}
+    </p>
+    <p class="text-body-2-regular text-text-secondary">报名数据核验至 {dataCheckedOn}，{dataAddedOn} 补录部分通知。时间均为北京时间。</p>
+  </div>
+  <MajorDetail
+    client:load
+    subject={{ id: entry.id, name: entry.name }}
+    data={JSON.stringify(schools)}
+    regions={schoolRegions}
+    moreTags={moreTagGroups}
+    initialNow={buildNow}
+  />
+</BaseLayout>

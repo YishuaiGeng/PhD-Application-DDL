@@ -13,13 +13,14 @@ import {
 } from '@/lib/deadline';
 import { buildIcs, downloadIcs } from '@/lib/ics';
 import {
-  compareStates, degreeOfWindow, isSpecial, rankWindows, searchSchool, stateOf, stateOfSchool,
+  compareStates, degreeOfWindow, isSpecial, rankWindows, searchSchool, stateOf, stateOfSchool, stateOfWindows,
   type AppliedWindow, type CollegeResult, type RowState, type SchoolResult, type SearchSchool, type Subject,
 } from '@/lib/major';
 import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
 import { FilterSelect } from './filters';
 import { FollowButton } from './follow-button';
+import { SchoolBadges } from '@/components/app/school-badges';
 import { SchoolFilterRows } from './school-filters';
 import { SchoolLogo } from './school-logo';
 import { outlinedField, panel, quietButton } from './styles';
@@ -62,7 +63,7 @@ function CollegeRow({ college, now, splitDegree }: { college: CollegeResult; now
         <p className="text-body-2-regular text-text-secondary">
           {college.majors.length
             ? college.majors.slice(0, 4).map(([code, name]) => `${name} ${code}`).join('、') + (college.majors.length > 4 ? ` 等 ${college.majors.length} 个专业` : '')
-            : !college.name && '学校招收该学科，具体学院请看招生目录'}
+            : !college.name && '该校有相关学科记录，具体学院请看当年招生目录'}
         </p>
         {college.degree && college.majors.length > 0 && <Chip variant="caption" color="soft" className="w-fit py-0.5">{DEGREE_LABEL[college.degree]}</Chip>}
       </div>
@@ -83,11 +84,13 @@ function CollegeRow({ college, now, splitDegree }: { college: CollegeResult; now
 const BASIS_NOTE: Record<SchoolResult['basis'], string> = {
   catalog: '学院与专业来自院校 2027 年招生目录，可能未列全',
   name: '学院按名称推测，请以招生目录为准',
-  school: '',
+  school: '校级批次是否涵盖该专业，请核对当年招生目录',
 };
 
 function SchoolCard({ result, now }: { result: SchoolResult; now: number }) {
-  const { school, basis, colleges } = result;
+  const { school, basis } = result;
+  // 多个学院共用一张卡片时，未截止的学院优先出现在前四项。
+  const colleges = [...result.colleges].sort((a, b) => compareStates(stateOfWindows(a.windows, now), stateOfWindows(b.windows, now)));
   const [expanded, setExpanded] = useState(false);
   const catalog = colleges.find(({ source }) => source)?.source;
   const splitDegree = school.windows.some((window) => ['academic', 'professional'].includes(degreeOfWindow(window)));
@@ -97,10 +100,11 @@ function SchoolCard({ result, now }: { result: SchoolResult; now: number }) {
         <SchoolLogo slug={school.slug} className="size-10" />
         <div className="me-auto min-w-0">
           <a href={withBase(`/universities/${school.slug}`)} className="text-headline-semibold text-text-primary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring">{school.name}</a>
-          <p className="text-body-2-regular text-text-secondary">{schoolSummary(school)}</p>
+          <p className="text-body-2-regular text-text-secondary">{schoolSummary(school, { showLevel: false })}</p>
         </div>
         <FollowButton compact slug={school.slug} name={school.name} />
       </div>
+      <SchoolBadges school={school} className="sm:ps-13" />
       <ul className="divide-y divide-separator-border">
         {(expanded ? colleges : colleges.slice(0, COLLEGE_PREVIEW)).map((college) => (
           <CollegeRow key={`${college.name}${college.degree}`} college={college} now={now} splitDegree={splitDegree} />
@@ -112,7 +116,7 @@ function SchoolCard({ result, now }: { result: SchoolResult; now: number }) {
             {expanded ? '收起' : `显示全部 ${colleges.length} 个学院`}
           </Button>
         )}
-        {catalog ? <a href={catalog.url} target="_blank" rel="noopener noreferrer" className="text-link">{BASIS_NOTE.catalog}</a> : BASIS_NOTE[basis] && <span>{BASIS_NOTE[basis]}</span>}
+        {catalog ? <a href={catalog.url} target="_blank" rel="noopener noreferrer" className="text-link">{BASIS_NOTE.catalog}</a> : <span>{BASIS_NOTE[basis]}</span>}
         {!catalog && school.notice && <a href={school.notice.url} target="_blank" rel="noopener noreferrer" className="text-link">{school.notice.title}</a>}
       </div>
     </li>
@@ -129,6 +133,7 @@ function sortKey(result: SchoolResult, state: RowState, now: number) {
 
 interface Props {
   subjects: Subject[];
+  initialSchools?: SearchSchool[];
   regions: readonly string[];
   filters: DeadlineFilters;
   tagFilters: SchoolTagFilters;
@@ -138,8 +143,8 @@ interface Props {
   onReset: () => void;
 }
 
-export function MajorResults({ subjects, regions, filters, tagFilters, now, isFollowed, onChange, onReset }: Props) {
-  const [schools, setSchools] = useState<SearchSchool[]>();
+export function MajorResults({ subjects, initialSchools, regions, filters, tagFilters, now, isFollowed, onChange, onReset }: Props) {
+  const [schools, setSchools] = useState<SearchSchool[] | undefined>(initialSchools);
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const [page, setPage] = useState(1);
@@ -147,16 +152,18 @@ export function MajorResults({ subjects, regions, filters, tagFilters, now, isFo
   const listRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
+    if (initialSchools) return;
     let current = true;
     setFailed(false);
     loadSchools().then((loaded) => { if (current) setSchools(loaded); }, () => { if (current) setFailed(true); });
     return () => { current = false; };
-  }, [attempt]);
+  }, [attempt, initialSchools]);
 
   const found = useMemo(() => (schools ?? []).flatMap((school) => searchSchool(school, subjects) ?? []), [schools, subjects]);
 
   const words = filters.q.toLowerCase().split(/\s+/).filter(Boolean);
   const matched = found.flatMap((result) => {
+    if (filters.catalog && result.basis !== 'catalog') return [];
     const { school } = result;
     if (!matchesSchool(school, filters, tagFilters)) return [];
     if (filters.followed && !isFollowed(school.slug)) return [];
@@ -170,6 +177,8 @@ export function MajorResults({ subjects, regions, filters, tagFilters, now, isFo
     return colleges.length ? [{ ...result, colleges }] : [];
   }).map((result) => ({ result, state: stateOfSchool(result, now) }));
   const count = (state: RowState) => matched.filter((entry) => entry.state === state).length;
+  const open = count('open');
+  const confirmedOpen = matched.filter(({ result, state }) => state === 'open' && result.basis === 'catalog').length;
   const results = matched
     .filter(({ state }) => filters.state === 'all' || state === filters.state)
     .sort((a, b) => compareStates(a.state, b.state)
@@ -179,6 +188,10 @@ export function MajorResults({ subjects, regions, filters, tagFilters, now, isFo
   const current = Math.min(page, pages);
   const extraFilters = (['route', 'rank'] as const).filter((key) => filters[key] !== 'all').length;
   const update = (patch: Partial<DeadlineFilters>) => { onChange(patch); setPage(1); };
+  const showOpen = (confirmedOnly: boolean) => {
+    update({ state: 'open', catalog: confirmedOnly ? '1' : filters.catalog });
+    listRef.current?.scrollIntoView();
+  };
 
   function exportCalendar() {
     const items = new Map<string, DeadlineItem>();
@@ -186,7 +199,8 @@ export function MajorResults({ subjects, regions, filters, tagFilters, now, isFo
       for (const { name, windows } of colleges) {
         for (const { window } of windows) {
           if (!window.end || isSpecial(window) || stateOf(window, now) === 'closed') continue;
-          const id = `${school.slug}-${school.windows.indexOf(window)}`;
+          const index = school.windows.indexOf(window);
+          const id = `${school.slug}-${school.originalIndexes?.[index] ?? index}`;
           const item = items.get(id) ?? {
             id, school: school.slug, label: window.label, kind: 'registration', audience: 'domestic', routes: routesOf(window.label),
             start: window.start, end: window.end, tentative: window.tentative, schoolWide: false, departments: [],
@@ -204,11 +218,22 @@ export function MajorResults({ subjects, regions, filters, tagFilters, now, isFo
   return (
     <>
       <section aria-label="筛选" className="flex flex-col gap-3">
+        {initialSchools && (
+          <div className="flex flex-wrap items-center gap-2">
+            {open > 0
+              ? <Button variant="primary" size="small" onClick={() => showOpen(false)}>查看 {open} 所报名中院校</Button>
+              : <span className="text-body-2-regular text-text-secondary">当前条件下暂无开放的普通报名批次</span>}
+            {confirmedOpen > 0 && !filters.catalog && (
+              <Button variant="secondary" size="small" onClick={() => showOpen(true)}>只看其中目录已确认的 {confirmedOpen} 所</Button>
+            )}
+          </div>
+        )}
         <div className="flex flex-wrap items-start gap-3">
           <SearchField aria-label="在结果中搜索院校或学院" placeholder="在结果中搜索院校或学院" shape="rounded" value={filters.q} onChange={(q) => update({ q })} className={cx(outlinedField, 'sm:w-auto sm:flex-1')} />
           <Button variant="secondary" leadingIcon={RiFilter3Line} aria-expanded={showFilters} onClick={() => setShowFilters(!showFilters)}>
             {extraFilters ? `筛选 ${extraFilters}` : '筛选'}
           </Button>
+          <Switch size="sm" isSelected={Boolean(filters.catalog)} onChange={(on) => update({ catalog: on ? '1' : '' })} className="h-9">仅看 2027 级目录已确认</Switch>
           <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
         </div>
         <SchoolFilterRows regions={regions} filters={filters} tagFilters={tagFilters} onChange={update} />
@@ -220,7 +245,7 @@ export function MajorResults({ subjects, regions, filters, tagFilters, now, isFo
         )}
       </section>
 
-      <section ref={listRef} aria-label="招生学院" className={cx(panel, 'scroll-mt-20')}>
+      <section ref={listRef} id="schools" aria-label="招生学院" className={cx(panel, 'scroll-mt-32 lg:scroll-mt-20')}>
         <header className="flex flex-wrap items-center gap-x-4 gap-y-3 border-b border-separator-border px-4 py-4 sm:px-6">
           <div className="max-w-full overflow-x-auto">
             <SegmentedControl aria-label="报名状态" selectedKeys={[filters.state]} onSelectionChange={(keys) => { if (keys.size) update({ state: String([...keys][0]) }); }}>
@@ -228,9 +253,9 @@ export function MajorResults({ subjects, regions, filters, tagFilters, now, isFo
               {STATES.map(([id, label]) => <SegmentedControlItem key={id} id={id}>{label} {count(id)}</SegmentedControlItem>)}
             </SegmentedControl>
           </div>
-          <p role="status" className="me-auto text-body-regular text-text-secondary tabular-nums">{schools ? `${results.length} 所院校` : failed ? '' : '正在加载'}</p>
+          <p role="status" className="me-auto text-body-regular text-text-secondary tabular-nums">{schools ? `${results.length} 所院校${filters.catalog ? ' · 目录已确认' : ''}` : failed ? '' : '正在加载'}</p>
           <div className="flex items-center gap-2">
-            <Button variant="ghost" size="small" leadingIcon={RiRefreshLine} className={quietButton} onClick={onReset}>重置</Button>
+            <Button variant="ghost" size="small" leadingIcon={RiRefreshLine} className={quietButton} onClick={() => { setPage(1); onReset(); }}>重置</Button>
             <Button variant="secondary" size="small" leadingIcon={RiCalendarScheduleLine} disabled={!results.some(({ state }) => state === 'open' || state === 'upcoming')} onClick={exportCalendar}>导出日历</Button>
           </div>
         </header>

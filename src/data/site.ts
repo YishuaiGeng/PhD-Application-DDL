@@ -5,6 +5,7 @@ export const SITE = {
   nav: [
     { key: 'deadlines', label: '截止日期', href: '/' },
     { key: 'overview', label: '院校库', href: '/schools' },
+    { key: 'majors', label: '专业库', href: '/majors' },
     { key: 'institutes', label: '联培机构', href: '/institutes' },
     { key: 'supervisors', label: '博导招生', href: '/supervisors' },
   ] as const,

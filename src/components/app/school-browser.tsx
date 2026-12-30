@@ -13,12 +13,13 @@ import type { SchoolRankings } from '@/data/school-rankings';
 import { useFollows } from '@/hooks/use-follows';
 import { useNow } from '@/hooks/use-now';
 import { useSchoolFilters } from '@/hooks/use-school-filters';
-import { daysLeft, formatEnd, formatStart, matchesSchool, offersSubject, topLevel, windowState, type SchoolTagGroup } from '@/lib/deadline';
+import { daysLeft, formatEnd, formatStart, matchesSchool, offersSubject, windowState, type SchoolTagGroup } from '@/lib/deadline';
 import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
 import { FilterSelect, SubjectPicker } from './filters';
 import { FollowButton } from './follow-button';
 import { Providers } from './providers';
+import { SchoolBadges } from '@/components/app/school-badges';
 import { SchoolFilterRows } from './school-filters';
 import { SchoolLogo } from './school-logo';
 import { outlinedField, panel, quietButton } from './styles';
@@ -158,14 +159,17 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
             const checked = selected.includes(school.slug);
             return (
               <li key={school.slug} className={cx('relative flex flex-col gap-2.5 px-4 py-4 transition-colors duration-150 hover:bg-background-primary-hover sm:px-6', GRID)}>
-                <div className="flex min-w-0 items-center gap-2.5 max-lg:pe-28">
-                  <SchoolLogo slug={school.slug} />
-                  <div className="min-w-0">
-                    <a href={href} className="text-headline-semibold text-text-primary hover:underline">{school.name}</a>
-                    <p className="text-body-2-regular text-text-secondary">
-                      {[school.region, school.city !== school.region && school.city, topLevel(school.tags)].filter(Boolean).join(' · ')}
-                    </p>
+                <div className="flex min-w-0 flex-col gap-1.5">
+                  <div className="flex min-w-0 items-center gap-2.5 max-lg:pe-28">
+                    <SchoolLogo slug={school.slug} />
+                    <div className="min-w-0">
+                      <a href={href} className="text-headline-semibold text-text-primary hover:underline">{school.name}</a>
+                      <p className="text-body-2-regular text-text-secondary">
+                        {[school.region, school.city !== school.region && school.city].filter(Boolean).join(' · ')}
+                      </p>
+                    </div>
                   </div>
+                  <SchoolBadges school={school} />
                 </div>
                 <p className="text-body-regular text-text-primary tabular-nums">
                   <span className="text-text-secondary lg:sr-only">排名 </span>{school.rankings[board.id]?.label ?? '暂无'}
@@ -234,7 +238,6 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
               const registration = registrationOf(school, now);
               const rows: [string, string][] = [
                 ['地区', school.city && school.city !== school.region ? `${school.region} · ${school.city}` : school.region],
-                ['层次与类型', [...school.tags, school.type].join('、') || '暂无'],
                 ['排名', school.rankings[board.id]?.label ?? '暂无'],
                 ['报名', registration.detail ? `${registration.text}，${registration.detail.label}，${registration.detail.until}` : registration.text],
                 ['考核', [reviewText(school), ...school.review.formats.map((format) => `涉及${format}`)].join('，')],
@@ -242,6 +245,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
               return (
                 <article key={school.slug} className="flex min-w-0 flex-col gap-3 rounded-2xl border border-border-button-default p-4">
                   <h3><a href={withBase(`/universities/${school.slug}`)} className="text-body-semibold text-text-primary hover:underline">{school.name}</a></h3>
+                  <SchoolBadges school={school} />
                   <dl className="flex flex-col gap-3">
                     {rows.map(([label, value]) => (
                       <div key={label}>

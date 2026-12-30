@@ -124,6 +124,8 @@ export interface SearchCollege {
 export interface SearchSchool extends DeadlineSchool {
   notice?: { title: string; url: string };
   windows: AdmissionWindow[];
+  /** 详情页精简批次后，导出日历仍与首页使用同一事件编号。 */
+  originalIndexes?: number[];
   /** 校级批次在 windows 中的下标 */
   shared: number[];
   colleges: SearchCollege[];
@@ -148,7 +150,8 @@ const isStandard = (id: string) => /^\d{4}$/.test(id);
 
 export function matchesSubject({ id, name }: Subject, [code, major]: Major) {
   if (id.startsWith('g:')) return code.startsWith(id.slice(2));
-  return (isStandard(id) && code.startsWith(id)) || majorKey(name) === majorKey(major);
+  // 标准代码须区分同名学博与专博。自设方向的校内代码各异，才按名称查找。
+  return isStandard(id) ? code.startsWith(id) : majorKey(name) === majorKey(major);
 }
 
 /** 学科名与学院名差别较大时的对应词 */

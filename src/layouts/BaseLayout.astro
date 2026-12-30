@@ -17,7 +17,7 @@ interface Props {
 const { title, active, description = SITE.tagline } = Astro.props;
 ---
 <!doctype html>
-<html lang="zh-CN" data-now={fixedNow}>
+<html lang="zh-CN" dir="ltr" data-now={fixedNow}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -33,18 +33,18 @@ const { title, active, description = SITE.tagline } = Astro.props;
   <body class="flex min-h-dvh flex-col font-sans">
     <a href="#main-content" class="sr-only text-body-medium focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50 focus:rounded-xl focus:bg-background-primary-default focus:p-3">跳到主要内容</a>
     <header class="sticky top-0 z-30 border-b border-separator-border bg-background-full/85 backdrop-blur-md">
-      <div class="mx-auto grid max-w-6xl grid-cols-[1fr_auto] items-center gap-x-4 px-4 sm:grid-cols-[1fr_auto_1fr] sm:px-6">
+      <div class="mx-auto grid max-w-6xl grid-cols-[1fr_auto] items-center gap-x-4 px-4 sm:px-6 lg:grid-cols-[1fr_auto_1fr]">
         <a href={withBase('/')} class="flex h-14 items-center gap-2 text-headline-semibold text-text-primary sm:h-16">
           <RiGraduationCapFill className="size-6 text-accent-500" aria-hidden="true" />
           {SITE.name}
         </a>
-        <nav aria-label="主导航" class="flex rounded-full bg-background-secondary-default p-1 max-sm:order-last max-sm:col-span-2 max-sm:mb-3">
+        <nav aria-label="主导航" class="flex rounded-full bg-background-secondary-default p-1 max-lg:order-last max-lg:col-span-2 max-lg:mb-3">
           {SITE.nav.map((item) => (
             <a
               href={withBase(item.href)}
               aria-current={item.key === active ? 'page' : undefined}
               class={cx(
-                'rounded-full px-4 py-1.5 text-center text-body-medium whitespace-nowrap transition-colors duration-150 max-sm:flex-1 max-sm:px-2',
+                'rounded-full px-4 py-1.5 text-center text-body-medium whitespace-nowrap transition-colors duration-150 max-lg:flex-1 max-sm:px-1 max-sm:text-body-2-medium max-[360px]:px-0',
                 item.key === active ? 'bg-background-primary-default text-text-primary shadow-xs' : 'text-text-secondary hover:text-text-primary',
               )}
             >{item.label}</a>

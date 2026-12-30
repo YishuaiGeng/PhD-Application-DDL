@@ -11,6 +11,7 @@ import { compareStates, stateOf, type RowState } from '@/lib/major';
 import { withBase } from '@/lib/url';
 import { Countdown, exportItem, ItemChips, scopeText } from './deadline-row';
 import { Providers } from './providers';
+import { SchoolBadges } from '@/components/app/school-badges';
 import { SchoolLogo } from './school-logo';
 import { panel } from './styles';
 import { WindowLine } from './window-line';
@@ -75,12 +76,15 @@ function PartnerGroups({ partners, joint, now }: { partners: Partner[]; joint: b
         <ul className="divide-y divide-separator-border">
           {group.map(({ school, shown, more }) => (
             <li key={school.slug} className="grid gap-x-6 gap-y-3 px-4 py-4 sm:px-6 lg:grid-cols-[15rem_minmax(0,1fr)]">
-              <div className="flex min-w-0 items-center gap-3 self-start">
-                <SchoolLogo slug={school.slug} />
-                <div className="min-w-0">
-                  <a href={withBase(schoolPath(school))} className="text-body-semibold text-text-primary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring">{school.name}</a>
-                  <p className="text-body-2-regular text-text-secondary">{schoolSummary(school)}</p>
+              <div className="flex min-w-0 flex-col gap-1.5 self-start">
+                <div className="flex items-center gap-3">
+                  <SchoolLogo slug={school.slug} />
+                  <div className="min-w-0">
+                    <a href={withBase(schoolPath(school))} className="text-body-semibold text-text-primary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring">{school.name}</a>
+                    <p className="text-body-2-regular text-text-secondary">{schoolSummary(school, { showLevel: false })}</p>
+                  </div>
                 </div>
+                <SchoolBadges school={school} />
               </div>
               {shown.length > 0
                 ? (

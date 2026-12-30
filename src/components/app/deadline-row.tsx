@@ -10,6 +10,7 @@ import { buildIcs, downloadIcs } from '@/lib/ics';
 import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
 import { FollowButton } from './follow-button';
+import { SchoolBadges } from '@/components/app/school-badges';
 import { SchoolLogo } from './school-logo';
 import { quietButton } from './styles';
 
@@ -94,19 +95,22 @@ export function DeadlineRow({ item, school, now, onOpen, hideSchool = false, sho
   return (
     <li className={cx('group/row relative py-4 transition-colors duration-150 hover:bg-background-primary-hover', hideSchool ? SCHOOL_ROW_GRID : ROW_GRID)}>
       {!hideSchool && (
-        <div className="order-1 flex min-w-0 items-center gap-3 lg:order-none">
-          <SchoolLogo slug={school.slug} noLogo={school.noLogo} className="size-10" />
-          <div className="min-w-0">
-            <a
-              href={withBase(schoolPath(school))}
-              className="relative z-10 text-headline-semibold text-text-primary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring"
-            >
-              {school.name}
-            </a>
-            <p className="truncate text-body-2-regular text-text-secondary">
-              {schoolSummary(school)}
-            </p>
+        <div className="contents lg:flex lg:min-w-0 lg:flex-col lg:gap-1.5">
+          <div className="order-1 flex min-w-0 items-center gap-3">
+            <SchoolLogo slug={school.slug} noLogo={school.noLogo} className="size-10" />
+            <div className="min-w-0">
+              <a
+                href={withBase(schoolPath(school))}
+                className="relative z-10 text-headline-semibold text-text-primary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring"
+              >
+                {school.name}
+              </a>
+              <p className="text-body-2-regular text-text-secondary">
+                {schoolSummary(school, { showLevel: false })}
+              </p>
+            </div>
           </div>
+          <SchoolBadges school={school} className="order-3 col-span-2" />
         </div>
       )}
       <div className={cx('flex min-w-0 flex-col items-start gap-1 lg:order-none lg:col-span-1', hideSchool ? 'order-1' : 'order-3 col-span-2')}>

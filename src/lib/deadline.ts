@@ -60,12 +60,16 @@ export function regionsBySchoolCount(schools: readonly Pick<DeadlineSchool, 'reg
 /** 北京市 → 北京，广西壮族自治区 → 广西 */
 export const shortRegion = (region: string) => region.replace(/(?:维吾尔|壮族|回族)?自治区$|[省市]$/, '');
 
-/** 985 院校同时是 211 和双一流，列表里只显示最高的一项 */
-export const topLevel = (tags: readonly string[]) => ['985', '211', '双一流'].find((level) => tags.includes(level));
+export const PRIMARY_LEVELS = ['985', '211', '双一流'];
 
-/** 院校名称下方的一行说明 */
-export const schoolSummary = ({ region, tags, rank, institute }: Pick<DeadlineSchool, 'region' | 'tags' | 'rank' | 'institute'>) =>
-  [region, topLevel(tags), rank && `软科 ${rank}`, institute && '联培机构'].filter(Boolean).join(' · ');
+/** 简短说明中只显示最高的一项层次 */
+export const topLevel = (tags: readonly string[]) => PRIMARY_LEVELS.find((level) => tags.includes(level));
+
+/** 已单独展示院校标签时，摘要中省略层次。 */
+export const schoolSummary = (
+  { region, tags, rank, institute }: Pick<DeadlineSchool, 'region' | 'tags' | 'rank' | 'institute'>,
+  { showLevel = true } = {},
+) => [region, showLevel && topLevel(tags), rank && `软科 ${rank}`, institute && '联培机构'].filter(Boolean).join(' · ');
 
 export const KIND_LABEL: Record<DeadlineKind, string> = {
   registration: '报名',
@@ -236,6 +240,8 @@ export interface DeadlineFilters extends SchoolFilters {
   within: string;
   /** 专业搜索结果的报名状态 */
   state: string;
+  /** 仅看当年学校目录能确认专业及学院的结果 */
+  catalog: string;
 }
 
 export const DEFAULT_FILTERS: DeadlineFilters = {
@@ -253,6 +259,7 @@ export const DEFAULT_FILTERS: DeadlineFilters = {
   followed: '',
   within: 'all',
   state: 'all',
+  catalog: '',
 };
 
 /** 学科小类代码以所属大类的两位代码开头，如 0812、08x016 */
