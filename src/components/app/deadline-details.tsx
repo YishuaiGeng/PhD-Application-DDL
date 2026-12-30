@@ -56,7 +56,7 @@ export function DeadlineDetails({ item, school, now, onClose }: Props) {
               </div>
               {item.tentative && (
                 <p className="rounded-xl bg-status-yellow-background p-3 text-body-regular text-status-yellow-text">
-                  官方注明该时间为暂定或预计，可能调整。
+                  这个时间仍需确认，请核对下方备注和招生单位的最新通知。
                 </p>
               )}
               <dl className="grid gap-4 sm:grid-cols-2">
