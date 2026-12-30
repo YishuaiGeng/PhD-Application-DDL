@@ -9,10 +9,10 @@ import type { SubjectOption } from '@/data/deadlines';
 import type { InstituteEntry } from '@/data/institute-partners';
 import { useFollows } from '@/hooks/use-follows';
 import { useNow } from '@/hooks/use-now';
-import { useUrlFilters } from '@/hooks/use-url-filters';
+import { useSchoolFilters } from '@/hooks/use-school-filters';
 import {
   bucketOf, compareDeadlines, daysLeft, DEFAULT_FILTERS, dueOf, matchesDeadline, ROUTES,
-  type DeadlineItem, type DeadlineSchool,
+  type DeadlineItem, type DeadlineSchool, type SchoolTagGroup,
 } from '@/lib/deadline';
 import { buildIcs, downloadIcs } from '@/lib/ics';
 import { relatedSubjects } from '@/lib/major';
@@ -39,18 +39,19 @@ interface Props {
   /** JSON 字符串，体积比 Astro 逐字段序列化小得多 */
   data: string;
   regions: readonly string[];
+  moreTags: readonly SchoolTagGroup[];
   subjects: SubjectOption[];
   institutes: InstituteEntry[];
   initialNow: number;
 }
 
-export function DeadlineBoard({ data, regions, subjects, institutes, initialNow }: Props) {
+export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, initialNow }: Props) {
   const { items, schools } = useMemo(() => {
     const parsed = JSON.parse(data) as { items: DeadlineItem[]; schools: DeadlineSchool[] };
     return { items: parsed.items, schools: new Map(parsed.schools.map((school) => [school.slug, school])) };
   }, [data]);
   const now = useNow(initialNow, 60_000);
-  const { filters, set, reset } = useUrlFilters(DEFAULT_FILTERS);
+  const { filters, tagFilters, set, reset } = useSchoolFilters(DEFAULT_FILTERS, moreTags);
   const { count: followCount, isFollowed } = useFollows();
   const [page, setPage] = useState(1);
   const [showFilters, setShowFilters] = useState(false);
@@ -63,7 +64,8 @@ export function DeadlineBoard({ data, regions, subjects, institutes, initialNow 
   }, [subjects, filters.subjects]);
 
   // 四个时间范围的数量随其他筛选条件变化，但不受自身选择影响。
-  const scoped = items.filter((item) => matchesDeadline(item, schools.get(item.school)!, { ...filters, within: 'all' }, now, isFollowed));
+  const scopeFilters = { ...filters, within: 'all' };
+  const scoped = items.filter((item) => matchesDeadline(item, schools.get(item.school)!, scopeFilters, now, isFollowed, tagFilters));
   const inWindow = (days: string) => scoped.filter((item) => {
     const left = daysLeft(dueOf(item, now), now);
     return left >= 0 && left <= Number(days);
@@ -115,7 +117,7 @@ export function DeadlineBoard({ data, regions, subjects, institutes, initialNow 
       <Providers>
         {picker}
         <InstituteHint subjects={filters.subjects} entries={institutes} now={now} />
-        <MajorResults subjects={chosen} regions={regions} filters={filters} now={now} isFollowed={isFollowed} onChange={set} onReset={() => { reset(); setPage(1); }} />
+        <MajorResults subjects={chosen} regions={regions} filters={filters} tagFilters={tagFilters} now={now} isFollowed={isFollowed} onChange={set} onReset={() => { reset(); setPage(1); }} />
       </Providers>
     );
   }
@@ -164,7 +166,7 @@ export function DeadlineBoard({ data, regions, subjects, institutes, initialNow 
           </Button>
           <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
         </div>
-        <SchoolFilterRows regions={regions} filters={filters} onChange={update} />
+        <SchoolFilterRows regions={regions} filters={filters} tagFilters={tagFilters} onChange={update} />
         {showFilters && (
           <div className="grid grid-cols-2 gap-3 rounded-2xl bg-background-secondary-default p-4 lg:grid-cols-4">
             <FilterSelect label="招生方式" value={filters.route} options={ROUTE_OPTIONS} onChange={(route) => update({ route })} />

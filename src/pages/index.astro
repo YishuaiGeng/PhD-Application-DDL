@@ -1,6 +1,6 @@
 ---
 import { DeadlineBoard } from '@/components/app/deadline-board';
-import { currentDeadlines, dataAddedOn, dataCheckedOn, deadlineSchools, schoolRegions, subjectOptions } from '@/data/deadlines';
+import { currentDeadlines, dataAddedOn, dataCheckedOn, deadlineSchools, moreTagGroups, schoolRegions, subjectOptions } from '@/data/deadlines';
 import { instituteEntries } from '@/data/institute-partners';
 import { instituteSchools } from '@/data/institutes';
 import { SITE } from '@/data/site';
@@ -19,5 +19,5 @@ const data = JSON.stringify({ items, schools: [...deadlineSchools, ...instituteS
       均为北京时间，点批次名称可看官方来源。数据核验至 {dataCheckedOn}（{daysSince(dataCheckedOn, buildNow)} 天前），{dataAddedOn.slice(5)} 补录了部分新通知，报名前请到官网确认。
     </p>
   </header>
-  <DeadlineBoard client:load data={data} regions={schoolRegions} subjects={subjectOptions} institutes={instituteEntries(buildNow)} initialNow={buildNow} />
+  <DeadlineBoard client:load data={data} regions={schoolRegions} moreTags={moreTagGroups} subjects={subjectOptions} institutes={instituteEntries(buildNow)} initialNow={buildNow} />
 </BaseLayout>

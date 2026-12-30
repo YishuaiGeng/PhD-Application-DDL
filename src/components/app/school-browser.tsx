@@ -12,14 +12,14 @@ import type { SchoolRecord } from '@/data/school-records';
 import type { SchoolRankings } from '@/data/school-rankings';
 import { useFollows } from '@/hooks/use-follows';
 import { useNow } from '@/hooks/use-now';
-import { useUrlFilters } from '@/hooks/use-url-filters';
-import { daysLeft, formatEnd, formatStart, matchesSchool, offersSubject, schoolTagFilters, topLevel, windowState } from '@/lib/deadline';
+import { useSchoolFilters } from '@/hooks/use-school-filters';
+import { daysLeft, formatEnd, formatStart, matchesSchool, offersSubject, topLevel, windowState, type SchoolTagGroup } from '@/lib/deadline';
 import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
 import { FilterSelect, SubjectPicker } from './filters';
 import { FollowButton } from './follow-button';
 import { Providers } from './providers';
-import { FilterRow, SchoolFilterRows } from './school-filters';
+import { SchoolFilterRows } from './school-filters';
 import { SchoolLogo } from './school-logo';
 import { outlinedField, panel, quietButton } from './styles';
 
@@ -57,20 +57,14 @@ interface Props {
   regions: readonly string[];
   subjects: SubjectOption[];
   boards: { id: BoardId; label: string; source: string }[];
-  /** 高校联盟、行业特色等更多标签 */
-  moreTags: { label: string; tags: string[] }[];
+  moreTags: readonly SchoolTagGroup[];
   initialNow: number;
 }
 
 export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initialNow }: Props) {
   const schools = useMemo(() => JSON.parse(data) as SchoolRecord[], [data]);
   const now = useNow(initialNow, 60_000);
-  const { filters: params, set, reset } = useUrlFilters(DEFAULTS);
-  // 旧分享链接将高校联盟等附加标签也放在 tag 中。单独保留它，避免覆盖已选院校层次。
-  const filters = moreTags.some(({ tags }) => tags.includes(params.tag))
-    ? { ...params, extraTag: params.tag, tag: 'all' }
-    : params;
-  const tagFilters = schoolTagFilters(moreTags, filters.extraTag);
+  const { filters, tagFilters, set, reset } = useSchoolFilters(DEFAULTS, moreTags);
   const { isFollowed } = useFollows();
   const [page, setPage] = useState(1);
   const [selected, setSelected] = useState<string[]>([]);
@@ -87,8 +81,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
   const query = filters.q.trim().toLowerCase();
   const results = schools.filter((school) => (
     `${school.name} ${school.region} ${school.city ?? ''}`.toLowerCase().includes(query)
-    && matchesSchool(school, { ...filters, rank: 'all' })
-    && tagFilters.matches(school.tags)
+    && matchesSchool(school, { ...filters, rank: 'all' }, tagFilters)
     && (filters.city === 'all' || school.city === filters.city)
     && offersSubject(school.disciplines, filters.subjects)
     && (filters.status === 'all' || registrationOf(school, now).state === filters.status)
@@ -109,7 +102,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
     || Boolean(filters.q || filters.subjects || filters.followed);
 
   const update = (patch: Partial<typeof DEFAULTS>) => {
-    set({ ...filters, ...patch });
+    set(patch);
     setPage(1);
   };
 
@@ -131,19 +124,12 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
           </Button>
           <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
         </div>
-        <div className="flex flex-col gap-2.5">
-          <SchoolFilterRows regions={regions} filters={filters} onChange={(patch) => update('region' in patch ? { ...patch, city: 'all' } : patch)} />
-          {tagFilters.rows.map(({ label, tags, selected }) => (
-            <FilterRow
-              key={label}
-              label={label}
-              multiple
-              options={tags}
-              value={selected.join(',') || 'all'}
-              onChange={(value) => update({ extraTag: tagFilters.withSelection(label, value) })}
-            />
-          ))}
-        </div>
+        <SchoolFilterRows
+          regions={regions}
+          filters={filters}
+          tagFilters={tagFilters}
+          onChange={(patch) => update('region' in patch ? { ...patch, city: 'all' } : patch)}
+        />
         {showFilters && (
           <div className="grid grid-cols-2 gap-3 rounded-3xl border border-border-button-default bg-background-secondary-default p-4 lg:grid-cols-3">
             <FilterSelect label="城市" value={filters.city} options={cities} onChange={(city) => update({ city })} />

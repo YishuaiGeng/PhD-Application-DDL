@@ -12,8 +12,15 @@ const item = (over: Partial<DeadlineItem> = {}): DeadlineItem => ({
   end: '2026-12-30T17:00:00+08:00', schoolWide: true, departments: [], notes: [], sources: [], ...over,
 });
 const school: DeadlineSchool = { slug: 'cn-1', name: '示例大学', region: '北京市', rank: 30, disciplines: ['0812', '08x016'], tags: ['211', '双一流'], type: '理工类' };
-const match = (over: Partial<DeadlineItem>, filters = {}, now = at('2026-12-30T12:00:00')) =>
-  matchesDeadline(item(over), school, { ...DEFAULT_FILTERS, ...filters }, now, () => false);
+const moreTags = [
+  { label: '高校联盟', tags: ['E9', '两电一邮'] },
+  { label: '工科特色', tags: ['国防七子', '机械五虎'] },
+  { label: '艺术医药', tags: ['八大美院', '军地四医'] },
+];
+const match = (over: Partial<DeadlineItem>, filters = {}, now = at('2026-12-30T12:00:00')) => {
+  const params = { ...DEFAULT_FILTERS, ...filters };
+  return matchesDeadline(item(over), school, params, now, () => false, schoolTagFilters(moreTags, params.extraTag));
+};
 
 test('次日 00:00 显示为前一天 24:00，天数也按前一天算', () => {
   const end = '2026-12-22T00:00:00+08:00';
@@ -108,7 +115,7 @@ test('考核按开始日期倒计时，报名按截止日期倒计时', () => {
 });
 
 test('院校筛选兼容单选和原有地区多选链接', () => {
-  const pass = (over = {}) => matchesSchool(school, { region: 'all', rank: 'all', tag: 'all', type: 'all', ...over });
+  const pass = (over = {}) => matchesSchool(school, { ...DEFAULT_FILTERS, ...over }, schoolTagFilters(moreTags, 'all'));
   assert.equal(pass({ region: '江苏省,北京市' }), true);
   assert.equal(pass({ region: '江苏省,上海市' }), false);
   assert.equal(pass({ tag: '211' }), true);
@@ -128,11 +135,21 @@ test('地区、层次、类型各自匹配任一选项，三栏需同时满足',
   assert.equal(match({}, { ...filters, rank: '10' }), false);
 });
 
-const moreTags = [
-  { label: '高校联盟', tags: ['E9', '两电一邮'] },
-  { label: '工科特色', tags: ['国防七子', '机械五虎'] },
-  { label: '艺术医药', tags: ['八大美院', '军地四医'] },
-];
+test('截止批次与专业搜索对院校层次和附加标签使用相同的筛选规则', () => {
+  const tagged = { ...school, tags: [...school.tags, '两电一邮', '国防七子'] };
+  for (const [tag, extraTag, expected] of [
+    ['211', 'E9,两电一邮,国防七子', true],
+    ['985', '两电一邮,国防七子', false],
+    ['211', '两电一邮,机械五虎', false],
+    ['211', '八大美院,军地四医', false],
+  ] as const) {
+    const params = { ...DEFAULT_FILTERS, tag, extraTag };
+    const tags = schoolTagFilters(moreTags, extraTag);
+    assert.equal(matchesSchool(tagged, params, tags), expected);
+    assert.equal(matchesDeadline(item(), tagged, params, at('2026-12-30T12:00:00'), () => false, tags), expected);
+  }
+  assert.equal(match({}, { extraTag: '两电一邮' }), false);
+});
 
 test('院校库附加标签同栏取并集，跨栏取交集，按生效栏数计数', () => {
   const filters = schoolTagFilters(moreTags, 'E9,两电一邮,国防七子,机械五虎');

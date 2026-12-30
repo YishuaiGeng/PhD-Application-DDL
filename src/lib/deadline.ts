@@ -178,24 +178,37 @@ export const audienceOf = (label: string): Audience =>
 
 /* ---------- 筛选与分组 ---------- */
 
-/** 地区、院校层次和类型都可用逗号分隔多选，同一栏匹配任一项，all 表示不限。 */
+/** 同一栏匹配任一项，多个选项用逗号分隔，all 表示不限。 */
 export interface SchoolFilters {
   region: string;
   /** 软科排名上限 */
   rank: string;
   tag: string;
   type: string;
+  extraTag: string;
 }
 
-export function matchesSchool(school: Pick<DeadlineSchool, 'region' | 'rank' | 'tags' | 'type'>, { region, rank, tag, type }: SchoolFilters) {
+export interface SchoolTagGroup {
+  label: string;
+  tags: readonly string[];
+}
+
+export type SchoolTagFilters = ReturnType<typeof schoolTagFilters>;
+
+export function matchesSchool(
+  school: Pick<DeadlineSchool, 'region' | 'rank' | 'tags' | 'type'>,
+  { region, rank, tag, type }: SchoolFilters,
+  tagFilters: SchoolTagFilters,
+) {
   return (region === 'all' || region.split(',').includes(school.region))
     && (rank === 'all' || Boolean(school.rank && school.rank <= Number(rank)))
     && (tag === 'all' || tag.split(',').some((level) => school.tags.includes(level)))
-    && (type === 'all' || type.split(',').includes(school.type));
+    && (type === 'all' || type.split(',').includes(school.type))
+    && tagFilters.matches(school.tags);
 }
 
-/** 院校库的附加标签共用 extraTag 网址参数，按所属栏分别多选。 */
-export function schoolTagFilters(groups: readonly { label: string; tags: readonly string[] }[], extraTag: string) {
+/** 附加标签共用 extraTag 网址参数，按所属栏分别多选。 */
+export function schoolTagFilters(groups: readonly SchoolTagGroup[], extraTag: string) {
   const chosen = new Set(extraTag.split(','));
   const rows = groups.map(({ label, tags }) => ({ label, tags, selected: tags.filter((tag) => chosen.has(tag)) }));
   const active = rows.filter(({ selected }) => selected.length > 0);
@@ -235,6 +248,7 @@ export const DEFAULT_FILTERS: DeadlineFilters = {
   rank: 'all',
   tag: 'all',
   type: 'all',
+  extraTag: 'all',
   subjects: '',
   followed: '',
   within: 'all',
@@ -255,6 +269,7 @@ export function matchesDeadline(
   filters: DeadlineFilters,
   now: number,
   isFollowed: (slug: string) => boolean,
+  tagFilters: SchoolTagFilters,
 ) {
   const state = windowState(item.start, item.end, now);
   if (filters.status === 'active' ? state === 'closed' : filters.status !== state) return false;
@@ -263,7 +278,7 @@ export function matchesDeadline(
   if (filters.audience !== 'all' && item.audience !== filters.audience) return false;
   // 名称未注明招生方式的批次可能适用于所有考生，保留下来以免漏掉截止日期。
   if (filters.route !== 'all' && item.routes.length && !item.routes.includes(filters.route as Route)) return false;
-  if (!matchesSchool(school, filters)) return false;
+  if (!matchesSchool(school, filters, tagFilters)) return false;
   if (!offersSubject(school.disciplines, filters.subjects)) return false;
   if (filters.followed && !isFollowed(school.slug)) return false;
   const words = filters.q.toLowerCase().split(/\s+/).filter(Boolean);

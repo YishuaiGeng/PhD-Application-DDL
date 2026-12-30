@@ -9,7 +9,7 @@ import { Spinner } from '@/components/base/spinner/spinner';
 import { Switch } from '@/components/base/switch/switch';
 import {
   endInstant, matchesSchool, ROUTES, routesOf, schoolSummary, startInstant,
-  type DeadlineFilters, type DeadlineItem, type Route,
+  type DeadlineFilters, type DeadlineItem, type Route, type SchoolTagFilters,
 } from '@/lib/deadline';
 import { buildIcs, downloadIcs } from '@/lib/ics';
 import {
@@ -131,13 +131,14 @@ interface Props {
   subjects: Subject[];
   regions: readonly string[];
   filters: DeadlineFilters;
+  tagFilters: SchoolTagFilters;
   now: number;
   isFollowed: (slug: string) => boolean;
   onChange: (patch: Partial<DeadlineFilters>) => void;
   onReset: () => void;
 }
 
-export function MajorResults({ subjects, regions, filters, now, isFollowed, onChange, onReset }: Props) {
+export function MajorResults({ subjects, regions, filters, tagFilters, now, isFollowed, onChange, onReset }: Props) {
   const [schools, setSchools] = useState<SearchSchool[]>();
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
@@ -157,7 +158,7 @@ export function MajorResults({ subjects, regions, filters, now, isFollowed, onCh
   const words = filters.q.toLowerCase().split(/\s+/).filter(Boolean);
   const matched = found.flatMap((result) => {
     const { school } = result;
-    if (!matchesSchool(school, filters)) return [];
+    if (!matchesSchool(school, filters, tagFilters)) return [];
     if (filters.followed && !isFollowed(school.slug)) return [];
     const text = [school.name, school.region, school.city, ...result.colleges.map(({ name }) => name)].join(' ').toLowerCase();
     if (!words.every((word) => text.includes(word))) return [];
@@ -210,7 +211,7 @@ export function MajorResults({ subjects, regions, filters, now, isFollowed, onCh
           </Button>
           <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
         </div>
-        <SchoolFilterRows regions={regions} filters={filters} onChange={update} />
+        <SchoolFilterRows regions={regions} filters={filters} tagFilters={tagFilters} onChange={update} />
         {showFilters && (
           <div className="grid grid-cols-2 gap-3 rounded-2xl bg-background-secondary-default p-4">
             <FilterSelect label="招生方式" value={filters.route} options={ROUTE_OPTIONS} onChange={(route) => update({ route })} />

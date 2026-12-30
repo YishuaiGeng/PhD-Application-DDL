@@ -33,7 +33,7 @@ export function rankNumber(label: string | undefined): number | undefined {
 
 const tagsBySchool: Record<string, { type: string; tags: string[] }> = schoolTags.schools;
 
-/** 院校库专用的高校联盟、工科特色和艺术医药筛选栏 */
+/** 首页和院校库共用的高校联盟、工科特色和艺术医药筛选栏 */
 export const moreTagGroups = Object.entries(schoolTags.groups).slice(1).map(([label, tags]) => ({ label, tags }));
 
 export const deadlineSchools: DeadlineSchool[] = universities.map((u) => ({
