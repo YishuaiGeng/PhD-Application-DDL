@@ -1,0 +1,64 @@
+---
+import { RiExternalLinkLine } from '@remixicon/react';
+import { FollowButton } from '@/components/app/follow-button';
+import { InstituteTimeline } from '@/components/app/institute-timeline';
+import { SchoolLogo } from '@/components/app/school-logo';
+import { Chip } from '@/components/base/badges/chip';
+import { ButtonLink } from '@/components/base/buttons/button';
+import { dataCheckedOn, deadlinesOf } from '@/data/deadlines';
+import { partnersOf } from '@/data/institute-partners';
+import { institutes, instituteSchools, INSTITUTE_TYPE, type Institute } from '@/data/institutes';
+import { SITE } from '@/data/site';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { buildNow } from '@/lib/clock';
+import { withBase } from '@/lib/url';
+
+export const getStaticPaths = () => institutes.map((institute) => ({ params: { slug: institute.slug }, props: { institute } }));
+
+const { institute } = Astro.props as { institute: Institute };
+const { slug, name, type, city, summary, officialUrl, applyUrl, enrollment, warning, source, partners, details, checkedOn } = institute;
+const facts = [{ label: '学籍与证书', items: [enrollment] }, ...details];
+---
+<BaseLayout title={`${name} ${SITE.year} 年博士选拔`} active="institutes" description={`${name}：${summary}。选拔时间、报名入口和${partners.label}的报名时间`}>
+  <nav aria-label="面包屑" class="text-body-2-regular text-text-secondary">
+    <a href={withBase('/institutes')} class="hover:underline">联培机构</a> / <span aria-current="page">{name}</span>
+  </nav>
+  <header class="flex flex-wrap items-center gap-4">
+    <SchoolLogo institute slug={slug} className="size-14" />
+    <div class="min-w-0 flex-1 basis-56">
+      <h1 class="flex flex-wrap items-center gap-2 text-title-1-semibold text-text-primary sm:text-display-4-semibold">{name}<Chip variant="caption" color="soft">{INSTITUTE_TYPE[type]}</Chip></h1>
+      <p class="text-body-regular text-text-secondary">{city} · {summary}</p>
+    </div>
+    <div class="flex flex-wrap gap-2">
+      <FollowButton client:load slug={slug} name={name} noun="机构" />
+      <ButtonLink href={officialUrl} target="_blank" rel="noopener noreferrer" variant="secondary" trailingIcon={RiExternalLinkLine}>机构网站</ButtonLink>
+    </div>
+  </header>
+
+  <InstituteTimeline
+    client:load
+    school={instituteSchools.find((school) => school.slug === slug)!}
+    items={deadlinesOf(slug)}
+    applyUrl={applyUrl}
+    warning={warning}
+    partnerLabel={partners.label}
+    partners={partnersOf(institute, buildNow)}
+    checkedOn={dataCheckedOn}
+    initialNow={buildNow}
+  />
+
+  <section aria-labelledby="facts-heading" class="overflow-hidden rounded-3xl border border-border-button-default bg-background-primary-default">
+    <h2 id="facts-heading" class="px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6">报考须知</h2>
+    <dl class="divide-y divide-separator-border px-4 sm:px-6">
+      {facts.map(({ label, items }) => (
+        <div class="grid gap-x-6 gap-y-1 py-3 sm:grid-cols-[8rem_minmax(0,1fr)]">
+          <dt class="text-body-medium text-text-secondary">{label}</dt>
+          {items.map((item) => <dd class="text-body-regular text-text-primary sm:col-start-2">{item}</dd>)}
+        </div>
+      ))}
+    </dl>
+    <p class="border-t border-separator-border px-4 py-4 text-body-2-regular text-text-secondary sm:px-6">
+      以上内容摘自<a href={source.url} target="_blank" rel="noopener noreferrer" class="text-link">《{source.title}》</a>{source.publishedAt && `（${source.publishedAt} 发布）`}，{checkedOn} 核对。报名前请看原文。
+    </p>
+  </section>
+</BaseLayout>

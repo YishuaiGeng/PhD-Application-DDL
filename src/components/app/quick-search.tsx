@@ -1,19 +1,22 @@
-import { RiBuilding2Line, RiCalendarTodoLine, RiSearchLine, RiStarLine, RiUserSearchLine } from '@remixicon/react';
+import { RiBuilding2Line, RiCalendarTodoLine, RiFlaskLine, RiSearchLine, RiStarLine, RiUserSearchLine } from '@remixicon/react';
 import { useEffect, useState } from 'react';
 import { Button } from '@/components/base/buttons/button';
 import { CommandPalette, CommandPaletteItem, CommandPaletteSection } from '@/components/base/command-palette/command-palette';
 import { Kbd } from '@/components/base/kbd/kbd';
+import { schoolPath } from '@/lib/deadline';
 import { withBase } from '@/lib/url';
 
 interface SchoolEntry {
   slug: string;
   name: string;
   place: string;
+  institute?: boolean;
 }
 
 const PAGES = [
   { path: '/', name: '截止日期', icon: RiCalendarTodoLine },
   { path: '/schools', name: '院校库', icon: RiBuilding2Line },
+  { path: '/institutes', name: '联培机构', icon: RiFlaskLine },
   { path: '/supervisors', name: '博导招生', icon: RiUserSearchLine },
   { path: '/?followed=1', name: '我的关注', icon: RiStarLine },
 ];
@@ -58,8 +61,8 @@ export function QuickSearch() {
       >
         {found.length > 0 && (
           <CommandPaletteSection title="院校">
-            {found.map(({ slug, name, place }) => (
-              <CommandPaletteItem key={slug} id={`/universities/${slug}`} icon={RiBuilding2Line} description={place}>{name}</CommandPaletteItem>
+            {found.map(({ slug, name, place, institute }) => (
+              <CommandPaletteItem key={slug} id={schoolPath({ slug, institute })} icon={institute ? RiFlaskLine : RiBuilding2Line} description={place}>{name}</CommandPaletteItem>
             ))}
           </CommandPaletteSection>
         )}

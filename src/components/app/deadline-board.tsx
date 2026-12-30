@@ -20,6 +20,7 @@ import { cx } from '@/utils/cx';
 import { DeadlineDetails } from './deadline-details';
 import { DeadlineRow } from './deadline-row';
 import { FilterSelect, SubjectPicker } from './filters';
+import { InstituteHint } from './institute-hint';
 import { MajorResults } from './major-results';
 import { Providers } from './providers';
 import { SchoolFilterRows } from './school-filters';
@@ -112,6 +113,7 @@ export function DeadlineBoard({ data, subjects, initialNow }: Props) {
     return (
       <Providers>
         {picker}
+        <InstituteHint subjects={filters.subjects} items={items} schools={schools} now={now} />
         <MajorResults subjects={chosen} filters={filters} now={now} isFollowed={isFollowed} onChange={set} onReset={() => { reset(); setPage(1); }} />
       </Providers>
     );

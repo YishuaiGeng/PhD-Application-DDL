@@ -1,0 +1,87 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { test } from 'node:test';
+import type { AdmissionWindow } from '../src/data/admissions.ts';
+import { schoolPath, schoolSummary, windowState } from '../src/lib/deadline.ts';
+import { activeCount, partnerOf, pickBatch, trimPartner, type PartnerBatch } from '../src/lib/institute.ts';
+import type { SearchSchool } from '../src/lib/major.ts';
+
+const now = Date.parse('2026-12-30T12:00:00+08:00');
+const source = { title: '通知', url: 'https://example.edu.cn/' };
+const window = (label: string, over: Partial<AdmissionWindow> = {}): AdmissionWindow => ({ label, source, ...over });
+const batch = (label: string, over: Partial<AdmissionWindow> = {}, related = false): PartnerBatch =>
+  ({ window: window(label, over), schoolWide: false, colleges: [], related });
+const pick = (...batches: PartnerBatch[]) => pickBatch(batches, now)?.window.label;
+
+test('还能报的批次优先于已截止的，相关学院的优先于其他学院', () => {
+  const closed = batch('已截止', { end: '2026-12-20' }, true);
+  const other = batch('其他学院', { end: '2027-03-10' });
+  assert.equal(pick(closed, other), '其他学院');
+  assert.equal(pick(other, batch('相关学院', { end: '2027-01-05' }, true)), '相关学院');
+  assert.equal(pick(other, batch('相关学院第二批', { start: '2027-03-01', end: '2027-04-01' }, true)), '相关学院第二批');
+});
+
+test('进行中优先于未开始；进行中取截止最晚的，未开始取最早开始的', () => {
+  const upcoming = batch('春季', { start: '2027-03-01', end: '2027-04-09' });
+  assert.equal(pick(upcoming, batch('秋季', { end: '2026-12-31' })), '秋季');
+  assert.equal(pick(batch('短', { end: '2026-12-31' }), batch('长', { end: '2027-01-08' })), '长');
+  assert.equal(pick(batch('五月', { start: '2027-05-20', end: '2027-05-23' }), upcoming), '春季');
+});
+
+test('官方预告的后续批次优先于已截止批次，笼统说明排在最后', () => {
+  const closed = batch('第一批', { end: '2026-12-20' });
+  assert.equal(pick(closed, batch('第二批预告', { tentative: true })), '第二批预告');
+  assert.equal(pick(closed, batch('时间以院系通知为准')), '第一批');
+  assert.equal(pick(), undefined);
+});
+
+const school: SearchSchool = {
+  slug: 'cn-1', name: '示例大学', region: '北京市', disciplines: ['0812'], tags: [], type: '',
+  windows: [
+    window('学校统一报名', { end: '2026-12-01' }),
+    window('申请考核报名', { end: '2027-01-10' }),
+    window('某实验室联合培养专项', { end: '2027-01-20' }),
+    window('非全日制工程博士报名', { end: '2027-01-16' }),
+    window('更早的批次', { end: '2026-09-01' }),
+    window('申请考核报名', { end: '2027-01-10', note: '历史学院另有要求' }),
+  ],
+  shared: [0, 4],
+  colleges: [{ name: '历史学院', windows: [5] }, { name: '文学院', windows: [1, 2, 3] }, { name: '计算机学院', windows: [1] }],
+};
+
+test('合作高校只列普通批次，相同批次合并，相关学院排在前面', () => {
+  const { batches } = partnerOf(school, [{ id: '0812', name: '计算机科学与技术' }]);
+  assert.deepEqual(batches.map(({ window: { label }, related }) => [label, related]), [
+    ['学校统一报名', false], ['申请考核报名', true], ['更早的批次', false],
+  ]);
+  assert.deepEqual(batches[1].colleges, ['计算机学院', '文学院', '历史学院']);
+  assert.equal(activeCount(batches, now), 1);
+  assert.deepEqual(trimPartner({ school, batches }, now).batches.map(({ window: { label } }) => label), ['学校统一报名', '申请考核报名']);
+});
+
+const read = (name: string) => JSON.parse(readFileSync(new URL(`../src/data/${name}`, import.meta.url), 'utf8'));
+
+test('机构数据：引用的高校都存在且不重复，日期可解析，来源是 https', () => {
+  const known = new Set(read('university-catalog.json').map(({ slug }: { slug: string }) => slug));
+  for (const { slug, partners, windows, source: { url } } of read('institutes.json')) {
+    assert.ok(!known.has(slug));
+    assert.equal(new Set(partners.slugs).size, partners.slugs.length);
+    for (const partner of partners.slugs) assert.ok(known.has(partner), partner);
+    for (const { start, end } of windows) assert.ok(Date.parse(start) < Date.parse(end));
+    assert.match(url, /^https:/);
+  }
+});
+
+test('中关村学院冬令营 1 月 4 日 14:00 截止，共 31 所共建高校', () => {
+  const [bza] = read('institutes.json');
+  const [{ start, end }] = bza.windows;
+  assert.equal(bza.partners.slugs.length, 31);
+  assert.equal(windowState(start, end, Date.parse('2027-01-04T13:59:59+08:00')), 'open');
+  assert.equal(windowState(start, end, Date.parse('2027-01-04T14:00:00+08:00')), 'closed');
+});
+
+test('机构链接到自己的详情页', () => {
+  assert.equal(schoolPath({ slug: 'bza', institute: true }), '/institutes/bza');
+  assert.equal(schoolPath({ slug: 'cn-1' }), '/universities/cn-1');
+  assert.equal(schoolSummary({ region: '北京市', tags: [], institute: true }), '北京市 · 联培机构');
+});

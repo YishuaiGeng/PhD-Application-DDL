@@ -10,6 +10,13 @@
 >
 > 已在使用的 `chsi-departments.json` 和 `chsi-disciplines.json` 同样来自研招网，是否继续使用需要项目负责人决定。
 
+> **联培机构（2026-12-30）**：机构页已上线，首个机构是北京中关村学院。与下文的差别：
+>
+> - `Institute` 增加 `region`、`summary`、`warning`、`details`，来源统一放在 `source`，以 `src/data/institutes.ts` 为准。
+> - 机构批次同时进入首页截止列表、日历导出、关注和 Ctrl+K 搜索；搜索相关学科时在结果上方提示。
+> - 合作高校每所只列一个批次，选取规则见 `src/lib/institute.ts`，不含专项和非全日制批次。
+> - 第 4.7 节的 `match` 关键词关联、列表筛选还没做，收录实验室时再加。
+
 ## 1. 总体方案
 
 ```

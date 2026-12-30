@@ -51,6 +51,8 @@ SHENBO_NOW=2026-12-04T14:00:00+08:00 pnpm build
 | `/` | 按专业查招生学院和报名时间；未选专业时是按时间排序的截止日期列表 |
 | `/schools` | 院校库：全部院校，含尚未公布日期的，可按榜单排序和对比 |
 | `/universities/:uni` | 院校详情：未截止事项、校级安排、考核安排、各院系时间 |
+| `/institutes` | 联培机构：新型学院和实验室的选拔时间 |
+| `/institutes/:slug` | 机构详情：学院选拔和合作高校报名两条时间线、报考须知 |
 | `/supervisors` | 博导招生：列表、投稿、审核 |
 | `/contact` | 申博咨询：微信二维码和咨询表单入口，只在页脚和院校详情页有链接 |
 
@@ -74,12 +76,15 @@ src/
 │   ├── college-majors-2027.json # 学院与专业的对应，取自院校自己公布的招生目录
 │   ├── major-index.ts         # 专业搜索的数据（仅构建时运行）
 │   ├── deadlines.ts           # 把逐院系窗口合并成截止项（仅构建时运行）
+│   ├── institutes.json        # 联培机构的选拔时间、合作高校和报考须知
+│   ├── institute-partners.ts  # 从院校数据提取合作高校的报名批次（仅构建时运行）
 │   ├── school-tags.json       # 985、211、双一流等标签与院校类型，取自数智升学院校库
 │   ├── school-records.ts      # 院校库列表数据
 │   └── university-catalog.json
 ├── lib/
 │   ├── deadline.ts            # 北京时间倒计时、筛选、排序（纯函数，有测试）
 │   ├── major.ts               # 专业匹配、学位类型、批次选取（纯函数，有测试）
+│   ├── institute.ts           # 合作高校批次的合并与选取（纯函数，有测试）
 │   └── ics.ts                 # 日历导出
 ├── hooks/                     # 时钟、关注、地址栏筛选同步
 ├── components/
@@ -103,8 +108,9 @@ tests/                         # 单元测试
 
 1. 新增院校：在 `university-catalog.json` 中加一条记录，校徽放入 `public/college-logos/`；
 2. 更新招生时间：在 `admissions-2027.json` 对应院校的 `windows` 或 `departments` 中填写，每条都要有官方来源链接；
-3. 完成一轮核验后，更新 `docs/admissions-2027-audit.json` 的 `checkedOn`，页面上的“数据核验至”读取该日期；
-4. 运行 `pnpm test && pnpm build`。
+3. 新增联培机构：在 `institutes.json` 中加一条记录，`slug` 不能与院校重复。没有官方通知的机构不收录，合作高校名单不完整时 `complete` 填 `false`；
+4. 完成一轮核验后，更新 `docs/admissions-2027-audit.json` 的 `checkedOn`，页面上的“数据核验至”读取该日期；
+5. 运行 `pnpm test && pnpm build`。
 
 查找新通知：`python scripts/find_updates.py --since 2026-12-09 --year 2027 --out updates.jsonl`。它从已收录的官方网站出发，列出该日期之后发布的通知，由人阅读原文后再录入。脚本限速运行，中断后用同一个 `--out` 继续。
 

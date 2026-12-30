@@ -37,7 +37,12 @@ export interface DeadlineSchool {
   tags: string[];
   /** 综合类、理工类等 */
   type: string;
+  /** 联培机构，详情页不在院校库 */
+  institute?: boolean;
 }
+
+export const schoolPath = ({ slug, institute }: Pick<DeadlineSchool, 'slug' | 'institute'>) =>
+  `/${institute ? 'institutes' : 'universities'}/${slug}`;
 
 export const SCHOOL_TYPES = ['综合类', '理工类', '医药类', '师范类', '农林类', '财经类', '政法类', '语言类', '艺术类', '体育类', '民族类', '军事类'];
 
@@ -48,8 +53,8 @@ export const shortRegion = (region: string) => region.replace(/(?:维吾尔|壮�
 export const topLevel = (tags: readonly string[]) => ['985', '211', '双一流'].find((level) => tags.includes(level));
 
 /** 院校名称下方的一行说明 */
-export const schoolSummary = ({ region, tags, rank }: Pick<DeadlineSchool, 'region' | 'tags' | 'rank'>) =>
-  [region, topLevel(tags), rank && `软科 ${rank}`].filter(Boolean).join(' · ');
+export const schoolSummary = ({ region, tags, rank, institute }: Pick<DeadlineSchool, 'region' | 'tags' | 'rank' | 'institute'>) =>
+  [region, topLevel(tags), rank && `软科 ${rank}`, institute && '联培机构'].filter(Boolean).join(' · ');
 
 export const KIND_LABEL: Record<DeadlineKind, string> = {
   registration: '报名',

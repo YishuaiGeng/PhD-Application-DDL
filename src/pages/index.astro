@@ -1,6 +1,7 @@
 ---
 import { DeadlineBoard } from '@/components/app/deadline-board';
 import { currentDeadlines, dataAddedOn, dataCheckedOn, deadlineSchools, subjectOptions } from '@/data/deadlines';
+import { instituteSchools } from '@/data/institutes';
 import { SITE } from '@/data/site';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { buildNow } from '@/lib/clock';
@@ -8,7 +9,7 @@ import { daysSince } from '@/lib/deadline';
 
 const items = currentDeadlines(buildNow);
 const listed = new Set(items.map(({ school }) => school));
-const data = JSON.stringify({ items, schools: deadlineSchools.filter(({ slug }) => listed.has(slug)) });
+const data = JSON.stringify({ items, schools: [...deadlineSchools, ...instituteSchools].filter(({ slug }) => listed.has(slug)) });
 ---
 <BaseLayout title={`${SITE.year} 年博士招生截止日期`} active="deadlines">
   <header class="flex flex-col gap-2">

@@ -4,6 +4,7 @@ import admissionsJson from './admissions-2027.json';
 import disciplineCatalog from './chsi-disciplines.json';
 import audit from '../../docs/admissions-2027-audit.json';
 import type { AdmissionWindow, SchoolAdmissions } from './admissions';
+import { institutes, windowsOfInstitute } from './institutes';
 import { schoolRankings } from './school-rankings';
 import schoolTags from './school-tags.json';
 import { universities } from './universities';
@@ -76,19 +77,26 @@ function mergeWindows(school: string, { windows, departments }: SchoolAdmissions
   return [...merged.values()].sort((a, b) => endInstant(a.end) - endInstant(b.end));
 }
 
-const itemsBySchool = new Map(Object.entries(schools).map(([slug, record]) => [slug, mergeWindows(slug, record)]));
+const records: [slug: string, SchoolAdmissions][] = [
+  ...Object.entries(schools),
+  ...institutes.map((institute): [string, SchoolAdmissions] => [institute.slug, { windows: windowsOfInstitute(institute), departments: [] }]),
+];
+const itemsBySchool = new Map(records.map(([slug, record]) => [slug, mergeWindows(slug, record)]));
+
+/** 全部事项，含早已截止的 */
+export const deadlinesOf = (slug: string): DeadlineItem[] => itemsBySchool.get(slug) ?? [];
 
 export function currentDeadlinesOf(slug: string, now: number): DeadlineItem[] {
   const since = now - KEEP_CLOSED_DAYS * 86_400_000;
-  return (itemsBySchool.get(slug) ?? []).filter(({ end }) => endInstant(end) >= since);
+  return deadlinesOf(slug).filter(({ end }) => endInstant(end) >= since);
 }
 
 export const currentDeadlines = (now: number) =>
-  universities.flatMap(({ slug }) => currentDeadlinesOf(slug, now));
+  [...universities, ...institutes].flatMap(({ slug }) => currentDeadlinesOf(slug, now));
 
 /** 院校列表展示的报名批次：国内考生最近的进行中批次，其次即将开始，最后是刚结束的 */
 export function keyRegistrationOf(slug: string, now: number): DeadlineItem | undefined {
-  const items = (itemsBySchool.get(slug) ?? [])
+  const items = deadlinesOf(slug)
     .filter(({ kind, audience, tentative }) => kind === 'registration' && audience === 'domestic' && !tentative);
   const upcoming = items
     .filter(({ start, end }) => windowState(start, end, now) === 'upcoming')

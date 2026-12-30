@@ -3,7 +3,7 @@ import { Chip } from '@/components/base/badges/chip';
 import { Button } from '@/components/base/buttons/button';
 import { useNow } from '@/hooks/use-now';
 import {
-  countdown, daysLeft, dueOf, formatEnd, formatStart, hasClock, KIND_LABEL, schoolSummary, urgencyOf, windowState,
+  countdown, daysLeft, dueOf, formatEnd, formatStart, hasClock, KIND_LABEL, schoolPath, schoolSummary, urgencyOf, windowState,
   type DeadlineItem, type DeadlineSchool, type Urgency,
 } from '@/lib/deadline';
 import { buildIcs, downloadIcs } from '@/lib/ics';
@@ -53,7 +53,7 @@ export function Countdown({ item, initialNow, large = false }: CountdownProps) {
   );
 }
 
-export function scopeText({ departments, schoolWide }: DeadlineItem) {
+export function scopeText({ departments, schoolWide }: Pick<DeadlineItem, 'departments' | 'schoolWide'>) {
   if (!departments.length) return '校级通知';
   const names = departments.length > 2 ? `${departments[0]} 等 ${departments.length} 个院系` : departments.join('、');
   return schoolWide ? `校级通知，含${names}` : names;
@@ -95,10 +95,10 @@ export function DeadlineRow({ item, school, now, onOpen, hideSchool = false, sho
     <li className={cx('group/row relative py-4 transition-colors duration-150 hover:bg-background-primary-hover', hideSchool ? SCHOOL_ROW_GRID : ROW_GRID)}>
       {!hideSchool && (
         <div className="order-1 flex min-w-0 items-center gap-3 lg:order-none">
-          <SchoolLogo slug={school.slug} className="size-10" />
+          <SchoolLogo slug={school.slug} institute={school.institute} className="size-10" />
           <div className="min-w-0">
             <a
-              href={withBase(`/universities/${school.slug}`)}
+              href={withBase(schoolPath(school))}
               className="relative z-10 text-headline-semibold text-text-primary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring"
             >
               {school.name}
@@ -122,7 +122,7 @@ export function DeadlineRow({ item, school, now, onOpen, hideSchool = false, sho
           {showKind && <Chip variant="caption" color="blue" className="py-0.5">{KIND_LABEL[item.kind]}</Chip>}
           {upcoming && <Chip variant="caption" color="cyan" className="py-0.5">{formatStart(item.start!).date.slice(5)} 开始</Chip>}
           <ItemChips item={item} />
-          <span className="min-w-0 text-body-2-regular text-text-secondary">{scopeText(item)}</span>
+          <span className="min-w-0 text-body-2-regular text-text-secondary">{school.institute ? '入选后仍需高校录取' : scopeText(item)}</span>
         </div>
       </div>
       <p className="order-4 text-body-medium text-text-primary tabular-nums lg:order-none">

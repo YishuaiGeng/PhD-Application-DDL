@@ -5,7 +5,7 @@ import { Button, ButtonLink } from '@/components/base/buttons/button';
 import { Modal, ModalBody, ModalFooter, ModalHeader } from '@/components/base/modal/modal';
 import { ProgressTrack } from '@/components/base/progress/progress';
 import {
-  elapsedPercent, formatEnd, formatStart, isReposted, KIND_LABEL, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
+  elapsedPercent, formatEnd, formatStart, isReposted, KIND_LABEL, schoolPath, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
 } from '@/lib/deadline';
 import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
@@ -86,7 +86,7 @@ export function DeadlineDetails({ item, school, now, onClose }: Props) {
             </div>
           </ModalBody>
           <ModalFooter>
-            <ButtonLink href={withBase(`/universities/${school.slug}`)} variant="secondary">院校详情</ButtonLink>
+            <ButtonLink href={withBase(schoolPath(school))} variant="secondary">{school.institute ? '机构详情' : '院校详情'}</ButtonLink>
             <Button leadingIcon={RiCalendarScheduleLine} onClick={() => exportItem(item, school)}>加入日历</Button>
           </ModalFooter>
         </>

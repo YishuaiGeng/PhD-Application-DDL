@@ -1,15 +1,14 @@
-import { RiCalendarScheduleLine, RiExternalLinkLine, RiFilter3Line, RiRefreshLine } from '@remixicon/react';
+import { RiCalendarScheduleLine, RiFilter3Line, RiRefreshLine } from '@remixicon/react';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Chip, type ChipColor } from '@/components/base/badges/chip';
+import { Chip } from '@/components/base/badges/chip';
 import { Button } from '@/components/base/buttons/button';
 import { Pagination } from '@/components/base/pagination/pagination';
 import { SearchField } from '@/components/base/search-field/search-field';
 import { SegmentedControl, SegmentedControlItem } from '@/components/base/segmented-control/segmented-control';
 import { Spinner } from '@/components/base/spinner/spinner';
 import { Switch } from '@/components/base/switch/switch';
-import type { AdmissionWindow } from '@/data/admissions';
 import {
-  daysLeft, endInstant, formatRange, formatStart, isReposted, matchesSchool, ROUTES, routesOf, schoolSummary, startInstant,
+  endInstant, matchesSchool, ROUTES, routesOf, schoolSummary, startInstant,
   type DeadlineFilters, type DeadlineItem, type Route,
 } from '@/lib/deadline';
 import { buildIcs, downloadIcs } from '@/lib/ics';
@@ -24,6 +23,7 @@ import { FollowButton } from './follow-button';
 import { SchoolFilterRows } from './school-filters';
 import { SchoolLogo } from './school-logo';
 import { outlinedField, panel, quietButton } from './styles';
+import { WindowLine } from './window-line';
 
 const PAGE_SIZE = 20;
 const COLLEGE_PREVIEW = 4;
@@ -43,38 +43,10 @@ function loadSchools() {
   return request;
 }
 
-function badge(window: AdmissionWindow | undefined, state: RowState, now: number): { text: string; color: ChipColor } {
-  if (!window || state === 'none') return { text: '未收录', color: 'neutral' };
-  if (state === 'closed') return { text: '已截止', color: 'neutral' };
-  if (state === 'undated') return { text: '时间未定', color: 'yellow' };
-  if (state === 'upcoming') return { text: `${formatStart(window.start!).date.slice(5)} 开始`, color: 'cyan' };
-  const days = daysLeft(window.end!, now);
-  return { text: days ? `剩 ${days} 天` : '今天截止', color: days <= 3 ? 'rose' : days <= 7 ? 'orange' : 'lime' };
-}
-
-function WindowLine({ applied: { window, scope }, now, splitDegree }: { applied: AppliedWindow; now: number; splitDegree: boolean }) {
-  const { text, color } = badge(window, stateOf(window, now), now);
-  const range = formatRange(window);
-  return (
-    <li className="flex items-start gap-2">
-      <Chip variant="caption" color={color} className="shrink-0 py-0.5">{text}</Chip>
-      <div className="min-w-0 text-body-2-regular text-text-secondary">
-        <p className="text-text-primary">
-          {window.label}
-          {range && <span className="tabular-nums"> · {range}</span>}
-          {window.tentative && '（暂定）'}
-        </p>
-        {window.note && <p>{window.note}</p>}
-        <p>
-          {[scope === 'school' && '学校统一时间', splitDegree && degreeOfWindow(window) === 'unknown' && '官方未注明学位类型'].filter(Boolean).map((note) => <span key={String(note)}>{note} · </span>)}
-          <a href={window.source.url} target="_blank" rel="noopener noreferrer" className="text-link">
-            {isReposted(window.source.url) ? '第三方转载，请到官网核对' : '官方通知'}<RiExternalLinkLine aria-hidden className="ms-0.5 inline size-3.5" />
-          </a>
-        </p>
-      </div>
-    </li>
-  );
-}
+const remarksOf = ({ window, scope }: AppliedWindow, splitDegree: boolean) => [
+  ...(scope === 'school' ? ['学校统一时间'] : []),
+  ...(splitDegree && degreeOfWindow(window) === 'unknown' ? ['官方未注明学位类型'] : []),
+];
 
 function CollegeRow({ college, now, splitDegree }: { college: CollegeResult; now: number; splitDegree: boolean }) {
   const [expanded, setExpanded] = useState(false);
@@ -96,7 +68,7 @@ function CollegeRow({ college, now, splitDegree }: { college: CollegeResult; now
       </div>
       <div className="flex min-w-0 flex-col items-start gap-2">
         {shown.length > 0
-          ? <ul className="flex flex-col gap-2">{shown.map((applied, index) => <WindowLine key={index} applied={applied} now={now} splitDegree={splitDegree} />)}</ul>
+          ? <ul className="flex flex-col gap-2">{shown.map((applied, index) => <li key={index}><WindowLine window={applied.window} now={now} remarks={remarksOf(applied, splitDegree)} /></li>)}</ul>
           : <p className="text-body-2-regular text-text-secondary">{windows.length ? '普通批次的报名时间未收录' : '2027 级报名时间未收录'}</p>}
         {windows.length > first.length && (
           <Button variant="ghost" size="xs" className={quietButton} aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>
