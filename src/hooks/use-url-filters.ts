@@ -1,7 +1,10 @@
 import { useEffect, useState } from 'react';
 
 /** 筛选条件与地址栏同步，刷新、收藏和分享链接都能还原当前视图 */
-export function useUrlFilters<Filters extends { [Key in keyof Filters]: string }>(defaults: Filters) {
+export function useUrlFilters<Filters extends { [Key in keyof Filters]: string }>(
+  defaults: Filters,
+  normalize?: (filters: Filters) => Filters,
+) {
   const [filters, setFilters] = useState(defaults);
   const [ready, setReady] = useState(false);
 
@@ -9,13 +12,14 @@ export function useUrlFilters<Filters extends { [Key in keyof Filters]: string }
     const restore = () => {
       const params = new URLSearchParams(location.search);
       const entries = Object.keys(defaults).map((key) => [key, params.get(key) ?? defaults[key as keyof Filters]]);
-      setFilters(Object.fromEntries(entries) as Filters);
+      const restored = Object.fromEntries(entries) as Filters;
+      setFilters(normalize ? normalize(restored) : restored);
       setReady(true);
     };
     restore();
     window.addEventListener('popstate', restore);
     return () => window.removeEventListener('popstate', restore);
-  }, [defaults]);
+  }, [defaults, normalize]);
 
   useEffect(() => {
     if (!ready) return;

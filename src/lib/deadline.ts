@@ -63,6 +63,7 @@ export function regionsBySchoolCount(schools: readonly Pick<DeadlineSchool, 'reg
 export const shortRegion = (region: string) => region.replace(/(?:维吾尔|壮族|回族)?自治区$|[省市]$/, '');
 
 export const PRIMARY_LEVELS = ['985', '211', '双一流'];
+export const SCHOOL_LEVELS = [...PRIMARY_LEVELS, 'C9'];
 
 /** 简短说明中只显示最高的一项层次 */
 export const topLevel = (tags: readonly string[]) => PRIMARY_LEVELS.find((level) => tags.includes(level));
@@ -200,6 +201,17 @@ export interface SchoolTagGroup {
 }
 
 export type SchoolTagFilters = ReturnType<typeof schoolTagFilters>;
+
+/** 忽略旧链接中已下线的层次，把早期放在 tag 里的联盟、特色等移回 extraTag。 */
+export function normalizeSchoolTags({ tag, extraTag }: Pick<SchoolFilters, 'tag' | 'extraTag'>, groups: readonly SchoolTagGroup[]) {
+  const levels = tag.split(',');
+  const extras = new Set([...extraTag.split(','), ...levels]);
+  const available = new Set(groups.flatMap(({ tags }) => tags));
+  return {
+    tag: levels.filter((value) => SCHOOL_LEVELS.includes(value)).join(',') || 'all',
+    extraTag: [...extras].filter((value) => available.has(value)).join(',') || 'all',
+  };
+}
 
 export function matchesSchool(
   school: Pick<DeadlineSchool, 'region' | 'rank' | 'tags' | 'type'>,

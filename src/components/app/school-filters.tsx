@@ -1,8 +1,6 @@
 import type { Selection } from 'react-aria-components';
 import { Tag, TagGroup } from '@/components/base/tag-group/tag-group';
-import { SCHOOL_TYPES, shortRegion, type SchoolFilters, type SchoolTagFilters } from '@/lib/deadline';
-
-const LEVELS = ['985', '211', '双一流', 'C9', '强基', '101计划'];
+import { SCHOOL_LEVELS, SCHOOL_TYPES, shortRegion, type SchoolFilters, type SchoolTagFilters } from '@/lib/deadline';
 
 interface FilterRowProps {
   label: string;
@@ -55,7 +53,7 @@ interface SchoolFilterRowsProps {
 export function SchoolFilterRows({ regions, filters, tagFilters, onChange }: SchoolFilterRowsProps) {
   return (
     <div className="flex flex-col gap-2.5">
-      <FilterRow label="院校层次" multiple options={LEVELS} value={filters.tag} onChange={(tag) => onChange({ tag })} />
+      <FilterRow label="院校层次" multiple options={SCHOOL_LEVELS} value={filters.tag} onChange={(tag) => onChange({ tag })} />
       <FilterRow label="地区" multiple options={regions} format={shortRegion} value={filters.region} onChange={(region) => onChange({ region })} />
       <FilterRow label="院校类型" multiple options={SCHOOL_TYPES} value={filters.type} onChange={(type) => onChange({ type })} />
       {tagFilters.rows.map(({ label, tags, selected }) => (

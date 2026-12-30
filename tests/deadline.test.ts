@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
   audienceOf, bucketOf, compareDeadlines, countdown, daysLeft, DEFAULT_FILTERS, dueOf, elapsedPercent, formatEnd,
-  matchesDeadline, matchesSchool, offersSubject, regionsBySchoolCount, routesOf, schoolSummary, schoolTagFilters, shortRegion, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
+  matchesDeadline, matchesSchool, normalizeSchoolTags, offersSubject, regionsBySchoolCount, routesOf, SCHOOL_LEVELS, schoolSummary, schoolTagFilters, shortRegion, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
 } from '../src/lib/deadline.ts';
 import { buildIcs } from '../src/lib/ics.ts';
 
@@ -159,6 +159,15 @@ test('院校库附加标签同栏取并集，跨栏取交集，按生效栏数�
   assert.equal(filters.matches(['E9', '两电一邮']), false);
   assert.equal(filters.matches(['国防七子']), false);
   assert.deepEqual(filters.rows[2].selected, []);
+});
+
+test('申博层次不含本科项目，旧链接只保留仍可选择的层次和特色', () => {
+  assert.deepEqual(SCHOOL_LEVELS, ['985', '211', '双一流', 'C9']);
+  const restore = (tag: string, extraTag = 'all') => normalizeSchoolTags({ tag, extraTag }, moreTags);
+  assert.deepEqual(restore('强基,101计划'), { tag: 'all', extraTag: 'all' });
+  assert.deepEqual(restore('985,101计划,C9', 'E9,强基'), { tag: '985,C9', extraTag: 'E9' });
+  assert.deepEqual(restore('国防七子'), { tag: 'all', extraTag: '国防七子' });
+  assert.deepEqual(restore('211,强基,国防七子', 'E9'), { tag: '211', extraTag: 'E9,国防七子' });
 });
 
 test('从单选链接追加多选，清空一栏保留其他栏，全部清空恢复不限', () => {

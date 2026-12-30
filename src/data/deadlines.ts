@@ -9,7 +9,7 @@ import { schoolRankings } from './school-rankings';
 import schoolTags from './school-tags.json';
 import { universities } from './universities';
 import {
-  audienceOf, endInstant, regionsBySchoolCount, routesOf, startInstant, windowState,
+  audienceOf, endInstant, regionsBySchoolCount, routesOf, SCHOOL_LEVELS, startInstant, windowState,
   type DeadlineItem, type DeadlineSchool,
 } from '@/lib/deadline';
 import { isSpecial } from '@/lib/major';
@@ -34,7 +34,12 @@ export function rankNumber(label: string | undefined): number | undefined {
 const tagsBySchool: Record<string, { type: string; tags: string[] }> = schoolTags.schools;
 
 /** 首页和院校库共用的高校联盟、工科特色和艺术医药筛选栏 */
-export const moreTagGroups = Object.entries(schoolTags.groups).slice(1).map(([label, tags]) => ({ label, tags }));
+export const moreTagGroups = Object.entries(schoolTags.groups)
+  .filter(([label]) => label !== '院校层次')
+  .map(([label, tags]) => ({ label, tags }));
+
+/** 原始院校库还包含本科招生项目，申博页面只下发可筛选的标签。 */
+const visibleTags = new Set([...SCHOOL_LEVELS, ...moreTagGroups.flatMap(({ tags }) => tags)]);
 
 export const deadlineSchools: DeadlineSchool[] = universities.map((u) => ({
   slug: u.slug,
@@ -43,7 +48,7 @@ export const deadlineSchools: DeadlineSchool[] = universities.map((u) => ({
   city: u.city,
   rank: rankNumber(schoolRankings.get(u.slug)?.bcur?.label),
   disciplines: u.disciplines,
-  tags: tagsBySchool[u.slug]?.tags ?? [],
+  tags: tagsBySchool[u.slug]?.tags.filter((tag) => visibleTags.has(tag)) ?? [],
   type: tagsBySchool[u.slug]?.type ?? u.type ?? '',
   noLogo: !u.logoUrl,
   category: u.category,
