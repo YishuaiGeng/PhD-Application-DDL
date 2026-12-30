@@ -1,4 +1,4 @@
-import { RiCalendarScheduleLine, RiFilter3Line, RiRefreshLine } from '@remixicon/react';
+import { RiCalendarScheduleLine, RiRefreshLine } from '@remixicon/react';
 import { useEffect, useMemo, useState } from 'react';
 import { Chip } from '@/components/base/badges/chip';
 import { Button } from '@/components/base/buttons/button';
@@ -8,7 +8,7 @@ import { SegmentedControl, SegmentedControlItem } from '@/components/base/segmen
 import { Spinner } from '@/components/base/spinner/spinner';
 import { Switch } from '@/components/base/switch/switch';
 import {
-  endInstant, matchesSchool, ROUTES, routesOf, schoolSummary, startInstant,
+  countSelectedFilters, endInstant, MAJOR_FILTER_DEFAULTS, matchesSchool, ROUTES, routesOf, schoolSummary, startInstant,
   type DeadlineFilters, type DeadlineItem, type Route, type SchoolTagFilters,
 } from '@/lib/deadline';
 import { buildIcs, downloadIcs } from '@/lib/ics';
@@ -23,7 +23,7 @@ import { cx } from '@/utils/cx';
 import { FilterSelect } from './filters';
 import { FollowButton } from './follow-button';
 import { SchoolBadges } from '@/components/app/school-badges';
-import { SchoolFilterRows } from './school-filters';
+import { SchoolFilterBar } from './school-filters';
 import { SchoolLogo } from './school-logo';
 import { outlinedField, panel, quietButton, resultTarget } from './styles';
 import { WindowLine } from './window-line';
@@ -153,7 +153,6 @@ export function MajorResults({ subjects, initialSchools, regions, filters, tagFi
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const [page, setPage] = useState(1);
-  const [showFilters, setShowFilters] = useState(false);
   const { listRef, showResults } = useResultList();
 
   useEffect(() => {
@@ -191,7 +190,7 @@ export function MajorResults({ subjects, initialSchools, regions, filters, tagFi
       || (a.result.school.rank ?? Infinity) - (b.result.school.rank ?? Infinity));
   const pages = Math.max(1, Math.ceil(results.length / PAGE_SIZE));
   const current = Math.min(page, pages);
-  const extraFilters = (['route', 'rank'] as const).filter((key) => filters[key] !== 'all').length;
+  const filterCount = countSelectedFilters(filters, MAJOR_FILTER_DEFAULTS);
   const update = (patch: Partial<DeadlineFilters>) => { onChange(patch); setPage(1); };
   const showOpen = (confirmedOnly: boolean) => {
     update({ state: 'open', catalog: confirmedOnly ? '1' : filters.catalog });
@@ -233,21 +232,20 @@ export function MajorResults({ subjects, initialSchools, regions, filters, tagFi
             )}
           </div>
         )}
-        <div className="flex flex-wrap items-start gap-3">
-          <SearchField aria-label="在结果中搜索院校或学院" placeholder="在结果中搜索院校或学院" shape="rounded" value={filters.q} onChange={(q) => update({ q })} onSubmit={showResults} className={cx(outlinedField, 'sm:w-auto sm:flex-1')} />
-          <Button variant="secondary" leadingIcon={RiFilter3Line} aria-expanded={showFilters} onClick={() => setShowFilters(!showFilters)}>
-            {extraFilters ? `筛选 ${extraFilters}` : '筛选'}
-          </Button>
-          <Switch size="sm" isSelected={Boolean(filters.catalog)} onChange={(on) => update({ catalog: on ? '1' : '' })} className="h-9">仅看 2027 级目录已确认</Switch>
-          <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
-        </div>
-        {showFilters && (
-          <div className="grid grid-cols-2 gap-3 rounded-2xl bg-background-secondary-default p-4">
+        <SchoolFilterBar
+          regions={regions} filters={filters} tagFilters={tagFilters} onChange={update}
+          count={filterCount} onClear={() => update(MAJOR_FILTER_DEFAULTS)}
+          search={<SearchField aria-label="在结果中搜索院校或学院" placeholder="在结果中搜索院校或学院" shape="rounded" value={filters.q} onChange={(q) => update({ q })} onSubmit={showResults} className={cx(outlinedField, 'sm:w-auto sm:flex-1')} />}
+          actions={<>
+            <Switch size="sm" isSelected={Boolean(filters.catalog)} onChange={(on) => update({ catalog: on ? '1' : '' })} className="h-9">仅看 2027 级目录已确认</Switch>
+            <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
+          </>}
+        >
+          <div className="grid grid-cols-2 gap-3">
             <FilterSelect label="招生方式" value={filters.route} options={ROUTE_OPTIONS} onChange={(route) => update({ route })} />
             <FilterSelect label="软科排名" value={filters.rank} options={RANKS} onChange={(rank) => update({ rank })} />
           </div>
-        )}
-        <SchoolFilterRows regions={regions} filters={filters} tagFilters={tagFilters} onChange={update} />
+        </SchoolFilterBar>
       </section>
 
       <section ref={listRef} id="schools" tabIndex={-1} aria-label="招生学院" className={cx(panel, resultTarget)}>

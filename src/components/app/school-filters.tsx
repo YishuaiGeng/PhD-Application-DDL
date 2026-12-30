@@ -1,6 +1,12 @@
+import { RiArrowUpSLine, RiFilter3Line } from '@remixicon/react';
+import { useId, useRef, useState, type ReactNode } from 'react';
 import type { Selection } from 'react-aria-components';
+import { Counter } from '@/components/base/badges/counter';
+import { Button } from '@/components/base/buttons/button';
 import { Tag, TagGroup } from '@/components/base/tag-group/tag-group';
 import { SCHOOL_LEVELS, SCHOOL_TYPES, shortRegion, type SchoolFilters, type SchoolTagFilters } from '@/lib/deadline';
+import { cx } from '@/utils/cx';
+import { quietButton } from './styles';
 
 interface FilterRowProps {
   label: string;
@@ -49,8 +55,62 @@ interface SchoolFilterRowsProps {
   onChange: (patch: Partial<Omit<SchoolFilters, 'rank'>>) => void;
 }
 
-/** 截止列表、专业搜索和院校库共用的六栏多选筛选。 */
-export function SchoolFilterRows({ regions, filters, tagFilters, onChange }: SchoolFilterRowsProps) {
+interface SchoolFilterBarProps extends SchoolFilterRowsProps {
+  search: ReactNode;
+  actions: ReactNode;
+  suggestion?: ReactNode;
+  children: ReactNode;
+  count: number;
+  onClear: () => void;
+}
+
+/** 面板开合只影响显示，已选条件和分享链接由所在页面维护。 */
+export function SchoolFilterBar({ search, actions, suggestion, children, count, onClear, ...rows }: SchoolFilterBarProps) {
+  const [expanded, setExpanded] = useState(false);
+  const id = useId();
+  const toolbar = useRef<HTMLDivElement>(null);
+  const trigger = useRef<HTMLButtonElement>(null);
+
+  function collapse() {
+    setExpanded(false);
+    trigger.current?.focus({ preventScroll: true });
+    toolbar.current?.scrollIntoView({ block: 'nearest' });
+  }
+
+  return (
+    <div className="flex flex-col gap-3">
+      <div ref={toolbar} className="flex scroll-mt-32 flex-wrap items-start gap-x-2 gap-y-3 sm:gap-x-3 lg:scroll-mt-20">
+        {search}
+        <Button
+          ref={trigger}
+          variant="secondary"
+          leadingIcon={RiFilter3Line}
+          aria-expanded={expanded}
+          aria-controls={expanded ? id : undefined}
+          onClick={() => setExpanded(!expanded)}
+          className={cx(expanded && 'border-border-focus-ring')}
+        >
+          筛选
+          {count > 0 && <Counter color="primary" className="ms-1.5 tabular-nums">{count}</Counter>}
+        </Button>
+        {actions}
+      </div>
+      {suggestion}
+      {expanded && (
+        <div id={id} className="flex flex-col gap-4 rounded-3xl border border-border-button-default bg-background-primary-default p-3 sm:p-4">
+          {children}
+          <SchoolFilterRows {...rows} />
+          <div className="flex items-center justify-end gap-2 border-t border-separator-border pt-3">
+            <Button variant="ghost" size="small" className={cx(quietButton, 'disabled:bg-transparent disabled:text-text-tertiary')} onClick={onClear} disabled={!count}>清空条件</Button>
+            <Button variant="secondary" size="small" trailingIcon={RiArrowUpSLine} onClick={collapse}>收起筛选</Button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function SchoolFilterRows({ regions, filters, tagFilters, onChange }: SchoolFilterRowsProps) {
   return (
     <div className="flex flex-col gap-2.5">
       <FilterRow label="院校层次" multiple options={SCHOOL_LEVELS} value={filters.tag} onChange={(tag) => onChange({ tag })} />

@@ -1,4 +1,4 @@
-import { RiExternalLinkLine, RiFilter3Line, RiRefreshLine } from '@remixicon/react';
+import { RiExternalLinkLine, RiRefreshLine } from '@remixicon/react';
 import { useMemo, useState } from 'react';
 import { Chip, type ChipColor } from '@/components/base/badges/chip';
 import { Button } from '@/components/base/buttons/button';
@@ -13,7 +13,7 @@ import type { SchoolRankings } from '@/data/school-rankings';
 import { useFollows } from '@/hooks/use-follows';
 import { useNow } from '@/hooks/use-now';
 import { useSchoolFilters } from '@/hooks/use-school-filters';
-import { daysLeft, formatEnd, formatStart, isReposted, matchesSchool, offersSubject, windowState, type SchoolTagGroup } from '@/lib/deadline';
+import { countSelectedFilters, daysLeft, formatEnd, formatStart, isReposted, matchesSchool, offersSubject, SCHOOL_FILTER_DEFAULTS, windowState, type SchoolTagGroup } from '@/lib/deadline';
 import { selectRegistration } from '@/lib/school-registration';
 import { useResultList } from '@/hooks/use-result-list';
 import { withBase } from '@/lib/url';
@@ -23,13 +23,14 @@ import { FilterSelect, SubjectPicker } from './filters';
 import { FollowButton } from './follow-button';
 import { Providers } from './providers';
 import { SchoolBadges } from '@/components/app/school-badges';
-import { SchoolFilterRows } from './school-filters';
+import { SchoolFilterBar } from './school-filters';
 import { SchoolLogo } from './school-logo';
 import { outlinedField, panel, quietButton, resultTarget } from './styles';
 
 const PAGE_SIZE = 24;
 const COMPARE_LIMIT = 3;
-const DEFAULTS = { q: '', subjects: '', region: 'all', city: 'all', tag: 'all', type: 'all', extraTag: 'all', status: 'all', review: 'all', board: 'bcur', followed: '' };
+const PANEL_DEFAULTS = { ...SCHOOL_FILTER_DEFAULTS, city: 'all', status: 'all', review: 'all' };
+const DEFAULTS = { ...PANEL_DEFAULTS, q: '', subjects: '', board: 'bcur', followed: '' };
 const STATUSES = [['all', '不限'], ['open', '报名中'], ['upcoming', '尚未开始'], ['closed', '已截止'], ['pending', '日期待收录']] as const;
 const REVIEWS = [['all', '不限'], ['笔试', '有笔试记录'], ['面试', '有面试记录'], ['pending', '考核待核实']] as const;
 const GRID = 'lg:grid lg:grid-cols-[minmax(0,13rem)_5.5rem_9.5rem_minmax(0,1fr)_6.5rem] lg:items-center lg:gap-x-5';
@@ -86,7 +87,6 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
   const { isFollowed } = useFollows();
   const [page, setPage] = useState(1);
   const [selected, setSelected] = useState<string[]>([]);
-  const [showFilters, setShowFilters] = useState(false);
   const [comparing, setComparing] = useState(false);
   const { listRef, showResults } = useResultList();
   const board = boards.find(({ id }) => id === filters.board) ?? boards[0];
@@ -114,10 +114,8 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
   const current = Math.min(page, pages);
   const compared = selected.flatMap((slug) => schools.find((school) => school.slug === slug) ?? []);
 
-  const extraFilters = (['city', 'status', 'review'] as const).filter((key) => filters[key] !== 'all').length;
-  const changed = extraFilters > 0 || tagFilters.activeCount > 0
-    || [filters.region, filters.tag, filters.type].some((value) => value !== 'all')
-    || Boolean(filters.q || filters.subjects || filters.followed);
+  const filterCount = countSelectedFilters(filters, PANEL_DEFAULTS);
+  const changed = filterCount > 0 || Boolean(filters.q || filters.subjects || filters.followed);
 
   const update = (patch: Partial<typeof DEFAULTS>) => {
     set(patch);
@@ -127,35 +125,30 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
   return (
     <Providers>
       <section aria-label="筛选" className="flex flex-col gap-3">
-        <div className="flex flex-wrap items-start gap-3">
-          <SearchField
-            aria-label="搜索院校或城市"
-            placeholder="搜院校、简称或城市"
-            shape="rounded"
-            value={filters.q}
-            onChange={(q) => update({ q })}
-            onSubmit={showResults}
-            className={cx(outlinedField, 'sm:w-auto sm:flex-1')}
-          />
-          <SubjectPicker options={subjects} value={filters.subjects} onChange={(value) => update({ subjects: value })} className="w-full sm:w-auto sm:flex-1" />
-          <Button variant="secondary" leadingIcon={RiFilter3Line} aria-expanded={showFilters} onClick={() => setShowFilters(!showFilters)}>
-            {extraFilters ? `筛选 ${extraFilters}` : '筛选'}
-          </Button>
-          <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
-        </div>
-        {showFilters && (
-          <div className="grid grid-cols-2 gap-3 rounded-3xl border border-border-button-default bg-background-secondary-default p-4 lg:grid-cols-3">
+        <SchoolFilterBar
+          regions={regions} filters={filters} tagFilters={tagFilters}
+          onChange={(patch) => update('region' in patch ? { ...patch, city: 'all' } : patch)}
+          count={filterCount} onClear={() => update(PANEL_DEFAULTS)}
+          search={<>
+            <SearchField
+              aria-label="搜索院校或城市"
+              placeholder="搜院校、简称或城市"
+              shape="rounded"
+              value={filters.q}
+              onChange={(q) => update({ q })}
+              onSubmit={showResults}
+              className={cx(outlinedField, 'sm:w-auto sm:flex-1')}
+            />
+            <SubjectPicker options={subjects} value={filters.subjects} onChange={(value) => update({ subjects: value })} className="w-full sm:w-auto sm:flex-1" />
+          </>}
+          actions={<Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>}
+        >
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
             <FilterSelect label="城市" value={filters.city} options={cities} onChange={(city) => update({ city })} />
             <FilterSelect label="报名状态" value={filters.status} options={STATUSES} onChange={(status) => update({ status })} />
             <FilterSelect label="考核" value={filters.review} options={REVIEWS} onChange={(review) => update({ review })} />
           </div>
-        )}
-        <SchoolFilterRows
-          regions={regions}
-          filters={filters}
-          tagFilters={tagFilters}
-          onChange={(patch) => update('region' in patch ? { ...patch, city: 'all' } : patch)}
-        />
+        </SchoolFilterBar>
       </section>
 
       <section ref={listRef} tabIndex={-1} aria-label="院校列表" className={cx(panel, resultTarget)}>

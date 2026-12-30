@@ -219,6 +219,18 @@ export interface SchoolFilters {
   extraTag: string;
 }
 
+/** 收起筛选时仍需显示生效条件的数量。多选项逐项计数，单选项和各自的默认值比较。 */
+export function countSelectedFilters<K extends string>(filters: Record<NoInfer<K>, string>, defaults: Record<K, string>) {
+  return (Object.keys(defaults) as K[]).reduce((count, key) => {
+    const value = filters[key];
+    return count + (value === defaults[key] ? 0 : new Set(value.split(',').filter(Boolean)).size);
+  }, 0);
+}
+
+export const SCHOOL_FILTER_DEFAULTS = { region: 'all', tag: 'all', type: 'all', extraTag: 'all' };
+export const MAJOR_FILTER_DEFAULTS = { ...SCHOOL_FILTER_DEFAULTS, route: 'all', rank: 'all' };
+export const DEADLINE_FILTER_DEFAULTS = { ...MAJOR_FILTER_DEFAULTS, status: 'active', audience: 'domestic' };
+
 export interface SchoolTagGroup {
   label: string;
   tags: readonly string[];
@@ -283,16 +295,9 @@ export interface DeadlineFilters extends SchoolFilters {
 }
 
 export const DEFAULT_FILTERS: DeadlineFilters = {
+  ...DEADLINE_FILTER_DEFAULTS,
   q: '',
   kind: 'registration',
-  route: 'all',
-  status: 'active',
-  audience: 'domestic',
-  region: 'all',
-  rank: 'all',
-  tag: 'all',
-  type: 'all',
-  extraTag: 'all',
   subjects: '',
   followed: '',
   within: 'all',

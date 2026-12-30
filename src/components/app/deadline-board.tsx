@@ -1,4 +1,4 @@
-import { RiArrowDownLine, RiArrowUpLine, RiCalendarScheduleLine, RiFilter3Line, RiRefreshLine } from '@remixicon/react';
+import { RiArrowDownLine, RiArrowUpLine, RiCalendarScheduleLine, RiRefreshLine } from '@remixicon/react';
 import { useMemo, useRef, useState } from 'react';
 import { Button, ButtonLink } from '@/components/base/buttons/button';
 import { Pagination } from '@/components/base/pagination/pagination';
@@ -12,7 +12,7 @@ import { useFollows } from '@/hooks/use-follows';
 import { useNow } from '@/hooks/use-now';
 import { useSchoolFilters } from '@/hooks/use-school-filters';
 import {
-  bucketOfItem, compareDeadlines, DEFAULT_FILTERS, inTimeWindow, matchesDeadline, ROUTES,
+  bucketOfItem, compareDeadlines, countSelectedFilters, DEADLINE_FILTER_DEFAULTS, DEFAULT_FILTERS, inTimeWindow, matchesDeadline, ROUTES,
   type DeadlineItem, type DeadlineSchool, type SchoolTagGroup,
 } from '@/lib/deadline';
 import { buildIcs, downloadIcs } from '@/lib/ics';
@@ -27,7 +27,7 @@ import { FilterSelect, SubjectPicker } from './filters';
 import { InstituteHint } from './institute-hint';
 import { MajorResults } from './major-results';
 import { Providers } from './providers';
-import { SchoolFilterRows } from './school-filters';
+import { SchoolFilterBar } from './school-filters';
 import { outlinedField, panel, quietButton, resultTarget } from './styles';
 
 const PAGE_SIZE = 40;
@@ -58,7 +58,6 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
   const { filters, tagFilters, set, reset } = useSchoolFilters(DEFAULT_FILTERS, moreTags);
   const { count: followCount, isFollowed } = useFollows();
   const [page, setPage] = useState(1);
-  const [showFilters, setShowFilters] = useState(false);
   const [opened, setOpened] = useState<DeadlineItem>();
   const { listRef, showResults } = useResultList();
   const filtersRef = useRef<HTMLDivElement>(null);
@@ -95,8 +94,7 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
     else buckets.set(bucket, [item]);
   });
   const schoolCount = new Set(results.map(({ school }) => school)).size;
-  const extraFilters = (['route', 'status', 'audience', 'rank'] as const)
-    .filter((key) => filters[key] !== DEFAULT_FILTERS[key]).length;
+  const filterCount = countSelectedFilters(filters, DEADLINE_FILTER_DEFAULTS);
 
   const changed = (Object.keys(DEFAULT_FILTERS) as (keyof typeof DEFAULT_FILTERS)[])
     .some((key) => filters[key] !== DEFAULT_FILTERS[key]);
@@ -134,7 +132,7 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
           )}
         </section>
         <InstituteHint subjects={filters.subjects} entries={institutes} now={now} />
-        <MajorResults subjects={chosen} regions={regions} filters={filters} tagFilters={tagFilters} now={now} isFollowed={isFollowed} onChange={set} onReset={() => { reset(); setPage(1); setShowFilters(false); }} />
+        <MajorResults subjects={chosen} regions={regions} filters={filters} tagFilters={tagFilters} now={now} isFollowed={isFollowed} onChange={set} onReset={() => { reset(); setPage(1); }} />
       </Providers>
     );
   }
@@ -173,39 +171,40 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
       </div>
 
       <section aria-label="筛选" className="flex flex-col gap-3">
-        <div className="flex flex-wrap items-start gap-x-2 gap-y-3 sm:gap-x-3">
-          <SearchField
-            aria-label="搜索院校、学院、批次或地区"
-            placeholder="搜院校、简称、学院或批次"
-            shape="rounded"
-            value={filters.q}
-            onChange={(q) => update({ q })}
-            onSubmit={suggested && !results.length ? openSubject : showResults}
-            className={cx(outlinedField, 'sm:w-auto sm:flex-1')}
-          />
-          <Button variant="secondary" leadingIcon={RiFilter3Line} aria-expanded={showFilters} onClick={() => setShowFilters(!showFilters)}>
-            {extraFilters ? `筛选 ${extraFilters}` : '筛选'}
-          </Button>
-          <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
-          <Button variant="secondary" size="small" trailingIcon={RiArrowDownLine} onClick={showResults} className="ms-auto h-9 px-1.5 lg:hidden">
-            {results.length ? `看 ${results.length} 条` : '查看结果'}
-          </Button>
-        </div>
-        {suggested && (
-          <Button variant="secondary" size="small" className="w-fit max-w-full" onClick={openSubject}>
-            按专业查「{suggested.name}」招生院校
-          </Button>
-        )}
-        {showFilters && (
-          <div className="grid grid-cols-2 gap-3 rounded-2xl bg-background-secondary-default p-4 lg:grid-cols-4">
+        <SchoolFilterBar
+          regions={regions} filters={filters} tagFilters={tagFilters} onChange={update}
+          count={filterCount} onClear={() => update({ ...DEADLINE_FILTER_DEFAULTS, ...(past && { within: 'all' }) })}
+          search={
+            <SearchField
+              aria-label="搜索院校、学院、批次或地区"
+              placeholder="搜院校、简称、学院或批次"
+              shape="rounded"
+              value={filters.q}
+              onChange={(q) => update({ q })}
+              onSubmit={suggested && !results.length ? openSubject : showResults}
+              className={cx(outlinedField, 'sm:w-auto sm:flex-1')}
+            />
+          }
+          actions={<>
+            <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
+            <Button variant="secondary" size="small" trailingIcon={RiArrowDownLine} onClick={showResults} className="ms-auto h-9 px-1.5 max-[360px]:[&>svg]:hidden lg:hidden">
+              {results.length ? `看 ${results.length} 条` : '查看结果'}
+            </Button>
+          </>}
+          suggestion={suggested && (
+            <Button variant="secondary" size="small" className="w-fit max-w-full" onClick={openSubject}>
+              按专业查「{suggested.name}」招生院校
+            </Button>
+          )}
+        >
+          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
             <div className="col-span-full min-w-0">{picker}</div>
             <FilterSelect label="招生方式" value={filters.route} options={ROUTE_OPTIONS} onChange={(route) => update({ route })} />
             <FilterSelect label="软科排名" value={filters.rank} options={RANKS} onChange={(rank) => update({ rank })} />
             <FilterSelect label="状态" value={filters.status} options={STATUSES} onChange={(status) => update({ status, within: 'all' })} />
             <FilterSelect label="考生类型" value={filters.audience} options={AUDIENCES} onChange={(audience) => update({ audience })} />
           </div>
-        )}
-        <SchoolFilterRows regions={regions} filters={filters} tagFilters={tagFilters} onChange={update} />
+        </SchoolFilterBar>
         {filters.route !== 'all' && <p className="text-body-2-regular text-text-secondary">名称未注明招生方式的批次也会列出。</p>}
       </section>
 

@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
-  audienceOf, bucketOf, bucketOfItem, compareDeadlines, countdown, daysLeft, daysToDue, DEFAULT_FILTERS, dueOf,
+  audienceOf, bucketOf, bucketOfItem, compareDeadlines, countdown, countSelectedFilters, daysLeft, daysToDue,
+  DEADLINE_FILTER_DEFAULTS, DEFAULT_FILTERS, MAJOR_FILTER_DEFAULTS, dueOf,
   elapsedPercent, formatEnd, formatRange, formatStart, inTimeWindow, isStartDue,
   matchesDeadline, matchesSchool, normalizeSchoolTags, offersSubject, regionsBySchoolCount, routesOf, SCHOOL_LEVELS, schoolSummary, schoolTagFilters, shortRegion, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
 } from '../src/lib/deadline.ts';
@@ -177,6 +178,18 @@ test('只公布开始时间的考核不推算结束时间，日期提醒保留�
     assert.match(calendar, /综合面试开始/);
     assert.doesNotMatch(calendar.split('BEGIN:VEVENT')[1], /截止|结束/);
   }
+});
+
+test('收起筛选时计数包含每个多选值和非默认下拉项，忽略搜索框与快捷开关', () => {
+  const initial = { ...DEFAULT_FILTERS, q: '大学', subjects: '0812', followed: '1', within: '3' };
+  assert.equal(countSelectedFilters(initial, DEADLINE_FILTER_DEFAULTS), 0);
+  const selected = {
+    ...initial, tag: '985,211', region: '北京市,江苏省', type: '理工类',
+    extraTag: '两电一邮,国防七子', rank: '100', status: 'open', audience: 'all',
+  };
+  assert.equal(countSelectedFilters(selected, DEADLINE_FILTER_DEFAULTS), 10);
+  assert.equal(countSelectedFilters(selected, MAJOR_FILTER_DEFAULTS), 8);
+  assert.equal(countSelectedFilters({ ...selected, ...MAJOR_FILTER_DEFAULTS }, MAJOR_FILTER_DEFAULTS), 0);
 });
 
 test('院校筛选兼容单选和原有地区多选链接', () => {
