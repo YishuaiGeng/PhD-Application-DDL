@@ -3,13 +3,13 @@ import type { ReactNode } from 'react';
 import { Chip } from '@/components/base/badges/chip';
 import { Button, ButtonLink } from '@/components/base/buttons/button';
 import { Modal, ModalBody, ModalFooter, ModalHeader } from '@/components/base/modal/modal';
-import { ProgressTrack } from '@/components/base/progress/progress';
 import {
-  elapsedPercent, formatEnd, formatStart, isReposted, KIND_LABEL, schoolPath, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
+  formatEnd, formatStart, isReposted, KIND_LABEL, schoolPath, windowState, type DeadlineItem, type DeadlineSchool,
 } from '@/lib/deadline';
 import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
-import { Countdown, exportItem, ItemChips, URGENCY_TEXT } from './deadline-row';
+import { ConsultationButton } from './consultation';
+import { Countdown, exportItem, ItemChips } from './deadline-row';
 
 function Field({ label, wide = false, children }: { label: string; wide?: boolean; children: ReactNode }) {
   return (
@@ -31,12 +31,15 @@ interface Props {
 }
 
 export function DeadlineDetails({ item, school, now, onClose }: Props) {
-  const elapsed = item && windowState(item.start, item.end, now) === 'open' ? elapsedPercent(item.start, item.end, now) : undefined;
+  const closed = item && windowState(item.start, item.end, now) === 'closed';
+  const source = item?.sources.length === 1 ? item.sources[0] : undefined;
   return (
     <Modal size="lg" isOpen={Boolean(item && school)} onOpenChange={(open) => { if (!open) onClose(); }}>
       {item && school && (
         <>
-          <ModalHeader title={item.label} description={school.name} closeLabel="关闭" />
+          <ModalHeader title={item.label} closeLabel="关闭" description={
+            <a href={withBase(schoolPath(school))} className="text-link hover:underline">{school.name}</a>
+          } />
           <ModalBody>
             <div className="flex flex-col gap-5">
               <div className="flex flex-col gap-3 rounded-2xl bg-background-secondary-default p-4">
@@ -47,12 +50,6 @@ export function DeadlineDetails({ item, school, now, onClose }: Props) {
                     <ItemChips item={item} />
                   </div>
                 </div>
-                {elapsed !== undefined && (
-                  <>
-                    <ProgressTrack percentage={elapsed} className={URGENCY_TEXT[urgencyOf(item.end, now)]} />
-                    <p className="text-body-2-regular text-text-secondary tabular-nums">时间已过 {Math.floor(elapsed)}%</p>
-                  </>
-                )}
               </div>
               {item.tentative && (
                 <p className="rounded-xl bg-status-yellow-background p-3 text-body-regular text-status-yellow-text">
@@ -60,8 +57,10 @@ export function DeadlineDetails({ item, school, now, onClose }: Props) {
                 </p>
               )}
               <dl className="grid gap-4 sm:grid-cols-2">
-                <Field label="开始（北京时间）">{item.start ? moment(formatStart(item.start), '（未写明时刻）') : '未收录'}</Field>
-                <Field label="截止（北京时间）">{moment(formatEnd(item.end), '（未写明时刻，按当天结束计算）')}</Field>
+                {item.start && <Field label="开始（北京时间）">{moment(formatStart(item.start), '（未写明时刻）')}</Field>}
+                {item.startOnly
+                  ? <Field label="考核结束时间">通知未写明</Field>
+                  : <Field label={item.kind === 'review' ? '结束（北京时间）' : '截止（北京时间）'}>{moment(formatEnd(item.end), '（未写明时刻，请提前核实）')}</Field>}
                 {item.departments.length > 0 && (
                   <Field wide label={`适用院系（${item.departments.length}）`}>{item.departments.join('、')}</Field>
                 )}
@@ -70,7 +69,7 @@ export function DeadlineDetails({ item, school, now, onClose }: Props) {
                     <ul className="flex flex-col gap-2">{item.notes.map((note) => <li key={note}>{note}</li>)}</ul>
                   </Field>
                 )}
-                <Field wide label="来源">
+                <Field wide label={source ? '通知来源' : '相关通知'}>
                   <ul className="flex flex-col gap-2">
                     {item.sources.map(({ title, url }) => (
                       <li key={url}>
@@ -85,9 +84,12 @@ export function DeadlineDetails({ item, school, now, onClose }: Props) {
               </dl>
             </div>
           </ModalBody>
-          <ModalFooter>
-            <ButtonLink href={withBase(schoolPath(school))} variant="secondary">{school.institute ? '机构详情' : '院校详情'}</ButtonLink>
-            <Button leadingIcon={RiCalendarScheduleLine} onClick={() => exportItem(item, school)}>加入日历</Button>
+          <ModalFooter className="flex-row items-center">
+            {!closed && <Button variant="ghost" aria-label="加入日历" title="加入日历" className="me-auto max-sm:size-9 max-sm:p-0" leadingIcon={RiCalendarScheduleLine} onClick={() => exportItem(item, school)}><span className="max-sm:hidden">加入日历</span></Button>}
+            <ConsultationButton topic={`${school.name} · ${item.label}`} />
+            {source && <ButtonLink href={source.url} target="_blank" rel="noopener noreferrer" trailingIcon={RiExternalLinkLine} className="flex-1 sm:flex-none">
+              {isReposted(source.url) ? '查看转载' : '通知原文'}
+            </ButtonLink>}
           </ModalFooter>
         </>
       )}

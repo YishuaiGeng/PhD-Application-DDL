@@ -32,7 +32,8 @@ function Selection({ items, school, applyUrl, now }: { items: DeadlineItem[]; sc
                 {item.label}<Chip variant="caption" color="blue" className="py-0.5">{KIND_LABEL[item.kind]}</Chip><ItemChips item={item} />
               </h3>
               <p className="text-body-regular text-text-primary tabular-nums">
-                {item.start && <>{moment(formatStart(item.start))} 至 </>}{moment(formatEnd(item.end))}{!item.start && ' 截止'}
+                {item.start && moment(formatStart(item.start))}
+                {item.startOnly ? ' 开始' : <>{item.start && ' 至 '}{moment(formatEnd(item.end))}{!item.start && ' 截止'}</>}
               </p>
               {item.notes.map((note) => <p key={note} className="text-body-2-regular text-text-secondary">{note}</p>)}
             </div>

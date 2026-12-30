@@ -1,5 +1,5 @@
 import { RiExternalLinkLine, RiFilter3Line, RiRefreshLine } from '@remixicon/react';
-import { useMemo, useRef, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Chip, type ChipColor } from '@/components/base/badges/chip';
 import { Button } from '@/components/base/buttons/button';
 import { Checkbox } from '@/components/base/checkbox/checkbox';
@@ -13,8 +13,11 @@ import type { SchoolRankings } from '@/data/school-rankings';
 import { useFollows } from '@/hooks/use-follows';
 import { useNow } from '@/hooks/use-now';
 import { useSchoolFilters } from '@/hooks/use-school-filters';
-import { daysLeft, formatEnd, formatStart, matchesSchool, offersSubject, windowState, type SchoolTagGroup } from '@/lib/deadline';
+import { daysLeft, formatEnd, formatStart, isReposted, matchesSchool, offersSubject, windowState, type SchoolTagGroup } from '@/lib/deadline';
+import { selectRegistration } from '@/lib/school-registration';
+import { useResultList } from '@/hooks/use-result-list';
 import { withBase } from '@/lib/url';
+import { schoolQuery } from '@/lib/school-query';
 import { cx } from '@/utils/cx';
 import { FilterSelect, SubjectPicker } from './filters';
 import { FollowButton } from './follow-button';
@@ -22,7 +25,7 @@ import { Providers } from './providers';
 import { SchoolBadges } from '@/components/app/school-badges';
 import { SchoolFilterRows } from './school-filters';
 import { SchoolLogo } from './school-logo';
-import { outlinedField, panel, quietButton } from './styles';
+import { outlinedField, panel, quietButton, resultTarget } from './styles';
 
 const PAGE_SIZE = 24;
 const COMPARE_LIMIT = 3;
@@ -33,16 +36,30 @@ const GRID = 'lg:grid lg:grid-cols-[minmax(0,13rem)_5.5rem_9.5rem_minmax(0,1fr)_
 
 type BoardId = keyof SchoolRankings;
 
-function registrationOf({ registration }: SchoolRecord, now: number): { state: string; text: string; color: ChipColor; detail?: { label: string; until: string } } {
+function registrationOf({ registrations }: SchoolRecord, now: number): { state: string; text: string; color: ChipColor; detail?: { label: string; until: string; sourceUrl?: string } } {
+  const registration = selectRegistration(registrations, now);
   if (!registration) return { state: 'pending', text: '日期待收录', color: 'neutral' };
   const { label, start, end } = registration;
   const state = windowState(start, end, now);
   const until = formatEnd(end);
-  const detail = { label, until: `截止 ${until.date}${until.time ? ` ${until.time}` : ''}` };
+  const detail = { label, sourceUrl: registration.sourceUrl, until: `截止 ${until.date}${until.time ? ` ${until.time}` : ''}` };
   if (state === 'closed') return { state, text: '已截止', color: 'neutral', detail };
   if (state === 'upcoming') return { state, text: `${formatStart(start!).date.slice(5)} 开始`, color: 'blue', detail };
   const days = daysLeft(end, now);
   return { state, text: days ? `剩 ${days} 天` : '今天截止', color: days <= 3 ? 'rose' : days <= 7 ? 'orange' : 'lime', detail };
+}
+
+function RegistrationSource({ school, detail }: { school: SchoolRecord; detail: ReturnType<typeof registrationOf>['detail'] }) {
+  if (!detail) return null;
+  const { sourceUrl } = detail;
+  const style = 'inline-flex items-center gap-1 whitespace-nowrap text-body-2-regular text-link outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring';
+  if (!sourceUrl) return <a href={withBase(`/universities/${school.slug}/#department-admissions`)} className={style}>各院系通知</a>;
+  if (sourceUrl === school.notice?.url) return null;
+  return (
+    <a href={sourceUrl} target="_blank" rel="noopener noreferrer" className={style}>
+      {isReposted(sourceUrl) ? '第三方转载，请到官网核对' : '批次原文'}<RiExternalLinkLine aria-hidden className="size-3.5" />
+    </a>
+  );
 }
 
 function reviewText({ review }: SchoolRecord) {
@@ -71,7 +88,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
   const [selected, setSelected] = useState<string[]>([]);
   const [showFilters, setShowFilters] = useState(false);
   const [comparing, setComparing] = useState(false);
-  const listRef = useRef<HTMLElement>(null);
+  const { listRef, showResults } = useResultList();
   const board = boards.find(({ id }) => id === filters.board) ?? boards[0];
 
   const cities = useMemo(
@@ -79,9 +96,9 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
     [schools, filters.region],
   );
 
-  const query = filters.q.trim().toLowerCase();
+  const words = schoolQuery(filters.q).split(' ');
   const results = schools.filter((school) => (
-    `${school.name} ${school.region} ${school.city ?? ''}`.toLowerCase().includes(query)
+    words.every((word) => `${school.name} ${school.region} ${school.city ?? ''}`.toLowerCase().includes(word))
     && matchesSchool(school, { ...filters, rank: 'all' }, tagFilters)
     && (filters.city === 'all' || school.city === filters.city)
     && offersSubject(school.disciplines, filters.subjects)
@@ -113,10 +130,11 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
         <div className="flex flex-wrap items-start gap-3">
           <SearchField
             aria-label="搜索院校或城市"
-            placeholder="搜索院校或城市"
+            placeholder="搜院校、简称或城市"
             shape="rounded"
             value={filters.q}
             onChange={(q) => update({ q })}
+            onSubmit={showResults}
             className={cx(outlinedField, 'sm:w-auto sm:flex-1')}
           />
           <SubjectPicker options={subjects} value={filters.subjects} onChange={(value) => update({ subjects: value })} className="w-full sm:w-auto sm:flex-1" />
@@ -125,12 +143,6 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
           </Button>
           <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
         </div>
-        <SchoolFilterRows
-          regions={regions}
-          filters={filters}
-          tagFilters={tagFilters}
-          onChange={(patch) => update('region' in patch ? { ...patch, city: 'all' } : patch)}
-        />
         {showFilters && (
           <div className="grid grid-cols-2 gap-3 rounded-3xl border border-border-button-default bg-background-secondary-default p-4 lg:grid-cols-3">
             <FilterSelect label="城市" value={filters.city} options={cities} onChange={(city) => update({ city })} />
@@ -138,9 +150,15 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
             <FilterSelect label="考核" value={filters.review} options={REVIEWS} onChange={(review) => update({ review })} />
           </div>
         )}
+        <SchoolFilterRows
+          regions={regions}
+          filters={filters}
+          tagFilters={tagFilters}
+          onChange={(patch) => update('region' in patch ? { ...patch, city: 'all' } : patch)}
+        />
       </section>
 
-      <section ref={listRef} aria-label="院校列表" className={cx(panel, 'scroll-mt-20')}>
+      <section ref={listRef} tabIndex={-1} aria-label="院校列表" className={cx(panel, resultTarget)}>
         <header className="flex flex-wrap items-center gap-3 px-4 py-4 sm:px-6">
           <p role="status" className="me-auto text-body-medium text-text-primary tabular-nums">{results.length} 所院校</p>
           {changed && (
@@ -182,10 +200,15 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
                 <div className="flex min-w-0 flex-col items-start gap-1">
                   <div className="flex max-w-full items-start gap-2">
                     <Chip variant="caption" color={registration.color} className="shrink-0 py-0.5">{registration.text}</Chip>
-                    {registration.detail && <span className="min-w-0 text-body-2-regular text-text-secondary tabular-nums">{registration.detail.label} · <span className="whitespace-nowrap">{registration.detail.until}</span></span>}
+                    {registration.detail && (
+                      <span className="min-w-0 text-body-2-regular text-text-secondary tabular-nums">
+                        {registration.detail.label} · <span className="whitespace-nowrap">{registration.detail.until}</span>{' '}
+                        <RegistrationSource school={school} detail={registration.detail} />
+                      </span>
+                    )}
                   </div>
                   {school.notice
-                    ? <a href={school.notice.url} target="_blank" rel="noopener noreferrer" className="text-link text-body-2-regular">{school.notice.title}<RiExternalLinkLine aria-hidden className="ms-1 inline size-3.5" /></a>
+                    ? <a href={school.notice.url} target="_blank" rel="noopener noreferrer" className="text-link text-body-2-regular">{school.notice.title}{isReposted(school.notice.url) && '（第三方转载）'}<RiExternalLinkLine aria-hidden className="ms-1 inline size-3.5" /></a>
                     : <span className="text-body-2-regular text-text-secondary">{school.evidence === 'conditional' ? '名单要求通过核查后方可招生' : school.evidence === 'approved' ? '有博士培养记录，当年招生待核实' : school.category === 'joint' ? '授位及报考要求见项目说明' : '校级简章待收录'}</span>}
                 </div>
                 <div className="flex items-center justify-end gap-2 max-lg:absolute max-lg:end-3 max-lg:top-3">
@@ -212,7 +235,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
             <Pagination
               page={current}
               totalPages={pages}
-              onChange={(next) => { setPage(next); listRef.current?.scrollIntoView(); }}
+              onChange={(next) => { setPage(next); showResults(); }}
               aria-label="分页"
               previousLabel="上一页"
               nextLabel="下一页"
@@ -254,7 +277,8 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
                       </div>
                     ))}
                   </dl>
-                  {school.notice && <a href={school.notice.url} target="_blank" rel="noopener noreferrer" className="text-link text-body-regular">{school.notice.title}</a>}
+                  <RegistrationSource school={school} detail={registration.detail} />
+                  {school.notice && <a href={school.notice.url} target="_blank" rel="noopener noreferrer" className="text-link text-body-regular">{school.notice.title}{isReposted(school.notice.url) && '（第三方转载）'}</a>}
                 </article>
               );
             })}

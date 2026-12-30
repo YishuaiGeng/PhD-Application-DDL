@@ -6,6 +6,8 @@ import { useState } from 'react';
 import { Chip } from '@/components/base/badges/chip';
 import { Button, ButtonLink } from '@/components/base/buttons/button';
 import { Modal, ModalBody, ModalHeader, ModalTrigger } from '@/components/base/modal/modal';
+import { schoolPath } from '@/lib/deadline';
+import { withBase } from '@/lib/url';
 import { daysRemaining, type SupervisorPost } from '@/lib/supervisor-directory';
 import { sourceLink } from '@/lib/supervisor-posts';
 import { cx } from '@/utils/cx';
@@ -49,7 +51,7 @@ function Contact({ post }: { post: SupervisorPost }) {
 
 interface Props {
   post: SupervisorPost;
-  school?: { slug: string; logoKind?: 'group' | 'publication' };
+  school?: { slug: string; institute?: boolean; logoKind?: 'group' | 'publication' };
   list: boolean;
   sample: boolean;
   today: string;
@@ -115,7 +117,10 @@ export function SupervisorEntry({ post, school, list, sample, today, saved, togg
               <div className="flex min-w-0 flex-col gap-4 break-words text-body-regular text-text-primary">
                 <div className="flex items-center gap-3">
                   {school && <SchoolLogo slug={school.slug} logoKind={school.logoKind} />}
-                  <span className="min-w-0">{post.affiliation}</span>
+                  <div className="min-w-0">
+                    <p>{post.affiliation}</p>
+                    {!sample && school && <a href={withBase(schoolPath(school))} className="text-link text-body-2-medium hover:underline">查看{school.institute ? '培养单位' : '院校'}招生安排</a>}
+                  </div>
                 </div>
                 <div className="flex flex-col gap-1 text-text-secondary">
                   <p>{post.admission_year} 级 · 招 {post.quota} 名 · {post.deadline} 截止（北京时间）</p>

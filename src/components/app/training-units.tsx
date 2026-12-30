@@ -1,5 +1,5 @@
 import { RiRefreshLine } from '@remixicon/react';
-import { useRef, useState } from 'react';
+import { useState } from 'react';
 import { Button } from '@/components/base/buttons/button';
 import { Pagination } from '@/components/base/pagination/pagination';
 import { SearchField } from '@/components/base/search-field/search-field';
@@ -8,11 +8,13 @@ import { useUrlFilters } from '@/hooks/use-url-filters';
 import { formatRange } from '@/lib/deadline';
 import { compareBatches } from '@/lib/institute';
 import { useNow } from '@/hooks/use-now';
+import { useResultList } from '@/hooks/use-result-list';
 import { withBase } from '@/lib/url';
+import { schoolQuery } from '@/lib/school-query';
 import { cx } from '@/utils/cx';
 import { Providers } from './providers';
 import { FilterRow } from './school-filters';
-import { outlinedField, panel, quietButton } from './styles';
+import { outlinedField, panel, quietButton, resultTarget } from './styles';
 
 const defaults = { q: '', system: 'all' };
 const size = 20;
@@ -21,8 +23,8 @@ export function TrainingUnits({ units, initialNow }: { units: TrainingUnit[]; in
   const now = useNow(initialNow, 60_000);
   const { filters, set, reset } = useUrlFilters(defaults);
   const [page, setPage] = useState(1);
-  const list = useRef<HTMLElement>(null);
-  const words = filters.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const { listRef, showResults } = useResultList();
+  const words = schoolQuery(filters.q).split(' ').filter(Boolean);
   const results = units.filter(({ system, name, parent, majors }) => {
     if (filters.system !== 'all' && !filters.system.split(',').includes(system)) return false;
     const text = [name, system, parent, ...majors.flat()].join(' ').toLowerCase();
@@ -34,11 +36,11 @@ export function TrainingUnits({ units, initialNow }: { units: TrainingUnit[]; in
     <Providers>
       <section aria-label="培养单位筛选" className="flex flex-col gap-3">
         <SearchField aria-label="搜索培养单位" placeholder="搜实验室、研究所、所属高校或专业代码" shape="rounded"
-          value={filters.q} onChange={(q) => { set({ q }); setPage(1); }} className={cx(outlinedField, 'w-full')} />
+          value={filters.q} onSubmit={showResults} onChange={(q) => { set({ q }); setPage(1); }} className={cx(outlinedField, 'w-full')} />
         <FilterRow label="单位归属" multiple options={[...new Set(units.map((item) => item.system))]}
           value={filters.system} onChange={(system) => { set({ system }); setPage(1); }} />
       </section>
-      <section ref={list} aria-label="培养单位列表" className={cx(panel, 'scroll-mt-32')}>
+      <section ref={listRef} tabIndex={-1} aria-label="培养单位列表" className={cx(panel, resultTarget)}>
         <header className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 sm:px-6">
           <p role="status" className="text-body-medium text-text-primary">{results.length} 条院系记录</p>
           {(filters.q || filters.system !== 'all') && <Button variant="ghost" size="small" leadingIcon={RiRefreshLine} className={quietButton} onClick={() => { reset(); setPage(1); }}>重置</Button>}
@@ -65,7 +67,7 @@ export function TrainingUnits({ units, initialNow }: { units: TrainingUnit[]; in
         </ul>
         {!results.length && <p className="px-4 py-12 text-center text-body-regular text-text-secondary">没有符合条件的培养单位，试试减少关键词。</p>}
         {pages > 1 && <div className="flex justify-center border-t border-separator-border p-4">
-          <Pagination page={current} totalPages={pages} aria-label="培养单位分页" onChange={(value) => { setPage(value); list.current?.scrollIntoView(); }} />
+          <Pagination page={current} totalPages={pages} aria-label="培养单位分页" onChange={(value) => { setPage(value); showResults(); }} />
         </div>}
       </section>
     </Providers>

@@ -5,6 +5,7 @@ import { CommandPalette, CommandPaletteItem, CommandPaletteSection } from '@/com
 import { Kbd } from '@/components/base/kbd/kbd';
 import type { SubjectOption } from '@/data/deadlines';
 import { schoolPath } from '@/lib/deadline';
+import { schoolQuery } from '@/lib/school-query';
 import { withBase } from '@/lib/url';
 
 interface SchoolEntry {
@@ -52,7 +53,7 @@ export function QuickSearch() {
       .then(setMajors, () => setMajors([]));
   }, [open, majors]);
 
-  const words = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const words = schoolQuery(query).split(' ').filter(Boolean);
   const matches = (text: string) => words.every((word) => text.toLowerCase().includes(word));
   const found = (schools ?? []).filter(({ name, place }) => matches(`${name} ${place}`)).slice(0, LIMIT);
   const disciplines = words.length ? (majors ?? []).filter(({ text }) => matches(text)).slice(0, LIMIT) : [];
@@ -72,11 +73,14 @@ export function QuickSearch() {
         onInputChange={setQuery}
         filter={null}
         emptyState={failed ? '院校列表加载失败，请关闭后重试' : schools && majors ? '没有匹配的院校或专业' : '正在加载…'}
-        footer={<span>方向键选择，Enter 打开，Esc 关闭</span>}
+        footer={<>
+          <span className="hidden sm:block">方向键选择，Enter 打开，Esc {query ? '清空' : '关闭'}</span>
+          <Button variant="ghost" size="xs" className="ms-auto sm:hidden" onClick={() => setOpen(false)}>关闭搜索</Button>
+        </>}
         onAction={(path) => { window.location.href = withBase(String(path)); }}
       >
         {found.length > 0 && (
-          <CommandPaletteSection title="院校与机构">
+          <CommandPaletteSection title="院校与培养单位">
             {found.map(({ slug, name, place, institute, path }) => (
               <CommandPaletteItem key={slug} id={path ?? schoolPath({ slug, institute })} icon={institute || path ? RiFlaskLine : RiBuilding2Line} description={place}>{name}</CommandPaletteItem>
             ))}

@@ -9,13 +9,9 @@ import { schoolRankings } from './school-rankings';
 import schoolTags from './school-tags.json';
 import { universities } from './universities';
 import {
-  audienceOf, endInstant, regionsBySchoolCount, routesOf, SCHOOL_LEVELS, startInstant, windowState,
+  audienceOf, daysToDue, endInstant, KEEP_CLOSED_DAYS, regionsBySchoolCount, routesOf, SCHOOL_LEVELS,
   type DeadlineItem, type DeadlineSchool,
 } from '@/lib/deadline';
-import { isSpecial } from '@/lib/major';
-
-/** 截止后仍保留的天数，方便核对刚错过的批次 */
-const KEEP_CLOSED_DAYS = 14;
 
 const schools = admissionsJson.schools as Record<string, SchoolAdmissions>;
 
@@ -64,7 +60,8 @@ function mergeWindows(school: string, { windows, departments }: SchoolAdmissions
   const add = (window: AdmissionWindow, department?: string) => {
     const { label, start, note, source, tentative } = window;
     // 不少考核只公布了开始日期，同样需要提醒。
-    const end = window.end ?? (window.kind === 'review' ? start : undefined);
+    const startOnly = window.kind === 'review' && !window.end;
+    const end = startOnly ? start : window.end;
     if (!end || window.kind === 'system') return;
     const kind = window.kind ?? 'registration';
     const key = [school, kind, label, start, end, tentative].join('|');
@@ -73,12 +70,16 @@ function mergeWindows(school: string, { windows, departments }: SchoolAdmissions
       item = {
         id: createHash('sha1').update(key).digest('hex').slice(0, 10),
         school, label, kind, start, end, tentative,
+        ...(startOnly && { startOnly: true }),
         audience: audienceOf(label),
         routes: routesOf(label),
         schoolWide: false,
         departments: [], notes: [], sources: [],
       };
       merged.set(key, item);
+    } else if (!startOnly && item.startOnly) {
+      // 同一提醒补充了明确的结束时间，沿用已导出的日历 UID。
+      delete item.startOnly;
     }
     if (!department) item.schoolWide = true;
     else if (!item.departments.includes(department)) item.departments.push(department);
@@ -100,23 +101,11 @@ const itemsBySchool = new Map(records.map(([slug, record]) => [slug, mergeWindow
 export const deadlinesOf = (slug: string): DeadlineItem[] => itemsBySchool.get(slug) ?? [];
 
 export function currentDeadlinesOf(slug: string, now: number): DeadlineItem[] {
-  const since = now - KEEP_CLOSED_DAYS * 86_400_000;
-  return deadlinesOf(slug).filter(({ end }) => endInstant(end) >= since);
+  return deadlinesOf(slug).filter((item) => daysToDue(item, now) > -KEEP_CLOSED_DAYS);
 }
 
 export const currentDeadlines = (now: number) =>
   [...universities, ...institutes].flatMap(({ slug }) => currentDeadlinesOf(slug, now));
-
-/** 院校列表展示的报名批次：国内考生最近的进行中批次，其次即将开始，最后是刚结束的。联培等专项不代表学校的报名状态，只有专项时才使用 */
-export function keyRegistrationOf(slug: string, now: number): DeadlineItem | undefined {
-  const registrations = deadlinesOf(slug).filter(({ kind, audience }) => kind === 'registration' && audience === 'domestic');
-  const ordinary = registrations.filter((item) => !isSpecial(item));
-  const items = (ordinary.length ? ordinary : registrations).filter(({ tentative }) => !tentative);
-  const upcoming = items
-    .filter(({ start, end }) => windowState(start, end, now) === 'upcoming')
-    .sort((a, b) => startInstant(a.start!) - startInstant(b.start!));
-  return items.find(({ start, end }) => windowState(start, end, now) === 'open') ?? upcoming[0] ?? items.at(-1);
-}
 
 const ALIASES: Record<string, string> = {
   计算机科学与技术: '计科 CS 计算机科学',

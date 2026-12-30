@@ -1,4 +1,4 @@
-import { endInstant, formatEnd, formatStart, hasClock, KIND_LABEL, startInstant, type DeadlineItem } from './deadline.ts';
+import { endInstant, formatEnd, formatStart, hasClock, isStartDue, KIND_LABEL, startInstant, type DeadlineItem } from './deadline.ts';
 
 const encoder = new TextEncoder();
 const escapeText = (value: string) => value.replace(/[\\;,]/g, '\\$&').replace(/\r?\n/g, '\\n');
@@ -23,17 +23,18 @@ function fold(line: string) {
 }
 
 function event(item: DeadlineItem, schoolName: string, stamp: number) {
-  // 考核提醒的是开始时间，其余提醒的是截止时间。
-  const begins = item.kind === 'review' ? item.start : undefined;
+  // 与页面的倒计时目标一致，进行中的考核提醒结束时间。
+  const begins = isStartDue(item, stamp) ? item.start : undefined;
+  const action = begins ? '开始' : item.kind === 'review' ? '结束' : '截止';
   const clock = hasClock(begins ?? item.end);
   const { date, time } = begins ? formatStart(begins) : formatEnd(item.end);
   // 24:00 截止落在当天 23:59，否则日历会把它画到第二天。
   const at = begins ? startInstant(begins) : endInstant(item.end) - (time === '24:00' ? 60_000 : 0);
   // 全天事件从 0 点算起，提前量少 9 小时即为当天 09:00 提醒。
   const triggers = clock ? ['-P7D', '-P3D', '-P1D'] : ['-P6DT15H', '-P2DT15H', '-PT15H'];
-  const summary = `${schoolName} · ${item.label}${begins ? '' : '截止'}${item.tentative ? '（暂定）' : ''}`;
+  const summary = `${schoolName} · ${item.label}${item.label.endsWith(action) ? '' : action}${item.tentative ? '（暂定）' : ''}`;
   const description = [
-    `${KIND_LABEL[item.kind]}${begins ? '开始' : '截止'}：${date} ${time ?? '（官方未写明时刻）'} 北京时间`,
+    `${KIND_LABEL[item.kind]}${action}：${date} ${time ?? '（官方未写明时刻）'} 北京时间`,
     item.departments.length ? `院系：${item.departments.join('、')}` : '',
     ...item.notes,
     ...item.sources.map(({ title, url }) => `${title} ${url}`),

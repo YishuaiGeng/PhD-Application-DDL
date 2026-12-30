@@ -16,6 +16,8 @@ export interface DeadlineItem {
   /** 名称中写明的招生方式；空数组表示官方名称未注明 */
   routes: Route[];
   start?: string;
+  /** 考核只公布了开始时间。end 此时与 start 相同，仅用于判断该提醒是否已过。 */
+  startOnly?: boolean;
   end: string;
   tentative?: boolean;
   /** 是否来自校级通知 */
@@ -86,6 +88,8 @@ export const ROUTES: readonly Route[] = ['申请考核', '硕博连读', '直博
 
 const DAY = 86_400_000;
 const BEIJING_OFFSET = 8 * 3_600_000;
+/** 按北京时间回看两个星期，含今天。 */
+export const KEEP_CLOSED_DAYS = 14;
 
 /** 官方是否写明了具体时刻 */
 export const hasClock = (value: string) => value.includes('T');
@@ -93,9 +97,9 @@ export const hasClock = (value: string) => value.includes('T');
 export const startInstant = (value: string) =>
   Date.parse(hasClock(value) ? value : `${value}T00:00:00+08:00`);
 
-/** 只写日期的截止按当天结束计算 */
+/** 到达该时刻即过期。未写明时刻时，保留整个北京时间当天。 */
 export const endInstant = (value: string) =>
-  Date.parse(hasClock(value) ? value : `${value}T23:59:59.999+08:00`);
+  hasClock(value) ? Date.parse(value) : startInstant(value) + DAY;
 
 const beijing = (instant: number) => new Date(instant + BEIJING_OFFSET);
 const beijingDay = (instant: number) => Math.floor((instant + BEIJING_OFFSET) / DAY);
@@ -106,22 +110,25 @@ function parts(instant: number, clock?: string) {
   return { date: day.toISOString().slice(0, 10), weekday: WEEKDAYS[day.getUTCDay()], time: clock };
 }
 
+const clockAt = (instant: number) => beijing(instant).toISOString().slice(11, 19).replace(/:00$/, '');
+
 export function formatStart(value: string) {
   const at = startInstant(value);
-  return parts(at, hasClock(value) ? beijing(at).toISOString().slice(11, 16) : undefined);
+  return parts(at, hasClock(value) ? clockAt(at) : undefined);
 }
 
 /** 数据把“12 月 21 日 24:00”存成 22 日 00:00。显示时还原成 21 日 24:00，避免考生误以为多一天。 */
 export function formatEnd(value: string) {
   const at = endInstant(value);
-  if (!hasClock(value)) return parts(at);
-  const clock = beijing(at).toISOString().slice(11, 16);
+  if (!hasClock(value)) return parts(at - 1);
+  const clock = clockAt(at);
   return clock === '00:00' ? parts(at - 1, '24:00') : parts(at, clock);
 }
 
 /** 起止时间的一行文字，没有日期时返回 undefined */
-export function formatRange({ start, end }: { start?: string; end?: string }) {
+export function formatRange({ start, end, startOnly }: { start?: string; end?: string; startOnly?: boolean }) {
   const text = ({ date, time }: ReturnType<typeof formatEnd>) => (time ? `${date} ${time}` : date);
+  if (startOnly && start) return `${text(formatStart(start))} 开始`;
   if (start && end) return `${text(formatStart(start))} 至 ${text(formatEnd(end))}`;
   if (end) return `截止 ${text(formatEnd(end))}`;
   return start ? `${text(formatStart(start))} 开始` : undefined;
@@ -130,28 +137,46 @@ export function formatRange({ start, end }: { start?: string; end?: string }) {
 /** 日期取自考试资讯类网站的转载，不是院校官网 */
 export const isReposted = (url: string) => /lingboyan\.com|gaodun\.com|educity\.cn|zhinengdayi\.com|163\.com|clewm\.net/.test(url);
 
-/** 距截止的日历天数。0 = 今天截止，负数 = 已过 N 天 */
-export const daysLeft = (end: string, now: number) => beijingDay(endInstant(end) - 1) - beijingDay(now);
+/** 午夜开始属于当天，午夜截止属于前一天。负数表示已过的日历天数。 */
+export const daysLeft = (value: string, now: number, asStart = false) =>
+  beijingDay(asStart ? startInstant(value) : endInstant(value) - 1) - beijingDay(now);
 
 export function windowState(start: string | undefined, end: string, now: number): WindowState {
   if (endInstant(end) <= now) return 'closed';
   return start && startInstant(start) > now ? 'upcoming' : 'open';
 }
 
-export function urgencyOf(end: string, now: number): Urgency {
+export function urgencyOf(end: string, now: number, asStart = false): Urgency {
   if (endInstant(end) <= now) return 'closed';
-  const days = daysLeft(end, now);
+  const days = daysLeft(end, now, asStart);
   if (days <= 3) return 'urgent';
   if (days <= 7) return 'warning';
   return days <= 14 ? 'normal' : 'safe';
 }
 
-/** 倒计时的目标：考核看开始日期，其余看截止日期 */
-export const dueOf = ({ kind, start, end }: Pick<DeadlineItem, 'kind' | 'start' | 'end'>, now: number) =>
-  kind === 'review' && start && startInstant(start) > now ? start : end;
+type TimedItem = Pick<DeadlineItem, 'kind' | 'start' | 'end' | 'startOnly'>;
+
+/** 考核开始后改看结束时间。只发布了开始时间的提醒始终按开始时间展示。 */
+export function isStartDue(item: TimedItem, now: number): item is TimedItem & { start: string } {
+  return item.kind === 'review' && !!item.start && (item.startOnly || startInstant(item.start) > now);
+}
+
+export const dueOf = (item: TimedItem, now: number) => isStartDue(item, now) ? item.start : item.end;
+
+export const daysToDue = (item: TimedItem, now: number) =>
+  isStartDue(item, now) ? daysLeft(item.start, now, true) : daysLeft(item.end, now);
+
+/** 未来窗口按相距天数，回看窗口按含今天在内的日历天数，0 都表示今天。 */
+export function inTimeWindow(item: TimedItem, now: number, within: string, closed: boolean) {
+  if ((endInstant(item.end) <= now) !== closed) return false;
+  const days = daysToDue(item, now);
+  if (!closed) return days >= 0 && (within === 'all' || days <= Number(within));
+  const span = within === 'all' ? KEEP_CLOSED_DAYS : Math.min(KEEP_CLOSED_DAYS, Math.max(1, Number(within)));
+  return days <= 0 && -days < span;
+}
 
 export function countdown(end: string, now: number) {
-  const left = Math.max(0, Math.floor((endInstant(end) - now) / 1000));
+  const left = Math.max(0, Math.ceil((endInstant(end) - now) / 1000));
   const pad = (value: number) => String(value).padStart(2, '0');
   return {
     days: Math.floor(left / 86_400),
@@ -293,7 +318,7 @@ export function matchesDeadline(
 ) {
   const state = windowState(item.start, item.end, now);
   if (filters.status === 'active' ? state === 'closed' : filters.status !== state) return false;
-  if (filters.within !== 'all' && daysLeft(dueOf(item, now), now) > Number(filters.within)) return false;
+  if ((state === 'closed' || filters.within !== 'all') && !inTimeWindow(item, now, filters.within, state === 'closed')) return false;
   if (filters.kind !== 'all' && item.kind !== filters.kind) return false;
   if (filters.audience !== 'all' && item.audience !== filters.audience) return false;
   // 名称未注明招生方式的批次可能适用于所有考生，保留下来以免漏掉截止日期。
@@ -312,15 +337,20 @@ export function compareDeadlines(left: DeadlineItem, right: DeadlineItem, now: n
   const a = endInstant(dueOf(left, now));
   const b = endInstant(dueOf(right, now));
   const leftClosed = a <= now;
-  if (leftClosed !== b <= now) return leftClosed ? 1 : -1;
-  return (leftClosed ? b - a : a - b) || left.school.localeCompare(right.school) || left.id.localeCompare(right.id);
+  if (leftClosed !== (b <= now)) return leftClosed ? 1 : -1;
+  // 同一午夜，前一天 24:00 截止的条目应排在次日 00:00 开始的条目前面。
+  const order = a - b || daysToDue(left, now) - daysToDue(right, now);
+  return (leftClosed ? -order : order) || left.school.localeCompare(right.school) || left.id.localeCompare(right.id);
 }
 
-export function bucketOf(end: string, now: number) {
-  if (endInstant(end) <= now) return '近期已截止';
-  const days = daysLeft(end, now);
+export function bucketOf(end: string, now: number, asStart = false) {
+  if (endInstant(end) <= now) return '近期已过';
+  const days = daysLeft(end, now, asStart);
   if (days === 0) return '今天';
   if (days <= 3) return '3 天内';
   if (days <= 7) return '一周内';
   return days <= 30 ? '一个月内' : '一个月后';
 }
+
+export const bucketOfItem = (item: TimedItem, now: number) =>
+  isStartDue(item, now) ? bucketOf(item.start, now, true) : bucketOf(item.end, now);

@@ -1,27 +1,30 @@
 import { RiInformationLine, RiRefreshLine } from '@remixicon/react';
-import { useMemo, useRef } from 'react';
-import { Button } from '@/components/base/buttons/button';
+import { useMemo, useState } from 'react';
+import { Button, ButtonLink } from '@/components/base/buttons/button';
 import { Checkbox } from '@/components/base/checkbox/checkbox';
 import { ComboBox, ComboBoxItem } from '@/components/base/combobox/combobox';
 import { Pagination } from '@/components/base/pagination/pagination';
 import { SearchField } from '@/components/base/search-field/search-field';
 import { SegmentedControl, SegmentedControlItem } from '@/components/base/segmented-control/segmented-control';
 import { Spinner } from '@/components/base/spinner/spinner';
+import { useResultList } from '@/hooks/use-result-list';
 import { useNow } from '@/hooks/use-now';
 import { useSavedPosts, useSupervisorDirectory } from '@/hooks/use-supervisor-directory';
 import { useUrlFilters } from '@/hooks/use-url-filters';
+import { schoolQuery } from '@/lib/school-query';
 import { beijingDate, DIRECTORY_DEFAULTS, directoryFilters, PAGE_SIZE, type DirectoryFilters } from '@/lib/supervisor-directory';
 import { supervisorPostsEnabled } from '@/lib/supervisor-posts';
+import { withBase } from '@/lib/url';
 import type { Advisor } from '@/lib/types';
 import { cx } from '@/utils/cx';
 import { FilterSelect } from './filters';
 import { Providers } from './providers';
-import { outlinedField, panel, quietButton } from './styles';
+import { outlinedField, panel, quietButton, resultTarget } from './styles';
 import { SupervisorEntry } from './supervisor-post';
 
 interface Props {
   samples: Advisor[];
-  schools: { name: string; slug: string; logoKind?: 'group' | 'publication' }[];
+  schools: { name: string; slug: string; institute?: boolean; logoKind?: 'group' | 'publication' }[];
   initialNow: number;
   year: number;
 }
@@ -30,8 +33,10 @@ export function SupervisorBoard({ samples, schools, year, initialNow }: Props) {
   const today = beijingDate(useNow(initialNow, 60_000));
   const { filters, set } = useUrlFilters(DIRECTORY_DEFAULTS, directoryFilters);
   const { ids, toggle } = useSavedPosts();
-  const { results, status, retry } = useSupervisorDirectory(filters, ids, samples, year, today);
-  const top = useRef<HTMLElement>(null);
+  const [preview, setPreview] = useState(false);
+  const queryFilters = useMemo(() => ({ ...filters, q: schoolQuery(filters.q) }), [filters]);
+  const { results, status, retry } = useSupervisorDirectory(queryFilters, ids, samples, year, today);
+  const { listRef, showResults } = useResultList();
   const list = filters.view === 'list';
   const loading = status === 'loading';
   const pages = Math.ceil((results?.total ?? 0) / PAGE_SIZE);
@@ -42,18 +47,34 @@ export function SupervisorBoard({ samples, schools, year, initialNow }: Props) {
   const years = [...new Set([...(results?.years ?? []).map(String), filters.year])].filter(Boolean);
   const changed = filters.q || filters.field || filters.year || filters.within || filters.saved || filters.sort !== 'latest';
 
+  if (!supervisorPostsEnabled && !preview) {
+    return (
+      <Providers>
+        <section className={cx(panel, 'flex flex-col items-center gap-3 px-4 py-10 text-center')}>
+          <h2 className="text-title-3-semibold text-text-primary">暂无已核验的博导招生信息</h2>
+          <p className="text-body-regular text-text-secondary">可以先按专业查找报名中的院校，再到学院官网核对导师名额。</p>
+          <div className="flex flex-wrap justify-center gap-2">
+            <ButtonLink href={withBase('/majors/?open=1')}>按专业查院校</ButtonLink>
+            <ButtonLink href={withBase('/?status=open')} variant="secondary">查看报名倒计时</ButtonLink>
+          </div>
+          <Button variant="ghost" size="small" className={quietButton} onClick={() => setPreview(true)}>查看发布示例</Button>
+        </section>
+      </Providers>
+    );
+  }
   return (
     <Providers>
       {!supervisorPostsEnabled && (
-        <p className="flex items-start gap-2 rounded-xl bg-status-yellow-background px-4 py-3 text-body-2-regular text-status-yellow-text">
+        <div className="flex items-center gap-2 rounded-xl bg-status-yellow-background px-4 py-3 text-body-2-regular text-status-yellow-text">
           <RiInformationLine aria-hidden className="size-4 shrink-0" />
-          投稿服务尚未开通。以下导师、名额和日期均为虚构示例，请勿联系。
-        </p>
+          <p className="me-auto">以下导师、名额和日期均为虚构示例，请勿联系。</p>
+          <Button variant="secondary" size="small" className="shrink-0" onClick={() => setPreview(false)}>退出示例</Button>
+        </div>
       )}
       <section aria-label="筛选招生信息" className={cx(panel, 'grid grid-cols-2 gap-3 p-4 sm:grid-cols-4 lg:grid-cols-12')}>
         <SearchField
           aria-label="搜索导师、方向或院校" placeholder="搜索导师、方向或院校，可用空格组合"
-          value={filters.q} onChange={(q) => update({ q })} maxLength={120}
+          value={filters.q} onSubmit={showResults} onChange={(q) => update({ q })} maxLength={120}
           className={cx(outlinedField, 'col-span-2 min-w-0 sm:col-span-4 lg:col-span-5')}
         />
         <ComboBox
@@ -70,7 +91,7 @@ export function SupervisorBoard({ samples, schools, year, initialNow }: Props) {
           onChange={(value) => update({ within: value === 'all' ? '' : value })}
           options={[['all', '不限截止日期'], ['7', '7 天内截止'], ['14', '14 天内截止'], ['30', '30 天内截止']]} />
       </section>
-      <section aria-label="博导招生列表" ref={top} className="flex scroll-mt-20 flex-col gap-4">
+      <section aria-label="博导招生列表" ref={listRef} tabIndex={-1} className={cx(resultTarget, 'flex flex-col gap-4')}>
         <div className="flex flex-wrap items-center gap-3">
           <p role="status" className="me-auto text-body-medium text-text-primary tabular-nums">
             {loading ? '正在加载招生信息…' : status === 'failed' ? '招生信息加载失败' :
@@ -108,7 +129,7 @@ export function SupervisorBoard({ samples, schools, year, initialNow }: Props) {
             {pages > 1 && (
               <div className="flex justify-center">
                 <Pagination aria-label="招生分页" page={results.page} totalPages={pages} previousLabel="上一页" nextLabel="下一页"
-                  onChange={(page) => { set({ page: String(page) }); top.current?.scrollIntoView(); }} />
+                  onChange={(page) => { set({ page: String(page) }); showResults(); }} />
               </div>
             )}
           </>

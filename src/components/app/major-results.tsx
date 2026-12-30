@@ -1,5 +1,5 @@
 import { RiCalendarScheduleLine, RiFilter3Line, RiRefreshLine } from '@remixicon/react';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Chip } from '@/components/base/badges/chip';
 import { Button } from '@/components/base/buttons/button';
 import { Pagination } from '@/components/base/pagination/pagination';
@@ -16,14 +16,16 @@ import {
   compareStates, degreeOfWindow, isSpecial, rankWindows, searchSchool, stateOf, stateOfSchool, stateOfWindows,
   type AppliedWindow, type CollegeResult, type RowState, type SchoolResult, type SearchSchool, type Subject,
 } from '@/lib/major';
+import { useResultList } from '@/hooks/use-result-list';
 import { withBase } from '@/lib/url';
+import { schoolQuery } from '@/lib/school-query';
 import { cx } from '@/utils/cx';
 import { FilterSelect } from './filters';
 import { FollowButton } from './follow-button';
 import { SchoolBadges } from '@/components/app/school-badges';
 import { SchoolFilterRows } from './school-filters';
 import { SchoolLogo } from './school-logo';
-import { outlinedField, panel, quietButton } from './styles';
+import { outlinedField, panel, quietButton, resultTarget } from './styles';
 import { WindowLine } from './window-line';
 
 const PAGE_SIZE = 20;
@@ -152,7 +154,7 @@ export function MajorResults({ subjects, initialSchools, regions, filters, tagFi
   const [attempt, setAttempt] = useState(0);
   const [page, setPage] = useState(1);
   const [showFilters, setShowFilters] = useState(false);
-  const listRef = useRef<HTMLElement>(null);
+  const { listRef, showResults } = useResultList();
 
   useEffect(() => {
     if (initialSchools) return;
@@ -164,7 +166,7 @@ export function MajorResults({ subjects, initialSchools, regions, filters, tagFi
 
   const found = useMemo(() => (schools ?? []).flatMap((school) => searchSchool(school, subjects) ?? []), [schools, subjects]);
 
-  const words = filters.q.toLowerCase().split(/\s+/).filter(Boolean);
+  const words = schoolQuery(filters.q).split(' ');
   const matched = found.flatMap((result) => {
     if (filters.catalog && result.basis !== 'catalog') return [];
     const { school } = result;
@@ -193,7 +195,7 @@ export function MajorResults({ subjects, initialSchools, regions, filters, tagFi
   const update = (patch: Partial<DeadlineFilters>) => { onChange(patch); setPage(1); };
   const showOpen = (confirmedOnly: boolean) => {
     update({ state: 'open', catalog: confirmedOnly ? '1' : filters.catalog });
-    listRef.current?.scrollIntoView();
+    showResults();
   };
 
   function exportCalendar() {
@@ -221,7 +223,7 @@ export function MajorResults({ subjects, initialSchools, regions, filters, tagFi
   return (
     <>
       <section aria-label="筛选" className="flex flex-col gap-3">
-        {initialSchools && (
+        {schools && (
           <div className="flex flex-wrap items-center gap-2">
             {open > 0
               ? <Button variant="primary" size="small" onClick={() => showOpen(false)}>查看 {open} 所报名中院校</Button>
@@ -232,25 +234,27 @@ export function MajorResults({ subjects, initialSchools, regions, filters, tagFi
           </div>
         )}
         <div className="flex flex-wrap items-start gap-3">
-          <SearchField aria-label="在结果中搜索院校或学院" placeholder="在结果中搜索院校或学院" shape="rounded" value={filters.q} onChange={(q) => update({ q })} className={cx(outlinedField, 'sm:w-auto sm:flex-1')} />
+          <SearchField aria-label="在结果中搜索院校或学院" placeholder="在结果中搜索院校或学院" shape="rounded" value={filters.q} onChange={(q) => update({ q })} onSubmit={showResults} className={cx(outlinedField, 'sm:w-auto sm:flex-1')} />
           <Button variant="secondary" leadingIcon={RiFilter3Line} aria-expanded={showFilters} onClick={() => setShowFilters(!showFilters)}>
             {extraFilters ? `筛选 ${extraFilters}` : '筛选'}
           </Button>
           <Switch size="sm" isSelected={Boolean(filters.catalog)} onChange={(on) => update({ catalog: on ? '1' : '' })} className="h-9">仅看 2027 级目录已确认</Switch>
           <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
         </div>
-        <SchoolFilterRows regions={regions} filters={filters} tagFilters={tagFilters} onChange={update} />
         {showFilters && (
           <div className="grid grid-cols-2 gap-3 rounded-2xl bg-background-secondary-default p-4">
             <FilterSelect label="招生方式" value={filters.route} options={ROUTE_OPTIONS} onChange={(route) => update({ route })} />
             <FilterSelect label="软科排名" value={filters.rank} options={RANKS} onChange={(rank) => update({ rank })} />
           </div>
         )}
+        <SchoolFilterRows regions={regions} filters={filters} tagFilters={tagFilters} onChange={update} />
       </section>
 
-      <section ref={listRef} id="schools" aria-label="招生学院" className={cx(panel, 'scroll-mt-32 lg:scroll-mt-20')}>
+      <section ref={listRef} id="schools" tabIndex={-1} aria-label="招生学院" className={cx(panel, resultTarget)}>
         <header className="flex flex-wrap items-center gap-x-4 gap-y-3 border-b border-separator-border px-4 py-4 sm:px-6">
-          <div className="max-w-full overflow-x-auto">
+          <FilterSelect label="报名状态" hideLabel className="sm:hidden" value={filters.state} onChange={(state) => update({ state })}
+            options={[['all', `全部 ${matched.length}`], ...STATES.map(([id, label]) => [id, `${label} ${count(id)}`] as const)]} />
+          <div className="hidden max-w-full overflow-x-auto sm:block">
             <SegmentedControl aria-label="报名状态" selectedKeys={[filters.state]} onSelectionChange={(keys) => { if (keys.size) update({ state: String([...keys][0]) }); }}>
               <SegmentedControlItem id="all">全部 {matched.length}</SegmentedControlItem>
               {STATES.map(([id, label]) => <SegmentedControlItem key={id} id={id}>{label} {count(id)}</SegmentedControlItem>)}
@@ -279,7 +283,7 @@ export function MajorResults({ subjects, initialSchools, regions, filters, tagFi
         </ul>
         {pages > 1 && (
           <div className="flex justify-center border-t border-separator-border p-4">
-            <Pagination page={current} totalPages={pages} onChange={(next) => { setPage(next); listRef.current?.scrollIntoView(); }} aria-label="分页" previousLabel="上一页" nextLabel="下一页" />
+            <Pagination page={current} totalPages={pages} onChange={(next) => { setPage(next); showResults(); }} aria-label="分页" previousLabel="上一页" nextLabel="下一页" />
           </div>
         )}
       </section>

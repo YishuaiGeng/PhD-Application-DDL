@@ -1,14 +1,15 @@
 /** 院校库列表所需的精简数据，构建时生成 */
 import { admissionsOf, reviewFormats, reviewWindows } from './admissions';
-import { deadlineSchools, keyRegistrationOf } from './deadlines';
+import { deadlineSchools, deadlinesOf } from './deadlines';
 import { schoolRankings, type SchoolRankings } from './school-rankings';
-import type { DeadlineItem, DeadlineSchool } from '@/lib/deadline';
+import type { DeadlineSchool } from '@/lib/deadline';
+import { schoolRegistrations, type SchoolRegistration } from '@/lib/school-registration';
 
 export interface SchoolRecord extends DeadlineSchool {
   rankings: SchoolRankings;
   review: { departments: number; schoolWide: boolean; formats: string[] };
   notice?: { title: string; url: string; publishedAt?: string };
-  registration?: Pick<DeadlineItem, 'label' | 'start' | 'end'>;
+  registrations: SchoolRegistration[];
 }
 
 export function schoolRecords(now: number): SchoolRecord[] {
@@ -18,7 +19,6 @@ export function schoolRecords(now: number): SchoolRecord[] {
     const departmentReview = (admissions?.departments ?? [])
       .map(({ windows }) => reviewWindows(windows))
       .filter((windows) => windows.length);
-    const key = keyRegistrationOf(school.slug, now);
     return {
       ...school,
       rankings: schoolRankings.get(school.slug) ?? {},
@@ -28,7 +28,7 @@ export function schoolRecords(now: number): SchoolRecord[] {
         formats: reviewFormats([...schoolReview, ...departmentReview.flat()]),
       },
       notice: admissions?.notice,
-      registration: key && { label: key.label, start: key.start, end: key.end },
+      registrations: schoolRegistrations(deadlinesOf(school.slug), now),
     };
   });
 }

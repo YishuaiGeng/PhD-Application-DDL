@@ -11,18 +11,23 @@ import { buildNow } from '@/lib/clock';
 import { supervisorPostsEnabled } from '@/lib/supervisor-posts';
 import { withBase } from '@/lib/url';
 
+const instituteSlugs = new Set(institutes.map(({ slug }) => slug));
 const schools = supervisorPostsEnabled ? [...universities, ...institutes]
   .filter(({ logoUrl }) => logoUrl)
-  .map((unit) => ({ name: unit.name, slug: unit.slug, logoKind: 'logoKind' in unit ? unit.logoKind : undefined }))
+  .map((unit) => ({ name: unit.name, slug: unit.slug, institute: instituteSlugs.has(unit.slug) || undefined, logoKind: 'logoKind' in unit ? unit.logoKind : undefined }))
   .sort((a, b) => b.name.length - a.name.length) : [];
 ---
 <BaseLayout title="博导招生" active="supervisors">
   <header class="flex flex-wrap items-center gap-3">
     <div class="me-auto flex flex-col gap-1">
       <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">博导招生</h1>
-      <p class="text-body-regular text-text-secondary">导师或课题组提交招生信息，经管理员核验来源后发布。截止日期按北京时间计算。</p>
+      <p class="text-body-regular text-text-secondary">
+        {supervisorPostsEnabled ? '导师和课题组提交的信息经核验后发布。截止日期按北京时间计算。' : '线上投稿暂未开放。导师和课题组可先查看投稿说明。'}
+      </p>
     </div>
-    <ButtonLink href={withBase('/supervisors/submit')} leadingIcon={RiAddLine}>发布招生信息</ButtonLink>
+    <ButtonLink href={withBase('/supervisors/submit')} variant={supervisorPostsEnabled ? 'primary' : 'secondary'} leadingIcon={supervisorPostsEnabled ? RiAddLine : undefined}>
+      {supervisorPostsEnabled ? '发布招生信息' : '投稿说明'}
+    </ButtonLink>
   </header>
   <SupervisorBoard client:load samples={supervisorPostsEnabled ? [] : advisors} schools={schools} year={SITE.year} initialNow={buildNow} />
 </BaseLayout>

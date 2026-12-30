@@ -1,9 +1,9 @@
-import { RiCalendarScheduleLine } from '@remixicon/react';
+import { RiArrowRightSLine, RiCalendarScheduleLine } from '@remixicon/react';
 import { Chip } from '@/components/base/badges/chip';
 import { Button } from '@/components/base/buttons/button';
 import { useNow } from '@/hooks/use-now';
 import {
-  countdown, daysLeft, dueOf, formatEnd, formatStart, hasClock, KIND_LABEL, schoolPath, schoolSummary, urgencyOf, windowState,
+  countdown, daysToDue, dueOf, formatEnd, formatStart, hasClock, isStartDue, KIND_LABEL, schoolPath, schoolSummary, urgencyOf, windowState,
   type DeadlineItem, type DeadlineSchool, type Urgency,
 } from '@/lib/deadline';
 import { buildIcs, downloadIcs } from '@/lib/ics';
@@ -23,33 +23,35 @@ export const URGENCY_TEXT: Record<Urgency, string> = {
 };
 
 interface CountdownProps {
-  item: Pick<DeadlineItem, 'kind' | 'start' | 'end'>;
+  item: Pick<DeadlineItem, 'kind' | 'start' | 'end' | 'startOnly'>;
   initialNow: number;
   large?: boolean;
 }
 
 /** 每秒走动的倒计时。官方只写日期时只显示天数，不虚构具体时刻。 */
 export function Countdown({ item, initialNow, large = false }: CountdownProps) {
-  const now = useNow(initialNow);
+  const now = useNow(initialNow, hasClock(item.end) || (item.start && hasClock(item.start)) ? 1000 : 60_000);
   const due = dueOf(item, now);
-  const days = daysLeft(due, now);
-  const tone = URGENCY_TEXT[urgencyOf(due, now)];
-  const figure = large ? 'text-display-4-semibold' : 'text-title-2-semibold';
+  const days = daysToDue(item, now);
+  const begins = isStartDue(item, now);
+  const tone = URGENCY_TEXT[urgencyOf(due, now, begins)];
+  const figure = large ? 'text-display-4-semibold' : 'text-title-3-semibold sm:text-title-2-semibold';
   if (windowState(item.start, item.end, now) === 'closed') {
-    return <p className={cx('text-headline-medium', tone)}>{days < 0 ? `已过 ${-days} 天` : '今天已截止'}</p>;
+    return <p className={cx('text-body-medium', tone)}>{item.startOnly ? '已到开始时间' : days < 0 ? `已过 ${-days} 天` : item.kind === 'review' ? '今天已结束' : '今天已截止'}</p>;
   }
   const left = countdown(due, now);
+  const target = begins ? '开始' : item.kind === 'review' ? '结束' : '截止';
   return (
-    <p role="timer" className={cx('flex items-baseline gap-1.5 whitespace-nowrap tabular-nums', tone)}>
+    <p role="timer" className={cx('flex items-baseline gap-1 whitespace-nowrap tabular-nums', tone)}>
+      {(days > 0 || hasClock(due)) && <span className="text-caption-1-medium">{large || begins ? `距${target}` : '剩'}</span>}
       {hasClock(due) ? (
         <>
           {left.days > 0 && <span className={figure}>{left.days}<span className="text-body-medium"> 天</span></span>}
           <span className={left.days > 0 ? 'text-body-medium' : figure}>{left.clock}</span>
         </>
       ) : (
-        <span className={figure}>{days > 0 ? <>{days}<span className="text-body-medium"> 天</span></> : '今天'}</span>
+        <span className={days > 0 || large ? figure : 'text-headline-semibold'}>{days > 0 ? <>{days}<span className="text-body-medium"> 天</span></> : `今天${target}`}</span>
       )}
-      {due !== item.end && <span className="text-caption-1-medium">后开始</span>}
     </p>
   );
 }
@@ -74,7 +76,7 @@ export function exportItem(item: DeadlineItem, school: DeadlineSchool) {
   downloadIcs(`${school.name}-${item.label}.ics`, buildIcs([item], () => school.name));
 }
 
-const GRID = 'grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-2 px-4 sm:px-6 lg:gap-x-6';
+const GRID = 'grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 gap-y-2 px-3 sm:gap-x-4 sm:px-6 lg:gap-x-6';
 export const ROW_GRID = cx(GRID, 'lg:grid-cols-[minmax(0,15rem)_minmax(0,1fr)_8.5rem_9.5rem_4.5rem]');
 const SCHOOL_ROW_GRID = cx(GRID, 'lg:grid-cols-[minmax(0,1fr)_8.5rem_9.5rem_2.5rem]');
 
@@ -90,18 +92,19 @@ interface RowProps {
 
 export function DeadlineRow({ item, school, now, onOpen, hideSchool = false, showKind = false }: RowProps) {
   const due = dueOf(item, now);
-  const at = due === item.end ? formatEnd(due) : formatStart(due);
+  const at = isStartDue(item, now) ? formatStart(due) : formatEnd(due);
+  const closed = windowState(item.start, item.end, now) === 'closed';
   const upcoming = item.kind !== 'review' && windowState(item.start, item.end, now) === 'upcoming';
   return (
     <li className={cx('group/row relative py-4 transition-colors duration-150 hover:bg-background-primary-hover', hideSchool ? SCHOOL_ROW_GRID : ROW_GRID)}>
       {!hideSchool && (
         <div className="contents lg:flex lg:min-w-0 lg:flex-col lg:gap-1.5">
-          <div className="order-1 flex min-w-0 items-center gap-3">
-            <SchoolLogo slug={school.slug} logoKind={school.logoKind} noLogo={school.noLogo} className="size-10" />
+          <div className="order-1 flex min-w-0 items-center gap-2 sm:gap-3">
+            <SchoolLogo slug={school.slug} logoKind={school.logoKind} noLogo={school.noLogo} className="size-8 sm:size-10" />
             <div className="min-w-0">
               <a
                 href={withBase(schoolPath(school))}
-                className="relative z-10 text-headline-semibold text-text-primary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring"
+                className="relative z-10 text-body-semibold text-text-primary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring sm:text-headline-semibold"
               >
                 {school.name}
               </a>
@@ -118,9 +121,11 @@ export function DeadlineRow({ item, school, now, onOpen, hideSchool = false, sho
         <button
           type="button"
           onClick={() => onOpen(item)}
-          className="cursor-pointer text-start text-body-medium text-text-primary outline-none after:absolute after:inset-0 focus-visible:after:ring-2 focus-visible:after:ring-inset focus-visible:after:ring-border-focus-ring"
+          aria-haspopup="dialog"
+          className="inline-flex cursor-pointer items-center text-start text-body-medium text-text-primary outline-none after:absolute after:inset-0 group-hover/row:text-link focus-visible:after:ring-2 focus-visible:after:ring-inset focus-visible:after:ring-border-focus-ring"
         >
           {item.label}
+          <RiArrowRightSLine aria-hidden className="size-4 shrink-0 text-foreground-icon-tertiary rtl:rotate-180" />
         </button>
         <div className="flex max-w-full flex-wrap items-center gap-1.5">
           {showKind && <Chip variant="caption" color="blue" className="py-0.5">{KIND_LABEL[item.kind]}</Chip>}
@@ -129,24 +134,26 @@ export function DeadlineRow({ item, school, now, onOpen, hideSchool = false, sho
           <span className="min-w-0 text-body-2-regular text-text-secondary">{school.institute ? '入选后仍需高校录取' : scopeText(item)}</span>
         </div>
       </div>
-      <p className="order-4 text-body-medium text-text-primary tabular-nums lg:order-none">
-        {at.date}
-        <span className="text-body-2-regular text-text-secondary max-lg:ms-2 lg:block">{at.weekday} {at.time ?? '未写明时刻'}</span>
-      </p>
-      <div className="order-2 justify-self-end lg:order-none lg:justify-self-start"><Countdown item={item} initialNow={now} /></div>
-      <div className="relative z-10 order-5 flex justify-end lg:order-none">
-        {!hideSchool && <FollowButton compact slug={school.slug} name={school.name} />}
-        <Button
-          iconOnly
-          variant="ghost"
-          size="small"
-          leadingIcon={RiCalendarScheduleLine}
-          aria-label={`把${school.name}${item.label}加入日历`}
-          title="加入日历"
-          onClick={() => exportItem(item, school)}
-          className={quietButton}
-        />
+      <div className="order-4 col-span-2 flex items-center justify-between gap-1 lg:contents">
+        <p className="text-body-medium text-text-primary tabular-nums">
+          {at.date}
+          <span className="text-body-2-regular text-text-secondary max-lg:ms-2 lg:block">{at.weekday} {at.time ?? '未写明时刻'}</span>
+        </p>
+        <div className="relative z-10 flex justify-end lg:order-last">
+          {!hideSchool && <FollowButton compact slug={school.slug} name={school.name} />}
+          {!closed && <Button
+            iconOnly
+            variant="ghost"
+            size="small"
+            leadingIcon={RiCalendarScheduleLine}
+            aria-label={`把${school.name}${item.label}加入日历`}
+            title="加入日历"
+            onClick={() => exportItem(item, school)}
+            className={quietButton}
+          />}
+        </div>
       </div>
+      <div className="order-2 justify-self-end lg:order-none lg:justify-self-start"><Countdown item={item} initialNow={now} /></div>
     </li>
   );
 }

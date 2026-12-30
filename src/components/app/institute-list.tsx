@@ -7,13 +7,15 @@ import { useNow } from '@/hooks/use-now';
 import { useUrlFilters } from '@/hooks/use-url-filters';
 import { formatRange, formatStart, schoolPath, shortRegion } from '@/lib/deadline';
 import { compareBatches, stateOfBatch, stateOfInstitute } from '@/lib/institute';
+import { useResultList } from '@/hooks/use-result-list';
 import { withBase } from '@/lib/url';
+import { schoolQuery } from '@/lib/school-query';
 import { cx } from '@/utils/cx';
 import { Countdown } from './deadline-row';
 import { Providers } from './providers';
 import { FilterRow } from './school-filters';
 import { SchoolLogo } from './school-logo';
-import { outlinedField, panel, quietButton } from './styles';
+import { outlinedField, panel, quietButton, resultTarget } from './styles';
 
 const DEFAULTS = { q: '', type: 'all', field: 'all', region: 'all', route: 'all' };
 const GROUPS = [['open', '可报名'], ['upcoming', '尚未开始'], ['undated', '时间未定'], ['closed', '已截止'], ['reference', '往年参考'], ['directory', '当年招生待核实']] as const;
@@ -26,10 +28,11 @@ function optionsOf(values: string[]) {
 }
 
 export function InstituteList({ entries, units, initialNow }: { entries: InstituteEntry[]; units: string[]; initialNow: number }) {
+  const { listRef, showResults } = useResultList();
   const now = useNow(initialNow, 60_000);
   const { filters, set, reset } = useUrlFilters(DEFAULTS);
   const picked = (value: string, own: string[]) => value === 'all' || value.split(',').some((option) => own.includes(option));
-  const words = filters.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const words = schoolQuery(filters.q).split(' ').filter(Boolean);
   const matches = (value: string) => words.every((word) => value.toLowerCase().replace('国家实验室', '实验室').includes(word.replace('国家实验室', '实验室')));
   const unitCount = words.length && units.filter(matches).length;
   const rows = entries
@@ -46,14 +49,14 @@ export function InstituteList({ entries, units, initialNow }: { entries: Institu
   return (
     <Providers>
       <section aria-label="筛选" className="flex flex-col gap-2.5">
-        <SearchField aria-label="搜索培养单位" placeholder="搜单位名称、领域或合作高校" shape="rounded" value={filters.q} onChange={(q) => set({ q })} className={cx(outlinedField, 'w-full')} />
+        <SearchField aria-label="搜索培养单位" placeholder="搜单位名称、领域或合作高校" shape="rounded" value={filters.q} onSubmit={showResults} onChange={(q) => set({ q })} className={cx(outlinedField, 'w-full')} />
         {unitCount > 0 && <a href={withBase(`/institutes/units/?q=${encodeURIComponent(filters.q)}`)} className="w-fit text-body-2-medium text-link">院系检索中有 {unitCount} 条相关记录</a>}
         {new Set(entries.map(({ typeLabel }) => typeLabel)).size > 1 && <FilterRow label="类型" multiple options={optionsOf(entries.map(({ typeLabel }) => typeLabel))} value={filters.type} onChange={(type) => set({ type })} />}
         <FilterRow label="报考渠道" multiple options={optionsOf(entries.map(({ route }) => route))} value={filters.route} onChange={(route) => set({ route })} />
         <FilterRow label="领域" multiple options={optionsOf(entries.flatMap(({ fields }) => fields))} value={filters.field} onChange={(field) => set({ field })} />
         <FilterRow label="地区" multiple options={optionsOf(entries.map(({ school }) => school.region))} format={shortRegion} value={filters.region} onChange={(region) => set({ region })} />
       </section>
-      <section aria-label="培养单位列表" className={panel}>
+      <section aria-label="培养单位列表" ref={listRef} tabIndex={-1} className={cx(panel, resultTarget)}>
         <header className="flex min-h-14 items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <p role="status" className="text-body-medium text-text-primary tabular-nums">{rows.length} 个培养单位</p>
           {changed && <Button variant="ghost" size="small" leadingIcon={RiRefreshLine} className={quietButton} onClick={reset}>重置</Button>}

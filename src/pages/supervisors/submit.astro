@@ -2,15 +2,23 @@
 import { SupervisorSubmit } from '@/components/app/supervisor-submit';
 import { ButtonLink } from '@/components/base/buttons/button';
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import { supervisorPostsEnabled } from '@/lib/supervisor-posts';
 import { withBase } from '@/lib/url';
+const title = supervisorPostsEnabled ? '提交博导招生信息' : '博导招生投稿说明';
 ---
-<BaseLayout title="提交博导招生信息" active="supervisors" consultation={false}>
+<BaseLayout title={title} active="supervisors" consultation={false}>
   <header class="flex flex-col gap-2">
     <a href={withBase('/supervisors')} class="text-link w-fit text-body-2-regular">返回博导招生</a>
-    <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">提交博导招生信息</h1>
-    <p class="text-body-regular text-text-secondary">管理员核验通过后，信息会公开显示在博导招生列表。</p>
+    <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">{title}</h1>
+    <p class="text-body-regular text-text-secondary">{supervisorPostsEnabled ? '管理员核验通过后，信息会公开显示在博导招生列表。' : '线上投稿暂未开放。导师或课题组可先准备以下资料。'}</p>
   </header>
-  <SupervisorSubmit client:load />
+  {supervisorPostsEnabled ? <SupervisorSubmit client:load /> : (
+    <ul class="flex max-w-3xl list-disc flex-col gap-3 rounded-3xl border border-border-button-default bg-background-primary-default py-5 ps-10 pe-5 text-body-regular text-text-primary">
+      <li>导师姓名、所属单位、研究方向和导师主页或招生通知原文链接。</li>
+      <li>招生年级、名额、申请截止日期和申请要求。</li>
+      <li>经授权可公开的招生联系邮箱。</li>
+    </ul>
+  )}
   <div class="flex w-full max-w-3xl justify-end">
     <ButtonLink href={withBase('/supervisors/review')} variant="ghost" size="xs" className="bg-transparent text-text-tertiary hover:text-text-primary">
       管理员审核

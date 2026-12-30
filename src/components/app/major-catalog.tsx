@@ -1,5 +1,5 @@
 import { RiArrowRightSLine, RiRefreshLine } from '@remixicon/react';
-import { useMemo, useRef, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Chip } from '@/components/base/badges/chip';
 import { Button } from '@/components/base/buttons/button';
 import { Pagination } from '@/components/base/pagination/pagination';
@@ -8,12 +8,13 @@ import { Switch } from '@/components/base/switch/switch';
 import { useNow } from '@/hooks/use-now';
 import { useUrlFilters } from '@/hooks/use-url-filters';
 import { catalogMatch, openSchools, type CatalogEntry } from '@/lib/major-catalog';
+import { useResultList } from '@/hooks/use-result-list';
 import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
 import { FilterSelect } from './filters';
 import { Providers } from './providers';
 import { FilterRow } from './school-filters';
-import { outlinedField, panel, quietButton } from './styles';
+import { outlinedField, panel, quietButton, resultTarget } from './styles';
 
 const DEFAULTS = { q: '', group: 'all', degree: 'all', open: '', sort: 'open' };
 const SORTS = [['open', '报名中院校优先'], ['total', '相关院校最多'], ['code', '按目录顺序']] as const;
@@ -25,7 +26,7 @@ export function MajorCatalog({ data, groups, initialNow }: { data: string; group
   const counted = useMemo(() => entries.map((entry) => ({ entry, open: openSchools(entry.periods, now) })), [entries, now]);
   const { filters, set, reset } = useUrlFilters(DEFAULTS);
   const [page, setPage] = useState(1);
-  const listRef = useRef<HTMLElement>(null);
+  const { listRef, showResults } = useResultList();
   const update = (patch: Partial<typeof DEFAULTS>) => { set(patch); setPage(1); };
   const rows = counted.flatMap(({ entry, open }) => {
     if (filters.open && !open) return [];
@@ -46,7 +47,7 @@ export function MajorCatalog({ data, groups, initialNow }: { data: string; group
             aria-label="搜索专业"
             placeholder="搜专业、代码或方向，如 0812、AI"
             shape="rounded"
-            value={filters.q}
+            value={filters.q} onSubmit={showResults}
             onChange={(q) => update({ q })}
             className={cx(outlinedField, 'w-full sm:w-auto sm:flex-1')}
           />
@@ -55,7 +56,7 @@ export function MajorCatalog({ data, groups, initialNow }: { data: string; group
         <FilterRow label="学科门类" multiple options={groups} value={filters.group} onChange={(group) => update({ group })} />
         <FilterRow label="类别" multiple options={['学术学位', '专业学位', '自设方向']} value={filters.degree} onChange={(degree) => update({ degree })} />
       </section>
-      <section ref={listRef} aria-label="专业列表" className={cx(panel, 'scroll-mt-32')}>
+      <section ref={listRef} tabIndex={-1} aria-label="专业列表" className={cx(panel, resultTarget)}>
         <header className="flex flex-wrap items-center gap-2 px-4 py-3 sm:px-6">
           <p role="status" className="me-auto text-body-medium text-text-primary tabular-nums">{rows.length} 个专业</p>
           {changed && <Button variant="ghost" size="small" leadingIcon={RiRefreshLine} className={quietButton} onClick={() => { reset(); setPage(1); }}>重置</Button>}
@@ -98,7 +99,7 @@ export function MajorCatalog({ data, groups, initialNow }: { data: string; group
         {!rows.length && <p className="px-5 py-12 text-center text-body-regular text-text-secondary">没有匹配的专业，试试换个关键词或减少筛选条件。</p>}
         {pages > 1 && (
           <div className="flex justify-center border-t border-separator-border p-4">
-            <Pagination page={current} totalPages={pages} aria-label="专业分页" onChange={(next) => { setPage(next); listRef.current?.scrollIntoView(); }} />
+            <Pagination page={current} totalPages={pages} aria-label="专业分页" onChange={(next) => { setPage(next); showResults(); }} />
           </div>
         )}
       </section>

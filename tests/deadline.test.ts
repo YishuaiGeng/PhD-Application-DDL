@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
-  audienceOf, bucketOf, compareDeadlines, countdown, daysLeft, DEFAULT_FILTERS, dueOf, elapsedPercent, formatEnd,
+  audienceOf, bucketOf, bucketOfItem, compareDeadlines, countdown, daysLeft, daysToDue, DEFAULT_FILTERS, dueOf,
+  elapsedPercent, formatEnd, formatRange, formatStart, inTimeWindow, isStartDue,
   matchesDeadline, matchesSchool, normalizeSchoolTags, offersSubject, regionsBySchoolCount, routesOf, SCHOOL_LEVELS, schoolSummary, schoolTagFilters, shortRegion, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
 } from '../src/lib/deadline.ts';
 import { buildIcs } from '../src/lib/ics.ts';
@@ -32,8 +33,39 @@ test('次日 00:00 显示为前一天 24:00，天数也按前一天算', () => {
 
 test('只有日期的截止到当天结束才算过期', () => {
   assert.equal(formatEnd('2026-12-30').time, undefined);
+  assert.equal(formatEnd('2026-12-30').date, '2026-12-30');
   assert.equal(windowState(undefined, '2026-12-30', at('2026-12-30T23:59:00')), 'open');
+  assert.equal(windowState(undefined, '2026-12-30', at('2026-12-30T23:59:59.999')), 'open');
   assert.equal(windowState(undefined, '2026-12-30', at('2026-12-31T00:00:00')), 'closed');
+});
+
+test('保留通知里的非零秒，最后一秒不提前归零', () => {
+  const end = '2027-01-10T23:59:59+08:00';
+  assert.equal(formatEnd(end).time, '23:59:59');
+  assert.equal(formatStart(end).time, '23:59:59');
+  assert.equal(formatEnd('2027-01-11T00:00:01+08:00').time, '00:00:01');
+  assert.equal(countdown(end, Date.parse(end) - 1).clock, '00:00:01');
+  assert.equal(countdown(end, Date.parse(end)).clock, '00:00:00');
+  assert.equal(windowState(undefined, end, Date.parse(end)), 'closed');
+});
+
+test('回看统计包含今天，按北京时间跨年，已过期与未截止互斥', () => {
+  const now = at('2027-01-01T12:00:00');
+  const active = item({ end: '2027-01-01' });
+  const expired = item({ end: '2027-01-01T12:00:00+08:00' });
+  assert.equal(inTimeWindow(active, now, '0', false), true);
+  assert.equal(inTimeWindow(active, now, '0', true), false);
+  assert.equal(inTimeWindow(expired, now, '0', false), false);
+  assert.equal(inTimeWindow(expired, now, '0', true), true);
+  const dates = ['2027-01-01T00:00:00+08:00', '2026-12-30', '2026-12-29', '2026-12-26', '2026-12-25', '2026-12-19', '2026-12-18'];
+  for (const [within, expected] of [['0', 0], ['3', 2], ['7', 4], ['14', 6], ['all', 6]] as const) {
+    const recent = dates.filter((end) => inTimeWindow(item({ end }), now, within, true));
+    assert.equal(recent.length, expected);
+    assert.deepEqual(dates.filter((end) => match({ end }, { status: 'closed', within }, now)), recent);
+  }
+  assert.equal(match({ end: '2026-12-19' }, { status: 'closed' }, at('2027-01-02T00:00:00')), false);
+  assert.equal(inTimeWindow(item({ end: '2027-01-04' }), now, '3', false), true);
+  assert.equal(inTimeWindow(item({ end: '2027-01-05' }), now, '3', false), false);
 });
 
 test('天数按北京时间的日历日计算，与访问者时区无关', () => {
@@ -112,6 +144,39 @@ test('考核按开始日期倒计时，报名按截止日期倒计时', () => {
   assert.equal(dueOf({ kind: 'registration', ...window }, now), '2027-01-09');
   assert.equal(dueOf({ kind: 'review', ...window }, at('2027-01-08T12:00:00')), '2027-01-09');
   assert.match(buildIcs([item({ kind: 'review', label: '综合面试', ...window })], () => '示例大学', 0), /DTSTART;VALUE=DATE:20270107/);
+});
+
+test('同一个午夜，考核开始和报名截止分属两个日期', () => {
+  const now = at('2026-12-31T23:59:59');
+  const start = '2027-01-01T00:00:00+08:00';
+  const exam = item({ kind: 'review', label: '综合面试', start, end: '2027-01-03' });
+  const registration = item({ end: start });
+  assert.equal(daysToDue(exam, now), 1);
+  assert.equal(daysToDue(registration, now), 0);
+  assert.equal(bucketOfItem(exam, now), '3 天内');
+  assert.equal(bucketOfItem(registration, now), '今天');
+  assert.ok(compareDeadlines(registration, exam, now) < 0);
+  assert.equal(inTimeWindow(exam, now, '0', false), false);
+  assert.equal(inTimeWindow(registration, now, '0', false), true);
+  assert.equal(isStartDue(exam, now), true);
+  assert.equal(isStartDue(exam, Date.parse(start)), false);
+  assert.equal(daysToDue(exam, Date.parse(start)), 2);
+  assert.match(buildIcs([exam], () => '示例大学', now), /DTSTART:20261231T160000Z/);
+  assert.match(buildIcs([exam], () => '示例大学', Date.parse(start)), /DTSTART;VALUE=DATE:20270103/);
+});
+
+test('只公布开始时间的考核不推算结束时间，日期提醒保留至当天结束', () => {
+  const now = at('2027-01-01T12:00:00');
+  for (const start of ['2027-01-01', '2027-01-01T00:00:00+08:00']) {
+    const exam = item({ kind: 'review', label: '综合面试', start, end: start, startOnly: true });
+    assert.equal(isStartDue(exam, now), true);
+    assert.equal(daysToDue(exam, now), 0);
+    assert.match(formatRange(exam)!, /^2027-01-01( 00:00)? 开始$/);
+    assert.equal(inTimeWindow(exam, now, '0', true), start.includes('T'));
+    const calendar = buildIcs([exam], () => '示例大学', now);
+    assert.match(calendar, /综合面试开始/);
+    assert.doesNotMatch(calendar.split('BEGIN:VEVENT')[1], /截止|结束/);
+  }
 });
 
 test('院校筛选兼容单选和原有地区多选链接', () => {
