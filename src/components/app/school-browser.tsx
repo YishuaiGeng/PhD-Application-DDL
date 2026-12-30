@@ -103,8 +103,10 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
   const current = Math.min(page, pages);
   const compared = selected.flatMap((slug) => schools.find((school) => school.slug === slug) ?? []);
 
-  const extraFilters = tagFilters.activeCount + (['city', 'status', 'review'] as const).filter((key) => filters[key] !== 'all').length;
-  const changed = extraFilters > 0 || [filters.region, filters.tag, filters.type].some((value) => value !== 'all') || Boolean(filters.q || filters.subjects || filters.followed);
+  const extraFilters = (['city', 'status', 'review'] as const).filter((key) => filters[key] !== 'all').length;
+  const changed = extraFilters > 0 || tagFilters.activeCount > 0
+    || [filters.region, filters.tag, filters.type].some((value) => value !== 'all')
+    || Boolean(filters.q || filters.subjects || filters.followed);
 
   const update = (patch: Partial<typeof DEFAULTS>) => {
     set({ ...filters, ...patch });
@@ -129,26 +131,24 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
           </Button>
           <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
         </div>
-        <SchoolFilterRows regions={regions} filters={filters} onChange={(patch) => update('region' in patch ? { ...patch, city: 'all' } : patch)} />
+        <div className="flex flex-col gap-2.5">
+          <SchoolFilterRows regions={regions} filters={filters} onChange={(patch) => update('region' in patch ? { ...patch, city: 'all' } : patch)} />
+          {tagFilters.rows.map(({ label, tags, selected }) => (
+            <FilterRow
+              key={label}
+              label={label}
+              multiple
+              options={tags}
+              value={selected.join(',') || 'all'}
+              onChange={(value) => update({ extraTag: tagFilters.withSelection(label, value) })}
+            />
+          ))}
+        </div>
         {showFilters && (
-          <div className="flex flex-col gap-4 rounded-2xl bg-background-secondary-default p-4">
-            <div className="flex flex-col gap-2.5">
-              {tagFilters.rows.map(({ label, tags, selected }) => (
-                <FilterRow
-                  key={label}
-                  label={label}
-                  multiple
-                  options={tags}
-                  value={selected.join(',') || 'all'}
-                  onChange={(value) => update({ extraTag: tagFilters.withSelection(label, value) })}
-                />
-              ))}
-            </div>
-            <div className="grid grid-cols-2 gap-3 lg:grid-cols-3">
+          <div className="grid grid-cols-2 gap-3 rounded-3xl border border-border-button-default bg-background-secondary-default p-4 lg:grid-cols-3">
             <FilterSelect label="城市" value={filters.city} options={cities} onChange={(city) => update({ city })} />
             <FilterSelect label="报名状态" value={filters.status} options={STATUSES} onChange={(status) => update({ status })} />
             <FilterSelect label="考核" value={filters.review} options={REVIEWS} onChange={(review) => update({ review })} />
-            </div>
           </div>
         )}
       </section>
