@@ -34,7 +34,7 @@ const { title, active, description = SITE.tagline, consultation = Boolean(active
   <body class="flex min-h-dvh flex-col font-sans">
     <a href="#main-content" class="sr-only text-body-medium focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50 focus:rounded-xl focus:bg-background-primary-default focus:p-3">跳到主要内容</a>
     <header class="sticky top-0 z-30 border-b border-separator-border">
-      <!-- 单独放置模糊层，避免固定定位的咨询按钮以页头为定位基准。 -->
+      <!-- 单独放置模糊层，避免固定定位的辅导按钮以页头为定位基准。 -->
       <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10 bg-background-full/85 backdrop-blur-md"></div>
       <div class="mx-auto grid max-w-6xl grid-cols-[1fr_auto] items-center gap-x-1 px-4 sm:gap-x-4 sm:px-6 lg:grid-cols-[1fr_auto_1fr]">
         <a href={withBase('/')} class="flex h-14 items-center gap-1 text-headline-semibold whitespace-nowrap text-text-primary sm:h-16 sm:gap-2">
@@ -66,7 +66,7 @@ const { title, active, description = SITE.tagline, consultation = Boolean(active
       <div class="mx-auto flex max-w-6xl flex-wrap justify-between gap-2 px-4 py-5 text-body-2-regular text-text-secondary sm:px-6">
         <span>{active === 'deadlines' && '时间均为北京时间 · '}招生信息以各院校官方通知为准</span>
         <span class="flex flex-wrap gap-x-4 gap-y-1 tabular-nums">
-          <a href={withBase('/contact')} class="hover:text-text-primary hover:underline">申博咨询</a>
+          <a href={withBase('/contact')} class="hover:text-text-primary hover:underline">预约辅导</a>
           <span>数据核验至 {dataCheckedOn}</span>
           {active === 'deadlines' && <span>{dataAddedOn} 补录部分通知</span>}
         </span>

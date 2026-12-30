@@ -12,3 +12,8 @@ export const SITE = {
 } as const;
 
 export type NavKey = (typeof SITE.nav)[number]['key'];
+
+/** 仅填写可公开的累计学生人数。全平台口径单独标注，未确认时展示服务形式。 */
+export const coaching: {
+  served?: { students: number; scope: '申博辅导' | '数智升学全平台'; lowerBound?: boolean };
+} = {};
