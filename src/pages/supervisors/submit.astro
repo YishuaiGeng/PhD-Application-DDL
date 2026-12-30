@@ -1,5 +1,6 @@
 ---
 import { SupervisorSubmit } from '@/components/app/supervisor-submit';
+import { ButtonLink } from '@/components/base/buttons/button';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { withBase } from '@/lib/url';
 ---
@@ -10,4 +11,9 @@ import { withBase } from '@/lib/url';
     <p class="text-body-regular text-text-secondary">管理员核验通过后，信息会公开显示在博导招生列表。</p>
   </header>
   <SupervisorSubmit client:load />
+  <div class="flex w-full max-w-3xl justify-end">
+    <ButtonLink href={withBase('/supervisors/review')} variant="ghost" size="xs" className="bg-transparent text-text-tertiary hover:text-text-primary">
+      管理员审核
+    </ButtonLink>
+  </div>
 </BaseLayout>

@@ -1,7 +1,6 @@
 ---
 import { RiAddLine } from '@remixicon/react';
 import { SupervisorBoard } from '@/components/app/supervisor-board';
-import { quietButton } from '@/components/app/styles';
 import { ButtonLink } from '@/components/base/buttons/button';
 import { advisors } from '@/data/supervisors';
 import { institutes } from '@/data/institutes';
@@ -23,7 +22,6 @@ const schools = supervisorPostsEnabled ? [...universities, ...institutes]
       <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">博导招生</h1>
       <p class="text-body-regular text-text-secondary">导师或课题组提交招生信息，经管理员核验来源后发布。截止日期按北京时间计算。</p>
     </div>
-    <ButtonLink href={withBase('/supervisors/review')} variant="ghost" className={quietButton}>管理员审核</ButtonLink>
     <ButtonLink href={withBase('/supervisors/submit')} leadingIcon={RiAddLine}>发布招生信息</ButtonLink>
   </header>
   <SupervisorBoard client:load samples={supervisorPostsEnabled ? [] : advisors} schools={schools} year={SITE.year} initialNow={buildNow} />

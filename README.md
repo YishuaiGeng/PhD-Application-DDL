@@ -42,7 +42,7 @@ SHENBO_NOW=2026-12-04T14:00:00+08:00 pnpm build
    ```
 
 3. 在 GitHub 仓库的 `Settings → Secrets and variables → Actions → Variables` 中填入 `PUBLIC_SUPABASE_URL`（Project URL）和 `PUBLIC_SUPABASE_PUBLISHABLE_KEY`（以 `sb_publishable_` 开头的可公开密钥）。本地开发时将同名变量填入 `.env`。
-4. 重新部署 GitHub Pages。在「博导招生」中可进入「发布招生信息」和「管理员审核」。配置缺失时，投稿与审核页面显示服务尚未开通，招生列表保留标注为示例的演示内容。
+4. 重新部署 GitHub Pages。在「博导招生」中点击「发布招生信息」，投稿表单下方有「管理员审核」入口，也可以直接访问[审核页](https://yishuaigeng.github.io/PhD-Application-DDL/supervisors/review/)。配置缺失时，投稿与审核页面显示服务尚未开通，招生列表保留标注为示例的演示内容。
 
 博导列表可用空格组合关键词，按方向、年度和距截止天数筛选，按发布时间、截止日期或名额排序。筛选、排序、视图和页码保存在网址中，收藏保存在当前浏览器。开启「只看收藏」时，查询仅提交已收藏的投稿编号和筛选条件。若数据库只运行了第一份迁移，页面会在检测到分页函数缺失后使用原有公开接口，在浏览器内分页。
 
