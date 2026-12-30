@@ -4,11 +4,12 @@ import { ButtonLink } from '@/components/base/buttons/button';
 import { ThemeToggle } from '@/components/application/theme/theme-toggle';
 import { useFollows } from '@/hooks/use-follows';
 import { withBase } from '@/lib/url';
+import { ConsultationButton } from './consultation';
 import { Providers } from './providers';
 import { QuickSearch } from './quick-search';
 import { quietButton } from './styles';
 
-export function HeaderActions() {
+export function HeaderActions({ consultation }: { consultation: boolean }) {
   const { count } = useFollows();
   return (
     <Providers>
@@ -17,6 +18,7 @@ export function HeaderActions() {
         <span className="flex items-center gap-1.5"><span className="max-lg:hidden">关注</span><Counter>{count}</Counter></span>
       </ButtonLink>
       <ThemeToggle collapsed />
+      {consultation && <ConsultationButton />}
     </Providers>
   );
 }

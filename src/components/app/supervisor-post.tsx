@@ -12,9 +12,19 @@ import { cx } from '@/utils/cx';
 import { SchoolLogo } from './school-logo';
 import { panel, quietButton } from './styles';
 
+function AdvisorName({ name, href, compact }: { name: string; href?: string; compact?: boolean }) {
+  if (!href) return <span className={compact ? 'block truncate' : 'break-words'}>{name}</span>;
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer" title={`打开${name}的导师主页或招生公告`}
+      className="text-link inline-flex max-w-full items-center gap-1 rounded-md align-middle outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-border-focus-ring">
+      <span className={compact ? 'truncate' : 'min-w-0 break-words'}>{name}</span>
+      <RiExternalLinkLine aria-hidden className="size-3.5 shrink-0" />
+    </a>
+  );
+}
+
 function Contact({ post }: { post: SupervisorPost }) {
   const [copied, setCopied] = useState<'done' | 'failed'>();
-  const source = sourceLink(post.source_url);
   const address = post.contact_email;
   async function copy() {
     try {
@@ -31,7 +41,6 @@ function Contact({ post }: { post: SupervisorPost }) {
         <Button variant="secondary" leadingIcon={copied === 'done' ? RiCheckLine : RiFileCopyLine} onClick={copy}>
           {copied === 'done' ? '已复制' : '复制邮箱'}
         </Button>
-        {source && <ButtonLink href={source} target="_blank" rel="noopener noreferrer" variant="secondary" trailingIcon={RiExternalLinkLine}>招生来源</ButtonLink>}
       </div>
       {copied === 'failed' && <p role="status" className="text-body-2-regular text-text-secondary">请选中上方邮箱手动复制。</p>}
     </div>
@@ -50,7 +59,7 @@ interface Props {
 
 export function SupervisorEntry({ post, school, list, sample, today, saved, toggle }: Props) {
   const days = daysRemaining(post.deadline, today);
-  const source = sourceLink(post.source_url);
+  const source = sample ? undefined : sourceLink(post.source_url);
   const initials = (
     <div className="flex min-w-0 items-center gap-3">
       {school ? <SchoolLogo slug={school.slug} logoKind={school.logoKind} className="size-10" /> : (
@@ -60,7 +69,9 @@ export function SupervisorEntry({ post, school, list, sample, today, saved, togg
       )}
       <div className="min-w-0">
         <div className="flex items-center gap-2">
-          <h2 className="truncate text-headline-semibold text-text-primary" title={post.advisor_name}>{post.advisor_name}</h2>
+          <h2 className="min-w-0 text-headline-semibold text-text-primary">
+            <AdvisorName name={post.advisor_name} href={source} compact />
+          </h2>
           {sample && <Chip variant="caption" color="yellow" className="shrink-0">示例</Chip>}
         </div>
         <p className="truncate text-body-2-regular text-text-secondary" title={post.affiliation}>{post.affiliation}</p>
@@ -88,19 +99,18 @@ export function SupervisorEntry({ post, school, list, sample, today, saved, togg
           <p className="line-clamp-2 text-body-regular break-words text-text-secondary">{post.description}</p>
         </div>
       )}
-      <div className={cx('flex flex-wrap items-center gap-2', list ? 'lg:col-span-3' : 'mt-auto border-t border-separator-border pt-3')}>
-        <span className="inline-flex items-center gap-1 text-body-2-regular text-text-secondary tabular-nums">
-          <RiCalendarLine aria-hidden className="size-4" />
-          <time dateTime={post.deadline}>{post.deadline}</time> 截止
-        </span>
-        {days <= 7 && <Chip variant="caption" color={days <= 3 ? 'rose' : 'orange'}>{days === 0 ? '今天截止' : `剩 ${days} 天`}</Chip>}
-      </div>
-      <div className={cx('flex flex-wrap items-center justify-between gap-2', list && 'lg:col-span-2 lg:justify-end')}>
-        {source && <a className="text-link inline-flex items-center gap-1 text-body-2-regular outline-none focus-visible:ring-2 focus-visible:ring-border-focus-ring" href={source} target="_blank" rel="noopener noreferrer">招生来源<RiExternalLinkLine aria-hidden className="size-3.5" /></a>}
+      <div className={cx('flex items-center gap-2', list ? 'lg:col-span-5' : 'mt-auto border-t border-separator-border pt-3')}>
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="inline-flex items-center gap-1 text-body-2-regular text-text-secondary tabular-nums">
+            <RiCalendarLine aria-hidden className="size-4" />
+            <time dateTime={post.deadline}>{post.deadline}</time> 截止
+          </span>
+          {days <= 7 && <Chip variant="caption" color={days <= 3 ? 'rose' : 'orange'}>{days === 0 ? '今天截止' : `剩 ${days} 天`}</Chip>}
+        </div>
         <ModalTrigger>
           <Button size="small" variant="secondary" className="ms-auto" aria-label={`查看${post.advisor_name}的招生详情`}>查看详情</Button>
           <Modal size="lg">
-            <ModalHeader title={post.advisor_name} closeLabel="关闭" />
+            <ModalHeader title={<AdvisorName name={post.advisor_name} href={source} />} closeLabel="关闭" />
             <ModalBody>
               <div className="flex min-w-0 flex-col gap-4 break-words text-body-regular text-text-primary">
                 <div className="flex items-center gap-3">

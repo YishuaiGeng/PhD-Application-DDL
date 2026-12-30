@@ -82,7 +82,8 @@ export function SupervisorSubmit() {
           <Input name="contact_email" label="公开联系邮箱" type="email" isRequired maxLength={254} errorMessage={errorMessage} className="sm:col-span-2" />
           <Input
             name="source_url"
-            label="导师主页或官方招生链接"
+            label="导师个人主页"
+            hint="推荐填写院校官网上的导师主页。暂无主页时可填官方招生公告，审核通过后点击导师姓名将打开此链接。"
             type="url"
             placeholder="https://"
             isRequired

@@ -3,7 +3,7 @@ import { SupervisorSubmit } from '@/components/app/supervisor-submit';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { withBase } from '@/lib/url';
 ---
-<BaseLayout title="提交博导招生信息" active="supervisors">
+<BaseLayout title="提交博导招生信息" active="supervisors" consultation={false}>
   <header class="flex flex-col gap-2">
     <a href={withBase('/supervisors')} class="text-link w-fit text-body-2-regular">返回博导招生</a>
     <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">提交博导招生信息</h1>
