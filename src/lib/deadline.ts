@@ -48,6 +48,15 @@ export const schoolPath = ({ slug, institute }: Pick<DeadlineSchool, 'slug' | 'i
 
 export const SCHOOL_TYPES = ['综合类', '理工类', '医药类', '师范类', '农林类', '财经类', '政法类', '语言类', '艺术类', '体育类', '民族类', '军事类'];
 
+/** 按院校数量降序排列地区，数量相同时按中文名称排序。 */
+export function regionsBySchoolCount(schools: readonly Pick<DeadlineSchool, 'region'>[]): string[] {
+  const counts = new Map<string, number>();
+  for (const { region } of schools) counts.set(region, (counts.get(region) ?? 0) + 1);
+  return [...counts]
+    .sort(([a, countA], [b, countB]) => countB - countA || a.localeCompare(b, 'zh-CN'))
+    .map(([region]) => region);
+}
+
 /** 北京市 → 北京，广西壮族自治区 → 广西 */
 export const shortRegion = (region: string) => region.replace(/(?:维吾尔|壮族|回族)?自治区$|[省市]$/, '');
 

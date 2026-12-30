@@ -9,7 +9,7 @@ import { schoolRankings } from './school-rankings';
 import schoolTags from './school-tags.json';
 import { universities } from './universities';
 import {
-  audienceOf, endInstant, routesOf, startInstant, windowState,
+  audienceOf, endInstant, regionsBySchoolCount, routesOf, startInstant, windowState,
   type DeadlineItem, type DeadlineSchool,
 } from '@/lib/deadline';
 import { isSpecial } from '@/lib/major';
@@ -46,6 +46,9 @@ export const deadlineSchools: DeadlineSchool[] = universities.map((u) => ({
   tags: tagsBySchool[u.slug]?.tags ?? [],
   type: tagsBySchool[u.slug]?.type ?? '',
 }));
+
+/** 三处筛选共用完整院校库的地区，即使当前没有匹配的批次或专业也保留。 */
+export const schoolRegions = regionsBySchoolCount(deadlineSchools);
 
 function mergeWindows(school: string, { windows, departments }: SchoolAdmissions): DeadlineItem[] {
   const merged = new Map<string, DeadlineItem>();

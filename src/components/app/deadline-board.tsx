@@ -38,12 +38,13 @@ const ROUTE_OPTIONS = [['all', '不限'], ...ROUTES.map((route) => [route, route
 interface Props {
   /** JSON 字符串，体积比 Astro 逐字段序列化小得多 */
   data: string;
+  regions: readonly string[];
   subjects: SubjectOption[];
   institutes: InstituteEntry[];
   initialNow: number;
 }
 
-export function DeadlineBoard({ data, subjects, institutes, initialNow }: Props) {
+export function DeadlineBoard({ data, regions, subjects, institutes, initialNow }: Props) {
   const { items, schools } = useMemo(() => {
     const parsed = JSON.parse(data) as { items: DeadlineItem[]; schools: DeadlineSchool[] };
     return { items: parsed.items, schools: new Map(parsed.schools.map((school) => [school.slug, school])) };
@@ -60,8 +61,6 @@ export function DeadlineBoard({ data, subjects, institutes, initialNow }: Props)
     const ids = new Set(filters.subjects.split(','));
     return subjects.filter(({ id }) => ids.has(id)).map(({ id, name }) => ({ id, name }));
   }, [subjects, filters.subjects]);
-
-  const schoolList = useMemo(() => [...schools.values()], [schools]);
 
   // 四个时间范围的数量随其他筛选条件变化，但不受自身选择影响。
   const scoped = items.filter((item) => matchesDeadline(item, schools.get(item.school)!, { ...filters, within: 'all' }, now, isFollowed));
@@ -116,7 +115,7 @@ export function DeadlineBoard({ data, subjects, institutes, initialNow }: Props)
       <Providers>
         {picker}
         <InstituteHint subjects={filters.subjects} entries={institutes} now={now} />
-        <MajorResults subjects={chosen} filters={filters} now={now} isFollowed={isFollowed} onChange={set} onReset={() => { reset(); setPage(1); }} />
+        <MajorResults subjects={chosen} regions={regions} filters={filters} now={now} isFollowed={isFollowed} onChange={set} onReset={() => { reset(); setPage(1); }} />
       </Providers>
     );
   }
@@ -165,7 +164,7 @@ export function DeadlineBoard({ data, subjects, institutes, initialNow }: Props)
           </Button>
           <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
         </div>
-        <SchoolFilterRows schools={schoolList} filters={filters} onChange={update} />
+        <SchoolFilterRows regions={regions} filters={filters} onChange={update} />
         {showFilters && (
           <div className="grid grid-cols-2 gap-3 rounded-2xl bg-background-secondary-default p-4 lg:grid-cols-4">
             <FilterSelect label="招生方式" value={filters.route} options={ROUTE_OPTIONS} onChange={(route) => update({ route })} />

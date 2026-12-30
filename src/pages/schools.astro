@@ -1,6 +1,6 @@
 ---
 import { SchoolBrowser } from '@/components/app/school-browser';
-import { moreTagGroups, subjectOptions } from '@/data/deadlines';
+import { moreTagGroups, schoolRegions, subjectOptions } from '@/data/deadlines';
 import { rankingBoards } from '@/data/school-rankings';
 import { schoolRecords } from '@/data/school-records';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -13,5 +13,5 @@ const schools = schoolRecords(buildNow);
     <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">院校库</h1>
     <p class="text-body-regular text-text-secondary">{schools.length} 所博士招生单位，含尚未公布日期的院校。学科来自 2026 年研招网博士专业目录。</p>
   </header>
-  <SchoolBrowser client:load data={JSON.stringify(schools)} subjects={subjectOptions} boards={[...rankingBoards]} moreTags={moreTagGroups} initialNow={buildNow} />
+  <SchoolBrowser client:load data={JSON.stringify(schools)} regions={schoolRegions} subjects={subjectOptions} boards={[...rankingBoards]} moreTags={moreTagGroups} initialNow={buildNow} />
 </BaseLayout>

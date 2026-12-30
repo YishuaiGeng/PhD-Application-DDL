@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
   audienceOf, bucketOf, compareDeadlines, countdown, daysLeft, DEFAULT_FILTERS, dueOf, elapsedPercent, formatEnd,
-  matchesDeadline, matchesSchool, offersSubject, routesOf, schoolSummary, shortRegion, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
+  matchesDeadline, matchesSchool, offersSubject, regionsBySchoolCount, routesOf, schoolSummary, shortRegion, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
 } from '../src/lib/deadline.ts';
 import { buildIcs } from '../src/lib/ics.ts';
 
@@ -116,6 +116,11 @@ test('院校筛选：地区可多选，层次与类型单选', () => {
   assert.equal(pass({ type: '理工类', tag: '双一流', region: '北京市' }), true);
   assert.equal(pass({ type: '综合类' }), false);
   assert.equal(match({}, { tag: '985' }), false);
+});
+
+test('地区按院校数降序去重，同数按中文名称排序', () => {
+  const schools = ['西藏自治区', '北京市', '江苏省', '江苏省'].map((region) => ({ region }));
+  assert.deepEqual(regionsBySchoolCount(schools), ['江苏省', '北京市', '西藏自治区']);
 });
 
 test('地区简称与院校说明', () => {

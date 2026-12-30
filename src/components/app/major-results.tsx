@@ -129,6 +129,7 @@ function sortKey(result: SchoolResult, state: RowState, now: number) {
 
 interface Props {
   subjects: Subject[];
+  regions: readonly string[];
   filters: DeadlineFilters;
   now: number;
   isFollowed: (slug: string) => boolean;
@@ -136,7 +137,7 @@ interface Props {
   onReset: () => void;
 }
 
-export function MajorResults({ subjects, filters, now, isFollowed, onChange, onReset }: Props) {
+export function MajorResults({ subjects, regions, filters, now, isFollowed, onChange, onReset }: Props) {
   const [schools, setSchools] = useState<SearchSchool[]>();
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
@@ -152,7 +153,6 @@ export function MajorResults({ subjects, filters, now, isFollowed, onChange, onR
   }, [attempt]);
 
   const found = useMemo(() => (schools ?? []).flatMap((school) => searchSchool(school, subjects) ?? []), [schools, subjects]);
-  const foundSchools = useMemo(() => found.map(({ school }) => school), [found]);
 
   const words = filters.q.toLowerCase().split(/\s+/).filter(Boolean);
   const matched = found.flatMap((result) => {
@@ -210,7 +210,7 @@ export function MajorResults({ subjects, filters, now, isFollowed, onChange, onR
           </Button>
           <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
         </div>
-        <SchoolFilterRows schools={foundSchools} filters={filters} onChange={update} />
+        <SchoolFilterRows regions={regions} filters={filters} onChange={update} />
         {showFilters && (
           <div className="grid grid-cols-2 gap-3 rounded-2xl bg-background-secondary-default p-4">
             <FilterSelect label="招生方式" value={filters.route} options={ROUTE_OPTIONS} onChange={(route) => update({ route })} />

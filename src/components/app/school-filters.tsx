@@ -1,6 +1,6 @@
 import type { Selection } from 'react-aria-components';
 import { Tag, TagGroup } from '@/components/base/tag-group/tag-group';
-import { SCHOOL_TYPES, shortRegion, type DeadlineSchool, type SchoolFilters } from '@/lib/deadline';
+import { SCHOOL_TYPES, shortRegion, type SchoolFilters } from '@/lib/deadline';
 
 const LEVELS = ['985', '211', '双一流', 'C9', '强基', '101计划'];
 
@@ -45,18 +45,13 @@ export function FilterRow({ label, options, value, onChange, multiple = false, f
 }
 
 interface SchoolFilterRowsProps {
-  schools: readonly DeadlineSchool[];
+  regions: readonly string[];
   filters: Pick<SchoolFilters, 'region' | 'tag' | 'type'>;
   onChange: (patch: Partial<Pick<SchoolFilters, 'region' | 'tag' | 'type'>>) => void;
 }
 
 /** 地区、院校层次和院校类型，截止列表、专业搜索和院校库共用 */
-export function SchoolFilterRows({ schools, filters, onChange }: SchoolFilterRowsProps) {
-  const counts = new Map<string, number>();
-  for (const { region } of schools) counts.set(region, (counts.get(region) ?? 0) + 1);
-  // 当前结果中没有的已选地区也要保留，否则无法取消
-  if (filters.region !== 'all') for (const region of filters.region.split(',')) if (!counts.has(region)) counts.set(region, 0);
-  const regions = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh-CN')).map(([region]) => region);
+export function SchoolFilterRows({ regions, filters, onChange }: SchoolFilterRowsProps) {
   return (
     <div className="flex flex-col gap-2.5">
       <FilterRow label="院校层次" options={LEVELS} value={filters.tag} onChange={(tag) => onChange({ tag })} />

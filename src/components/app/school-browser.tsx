@@ -54,6 +54,7 @@ const optionsFrom = (names: Iterable<string>) =>
 
 interface Props {
   data: string;
+  regions: readonly string[];
   subjects: SubjectOption[];
   boards: { id: BoardId; label: string; source: string }[];
   /** 高校联盟、行业特色等更多标签 */
@@ -61,7 +62,7 @@ interface Props {
   initialNow: number;
 }
 
-export function SchoolBrowser({ data, subjects, boards, moreTags, initialNow }: Props) {
+export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initialNow }: Props) {
   const schools = useMemo(() => JSON.parse(data) as SchoolRecord[], [data]);
   const now = useNow(initialNow, 60_000);
   const { filters, set, reset } = useUrlFilters(DEFAULTS);
@@ -122,7 +123,7 @@ export function SchoolBrowser({ data, subjects, boards, moreTags, initialNow }: 
           </Button>
           <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
         </div>
-        <SchoolFilterRows schools={schools} filters={filters} onChange={(patch) => update('region' in patch ? { ...patch, city: 'all' } : patch)} />
+        <SchoolFilterRows regions={regions} filters={filters} onChange={(patch) => update('region' in patch ? { ...patch, city: 'all' } : patch)} />
         {showFilters && (
           <div className="flex flex-col gap-4 rounded-2xl bg-background-secondary-default p-4">
             <div className="flex flex-col gap-2.5">
