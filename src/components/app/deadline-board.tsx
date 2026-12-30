@@ -22,6 +22,7 @@ import { DeadlineRow } from './deadline-row';
 import { FilterSelect, SubjectPicker } from './filters';
 import { MajorResults } from './major-results';
 import { Providers } from './providers';
+import { SchoolFilterRows } from './school-filters';
 import { outlinedField, panel, quietButton } from './styles';
 
 const PAGE_SIZE = 40;
@@ -57,10 +58,7 @@ export function DeadlineBoard({ data, subjects, initialNow }: Props) {
     return subjects.filter(({ id }) => ids.has(id)).map(({ id, name }) => ({ id, name }));
   }, [subjects, filters.subjects]);
 
-  const regions = useMemo(() => {
-    const names = [...new Set([...schools.values()].map(({ region }) => region))];
-    return [['all', '不限'], ...names.sort((a, b) => a.localeCompare(b, 'zh-CN')).map((name) => [name, name])] as [string, string][];
-  }, [schools]);
+  const schoolList = useMemo(() => [...schools.values()], [schools]);
 
   // 四个时间范围的数量随其他筛选条件变化，但不受自身选择影响。
   const scoped = items.filter((item) => matchesDeadline(item, schools.get(item.school)!, { ...filters, within: 'all' }, now, isFollowed));
@@ -82,7 +80,7 @@ export function DeadlineBoard({ data, subjects, initialNow }: Props) {
     else buckets.set(bucket, [item]);
   });
   const schoolCount = new Set(results.map(({ school }) => school)).size;
-  const extraFilters = (['route', 'status', 'audience', 'region', 'rank'] as const)
+  const extraFilters = (['route', 'status', 'audience', 'rank'] as const)
     .filter((key) => filters[key] !== DEFAULT_FILTERS[key]).length;
 
   const changed = (Object.keys(DEFAULT_FILTERS) as (keyof typeof DEFAULT_FILTERS)[])
@@ -163,10 +161,10 @@ export function DeadlineBoard({ data, subjects, initialNow }: Props) {
           </Button>
           <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
         </div>
+        <SchoolFilterRows schools={schoolList} filters={filters} onChange={update} />
         {showFilters && (
-          <div className="grid grid-cols-2 gap-3 rounded-2xl bg-background-secondary-default p-4 lg:grid-cols-5">
+          <div className="grid grid-cols-2 gap-3 rounded-2xl bg-background-secondary-default p-4 lg:grid-cols-4">
             <FilterSelect label="招生方式" value={filters.route} options={ROUTE_OPTIONS} onChange={(route) => update({ route })} />
-            <FilterSelect label="地区" value={filters.region} options={regions} onChange={(region) => update({ region })} />
             <FilterSelect label="软科排名" value={filters.rank} options={RANKS} onChange={(rank) => update({ rank })} />
             <FilterSelect label="状态" value={filters.status} options={STATUSES} onChange={(status) => update({ status, within: 'all' })} />
             <FilterSelect label="考生类型" value={filters.audience} options={AUDIENCES} onChange={(audience) => update({ audience })} />

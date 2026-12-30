@@ -5,6 +5,7 @@ import disciplineCatalog from './chsi-disciplines.json';
 import audit from '../../docs/admissions-2027-audit.json';
 import type { AdmissionWindow, SchoolAdmissions } from './admissions';
 import { schoolRankings } from './school-rankings';
+import schoolTags from './school-tags.json';
 import { universities } from './universities';
 import {
   audienceOf, endInstant, routesOf, startInstant, windowState,
@@ -28,6 +29,11 @@ export function rankNumber(label: string | undefined): number | undefined {
   return value ? Number(value) : undefined;
 }
 
+const tagsBySchool: Record<string, { type: string; tags: string[] }> = schoolTags.schools;
+
+/** 高校联盟、行业特色等不常用的标签，院校库的更多筛选里使用 */
+export const moreTagGroups = Object.entries(schoolTags.groups).slice(1).map(([label, tags]) => ({ label, tags }));
+
 export const deadlineSchools: DeadlineSchool[] = universities.map((u) => ({
   slug: u.slug,
   name: u.name,
@@ -35,6 +41,8 @@ export const deadlineSchools: DeadlineSchool[] = universities.map((u) => ({
   city: u.city,
   rank: rankNumber(schoolRankings.get(u.slug)?.bcur?.label),
   disciplines: u.disciplines,
+  tags: tagsBySchool[u.slug]?.tags ?? [],
+  type: tagsBySchool[u.slug]?.type ?? '',
 }));
 
 function mergeWindows(school: string, { windows, departments }: SchoolAdmissions): DeadlineItem[] {

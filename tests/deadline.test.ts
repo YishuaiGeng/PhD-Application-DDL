@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
   audienceOf, bucketOf, compareDeadlines, countdown, daysLeft, DEFAULT_FILTERS, dueOf, elapsedPercent, formatEnd,
-  matchesDeadline, offersSubject, routesOf, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
+  matchesDeadline, matchesSchool, offersSubject, routesOf, schoolSummary, shortRegion, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
 } from '../src/lib/deadline.ts';
 import { buildIcs } from '../src/lib/ics.ts';
 
@@ -11,7 +11,7 @@ const item = (over: Partial<DeadlineItem> = {}): DeadlineItem => ({
   id: 'a1', school: 'cn-1', label: '网上报名', kind: 'registration', audience: 'domestic', routes: [],
   end: '2026-12-30T17:00:00+08:00', schoolWide: true, departments: [], notes: [], sources: [], ...over,
 });
-const school: DeadlineSchool = { slug: 'cn-1', name: '示例大学', region: '北京市', rank: 30, disciplines: ['0812', '08x016'] };
+const school: DeadlineSchool = { slug: 'cn-1', name: '示例大学', region: '北京市', rank: 30, disciplines: ['0812', '08x016'], tags: ['211', '双一流'], type: '理工类' };
 const match = (over: Partial<DeadlineItem>, filters = {}, now = at('2026-12-30T12:00:00')) =>
   matchesDeadline(item(over), school, { ...DEFAULT_FILTERS, ...filters }, now, () => false);
 
@@ -105,4 +105,21 @@ test('考核按开始日期倒计时，报名按截止日期倒计时', () => {
   assert.equal(dueOf({ kind: 'registration', ...window }, now), '2027-01-09');
   assert.equal(dueOf({ kind: 'review', ...window }, at('2027-01-08T12:00:00')), '2027-01-09');
   assert.match(buildIcs([item({ kind: 'review', label: '综合面试', ...window })], () => '示例大学', 0), /DTSTART;VALUE=DATE:20270107/);
+});
+
+test('院校筛选：地区可多选，层次与类型单选', () => {
+  const pass = (over = {}) => matchesSchool(school, { region: 'all', rank: 'all', tag: 'all', type: 'all', ...over });
+  assert.equal(pass({ region: '江苏省,北京市' }), true);
+  assert.equal(pass({ region: '江苏省,上海市' }), false);
+  assert.equal(pass({ tag: '211' }), true);
+  assert.equal(pass({ tag: '985' }), false);
+  assert.equal(pass({ type: '理工类', tag: '双一流', region: '北京市' }), true);
+  assert.equal(pass({ type: '综合类' }), false);
+  assert.equal(match({}, { tag: '985' }), false);
+});
+
+test('地区简称与院校说明', () => {
+  assert.deepEqual(['北京市', '江苏省', '广西壮族自治区', '内蒙古自治区', '新疆维吾尔自治区'].map(shortRegion), ['北京', '江苏', '广西', '内蒙古', '新疆']);
+  assert.equal(schoolSummary(school), '北京市 · 211 · 软科 30');
+  assert.equal(schoolSummary({ region: '海南省', tags: [], rank: undefined }), '海南省');
 });

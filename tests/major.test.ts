@@ -72,7 +72,7 @@ test('学院匹配：名称优先，只有代码一致时不匹配，同名不�
 const computing = { id: '0812', name: '计算机科学与技术' };
 const ai = { id: '08x001', name: '人工智能' };
 const school = (over: Partial<SearchSchool> = {}): SearchSchool => ({
-  slug: 'cn-1', name: '示例大学', region: '北京市', disciplines: ['0812', '0854'],
+  slug: 'cn-1', name: '示例大学', region: '北京市', disciplines: ['0812', '0854'], tags: [], type: '',
   windows: [first, second], shared: [0, 1], colleges: [], ...over,
 });
 

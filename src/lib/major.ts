@@ -1,6 +1,6 @@
 /** 按专业查学院报名时间的规则。纯函数，构建时与浏览器共用。 */
 import type { AdmissionDepartment, AdmissionWindow } from '../data/admissions.ts';
-import { audienceOf, endInstant, startInstant } from './deadline.ts';
+import { audienceOf, endInstant, startInstant, type DeadlineSchool } from './deadline.ts';
 
 export type MajorDegree = 'academic' | 'professional';
 export type WindowDegree = MajorDegree | 'both' | 'unknown';
@@ -118,13 +118,7 @@ export interface SearchCollege {
   windows: number[];
 }
 
-export interface SearchSchool {
-  slug: string;
-  name: string;
-  region: string;
-  city?: string;
-  rank?: number;
-  disciplines: string[];
+export interface SearchSchool extends DeadlineSchool {
   notice?: { title: string; url: string };
   windows: AdmissionWindow[];
   /** 校级批次在 windows 中的下标 */

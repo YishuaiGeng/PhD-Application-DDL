@@ -3,6 +3,7 @@ import { RiArrowDownSLine, RiExternalLinkLine } from '@remixicon/react';
 import { FollowButton } from '@/components/app/follow-button';
 import { SchoolDeadlines } from '@/components/app/school-deadlines';
 import { SchoolLogo } from '@/components/app/school-logo';
+import { Chip } from '@/components/base/badges/chip';
 import { ButtonLink } from '@/components/base/buttons/button';
 import WindowList from '@/components/WindowList.astro';
 import { admissionsOf, catalogOf, reviewFormats, reviewWindows } from '@/data/admissions';
@@ -19,6 +20,7 @@ export function getStaticPaths() {
 }
 
 const { u } = Astro.props as { u: University };
+const school = deadlineSchools.find(({ slug }) => slug === u.slug)!;
 const admissions = admissionsOf(u.slug);
 const historical = catalogOf(u.slug);
 const departments = (admissions?.departments ?? []).map((department, index) => ({
@@ -45,6 +47,11 @@ const heading = 'px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6'
         {[u.region, u.city !== u.region && u.city, u.collegeCode && `院校代码 ${u.collegeCode}`].filter(Boolean).join(' · ')}
       </p>
     </div>
+    {school.tags.length > 0 && (
+      <ul aria-label="院校标签" class="order-last flex w-full flex-wrap gap-1.5">
+        {[...school.tags, school.type].filter(Boolean).map((tag) => <li><Chip variant="caption" color="soft">{tag}</Chip></li>)}
+      </ul>
+    )}
     <div class="flex flex-wrap gap-2">
       <FollowButton client:load slug={u.slug} name={u.name} />
       {u.officialUrl && <ButtonLink href={u.officialUrl} variant="secondary" trailingIcon={RiExternalLinkLine}>院校网站</ButtonLink>}
@@ -57,7 +64,7 @@ const heading = 'px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6'
     <SchoolDeadlines
       client:load
       items={currentDeadlinesOf(u.slug, buildNow)}
-      school={deadlineSchools.find(({ slug }) => slug === u.slug)!}
+      school={school}
       initialNow={buildNow}
     />
   </section>

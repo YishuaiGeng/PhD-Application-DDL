@@ -33,7 +33,23 @@ export interface DeadlineSchool {
   /** 软科中国大学排名名次 */
   rank?: number;
   disciplines: string[];
+  /** 985、211、双一流、C9 等 */
+  tags: string[];
+  /** 综合类、理工类等 */
+  type: string;
 }
+
+export const SCHOOL_TYPES = ['综合类', '理工类', '医药类', '师范类', '农林类', '财经类', '政法类', '语言类', '艺术类', '体育类', '民族类', '军事类'];
+
+/** 北京市 → 北京，广西壮族自治区 → 广西 */
+export const shortRegion = (region: string) => region.replace(/(?:维吾尔|壮族|回族)?自治区$|[省市]$/, '');
+
+/** 985 院校同时是 211 和双一流，列表里只显示最高的一项 */
+export const topLevel = (tags: readonly string[]) => ['985', '211', '双一流'].find((level) => tags.includes(level));
+
+/** 院校名称下方的一行说明 */
+export const schoolSummary = ({ region, tags, rank }: Pick<DeadlineSchool, 'region' | 'tags' | 'rank'>) =>
+  [region, topLevel(tags), rank && `软科 ${rank}`].filter(Boolean).join(' · ');
 
 export const KIND_LABEL: Record<DeadlineKind, string> = {
   registration: '报名',
@@ -146,14 +162,28 @@ export const audienceOf = (label: string): Audience =>
 
 /* ---------- 筛选与分组 ---------- */
 
-export interface DeadlineFilters {
+export interface SchoolFilters {
+  /** 逗号分隔的地区，all 表示不限 */
+  region: string;
+  /** 软科排名上限 */
+  rank: string;
+  tag: string;
+  type: string;
+}
+
+export function matchesSchool(school: Pick<DeadlineSchool, 'region' | 'rank' | 'tags' | 'type'>, { region, rank, tag, type }: SchoolFilters) {
+  return (region === 'all' || region.split(',').includes(school.region))
+    && (rank === 'all' || Boolean(school.rank && school.rank <= Number(rank)))
+    && (tag === 'all' || school.tags.includes(tag))
+    && (type === 'all' || school.type === type);
+}
+
+export interface DeadlineFilters extends SchoolFilters {
   q: string;
   kind: string;
   route: string;
   status: string;
   audience: string;
-  region: string;
-  rank: string;
   /** 逗号分隔的学科代码，g: 前缀表示整个学科大类 */
   subjects: string;
   followed: string;
@@ -171,6 +201,8 @@ export const DEFAULT_FILTERS: DeadlineFilters = {
   audience: 'domestic',
   region: 'all',
   rank: 'all',
+  tag: 'all',
+  type: 'all',
   subjects: '',
   followed: '',
   within: 'all',
@@ -199,8 +231,7 @@ export function matchesDeadline(
   if (filters.audience !== 'all' && item.audience !== filters.audience) return false;
   // 名称未注明招生方式的批次可能适用于所有考生，保留下来以免漏掉截止日期。
   if (filters.route !== 'all' && item.routes.length && !item.routes.includes(filters.route as Route)) return false;
-  if (filters.region !== 'all' && school.region !== filters.region) return false;
-  if (filters.rank !== 'all' && !(school.rank && school.rank <= Number(filters.rank))) return false;
+  if (!matchesSchool(school, filters)) return false;
   if (!offersSubject(school.disciplines, filters.subjects)) return false;
   if (filters.followed && !isFollowed(school.slug)) return false;
   const words = filters.q.toLowerCase().split(/\s+/).filter(Boolean);

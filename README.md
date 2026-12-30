@@ -74,6 +74,7 @@ src/
 │   ├── college-majors-2027.json # 学院与专业的对应，取自院校自己公布的招生目录
 │   ├── major-index.ts         # 专业搜索的数据（仅构建时运行）
 │   ├── deadlines.ts           # 把逐院系窗口合并成截止项（仅构建时运行）
+│   ├── school-tags.json       # 985、211、双一流等标签与院校类型，取自数智升学院校库
 │   ├── school-records.ts      # 院校库列表数据
 │   └── university-catalog.json
 ├── lib/

@@ -3,7 +3,7 @@ import { Chip } from '@/components/base/badges/chip';
 import { Button } from '@/components/base/buttons/button';
 import { useNow } from '@/hooks/use-now';
 import {
-  countdown, daysLeft, dueOf, formatEnd, formatStart, hasClock, KIND_LABEL, urgencyOf, windowState,
+  countdown, daysLeft, dueOf, formatEnd, formatStart, hasClock, KIND_LABEL, schoolSummary, urgencyOf, windowState,
   type DeadlineItem, type DeadlineSchool, type Urgency,
 } from '@/lib/deadline';
 import { buildIcs, downloadIcs } from '@/lib/ics';
@@ -104,7 +104,7 @@ export function DeadlineRow({ item, school, now, onOpen, hideSchool = false, sho
               {school.name}
             </a>
             <p className="truncate text-body-2-regular text-text-secondary">
-              {school.region}{school.rank ? ` · 软科 ${school.rank}` : ''}
+              {schoolSummary(school)}
             </p>
           </div>
         </div>

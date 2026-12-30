@@ -9,7 +9,7 @@ import { Spinner } from '@/components/base/spinner/spinner';
 import { Switch } from '@/components/base/switch/switch';
 import type { AdmissionWindow } from '@/data/admissions';
 import {
-  daysLeft, endInstant, formatRange, formatStart, isReposted, ROUTES, routesOf, startInstant,
+  daysLeft, endInstant, formatRange, formatStart, isReposted, matchesSchool, ROUTES, routesOf, schoolSummary, startInstant,
   type DeadlineFilters, type DeadlineItem, type Route,
 } from '@/lib/deadline';
 import { buildIcs, downloadIcs } from '@/lib/ics';
@@ -21,6 +21,7 @@ import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
 import { FilterSelect } from './filters';
 import { FollowButton } from './follow-button';
+import { SchoolFilterRows } from './school-filters';
 import { SchoolLogo } from './school-logo';
 import { outlinedField, panel, quietButton } from './styles';
 
@@ -124,7 +125,7 @@ function SchoolCard({ result, now }: { result: SchoolResult; now: number }) {
         <SchoolLogo slug={school.slug} className="size-10" />
         <div className="me-auto min-w-0">
           <a href={withBase(`/universities/${school.slug}`)} className="text-headline-semibold text-text-primary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring">{school.name}</a>
-          <p className="text-body-2-regular text-text-secondary">{school.region}{school.rank ? ` · 软科 ${school.rank}` : ''}</p>
+          <p className="text-body-2-regular text-text-secondary">{schoolSummary(school)}</p>
         </div>
         <FollowButton compact slug={school.slug} name={school.name} />
       </div>
@@ -179,16 +180,12 @@ export function MajorResults({ subjects, filters, now, isFollowed, onChange, onR
   }, [attempt]);
 
   const found = useMemo(() => (schools ?? []).flatMap((school) => searchSchool(school, subjects) ?? []), [schools, subjects]);
-  const regions = useMemo(() => [
-    ['all', '不限'],
-    ...[...new Set(found.map(({ school }) => school.region))].sort((a, b) => a.localeCompare(b, 'zh-CN')).map((name) => [name, name]),
-  ] as [string, string][], [found]);
+  const foundSchools = useMemo(() => found.map(({ school }) => school), [found]);
 
   const words = filters.q.toLowerCase().split(/\s+/).filter(Boolean);
   const matched = found.flatMap((result) => {
     const { school } = result;
-    if (filters.region !== 'all' && school.region !== filters.region) return [];
-    if (filters.rank !== 'all' && !(school.rank && school.rank <= Number(filters.rank))) return [];
+    if (!matchesSchool(school, filters)) return [];
     if (filters.followed && !isFollowed(school.slug)) return [];
     const text = [school.name, school.region, school.city, ...result.colleges.map(({ name }) => name)].join(' ').toLowerCase();
     if (!words.every((word) => text.includes(word))) return [];
@@ -207,7 +204,7 @@ export function MajorResults({ subjects, filters, now, isFollowed, onChange, onR
       || (a.result.school.rank ?? Infinity) - (b.result.school.rank ?? Infinity));
   const pages = Math.max(1, Math.ceil(results.length / PAGE_SIZE));
   const current = Math.min(page, pages);
-  const extraFilters = (['route', 'region', 'rank'] as const).filter((key) => filters[key] !== 'all').length;
+  const extraFilters = (['route', 'rank'] as const).filter((key) => filters[key] !== 'all').length;
   const update = (patch: Partial<DeadlineFilters>) => { onChange(patch); setPage(1); };
 
   function exportCalendar() {
@@ -241,10 +238,10 @@ export function MajorResults({ subjects, filters, now, isFollowed, onChange, onR
           </Button>
           <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
         </div>
+        <SchoolFilterRows schools={foundSchools} filters={filters} onChange={update} />
         {showFilters && (
-          <div className="grid grid-cols-2 gap-3 rounded-2xl bg-background-secondary-default p-4 lg:grid-cols-3">
+          <div className="grid grid-cols-2 gap-3 rounded-2xl bg-background-secondary-default p-4">
             <FilterSelect label="招生方式" value={filters.route} options={ROUTE_OPTIONS} onChange={(route) => update({ route })} />
-            <FilterSelect label="地区" value={filters.region} options={regions} onChange={(region) => update({ region })} />
             <FilterSelect label="软科排名" value={filters.rank} options={RANKS} onChange={(rank) => update({ rank })} />
           </div>
         )}
