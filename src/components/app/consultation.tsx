@@ -1,4 +1,4 @@
-import { RiDownloadLine, RiExternalLinkLine, RiWechatLine } from '@remixicon/react';
+import { RiDownloadLine, RiWechatLine } from '@remixicon/react';
 import { Button, ButtonLink } from '@/components/base/buttons/button';
 import { Modal, ModalBody, ModalHeader, ModalTrigger } from '@/components/base/modal/modal';
 import { coaching, coachingTitle } from '@/data/site';
@@ -6,8 +6,6 @@ import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
 
 const qr = withBase('/contact/wechat-qr.png');
-// 外站的表单由 JS 渲染，支持文本片段的浏览器会在表单加载后定位到首项。
-const formUrl = `https://gaokao.whalestack.cn/portal?interestDirection=${encodeURIComponent('博士申请')}#consult:~:text=${encodeURIComponent('咨询信息')}`;
 
 const { served } = coaching;
 const count = served && `${served.students.toLocaleString('zh-CN')}${served.lowerBound ? '+' : ''}`;
@@ -26,17 +24,14 @@ export function ConsultationContent({ topic }: { topic?: string }) {
         </p>
         {served && <p className="text-body-2-medium text-link">{description}</p>}
       </div>
-      <img src={qr} alt="耿博士的微信二维码" width={216} height={216}
+      <img src={qr} alt="申博助理的个人微信二维码" width={216} height={216}
         className="size-54 max-w-full rounded-2xl border border-border-button-default object-contain" />
       <div className="flex flex-col gap-1">
-        <p className="text-headline-semibold text-text-primary">扫码添加耿博士个人微信</p>
+        <p className="text-headline-semibold text-text-primary">扫码添加申博助理（非机构）</p>
         {!topic && <p className="text-body-2-regular text-balance text-text-secondary">还没选好学校？可以先聊聊研究方向。</p>}
-        <p className="text-caption-1-regular text-balance text-text-secondary">微信内长按识别，或保存后从相册扫码</p>
+        <p className="text-caption-1-regular text-balance text-text-secondary">个人微信 · 长按识别或保存后从相册扫码</p>
       </div>
-      <div className="flex w-full flex-wrap justify-center gap-2">
-        <ButtonLink href={qr} download="预约辅导-耿博士.png" leadingIcon={RiDownloadLine} className="max-sm:[&>svg]:hidden">保存二维码</ButtonLink>
-        <ButtonLink href={formUrl} target="_blank" rel="noopener noreferrer" variant="secondary" trailingIcon={RiExternalLinkLine} className="max-sm:[&>svg]:hidden">填写预约表单</ButtonLink>
-      </div>
+      <ButtonLink href={qr} download="申博助理-微信二维码.png" leadingIcon={RiDownloadLine} className="w-54 max-w-full">保存二维码</ButtonLink>
     </div>
   );
 }
