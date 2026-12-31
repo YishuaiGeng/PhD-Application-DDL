@@ -3,15 +3,33 @@
   "schools": {
     "cn-100": {
       "kind": "column",
-      "url": "https://yan.sicau.edu.cn/zsks/bszs.htm"
+      "url": "https://yan.sicau.edu.cn/zsks/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yan.sicau.edu.cn/"
+        }
+      ]
     },
     "cn-1006": {
       "kind": "column",
-      "url": "https://yjs.cumtb.edu.cn/tzgg/yjszsbgs/bszs.htm"
+      "url": "https://yjs.cumtb.edu.cn/tzgg/yjszsbgs/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.cumtb.edu.cn/"
+        }
+      ]
     },
     "cn-1007": {
       "kind": "column",
-      "url": "https://ysxy.wust.edu.cn/zsgz/bszs.htm"
+      "url": "https://ysxy.wust.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://ysxy.wust.edu.cn/"
+        }
+      ]
     },
     "cn-101": {
       "kind": "column",
@@ -25,7 +43,13 @@
     },
     "cn-102": {
       "kind": "column",
-      "url": "https://zs.xmu.edu.cn/bss.htm"
+      "url": "https://zs.xmu.edu.cn/bss.htm",
+      "related": [
+        {
+          "name": "招生信息网",
+          "url": "https://zs.xmu.edu.cn/"
+        }
+      ]
     },
     "cn-1020": {
       "kind": "column",
@@ -33,7 +57,13 @@
     },
     "cn-1021": {
       "kind": "column",
-      "url": "https://yjsy.fjtcm.edu.cn/499/list.htm"
+      "url": "https://yjsy.fjtcm.edu.cn/499/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.fjtcm.edu.cn/"
+        }
+      ]
     },
     "cn-103": {
       "kind": "column",
@@ -69,7 +99,13 @@
     },
     "cn-108": {
       "kind": "column",
-      "url": "https://yjsy.ncu.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjsy.ncu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.ncu.edu.cn/"
+        }
+      ]
     },
     "cn-1086": {
       "kind": "graduate",
@@ -81,11 +117,18 @@
     },
     "cn-1091": {
       "kind": "admissions",
-      "url": "https://yjsb.taru.edu.cn/ty_zsgz.htm"
+      "url": "https://yjsb.taru.edu.cn/ty_zsgz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsb.taru.edu.cn/"
+        }
+      ]
     },
     "cn-110": {
       "kind": "column",
-      "url": "https://yz.cumt.edu.cn/index/bszs.htm"
+      "url": "https://yz.cumt.edu.cn/index/bszs.htm",
+      "portal": "https://yz.cumt.edu.cn/index.htm"
     },
     "cn-111": {
       "kind": "column",
@@ -118,7 +161,13 @@
     },
     "cn-116": {
       "kind": "column",
-      "url": "https://gs.hhu.edu.cn/17278/list.htm"
+      "url": "https://gs.hhu.edu.cn/17278/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.hhu.edu.cn/"
+        }
+      ]
     },
     "cn-117": {
       "kind": "column",
@@ -127,15 +176,28 @@
     },
     "cn-118": {
       "kind": "column",
-      "url": "https://yjs.suda.edu.cn/8385/list.htm"
+      "url": "https://yjs.suda.edu.cn/8385/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.suda.edu.cn/"
+        }
+      ]
     },
     "cn-119": {
       "kind": "column",
-      "url": "https://yz.cqu.edu.cn/bs_news.html"
+      "url": "https://yz.cqu.edu.cn/bs_news.html",
+      "portal": "https://yz.cqu.edu.cn/"
     },
     "cn-1196": {
       "kind": "column",
-      "url": "https://yjsb.ahtcm.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjsb.ahtcm.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsb.ahtcm.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-120": {
       "kind": "column",
@@ -148,11 +210,23 @@
     },
     "cn-1217": {
       "kind": "admissions",
-      "url": "https://yjsy.bjmu.edu.cn/zslq/zsdt/index.htm"
+      "url": "https://yjsy.bjmu.edu.cn/zslq/zsdt/index.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.bjmu.edu.cn/"
+        }
+      ]
     },
     "cn-1218": {
       "kind": "column",
-      "url": "https://graduate.neuq.edu.cn/zsxx/bszs.htm"
+      "url": "https://graduate.neuq.edu.cn/zsxx/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://graduate.neuq.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-122": {
       "kind": "column",
@@ -190,11 +264,23 @@
     },
     "cn-129": {
       "kind": "column",
-      "url": "https://grad.ybu.edu.cn/zsgz/bszs.htm"
+      "url": "https://grad.ybu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grad.ybu.edu.cn/"
+        }
+      ]
     },
     "cn-130": {
       "kind": "column",
-      "url": "https://gs.sufe.edu.cn/Home/List/37"
+      "url": "https://gs.sufe.edu.cn/Home/List/37",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.sufe.edu.cn/"
+        }
+      ]
     },
     "cn-131": {
       "kind": "column",
@@ -203,11 +289,18 @@
     },
     "cn-132": {
       "kind": "column",
-      "url": "https://gsao.fudan.edu.cn/15005/list.htm"
+      "url": "https://gsao.fudan.edu.cn/15005/list.htm",
+      "portal": "https://gsao.fudan.edu.cn/"
     },
     "cn-133": {
       "kind": "column",
-      "url": "https://gschool.ecust.edu.cn/12707/list.htm"
+      "url": "https://gschool.ecust.edu.cn/12707/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gschool.ecust.edu.cn/"
+        }
+      ]
     },
     "cn-134": {
       "kind": "column",
@@ -226,11 +319,23 @@
     },
     "cn-137": {
       "kind": "admissions",
-      "url": "https://graduate.neau.edu.cn/zsgz/zsjz.htm"
+      "url": "https://graduate.neau.edu.cn/zsgz/zsjz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://graduate.neau.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-138": {
       "kind": "admissions",
-      "url": "https://gs.dlut.edu.cn/yjszs.htm"
+      "url": "https://gs.dlut.edu.cn/yjszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.dlut.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-139": {
       "kind": "column",
@@ -243,11 +348,23 @@
     },
     "cn-142": {
       "kind": "column",
-      "url": "https://yjsy.nenu.edu.cn/z_s1/b_s/zszhangcheng.htm"
+      "url": "https://yjsy.nenu.edu.cn/z_s1/b_s/zszhangcheng.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.nenu.edu.cn/"
+        }
+      ]
     },
     "cn-143": {
       "kind": "column",
-      "url": "https://grd.bit.edu.cn/zsgz/bsyjs/tzgg/index.htm"
+      "url": "https://grd.bit.edu.cn/zsgz/bsyjs/tzgg/index.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grd.bit.edu.cn/"
+        }
+      ]
     },
     "cn-144": {
       "kind": "column",
@@ -256,27 +373,63 @@
     },
     "cn-1457": {
       "kind": "column",
-      "url": "https://yjsc.hitwh.edu.cn/888/list.htm"
+      "url": "https://yjsc.hitwh.edu.cn/888/list.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://yjsc.hitwh.edu.cn/"
+        }
+      ]
     },
     "cn-149": {
       "kind": "column",
-      "url": "https://grad.nua.edu.cn/1918/main.htm"
+      "url": "https://grad.nua.edu.cn/1918/main.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://grad.nua.edu.cn/"
+        }
+      ]
     },
     "cn-156": {
       "kind": "column",
-      "url": "https://gs.cczu.edu.cn/1799/list.htm"
+      "url": "https://gs.cczu.edu.cn/1799/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.cczu.edu.cn/main.htm"
+        }
+      ]
     },
     "cn-157": {
       "kind": "column",
-      "url": "https://yjsy.ecjtu.edu.cn/yjszs1/bszs.htm"
+      "url": "https://yjsy.ecjtu.edu.cn/yjszs1/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.ecjtu.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-158": {
       "kind": "column",
-      "url": "https://yjs.xzhmu.edu.cn/zs/bszs.htm"
+      "url": "https://yjs.xzhmu.edu.cn/zs/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.xzhmu.edu.cn/"
+        }
+      ]
     },
     "cn-159": {
       "kind": "column",
-      "url": "https://grs.hdu.edu.cn/13494/list.htm"
+      "url": "https://grs.hdu.edu.cn/13494/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grs.hdu.edu.cn/"
+        }
+      ]
     },
     "cn-160": {
       "kind": "column",
@@ -285,23 +438,51 @@
     },
     "cn-161": {
       "kind": "column",
-      "url": "https://yjsb.just.edu.cn/bszs/list.htm"
+      "url": "https://yjsb.just.edu.cn/bszs/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsb.just.edu.cn/"
+        }
+      ]
     },
     "cn-162": {
       "kind": "column",
-      "url": "https://gra.njucm.edu.cn/2899/list.htm"
+      "url": "https://gra.njucm.edu.cn/2899/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gra.njucm.edu.cn/"
+        }
+      ]
     },
     "cn-163": {
       "kind": "column",
-      "url": "https://yjsb.usts.edu.cn/zsgz/bsyjszs.htm"
+      "url": "https://yjsb.usts.edu.cn/zsgz/bsyjszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsb.usts.edu.cn/"
+        }
+      ]
     },
     "cn-16301": {
       "kind": "graduate",
       "url": "https://www.nottingham.edu.cn/cn/graduateschool/phd.aspx"
     },
     "cn-164": {
-      "kind": "admissions",
-      "url": "https://yjsc.nufe.edu.cn/zsgz/zxtz.htm"
+      "kind": "column",
+      "url": "https://yjsc.nufe.edu.cn/zsgz/bsyjszs.htm",
+      "related": [
+        {
+          "name": "研究生招生",
+          "url": "https://yjsc.nufe.edu.cn/zsgz/zxtz.htm"
+        },
+        {
+          "name": "研究生院",
+          "url": "https://yjsc.nufe.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-16401": {
       "kind": "admissions",
@@ -364,12 +545,14 @@
       "url": "https://yz.njfu.edu.cn/"
     },
     "cn-170": {
-      "kind": "portal",
-      "url": "https://yz.ujs.edu.cn/"
+      "kind": "column",
+      "url": "https://yz.ujs.edu.cn/index/bszs.htm",
+      "portal": "https://yz.ujs.edu.cn/"
     },
     "cn-171": {
       "kind": "column",
-      "url": "https://gra.njtech.edu.cn/zsw/bszs/tzgg.htm"
+      "url": "https://gra.njtech.edu.cn/zsw/bszs/tzgg.htm",
+      "portal": "https://gra.njtech.edu.cn/zsw/index.htm"
     },
     "cn-172": {
       "kind": "column",
@@ -391,11 +574,23 @@
     },
     "cn-176": {
       "kind": "column",
-      "url": "https://yjsy.ecut.edu.cn/444/list.htm"
+      "url": "https://yjsy.ecut.edu.cn/444/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.ecut.edu.cn/main.htm"
+        }
+      ]
     },
     "cn-177": {
       "kind": "admissions",
-      "url": "https://yjs.nchu.edu.cn/zsgz"
+      "url": "https://yjs.nchu.edu.cn/zsgz",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.nchu.edu.cn/"
+        }
+      ]
     },
     "cn-178": {
       "kind": "column",
@@ -404,7 +599,13 @@
     },
     "cn-179": {
       "kind": "column",
-      "url": "https://graduate.cqnu.edu.cn/yjszs/bszs/jzml.htm"
+      "url": "https://graduate.cqnu.edu.cn/yjszs/bszs/jzml.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://graduate.cqnu.edu.cn/"
+        }
+      ]
     },
     "cn-180": {
       "kind": "portal",
@@ -412,7 +613,13 @@
     },
     "cn-183": {
       "kind": "column",
-      "url": "https://zs.jci.edu.cn/bsyjszs/zxdt.htm"
+      "url": "https://zs.jci.edu.cn/bsyjszs/zxdt.htm",
+      "related": [
+        {
+          "name": "招生信息网",
+          "url": "https://zs.jci.edu.cn/"
+        }
+      ]
     },
     "cn-184": {
       "kind": "column",
@@ -420,15 +627,33 @@
     },
     "cn-185": {
       "kind": "admissions",
-      "url": "https://yjsy.jxutcm.edu.cn/zsgz.htm"
+      "url": "https://yjsy.jxutcm.edu.cn/zsgz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.jxutcm.edu.cn/"
+        }
+      ]
     },
     "cn-193": {
       "kind": "column",
-      "url": "https://graduate.sisu.edu.cn/zsxx/bszs/index.htm"
+      "url": "https://graduate.sisu.edu.cn/zsxx/bszs/index.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://graduate.sisu.edu.cn/"
+        }
+      ]
     },
     "cn-196": {
       "kind": "column",
-      "url": "https://www.scfai.edu.cn/zsb/bszs.htm"
+      "url": "https://www.scfai.edu.cn/zsb/bszs.htm",
+      "related": [
+        {
+          "name": "招生信息网",
+          "url": "https://www.scfai.edu.cn/zsb/index.htm"
+        }
+      ]
     },
     "cn-199": {
       "kind": "column",
@@ -437,15 +662,33 @@
     },
     "cn-203": {
       "kind": "admissions",
-      "url": "https://yjs.syty.edu.cn/zsgong_z/tzgg.htm"
+      "url": "https://yjs.syty.edu.cn/zsgong_z/tzgg.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.syty.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-205": {
       "kind": "column",
-      "url": "https://yjs.lnutcm.edu.cn/zsgz/bszsxx.htm"
+      "url": "https://yjs.lnutcm.edu.cn/zsgz/bszsxx.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.lnutcm.edu.cn/"
+        }
+      ]
     },
     "cn-209": {
       "kind": "admissions",
-      "url": "https://yjs.sau.edu.cn/zsxx.htm"
+      "url": "https://yjs.sau.edu.cn/zsxx.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.sau.edu.cn/"
+        }
+      ]
     },
     "cn-211": {
       "kind": "graduate",
@@ -454,7 +697,13 @@
     },
     "cn-212": {
       "kind": "column",
-      "url": "https://grs.sjzu.edu.cn/zsgz/bszs.htm"
+      "url": "https://grs.sjzu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grs.sjzu.edu.cn/"
+        }
+      ]
     },
     "cn-215": {
       "kind": "graduate",
@@ -462,7 +711,13 @@
     },
     "cn-216": {
       "kind": "column",
-      "url": "https://gd.dlufl.edu.cn/zsgz/bszs.htm"
+      "url": "https://gd.dlufl.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://gd.dlufl.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-2189": {
       "kind": "admissions",
@@ -470,7 +725,13 @@
     },
     "cn-219": {
       "kind": "column",
-      "url": "https://yjs.dmu.edu.cn/zsgz/ptzkbs.htm"
+      "url": "https://yjs.dmu.edu.cn/zsgz/ptzkbs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.dmu.edu.cn/"
+        }
+      ]
     },
     "cn-220": {
       "kind": "admissions",
@@ -486,11 +747,23 @@
     },
     "cn-226": {
       "kind": "column",
-      "url": "https://grs.syphu.edu.cn/zsgz/bsjz.htm"
+      "url": "https://grs.syphu.edu.cn/zsgz/bsjz.htm",
+      "related": [
+        {
+          "name": "研究生教育",
+          "url": "https://grs.syphu.edu.cn/"
+        }
+      ]
     },
     "cn-227": {
       "kind": "column",
-      "url": "https://yjsxy.sut.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjsxy.sut.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsxy.sut.edu.cn/"
+        }
+      ]
     },
     "cn-228": {
       "kind": "graduate",
@@ -516,11 +789,23 @@
     },
     "cn-233": {
       "kind": "column",
-      "url": "https://yjsc.xjau.edu.cn/bszs/list.htm"
+      "url": "https://yjsc.xjau.edu.cn/bszs/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsc.xjau.edu.cn/main.htm"
+        }
+      ]
     },
     "cn-234": {
       "kind": "column",
-      "url": "https://yjsxy.xjmu.edu.cn/zsgz/bsszs.htm"
+      "url": "https://yjsxy.xjmu.edu.cn/zsgz/bsszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsxy.xjmu.edu.cn/"
+        }
+      ]
     },
     "cn-235": {
       "kind": "column",
@@ -528,11 +813,23 @@
     },
     "cn-237": {
       "kind": "column",
-      "url": "https://yjsy.xjufe.edu.cn/zsgz/bsyjs/index.htm"
+      "url": "https://yjsy.xjufe.edu.cn/zsgz/bsyjs/index.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://yjsy.xjufe.edu.cn/"
+        }
+      ]
     },
     "cn-240": {
       "kind": "column",
-      "url": "https://graduate.nbu.edu.cn/zsgz/bsyjszs.htm"
+      "url": "https://graduate.nbu.edu.cn/zsgz/bsyjszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://graduate.nbu.edu.cn/"
+        }
+      ]
     },
     "cn-241": {
       "kind": "column",
@@ -556,11 +853,23 @@
     },
     "cn-250": {
       "kind": "column",
-      "url": "https://yjsgl.zcmu.edu.cn/list/21"
+      "url": "https://yjsgl.zcmu.edu.cn/list/21",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsgl.zcmu.edu.cn/"
+        }
+      ]
     },
     "cn-251": {
       "kind": "column",
-      "url": "https://yjsy.wmu.edu.cn/zsgz1/bszs.htm"
+      "url": "https://yjsy.wmu.edu.cn/zsgz1/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.wmu.edu.cn/"
+        }
+      ]
     },
     "cn-252": {
       "kind": "column",
@@ -573,11 +882,23 @@
     },
     "cn-258": {
       "kind": "column",
-      "url": "https://gs.zufe.edu.cn/zsxx/bsyjszs.htm"
+      "url": "https://gs.zufe.edu.cn/zsxx/bsyjszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.zufe.edu.cn/"
+        }
+      ]
     },
     "cn-259": {
       "kind": "column",
-      "url": "https://zb.caa.edu.cn/bszs.htm"
+      "url": "https://zb.caa.edu.cn/bszs.htm",
+      "related": [
+        {
+          "name": "招生信息网",
+          "url": "https://zb.caa.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-262": {
       "kind": "column",
@@ -585,8 +906,9 @@
       "portal": "https://yjszsw.sxu.edu.cn/"
     },
     "cn-263": {
-      "kind": "portal",
-      "url": "https://gs.swust.edu.cn/zs/"
+      "kind": "column",
+      "url": "https://gs.swust.edu.cn/zs/13184/list.htm",
+      "portal": "https://gs.swust.edu.cn/zs/"
     },
     "cn-264": {
       "kind": "column",
@@ -594,27 +916,67 @@
     },
     "cn-265": {
       "kind": "admissions",
-      "url": "https://yjsc.sicnu.edu.cn/p/23/"
+      "url": "https://yjsc.sicnu.edu.cn/p/23/",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsc.sicnu.edu.cn/p/0/"
+        }
+      ]
     },
     "cn-266": {
       "kind": "column",
-      "url": "https://yjsy.cwnu.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjsy.cwnu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.cwnu.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-268": {
       "kind": "admissions",
-      "url": "https://www.swpu.edu.cn/gs/zsgz/zsjz.htm"
+      "url": "https://www.swpu.edu.cn/gs/zsgz/zsjz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://www.swpu.edu.cn/gs/index.htm"
+        }
+      ]
     },
     "cn-269": {
-      "kind": "admissions",
-      "url": "https://grs.sxau.edu.cn/zsgz.htm"
+      "kind": "column",
+      "url": "https://grs.sxau.edu.cn/zsgz/bsszs.htm",
+      "related": [
+        {
+          "name": "研究生招生",
+          "url": "https://grs.sxau.edu.cn/zsgz.htm"
+        },
+        {
+          "name": "研究生院",
+          "url": "https://grs.sxau.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-270": {
       "kind": "admissions",
-      "url": "https://gs.cuit.edu.cn/zsgz/tzgg.htm"
+      "url": "https://gs.cuit.edu.cn/zsgz/tzgg.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.cuit.edu.cn/"
+        }
+      ]
     },
     "cn-271": {
       "kind": "column",
-      "url": "https://www.sxmu.edu.cn/yjs/zsxx/bszs.htm"
+      "url": "https://www.sxmu.edu.cn/yjs/zsxx/bszs.htm",
+      "related": [
+        {
+          "name": "研究生学院",
+          "url": "https://www.sxmu.edu.cn/yjs/index.htm"
+        }
+      ]
     },
     "cn-272": {
       "kind": "column",
@@ -622,19 +984,43 @@
     },
     "cn-274": {
       "kind": "admissions",
-      "url": "https://yjs.swmu.edu.cn/zsgz.htm"
+      "url": "https://yjs.swmu.edu.cn/zsgz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.swmu.edu.cn/"
+        }
+      ]
     },
     "cn-275": {
       "kind": "column",
-      "url": "https://yjs.sxufe.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjs.sxufe.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.sxufe.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-277": {
       "kind": "column",
-      "url": "https://grs.nuc.edu.cn/zsgl/bszsgz.htm"
+      "url": "https://grs.nuc.edu.cn/zsgl/bszsgz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grs.nuc.edu.cn/"
+        }
+      ]
     },
     "cn-278": {
       "kind": "column",
-      "url": "https://yjsxy.tyust.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjsxy.tyust.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生学院",
+          "url": "https://yjsxy.tyust.edu.cn/"
+        }
+      ]
     },
     "cn-283": {
       "kind": "guide",
@@ -662,19 +1048,38 @@
     },
     "cn-288": {
       "kind": "column",
-      "url": "https://grs.gdou.edu.cn/zsgz/bsszsxx.htm"
+      "url": "https://grs.gdou.edu.cn/zsgz/bsszsxx.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grs.gdou.edu.cn/"
+        }
+      ]
     },
     "cn-289": {
       "kind": "column",
-      "url": "https://yjsy.gzucm.edu.cn/zsgz1/bsszs.htm"
+      "url": "https://yjsy.gzucm.edu.cn/zsgz1/bsszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.gzucm.edu.cn/"
+        }
+      ]
     },
     "cn-290": {
       "kind": "column",
-      "url": "https://yz.gdufs.edu.cn/bs/xxgg.htm"
+      "url": "https://yz.gdufs.edu.cn/bs/xxgg.htm",
+      "portal": "https://yz.gdufs.edu.cn/index.htm"
     },
     "cn-293": {
       "kind": "admissions",
-      "url": "https://yjsy.gzhu.edu.cn/zsxx/zsdt.htm"
+      "url": "https://yjsy.gzhu.edu.cn/zsxx/zsdt.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.gzhu.edu.cn/"
+        }
+      ]
     },
     "cn-2941": {
       "kind": "admissions",
@@ -682,27 +1087,58 @@
     },
     "cn-295": {
       "kind": "admissions",
-      "url": "https://yjs.gzhmu.edu.cn/zsgz.htm"
+      "url": "https://yjs.gzhmu.edu.cn/zsgz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.gzhmu.edu.cn/"
+        }
+      ]
     },
     "cn-296": {
       "kind": "admissions",
-      "url": "https://yjsxy.gdpu.edu.cn/zsgz/tzgg.htm"
+      "url": "https://yjsxy.gdpu.edu.cn/zsgz/tzgg.htm",
+      "related": [
+        {
+          "name": "研究生工作部",
+          "url": "https://yjsxy.gdpu.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-30": {
-      "kind": "portal",
-      "url": "https://yanzhao.bjut.edu.cn/"
+      "kind": "column",
+      "url": "https://yanzhao.bjut.edu.cn/bszs.htm",
+      "portal": "https://yanzhao.bjut.edu.cn/"
     },
     "cn-302": {
       "kind": "column",
-      "url": "https://yjsc.gdufe.edu.cn/yjszs/list.htm"
+      "url": "https://yjsc.gdufe.edu.cn/yjszs/list.htm",
+      "related": [
+        {
+          "name": "研究生教育",
+          "url": "https://yjsc.gdufe.edu.cn/"
+        }
+      ]
     },
     "cn-304": {
       "kind": "admissions",
-      "url": "https://zs.gzarts.edu.cn/zsdl1/yjszs.htm"
+      "url": "https://zs.gzarts.edu.cn/zsdl1/yjszs.htm",
+      "related": [
+        {
+          "name": "招生信息网",
+          "url": "https://zs.gzarts.edu.cn/"
+        }
+      ]
     },
     "cn-3055": {
       "kind": "column",
-      "url": "https://yjsxy.hebcm.edu.cn/col/1628824122427/index.html"
+      "url": "https://yjsxy.hebcm.edu.cn/col/1628824122427/index.html",
+      "related": [
+        {
+          "name": "研究生学院",
+          "url": "https://yjsxy.hebcm.edu.cn/"
+        }
+      ]
     },
     "cn-306": {
       "kind": "portal",
@@ -715,11 +1151,23 @@
     },
     "cn-308": {
       "kind": "column",
-      "url": "https://ge.sues.edu.cn/bszsxx/list.htm"
+      "url": "https://ge.sues.edu.cn/bszsxx/list.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://ge.sues.edu.cn/main.htm"
+        }
+      ]
     },
     "cn-309": {
       "kind": "admissions",
-      "url": "https://yjs.shou.edu.cn/18564/list.htm"
+      "url": "https://yjs.shou.edu.cn/18564/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.shou.edu.cn/"
+        }
+      ]
     },
     "cn-31": {
       "kind": "column",
@@ -742,11 +1190,23 @@
     },
     "cn-310": {
       "kind": "column",
-      "url": "https://yjsy.shutcm.edu.cn/bszsxx/list.htm"
+      "url": "https://yjsy.shutcm.edu.cn/bszsxx/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.shutcm.edu.cn/"
+        }
+      ]
     },
     "cn-311": {
       "kind": "column",
-      "url": "https://yjsc.shnu.edu.cn/17205/list.htm"
+      "url": "https://yjsc.shnu.edu.cn/17205/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsc.shnu.edu.cn/"
+        }
+      ]
     },
     "cn-313": {
       "kind": "portal",
@@ -763,7 +1223,13 @@
     },
     "cn-315": {
       "kind": "admissions",
-      "url": "https://gs.sit.edu.cn/zsxx/tzgg.htm"
+      "url": "https://gs.sit.edu.cn/zsxx/tzgg.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.sit.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-3151": {
       "kind": "column",
@@ -772,15 +1238,33 @@
     },
     "cn-317": {
       "kind": "admissions",
-      "url": "https://yjsc.shiep.edu.cn/948/list.htm"
+      "url": "https://yjsc.shiep.edu.cn/948/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsc.shiep.edu.cn/"
+        }
+      ]
     },
     "cn-318": {
       "kind": "column",
-      "url": "https://www.suibe.edu.cn/yjsy/bszs_20698/list.htm"
+      "url": "https://www.suibe.edu.cn/yjsy/bszs_20698/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://www.suibe.edu.cn/yjsy/main.htm"
+        }
+      ]
     },
     "cn-32": {
       "kind": "column",
-      "url": "https://gs.imu.edu.cn/zsgz/bsszs.htm"
+      "url": "https://gs.imu.edu.cn/zsgz/bsszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.imu.edu.cn/"
+        }
+      ]
     },
     "cn-322": {
       "kind": "column",
@@ -788,7 +1272,13 @@
     },
     "cn-323": {
       "kind": "column",
-      "url": "https://gs.ecupl.edu.cn/13333/list.htm"
+      "url": "https://gs.ecupl.edu.cn/13333/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.ecupl.edu.cn/"
+        }
+      ]
     },
     "cn-324": {
       "kind": "graduate",
@@ -800,11 +1290,23 @@
     },
     "cn-326": {
       "kind": "column",
-      "url": "https://yjsb.shcmusic.edu.cn/119/list.htm"
+      "url": "https://yjsb.shcmusic.edu.cn/119/list.htm",
+      "related": [
+        {
+          "name": "研究生部",
+          "url": "https://yjsb.shcmusic.edu.cn/"
+        }
+      ]
     },
     "cn-33": {
       "kind": "column",
-      "url": "https://grs.dlmu.edu.cn/zsgz/bsyjs.htm"
+      "url": "https://grs.dlmu.edu.cn/zsgz/bsyjs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grs.dlmu.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-330": {
       "kind": "column",
@@ -813,7 +1315,13 @@
     },
     "cn-3311": {
       "kind": "column",
-      "url": "https://www.cupk.edu.cn/yjsb/bszs/tzgg/"
+      "url": "https://www.cupk.edu.cn/yjsb/bszs/tzgg/",
+      "related": [
+        {
+          "name": "研究生部",
+          "url": "https://www.cupk.edu.cn/yjsb/"
+        }
+      ]
     },
     "cn-332": {
       "kind": "column",
@@ -831,7 +1339,13 @@
     },
     "cn-336": {
       "kind": "admissions",
-      "url": "https://yjsy.yau.edu.cn/zsgz/zsdt.htm"
+      "url": "https://yjsy.yau.edu.cn/zsgz/zsdt.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.yau.edu.cn/"
+        }
+      ]
     },
     "cn-34": {
       "kind": "column",
@@ -840,7 +1354,13 @@
     },
     "cn-342": {
       "kind": "column",
-      "url": "https://yjs.kmust.edu.cn/zs2/bszs.htm"
+      "url": "https://yjs.kmust.edu.cn/zs2/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.kmust.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-3429": {
       "kind": "portal",
@@ -849,19 +1369,43 @@
     },
     "cn-343": {
       "kind": "column",
-      "url": "https://yjs.ynau.edu.cn/zsgz/bsyjs.htm"
+      "url": "https://yjs.ynau.edu.cn/zsgz/bsyjs.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://yjs.ynau.edu.cn/"
+        }
+      ]
     },
     "cn-344": {
       "kind": "column",
-      "url": "https://grs.ynnu.edu.cn/zsxx/bszs.htm"
+      "url": "https://grs.ynnu.edu.cn/zsxx/bszs.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://grs.ynnu.edu.cn/"
+        }
+      ]
     },
     "cn-345": {
       "kind": "admissions",
-      "url": "https://web.ymu.edu.cn/yjsy/zs.htm"
+      "url": "https://web.ymu.edu.cn/yjsy/zs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://web.ymu.edu.cn/yjsy/"
+        }
+      ]
     },
     "cn-346": {
       "kind": "column",
-      "url": "https://yjsy.swfu.edu.cn/zsgl/bszs.htm"
+      "url": "https://yjsy.swfu.edu.cn/zsgl/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.swfu.edu.cn/"
+        }
+      ]
     },
     "cn-3462": {
       "kind": "column",
@@ -873,15 +1417,33 @@
     },
     "cn-348": {
       "kind": "column",
-      "url": "https://yjs.ynucm.edu.cn/zsgz/bsyjs.htm"
+      "url": "https://yjs.ynucm.edu.cn/zsgz/bsyjs.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://yjs.ynucm.edu.cn/"
+        }
+      ]
     },
     "cn-349": {
       "kind": "column",
-      "url": "https://yjsy.xaut.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjsy.xaut.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.xaut.edu.cn/"
+        }
+      ]
     },
     "cn-35": {
       "kind": "column",
-      "url": "https://www.grs.ynu.edu.cn/zsgz/bsyjs.htm"
+      "url": "https://www.grs.ynu.edu.cn/zsgz/bsyjs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://www.grs.ynu.edu.cn/"
+        }
+      ]
     },
     "cn-351": {
       "kind": "column",
@@ -890,7 +1452,13 @@
     },
     "cn-352": {
       "kind": "column",
-      "url": "https://yjs.xust.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjs.xust.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.xust.edu.cn/"
+        }
+      ]
     },
     "cn-354": {
       "kind": "portal",
@@ -898,7 +1466,13 @@
     },
     "cn-356": {
       "kind": "column",
-      "url": "https://www.ynufe.edu.cn/yjsy/zs/bszs.htm"
+      "url": "https://www.ynufe.edu.cn/yjsy/zs/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://www.ynufe.edu.cn/yjsy/index.htm"
+        }
+      ]
     },
     "cn-357": {
       "kind": "portal",
@@ -907,7 +1481,8 @@
     },
     "cn-358": {
       "kind": "column",
-      "url": "https://yzw.xpu.edu.cn/bszs.htm"
+      "url": "https://yzw.xpu.edu.cn/bszs.htm",
+      "portal": "https://yzw.xpu.edu.cn/index.htm"
     },
     "cn-36": {
       "kind": "column",
@@ -916,11 +1491,23 @@
     },
     "cn-361": {
       "kind": "column",
-      "url": "https://grs.xatu.edu.cn/zsgz/bszs.htm"
+      "url": "https://grs.xatu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grs.xatu.edu.cn/"
+        }
+      ]
     },
     "cn-363": {
       "kind": "column",
-      "url": "https://gr.xupt.edu.cn/xbwz/zsxx/bszs/tzgg.htm"
+      "url": "https://gr.xupt.edu.cn/xbwz/zsxx/bszs/tzgg.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gr.xupt.edu.cn/"
+        }
+      ]
     },
     "cn-364": {
       "kind": "column",
@@ -938,15 +1525,33 @@
     },
     "cn-37": {
       "kind": "column",
-      "url": "https://yjs.nwu.edu.cn/zsgz/bszs/zsjz.htm"
+      "url": "https://yjs.nwu.edu.cn/zsgz/bszs/zsjz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.nwu.edu.cn/"
+        }
+      ]
     },
     "cn-370": {
       "kind": "admissions",
-      "url": "https://yjsb.qhnu.edu.cn/zsgl.htm"
+      "url": "https://yjsb.qhnu.edu.cn/zsgl.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsb.qhnu.edu.cn/"
+        }
+      ]
     },
     "cn-372": {
       "kind": "admissions",
-      "url": "https://yjsy.qhmu.edu.cn/zsxx.htm"
+      "url": "https://yjsy.qhmu.edu.cn/zsxx.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.qhmu.edu.cn/"
+        }
+      ]
     },
     "cn-373": {
       "kind": "portal",
@@ -958,7 +1563,8 @@
     },
     "cn-379": {
       "kind": "column",
-      "url": "https://yzb.cust.edu.cn/bsszs/index.htm"
+      "url": "https://yzb.cust.edu.cn/bsszs/index.htm",
+      "portal": "https://yzb.cust.edu.cn/index.htm"
     },
     "cn-38": {
       "kind": "column",
@@ -967,7 +1573,13 @@
     },
     "cn-381": {
       "kind": "admissions",
-      "url": "https://yjsy.ccut.edu.cn/zsgz/a2027yzxxgk.htm"
+      "url": "https://yjsy.ccut.edu.cn/zsgz/a2027yzxxgk.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.ccut.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-3817": {
       "kind": "guide",
@@ -975,7 +1587,13 @@
     },
     "cn-382": {
       "kind": "column",
-      "url": "https://zhshch.xafa.edu.cn/bsyjszs1/zsjz.htm"
+      "url": "https://zhshch.xafa.edu.cn/bsyjszs1/zsjz.htm",
+      "related": [
+        {
+          "name": "招生信息网",
+          "url": "https://zhshch.xafa.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-3825": {
       "kind": "column",
@@ -984,11 +1602,23 @@
     },
     "cn-384": {
       "kind": "column",
-      "url": "https://yjsy.jlau.edu.cn/nlist.php?cid=3&c2id=20"
+      "url": "https://yjsy.jlau.edu.cn/nlist.php?cid=3&c2id=20",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.jlau.edu.cn/"
+        }
+      ]
     },
     "cn-385": {
       "kind": "column",
-      "url": "https://yjsc.xtu.edu.cn/zsgl/bszs.htm"
+      "url": "https://yjsc.xtu.edu.cn/zsgl/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsc.xtu.edu.cn/"
+        }
+      ]
     },
     "cn-386": {
       "kind": "column",
@@ -996,35 +1626,78 @@
     },
     "cn-387": {
       "kind": "admissions",
-      "url": "https://yjs.ccsfu.edu.cn/zsgz.htm"
+      "url": "https://yjs.ccsfu.edu.cn/zsgz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.ccsfu.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-388": {
       "kind": "column",
-      "url": "https://graduate.hnust.edu.cn/zsgz/bszs/index.htm"
+      "url": "https://graduate.hnust.edu.cn/zsgz/bszs/index.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://graduate.hnust.edu.cn/"
+        }
+      ]
     },
     "cn-389": {
       "kind": "column",
-      "url": "https://www.csust.edu.cn/yjsy/zsxxw/bszs.htm"
+      "url": "https://www.csust.edu.cn/yjsy/zsxxw/bszs.htm",
+      "portal": "https://www.csust.edu.cn/yjsy/zsxxw.htm"
     },
     "cn-39": {
       "kind": "column",
-      "url": "https://graduate.bfsu.edu.cn/zsxx/bszs.htm"
+      "url": "https://graduate.bfsu.edu.cn/zsxx/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://graduate.bfsu.edu.cn/"
+        }
+      ]
     },
     "cn-390": {
       "kind": "admissions",
-      "url": "https://www.jlnu.edu.cn/yjsy/zsgz.htm"
+      "url": "https://www.jlnu.edu.cn/yjsy/zsgz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://www.jlnu.edu.cn/yjsy/index.htm"
+        }
+      ]
     },
     "cn-391": {
       "kind": "column",
-      "url": "https://yjs.usc.edu.cn/zsxx/bszs.htm"
+      "url": "https://yjs.usc.edu.cn/zsxx/bszs.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://yjs.usc.edu.cn/"
+        }
+      ]
     },
     "cn-392": {
       "kind": "column",
-      "url": "https://yjsy.hunau.edu.cn/yjszs/bszs/"
+      "url": "https://yjsy.hunau.edu.cn/yjszs/bszs/",
+      "related": [
+        {
+          "name": "研究生工作部",
+          "url": "https://yjsy.hunau.edu.cn/"
+        }
+      ]
     },
     "cn-393": {
       "kind": "column",
-      "url": "https://grad.neepu.edu.cn/zsgz/bszs.htm"
+      "url": "https://grad.neepu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grad.neepu.edu.cn/"
+        }
+      ]
     },
     "cn-40": {
       "kind": "column",
@@ -1032,23 +1705,53 @@
     },
     "cn-401": {
       "kind": "column",
-      "url": "https://yjsy.csuft.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjsy.csuft.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.csuft.edu.cn/"
+        }
+      ]
     },
     "cn-402": {
       "kind": "column",
-      "url": "https://yjsy.hnucm.edu.cn/zsxx/bsszs.htm"
+      "url": "https://yjsy.hnucm.edu.cn/zsxx/bsszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.hnucm.edu.cn/"
+        }
+      ]
     },
     "cn-404": {
       "kind": "column",
-      "url": "https://y.ccucm.edu.cn/zsgz/bszs.htm"
+      "url": "https://y.ccucm.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://y.ccucm.edu.cn/"
+        }
+      ]
     },
     "cn-407": {
       "kind": "admissions",
-      "url": "https://admi.hutb.edu.cn/zkdt/yjszkdt"
+      "url": "https://admi.hutb.edu.cn/zkdt/yjszkdt",
+      "related": [
+        {
+          "name": "招生信息网",
+          "url": "https://admi.hutb.edu.cn/"
+        }
+      ]
     },
     "cn-41": {
       "kind": "column",
-      "url": "https://yjs.hebut.edu.cn/zsgz/bsyjszszl/index.htm"
+      "url": "https://yjs.hebut.edu.cn/zsgz/bsyjszszl/index.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.hebut.edu.cn/"
+        }
+      ]
     },
     "cn-412": {
       "kind": "portal",
@@ -1074,7 +1777,13 @@
     },
     "cn-420": {
       "kind": "column",
-      "url": "https://gs.ccnu.edu.cn/zsgz/bsyjs.htm"
+      "url": "https://gs.ccnu.edu.cn/zsgz/bsyjs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.ccnu.edu.cn/"
+        }
+      ]
     },
     "cn-421": {
       "kind": "column",
@@ -1082,11 +1791,23 @@
     },
     "cn-422": {
       "kind": "admissions",
-      "url": "https://yjs.jmsu.edu.cn/zsgz.htm"
+      "url": "https://yjs.jmsu.edu.cn/zsgz.htm",
+      "related": [
+        {
+          "name": "研究生部",
+          "url": "https://yjs.jmsu.edu.cn/"
+        }
+      ]
     },
     "cn-423": {
       "kind": "column",
-      "url": "https://www.scuec.edu.cn/yjsy/yjszs/bsszs.htm"
+      "url": "https://www.scuec.edu.cn/yjsy/yjszs/bsszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://www.scuec.edu.cn/yjsy/index.htm"
+        }
+      ]
     },
     "cn-425": {
       "kind": "portal",
@@ -1094,7 +1815,13 @@
     },
     "cn-426": {
       "kind": "admissions",
-      "url": "https://graduate.hrbust.edu.cn/3896/list.htm"
+      "url": "https://graduate.hrbust.edu.cn/3896/list.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://graduate.hrbust.edu.cn/"
+        }
+      ]
     },
     "cn-427": {
       "kind": "column",
@@ -1102,59 +1829,143 @@
     },
     "cn-428": {
       "kind": "column",
-      "url": "https://gs.yangtzeu.edu.cn/zsgz/bszs.htm"
+      "url": "https://gs.yangtzeu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.yangtzeu.edu.cn/"
+        }
+      ]
     },
     "cn-429": {
       "kind": "column",
-      "url": "https://yjsy.hrbmu.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjsy.hrbmu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.hrbmu.edu.cn/"
+        }
+      ]
     },
     "cn-43": {
       "kind": "column",
-      "url": "https://graduate.bjfu.edu.cn/zsgl/bszs/index.html"
+      "url": "https://graduate.bjfu.edu.cn/zsgl/bszs/index.html",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://graduate.bjfu.edu.cn/"
+        }
+      ]
     },
     "cn-430": {
       "kind": "column",
-      "url": "https://gs.jhun.edu.cn/10357/list.htm"
+      "url": "https://gs.jhun.edu.cn/10357/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.jhun.edu.cn/main.htm"
+        }
+      ]
     },
     "cn-431": {
       "kind": "column",
-      "url": "https://sxdxyjsy.ctgu.edu.cn/zsgl/bszs.htm"
+      "url": "https://sxdxyjsy.ctgu.edu.cn/zsgl/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://sxdxyjsy.ctgu.edu.cn/"
+        }
+      ]
     },
     "cn-432": {
       "kind": "column",
-      "url": "https://gs.wtu.edu.cn/zsgz/bszs/zsjz.htm"
+      "url": "https://gs.wtu.edu.cn/zsgz/bszs/zsjz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.wtu.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-433": {
       "kind": "column",
-      "url": "https://yjs.hbut.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjs.hbut.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.hbut.edu.cn/"
+        }
+      ]
     },
     "cn-434": {
       "kind": "column",
-      "url": "https://yjs.wit.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjs.wit.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.wit.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-436": {
       "kind": "column",
-      "url": "https://yjs.whpu.edu.cn/yjszs/bszsjz.htm"
+      "url": "https://yjs.whpu.edu.cn/yjszs/bszsjz.htm",
+      "related": [
+        {
+          "name": "研究生工作部",
+          "url": "https://yjs.whpu.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-437": {
       "kind": "column",
-      "url": "https://yjs.hbucm.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjs.hbucm.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.hbucm.edu.cn/"
+        }
+      ]
     },
     "cn-44": {
       "kind": "column",
-      "url": "https://gra.hnu.edu.cn/zsxx/bszs.htm"
+      "url": "https://gra.hnu.edu.cn/zsxx/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gra.hnu.edu.cn/"
+        }
+      ]
     },
     "cn-441": {
       "kind": "column",
-      "url": "https://yjsy.hljucm.net/zsgz/bszs1.htm"
+      "url": "https://yjsy.hljucm.net/zsgz/bszs1.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.hljucm.net/"
+        }
+      ]
     },
     "cn-444": {
       "kind": "column",
-      "url": "https://yjsc.hrbcu.edu.cn/zsxx/bsyjs.htm"
+      "url": "https://yjsc.hrbcu.edu.cn/zsxx/bsyjs.htm",
+      "related": [
+        {
+          "name": "研究生学院",
+          "url": "https://yjsc.hrbcu.edu.cn/"
+        }
+      ]
     },
     "cn-446": {
       "kind": "admissions",
-      "url": "https://yjsb.nepu.edu.cn/index/zsxx.htm"
+      "url": "https://yjsb.nepu.edu.cn/index/zsxx.htm",
+      "related": [
+        {
+          "name": "研究生部",
+          "url": "https://yjsb.nepu.edu.cn/"
+        }
+      ]
     },
     "cn-448": {
       "kind": "admissions",
@@ -1167,15 +1978,33 @@
     },
     "cn-450": {
       "kind": "admissions",
-      "url": "https://gs.usth.edu.cn/zsgz1/zsxx.htm"
+      "url": "https://gs.usth.edu.cn/zsgz1/zsxx.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.usth.edu.cn/"
+        }
+      ]
     },
     "cn-458": {
       "kind": "column",
-      "url": "https://yjsc.zzuli.edu.cn/bszs/list.htm"
+      "url": "https://yjsc.zzuli.edu.cn/bszs/list.htm",
+      "related": [
+        {
+          "name": "研究生工作部",
+          "url": "https://yjsc.zzuli.edu.cn/main.htm"
+        }
+      ]
     },
     "cn-459": {
       "kind": "column",
-      "url": "https://grs.henu.edu.cn/zsxx/bszs___.htm"
+      "url": "https://grs.henu.edu.cn/zsxx/bszs___.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grs.henu.edu.cn/"
+        }
+      ]
     },
     "cn-46": {
       "kind": "column",
@@ -1184,15 +2013,33 @@
     },
     "cn-460": {
       "kind": "column",
-      "url": "https://yjsc.haust.edu.cn/zszx/zsjz/bszsjz1.htm"
+      "url": "https://yjsc.haust.edu.cn/zszx/zsjz/bszsjz1.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsc.haust.edu.cn/"
+        }
+      ]
     },
     "cn-462": {
       "kind": "admissions",
-      "url": "https://gra.henau.edu.cn/plus/list.php?tid=11"
+      "url": "https://gra.henau.edu.cn/plus/list.php?tid=11",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gra.henau.edu.cn/"
+        }
+      ]
     },
     "cn-463": {
       "kind": "column",
-      "url": "https://adge.hpu.edu.cn/zsgz2/bszs.htm"
+      "url": "https://adge.hpu.edu.cn/zsgz2/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://adge.hpu.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-464": {
       "kind": "column",
@@ -1219,7 +2066,13 @@
     },
     "cn-470": {
       "kind": "column",
-      "url": "https://www1.xzmu.edu.cn/yjsc/contentlist?dept_id=25&column_id=1545&column_type=1&per=15&url=list_zs"
+      "url": "https://www1.xzmu.edu.cn/yjsc/contentlist?dept_id=25&column_id=1545&column_type=1&per=15&url=list_zs",
+      "related": [
+        {
+          "name": "研究生工作部",
+          "url": "https://www1.xzmu.edu.cn/yjsc/index"
+        }
+      ]
     },
     "cn-471": {
       "kind": "admissions",
@@ -1231,7 +2084,13 @@
     },
     "cn-476": {
       "kind": "column",
-      "url": "https://yjsy.mnnu.edu.cn/zsgz/bsyjszs.htm"
+      "url": "https://yjsy.mnnu.edu.cn/zsgz/bsyjszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.mnnu.edu.cn/"
+        }
+      ]
     },
     "cn-48": {
       "kind": "portal",
@@ -1254,19 +2113,38 @@
     },
     "cn-49": {
       "kind": "column",
-      "url": "https://yanjiusheng.bucm.edu.cn/zsjy/bszs/index.htm"
+      "url": "https://yanjiusheng.bucm.edu.cn/zsjy/bszs/index.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yanjiusheng.bucm.edu.cn/"
+        }
+      ]
     },
     "cn-490": {
       "kind": "column",
-      "url": "https://yjs.huel.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjs.huel.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://yjs.huel.edu.cn/"
+        }
+      ]
     },
     "cn-491": {
       "kind": "column",
-      "url": "https://yjszsw.qau.edu.cn/channel/bszs"
+      "url": "https://yjszsw.qau.edu.cn/channel/bszs",
+      "portal": "https://yjszsw.qau.edu.cn/"
     },
     "cn-492": {
       "kind": "column",
-      "url": "https://yjsy.gsau.edu.cn/zsgz/bszs_.htm"
+      "url": "https://yjsy.gsau.edu.cn/zsgz/bszs_.htm",
+      "related": [
+        {
+          "name": "研究生教育",
+          "url": "https://yjsy.gsau.edu.cn/"
+        }
+      ]
     },
     "cn-495": {
       "kind": "graduate",
@@ -1275,31 +2153,73 @@
     },
     "cn-498": {
       "kind": "column",
-      "url": "https://yjsc.gszy.edu.cn/html/cid/92.html"
+      "url": "https://yjsc.gszy.edu.cn/html/cid/92.html",
+      "related": [
+        {
+          "name": "研究生工作部",
+          "url": "https://yjsc.gszy.edu.cn/"
+        }
+      ]
     },
     "cn-499": {
       "kind": "column",
-      "url": "https://grad.qdu.edu.cn/yzb/zsjz/bsyjs/zsjz.htm"
+      "url": "https://grad.qdu.edu.cn/yzb/zsjz/bsyjs/zsjz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grad.qdu.edu.cn/"
+        }
+      ]
     },
     "cn-50": {
       "kind": "column",
-      "url": "https://grs.lnu.edu.cn/zsgz/bszs.htm"
+      "url": "https://grs.lnu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grs.lnu.edu.cn/"
+        }
+      ]
     },
     "cn-500": {
       "kind": "column",
-      "url": "https://yjsy.lzufe.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjsy.lzufe.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.lzufe.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-504": {
       "kind": "column",
-      "url": "https://gs.hainanu.edu.cn/yjszs/bsszs.htm"
+      "url": "https://gs.hainanu.edu.cn/yjszs/bsszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.hainanu.edu.cn/"
+        }
+      ]
     },
     "cn-505": {
       "kind": "column",
-      "url": "https://graduate.imust.edu.cn/zslq/bsyjs.htm"
+      "url": "https://graduate.imust.edu.cn/zslq/bsyjs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://graduate.imust.edu.cn/"
+        }
+      ]
     },
     "cn-506": {
       "kind": "admissions",
-      "url": "https://yjsy.imun.edu.cn/zsgz1.htm"
+      "url": "https://yjsy.imun.edu.cn/zsgz1.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.imun.edu.cn/"
+        }
+      ]
     },
     "cn-507": {
       "kind": "column",
@@ -1308,7 +2228,13 @@
     },
     "cn-508": {
       "kind": "column",
-      "url": "https://yjsch.imut.edu.cn/zsxx/bszs.htm"
+      "url": "https://yjsch.imut.edu.cn/zsxx/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsch.imut.edu.cn/"
+        }
+      ]
     },
     "cn-509": {
       "kind": "admissions",
@@ -1321,39 +2247,88 @@
     },
     "cn-510": {
       "kind": "column",
-      "url": "https://yjs.qfnu.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjs.qfnu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://yjs.qfnu.edu.cn/"
+        }
+      ]
     },
     "cn-511": {
       "kind": "column",
-      "url": "https://yjsc.hainnu.edu.cn/1799/list.htm"
+      "url": "https://yjsc.hainnu.edu.cn/1799/list.htm",
+      "related": [
+        {
+          "name": "研究生学院",
+          "url": "https://yjsc.hainnu.edu.cn/"
+        }
+      ]
     },
     "cn-512": {
       "kind": "column",
-      "url": "https://www.muhn.edu.cn/zsw/yjszs1/bszs/zsjz.htm"
+      "url": "https://www.muhn.edu.cn/zsw/yjszs1/bszs/zsjz.htm",
+      "portal": "https://www.muhn.edu.cn/zsw/yjszs1/sy.htm"
     },
     "cn-514": {
       "kind": "column",
-      "url": "https://yjsc.gznu.edu.cn/zsgl/bsyjs.htm"
+      "url": "https://yjsc.gznu.edu.cn/zsgl/bsyjs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsc.gznu.edu.cn/"
+        }
+      ]
     },
     "cn-515": {
       "kind": "column",
-      "url": "https://yjsxy.gmc.edu.cn/zsxx/bszs.htm"
+      "url": "https://yjsxy.gmc.edu.cn/zsxx/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsxy.gmc.edu.cn/"
+        }
+      ]
     },
     "cn-516": {
       "kind": "column",
-      "url": "https://yjsy.gzmu.edu.cn/zsgz/bsyjszs"
+      "url": "https://yjsy.gzmu.edu.cn/zsgz/bsyjszs",
+      "related": [
+        {
+          "name": "研究生工作部",
+          "url": "https://yjsy.gzmu.edu.cn/"
+        }
+      ]
     },
     "cn-517": {
       "kind": "column",
-      "url": "https://yjsy.imau.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjsy.imau.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.imau.edu.cn/"
+        }
+      ]
     },
     "cn-518": {
       "kind": "column",
-      "url": "https://grs.zmu.edu.cn/qrzzs/bsyjs.htm"
+      "url": "https://grs.zmu.edu.cn/qrzzs/bsyjs.htm",
+      "related": [
+        {
+          "name": "研究生工作部",
+          "url": "https://grs.zmu.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-519": {
       "kind": "column",
-      "url": "https://yjsc.imnu.edu.cn/zsxx/bszs.htm"
+      "url": "https://yjsc.imnu.edu.cn/zsxx/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsc.imnu.edu.cn/"
+        }
+      ]
     },
     "cn-52": {
       "kind": "column",
@@ -1362,7 +2337,13 @@
     },
     "cn-521": {
       "kind": "column",
-      "url": "https://yjs.gzy.edu.cn/zsgz/bsszs.htm"
+      "url": "https://yjs.gzy.edu.cn/zsgz/bsszs.htm",
+      "related": [
+        {
+          "name": "研究生工作部",
+          "url": "https://yjs.gzy.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-525": {
       "kind": "portal",
@@ -1371,7 +2352,13 @@
     },
     "cn-528": {
       "kind": "admissions",
-      "url": "https://www.sdjzu.edu.cn/yjsc/zsgz.htm"
+      "url": "https://www.sdjzu.edu.cn/yjsc/zsgz.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://www.sdjzu.edu.cn/yjsc/index.htm"
+        }
+      ]
     },
     "cn-53": {
       "kind": "admissions",
@@ -1379,7 +2366,13 @@
     },
     "cn-530": {
       "kind": "column",
-      "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/"
+      "url": "https://yjs.gxmu.edu.cn/zsgz/bsyjszs/",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.gxmu.edu.cn/"
+        }
+      ]
     },
     "cn-531": {
       "kind": "portal",
@@ -1388,11 +2381,18 @@
     },
     "cn-532": {
       "kind": "column",
-      "url": "https://www.guet.edu.cn/yjszs/4229/list.htm"
+      "url": "https://www.guet.edu.cn/yjszs/4229/list.htm",
+      "portal": "https://www.guet.edu.cn/yjszs/main.htm"
     },
     "cn-533": {
       "kind": "column",
-      "url": "https://yjsy.glut.edu.cn/xwgl/bszs.htm"
+      "url": "https://yjsy.glut.edu.cn/xwgl/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.glut.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-535": {
       "kind": "portal",
@@ -1405,43 +2405,93 @@
     },
     "cn-538": {
       "kind": "column",
-      "url": "https://www.glmu.edu.cn/yjszs/bszs.htm"
+      "url": "https://www.glmu.edu.cn/yjszs/bszs.htm",
+      "portal": "https://www.glmu.edu.cn/yjszs/index.htm"
     },
     "cn-54": {
       "kind": "column",
-      "url": "https://yjsy.hbu.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjsy.hbu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.hbu.edu.cn/"
+        }
+      ]
     },
     "cn-540": {
       "kind": "column",
-      "url": "https://yjsh.sdut.edu.cn/5152/list.htm"
+      "url": "https://yjsh.sdut.edu.cn/5152/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsh.sdut.edu.cn/"
+        }
+      ]
     },
     "cn-542": {
       "kind": "column",
-      "url": "https://yjsc.sdau.edu.cn/index/zsgz/bsszs.htm"
+      "url": "https://yjsc.sdau.edu.cn/index/zsgz/bsszs.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://yjsc.sdau.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-543": {
       "kind": "column",
-      "url": "https://yjs.gxmzu.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjs.gxmzu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.gxmzu.edu.cn/"
+        }
+      ]
     },
     "cn-544": {
       "kind": "column",
-      "url": "https://graduate.nxu.edu.cn/zsxx/bsyjs.htm"
+      "url": "https://graduate.nxu.edu.cn/zsxx/bsyjs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://graduate.nxu.edu.cn/"
+        }
+      ]
     },
     "cn-545": {
       "kind": "column",
-      "url": "https://yjsc.nmu.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjsc.nmu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsc.nmu.edu.cn/"
+        }
+      ]
     },
     "cn-546": {
       "kind": "column",
-      "url": "https://www.nxmu.edu.cn/yjsy/zsgz/bsszs.htm"
+      "url": "https://www.nxmu.edu.cn/yjsy/zsgz/bsszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://www.nxmu.edu.cn/yjsy/"
+        }
+      ]
     },
     "cn-547": {
       "kind": "column",
-      "url": "https://yjszs.qlu.edu.cn/bszsjz/list.htm"
+      "url": "https://yjszs.qlu.edu.cn/bszsjz/list.htm",
+      "portal": "https://yjszs.qlu.edu.cn/main.htm"
     },
     "cn-549": {
       "kind": "admissions",
-      "url": "https://graduate.sdca.edu.cn/yjszs/qrzzs.htm"
+      "url": "https://graduate.sdca.edu.cn/yjszs/qrzzs.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://graduate.sdca.edu.cn/"
+        }
+      ]
     },
     "cn-551": {
       "kind": "column",
@@ -1450,7 +2500,13 @@
     },
     "cn-556": {
       "kind": "column",
-      "url": "https://graduate.buct.edu.cn/14027/list.htm"
+      "url": "https://graduate.buct.edu.cn/14027/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://graduate.buct.edu.cn/main.htm"
+        }
+      ]
     },
     "cn-557": {
       "kind": "portal",
@@ -1483,7 +2539,13 @@
     },
     "cn-566": {
       "kind": "column",
-      "url": "https://gs.cufe.edu.cn/zsgz/bszs_sz_.htm"
+      "url": "https://gs.cufe.edu.cn/zsgz/bszs_sz_.htm",
+      "related": [
+        {
+          "name": "研究生工作部",
+          "url": "https://gs.cufe.edu.cn/"
+        }
+      ]
     },
     "cn-567": {
       "kind": "admissions",
@@ -1527,15 +2589,33 @@
     },
     "cn-58": {
       "kind": "column",
-      "url": "https://yjsy.hunnu.edu.cn/zsks/bszk1.htm"
+      "url": "https://yjsy.hunnu.edu.cn/zsks/bszk1.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.hunnu.edu.cn/"
+        }
+      ]
     },
     "cn-581": {
       "kind": "admissions",
-      "url": "https://yjsb.cfau.edu.cn/col41/col460/index.htm"
+      "url": "https://yjsb.cfau.edu.cn/col41/col460/index.htm",
+      "related": [
+        {
+          "name": "研究生部",
+          "url": "https://yjsb.cfau.edu.cn/"
+        }
+      ]
     },
     "cn-584": {
       "kind": "column",
-      "url": "https://yjsh.ccmu.edu.cn/zsgz/bszs/index.htm"
+      "url": "https://yjsh.ccmu.edu.cn/zsgz/bszs/index.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsh.ccmu.edu.cn/"
+        }
+      ]
     },
     "cn-589": {
       "kind": "column",
@@ -1550,11 +2630,23 @@
     },
     "cn-591": {
       "kind": "admissions",
-      "url": "https://gs.ncepu.edu.cn/zsxx/zxxx2/index.htm"
+      "url": "https://gs.ncepu.edu.cn/zsxx/zxxx2/index.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.ncepu.edu.cn/"
+        }
+      ]
     },
     "cn-592": {
       "kind": "column",
-      "url": "https://yjsy.blcu.edu.cn/zsgz1/bszs1/tzgg.htm"
+      "url": "https://yjsy.blcu.edu.cn/zsgz1/bszs1/tzgg.htm",
+      "related": [
+        {
+          "name": "研究生教育",
+          "url": "https://yjsy.blcu.edu.cn/"
+        }
+      ]
     },
     "cn-594": {
       "kind": "column",
@@ -1576,7 +2668,13 @@
     },
     "cn-598": {
       "kind": "column",
-      "url": "https://yanjiusheng.hebau.edu.cn/zsxx/bszs.htm"
+      "url": "https://yanjiusheng.hebau.edu.cn/zsxx/bszs.htm",
+      "related": [
+        {
+          "name": "研究生学院",
+          "url": "https://yanjiusheng.hebau.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-599": {
       "kind": "portal",
@@ -1588,11 +2686,23 @@
     },
     "cn-602": {
       "kind": "column",
-      "url": "https://yanjs.hebeu.edu.cn/zsgz/bszs.htm"
+      "url": "https://yanjs.hebeu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生部",
+          "url": "https://yanjs.hebeu.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-607": {
       "kind": "column",
-      "url": "https://yjs.stdu.edu.cn/enrollment/phd-admission.html"
+      "url": "https://yjs.stdu.edu.cn/enrollment/phd-admission.html",
+      "related": [
+        {
+          "name": "研究生学院",
+          "url": "https://yjs.stdu.edu.cn/"
+        }
+      ]
     },
     "cn-61": {
       "kind": "portal",
@@ -1634,11 +2744,23 @@
     },
     "cn-69": {
       "kind": "column",
-      "url": "https://graduate.ahut.edu.cn/zsnew-list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1133"
+      "url": "https://graduate.ahut.edu.cn/zsnew-list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1133",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://graduate.ahut.edu.cn/"
+        }
+      ]
     },
     "cn-70": {
       "kind": "admissions",
-      "url": "https://yjs.ahau.edu.cn/zsgz.htm"
+      "url": "https://yjs.ahau.edu.cn/zsgz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.ahau.edu.cn/"
+        }
+      ]
     },
     "cn-71": {
       "kind": "portal",
@@ -1649,16 +2771,35 @@
       "url": "https://yjsxy.ahmu.edu.cn/bszs/"
     },
     "cn-73": {
-      "kind": "portal",
-      "url": "https://yz.tongji.edu.cn/"
+      "kind": "column",
+      "url": "https://yz.tongji.edu.cn/zsxw/bszs.htm",
+      "portal": "https://yz.tongji.edu.cn/",
+      "related": [
+        {
+          "name": "博士招生简章",
+          "url": "https://yz.tongji.edu.cn/zsjz/bszsjz.htm"
+        }
+      ]
     },
     "cn-74": {
       "kind": "column",
-      "url": "https://gs.xju.edu.cn/zsxx/bsyjs.htm"
+      "url": "https://gs.xju.edu.cn/zsxx/bsyjs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.xju.edu.cn/"
+        }
+      ]
     },
     "cn-75": {
       "kind": "column",
-      "url": "https://www.shsmu.edu.cn/yjsy/zsgz1/zssy/bszs.htm"
+      "url": "https://www.shsmu.edu.cn/yjsy/zsgz1/zssy/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://www.shsmu.edu.cn/yjsy/index.htm"
+        }
+      ]
     },
     "cn-76": {
       "kind": "column",
@@ -1667,15 +2808,33 @@
     },
     "cn-77": {
       "kind": "column",
-      "url": "https://www.graduate.nuaa.edu.cn/bszs/list.htm"
+      "url": "https://www.graduate.nuaa.edu.cn/bszs/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://www.graduate.nuaa.edu.cn/"
+        }
+      ]
     },
     "cn-78": {
       "kind": "column",
-      "url": "https://gs.tmu.edu.cn/3112/list.htm"
+      "url": "https://gs.tmu.edu.cn/3112/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.tmu.edu.cn/"
+        }
+      ]
     },
     "cn-786": {
       "kind": "column",
-      "url": "https://yjsy.lntu.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjsy.lntu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.lntu.edu.cn/"
+        }
+      ]
     },
     "cn-787": {
       "kind": "column",
@@ -1684,15 +2843,33 @@
     },
     "cn-79": {
       "kind": "column",
-      "url": "https://yjsy.tjnu.edu.cn/zsxx1/bsyjszs.htm"
+      "url": "https://yjsy.tjnu.edu.cn/zsxx1/bsyjszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.tjnu.edu.cn/"
+        }
+      ]
     },
     "cn-80": {
       "kind": "column",
-      "url": "https://yjsb.tiangong.edu.cn/bszs/list.htm"
+      "url": "https://yjsb.tiangong.edu.cn/bszs/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsb.tiangong.edu.cn/"
+        }
+      ]
     },
     "cn-81": {
       "kind": "column",
-      "url": "https://yjs.tjut.edu.cn/xwzx/jwtz.htm"
+      "url": "https://yjs.tjut.edu.cn/xwzx/jwtz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.tjut.edu.cn/"
+        }
+      ]
     },
     "cn-82": {
       "kind": "column",
@@ -1700,23 +2877,48 @@
     },
     "cn-830": {
       "kind": "column",
-      "url": "https://cms.cugb.edu.cn/yjsyzsb/zsxx/bszs/index.shtml"
+      "url": "https://cms.cugb.edu.cn/yjsyzsb/zsxx/bszs/index.shtml",
+      "portal": "https://cms.cugb.edu.cn/yjsyzsb/"
     },
     "cn-831": {
       "kind": "column",
-      "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/index.htm"
+      "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/index.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.ncepu.edu.cn/"
+        }
+      ]
     },
     "cn-832": {
       "kind": "column",
-      "url": "https://grs.cup.edu.cn/D03/index.jhtml"
+      "url": "https://grs.cup.edu.cn/D03/index.jhtml",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grs.cup.edu.cn/"
+        }
+      ]
     },
     "cn-833": {
       "kind": "column",
-      "url": "https://www.htu.edu.cn/yjszsw/bszs/list.htm"
+      "url": "https://www.htu.edu.cn/yjszsw/bszs/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://www.htu.edu.cn/yjsxy/"
+        }
+      ]
     },
     "cn-84": {
       "kind": "column",
-      "url": "https://yjsy.tjufe.edu.cn/zsxx/bsszs.htm"
+      "url": "https://yjsy.tjufe.edu.cn/zsxx/bsszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.tjufe.edu.cn/"
+        }
+      ]
     },
     "cn-86": {
       "kind": "column",
@@ -1730,19 +2932,43 @@
     },
     "cn-87": {
       "kind": "column",
-      "url": "https://grad.tjfsu.edu.cn/zsgz/bszs.htm"
+      "url": "https://grad.tjfsu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grad.tjfsu.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-873": {
       "kind": "column",
-      "url": "https://yjsy.hactcm.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1131"
+      "url": "https://yjsy.hactcm.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1131",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.hactcm.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-875": {
       "kind": "column",
-      "url": "https://yjs.cueb.edu.cn/zsgz/93d7928d389046a1b84d6eae8fdedcbf/index.htm"
+      "url": "https://yjs.cueb.edu.cn/zsgz/93d7928d389046a1b84d6eae8fdedcbf/index.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.cueb.edu.cn/index.htm"
+        }
+      ]
     },
     "cn-879": {
       "kind": "column",
-      "url": "https://yanjiusheng.bistu.edu.cn/zsgl/bsszs/index.html"
+      "url": "https://yanjiusheng.bistu.edu.cn/zsgl/bsszs/index.html",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yanjiusheng.bistu.edu.cn/"
+        }
+      ]
     },
     "cn-88": {
       "kind": "column",
@@ -1750,11 +2976,18 @@
     },
     "cn-89": {
       "kind": "column",
-      "url": "https://yjsy.tjutcm.edu.cn/zsgz/bszsks.htm"
+      "url": "https://yjsy.tjutcm.edu.cn/zsgz/bszsks.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.tjutcm.edu.cn/"
+        }
+      ]
     },
     "cn-90": {
-      "kind": "portal",
-      "url": "https://yzb.tute.edu.cn/"
+      "kind": "column",
+      "url": "https://yzb.tute.edu.cn/bszs.htm",
+      "portal": "https://yzb.tute.edu.cn/"
     },
     "cn-919": {
       "kind": "graduate",
@@ -1762,7 +2995,13 @@
     },
     "cn-92": {
       "kind": "column",
-      "url": "https://yjsb.tjus.edu.cn/list2.jsp?urltype=tree.TreeTempUrl&wbtreeid=1005"
+      "url": "https://yjsb.tjus.edu.cn/list2.jsp?urltype=tree.TreeTempUrl&wbtreeid=1005",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://yjsb.tjus.edu.cn/"
+        }
+      ]
     },
     "cn-92002": {
       "kind": "portal",
@@ -1770,7 +3009,13 @@
     },
     "cn-92027": {
       "kind": "admissions",
-      "url": "https://www.fmmu.edu.cn/yjsy/zsjy/zsjz.htm"
+      "url": "https://www.fmmu.edu.cn/yjsy/zsjy/zsjz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://www.fmmu.edu.cn/yjsy/index.htm"
+        }
+      ]
     },
     "cn-934": {
       "kind": "column",
@@ -1779,19 +3024,38 @@
     },
     "cn-935": {
       "kind": "column",
-      "url": "https://gs.gzu.edu.cn/bszs/list.htm"
+      "url": "https://gs.gzu.edu.cn/bszs/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.gzu.edu.cn/main.htm"
+        }
+      ]
     },
     "cn-936": {
       "kind": "admissions",
-      "url": "https://ao.smmu.edu.cn/yjszs/list.htm"
+      "url": "https://ao.smmu.edu.cn/yjszs/list.htm",
+      "related": [
+        {
+          "name": "招生信息网",
+          "url": "https://ao.smmu.edu.cn/"
+        }
+      ]
     },
     "cn-96": {
       "kind": "column",
-      "url": "https://yjsc.gxu.edu.cn/zsgz/bszs.htm"
+      "url": "https://yjsc.gxu.edu.cn/zsgz/bszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsc.gxu.edu.cn/"
+        }
+      ]
     },
     "cn-960": {
       "kind": "column",
-      "url": "https://portal.smu.edu.cn/yzw/bszs.htm"
+      "url": "https://portal.smu.edu.cn/yzw/bszs.htm",
+      "portal": "https://portal.smu.edu.cn/yzw/index.htm"
     },
     "cn-97": {
       "kind": "portal",
@@ -1808,7 +3072,13 @@
     },
     "degree-10015": {
       "kind": "column",
-      "url": "https://gs.bigc.edu.cn/yjszs/bszs/index.htm"
+      "url": "https://gs.bigc.edu.cn/yjszs/bszs/index.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.bigc.edu.cn/"
+        }
+      ]
     },
     "degree-10082": {
       "kind": "graduate",
@@ -1817,7 +3087,13 @@
     },
     "degree-10279": {
       "kind": "column",
-      "url": "https://zs.sta.edu.cn/bsyjszs/list.htm"
+      "url": "https://zs.sta.edu.cn/bsyjszs/list.htm",
+      "related": [
+        {
+          "name": "招生信息网",
+          "url": "https://zs.sta.edu.cn/"
+        }
+      ]
     },
     "degree-10340": {
       "kind": "column",
@@ -1840,7 +3116,13 @@
     },
     "degree-10418": {
       "kind": "admissions",
-      "url": "https://yjs.gnnu.edu.cn/zsgz/zsdt.htm"
+      "url": "https://yjs.gnnu.edu.cn/zsgz/zsdt.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjs.gnnu.edu.cn/"
+        }
+      ]
     },
     "degree-10438": {
       "kind": "column",
@@ -1853,11 +3135,23 @@
     },
     "degree-10603": {
       "kind": "admissions",
-      "url": "https://yjsxy.nnnu.edu.cn/yjszs.htm"
+      "url": "https://yjsxy.nnnu.edu.cn/yjszs.htm",
+      "related": [
+        {
+          "name": "研究生工作部",
+          "url": "https://yjsxy.nnnu.edu.cn/"
+        }
+      ]
     },
     "degree-10671": {
       "kind": "admissions",
-      "url": "https://yjsy.gufe.edu.cn/zsgz.htm"
+      "url": "https://yjsy.gufe.edu.cn/zsgz.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.gufe.edu.cn/"
+        }
+      ]
     },
     "degree-10693": {
       "kind": "graduate",
@@ -1865,19 +3159,43 @@
     },
     "degree-10696": {
       "kind": "admissions",
-      "url": "https://yjsb.ttmc.edu.cn/zsxx.htm"
+      "url": "https://yjsb.ttmc.edu.cn/zsxx.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://yjsb.ttmc.edu.cn/"
+        }
+      ]
     },
     "degree-10763": {
       "kind": "column",
-      "url": "https://yjsc.ksu.edu.cn/zsxx/bsyjs.htm"
+      "url": "https://yjsc.ksu.edu.cn/zsxx/bsyjs.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://yjsc.ksu.edu.cn/"
+        }
+      ]
     },
     "degree-11066": {
       "kind": "column",
-      "url": "https://yjs.ytu.edu.cn/zsgz/bskl.htm"
+      "url": "https://yjs.ytu.edu.cn/zsgz/bskl.htm",
+      "related": [
+        {
+          "name": "研究生处",
+          "url": "https://yjs.ytu.edu.cn/index.htm"
+        }
+      ]
     },
     "degree-11287": {
       "kind": "column",
-      "url": "https://gs.nau.edu.cn/bszstz/list.htm"
+      "url": "https://gs.nau.edu.cn/bszstz/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.nau.edu.cn/"
+        }
+      ]
     },
     "degree-11406": {
       "kind": "graduate",
@@ -1886,7 +3204,13 @@
     },
     "degree-11535": {
       "kind": "column",
-      "url": "https://yjsy.hut.edu.cn/zsxx/bsszs.htm"
+      "url": "https://yjsy.hut.edu.cn/zsxx/bsszs.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://yjsy.hut.edu.cn/index.htm"
+        }
+      ]
     },
     "degree-11625": {
       "kind": "admissions",
@@ -1899,11 +3223,27 @@
     },
     "degree-11799": {
       "kind": "admissions",
-      "url": "https://grs.ctbu.edu.cn/zsgl.htm"
+      "url": "https://grs.ctbu.edu.cn/zsgl.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://grs.ctbu.edu.cn/index.htm"
+        }
+      ]
     },
     "degree-11835": {
-      "kind": "admissions",
-      "url": "https://www.shupl.edu.cn/yjsc/2127/list.htm"
+      "kind": "column",
+      "url": "https://www.shupl.edu.cn/yjsc/2147/list.htm",
+      "related": [
+        {
+          "name": "研究生招生",
+          "url": "https://www.shupl.edu.cn/yjsc/2127/list.htm"
+        },
+        {
+          "name": "研究生处",
+          "url": "https://www.shupl.edu.cn/yjsc/"
+        }
+      ]
     },
     "degree-14560": {
       "kind": "admissions",
@@ -1930,6 +3270,10 @@
         {
           "name": "招生简章（含审计博士）",
           "url": "https://mpacc.xnai.edu.cn/zslq/zsjz.htm"
+        },
+        {
+          "name": "研究生教育",
+          "url": "https://mpacc.xnai.edu.cn/index.htm"
         }
       ]
     },
@@ -1942,16 +3286,18 @@
       "url": "https://yjsb.icafs.cn/"
     },
     "degree-82301": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367900.dhtml"
+      "kind": "graduate",
+      "url": "http://gs.iwhr.com/skyyjsy/index.htm",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367900.dhtml"
     },
     "degree-82302": {
       "kind": "platform",
       "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367901.dhtml"
     },
     "degree-82305": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368351.dhtml"
+      "kind": "guide",
+      "url": "http://www.crsri.cn/Postgradedu/article/14780",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368351.dhtml"
     },
     "degree-82306": {
       "kind": "guide",
@@ -1962,36 +3308,53 @@
       "url": "https://www.cabrcc.com.cn/zgjyy/rlzy/yjsjy/zsxx/bszs/A019005002005002Gone1.html"
     },
     "degree-82501": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367906.dhtml"
+      "kind": "graduate",
+      "url": "https://edu.cags.ac.cn/",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367906.dhtml"
     },
     "degree-82601": {
-      "kind": "admissions",
-      "url": "https://www.cisri.com.cn/rlzy/yjs/zsxx/jzml.htm"
+      "kind": "column",
+      "url": "https://www.cisri.com.cn/rlzy/yjs/zsxx/bszs.htm",
+      "related": [
+        {
+          "name": "研究生招生",
+          "url": "https://www.cisri.com.cn/rlzy/yjs/zsxx/jzml.htm"
+        }
+      ]
     },
     "degree-82701": {
       "kind": "column",
-      "url": "https://yjsjy.cam.com.cn/YJSY/channels/1867.html"
+      "url": "https://yjsjy.cam.com.cn/YJSY/channels/1867.html",
+      "related": [
+        {
+          "name": "研究生教育",
+          "url": "https://yjsjy.cam.com.cn/YJSY/index.html"
+        }
+      ]
     },
     "degree-82715": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367913.dhtml"
+      "kind": "graduate",
+      "url": "http://grs.caams.org.cn/",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367913.dhtml"
     },
     "degree-82801": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367850.dhtml"
+      "kind": "graduate",
+      "url": "https://www.ciae.ac.cn/zh401/rlzy31/yjsjy0/1265630/1265647/index.html",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367850.dhtml"
     },
     "degree-82802": {
       "kind": "platform",
       "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368464.dhtml"
     },
     "degree-82806": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367857.dhtml"
+      "kind": "graduate",
+      "url": "https://www.briug.cn/bjdz/rlzy/yjsjy84/index.html",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367857.dhtml"
     },
     "degree-82809": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368478.dhtml"
+      "kind": "graduate",
+      "url": "https://www.swip.ac.cn/swip/rcpy95/ggxx/index.html",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368478.dhtml"
     },
     "degree-82817": {
       "kind": "column",
@@ -2003,8 +3366,9 @@
       "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-679452.dhtml"
     },
     "degree-83000": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-683178.dhtml"
+      "kind": "graduate",
+      "url": "https://www.yjsy.cetc.com.cn/dkdx/yjsjypy/index.html",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-683178.dhtml"
     },
     "degree-83001": {
       "kind": "graduate",
@@ -2051,16 +3415,24 @@
       "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-788359951.dhtml"
     },
     "degree-83401": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367781.dhtml"
+      "kind": "graduate",
+      "url": "http://riped.cnpc.com.cn/yjs/",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367781.dhtml"
     },
     "degree-83801": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367787.dhtml"
+      "kind": "graduate",
+      "url": "https://www.morpogs.com/",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367787.dhtml"
     },
     "degree-84201": {
       "kind": "column",
-      "url": "https://www.gscaa.cn/boshi_list.html"
+      "url": "https://www.gscaa.cn/boshi_list.html",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://www.gscaa.cn/"
+        }
+      ]
     },
     "degree-84501": {
       "kind": "column",
@@ -2080,7 +3452,13 @@
     },
     "degree-85101": {
       "kind": "column",
-      "url": "https://graduate.camscma.cn/lists/20.html"
+      "url": "https://graduate.camscma.cn/lists/20.html",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://graduate.camscma.cn/"
+        }
+      ]
     },
     "degree-85401": {
       "kind": "column",
@@ -2111,12 +3489,19 @@
       "url": "https://www.grinm.com/yyjt/yjsjy/zsxx/jzml/A007007004001Gone1.html"
     },
     "degree-87112": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367854.dhtml"
+      "kind": "graduate",
+      "url": "https://www.bjxkyy.cn/Html/News/Columns/54/Index.html",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367854.dhtml"
     },
     "degree-87903": {
       "kind": "column",
-      "url": "https://gs.sass.org.cn/1794/list.htm"
+      "url": "https://gs.sass.org.cn/1794/list.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.sass.org.cn/"
+        }
+      ]
     },
     "degree-88911": {
       "kind": "admissions",
@@ -2140,7 +3525,13 @@
     },
     "degree-92011": {
       "kind": "column",
-      "url": "https://zs.tmmu.edu.cn/zsjy/ziye.aspx?id=21&master=y"
+      "url": "https://zs.tmmu.edu.cn/zsjy/ziye.aspx?id=21&master=y",
+      "related": [
+        {
+          "name": "招生信息网",
+          "url": "https://zs.tmmu.edu.cn/zsjy/default.aspx"
+        }
+      ]
     },
     "degree-92012": {
       "kind": "platform",
@@ -2180,7 +3571,13 @@
     },
     "degree-92031": {
       "kind": "admissions",
-      "url": "https://www.epgc.mil.cn/catalog-90.shtml"
+      "url": "https://www.epgc.mil.cn/catalog-90.shtml",
+      "related": [
+        {
+          "name": "招生信息网",
+          "url": "https://www.epgc.mil.cn/"
+        }
+      ]
     },
     "degree-92033": {
       "kind": "platform",
@@ -2212,7 +3609,13 @@
     },
     "degree-caas": {
       "kind": "column",
-      "url": "https://gs.caas.cn/zsgz/bszs/index.htm"
+      "url": "https://gs.caas.cn/zsgz/bszs/index.htm",
+      "related": [
+        {
+          "name": "研究生院",
+          "url": "https://gs.caas.cn/"
+        }
+      ]
     },
     "degree-cacms": {
       "kind": "guide",
@@ -2220,7 +3623,8 @@
     },
     "degree-caf": {
       "kind": "column",
-      "url": "https://yjs.caf.ac.cn/yjszs/bszs.htm"
+      "url": "https://yjs.caf.ac.cn/yjszs/bszs.htm",
+      "portal": "https://yjs.caf.ac.cn/yjszs.htm"
     },
     "degree-craes": {
       "kind": "admissions",

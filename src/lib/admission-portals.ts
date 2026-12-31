@@ -31,6 +31,6 @@ export function entryNote(entry: SchoolPortal): string | undefined {
     return '研招网单位页供查询招生单位信息，博士招生安排以该单位当年公布的通知为准。';
   }
   if (entry.url.startsWith('http:')) {
-    return '校方公布的链接使用 HTTP，仅供查阅。请勿在该页面填写个人信息。';
+    return '该入口使用 HTTP，仅供查阅。请勿在该页面填写个人信息。可在下方招生资料中查看研招网单位页。';
   }
 }
