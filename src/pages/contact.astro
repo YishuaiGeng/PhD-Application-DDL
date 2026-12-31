@@ -1,8 +1,9 @@
 ---
 import { ConsultationContent } from '@/components/app/consultation';
+import { coachingTitle } from '@/data/site';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 ---
-<BaseLayout title="预约辅导" description="专业团队 · 全程陪跑。预约申博辅导，涵盖选校定位、联系导师、研究计划和面试准备。">
+<BaseLayout title="预约辅导" description={`${coachingTitle}。预约申博辅导，涵盖选校定位、联系导师、研究计划和面试准备。`}>
   <section class="mx-auto flex w-full max-w-md flex-col items-center gap-5 rounded-3xl border border-border-button-default bg-background-primary-default px-6 py-8 text-center">
     <h1 class="text-title-1-semibold text-text-primary">预约辅导</h1>
     <ConsultationContent />

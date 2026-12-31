@@ -13,6 +13,8 @@ export const SITE = {
 
 export type NavKey = (typeof SITE.nav)[number]['key'];
 
+export const coachingTitle = '一对一辅导 · 全程陪跑';
+
 /** 仅填写可公开的累计学生人数。全平台口径单独标注，未确认时展示服务形式。 */
 export const coaching: {
   served?: { students: number; scope: '申博辅导' | '数智升学全平台'; lowerBound?: boolean };
