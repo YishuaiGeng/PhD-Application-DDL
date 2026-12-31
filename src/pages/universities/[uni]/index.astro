@@ -1,5 +1,6 @@
 ---
 import { RiArrowDownSLine, RiExternalLinkLine } from '@remixicon/react';
+import { AdmissionDocuments } from '@/components/app/admission-documents';
 import { FollowButton } from '@/components/app/follow-button';
 import { SchoolBadges } from '@/components/app/school-badges';
 import { SchoolDeadlines } from '@/components/app/school-deadlines';
@@ -7,14 +8,17 @@ import { SchoolLogo } from '@/components/app/school-logo';
 import { ButtonLink } from '@/components/base/buttons/button';
 import WindowList from '@/components/WindowList.astro';
 import { admissionsOf, catalogOf, reviewFormats, reviewWindows } from '@/data/admissions';
+import portals from '@/data/admission-portals.json';
 import { currentDeadlinesOf, deadlineSchools } from '@/data/deadlines';
-import { catalogOfCollege } from '@/data/major-index';
+import { catalogOfCollege, catalogsOfSchool } from '@/data/major-index';
 import { catalog } from '@/data/major-catalog';
 import { universities } from '@/data/universities';
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import { admissionDocuments } from '@/lib/admission-documents';
 import { buildNow } from '@/lib/clock';
 import type { University } from '@/lib/types';
 import { withBase } from '@/lib/url';
+import { cx } from '@/utils/cx';
 
 export function getStaticPaths() {
   return universities.map((u) => ({ params: { uni: u.slug }, props: { u } }));
@@ -24,6 +28,18 @@ const { u } = Astro.props as { u: University };
 const school = deadlineSchools.find(({ slug }) => slug === u.slug)!;
 const majors = catalog.filter(({ schools }) => schools.some(({ slug }) => slug === u.slug)).map(({ entry }) => entry);
 const admissions = admissionsOf(u.slug);
+interface SchoolPortal {
+  url: string;
+  kind: string;
+  portal?: string;
+  departmentPages?: { name: string; url: string }[];
+}
+const entry = (portals.schools as Record<string, SchoolPortal | undefined>)[u.slug];
+const related = [
+  ...(entry?.portal ? [{ name: '学校研招网', url: entry.portal }] : []),
+  ...(entry?.departmentPages ?? []),
+];
+const documents = admissionDocuments(admissions, catalogsOfSchool(u.slug));
 const historical = catalogOf(u.slug);
 const departments = (admissions?.departments ?? []).map((department, index) => ({
   ...department,
@@ -56,9 +72,30 @@ const heading = 'px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6'
     <div class="flex flex-wrap gap-2">
       <FollowButton client:load slug={u.slug} name={u.name} />
       {u.officialUrl && <ButtonLink href={u.officialUrl} variant="secondary" trailingIcon={RiExternalLinkLine}>院校网站</ButtonLink>}
-      {u.doctoralCatalogUrl && <ButtonLink href={u.doctoralCatalogUrl} variant="secondary" trailingIcon={RiExternalLinkLine}>研招网目录</ButtonLink>}
+      {entry && <ButtonLink href={entry.url} variant="secondary" trailingIcon={RiExternalLinkLine}>{entry.kind === 'column' ? '博士招生栏目' : '学校研招网'}</ButtonLink>}
+      {u.doctoralCatalogUrl && <ButtonLink href={u.doctoralCatalogUrl} variant="secondary" trailingIcon={RiExternalLinkLine}>研招网{historical ? ` ${historical.year} ` : ''}目录</ButtonLink>}
     </div>
   </header>
+
+  <details id="admission-documents" class={cx(panel, 'group/documents scroll-mt-32 px-4 sm:px-6 lg:scroll-mt-20')}>
+    <summary class="flex cursor-pointer items-center gap-2 py-4 text-title-3-semibold text-text-primary outline-none focus-visible:ring-2 focus-visible:ring-border-focus-ring">
+      {u.year} 级招生资料
+      <span class="text-body-2-regular text-text-secondary tabular-nums">{documents.length ? `${documents.length} 个链接` : '待收录'}</span>
+      <RiArrowDownSLine className="ms-auto size-5 shrink-0 text-foreground-icon-secondary transition-transform duration-150 group-open/documents:rotate-180" aria-hidden="true" />
+    </summary>
+    {related.length > 0 && (
+      <nav aria-label="招生相关入口" class="flex flex-wrap gap-x-4 gap-y-2 pb-3 text-body-2-medium">
+        {related.map(({ name, url }) => (
+          <a href={url} target="_blank" rel="noopener noreferrer" class="rounded-md text-link outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring">
+            {name}<RiExternalLinkLine aria-hidden="true" className="ms-1 inline size-3.5" />
+          </a>
+        ))}
+      </nav>
+    )}
+    {documents.length
+      ? <AdmissionDocuments client:load data={JSON.stringify(documents)} />
+      : <p class="pb-4 text-body-regular text-text-secondary">本站暂未收录该单位 {u.year} 级招生资料，请向招生单位核实。</p>}
+  </details>
 
   {u.sources && (
     <section id="basis-heading" aria-labelledby="basis-title" class={panel}>
