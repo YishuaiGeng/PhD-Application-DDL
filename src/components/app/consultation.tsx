@@ -32,6 +32,9 @@ export function ConsultationContent({ topic }: { topic?: string }) {
         <p className="text-caption-1-regular text-balance text-text-secondary">个人微信 · 长按识别或保存后从相册扫码</p>
       </div>
       <ButtonLink href={qr} download="申博助理-微信二维码.png" leadingIcon={RiDownloadLine} className="w-54 max-w-full">保存二维码</ButtonLink>
+      <p className="w-full border-t border-separator-border pt-3 text-caption-1-regular text-balance text-text-secondary sm:pt-4">
+        数智升学团队提供专业辅导，不影响本站招生信息和排序。
+      </p>
     </div>
   );
 }
