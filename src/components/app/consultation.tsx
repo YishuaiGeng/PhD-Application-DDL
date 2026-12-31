@@ -54,7 +54,7 @@ export function ConsultationButton({ topic }: { topic?: string }) {
             'xl:fixed xl:end-2 xl:top-1/2 xl:size-15.5 xl:-translate-y-1/2 xl:flex-col xl:gap-0 xl:overflow-visible xl:p-0 xl:pb-1 min-[84rem]:pb-3',
             'xl:shadow-md xl:ring-2 xl:ring-accent-400/20 xl:hover:shadow-lg xl:hover:ring-accent-400/35',
             'xl:max-[89rem]:[&>svg]:hidden min-[89rem]:[&>svg]:size-4',
-            'min-[84rem]:end-2.5 min-[84rem]:size-20 min-[89rem]:end-3 min-[89rem]:size-24 2xl:end-6 2xl:size-26 min-[100rem]:end-10',
+            'min-[84rem]:size-20 min-[89rem]:size-24 2xl:size-26 2xl:end-2.5 min-[114rem]:end-10',
           )}
         >
           <span aria-hidden="true" className="hidden flex-col items-center xl:flex">

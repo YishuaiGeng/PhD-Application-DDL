@@ -25,10 +25,11 @@
   }
 }
 
-/* 页头、正文、页脚共用边界。桌面端新增宽度由正文和两侧平分，给右侧辅导按钮留出空间。 */
+/* 页头、正文、页脚等宽。为悬浮按钮预留对称空间，按钮增幅变小时让正文多分到一些宽度。 */
 @utility page-frame {
   @apply mx-auto w-full px-4 sm:px-6;
-  max-inline-size: clamp(var(--container-6xl), calc(50% + --spacing(130)), var(--container-7xl));
+  --side-room: clamp(0px, min(25vw - --spacing(66), 12.5vw - --spacing(22.5)), --spacing(25));
+  max-inline-size: clamp(var(--container-6xl), 100% - 2 * var(--side-room), var(--breakpoint-2xl));
 }
 
 /* 静态页面里的正文链接 */

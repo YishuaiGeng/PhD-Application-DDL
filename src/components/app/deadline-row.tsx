@@ -77,8 +77,8 @@ export function exportItem(item: DeadlineItem, school: DeadlineSchool) {
 }
 
 const GRID = 'grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 gap-y-2 px-3 sm:gap-x-4 sm:px-6 lg:gap-x-6';
-export const ROW_GRID = cx(GRID, 'lg:grid-cols-[minmax(0,15rem)_minmax(0,1fr)_8.5rem_9.5rem_4.5rem]');
-const SCHOOL_ROW_GRID = cx(GRID, 'lg:grid-cols-[minmax(0,1fr)_8.5rem_9.5rem_2.5rem]');
+export const ROW_GRID = cx(GRID, 'lg:grid-cols-[max(15rem,21%)_minmax(0,1fr)_max(8.5rem,11.5%)_max(9.5rem,13%)_4.5rem]');
+const SCHOOL_ROW_GRID = cx(GRID, 'lg:grid-cols-[minmax(0,1fr)_max(8.5rem,11.5%)_max(9.5rem,13%)_2.5rem]');
 
 interface RowProps {
   item: DeadlineItem;

@@ -34,7 +34,7 @@ const PANEL_DEFAULTS = { ...SCHOOL_FILTER_DEFAULTS, city: 'all', status: 'all', 
 const DEFAULTS = { ...PANEL_DEFAULTS, q: '', subjects: '', board: DEFAULT_BOARD, ranked: '', followed: '' };
 const STATUSES = [['all', '不限'], ['open', '报名中'], ['upcoming', '尚未开始'], ['closed', '已截止'], ['pending', '日期待收录']] as const;
 const REVIEWS = [['all', '不限'], ['笔试', '有笔试记录'], ['面试', '有面试记录'], ['pending', '考核待核实']] as const;
-const GRID = 'lg:grid lg:grid-cols-[minmax(0,13rem)_7rem_9.5rem_minmax(0,1fr)_6.5rem] lg:items-center lg:gap-x-5';
+const GRID = 'lg:grid lg:grid-cols-[max(13rem,18%)_max(7rem,10%)_max(9.5rem,13%)_minmax(0,1fr)_6.5rem] lg:items-center lg:gap-x-5';
 
 function registrationOf({ registrations }: SchoolRecord, now: number): { state: string; text: string; color: ChipColor; detail?: { label: string; until: string; sourceUrl?: string } } {
   const registration = selectRegistration(registrations, now);
