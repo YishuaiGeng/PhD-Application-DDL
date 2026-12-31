@@ -16,12 +16,8 @@ const entries = directoryEntries(buildNow).filter(({ typeLabel }) => {
   return ['新型大学', '新型学院', '合作办学高校'].includes(typeLabel);
 });
 ---
-<BaseLayout title={titles[section]} active="institutes" description="查找博士招生院所、实验室、新型学院、新型大学及合作办学高校的招生渠道和时间">
-  <header class="flex flex-col gap-2">
-    <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">博士培养单位</h1>
-    <p class="text-body-regular text-text-secondary">查找实验室、研究院所、新型高校和学院。部分单位通过合作高校录取，报考渠道和学位授予方见各单位说明。</p>
-  </header>
+<BaseLayout title={titles[section]} active="institutes" directory description="查找博士招生院所、实验室、新型学院、新型大学及合作办学高校的招生渠道和时间">
   <InstituteNav section={section} />
   <InstituteList client:load entries={entries} units={trainingUnits.map(({ name, parent, system }) => [name, parent, system].join(' '))} initialNow={buildNow} />
-  <p class="text-body-2-regular text-text-secondary">名单按公开资料持续补充。校内实验室沿用所属院校的校徽。部分单位也在院校库或院系检索中列出，请勿将各页数量相加。</p>
+  <p class="text-body-2-regular text-text-secondary">部分单位通过合作高校录取，报考渠道和学位授予方见单位详情。校内实验室沿用所属院校的校徽。名单与院校库、院系检索有重合，请勿将各页数量相加。</p>
 </BaseLayout>

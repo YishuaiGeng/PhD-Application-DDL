@@ -5,7 +5,7 @@ import { Pagination } from '@/components/base/pagination/pagination';
 import { SearchField } from '@/components/base/search-field/search-field';
 import type { TrainingUnit } from '@/data/training-units';
 import { useUrlFilters } from '@/hooks/use-url-filters';
-import { formatRange } from '@/lib/deadline';
+import { countSelectedFilters, formatRange } from '@/lib/deadline';
 import { compareBatches } from '@/lib/institute';
 import { useNow } from '@/hooks/use-now';
 import { useResultList } from '@/hooks/use-result-list';
@@ -13,10 +13,11 @@ import { withBase } from '@/lib/url';
 import { schoolQuery } from '@/lib/school-query';
 import { cx } from '@/utils/cx';
 import { Providers } from './providers';
-import { FilterRow } from './school-filters';
+import { FilterBar, FilterRow } from './school-filters';
 import { outlinedField, panel, quietButton, resultTarget } from './styles';
 
-const defaults = { q: '', system: 'all' };
+const PANEL_DEFAULTS = { system: 'all' };
+const defaults = { ...PANEL_DEFAULTS, q: '' };
 const size = 20;
 
 export function TrainingUnits({ units, initialNow }: { units: TrainingUnit[]; initialNow: number }) {
@@ -34,11 +35,17 @@ export function TrainingUnits({ units, initialNow }: { units: TrainingUnit[]; in
   const current = Math.min(pages, page);
   return (
     <Providers>
-      <section aria-label="培养单位筛选" className="flex flex-col gap-3">
-        <SearchField aria-label="搜索培养单位" placeholder="搜实验室、研究所、所属高校或专业代码" shape="rounded"
-          value={filters.q} onSubmit={showResults} onChange={(q) => { set({ q }); setPage(1); }} className={cx(outlinedField, 'w-full')} />
-        <FilterRow label="单位归属" multiple options={[...new Set(units.map((item) => item.system))]}
-          value={filters.system} onChange={(system) => { set({ system }); setPage(1); }} />
+      <section aria-label="培养单位筛选">
+        <FilterBar
+          count={countSelectedFilters(filters, PANEL_DEFAULTS)} onClear={() => { set(PANEL_DEFAULTS); setPage(1); }}
+          search={
+            <SearchField aria-label="搜索院系、学校或专业代码" placeholder="院系、学校或专业" shape="rounded"
+              value={filters.q} onSubmit={showResults} onChange={(q) => { set({ q }); setPage(1); }} className={cx(outlinedField, 'min-w-0 flex-1')} />
+          }
+        >
+          <FilterRow label="单位归属" multiple options={[...new Set(units.map((item) => item.system))]}
+            value={filters.system} onChange={(system) => { set({ system }); setPage(1); }} />
+        </FilterBar>
       </section>
       <section ref={listRef} tabIndex={-1} aria-label="培养单位列表" className={cx(panel, resultTarget)}>
         <header className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 sm:px-6">

@@ -55,9 +55,9 @@ interface SchoolFilterRowsProps {
   onChange: (patch: Partial<Omit<SchoolFilters, 'rank'>>) => void;
 }
 
-interface SchoolFilterBarProps extends SchoolFilterRowsProps {
+interface FilterBarProps {
   search: ReactNode;
-  actions: ReactNode;
+  actions?: ReactNode;
   suggestion?: ReactNode;
   children: ReactNode;
   count: number;
@@ -65,7 +65,7 @@ interface SchoolFilterBarProps extends SchoolFilterRowsProps {
 }
 
 /** 面板开合只影响显示，已选条件和分享链接由所在页面维护。 */
-export function SchoolFilterBar({ search, actions, suggestion, children, count, onClear, ...rows }: SchoolFilterBarProps) {
+export function FilterBar({ search, actions, suggestion, children, count, onClear }: FilterBarProps) {
   const [expanded, setExpanded] = useState(false);
   const id = useId();
   const toolbar = useRef<HTMLDivElement>(null);
@@ -99,7 +99,6 @@ export function SchoolFilterBar({ search, actions, suggestion, children, count, 
       {expanded && (
         <div id={id} className="flex flex-col gap-4 rounded-3xl border border-border-button-default bg-background-primary-default p-3 sm:p-4">
           {children}
-          <SchoolFilterRows {...rows} />
           <div className="flex items-center justify-end gap-2 border-t border-separator-border pt-3">
             <Button variant="ghost" size="small" className={cx(quietButton, 'disabled:bg-transparent disabled:text-text-tertiary')} onClick={onClear} disabled={!count}>清空条件</Button>
             <Button variant="secondary" size="small" trailingIcon={RiArrowUpSLine} onClick={collapse}>收起筛选</Button>
@@ -107,6 +106,15 @@ export function SchoolFilterBar({ search, actions, suggestion, children, count, 
         </div>
       )}
     </div>
+  );
+}
+
+export function SchoolFilterBar({ children, regions, filters, tagFilters, onChange, ...bar }: FilterBarProps & SchoolFilterRowsProps) {
+  return (
+    <FilterBar {...bar}>
+      {children}
+      <SchoolFilterRows regions={regions} filters={filters} tagFilters={tagFilters} onChange={onChange} />
+    </FilterBar>
   );
 }
 

@@ -14,8 +14,10 @@ interface Props {
   active?: NavKey;
   description?: string;
   consultation?: boolean;
+  /** 列表页由导航标识栏目，一级标题留给读屏软件。 */
+  directory?: boolean;
 }
-const { title, active, description = SITE.tagline, consultation = Boolean(active) } = Astro.props;
+const { title, active, directory = false, description = SITE.tagline, consultation = Boolean(active) } = Astro.props;
 ---
 <!doctype html>
 <html lang="zh-CN" dir="ltr" data-now={fixedNow}>
@@ -58,8 +60,9 @@ const { title, active, description = SITE.tagline, consultation = Boolean(active
     </header>
     <main id="main-content" class={cx(
       'mx-auto flex w-full max-w-6xl flex-1 flex-col gap-5 px-4 pb-8 sm:gap-6 sm:px-6 sm:pb-12',
-      active === 'deadlines' ? 'pt-4 sm:pt-6' : 'pt-8 sm:pt-12',
+      directory ? 'pt-4 sm:pt-6' : 'pt-8 sm:pt-12',
     )}>
+      {directory && <h1 class="sr-only">{title}</h1>}
       <slot />
     </main>
     <footer class="border-t border-separator-border">

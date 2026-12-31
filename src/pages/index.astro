@@ -11,7 +11,6 @@ const items = currentDeadlines(buildNow);
 const listed = new Set(items.map(({ school }) => school));
 const data = JSON.stringify({ items, schools: [...deadlineSchools, ...instituteSchools].filter(({ slug }) => listed.has(slug)) });
 ---
-<BaseLayout title={`${SITE.year} 年博士招生截止日期`} active="deadlines">
-  <h1 class="sr-only">{SITE.year} 年博士招生截止日期</h1>
+<BaseLayout title={`${SITE.year} 年博士招生截止日期`} active="deadlines" directory>
   <DeadlineBoard client:load data={data} regions={schoolRegions} moreTags={moreTagGroups} subjects={subjectOptions} institutes={instituteEntries(buildNow)} initialNow={buildNow} />
 </BaseLayout>

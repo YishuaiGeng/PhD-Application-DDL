@@ -9,11 +9,10 @@ import { withBase } from '@/lib/url';
 
 const schools = schoolRecords(buildNow);
 ---
-<BaseLayout title="博士招生院校库" active="overview">
-  <header class="flex flex-col gap-2">
-    <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">院校库</h1>
-    <p class="text-body-regular text-text-secondary">收录 {schools.length} 条院校、校区与科研院所记录。学科参考学位授权名单、往年目录及当年招生简章。合作办学项目的学位授予方见详情。</p>
-    <p class="text-body-2-regular text-text-secondary">有博士授权记录的单位未必当年招生。也可按<a class="text-link" href={withBase('/institutes/labs/')}>实验室</a>、<a class="text-link" href={withBase('/institutes/research/')}>研究院所</a>或<a class="text-link" href={withBase('/institutes/academies/')}>新型高校与学院</a>查找。</p>
-  </header>
+<BaseLayout title="博士招生院校库" active="overview" directory description="按地区、院校层次和专业查找博士招生院校、校区与科研院所，查看报名时间和招生简章。">
   <SchoolBrowser client:load data={JSON.stringify(schools)} regions={schoolRegions} subjects={subjectOptions} boards={[...rankingBoards]} moreTags={moreTagGroups} initialNow={buildNow} />
+  <div class="flex flex-col gap-1 text-body-2-regular text-text-secondary">
+    <p>院校库含独立列出的校区和科研院所。学科信息参考学位授权名单、往年目录及当年招生简章。获博士学位授权的单位未必当年招生，合作办学项目的学位授予方见院校详情。</p>
+    <p>也可按<a class="text-link" href={withBase('/institutes/labs/')}>实验室</a>、<a class="text-link" href={withBase('/institutes/research/')}>研究院所</a>或<a class="text-link" href={withBase('/institutes/academies/')}>高校与学院</a>查找。</p>
+  </div>
 </BaseLayout>

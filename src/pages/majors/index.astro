@@ -7,11 +7,7 @@ import { buildNow } from '@/lib/clock';
 const entries = catalog.map(({ entry }) => entry);
 const groups = [...new Set(entries.map(({ group }) => group))];
 ---
-<BaseLayout active="majors" title="博士专业库" description="按学科门类、专业名称、代码或研究方向查找博士招生院校、学院和报名时间。">
-  <header class="flex flex-col gap-2">
-    <h1 class="text-title-1-semibold text-text-primary sm:text-display-4-semibold">博士专业库</h1>
-    <p class="text-body-regular text-text-secondary">{groups.length} 个门类，{entries.length} 个学科、专业学位类别及自设方向。可查看研究内容、相关院校与报名时间。</p>
-  </header>
+<BaseLayout active="majors" title="博士专业库" directory description="按学科门类、专业名称、代码或研究方向查找博士招生院校、学院和报名时间。">
   <MajorCatalog client:load data={JSON.stringify(entries)} groups={groups} initialNow={buildNow} />
   <p class="text-body-2-regular text-text-secondary">
     学科分类参考<a class="text-link" href="https://www.moe.gov.cn/srcsite/A22/moe_833/202209/t20220914_660828.html" target="_blank" rel="noopener noreferrer">教育部研究生教育学科专业目录</a>。专业简介与方向举例由本站整理，具体研究方向和报考要求以各校当年通知为准。

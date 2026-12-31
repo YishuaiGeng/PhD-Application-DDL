@@ -5,7 +5,7 @@ import { SearchField } from '@/components/base/search-field/search-field';
 import type { InstituteEntry } from '@/data/institute-partners';
 import { useNow } from '@/hooks/use-now';
 import { useUrlFilters } from '@/hooks/use-url-filters';
-import { formatRange, formatStart, schoolPath, shortRegion } from '@/lib/deadline';
+import { countSelectedFilters, formatRange, formatStart, schoolPath, shortRegion } from '@/lib/deadline';
 import { compareBatches, stateOfBatch, stateOfInstitute } from '@/lib/institute';
 import { useResultList } from '@/hooks/use-result-list';
 import { withBase } from '@/lib/url';
@@ -13,11 +13,12 @@ import { schoolQuery } from '@/lib/school-query';
 import { cx } from '@/utils/cx';
 import { Countdown } from './deadline-row';
 import { Providers } from './providers';
-import { FilterRow } from './school-filters';
+import { FilterBar, FilterRow } from './school-filters';
 import { SchoolLogo } from './school-logo';
 import { outlinedField, panel, quietButton, resultTarget } from './styles';
 
-const DEFAULTS = { q: '', type: 'all', field: 'all', region: 'all', route: 'all' };
+const PANEL_DEFAULTS = { type: 'all', field: 'all', region: 'all', route: 'all' };
+const DEFAULTS = { ...PANEL_DEFAULTS, q: '' };
 const GROUPS = [['open', '可报名'], ['upcoming', '尚未开始'], ['undated', '时间未定'], ['closed', '已截止'], ['reference', '往年参考'], ['directory', '当年招生待核实']] as const;
 
 /** 按出现次数从多到少排列的选项 */
@@ -48,13 +49,20 @@ export function InstituteList({ entries, units, initialNow }: { entries: Institu
   const changed = Object.entries(filters).some(([key, value]) => value !== DEFAULTS[key as keyof typeof DEFAULTS]);
   return (
     <Providers>
-      <section aria-label="筛选" className="flex flex-col gap-2.5">
-        <SearchField aria-label="搜索培养单位" placeholder="搜单位名称、领域或合作高校" shape="rounded" value={filters.q} onSubmit={showResults} onChange={(q) => set({ q })} className={cx(outlinedField, 'w-full')} />
-        {unitCount > 0 && <a href={withBase(`/institutes/units/?q=${encodeURIComponent(filters.q)}`)} className="w-fit text-body-2-medium text-link">院系检索中有 {unitCount} 条相关记录</a>}
-        {new Set(entries.map(({ typeLabel }) => typeLabel)).size > 1 && <FilterRow label="类型" multiple options={optionsOf(entries.map(({ typeLabel }) => typeLabel))} value={filters.type} onChange={(type) => set({ type })} />}
-        <FilterRow label="报考渠道" multiple options={optionsOf(entries.map(({ route }) => route))} value={filters.route} onChange={(route) => set({ route })} />
-        <FilterRow label="领域" multiple options={optionsOf(entries.flatMap(({ fields }) => fields))} value={filters.field} onChange={(field) => set({ field })} />
-        <FilterRow label="地区" multiple options={optionsOf(entries.map(({ school }) => school.region))} format={shortRegion} value={filters.region} onChange={(region) => set({ region })} />
+      <section aria-label="筛选">
+        <FilterBar
+          count={countSelectedFilters(filters, PANEL_DEFAULTS)} onClear={() => set(PANEL_DEFAULTS)}
+          search={
+            <SearchField aria-label="搜索培养单位、领域或合作高校" placeholder="单位、领域或高校" shape="rounded"
+              value={filters.q} onSubmit={showResults} onChange={(q) => set({ q })} className={cx(outlinedField, 'min-w-0 flex-1')} />
+          }
+          suggestion={unitCount > 0 && <a href={withBase(`/institutes/units/?q=${encodeURIComponent(filters.q)}`)} className="w-fit text-body-2-medium text-link">院系检索中有 {unitCount} 条相关记录</a>}
+        >
+          {new Set(entries.map(({ typeLabel }) => typeLabel)).size > 1 && <FilterRow label="类型" multiple options={optionsOf(entries.map(({ typeLabel }) => typeLabel))} value={filters.type} onChange={(type) => set({ type })} />}
+          <FilterRow label="报考渠道" multiple options={optionsOf(entries.map(({ route }) => route))} value={filters.route} onChange={(route) => set({ route })} />
+          <FilterRow label="领域" multiple options={optionsOf(entries.flatMap(({ fields }) => fields))} value={filters.field} onChange={(field) => set({ field })} />
+          <FilterRow label="地区" multiple options={optionsOf(entries.map(({ school }) => school.region))} format={shortRegion} value={filters.region} onChange={(region) => set({ region })} />
+        </FilterBar>
       </section>
       <section aria-label="培养单位列表" ref={listRef} tabIndex={-1} className={cx(panel, resultTarget)}>
         <header className="flex min-h-14 items-center justify-between gap-3 px-4 py-3 sm:px-6">

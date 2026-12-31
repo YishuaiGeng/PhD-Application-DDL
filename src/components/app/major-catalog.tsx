@@ -7,16 +7,18 @@ import { SearchField } from '@/components/base/search-field/search-field';
 import { Switch } from '@/components/base/switch/switch';
 import { useNow } from '@/hooks/use-now';
 import { useUrlFilters } from '@/hooks/use-url-filters';
+import { countSelectedFilters } from '@/lib/deadline';
 import { catalogMatch, openSchools, type CatalogEntry } from '@/lib/major-catalog';
 import { useResultList } from '@/hooks/use-result-list';
 import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
 import { FilterSelect } from './filters';
 import { Providers } from './providers';
-import { FilterRow } from './school-filters';
+import { FilterBar, FilterRow } from './school-filters';
 import { outlinedField, panel, quietButton, resultTarget } from './styles';
 
-const DEFAULTS = { q: '', group: 'all', degree: 'all', open: '', sort: 'open' };
+const PANEL_DEFAULTS = { group: 'all', degree: 'all' };
+const DEFAULTS = { ...PANEL_DEFAULTS, q: '', open: '', sort: 'open' };
 const SORTS = [['open', '报名中院校优先'], ['total', '相关院校最多'], ['code', '按目录顺序']] as const;
 const PAGE_SIZE = 18;
 
@@ -41,20 +43,24 @@ export function MajorCatalog({ data, groups, initialNow }: { data: string; group
   const changed = (Object.keys(DEFAULTS) as (keyof typeof DEFAULTS)[]).some((key) => filters[key] !== DEFAULTS[key]);
   return (
     <Providers>
-      <section aria-label="专业筛选" className="flex flex-col gap-3">
-        <div className="flex flex-wrap items-center gap-3">
-          <SearchField
-            aria-label="搜索专业"
-            placeholder="搜专业、代码或方向，如 0812、AI"
-            shape="rounded"
-            value={filters.q} onSubmit={showResults}
-            onChange={(q) => update({ q })}
-            className={cx(outlinedField, 'w-full sm:w-auto sm:flex-1')}
-          />
-          <Switch size="sm" isSelected={Boolean(filters.open)} onChange={(on) => update({ open: on ? '1' : '' })}>只看有院校开放报名的专业</Switch>
-        </div>
-        <FilterRow label="学科门类" multiple options={groups} value={filters.group} onChange={(group) => update({ group })} />
-        <FilterRow label="类别" multiple options={['学术学位', '专业学位', '自设方向']} value={filters.degree} onChange={(degree) => update({ degree })} />
+      <section aria-label="专业筛选">
+        <FilterBar
+          count={countSelectedFilters(filters, PANEL_DEFAULTS)} onClear={() => update(PANEL_DEFAULTS)}
+          search={
+            <SearchField
+              aria-label="搜索专业"
+              placeholder="搜专业、方向或代码，如 0812"
+              shape="rounded"
+              value={filters.q} onSubmit={showResults}
+              onChange={(q) => update({ q })}
+              className={cx(outlinedField, 'sm:w-auto sm:flex-1')}
+            />
+          }
+          actions={<Switch size="sm" isSelected={Boolean(filters.open)} onChange={(on) => update({ open: on ? '1' : '' })} className="h-9">只看有开放批次的专业</Switch>}
+        >
+          <FilterRow label="学科门类" multiple options={groups} value={filters.group} onChange={(group) => update({ group })} />
+          <FilterRow label="类别" multiple options={['学术学位', '专业学位', '自设方向']} value={filters.degree} onChange={(degree) => update({ degree })} />
+        </FilterBar>
       </section>
       <section ref={listRef} tabIndex={-1} aria-label="专业列表" className={cx(panel, resultTarget)}>
         <header className="flex flex-wrap items-center gap-2 px-4 py-3 sm:px-6">
