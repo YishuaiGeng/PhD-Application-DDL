@@ -269162,6 +269162,41 @@
           }
         }
       ]
+    },
+    "degree-84901": {
+      "notice": {
+        "title": "中国建材总院2027年博士研究生招生章程",
+        "url": "https://www.cbma.com.cn/cn/report/2611/0014-1.htm",
+        "publishedAt": "2026-11-03"
+      },
+      "windows": [
+        {
+          "label": "材料学博士报名（申请考核、硕博连读）",
+          "degree": "academic",
+          "subjects": [
+            "0805"
+          ],
+          "start": "2026-11-13",
+          "end": "2027-03-01",
+          "note": "限材料学（080502）。先将简历发至研究生办公室，注明报考导师和研究方向。初审通过后再网报并提交纸质材料，材料同日截止。",
+          "source": {
+            "title": "中国建材总院关于2027年博士研究生招生报名工作的通知",
+            "url": "https://www.cbma.com.cn/cn/report/2611/0018-1.htm",
+            "publishedAt": "2026-11-06"
+          }
+        }
+      ],
+      "departments": [
+        {
+          "code": "000",
+          "name": "不区分院系所",
+          "source": {
+            "title": "中国建材总院2027年博士研究生招生目录",
+            "url": "https://www.cbma.com.cn/res/cn/a_report/2117/510881320125183.doc"
+          },
+          "windows": []
+        }
+      ]
     }
   }
 }

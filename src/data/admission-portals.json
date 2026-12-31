@@ -3469,8 +3469,15 @@
       "url": "https://ciss.cn/bszs/index.html"
     },
     "degree-84901": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367838.dhtml"
+      "kind": "admissions",
+      "url": "https://www.cbma.com.cn/cn/category/2302/0491-1.htm",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367838.dhtml",
+      "related": [
+        {
+          "name": "博士生导师查询",
+          "url": "https://www.cbma.com.cn/cn/category/2303/0986-1.htm"
+        }
+      ]
     },
     "degree-85101": {
       "kind": "column",
