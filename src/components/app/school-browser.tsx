@@ -1,4 +1,4 @@
-import { RiExternalLinkLine, RiRefreshLine } from '@remixicon/react';
+import { RiBarChartLine, RiExternalLinkLine, RiRefreshLine } from '@remixicon/react';
 import { useMemo, useState } from 'react';
 import { Chip, type ChipColor } from '@/components/base/badges/chip';
 import { Button } from '@/components/base/buttons/button';
@@ -9,7 +9,7 @@ import { SearchField } from '@/components/base/search-field/search-field';
 import { Switch } from '@/components/base/switch/switch';
 import type { SubjectOption } from '@/data/deadlines';
 import type { SchoolRecord } from '@/data/school-records';
-import type { SchoolRankings } from '@/data/school-rankings';
+import { rankPosition, type RankingBoard } from '@/lib/rankings';
 import { useFollows } from '@/hooks/use-follows';
 import { useNow } from '@/hooks/use-now';
 import { useSchoolFilters } from '@/hooks/use-school-filters';
@@ -22,6 +22,7 @@ import { cx } from '@/utils/cx';
 import { FilterSelect, SubjectPicker } from './filters';
 import { FollowButton } from './follow-button';
 import { Providers } from './providers';
+import { RankingDetails, RankingSelect } from './ranking-browser';
 import { SchoolBadges } from '@/components/app/school-badges';
 import { SchoolFilterBar } from './school-filters';
 import { SchoolLogo } from './school-logo';
@@ -30,12 +31,10 @@ import { outlinedField, panel, quietButton, resultTarget } from './styles';
 const PAGE_SIZE = 24;
 const COMPARE_LIMIT = 3;
 const PANEL_DEFAULTS = { ...SCHOOL_FILTER_DEFAULTS, city: 'all', status: 'all', review: 'all' };
-const DEFAULTS = { ...PANEL_DEFAULTS, q: '', subjects: '', board: 'bcur', followed: '' };
+const DEFAULTS = { ...PANEL_DEFAULTS, q: '', subjects: '', board: 'bcur', ranked: '', followed: '' };
 const STATUSES = [['all', '不限'], ['open', '报名中'], ['upcoming', '尚未开始'], ['closed', '已截止'], ['pending', '日期待收录']] as const;
 const REVIEWS = [['all', '不限'], ['笔试', '有笔试记录'], ['面试', '有面试记录'], ['pending', '考核待核实']] as const;
-const GRID = 'lg:grid lg:grid-cols-[minmax(0,13rem)_5.5rem_9.5rem_minmax(0,1fr)_6.5rem] lg:items-center lg:gap-x-5';
-
-type BoardId = keyof SchoolRankings;
+const GRID = 'lg:grid lg:grid-cols-[minmax(0,13rem)_7rem_9.5rem_minmax(0,1fr)_6.5rem] lg:items-center lg:gap-x-5';
 
 function registrationOf({ registrations }: SchoolRecord, now: number): { state: string; text: string; color: ChipColor; detail?: { label: string; until: string; sourceUrl?: string } } {
   const registration = selectRegistration(registrations, now);
@@ -75,7 +74,7 @@ interface Props {
   data: string;
   regions: readonly string[];
   subjects: SubjectOption[];
-  boards: { id: BoardId; label: string; source: string }[];
+  boards: RankingBoard[];
   moreTags: readonly SchoolTagGroup[];
   initialNow: number;
 }
@@ -88,6 +87,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
   const [page, setPage] = useState(1);
   const [selected, setSelected] = useState<string[]>([]);
   const [comparing, setComparing] = useState(false);
+  const [rankingSchool, setRankingSchool] = useState<SchoolRecord>();
   const { listRef, showResults } = useResultList();
   const board = boards.find(({ id }) => id === filters.board) ?? boards[0];
 
@@ -97,7 +97,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
   );
 
   const words = schoolQuery(filters.q).split(' ');
-  const results = schools.filter((school) => (
+  const matched = schools.filter((school) => (
     words.every((word) => `${school.name} ${school.region} ${school.city ?? ''}`.toLowerCase().includes(word))
     && matchesSchool(school, { ...filters, rank: 'all' }, tagFilters)
     && (filters.city === 'all' || school.city === filters.city)
@@ -107,15 +107,17 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
       ? !school.review.departments && !school.review.schoolWide
       : school.review.formats.includes(filters.review)))
     && (!filters.followed || isFollowed(school.slug))
-  )).sort((a, b) => (
-    (a.rankings[board.id]?.position ?? Infinity) - (b.rankings[board.id]?.position ?? Infinity) || a.name.localeCompare(b.name, 'zh-CN')
+  ));
+  const ranked = matched.filter((school) => school.rankings[board.id]);
+  const results = (filters.ranked ? ranked : matched).sort((a, b) => (
+    rankPosition(a.rankings[board.id]) - rankPosition(b.rankings[board.id]) || a.name.localeCompare(b.name, 'zh-CN')
   ));
   const pages = Math.max(1, Math.ceil(results.length / PAGE_SIZE));
   const current = Math.min(page, pages);
   const compared = selected.flatMap((slug) => schools.find((school) => school.slug === slug) ?? []);
 
   const filterCount = countSelectedFilters(filters, PANEL_DEFAULTS);
-  const changed = filterCount > 0 || Boolean(filters.q || filters.subjects || filters.followed);
+  const changed = filterCount > 0 || Boolean(filters.q || filters.subjects || filters.followed || filters.ranked || board.id !== DEFAULTS.board);
 
   const update = (patch: Partial<typeof DEFAULTS>) => {
     set(patch);
@@ -152,13 +154,27 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
       </section>
 
       <section ref={listRef} tabIndex={-1} aria-label="院校列表" className={cx(panel, resultTarget)}>
-        <header className="flex flex-wrap items-center gap-3 px-4 py-4 sm:px-6">
+        <header className="flex flex-wrap items-center gap-2 px-4 py-3 sm:gap-x-3 sm:px-6">
           <p role="status" className="me-auto text-body-medium text-text-primary tabular-nums">{results.length} 所院校</p>
           {changed && (
-            <Button variant="ghost" size="small" leadingIcon={RiRefreshLine} className={quietButton} onClick={() => { reset(); setPage(1); }}>重置</Button>
+            <Button aria-label="重置" variant="ghost" size="small" leadingIcon={RiRefreshLine} className={cx(quietButton, 'max-sm:[&>span]:hidden')} onClick={() => { reset(); setPage(1); }}>重置</Button>
           )}
-          <a href={board.source} target="_blank" rel="noopener noreferrer" className="text-link text-body-2-regular">榜单来源</a>
-          <FilterSelect hideLabel label="排名榜单" value={board.id} options={boards.map(({ id, label }) => [id, label] as const)} onChange={(id) => update({ board: id })} />
+          <Switch size="sm" isSelected={Boolean(filters.ranked)} onChange={(on) => update({ ranked: on ? '1' : '' })}>
+            仅看有排名<span className="max-[360px]:hidden">（{ranked.length}）</span>
+          </Switch>
+          <div className="flex min-w-0 items-center gap-2 max-sm:w-full sm:flex-row-reverse sm:gap-3">
+            <RankingSelect boards={boards} active={board} onChange={(board) => update({ board })} />
+            <a href={board.source} target="_blank" rel="noopener noreferrer" aria-label="榜单来源" title="榜单来源"
+              className="shrink-0 rounded-md text-body-2-regular text-link outline-none focus-visible:ring-2 focus-visible:ring-border-focus-ring max-sm:p-1.5">
+              <span className="max-sm:hidden">榜单来源</span><RiExternalLinkLine aria-hidden className="size-4 sm:hidden" />
+            </a>
+          </div>
+          {board.note && (
+            <p className="w-full text-body-2-regular text-text-secondary">
+              {board.note}
+              {board.records && <a href={board.records} target="_blank" rel="noopener noreferrer" className="ms-1 text-link">查看转录表</a>}
+            </p>
+          )}
         </header>
         <div aria-hidden className={cx('hidden border-t border-separator-border bg-background-secondary-default px-6 py-2 text-body-2-medium text-text-secondary', GRID)}>
           <span>院校</span><span>排名</span><span>考核</span><span>报名与简章</span><span className="text-end">关注与对比</span>
@@ -182,9 +198,15 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
                   </div>
                   <SchoolBadges school={school} />
                 </div>
-                <p className="text-body-regular text-text-primary tabular-nums">
-                  <span className="text-text-secondary lg:sr-only">排名 </span>{school.rankings[board.id]?.label ?? '暂无'}
-                </p>
+                <div className="flex items-center gap-1 text-body-regular text-text-primary tabular-nums">
+                  <span className="text-text-secondary lg:sr-only">排名</span>
+                  <span className="min-w-0">{school.rankings[board.id] ?? '未收录'}</span>
+                  {Object.keys(school.rankings).length > 0 && (
+                    <Button iconOnly size="xs" variant="ghost" leadingIcon={RiBarChartLine}
+                      aria-label={`查看${school.name}的各榜排名`} title="查看各榜排名"
+                      className={cx(quietButton, 'text-link')} onClick={() => setRankingSchool(school)} />
+                  )}
+                </div>
                 <div className="text-body-regular">
                   {school.review.departments || school.review.schoolWide
                     ? <a href={`${href}#assessment`} className="text-link">{reviewText(school)}</a>
@@ -221,7 +243,9 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
           })}
         </ul>
         {!results.length && (
-          <p className="px-5 py-14 text-center text-body-regular text-text-secondary">没有符合条件的院校，可以放宽学科、地区或状态。</p>
+          <p className="px-5 py-14 text-center text-body-regular text-text-secondary">
+            {filters.ranked && matched.length ? '符合条件的院校暂无该榜排名，可换个榜单或关闭「仅看有排名」。' : '没有符合条件的院校，可以放宽学科、地区或状态。'}
+          </p>
         )}
         {pages > 1 && (
           <div className="flex justify-center border-t border-separator-border p-4">
@@ -246,6 +270,12 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
           </Button>
         </div>
       )}
+      <Modal size="md" isOpen={Boolean(rankingSchool)} onOpenChange={(open) => { if (!open) setRankingSchool(undefined); }}>
+        <ModalHeader title={`${rankingSchool?.name ?? ''} · 各榜排名`} closeLabel="关闭" />
+        <ModalBody>
+          {rankingSchool && <RankingDetails boards={boards} active={board} schools={[rankingSchool]} />}
+        </ModalBody>
+      </Modal>
       <Modal size="xl" isOpen={comparing} onOpenChange={setComparing}>
         <ModalHeader title="院校对比" closeLabel="关闭" />
         <ModalBody>
@@ -254,7 +284,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
               const registration = registrationOf(school, now);
               const rows: [string, string][] = [
                 ['地区', school.city && school.city !== school.region ? `${school.region} · ${school.city}` : school.region],
-                ['排名', school.rankings[board.id]?.label ?? '暂无'],
+                [board.label, school.rankings[board.id] ?? '未收录'],
                 ['报名', registration.detail ? `${registration.text}，${registration.detail.label}，${registration.detail.until}` : registration.text],
                 ['考核', [reviewText(school), ...school.review.formats.map((format) => `涉及${format}`)].join('，')],
               ];
@@ -276,6 +306,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
               );
             })}
           </div>
+          <div className="mt-4"><RankingDetails boards={boards} active={board} schools={compared} /></div>
         </ModalBody>
       </Modal>
     </Providers>

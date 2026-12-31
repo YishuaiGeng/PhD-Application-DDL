@@ -9,9 +9,10 @@ import { withBase } from '@/lib/url';
 
 const schools = schoolRecords(buildNow);
 ---
-<BaseLayout title="博士招生院校库" active="overview" directory description="按地区、院校层次和专业查找博士招生院校、校区与科研院所，查看报名时间和招生简章。">
-  <SchoolBrowser client:load data={JSON.stringify(schools)} regions={schoolRegions} subjects={subjectOptions} boards={[...rankingBoards]} moreTags={moreTagGroups} initialNow={buildNow} />
+<BaseLayout title="博士招生院校库" active="overview" directory description="按地区、院校层次和专业查找博士招生院校、校区与科研院所，对比国内外大学排名，查看报名时间和招生简章。">
+  <SchoolBrowser client:load data={JSON.stringify(schools)} regions={schoolRegions} subjects={subjectOptions} boards={rankingBoards} moreTags={moreTagGroups} initialNow={buildNow} />
   <div class="flex flex-col gap-1 text-body-2-regular text-text-secondary">
+    <p>排名仅列出本站能对应到具体院校的名次。未收录不代表未上榜。校区和医学院未单独上榜时不沿用总校排名。</p>
     <p>院校库含独立列出的校区和科研院所。学科信息参考学位授权名单、往年目录及当年招生简章。获博士学位授权的单位未必当年招生，合作办学项目的学位授予方见院校详情。</p>
     <p>也可按<a class="text-link" href={withBase('/institutes/labs/')}>实验室</a>、<a class="text-link" href={withBase('/institutes/research/')}>研究院所</a>或<a class="text-link" href={withBase('/institutes/academies/')}>高校与学院</a>查找。</p>
   </div>

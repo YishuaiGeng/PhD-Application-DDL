@@ -42,7 +42,7 @@ export const deadlineSchools: DeadlineSchool[] = universities.map((u) => ({
   name: u.name,
   region: u.region,
   city: u.city,
-  rank: rankNumber(schoolRankings.get(u.slug)?.bcur?.label),
+  rank: rankNumber(schoolRankings.get(u.slug)?.bcur),
   disciplines: u.disciplines,
   tags: tagsBySchool[u.slug]?.tags.filter((tag) => visibleTags.has(tag)) ?? [],
   type: tagsBySchool[u.slug]?.type ?? u.type ?? '',

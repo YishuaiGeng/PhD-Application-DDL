@@ -1,7 +1,8 @@
 /** 院校库列表所需的精简数据，构建时生成 */
 import { admissionsOf, reviewFormats, reviewWindows } from './admissions';
 import { deadlineSchools, deadlinesOf } from './deadlines';
-import { schoolRankings, type SchoolRankings } from './school-rankings';
+import { schoolRankings } from './school-rankings';
+import type { SchoolRankings } from '@/lib/rankings';
 import type { DeadlineSchool } from '@/lib/deadline';
 import { schoolRegistrations, type SchoolRegistration } from '@/lib/school-registration';
 

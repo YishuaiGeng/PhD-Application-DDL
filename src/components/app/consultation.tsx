@@ -11,14 +11,15 @@ const formUrl = `https://gaokao.whalestack.cn/portal?interestDirection=${encodeU
 
 const { served } = coaching;
 const count = served && `${served.students.toLocaleString('zh-CN')}${served.lowerBound ? '+' : ''}`;
-const description = served ? `${served.scope}已服务 ${count} 名学生` : '专业团队 · 全程陪跑';
+const service = '专业团队 · 全程陪跑';
+const description = served ? `${served.scope}已服务 ${count} 名学生` : service;
 
 /** 独立辅导页和弹窗使用同一张微信二维码。 */
 export function ConsultationContent({ topic }: { topic?: string }) {
   return (
     <div className="flex w-full flex-col items-center gap-4 text-center">
       <div className="flex flex-col gap-1">
-        <p className="text-headline-semibold text-text-primary">专业团队 · 申博全流程辅导</p>
+        <p className="text-headline-semibold text-text-primary">{service}</p>
         <p className="text-body-2-regular text-balance text-text-secondary">
           {topic ? <>添加后请说明「{topic}」和需要辅导的内容。</> : '选校定位、联系导师、研究计划与面试准备'}
         </p>
