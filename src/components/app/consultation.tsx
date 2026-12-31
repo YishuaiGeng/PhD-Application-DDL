@@ -27,7 +27,7 @@ export function ConsultationContent({ topic }: { topic?: string }) {
       <img src={qr} alt="申博助理的个人微信二维码" width={216} height={216}
         className="size-54 max-w-full rounded-2xl border border-border-button-default object-contain" />
       <div className="flex flex-col gap-1">
-        <p className="text-headline-semibold text-text-primary">扫码添加申博助理（非机构）</p>
+        <p className="text-headline-semibold text-text-primary">扫码添加申博助理</p>
         {!topic && <p className="text-body-2-regular text-balance text-text-secondary">还没选好学校？可以先聊聊研究方向。</p>}
         <p className="text-caption-1-regular text-balance text-text-secondary">个人微信 · 长按识别或保存后从相册扫码</p>
       </div>
