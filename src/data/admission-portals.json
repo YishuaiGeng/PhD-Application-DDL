@@ -34,7 +34,13 @@
     "cn-101": {
       "kind": "column",
       "url": "https://yz.swufe.edu.cn/bsyjszs.htm",
-      "portal": "https://yz.swufe.edu.cn/"
+      "portal": "https://yz.swufe.edu.cn/",
+      "departmentPages": [
+        {
+          "name": "法学院博士招生",
+          "url": "https://lawschool.swufe.edu.cn/zsxx/bszs.htm"
+        }
+      ]
     },
     "cn-1018": {
       "kind": "column",
@@ -48,6 +54,16 @@
         {
           "name": "招生信息网",
           "url": "https://zs.xmu.edu.cn/"
+        },
+        {
+          "name": "博士招生专业目录",
+          "url": "https://zs.xmu.edu.cn/bss/zyml.htm"
+        }
+      ],
+      "departmentPages": [
+        {
+          "name": "中国语言文学系博士招生",
+          "url": "https://chinese.xmu.edu.cn/rcpy/bssjy/bszs.htm"
         }
       ]
     },
@@ -81,7 +97,13 @@
     "cn-105": {
       "kind": "column",
       "url": "https://yz.scut.edu.cn/bszs/list.htm",
-      "portal": "https://yz.scut.edu.cn/"
+      "portal": "https://yz.scut.edu.cn/",
+      "related": [
+        {
+          "name": "博士章程与专业目录",
+          "url": "https://yz.scut.edu.cn/bszs_30382/list.htm"
+        }
+      ]
     },
     "cn-106": {
       "kind": "portal",
@@ -196,6 +218,10 @@
         {
           "name": "研究生院",
           "url": "https://yjsb.ahtcm.edu.cn/index.htm"
+        },
+        {
+          "name": "博士授权点",
+          "url": "https://yjsb.ahtcm.edu.cn/index/bssqd.htm"
         }
       ]
     },
@@ -239,13 +265,20 @@
       "portal": "https://yz.csu.edu.cn/"
     },
     "cn-124": {
-      "kind": "portal",
-      "url": "https://yzb.hrbeu.edu.cn/"
+      "kind": "column",
+      "url": "https://yzb.hrbeu.edu.cn/3275/list.htm",
+      "portal": "https://yzb.hrbeu.edu.cn/"
     },
     "cn-125": {
       "kind": "column",
       "url": "https://yzb.sjtu.edu.cn/zkxx/bszs",
-      "portal": "https://yzb.sjtu.edu.cn/"
+      "portal": "https://yzb.sjtu.edu.cn/",
+      "departmentPages": [
+        {
+          "name": "生命科学技术学院博士招生",
+          "url": "https://life.sjtu.edu.cn/Data/List/bszs1"
+        }
+      ]
     },
     "cn-126": {
       "kind": "column",
@@ -310,7 +343,13 @@
     "cn-135": {
       "kind": "column",
       "url": "https://yjszs.dhu.edu.cn/8891/list.htm",
-      "portal": "https://yjszs.dhu.edu.cn/"
+      "portal": "https://yjszs.dhu.edu.cn/",
+      "related": [
+        {
+          "name": "博士招生专业目录",
+          "url": "https://yjszs.dhu.edu.cn/bsxylxfs/list.htm"
+        }
+      ]
     },
     "cn-136": {
       "kind": "column",
@@ -334,6 +373,14 @@
         {
           "name": "研究生院",
           "url": "https://gs.dlut.edu.cn/index.htm"
+        },
+        {
+          "name": "博士招生政策",
+          "url": "https://gs.dlut.edu.cn/yjszs/zcwj1/bsyjs.htm"
+        },
+        {
+          "name": "港澳台博士招生",
+          "url": "https://gs.dlut.edu.cn/yjszs/gatdqyjs/bs.htm"
         }
       ]
     },
@@ -388,6 +435,10 @@
         {
           "name": "研究生处",
           "url": "https://grad.nua.edu.cn/"
+        },
+        {
+          "name": "博士生导师",
+          "url": "https://grad.nua.edu.cn/bssds/main.htm"
         }
       ]
     },
@@ -428,6 +479,10 @@
         {
           "name": "研究生院",
           "url": "https://grs.hdu.edu.cn/"
+        },
+        {
+          "name": "博士招生信息",
+          "url": "https://grs.hdu.edu.cn/13500/list.htm"
         }
       ]
     },
@@ -566,7 +621,13 @@
     },
     "cn-174": {
       "kind": "portal",
-      "url": "https://yz.jxnu.edu.cn/"
+      "url": "https://yz.jxnu.edu.cn/",
+      "related": [
+        {
+          "name": "招生简章",
+          "url": "https://yz.jxnu.edu.cn/6237/list.htm"
+        }
+      ]
     },
     "cn-175": {
       "kind": "graduate",
@@ -632,6 +693,10 @@
         {
           "name": "研究生院",
           "url": "https://yjsy.jxutcm.edu.cn/"
+        },
+        {
+          "name": "招生简章",
+          "url": "https://yjsy.jxutcm.edu.cn/zsgz/zsjz.htm"
         }
       ]
     },
@@ -658,7 +723,23 @@
     "cn-199": {
       "kind": "column",
       "url": "https://yz.shzu.edu.cn/bsszs/list.htm",
-      "portal": "https://yz.shzu.edu.cn/"
+      "portal": "https://yz.shzu.edu.cn/",
+      "related": [
+        {
+          "name": "博士招生专业目录",
+          "url": "https://yz.shzu.edu.cn/bszy/list.htm"
+        },
+        {
+          "name": "博士生导师",
+          "url": "https://yz.shzu.edu.cn/bssds/list.htm"
+        }
+      ],
+      "departmentPages": [
+        {
+          "name": "水利建筑工程学院博士招生",
+          "url": "https://sjxy.shzu.edu.cn/14266/list.htm"
+        }
+      ]
     },
     "cn-203": {
       "kind": "admissions",
@@ -739,7 +820,13 @@
     },
     "cn-222": {
       "kind": "portal",
-      "url": "https://www.ustl.edu.cn/yjszsw/"
+      "url": "https://www.ustl.edu.cn/yjszsw/",
+      "related": [
+        {
+          "name": "博士专业目录（2026 级）",
+          "url": "https://www.ustl.edu.cn/yjszsw/zyml/bs.htm"
+        }
+      ]
     },
     "cn-225": {
       "kind": "portal",
@@ -849,7 +936,17 @@
     "cn-249": {
       "kind": "column",
       "url": "https://yjszs.zafu.edu.cn/zsdt/bszsdt.htm",
-      "portal": "https://yjszs.zafu.edu.cn/"
+      "portal": "https://yjszs.zafu.edu.cn/",
+      "related": [
+        {
+          "name": "博士专业介绍",
+          "url": "https://yjszs.zafu.edu.cn/bszy.jsp?urltype=tree.TreeTempUrl&wbtreeid=1042"
+        },
+        {
+          "name": "博士生导师",
+          "url": "https://yjszs.zafu.edu.cn/dsxx/bssds.htm"
+        }
+      ]
     },
     "cn-250": {
       "kind": "column",
@@ -877,8 +974,15 @@
       "portal": "https://yjs.hznu.edu.cn/yjszs/index.shtml"
     },
     "cn-257": {
-      "kind": "portal",
-      "url": "https://yjszs.zjgsu.edu.cn/"
+      "kind": "column",
+      "url": "https://yjszs.zjgsu.edu.cn/466/list.htm",
+      "portal": "https://yjszs.zjgsu.edu.cn/",
+      "related": [
+        {
+          "name": "招生简章",
+          "url": "https://yjszs.zjgsu.edu.cn/467/list.htm"
+        }
+      ]
     },
     "cn-258": {
       "kind": "column",
@@ -965,6 +1069,10 @@
         {
           "name": "研究生院",
           "url": "https://gs.cuit.edu.cn/"
+        },
+        {
+          "name": "招生简章",
+          "url": "https://gs.cuit.edu.cn/zsgz/zsjz.htm"
         }
       ]
     },
@@ -989,6 +1097,10 @@
         {
           "name": "研究生院",
           "url": "https://yjs.swmu.edu.cn/"
+        },
+        {
+          "name": "招生通知",
+          "url": "https://yjs.swmu.edu.cn/zsgz/zstz.htm"
         }
       ]
     },
@@ -1024,7 +1136,21 @@
     },
     "cn-283": {
       "kind": "guide",
-      "url": "https://www.gs.stu.edu.cn/yjszs/doctor_zsjz.htm"
+      "url": "https://www.gs.stu.edu.cn/yjszs/doctor_zsjz.htm",
+      "related": [
+        {
+          "name": "招生动态",
+          "url": "https://www.gs.stu.edu.cn/list/11"
+        },
+        {
+          "name": "博士学位授权点",
+          "url": "https://www.gs.stu.edu.cn/list/34/post/d7cf154e-95ff-4777-89d3-b8995582d806"
+        },
+        {
+          "name": "导师名录",
+          "url": "https://www.gs.stu.edu.cn/list/88/post/ds"
+        }
+      ]
     },
     "cn-284": {
       "kind": "column",
@@ -1034,17 +1160,41 @@
         {
           "name": "各专业博士招生细则汇总",
           "url": "https://yz.szu.edu.cn/info/1012/15916.htm"
+        },
+        {
+          "name": "教育学部博士招生",
+          "url": "https://fe.szu.edu.cn/zsxx/bsyjszs.htm"
+        },
+        {
+          "name": "生命与海洋科学学院博士招生",
+          "url": "https://bio.szu.edu.cn/zsyjy/bsyjszs.htm"
+        },
+        {
+          "name": "物理与光电工程学院博士招生",
+          "url": "https://cpoe.szu.edu.cn/zszp/bszs.htm"
         }
       ]
     },
     "cn-286": {
       "kind": "column",
       "url": "https://yzw.gdut.edu.cn/bszs.htm",
-      "portal": "https://yzw.gdut.edu.cn/"
+      "portal": "https://yzw.gdut.edu.cn/",
+      "related": [
+        {
+          "name": "博士生导师",
+          "url": "https://yzw.gdut.edu.cn/dsfc/bssds.htm"
+        }
+      ]
     },
     "cn-287": {
       "kind": "portal",
-      "url": "https://yzb.scau.edu.cn/"
+      "url": "https://yzb.scau.edu.cn/",
+      "related": [
+        {
+          "name": "招生简章与目录",
+          "url": "https://yzb.scau.edu.cn/2132/list.htm"
+        }
+      ]
     },
     "cn-288": {
       "kind": "column",
@@ -1234,7 +1384,13 @@
     "cn-3151": {
       "kind": "column",
       "url": "https://yanzhao.shanghaitech.edu.cn/949/list.htm",
-      "portal": "https://yanzhao.shanghaitech.edu.cn/"
+      "portal": "https://yanzhao.shanghaitech.edu.cn/",
+      "departmentPages": [
+        {
+          "name": "信息科学与技术学院博士招生",
+          "url": "https://sist.shanghaitech.edu.cn/2826/list.htm"
+        }
+      ]
     },
     "cn-317": {
       "kind": "admissions",
@@ -1311,7 +1467,17 @@
     "cn-330": {
       "kind": "column",
       "url": "https://yz.xjtu.edu.cn/index/bszs.htm",
-      "portal": "https://yz.xjtu.edu.cn/"
+      "portal": "https://yz.xjtu.edu.cn/",
+      "departmentPages": [
+        {
+          "name": "金禾经济研究中心博士招生",
+          "url": "https://jinhe.xjtu.edu.cn/index/bszs.htm"
+        },
+        {
+          "name": "医学部博士招生",
+          "url": "https://medgs.xjtu.edu.cn/zs/bszs.htm"
+        }
+      ]
     },
     "cn-3311": {
       "kind": "column",
@@ -1359,6 +1525,10 @@
         {
           "name": "研究生院",
           "url": "https://yjs.kmust.edu.cn/index.htm"
+        },
+        {
+          "name": "学校官网博士招生",
+          "url": "https://www.kmust.edu.cn/zsjy/bsyjszs.htm"
         }
       ]
     },
@@ -1461,8 +1631,15 @@
       ]
     },
     "cn-354": {
-      "kind": "portal",
-      "url": "https://yjszs.xsyu.edu.cn/"
+      "kind": "column",
+      "url": "https://yjszs.xsyu.edu.cn/tzgg1/bs.htm",
+      "portal": "https://yjszs.xsyu.edu.cn/",
+      "related": [
+        {
+          "name": "博士招生简章（2024 至 2026 级）",
+          "url": "https://yjszs.xsyu.edu.cn/zsjz1/bs.htm"
+        }
+      ]
     },
     "cn-356": {
       "kind": "column",
@@ -1506,6 +1683,10 @@
         {
           "name": "研究生院",
           "url": "https://gr.xupt.edu.cn/"
+        },
+        {
+          "name": "博士生导师",
+          "url": "https://gr.xupt.edu.cn/xbwz/dsdw/bssds.htm"
         }
       ]
     },
@@ -1540,6 +1721,10 @@
         {
           "name": "研究生院",
           "url": "https://yjsb.qhnu.edu.cn/"
+        },
+        {
+          "name": "招生信息",
+          "url": "https://yjsb.qhnu.edu.cn/zsgl/zsxx.htm"
         }
       ]
     },
@@ -1555,7 +1740,13 @@
     },
     "cn-373": {
       "kind": "portal",
-      "url": "https://yzw.xisu.edu.cn/"
+      "url": "https://yzw.xisu.edu.cn/",
+      "related": [
+        {
+          "name": "博士专业与导师",
+          "url": "https://yzw.xisu.edu.cn/zyfc/bszy.htm"
+        }
+      ]
     },
     "cn-376": {
       "kind": "column",
@@ -1583,7 +1774,13 @@
     },
     "cn-3817": {
       "kind": "guide",
-      "url": "https://www.gs.stu.edu.cn/yjszs/doctor_zsjz.htm"
+      "url": "https://www.gs.stu.edu.cn/yjszs/doctor_zsjz.htm",
+      "related": [
+        {
+          "name": "汕头大学招生动态",
+          "url": "https://www.gs.stu.edu.cn/list/11"
+        }
+      ]
     },
     "cn-382": {
       "kind": "column",
@@ -1720,6 +1917,10 @@
         {
           "name": "研究生院",
           "url": "https://yjsy.hnucm.edu.cn/"
+        },
+        {
+          "name": "博士生导师",
+          "url": "https://yjsy.hnucm.edu.cn/dsdw/bssds.htm"
         }
       ]
     },
@@ -1755,7 +1956,13 @@
     },
     "cn-412": {
       "kind": "portal",
-      "url": "https://yzb.jlufe.edu.cn/"
+      "url": "https://yzb.jlufe.edu.cn/",
+      "related": [
+        {
+          "name": "招生信息",
+          "url": "https://yzb.jlufe.edu.cn/index/zsxx.htm"
+        }
+      ]
     },
     "cn-414": {
       "kind": "portal",
@@ -1773,7 +1980,17 @@
     "cn-42": {
       "kind": "column",
       "url": "https://wdyz.whu.edu.cn/bszs/zsjz.htm",
-      "portal": "https://wdyz.whu.edu.cn/"
+      "portal": "https://wdyz.whu.edu.cn/",
+      "departmentPages": [
+        {
+          "name": "化学与分子科学学院博士招生",
+          "url": "https://chem.whu.edu.cn/zsjy/bszs.htm"
+        },
+        {
+          "name": "物理学院博士招生",
+          "url": "https://physics.whu.edu.cn/zsjy/bszs.htm"
+        }
+      ]
     },
     "cn-420": {
       "kind": "column",
@@ -1904,6 +2121,10 @@
         {
           "name": "研究生院",
           "url": "https://yjs.wit.edu.cn/index.htm"
+        },
+        {
+          "name": "博士学位授权一级学科",
+          "url": "https://yjs.wit.edu.cn/xkjs/bsxwsqyjxk.htm"
         }
       ]
     },
@@ -1964,6 +2185,10 @@
         {
           "name": "研究生部",
           "url": "https://yjsb.nepu.edu.cn/"
+        },
+        {
+          "name": "招生简章",
+          "url": "https://yjsb.nepu.edu.cn/zsgz/zsjz.htm"
         }
       ]
     },
@@ -2481,7 +2706,13 @@
     "cn-547": {
       "kind": "column",
       "url": "https://yjszs.qlu.edu.cn/bszsjz/list.htm",
-      "portal": "https://yjszs.qlu.edu.cn/main.htm"
+      "portal": "https://yjszs.qlu.edu.cn/main.htm",
+      "related": [
+        {
+          "name": "博士生导师",
+          "url": "https://yjszs.qlu.edu.cn/bssds/list.htm"
+        }
+      ]
     },
     "cn-549": {
       "kind": "admissions",
@@ -2513,12 +2744,19 @@
       "url": "https://yz.cau.edu.cn/"
     },
     "cn-558": {
-      "kind": "portal",
-      "url": "https://yz.cuc.edu.cn/"
+      "kind": "column",
+      "url": "https://yz.cuc.edu.cn/8542/list.htm",
+      "portal": "https://yz.cuc.edu.cn/"
     },
     "cn-561": {
       "kind": "graduate",
-      "url": "https://yjsy.ncut.edu.cn/"
+      "url": "https://yjsy.ncut.edu.cn/",
+      "related": [
+        {
+          "name": "控制科学与工程博士点",
+          "url": "https://yjsy.ncut.edu.cn/bsd/kzkxygc.htm"
+        }
+      ]
     },
     "cn-562": {
       "kind": "admissions",
@@ -2604,6 +2842,10 @@
         {
           "name": "研究生部",
           "url": "https://yjsb.cfau.edu.cn/"
+        },
+        {
+          "name": "招生简章",
+          "url": "https://yjsb.cfau.edu.cn/col41/col462/index.htm"
         }
       ]
     },
@@ -2626,7 +2868,13 @@
     "cn-59": {
       "kind": "column",
       "url": "https://yzb.nankai.edu.cn/2552/list.htm",
-      "portal": "https://yzb.nankai.edu.cn/"
+      "portal": "https://yzb.nankai.edu.cn/",
+      "departmentPages": [
+        {
+          "name": "物理科学学院博士招生",
+          "url": "https://physics.nankai.edu.cn/bszs/list.htm"
+        }
+      ]
     },
     "cn-591": {
       "kind": "admissions",
@@ -2677,8 +2925,15 @@
       ]
     },
     "cn-599": {
-      "kind": "portal",
-      "url": "https://zsjyc.ysu.edu.cn/yjsxwz/yzsy.htm"
+      "kind": "column",
+      "url": "https://zsjyc.ysu.edu.cn/yjsxwz/bszs/bzdt.htm",
+      "portal": "https://zsjyc.ysu.edu.cn/yjsxwz/yzsy.htm",
+      "related": [
+        {
+          "name": "博士招生简章",
+          "url": "https://zsjyc.ysu.edu.cn/yjsxwz/bszs/zsjz.htm"
+        }
+      ]
     },
     "cn-60": {
       "kind": "portal",
@@ -2719,6 +2974,10 @@
         {
           "name": "研究生学院",
           "url": "https://yjs.stdu.edu.cn/"
+        },
+        {
+          "name": "导师检索",
+          "url": "https://yjs.stdu.edu.cn/supervisors/supervisorsearching.html"
         }
       ]
     },
@@ -2801,6 +3060,12 @@
           "name": "各学院博士报名截止时间",
           "url": "https://yz.tongji.edu.cn/info/1011/4293.htm"
         }
+      ],
+      "departmentPages": [
+        {
+          "name": "医学院博士招生",
+          "url": "https://med.tongji.edu.cn/yjsjx1/zsxx1/bszs.htm"
+        }
       ]
     },
     "cn-74": {
@@ -2871,6 +3136,16 @@
           "name": "研究生院",
           "url": "https://yjsy.tjnu.edu.cn/"
         }
+      ],
+      "departmentPages": [
+        {
+          "name": "教育学部博士招生",
+          "url": "https://jyxb.tjnu.edu.cn/zslq/bsyjszs.htm"
+        },
+        {
+          "name": "生命科学学院博士招生",
+          "url": "https://smkx.tjnu.edu.cn/zsjy/bszs.htm"
+        }
       ]
     },
     "cn-80": {
@@ -2909,6 +3184,10 @@
         {
           "name": "研究生院",
           "url": "https://yjsy.ncepu.edu.cn/"
+        },
+        {
+          "name": "博士生导师介绍",
+          "url": "https://yjsy.ncepu.edu.cn/zsxx/bssdsjs/index.htm"
         }
       ]
     },
@@ -2919,6 +3198,12 @@
         {
           "name": "研究生院",
           "url": "https://grs.cup.edu.cn/"
+        }
+      ],
+      "departmentPages": [
+        {
+          "name": "石油工程学院博士招生",
+          "url": "https://www.cup.edu.cn/oil/zsjy/bszs/index.htm"
         }
       ]
     },
@@ -2945,7 +3230,13 @@
     "cn-86": {
       "kind": "column",
       "url": "https://yz.jiangnan.edu.cn/bszs.htm",
-      "portal": "https://yz.jiangnan.edu.cn/"
+      "portal": "https://yz.jiangnan.edu.cn/",
+      "departmentPages": [
+        {
+          "name": "机械工程学院博士招生",
+          "url": "https://sme.jiangnan.edu.cn/zsjy/bszs.htm"
+        }
+      ]
     },
     "cn-866": {
       "kind": "column",
@@ -3003,6 +3294,10 @@
         {
           "name": "研究生院",
           "url": "https://yjsy.tjutcm.edu.cn/"
+        },
+        {
+          "name": "导师简介入口",
+          "url": "https://yjsy.tjutcm.edu.cn/dsdw/bssds.htm"
         }
       ]
     },
@@ -3036,13 +3331,23 @@
         {
           "name": "研究生院",
           "url": "https://www.fmmu.edu.cn/yjsy/index.htm"
+        },
+        {
+          "name": "通知公告",
+          "url": "https://www.fmmu.edu.cn/yjsy/index/tzgg.htm"
         }
       ]
     },
     "cn-934": {
       "kind": "column",
       "url": "https://yz.swu.edu.cn/zsxx/bszs/zsjz.htm",
-      "portal": "https://yz.swu.edu.cn/"
+      "portal": "https://yz.swu.edu.cn/",
+      "departmentPages": [
+        {
+          "name": "经济管理学院博士招生",
+          "url": "https://cem.swu.edu.cn/zsjy/bszs.htm"
+        }
+      ]
     },
     "cn-935": {
       "kind": "column",
@@ -3061,6 +3366,10 @@
         {
           "name": "招生信息网",
           "url": "https://ao.smmu.edu.cn/"
+        },
+        {
+          "name": "招生简章",
+          "url": "https://ao.smmu.edu.cn/zsjz/list.htm"
         }
       ]
     },
@@ -3120,7 +3429,13 @@
     "degree-10340": {
       "kind": "column",
       "url": "https://yjsyzs.zjou.edu.cn/bsyjszs.htm",
-      "portal": "https://yjsyzs.zjou.edu.cn/"
+      "portal": "https://yjsyzs.zjou.edu.cn/",
+      "related": [
+        {
+          "name": "博士生导师",
+          "url": "https://yjsyzs.zjou.edu.cn/dsxx1/bssds.htm"
+        }
+      ]
     },
     "degree-10351": {
       "kind": "column",
@@ -3466,7 +3781,13 @@
     },
     "degree-84601": {
       "kind": "column",
-      "url": "https://ciss.cn/bszs/index.html"
+      "url": "https://ciss.cn/bszs/index.html",
+      "related": [
+        {
+          "name": "博士生导师",
+          "url": "https://ciss.cn/yjsbssds/index.html"
+        }
+      ]
     },
     "degree-84901": {
       "kind": "admissions",
@@ -3657,7 +3978,13 @@
     },
     "degree-craes": {
       "kind": "admissions",
-      "url": "https://www.craes.cn/yjsy_sy/zsjy/zsjy_ssszs/"
+      "url": "https://www.craes.cn/yjsy_sy/zsjy/zsjy_ssszs/",
+      "related": [
+        {
+          "name": "通知公告",
+          "url": "https://www.craes.cn/yjsy_sy/djyw/djyw_tzgg/"
+        }
+      ]
     }
   }
 }
