@@ -11,15 +11,14 @@ const formUrl = `https://gaokao.whalestack.cn/portal?interestDirection=${encodeU
 
 const { served } = coaching;
 const count = served && `${served.students.toLocaleString('zh-CN')}${served.lowerBound ? '+' : ''}`;
-const service = '专业团队 · 申博全流程辅导';
-const description = served ? `${served.scope}已服务 ${count} 名学生` : service;
+const description = served ? `${served.scope}已服务 ${count} 名学生` : '专业团队 · 全程陪跑';
 
 /** 独立辅导页和弹窗使用同一张微信二维码。 */
 export function ConsultationContent({ topic }: { topic?: string }) {
   return (
     <div className="flex w-full flex-col items-center gap-4 text-center">
       <div className="flex flex-col gap-1">
-        <p className="text-headline-semibold text-text-primary">{service}</p>
+        <p className="text-headline-semibold text-text-primary">专业团队 · 申博全流程辅导</p>
         <p className="text-body-2-regular text-balance text-text-secondary">
           {topic ? <>添加后请说明「{topic}」和需要辅导的内容。</> : '选校定位、联系导师、研究计划与面试准备'}
         </p>
@@ -67,7 +66,7 @@ export function ConsultationButton({ topic }: { topic?: string }) {
             <span className={cx('text-body-semibold tabular-nums', count && count.length > 6
               ? 'xl:max-[84rem]:text-caption-2-bold min-[84rem]:text-headline-semibold min-[89rem]:text-title-2-semibold'
               : 'min-[84rem]:text-title-3-semibold min-[89rem]:text-title-2-semibold 2xl:text-title-1-semibold')}>
-              {count ?? '全流程'}{served && <span className="text-caption-1-medium"> 人</span>}
+              {count ?? '全程陪跑'}{served && <span className="text-caption-1-medium"> 人</span>}
             </span>
           </span>
           <span className="xl:absolute xl:-bottom-2.5 xl:rounded-full xl:border xl:border-accent-400/30 xl:bg-background-primary-default xl:px-1.5 xl:py-0.5 xl:text-caption-1-semibold xl:text-link xl:shadow-sm min-[84rem]:px-2.5 min-[84rem]:py-1 min-[84rem]:text-body-medium">
