@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import type { AdmissionSource, SchoolAdmissions } from '../src/data/admissions.ts';
 import type { CatalogCollege } from '../src/data/major-index.ts';
+import { searchSchool, type SearchSchool } from '../src/lib/major.ts';
 import { admissionDocuments, documentHint, publicationLabel, searchDocuments } from '../src/lib/admission-documents.ts';
 import { entryName, entryNote, portalLabels, type SchoolPortal } from '../src/lib/admission-portals.ts';
 
@@ -69,6 +70,26 @@ test('往年通知、全国研招网单位信息和学校自建站使用不同�
 
 const source: AdmissionSource = { title: '博士招生简章', url: 'https://admission.example.edu.cn/20261201.pdf' };
 const school: SchoolAdmissions = { notice: source, windows: [], departments: [] };
+
+test('同院系分开公布学博、专博目录时按专业给出原文和发布日期', () => {
+  const academic = { ...source, url: source.url + '/research', publishedAt: '2026-12-23' };
+  const professional = { ...source, url: source.url + '/practice', publishedAt: '2026-12-25' };
+  const mixed: CatalogCollege = {
+    name: '水利建筑工程学院', majors: [['082800', '农业工程'], ['085900', '土木水利']],
+    source, sourcesByDegree: { academic, professional },
+  };
+  const documents = admissionDocuments(undefined, [mixed]);
+  assert.deepEqual(documents.map(d => [d.url, d.dates, d.references[0].majors]), [
+    [professional.url, [professional.publishedAt], [mixed.majors[1]]],
+    [academic.url, [academic.publishedAt], [mixed.majors[0]]],
+  ]);
+  const example = { windows: [], shared: [], colleges: [{ ...mixed, windows: [] }] } as unknown as SearchSchool;
+  const result = searchSchool(example, [{ id: '0828', name: '农业工程' }, { id: '0859', name: '土木水利' }]);
+  assert.deepEqual(result?.colleges.map(c => [c.degree, c.source?.url]), [
+    ['academic', academic.url], ['professional', professional.url],
+  ]);
+});
+
 const catalogs: CatalogCollege[] = [
   { name: '计算机学院', code: '101', source, majors: [['081200', '计算机科学与技术'], ['085400', '电子信息']] },
   { name: '深圳研究生院', code: '047', source, majors: [['0812J6', '科学智能']] },

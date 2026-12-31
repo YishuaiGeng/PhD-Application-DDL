@@ -1,5 +1,5 @@
 /** 按专业查学院报名时间的规则。纯函数，构建时与浏览器共用。 */
-import type { AdmissionDepartment, AdmissionWindow } from '../data/admissions.ts';
+import type { AdmissionDepartment, AdmissionSource, AdmissionWindow } from '../data/admissions.ts';
 import { audienceOf, endInstant, offersSubject, startInstant, type DeadlineSchool } from './deadline.ts';
 
 export type MajorDegree = 'academic' | 'professional';
@@ -117,6 +117,8 @@ export interface SearchCollege {
   /** 来自院校公布的 2027 年招生目录；缺省表示没有可用的目录 */
   majors?: Major[];
   source?: { title: string; url: string };
+  /** 分开发布学博与专博目录时，综合入口仍由 source 提供。 */
+  sourcesByDegree?: Record<MajorDegree, AdmissionSource>;
   /** 在 SearchSchool.windows 中的下标 */
   windows: number[];
 }
@@ -204,11 +206,14 @@ export function searchSchool(school: SearchSchool, subjects: readonly Subject[])
   const shared = at(school.shared);
   // 有的“学院”本身就是联培专项，普通批次对它不适用。重点实验室等是普通招生单位，不在此列
   const sharedFor = (college: string) => (/联培|联合培养|专项/.test(college) ? [] : shared);
-  const listed = school.colleges.flatMap(({ name, majors = [], source, windows }) => {
+  const listed = school.colleges.flatMap(({ name, majors = [], source, sourcesByDegree, windows }) => {
     const matched = majors.filter((major) => subjects.some((subject) => matchesSubject(subject, major)));
     return (['academic', 'professional'] as const).flatMap((degree) => {
       const own = matched.filter(([code]) => degreeOfMajor(code) === degree);
-      return own.length ? [{ name, majors: own, degree, source, windows: windowsFor(at(windows), sharedFor(name), degree) }] : [];
+      return own.length ? [{
+        name, majors: own, degree, source: sourcesByDegree?.[degree] ?? source,
+        windows: windowsFor(at(windows), sharedFor(name), degree),
+      }] : [];
     });
   });
   if (listed.length) return { school, basis: 'catalog', colleges: listed };

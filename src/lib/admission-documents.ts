@@ -1,7 +1,7 @@
 import type { AdmissionSource, SchoolAdmissions } from '../data/admissions.ts';
 import type { CatalogCollege } from '../data/major-index.ts';
 import { isReposted } from './deadline.ts';
-import type { Major } from './major.ts';
+import { degreeOfMajor, type Major } from './major.ts';
 
 /** 引用位置与发布单位分开。一个链接可能被多个院系分别引用。 */
 export interface AdmissionReference {
@@ -43,7 +43,16 @@ export function admissionDocuments(admissions?: SchoolAdmissions, catalogs: read
     add(source, position);
     for (const window of windows) add(window.source, position);
   }
-  for (const { name, code, source, majors } of catalogs) add(source, { scope: 'catalog', name, code, majors });
+  for (const { name, code, source, sourcesByDegree, majors } of catalogs) {
+    if (!sourcesByDegree) {
+      add(source, { scope: 'catalog', name, code, majors });
+      continue;
+    }
+    for (const degree of ['academic', 'professional'] as const) {
+      const selected = majors.filter(([id]) => degreeOfMajor(id) === degree);
+      if (selected.length) add(sourcesByDegree[degree], { scope: 'catalog', name, code, majors: selected });
+    }
+  }
 
   // 校级总入口优先。发布日期不明或冲突时保留原顺序，不采用报名日期补位。
   const notice = admissions?.notice?.url;

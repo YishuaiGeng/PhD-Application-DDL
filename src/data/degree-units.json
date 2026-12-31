@@ -1916,11 +1916,20 @@
     "codeSource": "https://graschool.ahu.edu.cn/_upload/article/files/a4/fb/e662832344fabb72cb23eabfb912/3dc2799e-ebc4-4512-aa8c-43dd713c3566.pdf#page=43",
     "type": "科研院所",
     "category": "institute",
-    "evidence": "approved",
+    "evidence": "admissions",
     "logoUrl": "/college-logos/degree-87903.png",
     "logoSource": "https://www.sass.org.cn/_upload/tpl/00/62/98/template98/images/foot-logo.png",
     "officialUrl": "https://www.sass.org.cn/",
     "sources": [
+      {
+        "title": "上海社会科学院2027年博士研究生招生专业目录",
+        "url": "https://gs.sass.org.cn/2026/1109/c1794a591050/page.htm",
+        "disciplines": [
+          "0201",
+          "0202",
+          "0305"
+        ]
+      },
       {
         "title": "国务院学位委员会 2020 年审核增列的博士、硕士学位授权点名单",
         "url": "https://www.moe.gov.cn/srcsite/A22/yjss_xwgl/moe_818/202111/W020211112539168216739.pdf#page=2",
@@ -1938,6 +1947,7 @@
     ],
     "disciplines": [
       "0201",
+      "0202",
       "0305"
     ]
   },

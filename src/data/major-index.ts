@@ -10,6 +10,7 @@ export interface CatalogCollege {
   name: string;
   majors: Major[];
   source: AdmissionSource;
+  sourcesByDegree?: SearchCollege['sourcesByDegree'];
 }
 
 const catalogs = collegeMajors.schools as unknown as Record<string, CatalogCollege[]>;
@@ -35,10 +36,13 @@ function indexSchool({ slug, ...school }: (typeof deadlineSchools)[number]): Sea
   const colleges: SearchCollege[] = (admissions?.departments ?? []).map((department) => {
     const catalog = catalogOfCollege(slug, department.name);
     listed.add(majorKey(department.name));
-    return { name: department.name, majors: catalog?.majors, source: catalog?.source, windows: indexesOf(department.windows) };
+    return {
+      name: department.name, majors: catalog?.majors, source: catalog?.source,
+      sourcesByDegree: catalog?.sourcesByDegree, windows: indexesOf(department.windows),
+    };
   });
-  for (const { name, majors, source } of catalogsOfSchool(slug)) {
-    if (!listed.has(majorKey(name))) colleges.push({ name, majors, source, windows: [] });
+  for (const { name, majors, source, sourcesByDegree } of catalogsOfSchool(slug)) {
+    if (!listed.has(majorKey(name))) colleges.push({ name, majors, source, sourcesByDegree, windows: [] });
   }
   const notice = admissions?.notice && { title: admissions.notice.title, url: admissions.notice.url };
   return { slug, ...school, rankings: schoolRankings.get(slug), notice, windows, shared, colleges };
