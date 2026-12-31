@@ -12965,6 +12965,53 @@
      "url": "https://www.cbma.com.cn/res/cn/a_report/2117/510881320125183.doc"
     }
    }
+  ],
+  "degree-10340": [
+   {
+    "code": "001",
+    "name": "海洋科学与技术学院",
+    "majors": [
+     [
+      "070700",
+      "海洋科学"
+     ]
+    ],
+    "source": {
+     "title": "浙江海洋大学2027年博士研究生招生专业目录",
+     "url": "https://yjsyzs.zjou.edu.cn/info/1058/3144.htm",
+     "publishedAt": "2026-12-05"
+    }
+   },
+   {
+    "code": "002",
+    "name": "水产学院",
+    "majors": [
+     [
+      "090800",
+      "水产"
+     ]
+    ],
+    "source": {
+     "title": "浙江海洋大学2027年博士研究生招生专业目录",
+     "url": "https://yjsyzs.zjou.edu.cn/info/1058/3144.htm",
+     "publishedAt": "2026-12-05"
+    }
+   },
+   {
+    "code": "004",
+    "name": "船舶与海运学院",
+    "majors": [
+     [
+      "082400",
+      "船舶与海洋工程"
+     ]
+    ],
+    "source": {
+     "title": "浙江海洋大学2027年博士研究生招生专业目录",
+     "url": "https://yjsyzs.zjou.edu.cn/info/1058/3144.htm",
+     "publishedAt": "2026-12-05"
+    }
+   }
   ]
  }
 }
