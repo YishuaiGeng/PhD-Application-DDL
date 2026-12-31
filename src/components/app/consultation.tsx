@@ -1,7 +1,7 @@
 import { RiDownloadLine, RiWechatLine } from '@remixicon/react';
 import { Button, ButtonLink } from '@/components/base/buttons/button';
 import { Modal, ModalBody, ModalHeader, ModalTrigger } from '@/components/base/modal/modal';
-import { coaching, coachingTitle } from '@/data/site';
+import { coaching, coachingCopy, coachingTitle } from '@/data/site';
 import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
 
@@ -59,12 +59,12 @@ export function ConsultationButton({ topic }: { topic?: string }) {
         >
           <span aria-hidden="true" className="hidden flex-col items-center xl:flex">
             <span className="text-caption-2-medium min-[84rem]:text-caption-1-medium min-[89rem]:text-body-2-medium">
-              {served ? (served.scope === '申博辅导' ? '已辅导学生' : '平台已服务') : '一对一辅导'}
+              {served ? (served.scope === '申博辅导' ? '已辅导学生' : '平台已服务') : coachingCopy.format}
             </span>
             <span className={cx('text-body-semibold tabular-nums', count && count.length > 6
               ? 'xl:max-[84rem]:text-caption-2-bold min-[84rem]:text-headline-semibold min-[89rem]:text-title-2-semibold'
               : 'min-[84rem]:text-title-3-semibold min-[89rem]:text-title-2-semibold 2xl:text-title-1-semibold')}>
-              {count ?? '全程陪跑'}{served && <span className="text-caption-1-medium"> 人</span>}
+              {count ?? coachingCopy.tagline}{served && <span className="text-caption-1-medium"> 人</span>}
             </span>
           </span>
           <span className="xl:absolute xl:-bottom-2.5 xl:rounded-full xl:border xl:border-accent-400/30 xl:bg-background-primary-default xl:px-1.5 xl:py-0.5 xl:text-caption-1-semibold xl:text-link xl:shadow-sm min-[84rem]:px-2.5 min-[84rem]:py-1 min-[84rem]:text-body-medium">

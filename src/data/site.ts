@@ -13,7 +13,8 @@ export const SITE = {
 
 export type NavKey = (typeof SITE.nav)[number]['key'];
 
-export const coachingTitle = '一对一辅导 · 全程陪跑';
+export const coachingCopy = { format: '一对一辅导', tagline: '全程陪伴' } as const;
+export const coachingTitle = `${coachingCopy.format} · ${coachingCopy.tagline}`;
 
 /** 仅填写可公开的累计学生人数。全平台口径单独标注，未确认时展示服务形式。 */
 export const coaching: {
