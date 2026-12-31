@@ -2,6 +2,7 @@
 import { admissionsOf, type AdmissionWindow } from './admissions';
 import collegeMajors from './college-majors-2027.json';
 import { deadlineSchools } from './deadlines';
+import { schoolRankings } from './school-rankings';
 import { majorKey, registrationWindows, type Major, type SearchCollege, type SearchSchool } from '@/lib/major';
 
 interface CatalogCollege {
@@ -37,7 +38,7 @@ function indexSchool({ slug, ...school }: (typeof deadlineSchools)[number]): Sea
     if (!listed.has(majorKey(name))) colleges.push({ name, majors, source, windows: [] });
   }
   const notice = admissions?.notice && { title: admissions.notice.title, url: admissions.notice.url };
-  return { slug, ...school, notice, windows, shared, colleges };
+  return { slug, ...school, rankings: schoolRankings.get(slug), notice, windows, shared, colleges };
 }
 
 export const searchSchools = (): SearchSchool[] => deadlineSchools.map(indexSchool);

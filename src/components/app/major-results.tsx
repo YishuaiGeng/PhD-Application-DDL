@@ -21,6 +21,8 @@ import { withBase } from '@/lib/url';
 import { schoolQuery } from '@/lib/school-query';
 import { cx } from '@/utils/cx';
 import { FilterSelect } from './filters';
+import { RankingFilters, RankingNote } from '@/components/app/ranking-browser';
+import { rankLabel, rankPosition, type RankingBoard } from '@/lib/rankings';
 import { FollowButton } from './follow-button';
 import { SchoolBadges } from '@/components/app/school-badges';
 import { SchoolFilterBar } from './school-filters';
@@ -31,7 +33,6 @@ import { WindowLine } from './window-line';
 const PAGE_SIZE = 20;
 const COLLEGE_PREVIEW = 4;
 const STATES: [RowState, string][] = [['open', '可报名'], ['upcoming', '未开始'], ['undated', '时间未定'], ['closed', '已截止'], ['none', '未收录']];
-const RANKS = [['all', '不限'], ['50', '前 50'], ['100', '前 100'], ['200', '前 200']] as const;
 const ROUTE_OPTIONS = [['all', '不限'], ...ROUTES.map((route) => [route, route] as const)] as const;
 const DEGREE_LABEL = { academic: '学术学位', professional: '专业学位' };
 
@@ -89,7 +90,7 @@ const BASIS_NOTE: Record<SchoolResult['basis'], string> = {
   school: '校级批次是否涵盖该专业，请核对当年招生目录',
 };
 
-function SchoolCard({ result, now }: { result: SchoolResult; now: number }) {
+function SchoolCard({ result, board, now }: { result: SchoolResult; board: string; now: number }) {
   const { school, basis } = result;
   // 多个学院共用一张卡片时，未截止的学院优先出现在前四项。
   const colleges = [...result.colleges].sort((a, b) => compareStates(stateOfWindows(a.windows, now), stateOfWindows(b.windows, now)));
@@ -102,7 +103,7 @@ function SchoolCard({ result, now }: { result: SchoolResult; now: number }) {
         <SchoolLogo slug={school.slug} logoKind={school.logoKind} noLogo={school.noLogo} className="size-10" />
         <div className="me-auto min-w-0">
           <a href={withBase(`/universities/${school.slug}`)} className="text-headline-semibold text-text-primary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring">{school.name}</a>
-          <p className="text-body-2-regular text-text-secondary">{schoolSummary(school, { showLevel: false })}</p>
+          <p className="text-body-2-regular text-text-secondary">{schoolSummary(school, { showLevel: false, board })}</p>
         </div>
         <FollowButton compact slug={school.slug} name={school.name} />
       </div>
@@ -137,6 +138,8 @@ function sortKey(result: SchoolResult, state: RowState, now: number) {
 }
 
 interface Props {
+  boards: RankingBoard[];
+  board: RankingBoard;
   subjects: Subject[];
   initialSchools?: SearchSchool[];
   regions: readonly string[];
@@ -148,7 +151,7 @@ interface Props {
   onReset: () => void;
 }
 
-export function MajorResults({ subjects, initialSchools, regions, filters, tagFilters, now, isFollowed, onChange, onReset }: Props) {
+export function MajorResults({ subjects, boards, board, initialSchools, regions, filters, tagFilters, now, isFollowed, onChange, onReset }: Props) {
   const [schools, setSchools] = useState<SearchSchool[] | undefined>(initialSchools);
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
@@ -187,7 +190,7 @@ export function MajorResults({ subjects, initialSchools, regions, filters, tagFi
     .filter(({ state }) => filters.state === 'all' || state === filters.state)
     .sort((a, b) => compareStates(a.state, b.state)
       || sortKey(a.result, a.state, now) - sortKey(b.result, b.state, now)
-      || (a.result.school.rank ?? Infinity) - (b.result.school.rank ?? Infinity));
+      || rankPosition(rankLabel(a.result.school, board.id)) - rankPosition(rankLabel(b.result.school, board.id)));
   const pages = Math.max(1, Math.ceil(results.length / PAGE_SIZE));
   const current = Math.min(page, pages);
   const filterCount = countSelectedFilters(filters, MAJOR_FILTER_DEFAULTS);
@@ -241,10 +244,11 @@ export function MajorResults({ subjects, initialSchools, regions, filters, tagFi
             <Switch size="sm" isSelected={Boolean(filters.followed)} onChange={(on) => update({ followed: on ? '1' : '' })} className="h-9">只看关注</Switch>
           </>}
         >
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+            <RankingFilters boards={boards} active={board} filters={filters} onChange={update} />
             <FilterSelect label="招生方式" value={filters.route} options={ROUTE_OPTIONS} onChange={(route) => update({ route })} />
-            <FilterSelect label="软科排名" value={filters.rank} options={RANKS} onChange={(rank) => update({ rank })} />
           </div>
+          <RankingNote board={board} />
         </SchoolFilterBar>
       </section>
 
@@ -277,7 +281,7 @@ export function MajorResults({ subjects, initialSchools, regions, filters, tagFi
           </p>
         )}
         <ul className="divide-y divide-separator-border">
-          {results.slice((current - 1) * PAGE_SIZE, current * PAGE_SIZE).map(({ result }) => <SchoolCard key={result.school.slug} result={result} now={now} />)}
+          {results.slice((current - 1) * PAGE_SIZE, current * PAGE_SIZE).map(({ result }) => <SchoolCard key={result.school.slug} result={result} board={board.id} now={now} />)}
         </ul>
         {pages > 1 && (
           <div className="flex justify-center border-t border-separator-border p-4">

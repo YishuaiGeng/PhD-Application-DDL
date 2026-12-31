@@ -17,6 +17,7 @@ import {
 } from '@/lib/deadline';
 import { buildIcs, downloadIcs } from '@/lib/ics';
 import { relatedSubjects } from '@/lib/major';
+import { DEFAULT_BOARD, type RankingBoard } from '@/lib/rankings';
 import { schoolQuery } from '@/lib/school-query';
 import { useResultList } from '@/hooks/use-result-list';
 import { withBase } from '@/lib/url';
@@ -27,6 +28,7 @@ import { FilterSelect, SubjectPicker } from './filters';
 import { InstituteHint } from './institute-hint';
 import { MajorResults } from './major-results';
 import { Providers } from './providers';
+import { RankingFilters, RankingNote } from '@/components/app/ranking-browser';
 import { SchoolFilterBar } from './school-filters';
 import { outlinedField, panel, quietButton, resultTarget } from './styles';
 
@@ -36,12 +38,12 @@ const WINDOWS = [['0', '今天'], ['3', '3 天内'], ['7', '7 天内'], ['30', '
 const PAST_WINDOWS = [['0', '今天'], ['3', '近 3 天'], ['7', '近 7 天'], ['14', '近 14 天']] as const;
 const STATUSES = [['active', '未截止'], ['open', '进行中'], ['upcoming', '尚未开始'], ['closed', '近 14 天已截止']] as const;
 const AUDIENCES = [['domestic', '国内考生'], ['international', '国际 / 港澳台'], ['all', '全部']] as const;
-const RANKS = [['all', '不限'], ['50', '前 50'], ['100', '前 100'], ['200', '前 200']] as const;
 const ROUTE_OPTIONS = [['all', '不限'], ...ROUTES.map((route) => [route, route] as const)] as const;
 
 interface Props {
   /** JSON 字符串，体积比 Astro 逐字段序列化小得多 */
   data: string;
+  boards: RankingBoard[];
   regions: readonly string[];
   moreTags: readonly SchoolTagGroup[];
   subjects: SubjectOption[];
@@ -49,13 +51,13 @@ interface Props {
   initialNow: number;
 }
 
-export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, initialNow }: Props) {
+export function DeadlineBoard({ data, boards, regions, moreTags, subjects, institutes, initialNow }: Props) {
   const { items, schools } = useMemo(() => {
     const parsed = JSON.parse(data) as { items: DeadlineItem[]; schools: DeadlineSchool[] };
     return { items: parsed.items, schools: new Map(parsed.schools.map((school) => [school.slug, school])) };
   }, [data]);
   const now = useNow(initialNow, 60_000);
-  const { filters, tagFilters, set, reset } = useSchoolFilters(DEFAULT_FILTERS, moreTags);
+  const { filters, board, tagFilters, set, reset } = useSchoolFilters(DEFAULT_FILTERS, moreTags, boards);
   const { count: followCount, isFollowed } = useFollows();
   const [page, setPage] = useState(1);
   const [opened, setOpened] = useState<DeadlineItem>();
@@ -106,7 +108,16 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
   const openSubject = () => {
     if (suggested) update({ subjects: suggested.id, q: '', state: 'all' });
   };
-  const schoolSearch = query ? `?q=${encodeURIComponent(filters.q.trim())}` : filters.followed && followCount ? '?followed=1' : '';
+  const rankingParams = new URLSearchParams();
+  if (board.id !== DEFAULT_BOARD) rankingParams.set('board', board.id);
+  if (filters.ranked) rankingParams.set('ranked', '1');
+  const schoolParams = new URLSearchParams(rankingParams);
+  if (query) schoolParams.set('q', filters.q.trim());
+  else if (filters.followed && followCount) schoolParams.set('followed', '1');
+  if (filters.rank !== 'all') {
+    rankingParams.set('rank', filters.rank);
+    schoolParams.set('ranked', '1');
+  }
 
   const picker = (
     <SubjectPicker options={subjects} value={filters.subjects}
@@ -120,7 +131,7 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
         <section aria-label="按专业查找" className="flex flex-col gap-2">
           {picker}
           {chosen.length === 1 && !chosen[0].id.startsWith('g:') && (
-            <a href={withBase(`/majors/${chosen[0].id}/`)} className="w-fit text-body-2-medium text-link">查看{chosen[0].name}专业介绍</a>
+            <a href={withBase(`/majors/${chosen[0].id}/${rankingParams.size ? `?${rankingParams}` : ''}`)} className="w-fit text-body-2-medium text-link">查看{chosen[0].name}专业介绍</a>
           )}
           {related.length > 0 && (
             <div className="flex flex-wrap items-center gap-2 text-body-2-regular text-text-secondary">
@@ -132,7 +143,7 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
           )}
         </section>
         <InstituteHint subjects={filters.subjects} entries={institutes} now={now} />
-        <MajorResults subjects={chosen} regions={regions} filters={filters} tagFilters={tagFilters} now={now} isFollowed={isFollowed} onChange={set} onReset={() => { reset(); setPage(1); }} />
+        <MajorResults subjects={chosen} boards={boards} board={board} regions={regions} filters={filters} tagFilters={tagFilters} now={now} isFollowed={isFollowed} onChange={set} onReset={() => { reset(); setPage(1); }} />
       </Providers>
     );
   }
@@ -197,13 +208,14 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
             </Button>
           )}
         >
-          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-3 lg:grid-cols-6">
             <div className="col-span-full min-w-0">{picker}</div>
+            <RankingFilters boards={boards} active={board} filters={filters} onChange={update} />
             <FilterSelect label="招生方式" value={filters.route} options={ROUTE_OPTIONS} onChange={(route) => update({ route })} />
-            <FilterSelect label="软科排名" value={filters.rank} options={RANKS} onChange={(rank) => update({ rank })} />
             <FilterSelect label="状态" value={filters.status} options={STATUSES} onChange={(status) => update({ status, within: 'all' })} />
             <FilterSelect label="考生类型" value={filters.audience} options={AUDIENCES} onChange={(audience) => update({ audience })} />
           </div>
+          <RankingNote board={board} />
         </SchoolFilterBar>
         {filters.route !== 'all' && <p className="text-body-2-regular text-text-secondary">名称未注明招生方式的批次也会列出。</p>}
       </section>
@@ -256,6 +268,7 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
                   key={item.id}
                   item={item}
                   school={schools.get(item.school)!}
+                  board={board.id}
                   now={now}
                   onOpen={setOpened}
                   showKind={filters.kind === 'all'}
@@ -275,7 +288,7 @@ export function DeadlineBoard({ data, regions, moreTags, subjects, institutes, i
             <div className="flex flex-wrap justify-center gap-2">
               {range && <Button size="small" variant="secondary" onClick={() => update({ within: 'all' })}>{past ? '查看近 14 天' : '不限时间'}</Button>}
               {recent && <Button size="small" variant="secondary" onClick={() => update({ status: 'closed', within: 'all' })}>查看近 14 天已截止批次</Button>}
-              <ButtonLink href={withBase(`/schools/${schoolSearch}`)} variant="secondary" size="small">
+              <ButtonLink href={withBase(`/schools/${schoolParams.size ? `?${schoolParams}` : ''}`)} variant="secondary" size="small">
                 {filters.followed && followCount && !query ? '查看已关注院校' : '打开院校库'}
               </ButtonLink>
             </div>

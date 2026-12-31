@@ -24,6 +24,23 @@ const match = (over: Partial<DeadlineItem>, filters = {}, now = at('2026-12-30T1
   return matchesDeadline(item(over), school, params, now, () => false, schoolTagFilters(moreTags, params.extraTag));
 };
 
+test('截止批次与学校摘要共用所选榜单，缺失名次时不借用软科总榜', () => {
+  const ranked = { ...school, rankings: { bcur: '30', qs: '=95' } };
+  const check = (board: string, rank: string, only = '') => matchesDeadline(
+    item(), ranked, { ...DEFAULT_FILTERS, board, rank, ranked: only }, at('2026-12-30T12:00:00'),
+    () => false, schoolTagFilters(moreTags, 'all'),
+  );
+  assert.ok(check('bcur', '50'));
+  assert.ok(!check('qs', '50'));
+  assert.ok(check('qs', '100'));
+  assert.ok(!check('the', '100'));
+  assert.ok(check('the', 'all'));
+  assert.ok(!check('the', 'all', '1'));
+  assert.ok(check('qs', 'all', '1'));
+  assert.equal(schoolSummary(ranked, { board: 'qs', showLevel: false }), '北京市 · QS =95');
+  assert.equal(schoolSummary(ranked, { board: 'the', showLevel: false }), '北京市 · THE 未收录');
+});
+
 test('次日 00:00 显示为前一天 24:00，天数也按前一天算', () => {
   const end = '2026-12-22T00:00:00+08:00';
   assert.deepEqual(formatEnd(end), { date: '2026-12-21', weekday: '周一', time: '24:00' });

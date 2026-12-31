@@ -1,5 +1,6 @@
 ---
 import { MajorDetail } from '@/components/app/major-detail';
+import { rankingBoards } from '@/data/school-rankings';
 import { Chip } from '@/components/base/badges/chip';
 import { catalog } from '@/data/major-catalog';
 import { dataAddedOn, dataCheckedOn, moreTagGroups, schoolRegions } from '@/data/deadlines';
@@ -54,6 +55,7 @@ const related = catalog.map(({ entry }) => entry).filter(({ id }) => relatedIds.
     client:load
     subject={{ id: entry.id, name: entry.name }}
     data={JSON.stringify(schools)}
+    boards={rankingBoards}
     regions={schoolRegions}
     moreTags={moreTagGroups}
     initialNow={buildNow}

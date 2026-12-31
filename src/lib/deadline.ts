@@ -1,3 +1,5 @@
+import { boardNames, DEFAULT_BOARD, rankLabel, withinRank, type SchoolRankings } from './rankings.ts';
+
 /**
  * 截止项的时间推导与筛选规则。纯函数，构建时与浏览器共用，全部按北京时间计算。
  */
@@ -34,6 +36,7 @@ export interface DeadlineSchool {
   city?: string;
   /** 软科中国大学排名名次 */
   rank?: number;
+  rankings?: SchoolRankings;
   disciplines: string[];
   /** 985、211、双一流、C9 等 */
   tags: string[];
@@ -72,10 +75,15 @@ export const SCHOOL_LEVELS = [...PRIMARY_LEVELS, 'C9'];
 export const topLevel = (tags: readonly string[]) => PRIMARY_LEVELS.find((level) => tags.includes(level));
 
 /** 已单独展示院校标签时，摘要中省略层次。 */
-export const schoolSummary = (
-  { region, tags, rank, institute }: Pick<DeadlineSchool, 'region' | 'tags' | 'rank' | 'institute'>,
-  { showLevel = true } = {},
-) => [region, showLevel && topLevel(tags), rank && `软科 ${rank}`, institute && '培养单位'].filter(Boolean).join(' · ');
+export function schoolSummary(
+  school: Pick<DeadlineSchool, 'region' | 'tags' | 'rank' | 'rankings' | 'institute'>,
+  { showLevel = true, board = DEFAULT_BOARD } = {},
+) {
+  const rank = rankLabel(school, board);
+  const display = !school.institute && (rank || board !== DEFAULT_BOARD)
+    && `${boardNames[board]} ${rank ?? '未收录'}`;
+  return [school.region, showLevel && topLevel(school.tags), display, school.institute && '培养单位'].filter(Boolean).join(' · ');
+}
 
 export const KIND_LABEL: Record<DeadlineKind, string> = {
   registration: '报名',
@@ -212,7 +220,9 @@ export const audienceOf = (label: string): Audience =>
 /** 同一栏匹配任一项，多个选项用逗号分隔，all 表示不限。 */
 export interface SchoolFilters {
   region: string;
-  /** 软科排名上限 */
+  board: string;
+  ranked: string;
+  /** 所选榜单的排名上限 */
   rank: string;
   tag: string;
   type: string;
@@ -228,7 +238,7 @@ export function countSelectedFilters<K extends string>(filters: Record<NoInfer<K
 }
 
 export const SCHOOL_FILTER_DEFAULTS = { region: 'all', tag: 'all', type: 'all', extraTag: 'all' };
-export const MAJOR_FILTER_DEFAULTS = { ...SCHOOL_FILTER_DEFAULTS, route: 'all', rank: 'all' };
+export const MAJOR_FILTER_DEFAULTS = { ...SCHOOL_FILTER_DEFAULTS, route: 'all', board: DEFAULT_BOARD, rank: 'all', ranked: '' };
 export const DEADLINE_FILTER_DEFAULTS = { ...MAJOR_FILTER_DEFAULTS, status: 'active', audience: 'domestic' };
 
 export interface SchoolTagGroup {
@@ -250,12 +260,12 @@ export function normalizeSchoolTags({ tag, extraTag }: Pick<SchoolFilters, 'tag'
 }
 
 export function matchesSchool(
-  school: Pick<DeadlineSchool, 'region' | 'rank' | 'tags' | 'type'>,
-  { region, rank, tag, type }: SchoolFilters,
+  school: Pick<DeadlineSchool, 'region' | 'rank' | 'rankings' | 'tags' | 'type'>,
+  { region, board, rank, ranked, tag, type }: SchoolFilters,
   tagFilters: SchoolTagFilters,
 ) {
   return (region === 'all' || region.split(',').includes(school.region))
-    && (rank === 'all' || Boolean(school.rank && school.rank <= Number(rank)))
+    && withinRank(rankLabel(school, board), ranked ? 'ranked' : rank)
     && (tag === 'all' || tag.split(',').some((level) => school.tags.includes(level)))
     && (type === 'all' || type.split(',').includes(school.type))
     && tagFilters.matches(school.tags);

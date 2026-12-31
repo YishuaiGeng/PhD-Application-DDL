@@ -50,9 +50,9 @@ export function FilterRow({ label, options, value, onChange, multiple = false, f
 
 interface SchoolFilterRowsProps {
   regions: readonly string[];
-  filters: Omit<SchoolFilters, 'rank'>;
+  filters: Omit<SchoolFilters, 'rank' | 'ranked' | 'board'>;
   tagFilters: SchoolTagFilters;
-  onChange: (patch: Partial<Omit<SchoolFilters, 'rank'>>) => void;
+  onChange: (patch: Partial<SchoolFilterRowsProps['filters']>) => void;
 }
 
 interface FilterBarProps {

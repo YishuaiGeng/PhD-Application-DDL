@@ -3,14 +3,18 @@ import { DeadlineBoard } from '@/components/app/deadline-board';
 import { currentDeadlines, deadlineSchools, moreTagGroups, schoolRegions, subjectOptions } from '@/data/deadlines';
 import { instituteEntries } from '@/data/institute-partners';
 import { instituteSchools } from '@/data/institutes';
+import { rankingBoards, schoolRankings } from '@/data/school-rankings';
 import { SITE } from '@/data/site';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { buildNow } from '@/lib/clock';
 
 const items = currentDeadlines(buildNow);
 const listed = new Set(items.map(({ school }) => school));
-const data = JSON.stringify({ items, schools: [...deadlineSchools, ...instituteSchools].filter(({ slug }) => listed.has(slug)) });
+const schools = [...deadlineSchools, ...instituteSchools]
+  .filter(({ slug }) => listed.has(slug))
+  .map((school) => ({ ...school, rankings: schoolRankings.get(school.slug) }));
+const data = JSON.stringify({ items, schools });
 ---
 <BaseLayout title={`${SITE.year} 年博士招生截止日期`} active="deadlines" directory>
-  <DeadlineBoard client:load data={data} regions={schoolRegions} moreTags={moreTagGroups} subjects={subjectOptions} institutes={instituteEntries(buildNow)} initialNow={buildNow} />
+  <DeadlineBoard client:load data={data} boards={rankingBoards} regions={schoolRegions} moreTags={moreTagGroups} subjects={subjectOptions} institutes={instituteEntries(buildNow)} initialNow={buildNow} />
 </BaseLayout>

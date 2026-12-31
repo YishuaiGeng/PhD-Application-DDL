@@ -83,6 +83,7 @@ const SCHOOL_ROW_GRID = cx(GRID, 'lg:grid-cols-[minmax(0,1fr)_8.5rem_9.5rem_2.5r
 interface RowProps {
   item: DeadlineItem;
   school: DeadlineSchool;
+  board?: string;
   now: number;
   onOpen: (item: DeadlineItem) => void;
   /** 院校详情页内不重复显示校名 */
@@ -90,7 +91,7 @@ interface RowProps {
   showKind?: boolean;
 }
 
-export function DeadlineRow({ item, school, now, onOpen, hideSchool = false, showKind = false }: RowProps) {
+export function DeadlineRow({ item, school, board, now, onOpen, hideSchool = false, showKind = false }: RowProps) {
   const due = dueOf(item, now);
   const at = isStartDue(item, now) ? formatStart(due) : formatEnd(due);
   const closed = windowState(item.start, item.end, now) === 'closed';
@@ -109,7 +110,7 @@ export function DeadlineRow({ item, school, now, onOpen, hideSchool = false, sho
                 {school.name}
               </a>
               <p className="text-body-2-regular text-text-secondary">
-                {schoolSummary(school, { showLevel: false })}
+                {schoolSummary(school, { showLevel: false, board })}
               </p>
             </div>
           </div>

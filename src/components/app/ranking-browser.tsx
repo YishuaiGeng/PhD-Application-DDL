@@ -2,19 +2,21 @@ import { RiExternalLinkLine } from '@remixicon/react';
 import { Header, ListBoxSection } from 'react-aria-components';
 import { Select, SelectItem } from '@/components/base/select/select';
 import type { SchoolRecord } from '@/data/school-records';
-import type { RankingBoard } from '@/lib/rankings';
+import { RANK_OPTIONS, type RankingBoard } from '@/lib/rankings';
 import { cx } from '@/utils/cx';
+import { FilterSelect } from '@/components/app/filters';
 
 interface Props {
   boards: RankingBoard[];
   active: RankingBoard;
 }
 
-export function RankingSelect({ boards, active, onChange }: Props & { onChange: (board: string) => void }) {
+export function RankingSelect({ boards, active, onChange, showLabel }: Props & { onChange: (board: string) => void; showLabel?: boolean }) {
   const groups = [...new Set(boards.map(({ group }) => group))];
   return (
     <Select
-      aria-label="排名榜单" value={active.id} onChange={(key) => onChange(String(key))}
+      label={showLabel ? '排名榜单' : undefined} aria-label={showLabel ? undefined : '排名榜单'}
+      value={active.id} onChange={(key) => onChange(String(key))}
       className="min-w-0 max-w-full max-sm:flex-1"
       renderValue={<span className="text-start text-balance whitespace-normal max-sm:text-body-2-medium">{active.label}</span>}
     >
@@ -27,6 +29,37 @@ export function RankingSelect({ boards, active, onChange }: Props & { onChange: 
         </ListBoxSection>
       ))}
     </Select>
+  );
+}
+
+interface RankingFilterProps extends Props {
+  filters: { rank: string; ranked: string };
+  onChange: (patch: { board?: string; rank?: string; ranked?: string }) => void;
+}
+
+export function RankingFilters({ boards, active, filters, onChange }: RankingFilterProps) {
+  return (
+    <>
+      <div className="relative col-span-2 min-w-0">
+        <RankingSelect boards={boards} active={active} showLabel onChange={(board) => onChange({ board })} />
+        <a href={active.source} target="_blank" rel="noopener noreferrer"
+          className="absolute end-0 top-0 flex items-center gap-1 rounded-md text-caption-1-medium text-link outline-none hover:underline focus-visible:ring-2 focus-visible:ring-border-focus-ring">
+          榜单来源<RiExternalLinkLine aria-hidden className="size-3.5" />
+        </a>
+      </div>
+      <FilterSelect label="排名范围" value={filters.ranked ? 'ranked' : filters.rank} options={RANK_OPTIONS}
+        onChange={(value) => onChange(value === 'ranked' ? { rank: 'all', ranked: '1' } : { rank: value, ranked: '' })} />
+    </>
+  );
+}
+
+export function RankingNote({ board }: { board: RankingBoard }) {
+  if (!board.note) return null;
+  return (
+    <p className="w-full text-body-2-regular text-text-secondary">
+      {board.note}
+      {board.records && <a href={board.records} target="_blank" rel="noopener noreferrer" className="ms-1 text-link">查看转录表</a>}
+    </p>
   );
 }
 

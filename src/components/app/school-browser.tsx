@@ -9,7 +9,7 @@ import { SearchField } from '@/components/base/search-field/search-field';
 import { Switch } from '@/components/base/switch/switch';
 import type { SubjectOption } from '@/data/deadlines';
 import type { SchoolRecord } from '@/data/school-records';
-import { rankPosition, type RankingBoard } from '@/lib/rankings';
+import { DEFAULT_BOARD, rankPosition, type RankingBoard } from '@/lib/rankings';
 import { useFollows } from '@/hooks/use-follows';
 import { useNow } from '@/hooks/use-now';
 import { useSchoolFilters } from '@/hooks/use-school-filters';
@@ -22,7 +22,7 @@ import { cx } from '@/utils/cx';
 import { FilterSelect, SubjectPicker } from './filters';
 import { FollowButton } from './follow-button';
 import { Providers } from './providers';
-import { RankingDetails, RankingSelect } from './ranking-browser';
+import { RankingDetails, RankingNote, RankingSelect } from './ranking-browser';
 import { SchoolBadges } from '@/components/app/school-badges';
 import { SchoolFilterBar } from './school-filters';
 import { SchoolLogo } from './school-logo';
@@ -31,7 +31,7 @@ import { outlinedField, panel, quietButton, resultTarget } from './styles';
 const PAGE_SIZE = 24;
 const COMPARE_LIMIT = 3;
 const PANEL_DEFAULTS = { ...SCHOOL_FILTER_DEFAULTS, city: 'all', status: 'all', review: 'all' };
-const DEFAULTS = { ...PANEL_DEFAULTS, q: '', subjects: '', board: 'bcur', ranked: '', followed: '' };
+const DEFAULTS = { ...PANEL_DEFAULTS, q: '', subjects: '', board: DEFAULT_BOARD, ranked: '', followed: '' };
 const STATUSES = [['all', '不限'], ['open', '报名中'], ['upcoming', '尚未开始'], ['closed', '已截止'], ['pending', '日期待收录']] as const;
 const REVIEWS = [['all', '不限'], ['笔试', '有笔试记录'], ['面试', '有面试记录'], ['pending', '考核待核实']] as const;
 const GRID = 'lg:grid lg:grid-cols-[minmax(0,13rem)_7rem_9.5rem_minmax(0,1fr)_6.5rem] lg:items-center lg:gap-x-5';
@@ -82,14 +82,13 @@ interface Props {
 export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initialNow }: Props) {
   const schools = useMemo(() => JSON.parse(data) as SchoolRecord[], [data]);
   const now = useNow(initialNow, 60_000);
-  const { filters, tagFilters, set, reset } = useSchoolFilters(DEFAULTS, moreTags);
+  const { filters, board, tagFilters, set, reset } = useSchoolFilters(DEFAULTS, moreTags, boards);
   const { isFollowed } = useFollows();
   const [page, setPage] = useState(1);
   const [selected, setSelected] = useState<string[]>([]);
   const [comparing, setComparing] = useState(false);
   const [rankingSchool, setRankingSchool] = useState<SchoolRecord>();
   const { listRef, showResults } = useResultList();
-  const board = boards.find(({ id }) => id === filters.board) ?? boards[0];
 
   const cities = useMemo(
     () => optionsFrom(schools.filter(({ region }) => filters.region === 'all' || filters.region.split(',').includes(region)).flatMap(({ city }) => city ?? [])),
@@ -99,7 +98,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
   const words = schoolQuery(filters.q).split(' ');
   const matched = schools.filter((school) => (
     words.every((word) => `${school.name} ${school.region} ${school.city ?? ''}`.toLowerCase().includes(word))
-    && matchesSchool(school, { ...filters, rank: 'all' }, tagFilters)
+    && matchesSchool(school, { ...filters, rank: 'all', ranked: '' }, tagFilters)
     && (filters.city === 'all' || school.city === filters.city)
     && offersSubject(school.disciplines, filters.subjects)
     && (filters.status === 'all' || registrationOf(school, now).state === filters.status)
@@ -169,12 +168,7 @@ export function SchoolBrowser({ data, regions, subjects, boards, moreTags, initi
               <span className="max-sm:hidden">榜单来源</span><RiExternalLinkLine aria-hidden className="size-4 sm:hidden" />
             </a>
           </div>
-          {board.note && (
-            <p className="w-full text-body-2-regular text-text-secondary">
-              {board.note}
-              {board.records && <a href={board.records} target="_blank" rel="noopener noreferrer" className="ms-1 text-link">查看转录表</a>}
-            </p>
-          )}
+          <RankingNote board={board} />
         </header>
         <div aria-hidden className={cx('hidden border-t border-separator-border bg-background-secondary-default px-6 py-2 text-body-2-medium text-text-secondary', GRID)}>
           <span>院校</span><span>排名</span><span>考核</span><span>报名与简章</span><span className="text-end">关注与对比</span>

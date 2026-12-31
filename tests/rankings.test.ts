@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
-import { indexRankings, rankPosition } from '../src/lib/rankings.ts';
+import { boardNames, indexRankings, normalizeRanking, rankPosition, withinRank } from '../src/lib/rankings.ts';
 
 const read = (path: string) => JSON.parse(readFileSync(new URL(`../src/data/${path}`, import.meta.url), 'utf8'));
 const schools = [...read('university-catalog.json'), ...read('degree-units.json')];
@@ -20,6 +20,7 @@ test('各版榜单保留年份与公开来源，所有名次对应唯一的站�
     assert.equal(new URL(board.source).protocol, 'https:');
   }
   for (const { id, rows } of boards) {
+    assert.ok(boardNames[id], `缺少简称 ${id}`);
     assert.match(id, /^[a-z][a-z0-9-]+$/);
     assert.ok(rows.length > 0);
     let prev = 0;
@@ -30,6 +31,26 @@ test('各版榜单保留年份与公开来源，所有名次对应唯一的站�
       prev = rankPosition(label);
     }
   }
+});
+
+test('前 N 按完整区间判断，保留并列和参考名次，不推断开放区间', () => {
+  assert.ok(withinRank('=50', '50'));
+  assert.ok(withinRank('100*', '100'));
+  assert.ok(!withinRank('医2 · 参考 37', '20'));
+  assert.ok(withinRank('医2 · 参考 37', '50'));
+  assert.ok(!withinRank('451–550', '500'));
+  assert.ok(withinRank('401-500', '500'));
+  assert.ok(!withinRank('500+', '1000'));
+  assert.ok(withinRank('500+', 'ranked'));
+  assert.ok(!withinRank(undefined, 'ranked'));
+  assert.ok(withinRank(undefined, 'all'));
+});
+
+test('排名链接还原时忽略未知榜单或范围，数字范围优先于仅看有排名', () => {
+  const choices = [{ id: 'qs', label: 'QS', group: '世界大学', source: '' }];
+  assert.deepEqual(normalizeRanking({ board: 'qs', ranked: '1', rank: '100' }, choices), { board: 'qs', ranked: '', rank: '100' });
+  assert.deepEqual(normalizeRanking({ board: 'constructor', ranked: '0', rank: 'oops' }, choices), { board: 'bcur', ranked: '', rank: 'all' });
+  assert.deepEqual(normalizeRanking({ board: 'qs', ranked: '1' }, choices), { board: 'qs', ranked: '1' });
 });
 
 test('保留并列、区间与参考排名，按名次排序，缺失的排在最后', () => {
