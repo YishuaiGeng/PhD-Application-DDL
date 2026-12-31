@@ -3717,7 +3717,17 @@
     },
     "degree-83201": {
       "kind": "admissions",
-      "url": "https://calt.spacechina.com/n487/n2678/n2681/index.html"
+      "url": "https://calt.spacechina.com/n487/n2678/n2681/index.html",
+      "related": [
+        {
+          "name": "航天科技集团 2027 年招生公告",
+          "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/content.html"
+        },
+        {
+          "name": "本单位博士简章（PDF 第 9 页）",
+          "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=9"
+        }
+      ]
     },
     "degree-83221": {
       "kind": "platform",
@@ -3728,24 +3738,62 @@
       "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367814.dhtml"
     },
     "degree-83256": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368532.dhtml"
+      "kind": "guide",
+      "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/content.html",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368532.dhtml",
+      "related": [
+        {
+          "name": "本单位博士简章（PDF 第 16 页）",
+          "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=16"
+        }
+      ]
     },
     "degree-83266": {
       "kind": "guide",
-      "url": "https://www.cast.cn/news/9070"
+      "url": "https://www.cast.cn/news/9070",
+      "related": [
+        {
+          "name": "航天科技集团 2027 年招生公告",
+          "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/content.html"
+        },
+        {
+          "name": "本单位博士简章（PDF 第 21 页）",
+          "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=21"
+        }
+      ]
     },
     "degree-83276": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368539.dhtml"
+      "kind": "guide",
+      "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/content.html",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368539.dhtml",
+      "related": [
+        {
+          "name": "本单位博士简章（PDF 第 52 页）",
+          "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=52"
+        }
+      ]
     },
     "degree-83277": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367807.dhtml"
+      "kind": "guide",
+      "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/content.html",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367807.dhtml",
+      "related": [
+        {
+          "name": "本单位博士简章（PDF 第 65 页）",
+          "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=65"
+        }
+      ]
     },
     "degree-83285": {
-      "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368101.dhtml"
+      "kind": "guide",
+      "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/content.html",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368101.dhtml",
+      "related": [
+        {
+          "name": "本单位博士简章（PDF 第 40 页）",
+          "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=40"
+        }
+      ]
     },
     "degree-83301": {
       "kind": "platform",

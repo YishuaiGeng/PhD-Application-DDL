@@ -913,8 +913,16 @@
     "codeSource": "https://graschool.ahu.edu.cn/_upload/article/files/a4/fb/e662832344fabb72cb23eabfb912/3dc2799e-ebc4-4512-aa8c-43dd713c3566.pdf#page=42",
     "type": "科研院所",
     "category": "institute",
-    "evidence": "approved",
+    "evidence": "admissions",
     "sources": [
+      {
+        "title": "航天动力技术研究院 2027 年博士招生专业目录（PDF 第 20 页起）",
+        "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=20",
+        "disciplines": [
+          "0856",
+          "0858"
+        ]
+      },
       {
         "title": "国务院学位委员会 2023 年度审核增列的博士、硕士学位授予单位及其学位授权点名单",
         "url": "https://www.moe.gov.cn/srcsite/A22/yjss_xwgl/moe_818/202411/W020241107526184052781.pdf#page=3",
@@ -994,6 +1002,13 @@
     "evidence": "admissions",
     "introduction": "2027 年电子信息专业学位博士按两批安排。第一批未完成招生计划时才继续第二批，第二批以实际通知为准。",
     "sources": [
+      {
+        "title": "上海航天技术研究院 2027 年博士招生专业目录（PDF 第 45 页起）",
+        "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=45",
+        "disciplines": [
+          "0854"
+        ]
+      },
       {
         "title": "上海航天技术研究院 2027 年博士研究生招生简章",
         "url": "https://yz.chsi.com.cn/sch/viewZszc--infoId-3577424768%2CcategoryId-10462357%2CschId-368101%2Cmindex-12.dhtml",
@@ -1312,8 +1327,19 @@
     "codeSource": "https://graschool.ahu.edu.cn/_upload/article/files/a4/fb/e662832344fabb72cb23eabfb912/3dc2799e-ebc4-4512-aa8c-43dd713c3566.pdf#page=42",
     "type": "科研院所",
     "category": "institute",
-    "evidence": "approved",
+    "evidence": "admissions",
     "sources": [
+      {
+        "title": "中国运载火箭技术研究院 2027 年博士招生专业目录（PDF 第 12 页起）",
+        "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=12",
+        "disciplines": [
+          "0804",
+          "0809",
+          "0811",
+          "0825",
+          "0854"
+        ]
+      },
       {
         "title": "国务院学位委员会 2023 年度审核增列的博士、硕士学位授权点名单",
         "url": "https://www.moe.gov.cn/srcsite/A22/yjss_xwgl/moe_818/202411/W020241107528569554903.pdf#page=2",
@@ -1333,6 +1359,8 @@
     "disciplines": [
       "0804",
       "0809",
+      "0811",
+      "0825",
       "0854"
     ],
     "logoUrl": "/college-logos/degree-83201.jpg",
@@ -1395,8 +1423,15 @@
     "codeSource": "https://graschool.ahu.edu.cn/_upload/article/files/a4/fb/e662832344fabb72cb23eabfb912/3dc2799e-ebc4-4512-aa8c-43dd713c3566.pdf#page=42",
     "type": "科研院所",
     "category": "institute",
-    "evidence": "approved",
+    "evidence": "admissions",
     "sources": [
+      {
+        "title": "西安微电子技术研究所 2027 年博士招生专业目录（PDF 第 55 页起）",
+        "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=55",
+        "disciplines": [
+          "0812"
+        ]
+      },
       {
         "title": "国务院学位委员会 2023 年度审核增列的博士、硕士学位授权点名单",
         "url": "https://www.moe.gov.cn/srcsite/A22/yjss_xwgl/moe_818/202411/W020241107528569554903.pdf#page=11",
@@ -1643,8 +1678,18 @@
     "codeSource": "https://graschool.ahu.edu.cn/_upload/article/files/a4/fb/e662832344fabb72cb23eabfb912/3dc2799e-ebc4-4512-aa8c-43dd713c3566.pdf#page=42",
     "type": "科研院所",
     "category": "institute",
-    "evidence": "approved",
+    "evidence": "admissions",
     "sources": [
+      {
+        "title": "中国空间技术研究院 2027 年博士招生专业目录（PDF 第 26 页起）",
+        "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=26",
+        "disciplines": [
+          "0811",
+          "0825",
+          "0854",
+          "0855"
+        ]
+      },
       {
         "title": "国务院学位委员会 2023 年度审核增列的博士、硕士学位授权点名单",
         "url": "https://www.moe.gov.cn/srcsite/A22/yjss_xwgl/moe_818/202411/W020241107528569554903.pdf#page=13",
@@ -1655,6 +1700,8 @@
       }
     ],
     "disciplines": [
+      "0811",
+      "0825",
       "0854",
       "0855"
     ],
@@ -3073,9 +3120,16 @@
     "codeSource": "https://www.bjeea.cn/html/yk/fujian/2026/1007/88383.html",
     "type": "科研院所",
     "category": "institute",
-    "evidence": "approved",
+    "evidence": "admissions",
     "introduction": "2017 年审核名单以中国航天科技集团公司第十一研究院列名。",
     "sources": [
+      {
+        "title": "中国航天空气动力技术研究院 2027 年博士招生专业目录（PDF 第 67 页起）",
+        "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=67",
+        "disciplines": [
+          "0801"
+        ]
+      },
       {
         "title": "国务院学位委员会 2017 年审核增列的博士、硕士学位授权点名单",
         "url": "https://www.moe.gov.cn/srcsite/A22/yjss_xwgl/moe_818/201803/W020180326549449760113.pdf#page=15",
