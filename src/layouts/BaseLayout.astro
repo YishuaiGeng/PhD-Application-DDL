@@ -38,7 +38,7 @@ const { title, active, directory = false, description = SITE.tagline, consultati
     <header class="sticky top-0 z-30 border-b border-separator-border">
       <!-- 单独放置模糊层，避免固定定位的辅导按钮以页头为定位基准。 -->
       <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10 bg-background-full/85 backdrop-blur-md"></div>
-      <div class="mx-auto grid max-w-6xl grid-cols-[1fr_auto] items-center gap-x-1 px-4 sm:gap-x-4 sm:px-6 lg:grid-cols-[1fr_auto_1fr]">
+      <div class="page-frame grid grid-cols-[1fr_auto] items-center gap-x-1 sm:gap-x-4 lg:grid-cols-[1fr_auto_1fr]">
         <a href={withBase('/')} class="flex h-14 items-center gap-1 text-headline-semibold whitespace-nowrap text-text-primary sm:h-16 sm:gap-2">
           <RiGraduationCapFill className="size-6 text-accent-500" aria-hidden="true" />
           {SITE.name}
@@ -59,14 +59,14 @@ const { title, active, directory = false, description = SITE.tagline, consultati
       </div>
     </header>
     <main id="main-content" class={cx(
-      'mx-auto flex w-full max-w-6xl flex-1 flex-col gap-5 px-4 pb-8 sm:gap-6 sm:px-6 sm:pb-12',
+      'page-frame flex flex-1 flex-col gap-5 pb-8 sm:gap-6 sm:pb-12',
       directory ? 'pt-4 sm:pt-6' : 'pt-8 sm:pt-12',
     )}>
       {directory && <h1 class="sr-only">{title}</h1>}
       <slot />
     </main>
     <footer class="border-t border-separator-border">
-      <div class="mx-auto flex max-w-6xl flex-wrap justify-between gap-2 px-4 py-5 text-body-2-regular text-text-secondary sm:px-6">
+      <div class="page-frame flex flex-wrap justify-between gap-2 py-5 text-body-2-regular text-text-secondary">
         <span>{active === 'deadlines' && '时间均为北京时间 · '}招生信息以各院校官方通知为准</span>
         <span class="flex flex-wrap gap-x-4 gap-y-1 tabular-nums">
           <span>数据核验至 {dataCheckedOn}</span>
