@@ -20,7 +20,7 @@ export function ConsultationContent({ topic }: { topic?: string }) {
       <div className="flex flex-col gap-1">
         <p className="text-title-3-semibold text-text-primary">{coachingTitle}</p>
         <p className="text-body-2-regular text-balance text-text-secondary">
-          {topic ? <>添加后请说明「{topic}」和需要辅导的内容。</> : (
+          {topic ? <>可以聊聊「{topic}」该怎么准备。</> : (
             <><span className="inline-block">选校定位、联系导师、</span><span className="inline-block">打磨研究计划、准备面试</span></>
           )}
         </p>
@@ -29,17 +29,14 @@ export function ConsultationContent({ topic }: { topic?: string }) {
       <img src={qr} alt="耿博士的微信二维码" width={216} height={216}
         className="size-54 max-w-full rounded-2xl border border-border-button-default object-contain" />
       <div className="flex flex-col gap-1">
-        <p className="text-headline-semibold text-text-primary">微信扫码添加（非机构）</p>
-        <p className="text-caption-1-regular text-balance text-text-secondary">耿博士个人微信 · 长按识别或保存后扫码</p>
-        <p className="text-body-2-medium text-balance text-link">先聊需求和费用，合适再约</p>
+        <p className="text-headline-semibold text-text-primary">扫码添加耿博士个人微信</p>
+        {!topic && <p className="text-body-2-regular text-balance text-text-secondary">还没选好学校？可以先聊聊研究方向。</p>}
+        <p className="text-caption-1-regular text-balance text-text-secondary">微信内长按识别，或保存后从相册扫码</p>
       </div>
       <div className="flex w-full flex-wrap justify-center gap-2">
         <ButtonLink href={qr} download="预约辅导-耿博士.png" leadingIcon={RiDownloadLine} className="max-sm:[&>svg]:hidden">保存二维码</ButtonLink>
         <ButtonLink href={formUrl} target="_blank" rel="noopener noreferrer" variant="secondary" trailingIcon={RiExternalLinkLine} className="max-sm:[&>svg]:hidden">填写预约表单</ButtonLink>
       </div>
-      <p className="w-full border-t border-separator-border pt-3 text-caption-1-regular text-balance text-text-secondary sm:pt-4">
-        数智升学团队提供专业辅导，不影响本站招生信息和排序。
-      </p>
     </div>
   );
 }
