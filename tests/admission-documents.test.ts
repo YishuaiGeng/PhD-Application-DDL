@@ -4,23 +4,63 @@ import { test } from 'node:test';
 import type { AdmissionSource, SchoolAdmissions } from '../src/data/admissions.ts';
 import type { CatalogCollege } from '../src/data/major-index.ts';
 import { admissionDocuments, documentHint, publicationLabel, searchDocuments } from '../src/lib/admission-documents.ts';
+import { entryName, entryNote, portalLabels, type SchoolPortal } from '../src/lib/admission-portals.ts';
 
-test('学校研招入口与全国研招网分开登记，所有链接回到对应学校公开站点', () => {
+test('每条培养单位记录都有明确的查阅入口，全国研招网只允许指向单位页', () => {
   const read = (file: string) => JSON.parse(readFileSync(new URL(`../src/data/${file}.json`, import.meta.url), 'utf8'));
   const schools = new Set([...read('university-catalog'), ...read('degree-units')].map((school) => school.slug));
   const portals = read('admission-portals');
   assert.match(portals.checkedOn, /^20\d{2}-\d\d-\d\d$/);
+  assert.deepEqual(new Set(Object.keys(portals.schools)), schools);
+  // Preserve the addresses published by these schools. All other links must use HTTPS.
+  const httpOnly: Record<string, string> = {
+    'cn-114': 'http://www.grs.zju.edu.cn/yjszs/',
+    'cn-3429': 'http://www.grs.zju.edu.cn/yjszs/',
+    'cn-167': 'http://yjszs.jsnu.edu.cn/',
+    'cn-211': 'http://yjs.dep.dlpu.edu.cn/',
+    'cn-242': 'http://www.yz.zjut.edu.cn/',
+    'cn-365': 'http://yzb.sntcm.edu.cn/',
+    'cn-531': 'http://www.yz.gxnu.edu.cn/',
+    'degree-81301': 'http://www.cicir.ac.cn/NEW/event.html?id=abb6437c-0c8d-4d6f-a7a0-0642a0a029d5',
+  };
+  const profile = /^https:\/\/yz\.chsi\.com\.cn\/sch\/schoolInfo--schId-\d+\.dhtml$/;
   for (const slug of Object.keys(portals.schools)) {
-    const record = portals.schools[slug];
-    assert.ok(schools.has(slug), slug);
-    assert.ok(['column', 'portal'].includes(record.kind), slug);
-    for (const link of [record.url, record.portal, ...(record.departmentPages ?? []).map((d: { url: string }) => d.url)].filter(Boolean)) {
+    const record: SchoolPortal = portals.schools[slug];
+    assert.ok(Object.hasOwn(portalLabels, record.kind), slug);
+    assert.ok(record.url, slug);
+    assert.equal(profile.test(record.url), record.kind === 'platform', slug);
+    if (record.profile) assert.match(record.profile, profile);
+    const links = [record.url, record.portal, record.profile, ...(record.related ?? []).map(d => d.url),
+      ...(record.departmentPages ?? []).map(d => d.url)].filter((s): s is string => !!s);
+    assert.equal(new Set(links).size, links.length, slug);
+    for (const link of links) {
       const url = new URL(link);
-      assert.equal(url.protocol, 'https:');
-      assert.notEqual(url.hostname, 'yz.chsi.com.cn');
+      if (url.protocol === 'http:') {
+        assert.equal(link, record.url);
+        assert.equal(link, httpOnly[slug]);
+        assert.match(entryName(record), /HTTP/);
+        assert.ok(entryNote(record));
+        assert.ok(record.profile || record.kind === 'historical');
+      } else assert.equal(url.protocol, 'https:');
+      if (/(^|\.)chsi\.com\.cn$/.test(url.hostname)) {
+        assert.match(link, profile);
+        assert.ok(record.kind === 'platform' || link === record.profile);
+      }
       assert.ok(!url.username && !url.password);
+      assert.doesNotMatch(link, /(?:[?&](?:token|ticket|session|signature|password)=|\/(?:login|sso|passport)\/)/i);
     }
   }
+});
+
+test('往年通知、全国研招网单位信息和学校自建站使用不同的入口名', () => {
+  const { schools } = JSON.parse(readFileSync(new URL('../src/data/admission-portals.json', import.meta.url), 'utf8'));
+  const past = schools['degree-81301'];
+  assert.match(entryName(past), /往年/);
+  assert.match(entryNote(past)!, /2026/);
+  assert.match(entryName(schools['cn-594']), /博士招生栏目/);
+  assert.notEqual(past.url, schools['cn-594'].url);
+  assert.equal(entryName({ kind: 'platform', url: 'https://yz.chsi.com.cn/' }), '研招网单位页');
+  assert.equal(entryName({ kind: 'portal', url: 'https://example.edu.cn/' }), '学校研招网');
 });
 
 const source: AdmissionSource = { title: '博士招生简章', url: 'https://admission.example.edu.cn/20261201.pdf' };

@@ -15,6 +15,7 @@ import { catalog } from '@/data/major-catalog';
 import { universities } from '@/data/universities';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { admissionDocuments } from '@/lib/admission-documents';
+import { entryName, entryNote, type SchoolPortal } from '@/lib/admission-portals';
 import { buildNow } from '@/lib/clock';
 import type { University } from '@/lib/types';
 import { withBase } from '@/lib/url';
@@ -28,15 +29,13 @@ const { u } = Astro.props as { u: University };
 const school = deadlineSchools.find(({ slug }) => slug === u.slug)!;
 const majors = catalog.filter(({ schools }) => schools.some(({ slug }) => slug === u.slug)).map(({ entry }) => entry);
 const admissions = admissionsOf(u.slug);
-interface SchoolPortal {
-  url: string;
-  kind: string;
-  portal?: string;
-  departmentPages?: { name: string; url: string }[];
-}
-const entry = (portals.schools as Record<string, SchoolPortal | undefined>)[u.slug];
+const entries: Record<string, SchoolPortal | undefined> = portals.schools as Record<string, SchoolPortal>;
+const entry = entries[u.slug];
+const note = entry && entryNote(entry);
 const related = [
   ...(entry?.portal ? [{ name: '学校研招网', url: entry.portal }] : []),
+  ...(entry?.profile ? [{ name: '研招网单位页', url: entry.profile }] : []),
+  ...(entry?.related ?? []),
   ...(entry?.departmentPages ?? []),
 ];
 const documents = admissionDocuments(admissions, catalogsOfSchool(u.slug));
@@ -72,9 +71,15 @@ const heading = 'px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6'
     <div class="flex flex-wrap gap-2">
       <FollowButton client:load slug={u.slug} name={u.name} />
       {u.officialUrl && <ButtonLink href={u.officialUrl} variant="secondary" trailingIcon={RiExternalLinkLine}>院校网站</ButtonLink>}
-      {entry && <ButtonLink href={entry.url} variant="secondary" trailingIcon={RiExternalLinkLine}>{entry.kind === 'column' ? '博士招生栏目' : '学校研招网'}</ButtonLink>}
+      {entry && (
+        <ButtonLink href={entry.url} variant="secondary" trailingIcon={RiExternalLinkLine}
+          target="_blank" rel="noopener noreferrer" aria-describedby={note ? 'entry-note' : undefined}>
+          {entryName(entry)}
+        </ButtonLink>
+      )}
       {u.doctoralCatalogUrl && <ButtonLink href={u.doctoralCatalogUrl} variant="secondary" trailingIcon={RiExternalLinkLine}>研招网{historical ? ` ${historical.year} ` : ''}目录</ButtonLink>}
     </div>
+    {note && <p id="entry-note" class="w-full text-body-2-regular text-text-secondary lg:order-last">{note}</p>}
   </header>
 
   <details id="admission-documents" class={cx(panel, 'group/documents scroll-mt-32 px-4 sm:px-6 lg:scroll-mt-20')}>

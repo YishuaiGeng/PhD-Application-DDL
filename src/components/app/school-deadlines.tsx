@@ -39,7 +39,9 @@ export function SchoolDeadlines({ items, school, initialNow }: Props) {
         </ul>
       ) : (
         <p className="border-t border-separator-border px-4 py-8 text-center text-body-regular text-text-secondary sm:px-6">
-          已收录的日期均已截止或尚未公布，请查看下方通知原文。
+          {active.length > 0
+            ? '当前仅有国际或港澳台事项，打开上方开关可查看。'
+            : '本站暂未收录仍在进行或即将开始的事项，请查阅招生单位最新通知。'}
         </p>
       )}
       {!expanded && shown.length > PREVIEW && (
