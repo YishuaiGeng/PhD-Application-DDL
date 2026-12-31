@@ -69,7 +69,6 @@ const { title, active, directory = false, description = SITE.tagline, consultati
       <div class="mx-auto flex max-w-6xl flex-wrap justify-between gap-2 px-4 py-5 text-body-2-regular text-text-secondary sm:px-6">
         <span>{active === 'deadlines' && '时间均为北京时间 · '}招生信息以各院校官方通知为准</span>
         <span class="flex flex-wrap gap-x-4 gap-y-1 tabular-nums">
-          <a href={withBase('/contact')} class="hover:text-text-primary hover:underline">预约辅导</a>
           <span>数据核验至 {dataCheckedOn}</span>
           {active === 'deadlines' && <span>{dataAddedOn} 补录部分通知</span>}
         </span>
