@@ -2682,7 +2682,25 @@
     },
     "cn-60": {
       "kind": "portal",
-      "url": "https://yzb.tju.edu.cn/"
+      "url": "https://yzb.tju.edu.cn/",
+      "related": [
+        {
+          "name": "学术博士简章与学院办法",
+          "url": "https://yzb.tju.edu.cn/jzgd/zsjz1/tkbs.htm"
+        },
+        {
+          "name": "专业博士简章与学院办法",
+          "url": "https://yzb.tju.edu.cn/info/1183/2806.htm"
+        },
+        {
+          "name": "专项招生",
+          "url": "https://yzb.tju.edu.cn/zsxx/zxzs.htm"
+        },
+        {
+          "name": "2027 年博导查询",
+          "url": "https://bszs.tju.edu.cn//bszs/zsds"
+        }
+      ]
     },
     "cn-602": {
       "kind": "column",
@@ -2778,6 +2796,10 @@
         {
           "name": "博士招生简章",
           "url": "https://yz.tongji.edu.cn/zsjz/bszsjz.htm"
+        },
+        {
+          "name": "各学院博士报名截止时间",
+          "url": "https://yz.tongji.edu.cn/info/1011/4293.htm"
         }
       ]
     },
