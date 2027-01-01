@@ -14843,5 +14843,38 @@
         "url": "https://wxy.henu.edu.cn/info/1211/29451.htm"
       }
     ]
+  },
+  "verifiedAhnuAndQutFacultyDirectDoctoralTimetables": {
+    "checkedOn": "2027-01-02",
+    "unitsWithNewDomesticRegistrationDates": 1,
+    "unitsStillMissingDomesticRegistrationDates": 155,
+    "sources": [
+      {
+        "slug": "cn-314",
+        "departments": [
+          {
+            "name": "历史学院",
+            "url": "https://history.ahnu.edu.cn/info/1063/34230.htm"
+          },
+          {
+            "name": "教育科学学院",
+            "url": "https://edu.ahnu.edu.cn/info/1058/43738.htm"
+          },
+          {
+            "name": "生态与环境学院",
+            "url": "https://envirsci.ahnu.edu.cn/info/1082/23875.htm"
+          }
+        ]
+      },
+      {
+        "slug": "cn-509",
+        "departments": [
+          {
+            "name": "土木工程学院",
+            "url": "https://civil.qut.edu.cn/info/1213/13128.htm"
+          }
+        ]
+      }
+    ]
   }
 }
