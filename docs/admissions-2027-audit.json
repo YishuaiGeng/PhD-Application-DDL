@@ -14244,5 +14244,14 @@
     "unitsWithNewDomesticRegistrationDates": 0,
     "unitsStillMissingDomesticRegistrationDates": 161,
     "note": "更新博士招生栏目。外籍项目单列，滚动招生项目保留校方申请说明。官方网页、附件和入口来源留在本地。"
+  },
+  "registrationSourceCorroborationReview": {
+    "checkedOn": "2027-01-02",
+    "scope": "国内报名日期仍待核实的161所院校与研究院所",
+    "unitsWithNewOfficialJointTrainingPlans": 1,
+    "unitsWithCrossCheckedReprintReferences": 2,
+    "unitsWithNewDomesticRegistrationDates": 0,
+    "unitsStillMissingDomesticRegistrationDates": 161,
+    "note": "两处转载来源一致的时间作为院校页参考，等待学校正文核实。确认煤炭科学研究总院与中国矿业大学（北京）2027级联培计划，实际报名由研究总院公布。"
   }
 }

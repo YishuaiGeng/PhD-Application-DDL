@@ -3628,7 +3628,13 @@
     "degree-11660": {
       "kind": "portal",
       "url": "https://zs.yjs.cqut.edu.cn/",
-      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368441.dhtml"
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368441.dhtml",
+      "related": [
+        {
+          "name": "2027 年简章转载对照",
+          "url": "https://app.gaokaozhitongche.com/newsguide/h/1XnPrzdG"
+        }
+      ]
     },
     "degree-11799": {
       "kind": "admissions",
@@ -3888,7 +3894,13 @@
     },
     "degree-83301": {
       "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-788359951.dhtml"
+      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-788359951.dhtml",
+      "related": [
+        {
+          "name": "中国矿业大学（北京）2027 年联合培养章程",
+          "url": "https://yjs.cumtb.edu.cn/2027nianzhongguokuangyedaxuebeijingboshizhaoshengjianzhang11.27.pdf"
+        }
+      ]
     },
     "degree-83401": {
       "kind": "graduate",
