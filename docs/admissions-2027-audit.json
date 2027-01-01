@@ -14876,5 +14876,56 @@
         ]
       }
     ]
+  },
+  "verifiedWustEngineeringDoctoralApplicationAndFacultySources": {
+    "checkedOn": "2027-01-02",
+    "unitsWithNewDomesticRegistrationDates": 1,
+    "unitsStillMissingDomesticRegistrationDates": 154,
+    "newProgrammeRows": 5,
+    "sources": [
+      {
+        "slug": "cn-1007",
+        "urls": [
+          "https://ysxy.wust.edu.cn/info/1771/50362.htm",
+          "https://ysxy.wust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1903045674&wbfileid=4C1828EC691DADB4C12F6A00D4157BF7&deal=1",
+          "https://som.wust.edu.cn/info/1321/26572.htm",
+          "https://ysxy.wust.edu.cn/info/1771/51192.htm"
+        ]
+      },
+      {
+        "slug": "degree-83256",
+        "urls": [
+          "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=20"
+        ]
+      },
+      {
+        "slug": "degree-83277",
+        "urls": [
+          "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=67"
+        ]
+      },
+      {
+        "slug": "cn-269",
+        "urls": [
+          "https://nxy.sxau.edu.cn/info/1258/14590.htm",
+          "https://yyxy.sxau.edu.cn/info/1029/10196.htm",
+          "https://zhxy.sxau.edu.cn/info/1088/13376.htm"
+        ]
+      },
+      {
+        "slug": "cn-544",
+        "urls": [
+          "https://rwxy.nxu.edu.cn/info/1059/3541.htm",
+          "https://rwxy.nxu.edu.cn/__local/3/21/F8/53F441D11B6E20FDDD272E99083_AC2A6B7C_208CF.pdf",
+          "https://mzls.nxu.edu.cn/info/1065/2403.htm"
+        ]
+      },
+      {
+        "slug": "cn-354",
+        "urls": [
+          "https://zygc.xsyu.edu.cn/info/1004/3703.htm"
+        ]
+      }
+    ]
   }
 }
