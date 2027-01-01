@@ -14695,5 +14695,55 @@
         ]
       }
     ]
+  },
+  "verifiedDirectDoctoralProgrammesAndSupervisorNoticesFollowup": {
+    "checkedOn": "2027-01-02",
+    "unitsWithNewDomesticRegistrationDates": 0,
+    "unitsStillMissingDomesticRegistrationDates": 157,
+    "newCurrentDomesticProgrammeRows": 17,
+    "sources": [
+      {
+        "slug": "cn-511",
+        "urls": [
+          "https://wxy.hainnu.edu.cn/2026/0923/c693a169822/page.htm",
+          "https://wxy.hainnu.edu.cn/_upload/article/files/4f/1b/b81fda794d9f87d914a456075aa4/252150ed-f031-4d14-8529-b8669f5b992e.zip"
+        ]
+      },
+      {
+        "slug": "cn-318",
+        "urls": [
+          "https://www.suibe.edu.cn/jmxy/2026/0920/c19991a199767/page.htm",
+          "https://www.suibe.edu.cn/_upload/article/files/ce/ed/3dc15a5843b7a62f287dd8461871/7259a3fb-9698-4296-93d7-a2cd4b227c2c.pdf",
+          "https://www.suibe.edu.cn/finance/2026/0921/c4217a199789/page.htm",
+          "https://www.suibe.edu.cn/_upload/article/files/50/de/98aa9a56493883b79435d64ce285/9ee1f748-e64c-4bba-9138-9b71fb588646.pdf",
+          "https://www.suibe.edu.cn/_upload/article/files/12/cf/bddb8ef4448d95aa7e1f83c240e8/0ac10d9b-7b44-4e52-86e4-c6b346559e51.pdf",
+          "https://www.suibe.edu.cn/_upload/article/files/28/59/09e5fab147aa94219e6d82504cbd/2194fc7f-7553-4aff-ab80-d50b219655de.pdf"
+        ]
+      },
+      {
+        "slug": "cn-561",
+        "urls": [
+          "https://yjsy.ncut.edu.cn/info/1185/4966.htm",
+          "https://dqgc.ncut.edu.cn/info/1127/2776.htm",
+          "https://yjsy.ncut.edu.cn/info/1185/4967.htm",
+          "https://yjsy.ncut.edu.cn/guanyu2026nianbodaolinxuanyu2027nianzhaoshengzigepingshenjieguodegongshi.pdf"
+        ]
+      },
+      {
+        "slug": "cn-296",
+        "urls": [
+          "https://yjsxy.gdpu.edu.cn/info/1037/2692.htm",
+          "https://yjsxy.gdpu.edu.cn/info/1037/2699.htm"
+        ]
+      },
+      {
+        "slug": "cn-367",
+        "urls": [
+          "https://yjs.qhu.edu.cn/tzgg1/88fe7f30665447b7a19efc56b81a5598.htm",
+          "https://stxy.qhu.edu.cn/info/1046/19047.htm",
+          "https://yxy.qhu.edu.cn/info/1072/39734.htm"
+        ]
+      }
+    ]
   }
 }
