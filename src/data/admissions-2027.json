@@ -273906,6 +273906,167 @@
         }
       ],
       "departments": []
+    },
+    "cn-591": {
+      "notice": {
+        "title": "华北电力大学2027年招收博士研究生网上报名公告",
+        "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm",
+        "publishedAt": "2026-11-18"
+      },
+      "windows": [],
+      "departments": [
+        {
+          "name": "电气与电子工程学院",
+          "source": {
+            "title": "华北电力大学2027年博士研究生招生专业目录",
+            "url": "https://yjsy.ncepu.edu.cn/zsxx/yjszsjz/fcc09a0f4ffa4940baf5a4d9b561976e.htm",
+            "publishedAt": "2026-11-18"
+          },
+          "windows": [
+            {
+              "label": "保定院系导师相关方向申请考核博士网上报名",
+              "source": {
+                "title": "华北电力大学2027年招收博士研究生网上报名公告",
+                "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm",
+                "publishedAt": "2026-11-18"
+              },
+              "start": "2026-11-20T08:00:00+08:00",
+              "end": "2026-12-10T22:00:00+08:00",
+              "note": "研招网选择招生单位 10054。已核实的保定院系导师列在校级目录的电气与电子工程学院。培养地点、导师名额和可报方向请向招生学院确认。",
+              "subjects": [
+                "0808",
+                "0858",
+                "0854"
+              ]
+            },
+            {
+              "label": "保定院系导师相关方向博士网上缴费",
+              "kind": "payment",
+              "source": {
+                "title": "华北电力大学2027年招收博士研究生网上报名公告",
+                "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm",
+                "publishedAt": "2026-11-18"
+              },
+              "start": "2026-11-20T08:00:00+08:00",
+              "end": "2026-12-10T22:00:00+08:00",
+              "note": "报考费随网上报名支付。",
+              "subjects": [
+                "0808",
+                "0858",
+                "0854"
+              ]
+            },
+            {
+              "label": "保定院系导师相关方向博士材料寄送",
+              "kind": "materials",
+              "source": {
+                "title": "华北电力大学2027年招收博士研究生网上报名公告",
+                "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm",
+                "publishedAt": "2026-11-18"
+              },
+              "end": "2026-12-11",
+              "note": "校级公告要求于 12 月 11 日前送至招生学院或用顺丰寄出，按寄出邮戳认定。",
+              "subjects": [
+                "0808",
+                "0858",
+                "0854"
+              ]
+            },
+            {
+              "label": "博士加试准考证打印",
+              "kind": "system",
+              "source": {
+                "title": "华北电力大学2027年博士研究生招生考试笔试通知",
+                "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/7cffb71e65dc470895bcf624cfa2f792.htm",
+                "publishedAt": "2026-12-22"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-10",
+              "note": "通过初审的考生在研招网下载。",
+              "subjects": [
+                "0808",
+                "0858",
+                "0854"
+              ]
+            },
+            {
+              "label": "博士加试上午场",
+              "kind": "review",
+              "source": {
+                "title": "华北电力大学2027年博士研究生招生考试笔试通知",
+                "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/7cffb71e65dc470895bcf624cfa2f792.htm",
+                "publishedAt": "2026-12-22"
+              },
+              "start": "2027-01-10T08:30:00+08:00",
+              "end": "2027-01-10T11:30:00+08:00",
+              "note": "限被招生学院通知需要加试的考生。考试地点为北京校部教四楼，按本人准考证场次参加。",
+              "subjects": [
+                "0808",
+                "0858",
+                "0854"
+              ]
+            },
+            {
+              "label": "博士加试下午场",
+              "kind": "review",
+              "source": {
+                "title": "华北电力大学2027年博士研究生招生考试笔试通知",
+                "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/7cffb71e65dc470895bcf624cfa2f792.htm",
+                "publishedAt": "2026-12-22"
+              },
+              "start": "2027-01-10T14:00:00+08:00",
+              "end": "2027-01-10T17:00:00+08:00",
+              "note": "限被招生学院通知需要加试的考生。考试地点为北京校部教四楼，按本人准考证场次参加。",
+              "subjects": [
+                "0808",
+                "0858",
+                "0854"
+              ]
+            },
+            {
+              "label": "保定院系导师与校级博士招生专业目录",
+              "kind": "system",
+              "source": {
+                "title": "华北电力大学2027年博士研究生招生专业目录",
+                "url": "https://yjsy.ncepu.edu.cn/zsxx/yjszsjz/fcc09a0f4ffa4940baf5a4d9b561976e.htm",
+                "publishedAt": "2026-11-18"
+              },
+              "note": "保定电子与通信工程系导师在校级目录中以电气与电子工程学院招生，已核实电气工程（080800）、电气信息技术（0808Z1）、电气工程（085801）及通信工程（085402）有相关导师。请结合院系师资页及导师答复核对培养校区。"
+            }
+          ],
+          "code": "001"
+        }
+      ]
+    },
+    "degree-82501": {
+      "windows": [],
+      "departments": [
+        {
+          "name": "地质力学研究所",
+          "source": {
+            "title": "中国地质科学院地质力学研究所招收2027年推荐免试研究生（含直博生）报名通知",
+            "url": "https://www.igm.cgs.gov.cn/yjsjy/zsxx/202609/t20260903_867867.html",
+            "publishedAt": "2026-09-03"
+          },
+          "windows": [
+            {
+              "label": "地质力学研究所本科直博申请说明",
+              "kind": "system",
+              "source": {
+                "title": "中国地质科学院地质力学研究所招收2027年推荐免试研究生（含直博生）报名通知",
+                "url": "https://www.igm.cgs.gov.cn/yjsjy/zsxx/202609/t20260903_867867.html",
+                "publishedAt": "2026-09-03"
+              },
+              "note": "研究所已发布直博接收通知，具体报名安排和专业目录以中国地质科学院研究生院当年公告为准。"
+            }
+          ]
+        }
+      ],
+      "notice": {
+        "title": "中国地质科学院地质力学研究所招收2027年推荐免试研究生（含直博生）报名通知",
+        "url": "https://www.igm.cgs.gov.cn/yjsjy/zsxx/202609/t20260903_867867.html",
+        "publishedAt": "2026-09-03"
+      }
     }
   }
 }

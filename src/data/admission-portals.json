@@ -2897,12 +2897,24 @@
       ]
     },
     "cn-591": {
-      "kind": "admissions",
-      "url": "https://gs.ncepu.edu.cn/zsxx/zxxx2/index.htm",
+      "kind": "column",
+      "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/",
       "related": [
         {
-          "name": "研究生院",
+          "name": "保定校区研究生院",
           "url": "https://gs.ncepu.edu.cn/"
+        },
+        {
+          "name": "保定校区招生信息",
+          "url": "https://gs.ncepu.edu.cn/zsxx/zxxx2/index.htm"
+        },
+        {
+          "name": "校级2027年博士招生专业目录",
+          "url": "https://yjsy.ncepu.edu.cn/zsxx/yjszsjz/fcc09a0f4ffa4940baf5a4d9b561976e.htm"
+        },
+        {
+          "name": "保定校区相关博导介绍",
+          "url": "https://dece.ncepu.edu.cn/szdw/xxcljys/xxcljys_fjs/b19f9302e39f4eed863df746b3c4ef7b.htm"
         }
       ]
     },
@@ -3673,7 +3685,13 @@
     "degree-82501": {
       "kind": "graduate",
       "url": "https://edu.cags.ac.cn/",
-      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367906.dhtml"
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367906.dhtml",
+      "related": [
+        {
+          "name": "地质力学研究所招生信息",
+          "url": "https://www.igm.cgs.gov.cn/yjsjy/zsxx/index.html"
+        }
+      ]
     },
     "degree-82601": {
       "kind": "column",
