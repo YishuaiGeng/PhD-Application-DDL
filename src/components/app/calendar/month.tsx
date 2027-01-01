@@ -239,11 +239,15 @@ function Agenda({
             />
           ))
         : dots.map((d) => (
-            <div className={cx('flex flex-col gap-2 p-4', !week && 'lg:grid lg:grid-cols-4 lg:items-start lg:gap-x-5')} key={d.id}>
-              <Name unit={lookup.get(d.item.school)!} />
-              <div className={cx('min-w-0', !week && 'lg:col-span-3')}>
-                <Single dot={d} onOpen={onOpen} wide={!week} />
-              </div>
+            <div
+              className={cx(
+                'flex flex-col gap-2 px-4 py-3',
+                !week && 'lg:grid lg:grid-cols-[minmax(9rem,1fr)_minmax(0,4fr)] lg:items-start lg:gap-x-4 lg:py-2',
+              )}
+              key={d.id}
+            >
+              <Name unit={lookup.get(d.item.school)!} wide={!week} />
+              <Single dot={d} onOpen={onOpen} wide={!week} />
             </div>
           ))}
     </>
