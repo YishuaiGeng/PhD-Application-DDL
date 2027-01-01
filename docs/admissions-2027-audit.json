@@ -14745,5 +14745,16 @@
         ]
       }
     ]
+  },
+  "verifiedBitPhysicsRegistrationExtension": {
+    "checkedOn": "2027-01-02",
+    "slug": "cn-143",
+    "department": "物理学院",
+    "end": "2027-01-02T12:00:00+08:00",
+    "previousEnd": "2026-12-29T12:00:00+08:00",
+    "sources": [
+      "https://physics.bit.edu.cn/tzgg4/213f37898b334faabd5f86bd519f9ac0.htm",
+      "https://physics.bit.edu.cn/tzgg4/33668bb0e0144fc29e9514211563d411.htm"
+    ]
   }
 }
