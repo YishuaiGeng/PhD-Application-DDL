@@ -53,6 +53,14 @@
     "windowsAdded": 10,
     "note": "补查学校研招专站、研招网单位自发简章及院系选拔细则。西藏大学已核实2027级章程、报考须知和专业目录入口，附件正文尚待核实。"
   },
+  "registrationSelectionReview": {
+    "checkedOn": "2027-01-02",
+    "scope": "上一轮后尚缺国内报名截止日期的166所单位",
+    "unitsWithNewDomesticRegistrationDates": 3,
+    "unitsStillMissingDomesticRegistrationDates": 163,
+    "windowsAdded": 9,
+    "note": "标明院系预申请和校级网上报名的区别。上海音乐学院的港澳台及外籍考生批次单列。华北计算机系统工程研究所的日期由官网搜索索引及转载交叉核对，官网原页证书暂不可用。"
+  },
   "partialUpdate": {
     "checkedOn": "2026-12-30",
     "sitesRead": 1257,

@@ -570,7 +570,13 @@
     },
     "cn-16410": {
       "kind": "column",
-      "url": "https://sites.gtiit.edu.cn/research/graduate-studies/positions/phd-degrees/"
+      "url": "https://sites.gtiit.edu.cn/research/graduate-studies/positions/phd-degrees/",
+      "related": [
+        {
+          "name": "官方报名日期（含直博项目安排）",
+          "url": "https://sites.gtiit.edu.cn/research/gs/registration/"
+        }
+      ]
     },
     "cn-16412": {
       "kind": "admissions",
@@ -3728,8 +3734,14 @@
       "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-683178.dhtml"
     },
     "degree-83001": {
-      "kind": "graduate",
-      "url": "https://www.ncse.com.cn/category/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90/%E7%A0%94%E7%A9%B6%E7%94%9F%E5%9F%B9%E5%85%BB-2?paged=14"
+      "kind": "platform",
+      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367805.dhtml",
+      "related": [
+        {
+          "name": "研究所官网博士培养栏目",
+          "url": "https://www.ncse.com.cn/category/%E5%8D%9A%E5%A3%AB%E5%9F%B9%E5%85%BB"
+        }
+      ]
     },
     "degree-83100": {
       "kind": "platform",
