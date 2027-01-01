@@ -14818,5 +14818,30 @@
         ]
       }
     ]
+  },
+  "verifiedHenuDirectDoctoralFacultyRegistration": {
+    "checkedOn": "2027-01-02",
+    "slug": "cn-459",
+    "newDomesticRegistrationUnits": 1,
+    "unitsStillMissingDomesticRegistrationDates": 156,
+    "facultyApplicationDeadline": "2026-09-21T18:00:00+08:00",
+    "departments": [
+      {
+        "name": "农学院",
+        "programme": [
+          "071000",
+          "生物学"
+        ],
+        "url": "https://nxy.henu.edu.cn/info/1056/5781.htm"
+      },
+      {
+        "name": "文学院",
+        "programme": [
+          "050100",
+          "中国语言文学"
+        ],
+        "url": "https://wxy.henu.edu.cn/info/1211/29451.htm"
+      }
+    ]
   }
 }
