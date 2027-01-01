@@ -14343,5 +14343,41 @@
         "note": "食品学院官方转载的校级2027年推免办法链接专业一览表。公告未给出校内固定报名截止，附件正文待核。"
       }
     ]
+  },
+  "verifiedAcademicAndProfessionalDirectPhDDirectories": {
+    "checkedOn": "2027-01-02",
+    "scope": "仍待核实国内博士报名日期的159所单位",
+    "validatedDirectDoctoralCatalogues": 2,
+    "directDoctoralProgrammeDepartments": 11,
+    "directDoctoralProgrammeRows": 23,
+    "unitsWithNewDomesticRegistrationDates": 0,
+    "unitsStillMissingDomesticRegistrationDates": 159,
+    "sources": [
+      {
+        "slug": "cn-268",
+        "urls": [
+          "https://www.swpu.edu.cn/gs/info/1074/8420.htm",
+          "https://www.swpu.edu.cn/gs/info/1074/8400.htm",
+          "https://www.swpu.edu.cn/dky/info/4169/42841.htm",
+          "https://www.swpu.edu.cn/cly/info/1003/21585.htm"
+        ],
+        "note": "核对两份学校直博目录PDF中印刷的院系及代码。18条学术学位院系—专业记录，5条专业学位记录。仅适用于2027级直博。"
+      },
+      {
+        "slug": "cn-156",
+        "urls": [
+          "https://gs.cczu.edu.cn/2026/1224/c1798a429000/page.htm",
+          "https://gs.cczu.edu.cn/_upload/article/files/89/b4/161f34b94544b6e73a7994847411/e8a8e714-436b-4674-9f80-58059bd7ab5c.doc"
+        ],
+        "note": "学校导师资格审核附件载明三个博士招生学科及研究方向。考生报名日期待核。"
+      },
+      {
+        "slug": "degree-11066",
+        "urls": [
+          "https://yjs.ytu.edu.cn/info/1035/1865.htm"
+        ],
+        "note": "2027级博导资格审定通知明确三个博士点及院系。考生报名日期待核。"
+      }
+    ]
   }
 }
