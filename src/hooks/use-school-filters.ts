@@ -1,4 +1,4 @@
-import { useCallback } from 'react';
+import { useCallback, useMemo } from 'react';
 import { useUrlFilters } from '@/hooks/use-url-filters';
 import { normalizeSchoolTags, schoolTagFilters, type SchoolTagGroup } from '@/lib/deadline';
 import { normalizeRanking, type RankingBoard } from '@/lib/rankings';
@@ -14,5 +14,6 @@ export function useSchoolFilters<T extends { [K in keyof T]: string } & { tag: s
   }), [groups, boards]);
   const state = useUrlFilters(defaults, normalize);
   const board = boards.find(({ id }) => id === state.filters.board) ?? boards[0];
-  return { ...state, board, tagFilters: schoolTagFilters(groups, state.filters.extraTag) };
+  const tagFilters = useMemo(() => schoolTagFilters(groups, state.filters.extraTag), [groups, state.filters.extraTag]);
+  return { ...state, board, tagFilters };
 }

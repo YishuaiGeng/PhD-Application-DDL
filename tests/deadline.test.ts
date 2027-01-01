@@ -6,7 +6,7 @@ import {
   elapsedPercent, formatEnd, formatRange, formatStart, inTimeWindow, isStartDue,
   matchesDeadline, matchesSchool, normalizeSchoolTags, offersSubject, regionsBySchoolCount, routesOf, SCHOOL_LEVELS, schoolSummary, schoolTagFilters, shortRegion, urgencyOf, windowState, type DeadlineItem, type DeadlineSchool,
 } from '../src/lib/deadline.ts';
-import { buildIcs } from '../src/lib/ics.ts';
+import { calendarTarget } from '../src/lib/calendar-links.ts';
 
 const at = (value: string) => Date.parse(`${value}+08:00`);
 const item = (over: Partial<DeadlineItem> = {}): DeadlineItem => ({
@@ -143,25 +143,13 @@ test('排序：未截止由近到远，已截止排在最后', () => {
   assert.deepEqual(sorted.map(({ end }) => end), ['2026-12-31', '2027-01-05', '2026-12-29', '2026-12-20']);
 });
 
-test('日历文件：24:00 落在当天、每行不超过 75 字节、内容可还原', () => {
-  const ics = buildIcs([
-    item({ end: '2026-12-22T00:00:00+08:00', notes: ['纸质版须于 12 月 21 日 24:00 前寄出，以邮戳为准；逾期不予受理, 请提前安排。'.repeat(3)] }),
-    item({ id: 'b2', end: '2026-12-30' }),
-  ], () => '示例大学', 0);
-  assert.match(ics, /DTSTART:20261221T155900Z/);
-  assert.match(ics, /DTSTART;VALUE=DATE:20261230/);
-  for (const line of ics.split('\r\n')) assert.ok(new TextEncoder().encode(line).length <= 75, line);
-  assert.match(ics.replaceAll('\r\n ', ''), /逾期不予受理\\, 请提前安排/);
-  assert.equal(ics.match(/BEGIN:VALARM/g)?.length, 6);
-});
-
 test('考核按开始日期倒计时，报名按截止日期倒计时', () => {
   const now = at('2026-12-30T12:00:00');
   const window = { start: '2027-01-07', end: '2027-01-09' };
   assert.equal(dueOf({ kind: 'review', ...window }, now), '2027-01-07');
   assert.equal(dueOf({ kind: 'registration', ...window }, now), '2027-01-09');
   assert.equal(dueOf({ kind: 'review', ...window }, at('2027-01-08T12:00:00')), '2027-01-09');
-  assert.match(buildIcs([item({ kind: 'review', label: '综合面试', ...window })], () => '示例大学', 0), /DTSTART;VALUE=DATE:20270107/);
+  assert.equal(calendarTarget(item({kind:'review', ...window}),now).date,'2027-01-07');
 });
 
 test('同一个午夜，考核开始和报名截止分属两个日期', () => {
@@ -179,8 +167,9 @@ test('同一个午夜，考核开始和报名截止分属两个日期', () => {
   assert.equal(isStartDue(exam, now), true);
   assert.equal(isStartDue(exam, Date.parse(start)), false);
   assert.equal(daysToDue(exam, Date.parse(start)), 2);
-  assert.match(buildIcs([exam], () => '示例大学', now), /DTSTART:20261231T160000Z/);
-  assert.match(buildIcs([exam], () => '示例大学', Date.parse(start)), /DTSTART;VALUE=DATE:20270103/);
+  assert.equal(calendarTarget(exam, now).date, '2027-01-01');
+  assert.equal(calendarTarget(exam, Date.parse(start)).date, '2027-01-03');
+  assert.equal(calendarTarget(registration, now).date, '2026-12-31');
 });
 
 test('只公布开始时间的考核不推算结束时间，日期提醒保留至当天结束', () => {
@@ -191,9 +180,7 @@ test('只公布开始时间的考核不推算结束时间，日期提醒保留�
     assert.equal(daysToDue(exam, now), 0);
     assert.match(formatRange(exam)!, /^2027-01-01( 00:00)? 开始$/);
     assert.equal(inTimeWindow(exam, now, '0', true), start.includes('T'));
-    const calendar = buildIcs([exam], () => '示例大学', now);
-    assert.match(calendar, /综合面试开始/);
-    assert.doesNotMatch(calendar.split('BEGIN:VEVENT')[1], /截止|结束/);
+    assert.equal(calendarTarget(exam, now).date, '2027-01-01');
   }
 });
 
@@ -288,4 +275,20 @@ test('地区简称与院校说明', () => {
   assert.deepEqual(['北京市', '江苏省', '广西壮族自治区', '内蒙古自治区', '新疆维吾尔自治区'].map(shortRegion), ['北京', '江苏', '广西', '内蒙古', '新疆']);
   assert.equal(schoolSummary(school), '北京市 · 211 · 软科 30');
   assert.equal(schoolSummary({ region: '海南省', tags: [], rank: undefined }), '海南省');
+});
+
+test('只看在报要求有时间依据，默认列表仍显示开始时间未知的线索', () => {
+  const official = { title: '研究生院', url: 'https://example.edu.cn/' };
+  const repost = { title: '转载', url: 'https://www.163.com/a' };
+  const confirmed = { status: 'confirmed' };
+  const ready = { start: '2026-12-30T12:00:00+08:00', sources: [official] };
+  assert.ok(match(ready, confirmed));
+  assert.ok(!match(ready, confirmed, at('2026-12-30T11:59:59')));
+  assert.ok(!match(ready, confirmed, at('2026-12-30T17:00:00')));
+  assert.ok(!match({ ...ready, sources: [repost] }, confirmed));
+  assert.ok(match({ ...ready, sources: [repost, official] }, confirmed));
+  assert.ok(!match({ ...ready, tentative: true }, confirmed));
+  assert.ok(!match({ ...ready, kind: 'materials' }, { ...confirmed, kind: 'all' }));
+  assert.ok(!match({ sources: [official] }, confirmed));
+  assert.ok(match({ sources: [official] }));
 });

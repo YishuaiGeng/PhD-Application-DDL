@@ -7,7 +7,7 @@ import { Chip } from '@/components/base/badges/chip';
 import { ButtonLink } from '@/components/base/buttons/button';
 import { dataCheckedOn, deadlinesOf } from '@/data/deadlines';
 import { partnersOf } from '@/data/institute-partners';
-import { institutes, instituteSchools, INSTITUTE_TYPE, type Institute } from '@/data/institutes';
+import { institutes, INSTITUTE_TYPE, type Institute } from '@/data/institutes';
 import { SITE } from '@/data/site';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { buildNow } from '@/lib/clock';
@@ -46,7 +46,6 @@ const [section, sectionPath] = type === 'lab' ? ['实验室', '/institutes/labs/
     </section>
   ) : <InstituteTimeline
     client:load
-    school={instituteSchools.find((school) => school.slug === slug)!}
     selects={type === 'academy'}
     department={institute.enrollmentMode === 'department'}
     items={deadlinesOf(slug)}

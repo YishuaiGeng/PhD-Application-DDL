@@ -145,6 +145,8 @@ export function formatRange({ start, end, startOnly }: { start?: string; end?: s
 /** 日期取自考试资讯类网站的转载，不是院校官网 */
 export const isReposted = (url: string) => /lingboyan\.com|gaodun\.com|educity\.cn|zhinengdayi\.com|163\.com|clewm\.net/.test(url);
 
+export const onlyReposts = (sources: DeadlineItem['sources']) => sources.every(({ url }) => isReposted(url));
+
 /** 午夜开始属于当天，午夜截止属于前一天。负数表示已过的日历天数。 */
 export const daysLeft = (value: string, now: number, asStart = false) =>
   beijingDay(asStart ? startInstant(value) : endInstant(value) - 1) - beijingDay(now);
@@ -332,7 +334,10 @@ export function matchesDeadline(
   tagFilters: SchoolTagFilters,
 ) {
   const state = windowState(item.start, item.end, now);
-  if (filters.status === 'active' ? state === 'closed' : filters.status !== state) return false;
+  if (filters.status === 'confirmed') {
+    // 快捷筛选只列出有明确起止、来源可用且当前在报的批次。默认未截止列表仍保留日期不完整的线索。
+    if (item.kind !== 'registration' || state !== 'open' || !item.start || item.tentative || onlyReposts(item.sources)) return false;
+  } else if (filters.status === 'active' ? state === 'closed' : filters.status !== state) return false;
   if ((state === 'closed' || filters.within !== 'all') && !inTimeWindow(item, now, filters.within, state === 'closed')) return false;
   if (filters.kind !== 'all' && item.kind !== filters.kind) return false;
   if (filters.audience !== 'all' && item.audience !== filters.audience) return false;

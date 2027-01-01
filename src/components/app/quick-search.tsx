@@ -18,6 +18,9 @@ interface SchoolEntry {
 
 const PAGES = [
   { path: '/', name: '截止日期', icon: RiCalendarTodoLine },
+  { path: '/?view=calendar', name: '招生月历', icon: RiCalendarTodoLine },
+  { path: '/?view=calendar&span=week', name: '本周对照', icon: RiCalendarTodoLine },
+  { path: '/?view=national', name: '全国进度', icon: RiCalendarTodoLine },
   { path: '/schools', name: '院校库', icon: RiBuilding2Line },
   { path: '/majors', name: '专业库', icon: RiBookOpenLine },
   { path: '/institutes/', name: '博士培养单位', icon: RiFlaskLine },

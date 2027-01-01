@@ -34,6 +34,11 @@ export function useUrlFilters<Filters extends { [Key in keyof Filters]: string }
 
   return {
     filters,
+    /** 视图切换支持浏览器返回，输入和筛选依旧只替换当前网址。 */
+    navigate: (patch: Partial<Filters>) => {
+      history.pushState(history.state, '', location.href);
+      setFilters((current) => ({ ...current, ...patch }));
+    },
     set: (patch: Partial<Filters>) => setFilters((current) => ({ ...current, ...patch })),
     reset: () => setFilters(defaults),
   };

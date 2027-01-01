@@ -1,15 +1,16 @@
 import { RiCalendarScheduleLine, RiExternalLinkLine } from '@remixicon/react';
 import { Chip } from '@/components/base/badges/chip';
-import { Button, ButtonLink } from '@/components/base/buttons/button';
+import { ButtonLink } from '@/components/base/buttons/button';
 import { useNow } from '@/hooks/use-now';
 import {
   compareDeadlines, endInstant, formatEnd, formatStart, KIND_LABEL, schoolPath, schoolSummary, startInstant, windowState,
-  type DeadlineItem, type DeadlineSchool,
+  type DeadlineItem,
 } from '@/lib/deadline';
 import { activeCount, pickBatch, visibleBatches, type Partner } from '@/lib/institute';
 import { compareStates, stateOf, type RowState } from '@/lib/major';
 import { withBase } from '@/lib/url';
-import { Countdown, exportItem, ItemChips, scopeText } from './deadline-row';
+import { itemCalendarPath } from '@/lib/calendar-links';
+import { Countdown, ItemChips, scopeText } from './deadline-row';
 import { Providers } from './providers';
 import { SchoolBadges } from '@/components/app/school-badges';
 import { SchoolLogo } from './school-logo';
@@ -20,7 +21,7 @@ const STATE_LABEL: Record<RowState, string> = { open: '有批次可报名', upco
 
 const moment = ({ date, weekday, time }: ReturnType<typeof formatEnd>) => [date, weekday, time].filter(Boolean).join(' ');
 
-function Selection({ items, school, applyUrl, now }: { items: DeadlineItem[]; school: DeadlineSchool; applyUrl?: string; now: number }) {
+function Selection({ items, applyUrl, now }: { items: DeadlineItem[]; applyUrl?: string; now: number }) {
   return (
     <ul className="divide-y divide-separator-border border-t border-separator-border">
       {[...items].sort((a, b) => compareDeadlines(a, b, now)).map((item) => {
@@ -39,14 +40,12 @@ function Selection({ items, school, applyUrl, now }: { items: DeadlineItem[]; sc
             </div>
             <div className="flex flex-col gap-3 md:items-end">
               <Countdown large={item.kind === 'registration' && state !== 'closed'} item={item} initialNow={now} />
-              {state !== 'closed' && (
-                <div className="flex flex-wrap gap-2">
-                  <Button variant="secondary" leadingIcon={RiCalendarScheduleLine} onClick={() => exportItem(item, school)}>加入日历</Button>
-                  {item.kind === 'registration' && applyUrl && (
-                    <ButtonLink href={applyUrl} target="_blank" rel="noopener noreferrer" trailingIcon={RiExternalLinkLine}>前往报名系统</ButtonLink>
-                  )}
-                </div>
-              )}
+              <div className="flex flex-wrap gap-2">
+                <ButtonLink variant="secondary" leadingIcon={RiCalendarScheduleLine} href={withBase(itemCalendarPath(item, now))}>查看当天</ButtonLink>
+                {state !== 'closed' && item.kind === 'registration' && applyUrl && (
+                  <ButtonLink href={applyUrl} target="_blank" rel="noopener noreferrer" trailingIcon={RiExternalLinkLine}>前往报名系统</ButtonLink>
+                )}
+              </div>
             </div>
           </li>
         );
@@ -107,7 +106,6 @@ function PartnerGroups({ partners, joint, now }: { partners: Partner[]; joint: b
 }
 
 interface Props {
-  school: DeadlineSchool;
   /** 新型学院自己办选拔；其他机构只通过合作高校的联培专项招生 */
   selects: boolean;
   department?: boolean;
@@ -124,14 +122,14 @@ interface Props {
 }
 
 /** 新型学院有两条时间线：自己的选拔，以及合作高校的录取报名。其他机构只有后一条 */
-export function InstituteTimeline({ school, selects, department, items, applyUrl, warning, partnerLabel, partners, complete, checkedOn, initialNow }: Props) {
+export function InstituteTimeline({ selects, department, items, applyUrl, warning, partnerLabel, partners, complete, checkedOn, initialNow }: Props) {
   const now = useNow(initialNow, 60_000);
   return (
     <Providers>
       {selects && <section aria-labelledby="selection-heading" className={panel}>
         <h2 id="selection-heading" className="px-4 py-4 text-title-3-semibold text-text-primary sm:px-6">学院选拔</h2>
         {items.length > 0
-          ? <Selection items={items} school={school} applyUrl={applyUrl} now={now} />
+          ? <Selection items={items} applyUrl={applyUrl} now={now} />
           : <p className="border-t border-separator-border px-4 py-8 text-center text-body-regular text-text-secondary">2027 级选拔时间未公布</p>}
       </section>}
       <section aria-labelledby="partner-heading" className={panel}>

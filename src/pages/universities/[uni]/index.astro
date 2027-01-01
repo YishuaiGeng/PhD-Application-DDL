@@ -9,7 +9,7 @@ import { ButtonLink } from '@/components/base/buttons/button';
 import WindowList from '@/components/WindowList.astro';
 import { admissionsOf, catalogOf, reviewFormats, reviewWindows } from '@/data/admissions';
 import portals from '@/data/admission-portals.json';
-import { currentDeadlinesOf, deadlineSchools } from '@/data/deadlines';
+import { currentDeadlinesOf, deadlinesOf, deadlineSchools } from '@/data/deadlines';
 import { catalogOfCollege, catalogsOfSchool } from '@/data/major-index';
 import { catalog } from '@/data/major-catalog';
 import { universities } from '@/data/universities';
@@ -26,6 +26,7 @@ export function getStaticPaths() {
 }
 
 const { u } = Astro.props as { u: University };
+const calendarItems = deadlinesOf(u.slug);
 const school = deadlineSchools.find(({ slug }) => slug === u.slug)!;
 const majors = catalog.filter(({ schools }) => schools.some(({ slug }) => slug === u.slug)).map(({ entry }) => entry);
 const admissions = admissionsOf(u.slug);
@@ -123,6 +124,7 @@ const heading = 'px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6'
     <SchoolDeadlines
       client:load
       items={currentDeadlinesOf(u.slug, buildNow)}
+      calendarAudience={calendarItems.some((item) => item.audience === 'domestic') ? 'domestic' : calendarItems.length ? 'all' : undefined}
       school={school}
       initialNow={buildNow}
     />

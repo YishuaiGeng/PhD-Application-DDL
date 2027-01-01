@@ -126,8 +126,6 @@ export interface SearchCollege {
 export interface SearchSchool extends DeadlineSchool {
   notice?: { title: string; url: string };
   windows: AdmissionWindow[];
-  /** 详情页精简批次后，导出日历仍与首页使用同一事件编号。 */
-  originalIndexes?: number[];
   /** 校级批次在 windows 中的下标 */
   shared: number[];
   colleges: SearchCollege[];

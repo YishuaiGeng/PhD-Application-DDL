@@ -1,15 +1,16 @@
 import { RiCalendarScheduleLine, RiExternalLinkLine } from '@remixicon/react';
 import type { ReactNode } from 'react';
 import { Chip } from '@/components/base/badges/chip';
-import { Button, ButtonLink } from '@/components/base/buttons/button';
+import { ButtonLink } from '@/components/base/buttons/button';
 import { Modal, ModalBody, ModalFooter, ModalHeader } from '@/components/base/modal/modal';
 import {
-  formatEnd, formatStart, isReposted, KIND_LABEL, schoolPath, windowState, type DeadlineItem, type DeadlineSchool,
+  formatEnd, formatStart, isReposted, KIND_LABEL, schoolPath, type DeadlineItem, type DeadlineSchool,
 } from '@/lib/deadline';
 import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
 import { ConsultationButton } from './consultation';
-import { Countdown, exportItem, ItemChips } from './deadline-row';
+import { itemCalendarPath } from '@/lib/calendar-links';
+import { Countdown, ItemChips } from './deadline-row';
 
 function Field({ label, wide = false, children }: { label: string; wide?: boolean; children: ReactNode }) {
   return (
@@ -28,10 +29,10 @@ interface Props {
   school: DeadlineSchool | undefined;
   now: number;
   onClose: () => void;
+  onCalendar?: (item: DeadlineItem) => void;
 }
 
-export function DeadlineDetails({ item, school, now, onClose }: Props) {
-  const closed = item && windowState(item.start, item.end, now) === 'closed';
+export function DeadlineDetails({ item, school, now, onClose, onCalendar }: Props) {
   const source = item?.sources.length === 1 ? item.sources[0] : undefined;
   return (
     <Modal size="lg" isOpen={Boolean(item && school)} onOpenChange={(open) => { if (!open) onClose(); }}>
@@ -85,7 +86,14 @@ export function DeadlineDetails({ item, school, now, onClose }: Props) {
             </div>
           </ModalBody>
           <ModalFooter className="flex-row items-center">
-            {!closed && <Button variant="ghost" aria-label="加入日历" title="加入日历" className="me-auto max-sm:size-9 max-sm:p-0" leadingIcon={RiCalendarScheduleLine} onClick={() => exportItem(item, school)}><span className="max-sm:hidden">加入日历</span></Button>}
+            <ButtonLink variant="ghost" aria-label="查看当天" title="在招生月历中查看" href={withBase(itemCalendarPath(item, now))}
+              onClick={onCalendar ? (event) => {
+                if (event.button || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+                event.preventDefault();
+                onClose();
+                onCalendar(item);
+              } : undefined}
+              className="me-auto max-sm:size-9 max-sm:p-0" leadingIcon={RiCalendarScheduleLine}><span className="max-sm:hidden">查看当天</span></ButtonLink>
             <ConsultationButton topic={`${school.name} · ${item.label}`} />
             {source && <ButtonLink href={source.url} target="_blank" rel="noopener noreferrer" trailingIcon={RiExternalLinkLine} className="flex-1 sm:flex-none">
               {isReposted(source.url) ? '查看转载' : '通知原文'}

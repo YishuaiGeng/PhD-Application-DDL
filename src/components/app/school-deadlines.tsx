@@ -1,5 +1,7 @@
 import { useState } from 'react';
-import { Button } from '@/components/base/buttons/button';
+import { RiCalendar2Line } from '@remixicon/react';
+import { withBase } from '@/lib/url';
+import { Button, ButtonLink } from '@/components/base/buttons/button';
 import { Switch } from '@/components/base/switch/switch';
 import { useNow } from '@/hooks/use-now';
 import { compareDeadlines, windowState, type DeadlineItem, type DeadlineSchool } from '@/lib/deadline';
@@ -11,12 +13,13 @@ interface Props {
   items: DeadlineItem[];
   school: DeadlineSchool;
   initialNow: number;
+  calendarAudience?: 'domestic' | 'all';
 }
 
 const PREVIEW = 8;
 
 /** 院校详情页顶部：这所学校所有未截止的事项 */
-export function SchoolDeadlines({ items, school, initialNow }: Props) {
+export function SchoolDeadlines({ items, school, initialNow, calendarAudience }: Props) {
   const now = useNow(initialNow, 60_000);
   const [international, setInternational] = useState(false);
   const [expanded, setExpanded] = useState(false);
@@ -28,7 +31,17 @@ export function SchoolDeadlines({ items, school, initialNow }: Props) {
   return (
     <Providers>
       <div className="flex flex-wrap items-center justify-between gap-3 px-4 pb-3 sm:px-6">
-        <p className="text-body-regular text-text-secondary tabular-nums">{shown.length} 项未截止</p>
+        <div className="flex flex-wrap items-center gap-3">
+          <p className="text-body-regular text-text-secondary tabular-nums">{shown.length} 项未截止</p>
+          {calendarAudience && (
+            <ButtonLink
+              href={withBase('/?view=calendar&unit=' + encodeURIComponent(school.slug) + (international || calendarAudience === 'all' ? '&audience=all' : ''))}
+              leadingIcon={RiCalendar2Line} variant="secondary" size="small"
+            >
+              本校月历
+            </ButtonLink>
+          )}
+        </div>
         {active.some(({ audience }) => audience === 'international') && (
           <Switch size="sm" isSelected={international} onChange={setInternational}>包含国际 / 港澳台</Switch>
         )}

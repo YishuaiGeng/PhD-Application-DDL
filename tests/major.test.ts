@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
+import { majorCalendar } from '../src/lib/major-calendar.ts';
 import type { AdmissionWindow } from '../src/data/admissions.ts';
 import {
   degreeOfMajor, degreeOfWindow, degreeOfSubjects, matchDepartment, matchesMajor, matchesSubject, rankWindows, relatedSubjects, resemblesCollege, searchSchool, stateOfSchool,
@@ -142,7 +143,7 @@ test('专业详情只携带相关院系，保留校级批次及院系时间', ()
   assert.equal(compact.colleges.length, 1);
   assert.deepEqual(compact.shared, [0]);
   assert.deepEqual(compact.colleges[0].windows, [1]);
-  assert.deepEqual(compact.originalIndexes, [1, 2]);
+  assert.deepEqual(compact.windows, [candidate.windows[1], candidate.windows[2]]);
   assert.deepEqual(searchSchool(compact, [computing])!.colleges, result.colleges);
 });
 
@@ -178,4 +179,25 @@ test('目录有专业但不含所选学科的学院，不会再按名称推测',
 test('相近学科不重复列出已选的学科', () => {
   assert.deepEqual(relatedSubjects(['08x001', '0812']), ['0835', '1405', '0854', '0839']);
   assert.deepEqual(relatedSubjects(['0601']), []);
+});
+
+test('专业月历按命中学院合并同一时间和来源，不混入其他专业、专项、无日期批次', () => {
+  const open = window('学术学位博士网上报名', { start: '2026-12-27', end: '2027-01-04', note: '仅学术学位' });
+  const candidate = school({
+    windows: [first, open, window('联合培养专项', { end: '2027-01-08' }), window('第二批'), window('其他学院报名', { end: '2027-02-01' })],
+    shared: [0, 1, 2, 3],
+    colleges: [
+      { name: '数学学院', majors: [['070100', '数学']], windows: [4] },
+      { name: '计算机学院', majors: [['081200', '计算机科学与技术']], windows: [] },
+      { name: '智能学院', majors: [['081200', '计算机科学与技术']], windows: [] },
+    ],
+  });
+  const result = searchSchool(candidate, [computing])!;
+  const full = majorCalendar([result], 'all', now, 2027);
+  assert.deepEqual(full.items.map(i => i.end).sort(), [first.end, open.end]);
+  const {items, notices} = majorCalendar([result], 'open', now, 2027);
+  assert.equal(items.length, 1);
+  assert.equal(items[0].basis, 'catalog');
+  assert.deepEqual(items[0].departments.sort(), ['计算机学院', '智能学院'].sort());
+  assert.deepEqual(notices[items[0].id], { sources: [source], notes: ['仅学术学位'] });
 });

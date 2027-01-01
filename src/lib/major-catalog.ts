@@ -40,7 +40,6 @@ export function schoolForDetail({ school, colleges }: SchoolResult): SearchSchoo
   const remap = (index: number) => positions.get(index)!;
   return {
     ...school,
-    originalIndexes: used.map((index) => school.originalIndexes?.[index] ?? index),
     windows: used.map((index) => school.windows[index]),
     shared: school.shared.map(remap),
     colleges: relevant.map((college) => ({ ...college, windows: college.windows.map(remap) })),

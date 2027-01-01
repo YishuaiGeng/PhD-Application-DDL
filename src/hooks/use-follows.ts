@@ -1,4 +1,4 @@
-import { useSyncExternalStore } from 'react';
+import { useCallback, useSyncExternalStore } from 'react';
 
 /** 关注的院校保存在浏览器本地，键名与旧版一致，已有关注不会丢失 */
 const KEY = 'shenbo:follows';
@@ -56,5 +56,6 @@ export function toggleFollow(slug: string) {
 
 export function useFollows() {
   const follows = useSyncExternalStore(subscribe, read, () => EMPTY);
-  return { count: follows.size, isFollowed: (slug: string) => follows.has(`u:${slug}`) };
+  const isFollowed = useCallback((slug: string) => follows.has(`u:${slug}`), [follows]);
+  return { count: follows.size, isFollowed };
 }

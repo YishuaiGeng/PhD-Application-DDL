@@ -1,18 +1,18 @@
-import { RiArrowRightSLine, RiCalendarScheduleLine } from '@remixicon/react';
+import { RiArrowRightSLine, RiCalendar2Line } from '@remixicon/react';
 import { Chip } from '@/components/base/badges/chip';
-import { Button } from '@/components/base/buttons/button';
+import { ButtonLink } from '@/components/base/buttons/button';
 import { useNow } from '@/hooks/use-now';
 import {
   countdown, daysToDue, dueOf, formatEnd, formatStart, hasClock, isStartDue, KIND_LABEL, schoolPath, schoolSummary, urgencyOf, windowState,
   type DeadlineItem, type DeadlineSchool, type Urgency,
 } from '@/lib/deadline';
-import { buildIcs, downloadIcs } from '@/lib/ics';
+import { itemCalendarPath } from '@/lib/calendar-links';
 import { withBase } from '@/lib/url';
 import { cx } from '@/utils/cx';
 import { FollowButton } from './follow-button';
 import { SchoolBadges } from '@/components/app/school-badges';
 import { SchoolLogo } from './school-logo';
-import { quietButton } from './styles';
+
 
 export const URGENCY_TEXT: Record<Urgency, string> = {
   urgent: 'text-foreground-icon-error',
@@ -72,14 +72,11 @@ export function ItemChips({ item }: { item: DeadlineItem }) {
   );
 }
 
-export function exportItem(item: DeadlineItem, school: DeadlineSchool) {
-  downloadIcs(`${school.name}-${item.label}.ics`, buildIcs([item], () => school.name));
-}
 
 const GRID = 'grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 gap-y-2 px-3 sm:gap-x-4 sm:px-6 lg:gap-x-6';
 // 首页批次列最多占三成，避免宽屏上把日期推到列表右侧。
-export const ROW_GRID = cx(GRID, 'lg:grid-cols-[minmax(15rem,1fr)_minmax(0,30%)_minmax(8.5rem,0.8fr)_minmax(9.5rem,1.2fr)_4.5rem]');
-const SCHOOL_ROW_GRID = cx(GRID, 'lg:grid-cols-[minmax(0,1fr)_max(8.5rem,11.5%)_max(9.5rem,13%)_2.5rem]');
+export const ROW_GRID = cx(GRID, 'lg:grid-cols-[minmax(15rem,1fr)_minmax(0,30%)_minmax(8.5rem,0.8fr)_minmax(9.5rem,1.2fr)_2.25rem]');
+const SCHOOL_ROW_GRID = cx(GRID, 'lg:grid-cols-[minmax(0,1fr)_max(8.5rem,11.5%)_max(9.5rem,13%)]');
 
 interface RowProps {
   item: DeadlineItem;
@@ -90,12 +87,12 @@ interface RowProps {
   /** 院校详情页内不重复显示校名 */
   hideSchool?: boolean;
   showKind?: boolean;
+  onCalendar?: (item: DeadlineItem) => void;
 }
 
-export function DeadlineRow({ item, school, board, now, onOpen, hideSchool = false, showKind = false }: RowProps) {
+export function DeadlineRow({ item, school, board, now, onOpen, onCalendar, hideSchool = false, showKind = false }: RowProps) {
   const due = dueOf(item, now);
   const at = isStartDue(item, now) ? formatStart(due) : formatEnd(due);
-  const closed = windowState(item.start, item.end, now) === 'closed';
   const upcoming = item.kind !== 'review' && windowState(item.start, item.end, now) === 'upcoming';
   return (
     <li className={cx('group/row relative py-4 transition-colors duration-150 hover:bg-background-primary-hover', hideSchool ? SCHOOL_ROW_GRID : ROW_GRID)}>
@@ -137,23 +134,26 @@ export function DeadlineRow({ item, school, board, now, onOpen, hideSchool = fal
         </div>
       </div>
       <div className="order-4 col-span-2 flex items-center justify-between gap-1 lg:contents">
-        <p className="text-body-medium text-text-primary tabular-nums">
-          {at.date}
-          <span className="text-body-2-regular text-text-secondary max-lg:ms-2 lg:block">{at.weekday} {at.time ?? '未写明时刻'}</span>
-        </p>
-        <div className="relative z-10 flex justify-end lg:order-last">
-          {!hideSchool && <FollowButton compact slug={school.slug} name={school.name} />}
-          {!closed && <Button
-            iconOnly
-            variant="ghost"
-            size="small"
-            leadingIcon={RiCalendarScheduleLine}
-            aria-label={`把${school.name}${item.label}加入日历`}
-            title="加入日历"
-            onClick={() => exportItem(item, school)}
-            className={quietButton}
-          />}
-        </div>
+        <ButtonLink
+          href={withBase(itemCalendarPath(item, now))}
+          onClick={onCalendar ? (event) => {
+            if (event.button || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+            event.preventDefault();
+            onCalendar(item);
+          } : undefined}
+          aria-label={`查看${school.name}${item.label}的月历，${at.date}`}
+          title="在招生月历中查看"
+          variant="ghost"
+          className="relative z-10 h-auto min-w-0 justify-start bg-transparent p-0 text-start text-body-medium text-text-primary hover:text-link [&>span]:min-w-0 [&>span]:p-0"
+        >
+          <span className="flex flex-wrap items-center gap-x-2 gap-y-0.5 tabular-nums lg:flex-col lg:items-start">
+            <span className="inline-flex items-center gap-1">{at.date}<RiCalendar2Line aria-hidden className="size-3.5 shrink-0 text-foreground-icon-tertiary" /></span>
+            <span className="text-body-2-regular text-text-secondary">{at.weekday} {at.time ?? '未写明时刻'}</span>
+          </span>
+        </ButtonLink>
+        {!hideSchool && <div className="relative z-10 flex justify-end lg:order-last">
+          <FollowButton compact slug={school.slug} name={school.name} />
+        </div>}
       </div>
       <div className="order-2 justify-self-end lg:order-none lg:justify-self-start"><Countdown item={item} initialNow={now} /></div>
     </li>

@@ -78,7 +78,7 @@ function mergeWindows(school: string, { windows, departments }: SchoolAdmissions
       };
       merged.set(key, item);
     } else if (!startOnly && item.startOnly) {
-      // 同一提醒补充了明确的结束时间，沿用已导出的日历 UID。
+      // 同一提醒补充了明确的结束时间，保留这一项并更新结束时间。
       delete item.startOnly;
     }
     if (!department) item.schoolWide = true;

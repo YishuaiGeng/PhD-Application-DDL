@@ -1,7 +1,7 @@
 import { RiCalendarScheduleLine, RiRefreshLine } from '@remixicon/react';
 import { useEffect, useMemo, useState } from 'react';
 import { Chip } from '@/components/base/badges/chip';
-import { Button } from '@/components/base/buttons/button';
+import { Button, ButtonLink } from '@/components/base/buttons/button';
 import { Pagination } from '@/components/base/pagination/pagination';
 import { SearchField } from '@/components/base/search-field/search-field';
 import { SegmentedControl, SegmentedControlItem } from '@/components/base/segmented-control/segmented-control';
@@ -9,9 +9,10 @@ import { Spinner } from '@/components/base/spinner/spinner';
 import { Switch } from '@/components/base/switch/switch';
 import {
   countSelectedFilters, endInstant, MAJOR_FILTER_DEFAULTS, matchesSchool, ROUTES, routesOf, schoolSummary, startInstant,
-  type DeadlineFilters, type DeadlineItem, type Route, type SchoolTagFilters,
+  type DeadlineFilters, type Route, type SchoolTagFilters,
 } from '@/lib/deadline';
-import { buildIcs, downloadIcs } from '@/lib/ics';
+import { subjectCalendarPath } from '@/lib/calendar-links';
+import { CalendarLoader, type CalendarProps } from './calendar-loader';
 import {
   compareStates, degreeOfWindow, isSpecial, rankWindows, searchSchool, stateOf, stateOfSchool, stateOfWindows,
   type AppliedWindow, type CollegeResult, type RowState, type SchoolResult, type SearchSchool, type Subject,
@@ -142,6 +143,7 @@ interface Props {
   board: RankingBoard;
   subjects: Subject[];
   initialSchools?: SearchSchool[];
+  calendar?: Pick<CalendarProps, 'filters' | 'set' | 'navigate'>;
   regions: readonly string[];
   filters: DeadlineFilters;
   tagFilters: SchoolTagFilters;
@@ -151,7 +153,7 @@ interface Props {
   onReset: () => void;
 }
 
-export function MajorResults({ subjects, boards, board, initialSchools, regions, filters, tagFilters, now, isFollowed, onChange, onReset }: Props) {
+export function MajorResults({ calendar, subjects, boards, board, initialSchools, regions, filters, tagFilters, now, isFollowed, onChange, onReset }: Props) {
   const [schools, setSchools] = useState<SearchSchool[] | undefined>(initialSchools);
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
@@ -174,10 +176,10 @@ export function MajorResults({ subjects, boards, board, initialSchools, regions,
     const { school } = result;
     if (!matchesSchool(school, filters, tagFilters)) return [];
     if (filters.followed && !isFollowed(school.slug)) return [];
-    const text = [school.name, school.region, school.city, ...result.colleges.map(({ name }) => name)].join(' ').toLowerCase();
-    if (!words.every((word) => text.includes(word))) return [];
-    if (filters.route === 'all') return [result];
+    const schoolText = [school.name, school.region, school.city].join(' ').toLowerCase();
     const colleges = result.colleges.flatMap((college) => {
+      if (!words.every((word) => schoolText.includes(word) || college.name.toLowerCase().includes(word))) return [];
+      if (filters.route === 'all') return [college];
       const windows = college.windows.filter(({ window }) => { const routes = routesOf(window.label); return !routes.length || routes.includes(filters.route as Route); });
       return windows.length || !college.windows.length ? [{ ...college, windows }] : [];
     });
@@ -200,32 +202,16 @@ export function MajorResults({ subjects, boards, board, initialSchools, regions,
     showResults();
   };
 
-  function exportCalendar() {
-    const items = new Map<string, DeadlineItem>();
-    for (const { result: { school, colleges } } of results) {
-      for (const { name, windows } of colleges) {
-        for (const { window } of windows) {
-          if (!window.end || isSpecial(window) || stateOf(window, now) === 'closed') continue;
-          const index = school.windows.indexOf(window);
-          const id = `${school.slug}-${school.originalIndexes?.[index] ?? index}`;
-          const item = items.get(id) ?? {
-            id, school: school.slug, label: window.label, kind: 'registration', audience: 'domestic', routes: routesOf(window.label),
-            start: window.start, end: window.end, tentative: window.tentative, schoolWide: false, departments: [],
-            notes: window.note ? [window.note] : [], sources: [window.source],
-          };
-          if (name && !item.departments.includes(name)) item.departments.push(name);
-          items.set(id, item);
-        }
-      }
-    }
-    const names = new Map(results.map(({ result: { school } }) => [school.slug, school.name]));
-    downloadIcs(`${subjects.map(({ name }) => name).join('、').slice(0, 40)}-报名截止.ics`, buildIcs([...items.values()], (slug) => names.get(slug)!));
-  }
+  const inCalendar = calendar?.filters.view === 'calendar';
+  const view = () => {
+    calendar?.navigate({ view: inCalendar ? 'list' : 'calendar', date: '', unit: '', focus: '', span: 'month', category: 'all' });
+    showResults();
+  };
 
   return (
     <>
       <section aria-label="筛选" className="flex flex-col gap-3">
-        {schools && (
+        {schools && !inCalendar && (
           <div className="flex flex-wrap items-center gap-2">
             {open > 0
               ? <Button variant="primary" size="small" onClick={() => showOpen(false)}>查看 {open} 所报名中院校</Button>
@@ -265,7 +251,10 @@ export function MajorResults({ subjects, boards, board, initialSchools, regions,
           <p role="status" className="me-auto text-body-regular text-text-secondary tabular-nums">{schools ? `${results.length} 所院校${filters.catalog ? ' · 目录已确认' : ''}` : failed ? '' : '正在加载'}</p>
           <div className="flex items-center gap-2">
             <Button variant="ghost" size="small" leadingIcon={RiRefreshLine} className={quietButton} onClick={() => { setPage(1); onReset(); }}>重置</Button>
-            <Button variant="secondary" size="small" leadingIcon={RiCalendarScheduleLine} disabled={!results.some(({ state }) => state === 'open' || state === 'upcoming')} onClick={exportCalendar}>导出日历</Button>
+            {calendar
+              ? <Button variant="secondary" size="small" leadingIcon={RiCalendarScheduleLine} disabled={!schools && !inCalendar} onClick={view}>{inCalendar ? '返回院校名单' : '查看招生月历'}</Button>
+              : <ButtonLink variant="secondary" size="small" leadingIcon={RiCalendarScheduleLine}
+                  href={withBase(subjectCalendarPath(subjects.map(({ id }) => id), filters))}>查看招生月历</ButtonLink>}
           </div>
         </header>
         {!schools && !failed && <div className="flex justify-center py-16"><Spinner size="lg" aria-label="正在加载" /></div>}
@@ -280,15 +269,19 @@ export function MajorResults({ subjects, boards, board, initialSchools, regions,
             {found.length ? '没有符合条件的院校，可以放宽筛选条件。' : '没有找到招收该学科的院校，可以换一个相近的学科。'}
           </p>
         )}
-        <ul className="divide-y divide-separator-border">
+        {!inCalendar && <ul className="divide-y divide-separator-border">
           {results.slice((current - 1) * PAGE_SIZE, current * PAGE_SIZE).map(({ result }) => <SchoolCard key={result.school.slug} result={result} board={board.id} now={now} />)}
-        </ul>
-        {pages > 1 && (
+        </ul>}
+        {!inCalendar && pages > 1 && (
           <div className="flex justify-center border-t border-separator-border p-4">
             <Pagination page={current} totalPages={pages} onChange={(next) => { setPage(next); showResults(); }} aria-label="分页" previousLabel="上一页" nextLabel="下一页" />
           </div>
         )}
       </section>
+      {calendar && inCalendar && schools && results.length > 0 && (
+        <CalendarLoader {...calendar} now={now} tagFilters={tagFilters} majors={results.map(({ result }) => result)}
+          reset={() => update({ ...MAJOR_FILTER_DEFAULTS, q: '', followed: '', state: 'all', catalog: '' })} />
+      )}
     </>
   );
 }
