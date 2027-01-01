@@ -14467,5 +14467,62 @@
         "verifiedCatalogueRows": 26
       }
     ]
+  },
+  "verifiedCollegeDoctoralSelectionAndProgrammeDirectories": {
+    "checkedOn": "2027-01-02",
+    "unitsWithNewDomesticRegistrationDates": 1,
+    "unitsStillMissingDomesticRegistrationDates": 157,
+    "verifiedUniqueCollegeProgrammeRows": 47,
+    "sources": [
+      {
+        "slug": "cn-507",
+        "urls": [
+          "https://gfz.qust.edu.cn/info/1073/3963.htm",
+          "https://gfz.qust.edu.cn/info/1073/3964.htm",
+          "https://jw.qust.edu.cn/info/1069/10106.htm",
+          "https://cl.qust.edu.cn/info/1172/5532.htm",
+          "https://zdh.qust.edu.cn/info/1050/9212.htm"
+        ],
+        "deadline": "2026-09-06",
+        "scope": "高分子科学与工程学院校内直博遴选申报"
+      },
+      {
+        "slug": "cn-499",
+        "urls": [
+          "https://grad.qdu.edu.cn/info/1118/4582.htm",
+          "https://grad.qdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1918568246&wbfileid=15311839"
+        ],
+        "verifiedRows": 38,
+        "markedResearchDirections": 92
+      },
+      {
+        "slug": "cn-509",
+        "urls": [
+          "https://yjsh.qut.edu.cn/info/1406/3420.htm"
+        ],
+        "verifiedRows": 5
+      },
+      {
+        "slug": "cn-354",
+        "urls": [
+          "https://yjszs.xsyu.edu.cn/info/1024/1601.htm",
+          "https://yjszs.xsyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2074804384&wbfileid=5734990"
+        ],
+        "verifiedRows": 3
+      },
+      {
+        "slug": "cn-544",
+        "urls": [
+          "https://mzls.nxu.edu.cn/info/1065/2403.htm"
+        ],
+        "verifiedRows": 1
+      },
+      {
+        "slug": "cn-367",
+        "urls": [
+          "https://yjs.qhu.edu.cn/tzgg1/88fe7f30665447b7a19efc56b81a5598.htm"
+        ]
+      }
+    ]
   }
 }

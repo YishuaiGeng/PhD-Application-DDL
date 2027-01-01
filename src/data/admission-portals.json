@@ -1722,6 +1722,14 @@
         {
           "name": "博士招生简章（2024 至 2026 级）",
           "url": "https://yjszs.xsyu.edu.cn/zsjz1/bs.htm"
+        },
+        {
+          "name": "2027 年推免及直博官方通知",
+          "url": "https://yjszs.xsyu.edu.cn/info/1024/1601.htm"
+        },
+        {
+          "name": "2027 年直博招生专业目录附件",
+          "url": "https://yjszs.xsyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2074804384&wbfileid=5734990"
         }
       ]
     },
@@ -2517,6 +2525,14 @@
         {
           "name": "研究生院",
           "url": "https://grad.qdu.edu.cn/"
+        },
+        {
+          "name": "2027 年推免及直博官方通知",
+          "url": "https://grad.qdu.edu.cn/info/1118/4582.htm"
+        },
+        {
+          "name": "2027 年直博招生专业目录附件",
+          "url": "https://grad.qdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1918568246&wbfileid=15311839"
         }
       ]
     },
@@ -2573,7 +2589,29 @@
     "cn-507": {
       "kind": "column",
       "url": "https://yzs.qust.edu.cn/bszs.htm",
-      "portal": "https://yzs.qust.edu.cn/"
+      "portal": "https://yzs.qust.edu.cn/",
+      "related": [
+        {
+          "name": "高分子学院直博专项方案",
+          "url": "https://gfz.qust.edu.cn/info/1073/3963.htm"
+        },
+        {
+          "name": "高分子学院推免申报时间",
+          "url": "https://gfz.qust.edu.cn/info/1073/3964.htm"
+        },
+        {
+          "name": "校内推免申请工作日程",
+          "url": "https://jw.qust.edu.cn/info/1069/10106.htm"
+        },
+        {
+          "name": "材料学院直博专项细则",
+          "url": "https://cl.qust.edu.cn/info/1172/5532.htm"
+        },
+        {
+          "name": "自动化与电子工程学院直博名额",
+          "url": "https://zdh.qust.edu.cn/info/1050/9212.htm"
+        }
+      ]
     },
     "cn-508": {
       "kind": "column",
@@ -2587,7 +2625,13 @@
     },
     "cn-509": {
       "kind": "admissions",
-      "url": "https://yjsh.qut.edu.cn/zsgz/sy.htm"
+      "url": "https://yjsh.qut.edu.cn/zsgz/sy.htm",
+      "related": [
+        {
+          "name": "2027 年推免及直博官方通知",
+          "url": "https://yjsh.qut.edu.cn/info/1406/3420.htm"
+        }
+      ]
     },
     "cn-51": {
       "kind": "column",
@@ -2808,6 +2852,10 @@
         {
           "name": "研究生院",
           "url": "https://graduate.nxu.edu.cn/"
+        },
+        {
+          "name": "2027 年推免及直博官方通知",
+          "url": "https://mzls.nxu.edu.cn/info/1065/2403.htm"
         }
       ]
     },
