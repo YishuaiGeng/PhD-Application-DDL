@@ -14283,5 +14283,33 @@
     "unitsStillMissingDomesticRegistrationDates": 160,
     "note": "江西理工大学目录仅录入标明接收直博生的26个院系—专业条目；北京信息科技大学仅录入博士招生行。两校的普通招考报名日期仍待核实。 西南民族大学直博通知已查到官网原链接，意向采集与正式报名分开记录。",
     "unitsWithAdditionalDirectDoctoralNoticeReferences": 1
+  },
+  "verifiedCurrentAdmissionsSourcesFollowup": {
+    "checkedOn": "2027-01-02",
+    "scope": "2027年国内博士报名日期待核单位的官方材料回查",
+    "unitsWithNewDomesticRegistrationDates": 0,
+    "unitsStillMissingDomesticRegistrationDates": 160,
+    "sources": [
+      {
+        "slug": "cn-364",
+        "urls": [
+          "https://yjszs.xzu.edu.cn/info/1007/1651.htm",
+          "https://yjszs.xzu.edu.cn/info/1007/1652.htm",
+          "https://yjszs.xzu.edu.cn/info/1007/1653.htm",
+          "https://yjszs.xzu.edu.cn/info/1007/1654.htm",
+          "https://yjszs.xzu.edu.cn/info/1007/1655.htm",
+          "https://yjszs.xzu.edu.cn/info/1007/1656.htm"
+        ],
+        "note": "已读到六份官方通知原页。申请考核细则列十个专业，硕博连读细则列两个专业。附件请求未获 PDF 原件，日期和专业代码待核。原页更新时间为 2026-12-25。"
+      },
+      {
+        "slug": "degree-82302",
+        "urls": [
+          "https://yjsy.ncepu.edu.cn/docs/2026-11/555ad2f5b4a041908d9086e0fa6e76a5.pdf",
+          "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm"
+        ],
+        "note": "官方联培目录与网报公告按华北电力大学招生单位 10054 解释。中国电力科学研究院 82302 独立招生日期仍待核实。"
+      }
+    ]
   }
 }

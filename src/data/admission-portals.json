@@ -3717,7 +3717,13 @@
     },
     "degree-82302": {
       "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367901.dhtml"
+      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367901.dhtml",
+      "related": [
+        {
+          "name": "华北电力大学联培报名公告（10054）",
+          "url": "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm"
+        }
+      ]
     },
     "degree-82305": {
       "kind": "guide",
