@@ -235954,16 +235954,6 @@
           "name": "植物保护学院",
           "windows": [
             {
-              "label": "直博研招网全国志愿填报时段",
-              "source": {
-                "title": "研招网2027年推免服务系统说明",
-                "url": "https://yz.chsi.com.cn/tm/"
-              },
-              "start": "2026-09-21T09:00:00+08:00",
-              "end": "2026-10-18",
-              "kind": "system"
-            },
-            {
               "label": "直博报名后向学院提交材料",
               "source": {
                 "title": "湖南农业大学2027年接收推免生（含直博生）章程及专业目录",
@@ -235992,12 +235982,40 @@
               },
               "kind": "system",
               "note": "考生须在待录取通知发送后 48 小时内确认。"
+            },
+            {
+              "label": "植物保护学院本科直博志愿填报",
+              "source": {
+                "title": "湖南农业大学植物保护学院接收2027年推免生（含直博生）复试与录取工作方案",
+                "url": "https://zbxy.hunau.edu.cn/tzgg/202609/t20260916_527209.html",
+                "publishedAt": "2026-09-16"
+              },
+              "start": "2026-09-22",
+              "end": "2026-10-15",
+              "note": "适用植物保护学院。学院工作方案明确这一填报时段。校级简章列出的 9 月 21 日为研招网开通日。",
+              "subjects": [
+                "0904"
+              ]
+            },
+            {
+              "label": "植物保护学院本科直博分批复试",
+              "kind": "review",
+              "source": {
+                "title": "湖南农业大学植物保护学院接收2027年推免生（含直博生）复试与录取工作方案",
+                "url": "https://zbxy.hunau.edu.cn/tzgg/202609/t20260916_527209.html",
+                "publishedAt": "2026-09-16"
+              },
+              "start": "2026-09-23",
+              "note": "从这一天起分批复试，具体场次以学院通知为准。",
+              "subjects": [
+                "0904"
+              ]
             }
           ],
           "source": {
-            "title": "湖南农业大学2027年接收推免生（含直博生）章程及专业目录",
-            "url": "https://yjsy.hunau.edu.cn/yjszs/sszs/zytz_1592/202609/t20260915_527150.html",
-            "publishedAt": "2026-09-15"
+            "title": "湖南农业大学植物保护学院接收2027年推免生（含直博生）复试与录取工作方案",
+            "url": "https://zbxy.hunau.edu.cn/tzgg/202609/t20260916_527209.html",
+            "publishedAt": "2026-09-16"
           },
           "code": "003"
         },
@@ -257683,8 +257701,9 @@
     },
     "cn-367": {
       "notice": {
-        "title": "青海大学生态环境工程学院2027年接收推免研究生（含直接攻博）招生简章",
-        "url": "https://stxy.qhu.edu.cn/info/1046/19047.htm"
+        "title": "青海大学2027年接收优秀应届本科毕业生免试攻读研究生（含直接攻博）招生简章",
+        "url": "https://yjs.qhu.edu.cn/tzgg1/88fe7f30665447b7a19efc56b81a5598.htm",
+        "publishedAt": "2026-09-20"
       },
       "windows": [
         {
@@ -257696,13 +257715,14 @@
           "start": "2026-09-21T09:00:00+08:00",
           "end": "2026-10-18",
           "kind": "system",
-          "note": "生态环境工程学院简章要求通过研招网报名。两个医学学位点按研招网流程接收待录取确认。"
+          "note": "各学院按当年推免流程办理。校级简章明确作物学、草学、生态学、临床医学、水利工程、化学工程与技术和中医学接收直博生。"
         },
         {
           "label": "本科直博研招网待录取确认",
           "source": {
-            "title": "青海大学生态环境工程学院2027年接收推免研究生（含直接攻博）招生简章",
-            "url": "https://stxy.qhu.edu.cn/info/1046/19047.htm"
+            "title": "青海大学2027年接收优秀应届本科毕业生免试攻读研究生（含直接攻博）招生简章",
+            "url": "https://yjs.qhu.edu.cn/tzgg1/88fe7f30665447b7a19efc56b81a5598.htm",
+            "publishedAt": "2026-09-20"
           },
           "kind": "system",
           "note": "接到待录取通知后，通过教育部推免服务系统完成确认。"
@@ -257787,6 +257807,94 @@
             "url": "https://yxy.qhu.edu.cn/info/1072/39714.htm"
           },
           "code": "012"
+        },
+        {
+          "name": "化工学院",
+          "source": {
+            "title": "青海大学化工学院2027年接收优秀应届本科毕业生免试攻读研究生工作方案",
+            "url": "https://hgxy.qhu.edu.cn/ggfw_2dc0bc64c0fd407bbd995a1fa35f6022/ce49f9ea66774d9993c3b5b369cb4721.htm",
+            "publishedAt": "2026-09-23"
+          },
+          "windows": [
+            {
+              "label": "化学工程与技术直博线上复试",
+              "kind": "review",
+              "source": {
+                "title": "青海大学化工学院2027年接收优秀应届本科毕业生免试攻读研究生工作方案",
+                "url": "https://hgxy.qhu.edu.cn/ggfw_2dc0bc64c0fd407bbd995a1fa35f6022/ce49f9ea66774d9993c3b5b369cb4721.htm",
+                "publishedAt": "2026-09-23"
+              },
+              "start": "2026-09-24T09:00:00+08:00",
+              "note": "该校化工学院已公布具体线上复试安排。",
+              "subjects": [
+                "0817"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "药学院",
+          "source": {
+            "title": "青海大学药学院2027年接收优秀应届本科毕业生免试攻读研究生（含直接攻博）办法",
+            "url": "https://pharm.qhu.edu.cn/info/1452/4257.htm",
+            "publishedAt": "2026-09-21"
+          },
+          "windows": [
+            {
+              "label": "临床医学（临床药物治疗方向）直博复试",
+              "kind": "review",
+              "source": {
+                "title": "青海大学药学院2027年接收优秀应届本科毕业生免试攻读研究生（含直接攻博）办法",
+                "url": "https://pharm.qhu.edu.cn/info/1452/4257.htm",
+                "publishedAt": "2026-09-21"
+              },
+              "start": "2026-09-22T14:00:00+08:00",
+              "note": "药学院 5 楼会议室。",
+              "subjects": [
+                "1002"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "农林科学院",
+          "source": {
+            "title": "青海大学农林科学院2027年接收优秀应届本科毕业生免试攻读研究生（含直接攻博）复试细则",
+            "url": "https://nky.qhu.edu.cn/xwzx/tzgg/aed835fd197d4d44abecc6eddb5c752c.htm",
+            "publishedAt": "2026-09-23"
+          },
+          "windows": [
+            {
+              "label": "作物学直博第一阶段复试结束",
+              "kind": "review",
+              "tentative": true,
+              "source": {
+                "title": "青海大学农林科学院2027年接收优秀应届本科毕业生免试攻读研究生（含直接攻博）复试细则",
+                "url": "https://nky.qhu.edu.cn/xwzx/tzgg/aed835fd197d4d44abecc6eddb5c752c.htm",
+                "publishedAt": "2026-09-23"
+              },
+              "end": "2026-09-24",
+              "note": "原则上在 9 月 24 日前完成，具体复试场次和地点由学院电话通知。",
+              "subjects": [
+                "0901"
+              ]
+            },
+            {
+              "label": "作物学直博第二阶段复试结束",
+              "kind": "review",
+              "tentative": true,
+              "source": {
+                "title": "青海大学农林科学院2027年接收优秀应届本科毕业生免试攻读研究生（含直接攻博）复试细则",
+                "url": "https://nky.qhu.edu.cn/xwzx/tzgg/aed835fd197d4d44abecc6eddb5c752c.htm",
+                "publishedAt": "2026-09-23"
+              },
+              "end": "2026-10-15",
+              "note": "原则上在 10 月 15 日前完成，具体复试场次和地点由学院电话通知。",
+              "subjects": [
+                "0901"
+              ]
+            }
+          ]
         }
       ]
     },

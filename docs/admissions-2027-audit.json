@@ -61,6 +61,14 @@
     "windowsAdded": 9,
     "note": "标明院系预申请和校级网上报名的区别。上海音乐学院的港澳台及外籍考生批次单列。华北计算机系统工程研究所的日期由官网搜索索引及转载交叉核对，官网原页证书暂不可用。"
   },
+  "registrationDepartmentReview": {
+    "checkedOn": "2027-01-02",
+    "scope": "剩余163所中补查有当年院系细则、校区入口或专项招生公告的单位",
+    "unitsWithNewDomesticRegistrationDates": 1,
+    "unitsStillMissingDomesticRegistrationDates": 162,
+    "windowsAdded": 6,
+    "note": "湖南农业大学植物保护学院细则给出独立的直博志愿填报时段。青海大学更新校级简章，同时补录三个院级复试安排，国内报名日期继续待核实。"
+  },
   "partialUpdate": {
     "checkedOn": "2026-12-30",
     "sitesRead": 1257,
