@@ -227905,7 +227905,156 @@
           "note": "招生时间为 2027 年 4 月至 5 月 20 日，具体报名时间见后续公告。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "经济与管理学院",
+          "source": {
+            "title": "新疆大学2027年经济与管理学院学术学位博士申请考核实施细则",
+            "url": "https://ems.xju.edu.cn/info/1059/5423.htm",
+            "publishedAt": "2026-12-14"
+          },
+          "windows": [
+            {
+              "label": "秋季学术学位博士申请考核网上报名",
+              "source": {
+                "title": "新疆大学2027年经济与管理学院学术学位博士申请考核实施细则",
+                "url": "https://ems.xju.edu.cn/info/1059/5423.htm",
+                "publishedAt": "2026-12-14"
+              },
+              "start": "2026-12-14",
+              "end": "2026-12-29",
+              "note": "春季招生具体日期以学院后续公告为准。"
+            },
+            {
+              "label": "秋季学术学位博士材料审核",
+              "kind": "review",
+              "source": {
+                "title": "新疆大学2027年经济与管理学院学术学位博士申请考核实施细则",
+                "url": "https://ems.xju.edu.cn/info/1059/5423.htm",
+                "publishedAt": "2026-12-14"
+              },
+              "start": "2027-01-05",
+              "end": "2027-01-06"
+            },
+            {
+              "label": "秋季学术学位博士综合考核",
+              "kind": "review",
+              "source": {
+                "title": "新疆大学2027年经济与管理学院学术学位博士申请考核实施细则",
+                "url": "https://ems.xju.edu.cn/info/1059/5423.htm",
+                "publishedAt": "2026-12-14"
+              },
+              "start": "2027-01-07",
+              "end": "2027-01-08"
+            },
+            {
+              "label": "秋季硕博连读网上报名",
+              "source": {
+                "title": "新疆大学经济与管理学院2027年硕博连读研究生推荐选拔工作实施细则",
+                "url": "https://ems.xju.edu.cn/info/1059/5424.htm",
+                "publishedAt": "2026-12-14"
+              },
+              "start": "2026-12-14",
+              "end": "2026-12-29",
+              "note": "仅限符合学院选拔条件的在读硕士生。"
+            },
+            {
+              "label": "秋季硕博连读综合考核",
+              "kind": "review",
+              "source": {
+                "title": "新疆大学经济与管理学院2027年硕博连读研究生推荐选拔工作实施细则",
+                "url": "https://ems.xju.edu.cn/info/1059/5424.htm",
+                "publishedAt": "2026-12-14"
+              },
+              "start": "2027-01-07",
+              "end": "2027-01-08"
+            }
+          ]
+        },
+        {
+          "name": "政治与公共管理学院（国家安全学院）",
+          "source": {
+            "title": "新疆大学政治与公共管理学院（国家安全学院）2027年博士研究生招生实施细则",
+            "url": "https://sppa.xju.edu.cn/info/1053/2609.htm"
+          },
+          "windows": [
+            {
+              "label": "秋季申请考核网上报名",
+              "source": {
+                "title": "新疆大学政治与公共管理学院（国家安全学院）2027年博士研究生招生实施细则",
+                "url": "https://sppa.xju.edu.cn/info/1053/2609.htm"
+              },
+              "start": "2026-12-14",
+              "end": "2026-12-25",
+              "note": "春季网报和考核时间见学院后续通知。"
+            },
+            {
+              "label": "秋季申请考核综合考核",
+              "kind": "review",
+              "source": {
+                "title": "新疆大学政治与公共管理学院（国家安全学院）2027年博士研究生招生实施细则",
+                "url": "https://sppa.xju.edu.cn/info/1053/2609.htm"
+              },
+              "start": "2027-01-04",
+              "end": "2027-01-06"
+            }
+          ]
+        },
+        {
+          "name": "法学院",
+          "source": {
+            "title": "新疆大学法学院2027年博士研究生招生实施细则",
+            "url": "https://fxy.xju.edu.cn/info/1086/3349.htm",
+            "publishedAt": "2026-12-15"
+          },
+          "windows": [
+            {
+              "label": "秋季申请考核网上报名",
+              "source": {
+                "title": "新疆大学法学院2027年博士研究生招生实施细则",
+                "url": "https://fxy.xju.edu.cn/info/1086/3349.htm",
+                "publishedAt": "2026-12-15"
+              },
+              "start": "2026-12-15",
+              "end": "2026-12-22"
+            },
+            {
+              "label": "秋季申请考核综合考核",
+              "kind": "review",
+              "source": {
+                "title": "新疆大学法学院2027年博士研究生招生实施细则",
+                "url": "https://fxy.xju.edu.cn/info/1086/3349.htm",
+                "publishedAt": "2026-12-15"
+              },
+              "start": "2026-12-30",
+              "end": "2027-01-10",
+              "note": "具体场次以学院通知为准。"
+            },
+            {
+              "label": "春季申请考核网上报名",
+              "source": {
+                "title": "新疆大学法学院2027年博士研究生招生实施细则",
+                "url": "https://fxy.xju.edu.cn/info/1086/3349.htm",
+                "publishedAt": "2026-12-15"
+              },
+              "start": "2027-04-12",
+              "end": "2027-04-19"
+            },
+            {
+              "label": "春季申请考核综合考核",
+              "kind": "review",
+              "source": {
+                "title": "新疆大学法学院2027年博士研究生招生实施细则",
+                "url": "https://fxy.xju.edu.cn/info/1086/3349.htm",
+                "publishedAt": "2026-12-15"
+              },
+              "start": "2027-04-28",
+              "end": "2027-05-10",
+              "note": "具体场次以学院通知为准。"
+            }
+          ]
+        }
+      ]
     },
     "cn-76": {
       "notice": {
