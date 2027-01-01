@@ -217258,6 +217258,40 @@
           },
           "kind": "review",
           "note": "由培养单位按院系细则组织，并通过研招网发出复试通知。"
+        },
+        {
+          "label": "港澳台博士网上报名",
+          "source": {
+            "title": "武汉科技大学2027年面向香港、澳门、台湾地区招收研究生简章",
+            "url": "https://www.gatzs.com.cn/yzbm/info/detail.action?id=6mx474uyjreh877w&ty=0",
+            "publishedAt": "2026-12-09"
+          },
+          "start": "2027-01-04T09:00:00+08:00",
+          "end": "2027-01-11T22:00:00+08:00",
+          "note": "仅适用于符合条件的港澳台考生。网报期间每日 09:00–22:00 开放。报考点另行通知网上确认时间。"
+        },
+        {
+          "label": "港澳台博士初试统考",
+          "kind": "review",
+          "source": {
+            "title": "武汉科技大学2027年面向香港、澳门、台湾地区招收研究生简章",
+            "url": "https://www.gatzs.com.cn/yzbm/info/detail.action?id=6mx474uyjreh877w&ty=0",
+            "publishedAt": "2026-12-09"
+          },
+          "start": "2027-04-10T08:45:00+08:00",
+          "end": "2027-04-10T12:00:00+08:00",
+          "note": "纸笔考试或计算机化考试由报考点组织。"
+        },
+        {
+          "label": "港澳台博士复试工作结束",
+          "kind": "review",
+          "source": {
+            "title": "武汉科技大学2027年面向香港、澳门、台湾地区招收研究生简章",
+            "url": "https://www.gatzs.com.cn/yzbm/info/detail.action?id=6mx474uyjreh877w&ty=0",
+            "publishedAt": "2026-12-09"
+          },
+          "end": "2027-05-20",
+          "note": "简章规定 5 月 20 日前完成，具体场次、形式和材料由报考学院通知。"
         }
       ],
       "departments": [
