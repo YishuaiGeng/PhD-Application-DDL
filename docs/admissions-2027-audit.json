@@ -45,6 +45,14 @@
     "checkedOn": "2026-12-31",
     "note": "补充培养单位、部分院所和合作办学高校博士报名记录。未逐校复核。学位授权和历史联培资料不作为当年报名依据。"
   },
+  "registrationPortalReview": {
+    "checkedOn": "2027-01-02",
+    "scope": "上一轮后尚缺报名截止日期的170所单位",
+    "unitsWithNewDomesticRegistrationDates": 3,
+    "unitsStillMissingDomesticRegistrationDates": 167,
+    "windowsAdded": 9,
+    "note": "补查学校研招专站、研招网单位自发简章及院系选拔细则。西藏大学已核实2027级章程、报考须知和专业目录入口，附件正文尚待核实。"
+  },
   "partialUpdate": {
     "checkedOn": "2026-12-30",
     "sitesRead": 1257,

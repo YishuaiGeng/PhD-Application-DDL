@@ -1692,8 +1692,22 @@
     },
     "cn-364": {
       "kind": "column",
-      "url": "https://yjszs.utibet.edu.cn/bszs.htm",
-      "portal": "https://yjszs.utibet.edu.cn/"
+      "url": "https://yjszs.xzu.edu.cn/bszs.htm",
+      "portal": "https://yjszs.xzu.edu.cn/",
+      "related": [
+        {
+          "name": "2027 年博士研究生招生章程",
+          "url": "https://yjszs.xzu.edu.cn/info/1007/1651.htm"
+        },
+        {
+          "name": "2027 年博士研究生招生专业目录及参考书目",
+          "url": "https://yjszs.xzu.edu.cn/info/1007/1652.htm"
+        },
+        {
+          "name": "2027 年博士研究生报名须知及流程",
+          "url": "https://yjszs.xzu.edu.cn/info/1007/1656.htm"
+        }
+      ]
     },
     "cn-365": {
       "kind": "portal",
@@ -3963,8 +3977,14 @@
       "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367826.dhtml"
     },
     "degree-92022": {
-      "kind": "admissions",
-      "url": "https://afeu.edu.cn/zsxx1/yjszs.htm"
+      "kind": "portal",
+      "url": "https://www.afeu.edu.cn:1001/",
+      "related": [
+        {
+          "name": "研究生招生通知公告",
+          "url": "https://www.afeu.edu.cn:1001/category/notice-announcement/"
+        }
+      ]
     },
     "degree-92023": {
       "kind": "platform",

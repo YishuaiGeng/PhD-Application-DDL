@@ -25,6 +25,7 @@ export const dataAddedOn = [
   audit.registrationFollowup.checkedOn,
   audit.registrationCompletionReview.checkedOn,
   audit.registrationSourceReview.checkedOn,
+  audit.registrationPortalReview.checkedOn,
 ].sort().at(-1)!;
 
 /** “医1 · 参考 14”这类专科榜名次取参考名次 */

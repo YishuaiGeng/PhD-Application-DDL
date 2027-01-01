@@ -245810,6 +245810,16 @@
               },
               "kind": "review",
               "note": "学院方案要求笔试和面试，考核后公示 5 个工作日，具体场次以学院通知为准。"
+            },
+            {
+              "label": "美术学院硕博连读书面申请",
+              "source": {
+                "title": "哈尔滨师范大学美术学院硕博连读实施方案",
+                "url": "http://msxy.hrbnu.edu.cn/info/1351/19722.htm",
+                "publishedAt": "2026-11-23"
+              },
+              "end": "2026-12-03",
+              "note": "限本院研二或研三在读全日制非定向硕士研究生。原文要求12月3日前上交经导师确认的书面申请。"
             }
           ],
           "source": {
@@ -273325,6 +273335,117 @@
           },
           "end": "2026-12-31",
           "note": "按简章要求寄出纸质材料并发送电子版，逾期不予受理。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-92022": {
+      "notice": {
+        "title": "空军工程大学2027年博士研究生招生简章",
+        "url": "https://www.afeu.edu.cn:1001/admission-policy/814/",
+        "publishedAt": "2026-09-07"
+      },
+      "windows": [
+        {
+          "label": "第一批地方博士普通招考及申请审核网上报名",
+          "source": {
+            "title": "关于2027年第一批博士研究生招生报名截止日期延长的通知",
+            "url": "https://www.afeu.edu.cn:1001/notice-announcement/848/",
+            "publishedAt": "2026-10-14"
+          },
+          "start": "2026-09-20T08:00:00+08:00",
+          "end": "2026-10-23T22:00:00+08:00",
+          "note": "按9月7日简章所列开始时间，结束时间采用学校10月14日的延期公告。"
+        },
+        {
+          "label": "第一批博士纸质及电子报名材料提交",
+          "kind": "materials",
+          "source": {
+            "title": "关于2027年第一批博士研究生招生报名截止日期延长的通知",
+            "url": "https://www.afeu.edu.cn:1001/notice-announcement/848/",
+            "publishedAt": "2026-10-14"
+          },
+          "end": "2026-10-23",
+          "note": "延期通知同步延长纸质及电子材料收件时间。"
+        },
+        {
+          "label": "第一批博士现场复试",
+          "kind": "review",
+          "source": {
+            "title": "空军工程大学2027年博士研究生招生复试工作安排",
+            "url": "https://www.afeu.edu.cn:1001/notice-announcement/870/",
+            "publishedAt": "2026-11-06"
+          },
+          "start": "2026-11-10",
+          "end": "2026-11-12",
+          "note": "11月12日为身心复查，各学院具体场次另行通知。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-92034": {
+      "notice": {
+        "title": "网络空间部队信息工程大学2027年博士研究生招生简章",
+        "url": "https://yz.chsi.com.cn/sch/viewZszc--infoId-3556077215,categoryId-10462631,schId-368312,mindex-12.dhtml",
+        "publishedAt": "2026-10-13"
+      },
+      "windows": [
+        {
+          "label": "2026年下半年地方博士申请考核网上报名",
+          "source": {
+            "title": "网络空间部队信息工程大学2027年博士研究生招生简章",
+            "url": "https://yz.chsi.com.cn/sch/viewZszc--infoId-3556077215,categoryId-10462631,schId-368312,mindex-12.dhtml",
+            "publishedAt": "2026-10-13"
+          },
+          "start": "2026-10-12",
+          "end": "2026-11-08",
+          "note": "地方生限符合简章要求、2026年12月毕业的应届硕士。"
+        },
+        {
+          "label": "2026年下半年博士书面报名材料提交",
+          "kind": "materials",
+          "source": {
+            "title": "网络空间部队信息工程大学2027年博士研究生招生简章",
+            "url": "https://yz.chsi.com.cn/sch/viewZszc--infoId-3556077215,categoryId-10462631,schId-368312,mindex-12.dhtml",
+            "publishedAt": "2026-10-13"
+          },
+          "end": "2026-11-08",
+          "note": "材料交报考学院或研究所。"
+        },
+        {
+          "label": "2027年上半年地方博士申请考核网上报名",
+          "source": {
+            "title": "网络空间部队信息工程大学2027年博士研究生招生简章",
+            "url": "https://yz.chsi.com.cn/sch/viewZszc--infoId-3556077215,categoryId-10462631,schId-368312,mindex-12.dhtml",
+            "publishedAt": "2026-10-13"
+          },
+          "start": "2026-11-09",
+          "end": "2027-02-28",
+          "note": "无军籍地方生的学历、在职同意证明和专项条件见招生简章。"
+        },
+        {
+          "label": "2027年上半年博士报名材料邮寄",
+          "kind": "materials",
+          "source": {
+            "title": "网络空间部队信息工程大学2027年博士研究生招生简章",
+            "url": "https://yz.chsi.com.cn/sch/viewZszc--infoId-3556077215,categoryId-10462631,schId-368312,mindex-12.dhtml",
+            "publishedAt": "2026-10-13"
+          },
+          "end": "2027-02-28",
+          "note": "按公告以到校邮戳时间为准。逾期未交视为自动放弃。"
+        },
+        {
+          "label": "2027年上半年博士入学考试（暂定）",
+          "kind": "review",
+          "tentative": true,
+          "source": {
+            "title": "网络空间部队信息工程大学2027年博士研究生招生简章",
+            "url": "https://yz.chsi.com.cn/sch/viewZszc--infoId-3556077215,categoryId-10462631,schId-368312,mindex-12.dhtml",
+            "publishedAt": "2026-10-13"
+          },
+          "start": "2027-03-06",
+          "end": "2027-03-07",
+          "note": "综合面试和材料审核另行通知。"
         }
       ],
       "departments": []
