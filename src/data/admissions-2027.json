@@ -273521,22 +273521,190 @@
       "notice": {
         "title": "重庆工商大学2027年接收优秀应届本科毕业生免试攻读博士研究生的通知",
         "url": "https://grs.ctbu.edu.cn/info/1022/11013.htm",
-        "publishedAt": "2026-09-14"
+        "publishedAt": "2026-09-16"
       },
       "windows": [
         {
-          "label": "推免直博申请材料提交",
-          "kind": "materials",
+          "label": "推免直博校级报名材料提交",
           "source": {
-            "title": "重庆工商大学2027年接收优秀应届本科毕业生免试攻读博士研究生的通知",
-            "url": "https://grs.ctbu.edu.cn/info/1022/11013.htm",
-            "publishedAt": "2026-09-14"
+            "title": "重庆工商大学 2027 年推免直博申请通知正文（PDF）",
+            "url": "https://grs.ctbu.edu.cn/__local/2/63/4D/52A323A9B41A44777644595C70E_5E7822E3_465AF.pdf",
+            "publishedAt": "2026-09-16"
           },
-          "end": "2026-10-01",
-          "note": "网上志愿在全国推免系统按统一时间填报。"
+          "end": "2026-09-30",
+          "note": "校方要求在全国推免服务系统填报志愿的同时向相应博士招生学科发送报名材料。原文为 10 月 1 日前，日历按 9 月 30 日提醒。",
+          "degree": "academic",
+          "subjects": [
+            "0202",
+            "0714",
+            "1202"
+          ]
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "code": "001",
+          "name": "成渝地区双城经济圈建设研究院",
+          "windows": [
+            {
+              "label": "推免直博校级报名材料提交",
+              "source": {
+                "title": "重庆工商大学 2027 年推免直博申请通知正文（PDF）",
+                "url": "https://grs.ctbu.edu.cn/__local/2/63/4D/52A323A9B41A44777644595C70E_5E7822E3_465AF.pdf",
+                "publishedAt": "2026-09-16"
+              },
+              "end": "2026-09-30",
+              "note": "校方要求在全国推免服务系统填报志愿的同时向相应博士招生学科发送报名材料。原文为 10 月 1 日前，日历按 9 月 30 日提醒。",
+              "degree": "academic",
+              "subjects": [
+                "0202",
+                "0714",
+                "1202"
+              ]
+            }
+          ],
+          "source": {
+            "title": "重庆工商大学 2027 年接收推免生专业目录（含直博）",
+            "url": "https://grs.ctbu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1086303686&wbfileid=5158830",
+            "publishedAt": "2026-09-16"
+          }
+        },
+        {
+          "code": "002",
+          "name": "经济学院",
+          "windows": [
+            {
+              "label": "推免直博校级报名材料提交",
+              "source": {
+                "title": "重庆工商大学 2027 年推免直博申请通知正文（PDF）",
+                "url": "https://grs.ctbu.edu.cn/__local/2/63/4D/52A323A9B41A44777644595C70E_5E7822E3_465AF.pdf",
+                "publishedAt": "2026-09-16"
+              },
+              "end": "2026-09-30",
+              "note": "校方要求在全国推免服务系统填报志愿的同时向相应博士招生学科发送报名材料。原文为 10 月 1 日前，日历按 9 月 30 日提醒。",
+              "degree": "academic",
+              "subjects": [
+                "0202",
+                "0714",
+                "1202"
+              ]
+            }
+          ],
+          "source": {
+            "title": "重庆工商大学 2027 年接收推免生专业目录（含直博）",
+            "url": "https://grs.ctbu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1086303686&wbfileid=5158830",
+            "publishedAt": "2026-09-16"
+          }
+        },
+        {
+          "code": "003",
+          "name": "金融学院",
+          "windows": [
+            {
+              "label": "推免直博校级报名材料提交",
+              "source": {
+                "title": "重庆工商大学 2027 年推免直博申请通知正文（PDF）",
+                "url": "https://grs.ctbu.edu.cn/__local/2/63/4D/52A323A9B41A44777644595C70E_5E7822E3_465AF.pdf",
+                "publishedAt": "2026-09-16"
+              },
+              "end": "2026-09-30",
+              "note": "校方要求在全国推免服务系统填报志愿的同时向相应博士招生学科发送报名材料。原文为 10 月 1 日前，日历按 9 月 30 日提醒。",
+              "degree": "academic",
+              "subjects": [
+                "0202",
+                "0714",
+                "1202"
+              ]
+            }
+          ],
+          "source": {
+            "title": "重庆工商大学 2027 年接收推免生专业目录（含直博）",
+            "url": "https://grs.ctbu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1086303686&wbfileid=5158830",
+            "publishedAt": "2026-09-16"
+          }
+        },
+        {
+          "code": "004",
+          "name": "工商管理学院",
+          "windows": [
+            {
+              "label": "推免直博校级报名材料提交",
+              "source": {
+                "title": "重庆工商大学 2027 年推免直博申请通知正文（PDF）",
+                "url": "https://grs.ctbu.edu.cn/__local/2/63/4D/52A323A9B41A44777644595C70E_5E7822E3_465AF.pdf",
+                "publishedAt": "2026-09-16"
+              },
+              "end": "2026-09-30",
+              "note": "校方要求在全国推免服务系统填报志愿的同时向相应博士招生学科发送报名材料。原文为 10 月 1 日前，日历按 9 月 30 日提醒。",
+              "degree": "academic",
+              "subjects": [
+                "0202",
+                "0714",
+                "1202"
+              ]
+            }
+          ],
+          "source": {
+            "title": "重庆工商大学 2027 年接收推免生专业目录（含直博）",
+            "url": "https://grs.ctbu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1086303686&wbfileid=5158830",
+            "publishedAt": "2026-09-16"
+          }
+        },
+        {
+          "code": "005",
+          "name": "会计学院",
+          "windows": [
+            {
+              "label": "推免直博校级报名材料提交",
+              "source": {
+                "title": "重庆工商大学 2027 年推免直博申请通知正文（PDF）",
+                "url": "https://grs.ctbu.edu.cn/__local/2/63/4D/52A323A9B41A44777644595C70E_5E7822E3_465AF.pdf",
+                "publishedAt": "2026-09-16"
+              },
+              "end": "2026-09-30",
+              "note": "校方要求在全国推免服务系统填报志愿的同时向相应博士招生学科发送报名材料。原文为 10 月 1 日前，日历按 9 月 30 日提醒。",
+              "degree": "academic",
+              "subjects": [
+                "0202",
+                "0714",
+                "1202"
+              ]
+            }
+          ],
+          "source": {
+            "title": "重庆工商大学 2027 年接收推免生专业目录（含直博）",
+            "url": "https://grs.ctbu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1086303686&wbfileid=5158830",
+            "publishedAt": "2026-09-16"
+          }
+        },
+        {
+          "code": "007",
+          "name": "数学与统计学院",
+          "windows": [
+            {
+              "label": "推免直博校级报名材料提交",
+              "source": {
+                "title": "重庆工商大学 2027 年推免直博申请通知正文（PDF）",
+                "url": "https://grs.ctbu.edu.cn/__local/2/63/4D/52A323A9B41A44777644595C70E_5E7822E3_465AF.pdf",
+                "publishedAt": "2026-09-16"
+              },
+              "end": "2026-09-30",
+              "note": "校方要求在全国推免服务系统填报志愿的同时向相应博士招生学科发送报名材料。原文为 10 月 1 日前，日历按 9 月 30 日提醒。",
+              "degree": "academic",
+              "subjects": [
+                "0202",
+                "0714",
+                "1202"
+              ]
+            }
+          ],
+          "source": {
+            "title": "重庆工商大学 2027 年接收推免生专业目录（含直博）",
+            "url": "https://grs.ctbu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1086303686&wbfileid=5158830",
+            "publishedAt": "2026-09-16"
+          }
+        }
+      ]
     },
     "cn-216": {
       "notice": {
@@ -274600,6 +274768,24 @@
             "url": "https://yjs.cumtb.edu.cn/2027nianzhongguokuangyedaxuebeijingboshizhaoshengjianzhang11.27.pdf"
           },
           "note": "2027 级计划联培 10 人。报名、简章和专业目录由煤炭科学研究总院发布，公开栏目暂未查到博士报名日期。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-92101": {
+      "notice": {
+        "title": "军事科学院 2027 年第一批申请考核制博士拟录取公示",
+        "url": "https://yz.chsi.com.cn/sch/viewBulletin--infoId-3583376909,categoryId-436359,schId-367817,mindex-12.dhtml",
+        "publishedAt": "2026-11-26"
+      },
+      "windows": [
+        {
+          "label": "第一批无军籍地方博士申请考核报名（转载待核）",
+          "source": {
+            "title": "军事科学院 2027 年第一批申请考核制博士招生公告（第三方转载）",
+            "url": "https://www.ais.cn/news/cooperation/45827"
+          },
+          "note": "研招网官方公示确认首批包含无军籍地方考生。第三方转载列出 2026 年 11 月 2 日为网报截止，学校发布的报名公告原文仍待核实。"
         }
       ],
       "departments": []
