@@ -171772,7 +171772,8 @@
     "cn-385": {
       "notice": {
         "title": "湘潭大学2027年博士研究生招生简章",
-        "url": "https://yjsc.xtu.edu.cn/info/1088/10325.htm"
+        "url": "https://yjsc.xtu.edu.cn/info/1088/10325.htm",
+        "publishedAt": "2026-10-10"
       },
       "windows": [
         {
@@ -171927,6 +171928,17 @@
               "end": "2026-11-20",
               "kind": "materials",
               "note": "院系方案载明截止时刻为 11 月 20 日 24:00。"
+            },
+            {
+              "label": "第一批申请考核电子资格审查材料提交",
+              "kind": "materials",
+              "source": {
+                "title": "湘潭大学材料科学与工程学院2027年申请考核制博士研究生招生工作方案（PDF）",
+                "url": "https://clxy.xtu.edu.cn/__local/7/13/C5/8F47265F51178521951B46EEBDA_B914450F_405599.pdf",
+                "publishedAt": "2026-11-06"
+              },
+              "end": "2026-11-21T00:00:00+08:00",
+              "note": "学院文件写明11月20日24:00截止，网报后仍须在校内系统提交材料。"
             }
           ],
           "source": {
@@ -213062,9 +213074,9 @@
     },
     "cn-123": {
       "notice": {
-        "title": "中南大学2027年选拔优秀应届推免生直接攻博的通知",
-        "url": "https://yz.csu.edu.cn/info/1012/1539.htm",
-        "publishedAt": "2026-09-18"
+        "title": "中南大学2027年博士研究生招生章程及报考注意事项",
+        "url": "https://yz.csu.edu.cn/info/1012/1559.htm",
+        "publishedAt": "2026-12-09"
       },
       "windows": [
         {
@@ -213112,6 +213124,71 @@
           "end": "2026-10-20",
           "kind": "review",
           "note": "收到待录取通知后须在 24 小时内确认，并在学校规定节点前完成。"
+        },
+        {
+          "label": "第一批博士网上报名",
+          "source": {
+            "title": "中南大学2027年博士研究生招生章程及报考注意事项",
+            "url": "https://yz.csu.edu.cn/info/1012/1559.htm",
+            "publishedAt": "2026-12-09"
+          },
+          "start": "2026-12-10T09:00:00+08:00",
+          "end": "2026-12-30T17:00:00+08:00",
+          "note": "第二批安排在2027年3至5月，具体日期以研招网新通知为准。"
+        },
+        {
+          "label": "第一批博士提交报考材料",
+          "kind": "materials",
+          "source": {
+            "title": "中南大学2027年博士研究生招生章程及报考注意事项",
+            "url": "https://yz.csu.edu.cn/info/1012/1559.htm",
+            "publishedAt": "2026-12-09"
+          },
+          "end": "2027-01-06",
+          "note": "原文要求1月6日前向报考二级单位提交。工程博士和硕博连读请查看各自的通知。"
+        },
+        {
+          "label": "第一批工程博士网上报名",
+          "source": {
+            "title": "中南大学2027年工程博士专业学位研究生招生说明",
+            "url": "https://yz.csu.edu.cn/info/1012/1561.htm",
+            "publishedAt": "2026-12-09"
+          },
+          "start": "2026-12-10T09:00:00+08:00",
+          "end": "2026-12-30T17:00:00+08:00",
+          "note": "本批为全日制工程博士。"
+        },
+        {
+          "label": "第一批工程博士报考材料邮寄",
+          "kind": "materials",
+          "source": {
+            "title": "中南大学2027年工程博士专业学位研究生招生说明",
+            "url": "https://yz.csu.edu.cn/info/1012/1561.htm",
+            "publishedAt": "2026-12-09"
+          },
+          "end": "2027-01-06",
+          "note": "完成网上报名及缴费的考生须在1月6日前邮寄至报考的二级培养单位。"
+        },
+        {
+          "label": "第一批硕博连读网上报名",
+          "source": {
+            "title": "中南大学2027年硕博连读选拔通知",
+            "url": "https://yz.csu.edu.cn/info/1012/1560.htm",
+            "publishedAt": "2026-12-09"
+          },
+          "start": "2026-12-10T09:00:00+08:00",
+          "end": "2026-12-30T17:00:00+08:00"
+        },
+        {
+          "label": "第一批硕博连读申请材料提交",
+          "kind": "materials",
+          "source": {
+            "title": "中南大学2027年硕博连读选拔通知",
+            "url": "https://yz.csu.edu.cn/info/1012/1560.htm",
+            "publishedAt": "2026-12-09"
+          },
+          "end": "2027-01-06",
+          "note": "原文要求1月6日前提交至报考二级单位。"
         }
       ],
       "departments": [
@@ -213163,6 +213240,18 @@
               "end": "2026-10-20",
               "kind": "review",
               "note": "收到待录取通知后须在 24 小时内确认，并在学校规定节点前完成。"
+            },
+            {
+              "label": "马克思主义储才博士专项网上报名",
+              "special": true,
+              "source": {
+                "title": "中南大学2027年招收马克思主义储才博士专项计划的通知",
+                "url": "https://yz.csu.edu.cn/info/1012/1562.htm",
+                "publishedAt": "2026-12-09"
+              },
+              "start": "2026-12-10T09:00:00+08:00",
+              "end": "2026-12-30T17:00:00+08:00",
+              "note": "由马克思主义学院组织，报考条件及提交材料办法见原文。"
             }
           ],
           "source": {
@@ -215210,9 +215299,9 @@
     },
     "cn-265": {
       "notice": {
-        "title": "四川师范大学2027年接收推荐免试攻读研究生（含直博生）招生章程",
-        "url": "https://yjsc.sicnu.edu.cn/p/0/?StId=st_app_news_i_x639251465430903364",
-        "publishedAt": "2026-09-16"
+        "title": "四川师范大学2027年博士研究生招生章程",
+        "url": "https://yjsc.sicnu.edu.cn/p/0/?StId=st_app_news_i_x639335592793430350",
+        "publishedAt": "2026-12-22"
       },
       "windows": [
         {
@@ -215245,6 +215334,61 @@
           },
           "kind": "review",
           "note": "以六个直博培养单位的各自通知为准。"
+        },
+        {
+          "label": "第一批申请考核网上报名",
+          "source": {
+            "title": "四川师范大学2027年博士研究生招生章程",
+            "url": "https://yjsc.sicnu.edu.cn/p/0/?StId=st_app_news_i_x639335592793430350",
+            "publishedAt": "2026-12-22"
+          },
+          "start": "2026-12-23T09:00:00+08:00",
+          "end": "2026-12-30T17:00:00+08:00"
+        },
+        {
+          "label": "第一批申请考核报考材料提交",
+          "kind": "materials",
+          "source": {
+            "title": "四川师范大学2027年博士研究生招生章程",
+            "url": "https://yjsc.sicnu.edu.cn/p/0/?StId=st_app_news_i_x639335592793430350",
+            "publishedAt": "2026-12-22"
+          },
+          "start": "2027-01-01",
+          "end": "2027-01-06",
+          "note": "须在学校招生平台上传，并向招生单位指定邮箱发送材料。"
+        },
+        {
+          "label": "第二批申请考核及普通招考网上报名",
+          "source": {
+            "title": "四川师范大学2027年博士研究生招生章程",
+            "url": "https://yjsc.sicnu.edu.cn/p/0/?StId=st_app_news_i_x639335592793430350",
+            "publishedAt": "2026-12-22"
+          },
+          "start": "2027-01-26T09:00:00+08:00",
+          "end": "2027-03-01T17:00:00+08:00"
+        },
+        {
+          "label": "第二批申请考核及普通招考材料提交",
+          "kind": "materials",
+          "source": {
+            "title": "四川师范大学2027年博士研究生招生章程",
+            "url": "https://yjsc.sicnu.edu.cn/p/0/?StId=st_app_news_i_x639335592793430350",
+            "publishedAt": "2026-12-22"
+          },
+          "start": "2027-03-04",
+          "end": "2027-03-10"
+        },
+        {
+          "label": "普通招考初试",
+          "kind": "review",
+          "source": {
+            "title": "四川师范大学2027年博士研究生招生章程",
+            "url": "https://yjsc.sicnu.edu.cn/p/0/?StId=st_app_news_i_x639335592793430350",
+            "publishedAt": "2026-12-22"
+          },
+          "start": "2027-04-17",
+          "end": "2027-04-18",
+          "note": "在狮子山校区，准考证领取等具体安排另行通知。"
         }
       ],
       "departments": [
@@ -224437,9 +224581,8 @@
     },
     "cn-356": {
       "notice": {
-        "title": "云南财经大学2027年接收推荐免试攻读硕士研究生（含直博生）章程",
-        "url": "https://www.ynufe.edu.cn/yjsy/info/1010/5961.htm",
-        "publishedAt": "2026-09-15"
+        "title": "云南财经大学2027年博士研究生招生章程（PDF）",
+        "url": "https://www.ynufe.edu.cn/__local/B/D7/E2/2BA51D5ECFFB4D4C45F35F84819_E0D89B92_6793C.pdf"
       },
       "windows": [
         {
@@ -224493,6 +224636,46 @@
           },
           "kind": "system",
           "note": "按报考学院规定的时间在研招网推免服务系统确认。"
+        },
+        {
+          "label": "申请考核及硕博连读网上报名",
+          "source": {
+            "title": "云南财经大学2027年博士研究生招生章程（PDF）",
+            "url": "https://www.ynufe.edu.cn/__local/B/D7/E2/2BA51D5ECFFB4D4C45F35F84819_E0D89B92_6793C.pdf"
+          },
+          "start": "2026-12-15",
+          "end": "2026-12-31T23:00:00+08:00"
+        },
+        {
+          "label": "申请考核及硕博连读报考材料邮寄",
+          "kind": "materials",
+          "source": {
+            "title": "云南财经大学2027年博士研究生招生章程（PDF）",
+            "url": "https://www.ynufe.edu.cn/__local/B/D7/E2/2BA51D5ECFFB4D4C45F35F84819_E0D89B92_6793C.pdf"
+          },
+          "start": "2026-12-15",
+          "end": "2026-12-31",
+          "note": "以邮戳为准。"
+        },
+        {
+          "label": "普通招考网上报名",
+          "source": {
+            "title": "云南财经大学2027年博士研究生招生章程（PDF）",
+            "url": "https://www.ynufe.edu.cn/__local/B/D7/E2/2BA51D5ECFFB4D4C45F35F84819_E0D89B92_6793C.pdf"
+          },
+          "start": "2027-02-25",
+          "end": "2027-03-25T23:00:00+08:00"
+        },
+        {
+          "label": "普通招考报考材料邮寄",
+          "kind": "materials",
+          "source": {
+            "title": "云南财经大学2027年博士研究生招生章程（PDF）",
+            "url": "https://www.ynufe.edu.cn/__local/B/D7/E2/2BA51D5ECFFB4D4C45F35F84819_E0D89B92_6793C.pdf"
+          },
+          "start": "2027-03-10",
+          "end": "2027-03-25",
+          "note": "以邮戳为准。"
         }
       ],
       "departments": [
@@ -227656,8 +227839,8 @@
     },
     "cn-74": {
       "notice": {
-        "title": "新疆大学2027年博士研究生招生考试报名公告",
-        "url": "https://gs.xju.edu.cn/info/1199/4997.htm",
+        "title": "新疆大学2027年博士研究生招生简章",
+        "url": "https://gs.xju.edu.cn/info/1102/4996.htm",
         "publishedAt": "2026-12-12"
       },
       "windows": [
@@ -235891,8 +236074,9 @@
     },
     "cn-158": {
       "notice": {
-        "title": "徐州医科大学2027年招收推荐免试研究生（含直博生）简章",
-        "url": "https://yjs.xzhmu.edu.cn/info/1250/7225.htm"
+        "title": "徐州医科大学2027年全日制博士研究生招生简章（PDF）",
+        "url": "https://yjs.xzhmu.edu.cn/__local/9/B1/94/E1ED982012B030ECC6BA42A8F3B_5B4D7291_27FE8.pdf",
+        "publishedAt": "2026-12-09"
       },
       "windows": [
         {
@@ -235944,6 +236128,50 @@
           "end": "2026-10-27",
           "kind": "review",
           "note": "校级公示公布推免拟录取名单，直博名册条目待核实。"
+        },
+        {
+          "label": "全日制博士网上报名",
+          "source": {
+            "title": "徐州医科大学2027年全日制博士研究生招生简章（PDF）",
+            "url": "https://yjs.xzhmu.edu.cn/__local/9/B1/94/E1ED982012B030ECC6BA42A8F3B_5B4D7291_27FE8.pdf",
+            "publishedAt": "2026-12-09"
+          },
+          "start": "2026-12-09",
+          "end": "2026-12-22"
+        },
+        {
+          "label": "全日制博士报名缴费",
+          "kind": "payment",
+          "source": {
+            "title": "徐州医科大学2027年全日制博士研究生招生简章（PDF）",
+            "url": "https://yjs.xzhmu.edu.cn/__local/9/B1/94/E1ED982012B030ECC6BA42A8F3B_5B4D7291_27FE8.pdf",
+            "publishedAt": "2026-12-09"
+          },
+          "end": "2026-12-22"
+        },
+        {
+          "label": "全日制博士本地考生现场确认及材料提交",
+          "kind": "review",
+          "source": {
+            "title": "徐州医科大学2027年全日制博士研究生招生简章（PDF）",
+            "url": "https://yjs.xzhmu.edu.cn/__local/9/B1/94/E1ED982012B030ECC6BA42A8F3B_5B4D7291_27FE8.pdf",
+            "publishedAt": "2026-12-09"
+          },
+          "start": "2027-01-04T09:00:00+08:00",
+          "end": "2027-01-05T17:00:00+08:00",
+          "note": "两天均为09:00至11:30、14:30至17:00。本地考生现场办理，外地考生按简章函报。"
+        },
+        {
+          "label": "在职医师临床医学博士申请报名",
+          "special": true,
+          "source": {
+            "title": "徐州医科大学2027年在职医师攻读临床医学博士专业学位研究生招生简章（PDF）",
+            "url": "https://yjs.xzhmu.edu.cn/__local/D/0F/7B/81FB4015A9068A42E2BCC3AB663_D1287A8A_2E3D3.pdf",
+            "publishedAt": "2026-12-09"
+          },
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "note": "限简章规定的在职医师。项目资格和所发证书见原文。"
         }
       ],
       "departments": [
@@ -245261,6 +245489,25 @@
             "title": "中南民族大学2027年直博生招生专业目录",
             "url": "https://www.scuec.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1707457112&wbfileid=15859184"
           }
+        },
+        {
+          "name": "文学与新闻传播学院",
+          "source": {
+            "title": "中南民族大学2027年中国语言文学一级学科硕博连读研究生招生实施细则（PDF）",
+            "url": "https://www.scuec.edu.cn/__local/D/20/42/9107DE105F3B2B458FB50004587_5A165A0E_2373A.pdf"
+          },
+          "windows": [
+            {
+              "label": "中国语言文学硕博连读申请",
+              "source": {
+                "title": "中南民族大学2027年中国语言文学一级学科硕博连读研究生招生实施细则（PDF）",
+                "url": "https://www.scuec.edu.cn/__local/D/20/42/9107DE105F3B2B458FB50004587_5A165A0E_2373A.pdf"
+              },
+              "start": "2026-11-27",
+              "end": "2026-12-04",
+              "note": "仅限本校符合细则条件的硕士研究生申请，涉及中国语言文学一级学科。"
+            }
+          ]
         }
       ]
     },
@@ -245848,9 +246095,9 @@
     },
     "cn-302": {
       "notice": {
-        "title": "广东财经大学2027年招收推荐免试攻读博士学位研究生的通知",
-        "url": "http://yjsc.gdufe.edu.cn/2026/0909/c12699a242613/page.htm",
-        "publishedAt": "2026-09-09"
+        "title": "广东财经大学2027年博士研究生招生简章（PDF）",
+        "url": "https://yjsc.gdufe.edu.cn/_upload/article/files/10/97/a845d165476d80c65f63a913b2d3/bf5a40ca-e794-4893-b849-ec6a5a93dc0c.pdf",
+        "publishedAt": "2026-12-29"
       },
       "windows": [
         {
@@ -245937,6 +246184,17 @@
           },
           "kind": "review",
           "note": "国家安全与发展研究院按第二轮通知组织面试。"
+        },
+        {
+          "label": "第一批申请考核网上报名",
+          "source": {
+            "title": "广东财经大学2027年博士研究生招生简章（PDF）",
+            "url": "https://yjsc.gdufe.edu.cn/_upload/article/files/10/97/a845d165476d80c65f63a913b2d3/bf5a40ca-e794-4893-b849-ec6a5a93dc0c.pdf",
+            "publishedAt": "2026-12-29"
+          },
+          "start": "2026-12-28T09:00:00+08:00",
+          "end": "2027-03-01T17:00:00+08:00",
+          "note": "须完成网报和缴费。第二批是否开展以学校后续通知为准。"
         }
       ],
       "departments": [
@@ -249057,9 +249315,9 @@
     },
     "cn-3817": {
       "notice": {
-        "title": "汕头大学2027年接收推荐免试攻读研究生章程（含直博生）",
-        "url": "https://www.gs.stu.edu.cn/list/11/post/b70c5001-c96f-45a4-8efc-cc1f015ed161",
-        "publishedAt": "2026-09-10"
+        "title": "汕头大学2027年博士研究生招生简章",
+        "url": "https://www.gs.stu.edu.cn/yjszs/doctor_zsjz.htm",
+        "publishedAt": "2026-12-25"
       },
       "windows": [
         {
@@ -249104,6 +249362,28 @@
           "start": "2026-10-22",
           "kind": "system",
           "note": "学校公示确认医学院眼科学（100212）本年度有本科直博录取。"
+        },
+        {
+          "label": "医学院博士网上报名",
+          "source": {
+            "title": "汕头大学2027年博士研究生招生简章",
+            "url": "https://www.gs.stu.edu.cn/yjszs/doctor_zsjz.htm",
+            "publishedAt": "2026-12-25"
+          },
+          "start": "2026-12-25",
+          "end": "2027-03-05",
+          "note": "适用汕头大学医学院，报考条件和报考系统以简章为准。"
+        },
+        {
+          "label": "医学院博士申请材料上传",
+          "kind": "materials",
+          "source": {
+            "title": "汕头大学2027年博士研究生招生简章",
+            "url": "https://www.gs.stu.edu.cn/yjszs/doctor_zsjz.htm",
+            "publishedAt": "2026-12-25"
+          },
+          "end": "2027-03-05",
+          "note": "通过报名系统提交，原文要求3月5日前上传。"
         }
       ],
       "departments": [
@@ -251497,6 +251777,16 @@
             "publishedAt": "2026-09-21"
           },
           "note": "取得资格后按学校博士研究生招生章程办理报名及资格审核。"
+        },
+        {
+          "label": "校内硕博连读申请提交",
+          "source": {
+            "title": "云南中医药大学2027年硕博连读研究生选拔通知",
+            "url": "https://yjs.ynucm.edu.cn/info/1023/11134.htm",
+            "publishedAt": "2026-09-21"
+          },
+          "end": "2026-09-30",
+          "note": "仅限符合选拔要求的本校在读硕士。原文要求9月30日前向所在学院提交申请，取得资格后另办博士网报。"
         }
       ],
       "departments": [
@@ -251654,9 +251944,8 @@
     },
     "cn-43": {
       "notice": {
-        "title": "北京林业大学2027年接收优秀应届本科毕业生推荐免试攻读研究生实施办法",
-        "url": "https://graduate.bjfu.edu.cn/zsgl/sszs/096fb51b51e44aef9089c25454c2f7aa.html",
-        "publishedAt": "2026-09-06"
+        "title": "北京林业大学2027年博士研究生招生章程",
+        "url": "https://graduate.bjfu.edu.cn/zsgl/bszs/8f18f77653d24790bfda9f9609cb9d3e.html"
       },
       "windows": [
         {
@@ -251708,6 +251997,15 @@
           },
           "kind": "review",
           "note": "由各学院公布场次。"
+        },
+        {
+          "label": "博士研究生网上报名",
+          "source": {
+            "title": "北京林业大学2027年博士研究生招生章程",
+            "url": "https://graduate.bjfu.edu.cn/zsgl/bszs/8f18f77653d24790bfda9f9609cb9d3e.html"
+          },
+          "start": "2027-01-13T09:00:00+08:00",
+          "end": "2027-03-05T17:00:00+08:00"
         }
       ],
       "departments": []
@@ -253812,8 +254110,9 @@
     },
     "cn-417": {
       "notice": {
-        "title": "华中农业大学2027年少数民族高层次骨干人才计划研究生招生简章",
-        "url": "https://yjs.hzau.edu.cn/2027sgjz.pdf"
+        "title": "华中农业大学2027年博士研究生招生简章",
+        "url": "https://yjs.hzau.edu.cn/info/1024/882138.htm",
+        "publishedAt": "2026-12-21"
       },
       "windows": [
         {
@@ -253844,6 +254143,39 @@
           },
           "kind": "review",
           "note": "学校在复试时复核，具体场次以报考单位通知为准。"
+        },
+        {
+          "label": "申请考核网上报名",
+          "source": {
+            "title": "华中农业大学2027年博士研究生招生简章",
+            "url": "https://yjs.hzau.edu.cn/info/1024/882138.htm",
+            "publishedAt": "2026-12-21"
+          },
+          "start": "2026-12-21",
+          "end": "2027-02-28",
+          "note": "网报时同时完成缴费和材料上传。推荐信及各学院具体要求见原文。"
+        },
+        {
+          "label": "申请考核报名缴费",
+          "kind": "payment",
+          "source": {
+            "title": "华中农业大学2027年博士研究生招生简章",
+            "url": "https://yjs.hzau.edu.cn/info/1024/882138.htm",
+            "publishedAt": "2026-12-21"
+          },
+          "start": "2026-12-21",
+          "end": "2027-02-28"
+        },
+        {
+          "label": "申请考核电子申请材料提交",
+          "kind": "materials",
+          "source": {
+            "title": "华中农业大学2027年博士研究生招生简章",
+            "url": "https://yjs.hzau.edu.cn/info/1024/882138.htm",
+            "publishedAt": "2026-12-21"
+          },
+          "start": "2026-12-21",
+          "end": "2027-02-28"
         }
       ],
       "departments": [
@@ -263767,9 +264099,8 @@
     },
     "cn-269": {
       "notice": {
-        "title": "山西农业大学软件学院2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作实施细则",
-        "url": "https://soft.sxau.edu.cn/info/1047/5847.htm",
-        "publishedAt": "2026-09-03"
+        "title": "山西农业大学2027年博士研究生招生章程",
+        "url": "https://grs.sxau.edu.cn/info/1079/4812.htm"
       },
       "windows": [
         {
@@ -265371,6 +265702,17 @@
           },
           "kind": "system",
           "note": "校方目录列示博士专业、学科和学制，培养单位对应关系以学校后续发布为准。"
+        },
+        {
+          "label": "港澳台博士网上报名",
+          "source": {
+            "title": "昆明医科大学2027年招收港澳台研究生招生简章",
+            "url": "https://www.kmmc.cn/Pages_320_62152.aspx",
+            "publishedAt": "2026-12-17"
+          },
+          "start": "2027-01-04",
+          "end": "2027-01-11",
+          "note": "限符合简章条件的港澳台考生。网上确认按所选报考点通知办理。"
         }
       ],
       "departments": []
@@ -267770,9 +268112,9 @@
     },
     "cn-622": {
       "notice": {
-        "title": "山东师范大学2027年中国政府奖学金“高水平研究生”项目申请办法",
-        "url": "https://www.cie.sdnu.edu.cn/info/1109/16072.htm",
-        "publishedAt": "2026-10-27"
+        "title": "山东师范大学2027年博士研究生报名通知",
+        "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+        "publishedAt": "2026-12-19"
       },
       "windows": [
         {
@@ -267806,7 +268148,296 @@
           "note": "学校初审后通知拟录取申请者登录学校国际学生在线服务系统补充报名材料。"
         }
       ],
-      "departments": []
+      "departments": [
+        {
+          "name": "经济学院",
+          "source": {
+            "title": "山东师范大学2027年博士研究生报名通知",
+            "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+            "publishedAt": "2026-12-19"
+          },
+          "windows": [
+            {
+              "label": "秋季批次博士网上报名",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00",
+              "note": "仅适用于秋季批次所列学院。春季批次计划于2027年2月左右开展，起止日期另行通知。"
+            },
+            {
+              "label": "秋季批次博士申请材料提交",
+              "kind": "materials",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "name": "心理学部",
+          "source": {
+            "title": "山东师范大学2027年博士研究生报名通知",
+            "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+            "publishedAt": "2026-12-19"
+          },
+          "windows": [
+            {
+              "label": "秋季批次博士网上报名",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00",
+              "note": "仅适用于秋季批次所列学院。春季批次计划于2027年2月左右开展，起止日期另行通知。"
+            },
+            {
+              "label": "秋季批次博士申请材料提交",
+              "kind": "materials",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "name": "文学院",
+          "source": {
+            "title": "山东师范大学2027年博士研究生报名通知",
+            "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+            "publishedAt": "2026-12-19"
+          },
+          "windows": [
+            {
+              "label": "秋季批次博士网上报名",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00",
+              "note": "仅适用于秋季批次所列学院。春季批次计划于2027年2月左右开展，起止日期另行通知。"
+            },
+            {
+              "label": "秋季批次博士申请材料提交",
+              "kind": "materials",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "name": "历史文化学院",
+          "source": {
+            "title": "山东师范大学2027年博士研究生报名通知",
+            "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+            "publishedAt": "2026-12-19"
+          },
+          "windows": [
+            {
+              "label": "秋季批次博士网上报名",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00",
+              "note": "仅适用于秋季批次所列学院。春季批次计划于2027年2月左右开展，起止日期另行通知。"
+            },
+            {
+              "label": "秋季批次博士申请材料提交",
+              "kind": "materials",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "name": "数学与统计学院",
+          "source": {
+            "title": "山东师范大学2027年博士研究生报名通知",
+            "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+            "publishedAt": "2026-12-19"
+          },
+          "windows": [
+            {
+              "label": "秋季批次博士网上报名",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00",
+              "note": "仅适用于秋季批次所列学院。春季批次计划于2027年2月左右开展，起止日期另行通知。"
+            },
+            {
+              "label": "秋季批次博士申请材料提交",
+              "kind": "materials",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "name": "物理与光电学院",
+          "source": {
+            "title": "山东师范大学2027年博士研究生报名通知",
+            "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+            "publishedAt": "2026-12-19"
+          },
+          "windows": [
+            {
+              "label": "秋季批次博士网上报名",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00",
+              "note": "仅适用于秋季批次所列学院。春季批次计划于2027年2月左右开展，起止日期另行通知。"
+            },
+            {
+              "label": "秋季批次博士申请材料提交",
+              "kind": "materials",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "name": "化学化工与材料科学学院",
+          "source": {
+            "title": "山东师范大学2027年博士研究生报名通知",
+            "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+            "publishedAt": "2026-12-19"
+          },
+          "windows": [
+            {
+              "label": "秋季批次博士网上报名",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00",
+              "note": "仅适用于秋季批次所列学院。春季批次计划于2027年2月左右开展，起止日期另行通知。"
+            },
+            {
+              "label": "秋季批次博士申请材料提交",
+              "kind": "materials",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "name": "地理与环境学院",
+          "source": {
+            "title": "山东师范大学2027年博士研究生报名通知",
+            "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+            "publishedAt": "2026-12-19"
+          },
+          "windows": [
+            {
+              "label": "秋季批次博士网上报名",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00",
+              "note": "仅适用于秋季批次所列学院。春季批次计划于2027年2月左右开展，起止日期另行通知。"
+            },
+            {
+              "label": "秋季批次博士申请材料提交",
+              "kind": "materials",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "name": "计算机与人工智能学院",
+          "source": {
+            "title": "山东师范大学2027年博士研究生报名通知",
+            "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+            "publishedAt": "2026-12-19"
+          },
+          "windows": [
+            {
+              "label": "秋季批次博士网上报名",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00",
+              "note": "仅适用于秋季批次所列学院。春季批次计划于2027年2月左右开展，起止日期另行通知。"
+            },
+            {
+              "label": "秋季批次博士申请材料提交",
+              "kind": "materials",
+              "source": {
+                "title": "山东师范大学2027年博士研究生报名通知",
+                "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+                "publishedAt": "2026-12-19"
+              },
+              "start": "2026-12-19T14:00:00+08:00",
+              "end": "2026-12-29T22:00:00+08:00"
+            }
+          ]
+        }
+      ]
     },
     "cn-919": {
       "notice": {
@@ -270246,6 +270877,902 @@
             "url": "https://gs.sass.org.cn/2026/1109/c1794a591052/page.htm",
             "publishedAt": "2026-11-09"
           }
+        }
+      ],
+      "departments": []
+    },
+    "cn-137": {
+      "notice": {
+        "title": "东北农业大学2027年博士研究生招生简章（科研项目博士专项）",
+        "url": "https://graduate.neau.edu.cn/info/1146/4606.htm",
+        "publishedAt": "2026-12-15"
+      },
+      "windows": [
+        {
+          "label": "科研项目博士专项申请考核网上报名",
+          "special": true,
+          "source": {
+            "title": "东北农业大学2027年博士研究生招生简章（科研项目博士专项）",
+            "url": "https://graduate.neau.edu.cn/info/1146/4606.htm",
+            "publishedAt": "2026-12-15"
+          },
+          "start": "2026-12-16T08:00:00+08:00",
+          "end": "2026-12-23T08:00:00+08:00",
+          "note": "仅限科研项目博士专项所列专业和导师，报考前核对专项目录。"
+        },
+        {
+          "label": "科研项目博士专项复试考核",
+          "kind": "review",
+          "special": true,
+          "source": {
+            "title": "东北农业大学2027年博士研究生招生简章（科研项目博士专项）",
+            "url": "https://graduate.neau.edu.cn/info/1146/4606.htm",
+            "publishedAt": "2026-12-15"
+          },
+          "start": "2026-12-24",
+          "end": "2026-12-25",
+          "note": "具体考核安排由学院通知。"
+        },
+        {
+          "label": "本硕博及硕博连读网上报名",
+          "source": {
+            "title": "东北农业大学2027年博士研究生招生简章（本硕博、硕博连读）",
+            "url": "https://graduate.neau.edu.cn/info/1146/4608.htm",
+            "publishedAt": "2026-12-15"
+          },
+          "start": "2026-12-16T08:00:00+08:00",
+          "end": "2026-12-23T08:00:00+08:00"
+        },
+        {
+          "label": "本硕博及硕博连读复试考核",
+          "kind": "review",
+          "source": {
+            "title": "东北农业大学2027年博士研究生招生简章（本硕博、硕博连读）",
+            "url": "https://graduate.neau.edu.cn/info/1146/4608.htm",
+            "publishedAt": "2026-12-15"
+          },
+          "start": "2026-12-24",
+          "end": "2026-12-25"
+        }
+      ],
+      "departments": []
+    },
+    "degree-11287": {
+      "notice": {
+        "title": "南京审计大学2027年博士研究生招生章程及专业目录（PDF）",
+        "url": "https://gs.nau.edu.cn/_upload/article/files/31/33/f546345a46c6b23f238609d4b852/f7c26a1c-5243-43b3-86a7-3b14d4f17b9f.pdf",
+        "publishedAt": "2026-12-14"
+      },
+      "windows": [
+        {
+          "label": "博士研究生网上报名",
+          "source": {
+            "title": "南京审计大学2027年博士研究生招生章程及专业目录（PDF）",
+            "url": "https://gs.nau.edu.cn/_upload/article/files/31/33/f546345a46c6b23f238609d4b852/f7c26a1c-5243-43b3-86a7-3b14d4f17b9f.pdf",
+            "publishedAt": "2026-12-14"
+          },
+          "start": "2027-02-22",
+          "end": "2027-03-26"
+        },
+        {
+          "label": "博士综合考核",
+          "kind": "review",
+          "source": {
+            "title": "南京审计大学2027年博士研究生招生章程及专业目录（PDF）",
+            "url": "https://gs.nau.edu.cn/_upload/article/files/31/33/f546345a46c6b23f238609d4b852/f7c26a1c-5243-43b3-86a7-3b14d4f17b9f.pdf",
+            "publishedAt": "2026-12-14"
+          },
+          "start": "2027-04-09",
+          "end": "2027-04-10"
+        }
+      ],
+      "departments": []
+    },
+    "degree-11835": {
+      "notice": {
+        "title": "上海政法学院2027年博士研究生招生简章",
+        "url": "https://www.shupl.edu.cn/yjsc/2026/0803/c2147a151242/page.htm",
+        "publishedAt": "2026-08-03"
+      },
+      "windows": [
+        {
+          "label": "博士研究生网上报名",
+          "source": {
+            "title": "2027年报考上海政法学院博士研究生网上报名公告",
+            "url": "https://www.shupl.edu.cn/yjsc/2026/0803/c2147a151246/page.htm",
+            "publishedAt": "2026-08-03"
+          },
+          "start": "2026-08-16",
+          "end": "2026-10-16"
+        },
+        {
+          "label": "纸质报考材料寄送",
+          "kind": "materials",
+          "source": {
+            "title": "2027年报考上海政法学院博士研究生网上报名公告",
+            "url": "https://www.shupl.edu.cn/yjsc/2026/0803/c2147a151246/page.htm",
+            "publishedAt": "2026-08-03"
+          },
+          "end": "2026-10-16",
+          "note": "按寄出地邮戳，具体寄送要求见原文。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-80402": {
+      "notice": {
+        "title": "上海国家会计学院延长2027年审计博士招生报名及材料递交通知",
+        "url": "https://www.snai.edu/pd/2026/1130/93503.shtml",
+        "publishedAt": "2026-11-30"
+      },
+      "windows": [
+        {
+          "label": "审计博士网上报名（延期后）",
+          "source": {
+            "title": "上海国家会计学院延长2027年审计博士招生报名及材料递交通知",
+            "url": "https://www.snai.edu/pd/2026/1130/93503.shtml",
+            "publishedAt": "2026-11-30"
+          },
+          "start": "2026-10-08",
+          "end": "2026-12-31",
+          "note": "简章规定10月8日开始，延期公告将网报及材料递交截止延至12月31日。"
+        },
+        {
+          "label": "审计博士纸质申请材料递交（延期后）",
+          "kind": "materials",
+          "source": {
+            "title": "上海国家会计学院延长2027年审计博士招生报名及材料递交通知",
+            "url": "https://www.snai.edu/pd/2026/1130/93503.shtml",
+            "publishedAt": "2026-11-30"
+          },
+          "end": "2026-12-31"
+        }
+      ],
+      "departments": []
+    },
+    "degree-80403": {
+      "notice": {
+        "title": "厦门国家会计学院2027年审计博士专业学位研究生招生简章",
+        "url": "https://mpacc.xnai.edu.cn/info/1037/18558.htm"
+      },
+      "windows": [
+        {
+          "label": "审计博士网上报名",
+          "source": {
+            "title": "厦门国家会计学院2027年审计博士专业学位研究生招生简章",
+            "url": "https://mpacc.xnai.edu.cn/info/1037/18558.htm"
+          },
+          "start": "2026-12-25",
+          "end": "2027-01-25"
+        },
+        {
+          "label": "审计博士网上缴费",
+          "kind": "payment",
+          "source": {
+            "title": "厦门国家会计学院2027年审计博士专业学位研究生招生简章",
+            "url": "https://mpacc.xnai.edu.cn/info/1037/18558.htm"
+          },
+          "start": "2026-12-25",
+          "end": "2027-01-25"
+        },
+        {
+          "label": "审计博士电子材料提交及纸质材料邮寄",
+          "kind": "materials",
+          "source": {
+            "title": "厦门国家会计学院2027年审计博士专业学位研究生招生简章",
+            "url": "https://mpacc.xnai.edu.cn/info/1037/18558.htm"
+          },
+          "start": "2026-12-25",
+          "end": "2027-01-25"
+        }
+      ],
+      "departments": []
+    },
+    "degree-81601": {
+      "notice": {
+        "title": "中国财政科学研究院2027年招收攻读博士学位研究生章程",
+        "url": "https://yjsb.icafs.cn/index/newsContent_getOneNewsRecord?newsid=1028103445_83237090&searchFlag=2"
+      },
+      "windows": [
+        {
+          "label": "博士研究生网上报名",
+          "source": {
+            "title": "中国财政科学研究院2027年招收攻读博士学位研究生章程",
+            "url": "https://yjsb.icafs.cn/index/newsContent_getOneNewsRecord?newsid=1028103445_83237090&searchFlag=2"
+          },
+          "start": "2026-11-01T08:00:00+08:00",
+          "end": "2026-12-25T23:30:00+08:00",
+          "note": "报名期内系统每天08:00至23:30开放。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-80000": {
+      "notice": {
+        "title": "中共中央党校（国家行政学院）2027年博士研究生招生简章",
+        "url": "https://www.ccps.gov.cn/bmpd/yjsy2/xwszs/bbs/202612/t20261201_173297.shtml",
+        "publishedAt": "2026-12-01"
+      },
+      "windows": [
+        {
+          "label": "博士网上填报基本报考信息",
+          "source": {
+            "title": "中共中央党校（国家行政学院）2027年博士研究生招生简章",
+            "url": "https://www.ccps.gov.cn/bmpd/yjsy2/xwszs/bbs/202612/t20261201_173297.shtml",
+            "publishedAt": "2026-12-01"
+          },
+          "start": "2026-12-03T08:00:00+08:00",
+          "end": "2026-12-14T17:00:00+08:00",
+          "note": "报名期内每日08:00至17:00。须符合简章列明的政治面貌等报考条件。"
+        },
+        {
+          "label": "报名申请材料提交",
+          "kind": "materials",
+          "source": {
+            "title": "中共中央党校（国家行政学院）2027年博士研究生招生简章",
+            "url": "https://www.ccps.gov.cn/bmpd/yjsy2/xwszs/bbs/202612/t20261201_173297.shtml",
+            "publishedAt": "2026-12-01"
+          },
+          "start": "2026-12-03T08:00:00+08:00",
+          "end": "2026-12-15T17:00:00+08:00",
+          "note": "每日08:00至17:00。基本报考信息初审完成后方可提交。"
+        },
+        {
+          "label": "博士报名费缴纳",
+          "kind": "payment",
+          "source": {
+            "title": "中共中央党校（国家行政学院）2027年博士研究生招生简章",
+            "url": "https://www.ccps.gov.cn/bmpd/yjsy2/xwszs/bbs/202612/t20261201_173297.shtml",
+            "publishedAt": "2026-12-01"
+          },
+          "start": "2026-12-03T08:00:00+08:00",
+          "end": "2026-12-18T17:00:00+08:00",
+          "note": "每日08:00至17:00。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-84601": {
+      "notice": {
+        "title": "国家体育总局体育科学研究所2027年体育博士专业学位研究生招生章程",
+        "url": "https://ciss.cn/bszs/info/2026/33723.html"
+      },
+      "windows": [
+        {
+          "label": "体育博士专业学位申请考核网上报名",
+          "source": {
+            "title": "国家体育总局体育科学研究所2027年体育博士专业学位研究生招生章程",
+            "url": "https://ciss.cn/bszs/info/2026/33723.html"
+          },
+          "start": "2026-12-20",
+          "end": "2027-01-20"
+        },
+        {
+          "label": "体育博士申请材料送达",
+          "kind": "materials",
+          "source": {
+            "title": "国家体育总局体育科学研究所2027年体育博士专业学位研究生招生章程",
+            "url": "https://ciss.cn/bszs/info/2026/33723.html"
+          },
+          "end": "2027-02-20",
+          "note": "原文要求2月20日前送达，按章程提交纸质及电子材料。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-82817": {
+      "notice": {
+        "title": "中国工程物理研究院2027年博士招生章程",
+        "url": "https://zsxx.gscaep.ac.cn/doctor/2006"
+      },
+      "windows": [
+        {
+          "label": "第一批硕博连读研招网报名及缴费",
+          "source": {
+            "title": "中国工程物理研究院2027年博士招生章程",
+            "url": "https://zsxx.gscaep.ac.cn/doctor/2006"
+          },
+          "start": "2026-12-07T10:00:00+08:00",
+          "end": "2026-12-16T17:00:00+08:00",
+          "note": "仅限本院硕博连读，须在第一步完成报名、缴费与学籍学历校验。"
+        },
+        {
+          "label": "第一批硕博连读校内确认与材料上传",
+          "kind": "materials",
+          "source": {
+            "title": "中国工程物理研究院2027年博士招生章程",
+            "url": "https://zsxx.gscaep.ac.cn/doctor/2006"
+          },
+          "start": "2026-12-07T10:00:00+08:00",
+          "end": "2026-12-17T17:00:00+08:00",
+          "note": "须完成研招网报名后再到中物院系统核对、提交。"
+        },
+        {
+          "label": "第二批申请考核及硕博连读研招网报名及缴费",
+          "source": {
+            "title": "中国工程物理研究院2027年博士招生章程",
+            "url": "https://zsxx.gscaep.ac.cn/doctor/2006"
+          },
+          "start": "2027-02-01T10:00:00+08:00",
+          "end": "2027-03-14T17:00:00+08:00",
+          "note": "须在第一步完成报名、缴费与学籍学历校验。"
+        },
+        {
+          "label": "第二批申请考核及硕博连读校内确认与材料上传",
+          "kind": "materials",
+          "source": {
+            "title": "中国工程物理研究院2027年博士招生章程",
+            "url": "https://zsxx.gscaep.ac.cn/doctor/2006"
+          },
+          "start": "2027-02-01T10:00:00+08:00",
+          "end": "2027-03-15T17:00:00+08:00",
+          "note": "须完成研招网报名后再到中物院系统核对、提交。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-598": {
+      "notice": {
+        "title": "河北农业大学2027年博士研究生招生章程（PDF）",
+        "url": "https://yanjiusheng.hebau.edu.cn/__local/9/34/17/A8996BDB5DEED6F08690E023C73_14547E2F_37E1B.pdf",
+        "publishedAt": "2026-12-22"
+      },
+      "windows": [
+        {
+          "label": "博士研究生网上报名",
+          "source": {
+            "title": "河北农业大学2027年博士研究生招生章程（PDF）",
+            "url": "https://yanjiusheng.hebau.edu.cn/__local/9/34/17/A8996BDB5DEED6F08690E023C73_14547E2F_37E1B.pdf",
+            "publishedAt": "2026-12-22"
+          },
+          "start": "2027-01-10T09:00:00+08:00",
+          "end": "2027-02-23T17:00:00+08:00",
+          "note": "纸质材料提交时间由各学院公布。"
+        },
+        {
+          "label": "博士报名网上确认",
+          "kind": "review",
+          "source": {
+            "title": "河北农业大学2027年博士研究生招生章程（PDF）",
+            "url": "https://yanjiusheng.hebau.edu.cn/__local/9/34/17/A8996BDB5DEED6F08690E023C73_14547E2F_37E1B.pdf",
+            "publishedAt": "2026-12-22"
+          },
+          "start": "2027-03-01T09:00:00+08:00",
+          "end": "2027-03-03T17:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-381": {
+      "notice": {
+        "title": "长春工业大学2027年招收攻读博士学位研究生招生简章",
+        "url": "https://yjsy.ccut.edu.cn/info/1141/3529.htm"
+      },
+      "windows": [
+        {
+          "label": "博士研究生网上报名",
+          "source": {
+            "title": "长春工业大学2027年招收攻读博士学位研究生招生简章",
+            "url": "https://yjsy.ccut.edu.cn/info/1141/3529.htm"
+          },
+          "start": "2027-01-15",
+          "end": "2027-02-28"
+        }
+      ],
+      "departments": []
+    },
+    "degree-10418": {
+      "notice": {
+        "title": "赣南师范大学2027年博士研究生招生简章（PDF）",
+        "url": "https://yjs.gnnu.edu.cn/__local/A/26/D9/60B86919B720A35666B25BDDF54_E75C7FED_30F9A.pdf",
+        "publishedAt": "2026-12-31"
+      },
+      "windows": [
+        {
+          "label": "申请考核网上报名",
+          "source": {
+            "title": "赣南师范大学2027年博士研究生招生简章（PDF）",
+            "url": "https://yjs.gnnu.edu.cn/__local/A/26/D9/60B86919B720A35666B25BDDF54_E75C7FED_30F9A.pdf",
+            "publishedAt": "2026-12-31"
+          },
+          "start": "2027-02-22",
+          "end": "2027-03-19"
+        },
+        {
+          "label": "纸质报考材料提交",
+          "kind": "materials",
+          "source": {
+            "title": "赣南师范大学2027年博士研究生招生简章（PDF）",
+            "url": "https://yjs.gnnu.edu.cn/__local/A/26/D9/60B86919B720A35666B25BDDF54_E75C7FED_30F9A.pdf",
+            "publishedAt": "2026-12-31"
+          },
+          "start": "2027-03-15",
+          "end": "2027-03-26",
+          "note": "向报考学院提交或依简章走顺丰快递。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-84201": {
+      "notice": {
+        "title": "中国艺术研究院2027年攻读博士学位研究生招生章程（PDF）",
+        "url": "https://www.gscaa.cn/Uploads/Picture/2026/12/02/u6b0fc23412fd0.pdf"
+      },
+      "windows": [
+        {
+          "label": "博士网上报名及缴费",
+          "source": {
+            "title": "中国艺术研究院2027年攻读博士学位研究生招生章程（PDF）",
+            "url": "https://www.gscaa.cn/Uploads/Picture/2026/12/02/u6b0fc23412fd0.pdf"
+          },
+          "start": "2026-12-03T15:00:00+08:00",
+          "end": "2026-12-14T11:00:00+08:00"
+        },
+        {
+          "label": "博士报考材料线上提交",
+          "kind": "materials",
+          "source": {
+            "title": "中国艺术研究院2027年攻读博士学位研究生招生章程（PDF）",
+            "url": "https://www.gscaa.cn/Uploads/Picture/2026/12/02/u6b0fc23412fd0.pdf"
+          },
+          "start": "2026-12-16T11:00:00+08:00",
+          "end": "2026-12-21T11:00:00+08:00"
+        },
+        {
+          "label": "资格审核补件",
+          "kind": "materials",
+          "source": {
+            "title": "中国艺术研究院2027年攻读博士学位研究生招生章程（PDF）",
+            "url": "https://www.gscaa.cn/Uploads/Picture/2026/12/02/u6b0fc23412fd0.pdf"
+          },
+          "start": "2026-12-23T15:00:00+08:00",
+          "end": "2026-12-25T15:00:00+08:00",
+          "note": "仅限收到平台退回提示、需修改重传材料的考生。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-82601": {
+      "notice": {
+        "title": "钢铁研究总院2027年博士研究生招生简章",
+        "url": "https://www.cisri.com.cn/info/1098/4326.htm"
+      },
+      "windows": [
+        {
+          "label": "博士研究生网上报名",
+          "source": {
+            "title": "钢铁研究总院2027年博士研究生招生简章",
+            "url": "https://www.cisri.com.cn/info/1098/4326.htm"
+          },
+          "start": "2026-12-01",
+          "end": "2026-12-31"
+        },
+        {
+          "label": "报考材料寄送",
+          "kind": "materials",
+          "source": {
+            "title": "钢铁研究总院2027年博士研究生招生简章",
+            "url": "https://www.cisri.com.cn/info/1098/4326.htm"
+          },
+          "end": "2026-12-31",
+          "note": "原文要求12月31日前寄送，以邮戳为准。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-85401": {
+      "notice": {
+        "title": "中国地震局地球物理研究所2027年博士研究生招生简章",
+        "url": "https://www.cea-igp.ac.cn/yjbw/boshizhaoshengxinxi/281902.html"
+      },
+      "windows": [
+        {
+          "label": "普通招考网上报名",
+          "source": {
+            "title": "中国地震局地球物理研究所2027年博士研究生招生简章",
+            "url": "https://www.cea-igp.ac.cn/yjbw/boshizhaoshengxinxi/281902.html"
+          },
+          "start": "2026-11-20",
+          "end": "2027-02-13"
+        },
+        {
+          "label": "申请考核网上报名",
+          "source": {
+            "title": "中国地震局地球物理研究所2027年博士研究生招生简章",
+            "url": "https://www.cea-igp.ac.cn/yjbw/boshizhaoshengxinxi/281902.html"
+          },
+          "start": "2026-11-20",
+          "end": "2026-12-30"
+        },
+        {
+          "label": "普通招考申请材料提交",
+          "kind": "materials",
+          "source": {
+            "title": "中国地震局地球物理研究所2027年博士研究生招生简章",
+            "url": "https://www.cea-igp.ac.cn/yjbw/boshizhaoshengxinxi/281902.html"
+          },
+          "end": "2027-02-13",
+          "note": "原文要求2月13日前向研究生招生办公室提交。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-85901": {
+      "notice": {
+        "title": "中国医药工业研究总院2027年博士研究生招生简章",
+        "url": "https://www.csipi.com.cn/csipi/yjsjy/zsxx/2026/11/I1576969513063153664.html"
+      },
+      "windows": [
+        {
+          "label": "博士研究生网上报名",
+          "source": {
+            "title": "中国医药工业研究总院2027年博士研究生招生简章",
+            "url": "https://www.csipi.com.cn/csipi/yjsjy/zsxx/2026/11/I1576969513063153664.html"
+          },
+          "start": "2026-11-01",
+          "end": "2026-12-31"
+        },
+        {
+          "label": "纸质和电子申请材料报送",
+          "kind": "materials",
+          "source": {
+            "title": "中国医药工业研究总院2027年博士研究生招生简章",
+            "url": "https://www.csipi.com.cn/csipi/yjsjy/zsxx/2026/11/I1576969513063153664.html"
+          },
+          "start": "2026-11-01",
+          "end": "2026-12-31",
+          "note": "以实际送达时间为准，原文要求12月31日前。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-512": {
+      "notice": {
+        "title": "海南医科大学2027年全日制博士研究生招生简章",
+        "url": "https://www.muhn.edu.cn/zsw/info/1077/12754.htm",
+        "publishedAt": "2026-12-31"
+      },
+      "windows": [
+        {
+          "label": "第一批全日制学术学位博士申请考核网报",
+          "source": {
+            "title": "海南医科大学2027年全日制博士研究生第一批次（申请考核）招生公告",
+            "url": "https://www.muhn.edu.cn/zsw/info/1076/12764.htm",
+            "publishedAt": "2026-12-31"
+          },
+          "start": "2027-01-01T12:00:00+08:00",
+          "end": "2027-01-31T12:00:00+08:00",
+          "note": "报考系统中选择第一批 ICAC、生科院对应项目。本批具体院系、专业、方向和报考条件请核对公告附件。"
+        },
+        {
+          "label": "第一批全日制学术学位博士申请材料上传",
+          "kind": "materials",
+          "source": {
+            "title": "海南医科大学2027年全日制博士研究生第一批次（申请考核）招生公告",
+            "url": "https://www.muhn.edu.cn/zsw/info/1076/12764.htm",
+            "publishedAt": "2026-12-31"
+          },
+          "start": "2027-01-01T12:00:00+08:00",
+          "end": "2027-01-31T12:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "cn-259": {
+      "windows": [
+        {
+          "label": "港澳台博士网上报名",
+          "source": {
+            "title": "中国美术学院2027年面向港澳台地区招收攻读博士学位研究生招生简章",
+            "url": "https://zb.caa.edu.cn/info/1024/7301.htm"
+          },
+          "start": "2027-01-04",
+          "end": "2027-01-11",
+          "note": "限符合本简章规定的港澳台考生。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-602": {
+      "notice": {
+        "title": "河北工程大学2027年博士研究生招生简章",
+        "url": "https://yanjs.hebeu.edu.cn/info/1011/12603.htm"
+      },
+      "windows": [
+        {
+          "label": "申请考核及硕博连读网上报名",
+          "source": {
+            "title": "河北工程大学2027年博士研究生招生简章",
+            "url": "https://yanjs.hebeu.edu.cn/info/1011/12603.htm"
+          },
+          "start": "2027-01-06T09:00:00+08:00",
+          "end": "2027-02-28T17:00:00+08:00",
+          "note": "招收全日制学术型博士，硕博连读考生须符合校内选拔要求。"
+        },
+        {
+          "label": "申请考核报考材料提交",
+          "kind": "materials",
+          "source": {
+            "title": "河北工程大学2027年博士研究生招生简章",
+            "url": "https://yanjs.hebeu.edu.cn/info/1011/12603.htm"
+          },
+          "end": "2027-02-28",
+          "note": "原文要求2月28日前交至或寄至报考学院，具体要求以学院通知为准。"
+        },
+        {
+          "label": "博士报名网上确认",
+          "kind": "review",
+          "source": {
+            "title": "河北工程大学2027年博士研究生招生简章",
+            "url": "https://yanjs.hebeu.edu.cn/info/1011/12603.htm"
+          },
+          "start": "2027-03-01T09:00:00+08:00",
+          "end": "2027-03-03T17:00:00+08:00"
+        }
+      ],
+      "departments": []
+    },
+    "degree-82701": {
+      "notice": {
+        "title": "机械科学研究总院2027年博士研究生招生简章",
+        "url": "https://yjsjy.cam.com.cn/YJSY/contents/1867/1952.html",
+        "publishedAt": "2026-11-20"
+      },
+      "windows": [
+        {
+          "label": "博士研究生网上报名",
+          "source": {
+            "title": "机械科学研究总院2027年博士研究生招生简章",
+            "url": "https://yjsjy.cam.com.cn/YJSY/contents/1867/1952.html",
+            "publishedAt": "2026-11-20"
+          },
+          "start": "2026-11-20",
+          "end": "2026-12-18"
+        },
+        {
+          "label": "博士报名费缴纳",
+          "kind": "payment",
+          "source": {
+            "title": "机械科学研究总院2027年博士研究生招生简章",
+            "url": "https://yjsjy.cam.com.cn/YJSY/contents/1867/1952.html",
+            "publishedAt": "2026-11-20"
+          },
+          "end": "2026-12-27",
+          "note": "原文要求12月27日之前缴纳，并在报名系统上传支付凭证。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-82401": {
+      "notice": {
+        "title": "中国建筑科学研究院2027年博士研究生招生章程",
+        "url": "https://www.cabrcc.com.cn/zgjyy/rlzy/yjsjy/zsjz/2026/10/I1560714239599968256.html",
+        "publishedAt": "2026-10-16"
+      },
+      "windows": [
+        {
+          "label": "申请考核网上报名",
+          "source": {
+            "title": "中国建筑科学研究院2027年申请考核博士报名通知",
+            "url": "https://www.cabrcc.com.cn/zgjyy/rlzy/yjsjy/zsxx/bszs/2026/10/I1562108841091399680.html",
+            "publishedAt": "2026-10-20"
+          },
+          "start": "2026-11-13",
+          "end": "2027-01-31",
+          "note": "报名前须获招生导师考核推荐。全日制及非全日制的报考条件见招生章程。"
+        },
+        {
+          "label": "博士报名网上确认",
+          "kind": "review",
+          "source": {
+            "title": "中国建筑科学研究院2027年申请考核博士报名通知",
+            "url": "https://www.cabrcc.com.cn/zgjyy/rlzy/yjsjy/zsxx/bszs/2026/10/I1562108841091399680.html",
+            "publishedAt": "2026-10-20"
+          },
+          "start": "2027-01-01",
+          "end": "2027-01-31"
+        },
+        {
+          "label": "博士报名费用缴纳",
+          "kind": "payment",
+          "source": {
+            "title": "中国建筑科学研究院2027年申请考核博士报名通知",
+            "url": "https://www.cabrcc.com.cn/zgjyy/rlzy/yjsjy/zsxx/bszs/2026/10/I1562108841091399680.html",
+            "publishedAt": "2026-10-20"
+          },
+          "end": "2027-01-31",
+          "note": "原文要求1月31日前完成缴费。"
+        },
+        {
+          "label": "申请材料电子版提交及纸质件寄送",
+          "kind": "materials",
+          "source": {
+            "title": "中国建筑科学研究院2027年申请考核博士报名通知",
+            "url": "https://www.cabrcc.com.cn/zgjyy/rlzy/yjsjy/zsxx/bszs/2026/10/I1562108841091399680.html",
+            "publishedAt": "2026-10-20"
+          },
+          "end": "2027-01-31",
+          "note": "原文要求1月31日前发送电子版并邮寄纸质材料。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-82306": {
+      "notice": {
+        "title": "南京水利科学研究院2027年博士研究生招生章程",
+        "url": "https://www.nhri.cn/tzgg/yjszs/art/2026/art_67e9102f534e402788ec825b0ff919ed.html",
+        "publishedAt": "2026-11-26"
+      },
+      "windows": [
+        {
+          "label": "博士研究生网上报名",
+          "source": {
+            "title": "南京水利科学研究院2027年博士研究生招生章程",
+            "url": "https://www.nhri.cn/tzgg/yjszs/art/2026/art_67e9102f534e402788ec825b0ff919ed.html",
+            "publishedAt": "2026-11-26"
+          },
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "note": "报考联合培养项目还须按合作高校当年简章报名。"
+        },
+        {
+          "label": "博士报考材料邮寄",
+          "kind": "materials",
+          "source": {
+            "title": "南京水利科学研究院2027年博士研究生招生章程",
+            "url": "https://www.nhri.cn/tzgg/yjszs/art/2026/art_67e9102f534e402788ec825b0ff919ed.html",
+            "publishedAt": "2026-11-26"
+          },
+          "end": "2027-01-08",
+          "note": "原文要求1月8日前邮寄至研究生院。请按章程核对邮寄地址和材料清单。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-84501": {
+      "notice": {
+        "title": "中国疾病预防控制中心2027年博士研究生招生简章",
+        "url": "https://www.chinacdc.cn/jypx/yjsy/zszx/bszs/202611/t20261105_1842726.html",
+        "publishedAt": "2026-11-05"
+      },
+      "windows": [
+        {
+          "label": "申请考核网上报名",
+          "source": {
+            "title": "中国疾病预防控制中心2027年博士研究生招生简章",
+            "url": "https://www.chinacdc.cn/jypx/yjsy/zszx/bszs/202611/t20261105_1842726.html",
+            "publishedAt": "2026-11-05"
+          },
+          "start": "2026-11-06",
+          "end": "2026-12-02",
+          "note": "报名期间须完成材料上传及缴费。学术和专业学位报考要求见简章。"
+        },
+        {
+          "label": "申请考核材料上传",
+          "kind": "materials",
+          "source": {
+            "title": "中国疾病预防控制中心2027年博士研究生招生简章",
+            "url": "https://www.chinacdc.cn/jypx/yjsy/zszx/bszs/202611/t20261105_1842726.html",
+            "publishedAt": "2026-11-05"
+          },
+          "start": "2026-11-06",
+          "end": "2026-12-02"
+        },
+        {
+          "label": "博士报名缴费",
+          "kind": "payment",
+          "source": {
+            "title": "中国疾病预防控制中心2027年博士研究生招生简章",
+            "url": "https://www.chinacdc.cn/jypx/yjsy/zszx/bszs/202611/t20261105_1842726.html",
+            "publishedAt": "2026-11-05"
+          },
+          "start": "2026-11-06",
+          "end": "2026-12-02"
+        }
+      ],
+      "departments": []
+    },
+    "cn-82": {
+      "notice": {
+        "title": "天津科技大学2027年博士研究生招生章程",
+        "url": "https://yjs.tust.edu.cn/zsgz/tzggzs/2eba58f88fe447998c4535578b5948cd.htm"
+      },
+      "windows": [
+        {
+          "label": "普通招考网上报名",
+          "source": {
+            "title": "天津科技大学2027年博士研究生招生章程",
+            "url": "https://yjs.tust.edu.cn/zsgz/tzggzs/2eba58f88fe447998c4535578b5948cd.htm"
+          },
+          "start": "2027-01-11",
+          "end": "2027-03-26",
+          "note": "网报时按要求上传电子报名资料。初审通过后提交纸质原件。"
+        },
+        {
+          "label": "硕博连读网上报名",
+          "source": {
+            "title": "天津科技大学2027年博士研究生招生章程",
+            "url": "https://yjs.tust.edu.cn/zsgz/tzggzs/2eba58f88fe447998c4535578b5948cd.htm"
+          },
+          "start": "2027-01-11",
+          "end": "2027-02-21",
+          "note": "仅限符合校内选拔要求的硕士研究生。"
+        },
+        {
+          "label": "普通招考纸质材料送交或邮寄",
+          "kind": "materials",
+          "source": {
+            "title": "天津科技大学2027年博士研究生招生章程",
+            "url": "https://yjs.tust.edu.cn/zsgz/tzggzs/2eba58f88fe447998c4535578b5948cd.htm"
+          },
+          "end": "2027-03-31",
+          "note": "原文要求3月31日前交至报考学院，邮寄以邮戳为准。"
+        },
+        {
+          "label": "硕博连读纸质材料送交或邮寄",
+          "kind": "materials",
+          "source": {
+            "title": "天津科技大学2027年博士研究生招生章程",
+            "url": "https://yjs.tust.edu.cn/zsgz/tzggzs/2eba58f88fe447998c4535578b5948cd.htm"
+          },
+          "end": "2027-02-25",
+          "note": "原文要求2月25日前交至报考学院，邮寄以邮戳为准。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-562": {
+      "notice": {
+        "title": "中央戏剧学院2027年专业学位博士研究生招生简章（PDF）",
+        "url": "https://www.chntheatre.edu.cn/Uploads/Cad/Picture/2026/12/31/%E4%B8%AD%E5%A4%AE%E6%88%8F%E5%89%A7%E5%AD%A6%E9%99%A22027%E5%B9%B4%E4%B8%93%E4%B8%9A%E5%AD%A6%E4%BD%8D%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0.20261231143133.pdf",
+        "publishedAt": "2026-12-31"
+      },
+      "windows": [
+        {
+          "label": "学术学位博士申请考核网上报名及缴费",
+          "source": {
+            "title": "中央戏剧学院2027年学术学位博士研究生招生简章（PDF）",
+            "url": "https://www.chntheatre.edu.cn/Uploads/Cad/Picture/2026/12/31/%E4%B8%AD%E5%A4%AE%E6%88%8F%E5%89%A7%E5%AD%A6%E9%99%A22027%E5%B9%B4%E5%AD%A6%E6%9C%AF%E5%AD%A6%E4%BD%8D%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0.20261231135834.pdf",
+            "publishedAt": "2026-12-31"
+          },
+          "start": "2027-01-11",
+          "end": "2027-03-01T00:00:00+08:00",
+          "note": "原文截止时间为2月28日24:00，需按各系要求准备材料。"
+        },
+        {
+          "label": "学术学位博士申请材料邮寄",
+          "kind": "materials",
+          "source": {
+            "title": "中央戏剧学院2027年学术学位博士研究生招生简章（PDF）",
+            "url": "https://www.chntheatre.edu.cn/Uploads/Cad/Picture/2026/12/31/%E4%B8%AD%E5%A4%AE%E6%88%8F%E5%89%A7%E5%AD%A6%E9%99%A22027%E5%B9%B4%E5%AD%A6%E6%9C%AF%E5%AD%A6%E4%BD%8D%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0.20261231135834.pdf",
+            "publishedAt": "2026-12-31"
+          },
+          "start": "2027-03-03",
+          "end": "2027-03-15T00:00:00+08:00",
+          "note": "原文截止时间为3月14日24:00，以寄出日期为准。"
+        },
+        {
+          "label": "专业学位博士申请考核网上报名及缴费",
+          "source": {
+            "title": "中央戏剧学院2027年专业学位博士研究生招生简章（PDF）",
+            "url": "https://www.chntheatre.edu.cn/Uploads/Cad/Picture/2026/12/31/%E4%B8%AD%E5%A4%AE%E6%88%8F%E5%89%A7%E5%AD%A6%E9%99%A22027%E5%B9%B4%E4%B8%93%E4%B8%9A%E5%AD%A6%E4%BD%8D%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0.20261231143133.pdf",
+            "publishedAt": "2026-12-31"
+          },
+          "start": "2027-01-11",
+          "end": "2027-03-01T00:00:00+08:00",
+          "note": "原文截止时间为2月28日24:00，需按各系要求准备材料。"
+        },
+        {
+          "label": "专业学位博士申请材料邮寄",
+          "kind": "materials",
+          "source": {
+            "title": "中央戏剧学院2027年专业学位博士研究生招生简章（PDF）",
+            "url": "https://www.chntheatre.edu.cn/Uploads/Cad/Picture/2026/12/31/%E4%B8%AD%E5%A4%AE%E6%88%8F%E5%89%A7%E5%AD%A6%E9%99%A22027%E5%B9%B4%E4%B8%93%E4%B8%9A%E5%AD%A6%E4%BD%8D%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0.20261231143133.pdf",
+            "publishedAt": "2026-12-31"
+          },
+          "start": "2027-03-03",
+          "end": "2027-03-15T00:00:00+08:00",
+          "note": "原文截止时间为3月14日24:00，以寄出日期为准。"
         }
       ],
       "departments": []

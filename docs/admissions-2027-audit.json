@@ -1,5 +1,15 @@
 {
   "checkedOn": "2026-12-09",
+  "registrationBackfill": {
+    "checkedOn": "2027-01-01",
+    "scope": "全国进度中暂无国内博士报名日期的234所院校及研究院所",
+    "unitsInScope": 234,
+    "unitsReached": 149,
+    "unitsWithNewDomesticRegistrationDates": 35,
+    "unitsStillMissingDomesticRegistrationDates": 199,
+    "calendarItemsAdded": 96,
+    "note": "核查官方入口、招生通知和附件。以可核实的当年报名日期入表，院系另行公布或仅公布月份的安排保留为线索。"
+  },
   "directoryUpdate": {
     "checkedOn": "2026-12-31",
     "note": "补充培养单位、部分院所和合作办学高校博士报名记录。未逐校复核。学位授权和历史联培资料不作为当年报名依据。"

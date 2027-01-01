@@ -19,7 +19,7 @@ const schools = admissionsJson.schools as Record<string, SchoolAdmissions>;
 export const dataCheckedOn = audit.checkedOn;
 
 /** 之后补录新通知的日期，未逐校复核 */
-export const dataAddedOn = audit.directoryUpdate.checkedOn;
+export const dataAddedOn = [audit.directoryUpdate.checkedOn, audit.registrationBackfill.checkedOn].sort().at(-1)!;
 
 /** “医1 · 参考 14”这类专科榜名次取参考名次 */
 export function rankNumber(label: string | undefined): number | undefined {
