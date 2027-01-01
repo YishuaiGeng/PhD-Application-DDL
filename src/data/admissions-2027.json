@@ -175867,8 +175867,8 @@
     },
     "cn-212": {
       "notice": {
-        "title": "沈阳建筑大学2027年接收优秀应届本科毕业生免试攻读硕士（博士）学位研究生招生章程",
-        "url": "https://grs.sjzu.edu.cn/info/1184/20519.htm",
+        "title": "沈阳建筑大学2027年接收优秀应届本科毕业生免试攻读硕士（博士）学位研究生招生章程（校务公开）",
+        "url": "https://gh.sjzu.edu.cn/news.jsp?urltype=news.NewsContentUrl&wbnewsid=11272&wbtreeid=1009",
         "publishedAt": "2026-09-15"
       },
       "windows": [
@@ -175922,6 +175922,15 @@
             "publishedAt": "2026-09-15"
           },
           "note": "学校在全国推免系统开放前接受校内外考生预报名，学院分批组织考核。"
+        },
+        {
+          "label": "2027 年推免直博校级章程（研究生院）",
+          "kind": "system",
+          "source": {
+            "title": "沈阳建筑大学2027年接收优秀应届本科毕业生免试攻读硕士（博士）学位研究生招生章程",
+            "url": "https://grs.sjzu.edu.cn/info/1184/20519.htm",
+            "publishedAt": "2026-09-15"
+          }
         }
       ],
       "departments": [
@@ -175965,6 +175974,40 @@
             "url": "https://jixie.sjzu.edu.cn/info/1002/14041.htm",
             "publishedAt": "2026-09-21"
           }
+        },
+        {
+          "name": "市政与环境工程学院",
+          "source": {
+            "title": "市政与环境工程学院2026年“本博贯通计划”遴选实施细则",
+            "url": "https://szhj.sjzu.edu.cn/info/1008/12386.htm",
+            "publishedAt": "2026-07-30"
+          },
+          "windows": [
+            {
+              "label": "校内本博贯通专项（直博）报名",
+              "source": {
+                "title": "市政与环境工程学院2026年“本博贯通计划”遴选实施细则",
+                "url": "https://szhj.sjzu.edu.cn/info/1008/12386.htm",
+                "publishedAt": "2026-07-30"
+              },
+              "end": "2026-08-07",
+              "special": true,
+              "note": "学院细则要求本校 2023 级全日制本科生于 8 月 7 日前通过邮件提交报名材料。适用于市政工程及供热、供燃气、通风及空调工程方向。"
+            },
+            {
+              "label": "校内本博贯通专项（直博）综合素质考核",
+              "source": {
+                "title": "市政与环境工程学院2026年“本博贯通计划”遴选实施细则",
+                "url": "https://szhj.sjzu.edu.cn/info/1008/12386.htm",
+                "publishedAt": "2026-07-30"
+              },
+              "kind": "review",
+              "start": "2026-08-26",
+              "end": "2026-08-27",
+              "special": true,
+              "note": "校内遴选的综合考核安排。入选学生在 9 月中下旬通过研招网按直博填报，具体日期见推免阶段要求。"
+            }
+          ]
         }
       ]
     },
@@ -264310,6 +264353,15 @@
           "end": "2026-10-29",
           "kind": "review",
           "note": "拟录取附件中应用经济学直博生 2 人，拟录取单位为研究生院。"
+        },
+        {
+          "label": "应用经济学直博报名细则（转载待核）",
+          "source": {
+            "title": "安徽财经大学2027年接收推荐免试攻读博士研究生（直博生）实施细则（第三方转载）",
+            "url": "https://www.chinakaoyan.com/graduate/info/nid/689247/schoolID/343.shtml"
+          },
+          "kind": "system",
+          "note": "转载列出的应用经济学直博报名时段为 2026 年 9 月 21 日 09:00 至 9 月 24 日结束。已找到学校细则原链接，正文待核实。"
         }
       ],
       "departments": [

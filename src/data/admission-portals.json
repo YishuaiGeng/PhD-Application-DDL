@@ -799,6 +799,28 @@
         {
           "name": "研究生院",
           "url": "https://grs.sjzu.edu.cn/"
+        },
+        {
+          "name": "校务公开 · 研究生招生及管理",
+          "url": "https://gh.sjzu.edu.cn/copy_1_moreinfo.jsp?urltype=tree.TreeTempUrl&wbtreeid=1009"
+        }
+      ],
+      "departmentPages": [
+        {
+          "name": "市政与环境工程学院 · 通知公告",
+          "url": "https://szhj.sjzu.edu.cn/tzgg.htm"
+        },
+        {
+          "name": "建筑与规划学院 · 公告",
+          "url": "https://jz.sjzu.edu.cn/szpr11.htm"
+        },
+        {
+          "name": "土木工程学院 · 通知公告",
+          "url": "https://tm.sjzu.edu.cn/tzgg.htm"
+        },
+        {
+          "name": "机械工程学院 · 通知公告",
+          "url": "https://jixie.sjzu.edu.cn/index/tzgg.htm"
         }
       ]
     },
@@ -870,7 +892,13 @@
     },
     "cn-228": {
       "kind": "graduate",
-      "url": "https://grs.syau.edu.cn/"
+      "url": "https://grs.syau.edu.cn/",
+      "related": [
+        {
+          "name": "2027 年推免工作办法及专业表附件（食品学院转发）",
+          "url": "https://spxy.syau.edu.cn/info/1127/6615.htm"
+        }
+      ]
     },
     "cn-229": {
       "kind": "column",
@@ -1522,6 +1550,10 @@
         {
           "name": "博士招生动态",
           "url": "https://yz.aufe.edu.cn/bszsdt/list.htm"
+        },
+        {
+          "name": "2027 年应用经济学直博细则（学校原链接）",
+          "url": "https://yz.aufe.edu.cn/2026/0922/c13916a256094/page.htm"
         }
       ]
     },

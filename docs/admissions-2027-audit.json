@@ -14311,5 +14311,37 @@
         "note": "官方联培目录与网报公告按华北电力大学招生单位 10054 解释。中国电力科学研究院 82302 独立招生日期仍待核实。"
       }
     ]
+  },
+  "verifiedInternalDirectDoctoralSelectionFollowup": {
+    "checkedOn": "2027-01-02",
+    "scope": "剩余160所院校及研究院所的2027级博士报名回查",
+    "unitsWithNewDomesticRegistrationDates": 1,
+    "unitsStillMissingDomesticRegistrationDates": 159,
+    "windowsAdded": 2,
+    "sources": [
+      {
+        "slug": "cn-212",
+        "urls": [
+          "https://szhj.sjzu.edu.cn/info/1008/12386.htm",
+          "https://gh.sjzu.edu.cn/news.jsp?urltype=news.NewsContentUrl&wbnewsid=11272&wbtreeid=1009"
+        ],
+        "note": "学院细则规定本校2023级全日制本科生须于2026年8月7日前完成本博贯通报名，8月26—27日考核，9月经推免系统以直博身份录取。学校2027级章程确认当年推免直博入学年份。仅录入市政与环境工程学院已核实校内批次。"
+      },
+      {
+        "slug": "cn-335",
+        "urls": [
+          "https://yz.aufe.edu.cn/2026/0922/c13916a256094/page.htm",
+          "https://www.chinakaoyan.com/graduate/info/nid/689247/schoolID/343.shtml"
+        ],
+        "note": "找到应用经济学直博具体截止线索，原站直连未取得正文，保留为转载待核。"
+      },
+      {
+        "slug": "cn-228",
+        "urls": [
+          "https://spxy.syau.edu.cn/info/1127/6615.htm"
+        ],
+        "note": "食品学院官方转载的校级2027年推免办法链接专业一览表。公告未给出校内固定报名截止，附件正文待核。"
+      }
+    ]
   }
 }
