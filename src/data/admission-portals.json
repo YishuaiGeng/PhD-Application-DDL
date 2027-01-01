@@ -1097,6 +1097,10 @@
         {
           "name": "新能源与材料学院 · 2027 年推免直博办法",
           "url": "https://www.swpu.edu.cn/cly/info/1003/21585.htm"
+        },
+        {
+          "name": "国际合作与交流处 · 2027 年博士奖学金项目",
+          "url": "https://www.swpu.edu.cn/oice/info/1233/4655.htm"
         }
       ]
     },
@@ -2316,6 +2320,10 @@
         {
           "name": "研究生院",
           "url": "https://grs.henu.edu.cn/"
+        },
+        {
+          "name": "国际教育学院 · 2027 年高水平研究生奖学金",
+          "url": "https://dwhy.henu.edu.cn/info/1254/7188.htm"
         }
       ]
     },
@@ -2585,6 +2593,10 @@
         {
           "name": "研究生学院",
           "url": "https://yjsc.hainnu.edu.cn/"
+        },
+        {
+          "name": "国际教育学院奖学金公告",
+          "url": "https://gjwh.hainnu.edu.cn/1348/list.htm"
         }
       ]
     },
@@ -3565,7 +3577,13 @@
     },
     "degree-10388": {
       "kind": "column",
-      "url": "https://yjsc.fjut.edu.cn/bsszs/list.htm"
+      "url": "https://yjsc.fjut.edu.cn/bsszs/list.htm",
+      "related": [
+        {
+          "name": "土木工程学院",
+          "url": "https://civil.fjut.edu.cn/"
+        }
+      ]
     },
     "degree-10418": {
       "kind": "admissions",
@@ -3643,6 +3661,10 @@
         {
           "name": "研究生处",
           "url": "https://yjs.ytu.edu.cn/index.htm"
+        },
+        {
+          "name": "国际教育交流学院 · 2027 年博士奖学金项目",
+          "url": "https://isc.ytu.edu.cn/info/1011/1530.htm"
         }
       ]
     },

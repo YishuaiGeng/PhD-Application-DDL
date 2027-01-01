@@ -14379,5 +14379,44 @@
         "note": "2027级博导资格审定通知明确三个博士点及院系。考生报名日期待核。"
       }
     ]
+  },
+  "verifiedInternationalDoctoralScholarshipFollowup": {
+    "checkedOn": "2027-01-02",
+    "scope": "159所国内博士报名日期待核院校的官方招生信息回查",
+    "unitsWithNewDomesticRegistrationDates": 0,
+    "unitsStillMissingDomesticRegistrationDates": 159,
+    "unitsWithVerifiedInternationalDoctoralRegistrationDates": 4,
+    "internationalCalendarEventsAdded": 7,
+    "sources": [
+      {
+        "slug": "cn-511",
+        "url": "https://gjwh.hainnu.edu.cn/2026/1101/c1348a171064/page.htm",
+        "internationalPhDDeadline": "2027-01-12"
+      },
+      {
+        "slug": "cn-459",
+        "url": "https://dwhy.henu.edu.cn/info/1254/7188.htm",
+        "internationalPhDDeadline": "2027-01-17"
+      },
+      {
+        "slug": "cn-268",
+        "url": "https://www.swpu.edu.cn/oice/info/1233/4655.htm",
+        "internationalPhDDeadline": "2027-02-26"
+      },
+      {
+        "slug": "degree-11066",
+        "url": "https://isc.ytu.edu.cn/info/1011/1530.htm",
+        "internationalPhDDeadline": "2027-03-01"
+      },
+      {
+        "slug": "degree-10388",
+        "urls": [
+          "https://yjsc.fjut.edu.cn/2026/1104/c1399a273206/page.htm",
+          "https://yjsc.fjut.edu.cn/2026/1230/c1399a276137/page.htm"
+        ],
+        "note": "核实土木工程博士点导师资格材料，未核实考生报名日期。"
+      }
+    ],
+    "note": "学校国际奖学金公告明确面向非中国籍考生。海南师范大学 A 类按国别机构时限办理；烟台大学一般来华简章的全年安排作为参考。"
   }
 }
