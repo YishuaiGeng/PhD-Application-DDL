@@ -14233,5 +14233,16 @@
       "reviewNote": "逐条核对珠海培养方向所在 16 个招生院系细则，录入预计复试月份和复试名单及成绩公示时限。绝对日期以各院系的正式考核通知为准。"
     }
   ],
-  "chsiSchoolDirectory": "https://yz.chsi.com.cn/sch/"
+  "chsiSchoolDirectory": "https://yz.chsi.com.cn/sch/",
+  "registrationOfficialColumnReview": {
+    "checkedOn": "2027-01-02",
+    "scope": "国内报名日期仍待核实的161所院校与研究院所",
+    "unitsWithUpdatedOfficialColumns": 8,
+    "unitsWithNewInternationalRegistrationDates": 3,
+    "unitsWithInternationalRegistrationTypeCorrected": 1,
+    "unitsWithPublishedRollingDoctoralPrograms": 1,
+    "unitsWithNewDomesticRegistrationDates": 0,
+    "unitsStillMissingDomesticRegistrationDates": 161,
+    "note": "更新博士招生栏目。外籍项目单列，滚动招生项目保留校方申请说明。官方网页、附件和入口来源留在本地。"
+  }
 }
