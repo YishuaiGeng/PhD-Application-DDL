@@ -1074,7 +1074,21 @@
     },
     "cn-264": {
       "kind": "column",
-      "url": "https://zyd.cdutcm.edu.cn/yjs/zsgz/bszs"
+      "url": "https://zyd.cdutcm.edu.cn/yjs/zsgz/bszs",
+      "related": [
+        {
+          "name": "2027 年国际博士奖学金简章",
+          "url": "https://zyd.cdutcm.edu.cn/gjjyxy/zsxx/wjxs/content_143900"
+        },
+        {
+          "name": "2027 年国际研究生专业目录原件",
+          "url": "https://zyd.cdutcm.edu.cn/Upload/gjjyxy/ContentManage/Article/File/2026/10/15/202610150936265393.pdf"
+        },
+        {
+          "name": "基础医学院导师招生资格申请",
+          "url": "https://zyd.cdutcm.edu.cn/jcyxy/tzgg/content_143956"
+        }
+      ]
     },
     "cn-265": {
       "kind": "admissions",
@@ -1367,7 +1381,21 @@
     "cn-307": {
       "kind": "column",
       "url": "https://yz.usst.edu.cn/3355/list.htm",
-      "portal": "https://yz.usst.edu.cn/"
+      "portal": "https://yz.usst.edu.cn/",
+      "related": [
+        {
+          "name": "2027 年推免及直博招生章程",
+          "url": "https://yz.usst.edu.cn/2026/0920/c3397a370838/page.htm"
+        },
+        {
+          "name": "2027 年直博招生专业表原件",
+          "url": "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf"
+        },
+        {
+          "name": "智能科技学院直博细则",
+          "url": "https://saist.usst.edu.cn/2026/0921/c16114a370913/page.htm"
+        }
+      ]
     },
     "cn-308": {
       "kind": "column",
@@ -1430,7 +1458,17 @@
     },
     "cn-313": {
       "kind": "portal",
-      "url": "https://yz.shmtu.edu.cn/"
+      "url": "https://yz.shmtu.edu.cn/",
+      "related": [
+        {
+          "name": "国际博士高水平研究生奖学金申请流程",
+          "url": "https://en.shmtu.edu.cn/2023/1102/c6273a218031/page.psp"
+        },
+        {
+          "name": "国际博士招生导师信息",
+          "url": "https://en.shmtu.edu.cn/_upload/article/files/e9/b3/e888f27341d6ad533bc562fb0f28/c947d4c5-79ec-46ca-b007-505d912d89c1.pdf"
+        }
+      ]
     },
     "cn-314": {
       "kind": "column",
@@ -1667,7 +1705,13 @@
     },
     "cn-347": {
       "kind": "graduate",
-      "url": "https://www.kmmc.cn/idx314.aspx"
+      "url": "https://www.kmmc.cn/idx314.aspx",
+      "related": [
+        {
+          "name": "2027 年来华博士奖学金简章",
+          "url": "https://www.kmmc.cn/Pages_1924_62006.aspx"
+        }
+      ]
     },
     "cn-348": {
       "kind": "column",
@@ -2610,6 +2654,10 @@
         {
           "name": "自动化与电子工程学院直博名额",
           "url": "https://zdh.qust.edu.cn/info/1050/9212.htm"
+        },
+        {
+          "name": "2027 年来华博士奖学金简章",
+          "url": "https://cic.qust.edu.cn/info/1124/1468.htm"
         }
       ]
     },
@@ -3200,7 +3248,13 @@
     "cn-67": {
       "kind": "portal",
       "url": "https://yz.ahu.edu.cn/",
-      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368224.dhtml"
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368224.dhtml",
+      "related": [
+        {
+          "name": "2027 年来华博士奖学金简章",
+          "url": "https://sie.ahu.edu.cn/_upload/article/files/37/e5/c758d1c04c1b9f8bed8385aec3bd/8f645b78-fba5-4907-b5d4-958842af660e.pdf"
+        }
+      ]
     },
     "cn-68": {
       "kind": "column",

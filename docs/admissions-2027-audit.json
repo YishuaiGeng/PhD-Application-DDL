@@ -14524,5 +14524,72 @@
         ]
       }
     ]
+  },
+  "verifiedInternationalAdmissionsAndDirectDoctoralDirectory": {
+    "checkedOn": "2027-01-02",
+    "unitsWithNewDomesticRegistrationDates": 0,
+    "unitsStillMissingDomesticRegistrationDates": 157,
+    "unitsWithNewInternationalRegistrationDates": 3,
+    "internationalCalendarEventsAdded": 6,
+    "currentProgrammeRowsAdded": 23,
+    "sources": [
+      {
+        "slug": "cn-67",
+        "urls": [
+          "https://sie.ahu.edu.cn/_upload/article/files/37/e5/c758d1c04c1b9f8bed8385aec3bd/8f645b78-fba5-4907-b5d4-958842af660e.pdf"
+        ],
+        "internationalDates": [
+          "2027-03-15T17:00:00+08:00"
+        ]
+      },
+      {
+        "slug": "cn-264",
+        "urls": [
+          "https://zyd.cdutcm.edu.cn/gjjyxy/zsxx/wjxs/content_143900",
+          "https://zyd.cdutcm.edu.cn/Upload/gjjyxy/ContentManage/Article/File/2026/10/15/202610150936265393.pdf",
+          "https://zyd.cdutcm.edu.cn/jcyxy/tzgg/content_143956"
+        ],
+        "internationalDates": [
+          "2027-02-20",
+          "2027-03-09"
+        ]
+      },
+      {
+        "slug": "cn-507",
+        "urls": [
+          "https://cic.qust.edu.cn/info/1124/1468.htm"
+        ],
+        "internationalDates": [
+          "2027-01-31"
+        ]
+      },
+      {
+        "slug": "cn-313",
+        "urls": [
+          "https://en.shmtu.edu.cn/2023/1102/c6273a218031/page.psp",
+          "https://en.shmtu.edu.cn/_upload/article/files/e9/b3/e888f27341d6ad533bc562fb0f28/c947d4c5-79ec-46ca-b007-505d912d89c1.pdf"
+        ],
+        "internationalDates": [
+          "2027-03-10",
+          "2027-03-15"
+        ]
+      },
+      {
+        "slug": "cn-307",
+        "urls": [
+          "https://yz.usst.edu.cn/2026/0920/c3397a370838/page.htm",
+          "https://yz.usst.edu.cn/_upload/article/files/25/2e/dda6c61a41379c336b1b49b5568a/13e1b466-9ee7-4506-9b1d-d8cffd06ceff.pdf",
+          "https://saist.usst.edu.cn/2026/0921/c16114a370913/page.htm"
+        ]
+      },
+      {
+        "slug": "cn-347",
+        "urls": [
+          "https://www.kmmc.cn/Pages_1924_62006.aspx",
+          "https://www.kmmc.cn/upload/20261202/2026120214231515.pdf"
+        ],
+        "existingInternationalDeadline": "2027-01-03"
+      }
+    ]
   }
 }
