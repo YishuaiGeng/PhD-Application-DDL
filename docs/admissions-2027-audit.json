@@ -14641,5 +14641,59 @@
         ]
       }
     ]
+  },
+  "verifiedInternationalDoctoralWindowsAndSupervisionSources": {
+    "checkedOn": "2027-01-02",
+    "unitsWithNewDomesticRegistrationDates": 0,
+    "unitsStillMissingDomesticRegistrationDates": 157,
+    "internationalRegistrationWindowsAdded": 4,
+    "currentDomesticProgrammeRowsAdded": 4,
+    "sources": [
+      {
+        "slug": "cn-515",
+        "urls": [
+          "https://yjsxy.gmc.edu.cn/__local/8/BB/E6/7E343D4C991C9FF764FE0D45A54_435F1BA4_19A23.pdf",
+          "https://yjsxy.gmc.edu.cn/info/1118/2571.htm",
+          "https://soe.gmc.edu.cn/info/1008/1780.htm"
+        ]
+      },
+      {
+        "slug": "cn-531",
+        "urls": [
+          "https://english.gxnu.edu.cn/2026/1217/c4263a355747/page.htm",
+          "https://english.gxnu.edu.cn/2026/1214/c4263a355380/page.htm",
+          "https://english.gxnu.edu.cn/2026/1020/c4263a351604/page.htm",
+          "https://english.gxnu.edu.cn/_upload/article/files/83/36/c85864c54c4ca2ba3760dd5088d6/f9e603b5-5a25-49ce-8d19-74af93f94d02.pdf#page=5",
+          "https://english.gxnu.edu.cn/_upload/article/files/cf/91/169ca36e43789101e4845d005798/b1f31924-3adb-4967-8043-c50f72944235.pdf#page=7",
+          "https://english.gxnu.edu.cn/_upload/article/files/7a/cf/288cf6d34747be3f93b6766cc945/6c5ffcec-cae2-4016-8cc2-4e9ed8fb3d3f.pdf#page=8"
+        ]
+      },
+      {
+        "slug": "cn-425",
+        "urls": [
+          "https://yz.hubu.edu.cn/zsxy/bszs.htm",
+          "https://yz.hubu.edu.cn/info/1010/3389.htm"
+        ]
+      },
+      {
+        "slug": "cn-16409",
+        "urls": [
+          "https://gradadmissions.smbu.edu.cn/info/1019/2911.htm"
+        ]
+      },
+      {
+        "slug": "degree-82501",
+        "urls": [
+          "https://gsas.cags.ac.cn/logon"
+        ]
+      },
+      {
+        "slug": "degree-92101",
+        "urls": [
+          "https://yzb.hit.edu.cn/2026/0910/c19935a401353/page.htm",
+          "https://yzb.hrbeu.edu.cn/_upload/article/files/c5/f9/cb0940784effaa32359a131597c7/81701b58-4b73-4ac5-95a4-3ab6a6c60185.pdf"
+        ]
+      }
+    ]
   }
 }

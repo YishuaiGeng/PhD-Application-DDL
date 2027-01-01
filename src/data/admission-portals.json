@@ -581,6 +581,10 @@
         {
           "name": "博士研究生招生动态",
           "url": "https://gradadmissions.smbu.edu.cn/bsyjszsxx.htm"
+        },
+        {
+          "name": "2026 年莫斯科大学博士学位项目简章（往年参考）",
+          "url": "https://gradadmissions.smbu.edu.cn/info/1019/2911.htm"
         }
       ]
     },
@@ -2210,8 +2214,15 @@
       ]
     },
     "cn-425": {
-      "kind": "portal",
-      "url": "https://yz.hubu.edu.cn/"
+      "kind": "column",
+      "url": "https://yz.hubu.edu.cn/zsxy/bszs.htm",
+      "portal": "https://yz.hubu.edu.cn/",
+      "related": [
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://yz.hubu.edu.cn/info/1010/3389.htm"
+        }
+      ]
     },
     "cn-426": {
       "kind": "admissions",
@@ -2765,6 +2776,18 @@
         {
           "name": "研究生院",
           "url": "https://yjsxy.gmc.edu.cn/"
+        },
+        {
+          "name": "2027 年本科直博专业目录原件",
+          "url": "https://yjsxy.gmc.edu.cn/__local/8/BB/E6/7E343D4C991C9FF764FE0D45A54_435F1BA4_19A23.pdf"
+        },
+        {
+          "name": "2027 年推免及本科直博招生章程",
+          "url": "https://yjsxy.gmc.edu.cn/info/1118/2571.htm"
+        },
+        {
+          "name": "2027 年国际博士奖学金及导师目录入口",
+          "url": "https://soe.gmc.edu.cn/info/1008/1780.htm"
         }
       ]
     },
@@ -2855,7 +2878,21 @@
     "cn-531": {
       "kind": "portal",
       "url": "http://www.yz.gxnu.edu.cn/",
-      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368433.dhtml"
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368433.dhtml",
+      "related": [
+        {
+          "name": "2027 年国际学生招生简章",
+          "url": "https://english.gxnu.edu.cn/2026/1217/c4263a355747/page.htm"
+        },
+        {
+          "name": "国际博士高水平研究生奖学金",
+          "url": "https://english.gxnu.edu.cn/2026/1020/c4263a351604/page.htm"
+        },
+        {
+          "name": "国际博士广西政府东盟国家奖学金",
+          "url": "https://english.gxnu.edu.cn/2026/1214/c4263a355380/page.htm"
+        }
+      ]
     },
     "cn-532": {
       "kind": "column",
@@ -3977,6 +4014,10 @@
         {
           "name": "地质力学研究所招生信息",
           "url": "https://www.igm.cgs.gov.cn/yjsjy/zsxx/index.html"
+        },
+        {
+          "name": "院级研究生报考服务系统",
+          "url": "https://gsas.cags.ac.cn/logon"
         }
       ]
     },
@@ -4349,7 +4390,17 @@
     },
     "degree-92101": {
       "kind": "platform",
-      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367817.dhtml"
+      "url": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367817.dhtml",
+      "related": [
+        {
+          "name": "哈尔滨工业大学 · 2027 年联合培养博士简章",
+          "url": "https://yzb.hit.edu.cn/2026/0910/c19935a401353/page.htm"
+        },
+        {
+          "name": "哈尔滨工程大学 · 2027 年联合培养博士简章",
+          "url": "https://yzb.hrbeu.edu.cn/_upload/article/files/c5/f9/cb0940784effaa32359a131597c7/81701b58-4b73-4ac5-95a4-3ab6a6c60185.pdf"
+        }
+      ]
     },
     "degree-92104": {
       "kind": "column",
