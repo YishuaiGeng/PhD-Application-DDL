@@ -1,6 +1,13 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { parseDate } from '@internationalized/date';
-import { RiArrowLeftSLine, RiArrowRightSLine, RiArrowUpLine, RiCalendar2Line, RiStarFill } from '@remixicon/react';
+import {
+  RiArrowDownLine,
+  RiArrowLeftSLine,
+  RiArrowRightSLine,
+  RiArrowUpLine,
+  RiCalendar2Line,
+  RiStarFill,
+} from '@remixicon/react';
 import { shiftDay, weekOf } from '@/lib/calendar';
 import { WeekGrid } from './week';
 import { DateCalendar } from '@/components/base/date-picker/date-calendar';
@@ -10,7 +17,7 @@ import { ScrollFade, useScrollFade } from '@/components/foundations/scroll-fade/
 import { SchoolLogo } from '@/components/app/school-logo';
 import { useFollows } from '@/hooks/use-follows';
 import { FilterSelect } from '@/components/app/filters';
-import { panel, quietButton } from '@/components/app/styles';
+import { panel, quietButton, resultTarget } from '@/components/app/styles';
 import { cx } from '@/utils/cx';
 import { KIND_LABEL } from '@/lib/deadline';
 import {
@@ -46,6 +53,11 @@ type Selection = {
   onClear: () => void;
 };
 const emptyDots: Dot[] = [];
+function scrollToSection(section: HTMLElement | null) {
+  section?.focus({ preventScroll: true });
+  section?.scrollIntoView({ block: 'start' });
+}
+
 function DayBody({
   day,
   dots,
@@ -202,8 +214,43 @@ function Agenda({
   const next = all.find((d) => d.day > date)?.day;
   const prev = [...all].reverse().find((d) => d.day < date)?.day;
   const nearest = next ?? prev;
+  const entries = (
+    <>
+      {!dots.length && (
+        <Empty onReset={!nearest ? onClear : undefined}>
+          <p>当天未收录符合条件的事项</p>
+          {nearest && (
+            <Button className="mt-3" variant="secondary" onClick={() => onDate(nearest)}>
+              查看{shortDay(nearest)}的安排
+            </Button>
+          )}
+        </Empty>
+      )}
+      {mode !== 'time'
+        ? (mode === 'multi' ? multi : grouped).map(([slug, list]) => (
+            <GroupRows
+              expandedInitially={!!unit || scoped !== undefined}
+              unit={lookup.get(slug)!}
+              dots={list}
+              key={slug}
+              onOpen={onOpen}
+              onUnit={unit ? undefined : onUnit}
+              wide={!week}
+            />
+          ))
+        : dots.map((d) => (
+            <div className={cx('flex flex-col gap-2 p-4', !week && 'lg:grid lg:grid-cols-4 lg:items-start lg:gap-x-5')} key={d.id}>
+              <Name unit={lookup.get(d.item.school)!} />
+              <div className={cx('min-w-0', !week && 'lg:col-span-3')}>
+                <Single dot={d} onOpen={onOpen} wide={!week} />
+              </div>
+            </div>
+          ))}
+    </>
+  );
+  const listKey = date + mode + dots.map((d) => d.id).join('');
   return (
-    <div className={cx(panel, 'flex h-124 min-w-0 flex-col lg:absolute lg:inset-0 lg:h-auto')}>
+    <div className={cx(panel, 'flex min-w-0 flex-col', week && 'h-124 lg:absolute lg:inset-0 lg:h-auto')}>
       <div className="flex flex-col gap-2 border-b border-separator-border p-4">
         <div className="flex flex-wrap items-baseline gap-2">
           <h2 className="text-title-3-semibold" aria-live="polite">
@@ -218,19 +265,19 @@ function Agenda({
             </Button>
           )}
           <Button
-            iconOnly
             variant="ghost"
             size="small"
             leadingIcon={RiArrowUpLine}
-            className={cx(quietButton, 'ms-auto lg:hidden')}
-            aria-label={week ? '返回周对照' : '返回月历'}
+            className={cx(quietButton, 'ms-auto', week && 'lg:hidden')}
             onClick={back}
-          />
+          >
+            {week ? '返回周对照' : '返回月历'}
+          </Button>
         </div>
         <div className="flex flex-wrap items-center justify-between gap-1">
           <SegmentedControl
             aria-label="当天排列"
-            className="w-full"
+            className={cx('w-full', !week && 'sm:w-auto')}
             selectedKeys={[mode]}
             onSelectionChange={(k) => setMode(String([...k][0]))}
           >
@@ -259,35 +306,13 @@ function Agenda({
           </p>
         </div>
       </div>
-      <Scroller key={date + mode + dots.map((d) => d.id).join('')}>
-        {!dots.length && (
-          <Empty onReset={!nearest ? onClear : undefined}>
-            <p>当天未收录符合条件的事项</p>
-            {nearest && (
-              <Button className="mt-3" variant="secondary" onClick={() => onDate(nearest)}>
-                查看{shortDay(nearest)}的安排
-              </Button>
-            )}
-          </Empty>
-        )}
-        {mode !== 'time'
-          ? (mode === 'multi' ? multi : grouped).map(([slug, list]) => (
-              <GroupRows
-                expandedInitially={!!unit || scoped !== undefined}
-                unit={lookup.get(slug)!}
-                dots={list}
-                key={slug}
-                onOpen={onOpen}
-                onUnit={unit ? undefined : onUnit}
-              />
-            ))
-          : dots.map((d) => (
-              <div className="flex flex-col gap-2 p-4" key={d.id}>
-                <Name unit={lookup.get(d.item.school)!} />
-                <Single dot={d} onOpen={onOpen} />
-              </div>
-            ))}
-      </Scroller>
+      {week ? (
+        <Scroller key={listKey}>{entries}</Scroller>
+      ) : (
+        <div key={listKey} className="divide-y divide-separator-border">
+          {entries}
+        </div>
+      )}
       <div className="flex shrink-0 items-center justify-between gap-2 border-t border-separator-border px-2 py-2">
         <Button
           variant="ghost"
@@ -345,8 +370,8 @@ export function MonthView({ date, kind, dots, week, onWeek, onKind, onDate, onOp
   const agenda = useRef<HTMLElement>(null),
     top = useRef<HTMLElement>(null);
   useEffect(() => {
-    if (linked && !matchMedia('(min-width:64rem)').matches) agenda.current?.scrollIntoView({ block: 'start' });
-  }, [linked]);
+    if (linked && (!week || !matchMedia('(min-width:64rem)').matches)) scrollToSection(agenda.current);
+  }, [linked, week]);
   function choose(m: string) {
     const first = dots.find((d) => d.day.startsWith(m))?.day;
     onDate(first ?? m + '-01');
@@ -354,8 +379,8 @@ export function MonthView({ date, kind, dots, week, onWeek, onKind, onDate, onOp
   function jump(day: string, slug?: string) {
     setChosen({ day, slug });
     onDate(day);
-    if (!matchMedia('(min-width:64rem)').matches)
-      requestAnimationFrame(() => agenda.current?.scrollIntoView({ block: 'start' }));
+    if (!week || !matchMedia('(min-width:64rem)').matches)
+      requestAnimationFrame(() => scrollToSection(agenda.current));
   }
   const today = days.get(date) ?? emptyDots;
   const selected =
@@ -375,10 +400,14 @@ export function MonthView({ date, kind, dots, week, onWeek, onKind, onDate, onOp
     dots.find((d) => d.day.slice(0, 7) > month)?.day ??
     [...dots].reverse().find((d) => d.day.slice(0, 7) < month)?.day;
   return (
-    <div className="grid min-w-0 gap-4 lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem] 2xl:grid-cols-[minmax(0,1fr)_24rem]">
+    <div className={cx(
+      'grid min-w-0 gap-4',
+      week && 'lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem] 2xl:grid-cols-[minmax(0,1fr)_24rem]',
+    )}>
       <section
         ref={top}
-        className={cx(panel, 'min-w-0 scroll-mt-32 lg:scroll-mt-20')}
+        tabIndex={-1}
+        className={cx(panel, 'min-w-0', resultTarget)}
         aria-label={week ? '本周院校对照' : '全国招生月历'}
       >
         <div className="flex flex-wrap items-center justify-between gap-2 px-3 py-3 sm:px-4">
@@ -571,9 +600,20 @@ export function MonthView({ date, kind, dots, week, onWeek, onKind, onDate, onOp
             </>
           )}
           <p className="ms-auto">均为北京时间</p>
+          {!week && (
+            <Button
+              variant="ghost"
+              size="xs"
+              className={quietButton}
+              trailingIcon={RiArrowDownLine}
+              onClick={() => scrollToSection(agenda.current)}
+            >
+              查看{shortDay(date)}明细
+            </Button>
+          )}
         </div>
       </section>
-      <aside ref={agenda} aria-label="当天明细" className="relative min-w-0 scroll-mt-32 lg:scroll-mt-20">
+      <aside ref={agenda} aria-label="当天明细" tabIndex={-1} className={cx('relative min-w-0 rounded-3xl', resultTarget)}>
         <Agenda
           week={week}
           key={linked || selected || 'all'}
@@ -587,8 +627,9 @@ export function MonthView({ date, kind, dots, week, onWeek, onKind, onDate, onOp
           onDate={(d) => {
             setChosen(undefined);
             onDate(d);
+            if (!week) requestAnimationFrame(() => scrollToSection(agenda.current));
           }}
-          back={() => top.current?.scrollIntoView({ block: 'start' })}
+          back={() => scrollToSection(top.current)}
         />
       </aside>
     </div>

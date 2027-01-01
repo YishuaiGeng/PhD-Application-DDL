@@ -192,7 +192,7 @@ export function TimeLabel({ d }: { d: Dot }) {
     </div>
   );
 }
-export function Single({ dot, onOpen, needle }: { dot: Dot; onOpen: (d: Dot) => void; needle?: string }) {
+export function Single({ dot, onOpen, needle, wide }: { dot: Dot; onOpen: (d: Dot) => void; needle?: string; wide?: boolean }) {
   const { notices, focus } = useCalendar();
   const sources = notices?.[dot.item.id]?.sources;
   const src = sources?.length === 1 ? sourceURL(sources[0].url) : undefined;
@@ -209,12 +209,13 @@ export function Single({ dot, onOpen, needle }: { dot: Dot; onOpen: (d: Dot) => 
         className={cx(
           titleLink,
           'h-auto justify-between gap-2 bg-transparent p-0 whitespace-normal [&>span]:min-w-0 [&>span]:shrink [&>span]:px-0 [&>svg]:size-4 [&>svg]:text-foreground-icon-tertiary',
+          wide && 'lg:self-start',
         )}
         onClick={() => onOpen(dot)}
       >
         {dot.item.label}
       </Button>
-      <div className="flex items-start justify-between gap-2">
+      <div className={cx('flex items-start justify-between gap-2', wide && 'lg:justify-start')}>
         <Scope d={dot} needle={needle} />
         {src && (
           <a
@@ -249,12 +250,14 @@ export function GroupRows({
   onOpen,
   onUnit,
   expandedInitially = false,
+  wide,
 }: {
   unit: Unit;
   dots: Dot[];
   onOpen: (d: Dot) => void;
   onUnit?: (u: Unit) => void;
   expandedInitially?: boolean;
+  wide?: boolean;
 }) {
   const [expanded, setExpanded] = useState(expandedInitially);
   const [needle, setNeedle] = useState('');
@@ -265,61 +268,63 @@ export function GroupRows({
     : dots.slice(0, 1);
   const counts = group(dots, (d) => d.item.kind);
   return (
-    <div className="flex flex-col gap-2 px-4 py-3">
+    <div className={cx('flex flex-col gap-2 px-4 py-3', wide && 'lg:grid lg:grid-cols-4 lg:items-start lg:gap-x-5')}>
       <Name unit={unit} />
-      {expanded && dots.length > 4 && (
-        <SearchField
-          aria-label={'在' + unit.name + '筛选院系或批次'}
-          className={outlinedField}
-          placeholder="在该校内搜院系、批次"
-          value={needle}
-          onChange={setNeedle}
-        />
-      )}
-      {expanded && dots.length > 4 && (
-        <span role="status" className="text-caption-1-regular text-text-secondary">
-          当前显示 {visible.length} / {dots.length} 项
-        </span>
-      )}
-      {visible.length > 0 && (
-        <div className="divide-y divide-separator-border">
-          {visible.map((d) => (
-            <div className="py-3 first:pt-0 last:pb-0" key={d.id}>
-              <Single dot={d} onOpen={onOpen} needle={needle} />
-            </div>
-          ))}
-        </div>
-      )}
-      {!visible.length && <p className="text-body-2-regular text-text-secondary">没有匹配项，请更换关键词。</p>}
-      {dots.length > 1 && (
-        <div className="flex flex-wrap items-center gap-1">
-          <Button
-            variant="ghost"
-            size="xs"
-            className="h-7 bg-background-secondary-default text-text-primary"
-            aria-expanded={expanded}
-            onClick={() => {
-              setExpanded(!expanded);
-              setNeedle('');
-            }}
-          >
-            {expanded ? '收起' : '展开全部 ' + dots.length + ' 项'}
+      <div className={cx('flex min-w-0 flex-col gap-2', wide && 'lg:col-span-3')}>
+        {expanded && dots.length > 4 && (
+          <SearchField
+            aria-label={'在' + unit.name + '筛选院系或批次'}
+            className={cx(outlinedField, wide && 'lg:max-w-sm')}
+            placeholder="在该校内搜院系、批次"
+            value={needle}
+            onChange={setNeedle}
+          />
+        )}
+        {expanded && dots.length > 4 && (
+          <span role="status" className="text-caption-1-regular text-text-secondary">
+            当前显示 {visible.length} / {dots.length} 项
+          </span>
+        )}
+        {visible.length > 0 && (
+          <div className="divide-y divide-separator-border">
+            {visible.map((d) => (
+              <div className="py-3 first:pt-0 last:pb-0" key={d.id}>
+                <Single dot={d} onOpen={onOpen} needle={needle} wide={wide} />
+              </div>
+            ))}
+          </div>
+        )}
+        {!visible.length && <p className="text-body-2-regular text-text-secondary">没有匹配项，请更换关键词。</p>}
+        {dots.length > 1 && (
+          <div className="flex flex-wrap items-center gap-1">
+            <Button
+              variant="ghost"
+              size="xs"
+              className="h-7 bg-background-secondary-default text-text-primary"
+              aria-expanded={expanded}
+              onClick={() => {
+                setExpanded(!expanded);
+                setNeedle('');
+              }}
+            >
+              {expanded ? '收起' : '展开全部 ' + dots.length + ' 项'}
+            </Button>
+            {!expanded && (
+              <span className="text-caption-1-regular text-text-secondary">
+                {kinds
+                  .filter((k) => counts.has(k))
+                  .map((k) => KIND_LABEL[k][0] + counts.get(k)!.length)
+                  .join(' · ')}
+              </span>
+            )}
+          </div>
+        )}
+        {onUnit && (
+          <Button variant="ghost" size="xs" className={cx(quietButton, 'self-start')} onClick={() => onUnit(unit)}>
+            只看这所学校
           </Button>
-          {!expanded && (
-            <span className="text-caption-1-regular text-text-secondary">
-              {kinds
-                .filter((k) => counts.has(k))
-                .map((k) => KIND_LABEL[k][0] + counts.get(k)!.length)
-                .join(' · ')}
-            </span>
-          )}
-        </div>
-      )}
-      {onUnit && (
-        <Button variant="ghost" size="xs" className={cx(quietButton, 'self-start')} onClick={() => onUnit(unit)}>
-          只看这所学校
-        </Button>
-      )}
+        )}
+      </div>
     </div>
   );
 }
