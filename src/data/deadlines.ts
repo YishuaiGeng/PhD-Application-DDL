@@ -23,6 +23,7 @@ export const dataAddedOn = [
   audit.directoryUpdate.checkedOn,
   audit.registrationBackfill.checkedOn,
   audit.registrationFollowup.checkedOn,
+  audit.registrationCompletionReview.checkedOn,
 ].sort().at(-1)!;
 
 /** “医1 · 参考 14”这类专科榜名次取参考名次 */

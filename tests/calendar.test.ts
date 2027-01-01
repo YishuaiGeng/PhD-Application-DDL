@@ -105,6 +105,17 @@ test('跨日考核列首尾，单日考核只列一项，只有开始的事项�
   assert.equal(toDots({ ...review, label: '拟录取公示', start: undefined })[0].label, '公示结束');
 });
 
+test('外语考试报名出现在考核安排中，保留考试报名节点和招生窗口的区别', () => {
+  const exam = item({
+    kind: 'review',
+    label: '医学博士外语考试报名',
+    start: '2026-12-22T09:00:00+08:00',
+    end: '2027-01-08T23:59:00+08:00',
+  });
+  assert.deepEqual(toDots(exam).map(({ label }) => label), ['考试报名开始', '考试报名截止']);
+  assert.equal(progress([school], [exam], jan)[0].state, 'missing');
+});
+
 test('周对照按学校聚合，关注优先，同校同日的多个事项不算跨天', () => {
   const nodes = [
     item(),

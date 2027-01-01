@@ -90,6 +90,7 @@ export function seasonMonths(year: number, entries: Dot[]) {
 // review 还包含资格审核、名单公示与确认，保留原文语义，不能都写成面试结束。
 function reviewText(label: string, phase: Dot['phase']) {
   const options: [RegExp, string, string, string][] = [
+    [/考试报名/, '考试报名开始', '考试报名截止', '当日考试报名'],
     [/公示/, '公示开始', '公示结束', '当日公示'],
     [/确认/, '确认开始', '确认截止', '当日确认'],
     [/(名单|结果).*(公布|发布)/, '公布开始', '公布时限', '当日公布'],

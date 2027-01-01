@@ -21,6 +21,18 @@
     "windowsAdded": 46,
     "note": "逐条读取用于补录的公开原文。院系批次仅适用于对应院系，预计窗口和有条件开放的后续批次标为暂定。原文快照和检索记录留在本地。"
   },
+  "registrationCompletionReview": {
+    "checkedOn": "2027-01-02",
+    "scope": "全国进度中暂无国内博士报名日期的185所院校和研究院所",
+    "unitsInScope": 185,
+    "unitsReachedByAutomatedCheck": 112,
+    "linksCheckedByAutomatedCheck": 486,
+    "additionalBrowserEntriesChecked": 62,
+    "unitsWithNewDomesticRegistrationDates": 6,
+    "unitsStillMissingDomesticRegistrationDates": 179,
+    "windowsAdded": 34,
+    "note": "复查了研招栏目、学校与院系通知、由官网链接的官方公众号及附件。区分普通报名、院系选拔报名、考核报名和招考意向征集。逐校未决事项与已核实原文留在本地档案。"
+  },
   "directoryUpdate": {
     "checkedOn": "2026-12-31",
     "note": "补充培养单位、部分院所和合作办学高校博士报名记录。未逐校复核。学位授权和历史联培资料不作为当年报名依据。"
