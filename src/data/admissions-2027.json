@@ -271377,9 +271377,9 @@
     },
     "degree-83201": {
       "notice": {
-        "title": "中国运载火箭技术研究院 2027 年博士研究生招生简章（航天科技集团目录第 9 页）",
-        "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=9",
-        "publishedAt": "2026-10-30"
+        "title": "中国运载火箭技术研究院2027年统考博士研究生招生简章",
+        "url": "http://calt.spacechina.com/n487/n2678/n2681/c2651088/content.html",
+        "publishedAt": "2026-12-02"
       },
       "windows": [
         {
@@ -271390,6 +271390,52 @@
             "url": "https://www.spacechina.com/n25/n2014789/n2014819/c4743261/part/4743283.pdf#page=9",
             "publishedAt": "2026-10-30"
           }
+        },
+        {
+          "label": "博士普通招考网上报名",
+          "source": {
+            "title": "中国运载火箭技术研究院2027年统考博士研究生招生简章",
+            "url": "http://calt.spacechina.com/n487/n2678/n2681/c2651088/content.html",
+            "publishedAt": "2026-12-02"
+          },
+          "start": "2026-12-15",
+          "end": "2026-12-28",
+          "note": "网上报名和网上确认均完成后，方可参加初试。"
+        },
+        {
+          "label": "博士普通招考网报材料上传",
+          "kind": "materials",
+          "source": {
+            "title": "中国运载火箭技术研究院2027年统考博士研究生招生简章",
+            "url": "http://calt.spacechina.com/n487/n2678/n2681/c2651088/content.html",
+            "publishedAt": "2026-12-02"
+          },
+          "start": "2026-12-15",
+          "end": "2026-12-28",
+          "note": "统考考生在网报系统提交申请资料。"
+        },
+        {
+          "label": "博士普通招考网上确认",
+          "kind": "review",
+          "source": {
+            "title": "中国运载火箭技术研究院2027年统考博士研究生招生简章",
+            "url": "http://calt.spacechina.com/n487/n2678/n2681/c2651088/content.html",
+            "publishedAt": "2026-12-02"
+          },
+          "start": "2026-12-29",
+          "end": "2026-12-31"
+        },
+        {
+          "label": "博士普通招考初试",
+          "kind": "review",
+          "source": {
+            "title": "中国运载火箭技术研究院2027年统考博士研究生招生简章",
+            "url": "http://calt.spacechina.com/n487/n2678/n2681/c2651088/content.html",
+            "publishedAt": "2026-12-02"
+          },
+          "start": "2027-01-16",
+          "end": "2027-01-17",
+          "note": "具体安排以学校后续考试公告为准。"
         }
       ],
       "departments": []
@@ -273236,6 +273282,49 @@
           "start": "2026-10-21",
           "end": "2026-10-21",
           "note": "符合优选录取条件的考生可免考相应科目。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-92104": {
+      "notice": {
+        "title": "解放军医学院2027年博士研究生招生简章",
+        "url": "http://301graduate.mil.cn/info/1009/3231.htm",
+        "publishedAt": "2026-11-18"
+      },
+      "windows": [
+        {
+          "label": "地方考生申请考核博士网报",
+          "source": {
+            "title": "解放军医学院2027年博士研究生招生简章",
+            "url": "http://301graduate.mil.cn/info/1009/3231.htm",
+            "publishedAt": "2026-11-18"
+          },
+          "start": "2026-12-01",
+          "end": "2026-12-20",
+          "note": "适用解放军医学院2027年地方计划。推免直博、硕博连读另行通知。"
+        },
+        {
+          "label": "申请考核博士网上报名缴费",
+          "kind": "payment",
+          "source": {
+            "title": "解放军医学院2027年博士研究生招生简章",
+            "url": "http://301graduate.mil.cn/info/1009/3231.htm",
+            "publishedAt": "2026-11-18"
+          },
+          "start": "2026-12-01",
+          "end": "2026-12-20"
+        },
+        {
+          "label": "申请考核博士纸质材料寄出、电子材料发送",
+          "kind": "materials",
+          "source": {
+            "title": "解放军医学院2027年博士研究生招生简章",
+            "url": "http://301graduate.mil.cn/info/1009/3231.htm",
+            "publishedAt": "2026-11-18"
+          },
+          "end": "2026-12-31",
+          "note": "按简章要求寄出纸质材料并发送电子版，逾期不予受理。"
         }
       ],
       "departments": []

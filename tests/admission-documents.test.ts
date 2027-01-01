@@ -26,7 +26,9 @@ test('每条培养单位记录都有明确的查阅入口，全国研招网只�
     'degree-82301': 'http://gs.iwhr.com/skyyjsy/index.htm',
     'degree-82305': 'http://www.crsri.cn/Postgradedu/article/14780',
     'degree-82715': 'http://grs.caams.org.cn/',
+    'degree-83201': 'http://calt.spacechina.com/n487/n2678/n2681/index.html',
     'degree-83401': 'http://riped.cnpc.com.cn/yjs/',
+    'degree-92104': 'http://301graduate.mil.cn/zsgz/bszs.htm',
   };
   const profile = /^https:\/\/yz\.chsi\.com\.cn\/sch\/schoolInfo--schId-\d+\.dhtml$/;
   for (const slug of Object.keys(portals.schools)) {
