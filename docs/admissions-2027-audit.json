@@ -14591,5 +14591,55 @@
         "existingInternationalDeadline": "2027-01-03"
       }
     ]
+  },
+  "verifiedFacultyProgrammesAndAdmissionsLinksFollowup": {
+    "checkedOn": "2027-01-02",
+    "unitsWithNewDomesticRegistrationDates": 0,
+    "unitsStillMissingDomesticRegistrationDates": 157,
+    "newCurrentDomesticProgrammeRows": 15,
+    "sources": [
+      {
+        "slug": "cn-314",
+        "urls": [
+          "https://yz.ahnu.edu.cn/info/1003/10266.htm"
+        ]
+      },
+      {
+        "slug": "cn-459",
+        "urls": [
+          "https://maths.henu.edu.cn/info/1051/22010.htm",
+          "https://ercn.henu.edu.cn/info/1023/12077.htm",
+          "https://ercn.henu.edu.cn/__local/F/3C/14/004910BE5A69482FE09BECD7AD7_5500F062_2F57E.pdf"
+        ]
+      },
+      {
+        "slug": "cn-72",
+        "urls": [
+          "https://gjy.ahmu.edu.cn/2026/1130/c6038a207516/page.htm",
+          "https://lxszs.ahmu.edu.cn/2026/1127/c6092a207498/page.htm",
+          "https://lxszs.ahmu.edu.cn/_upload/article/files/53/73/64940a704f45b2913b922949badf/180d1244-b6e3-43f5-a1e1-829fed53e349.xlsx"
+        ]
+      },
+      {
+        "slug": "cn-326",
+        "urls": [
+          "https://yjsb.shcmusic.edu.cn/_upload/article/files/41/52/fb68d89d49b0888e20663bcba9e3/eeee4169-70b1-415a-985b-8a57386c585e.pdf",
+          "https://yjsb.shcmusic.edu.cn/_upload/article/files/8c/c6/2d37a58b4de7bdee8cd05867286e/0787edc8-95c3-484b-a567-d3014e71e668.pdf"
+        ]
+      },
+      {
+        "slug": "cn-268",
+        "urls": [
+          "https://www.swpu.edu.cn/oice/info/1233/4655.htm"
+        ]
+      },
+      {
+        "slug": "cn-386",
+        "urls": [
+          "https://yjsc.jsu.edu.cn/zsgz/bszs/index.htm",
+          "https://yjsc.jsu.edu.cn/zsgz/bszs/25822245e7774e40be5a182a665467a5.htm"
+        ]
+      }
+    ]
   }
 }

@@ -1473,7 +1473,13 @@
     "cn-314": {
       "kind": "column",
       "url": "https://yz.ahnu.edu.cn/bszs/zxdt.htm",
-      "portal": "https://yz.ahnu.edu.cn/"
+      "portal": "https://yz.ahnu.edu.cn/",
+      "related": [
+        {
+          "name": "2027 年本科直博招生专业目录",
+          "url": "https://yz.ahnu.edu.cn/info/1003/10266.htm"
+        }
+      ]
     },
     "cn-3145": {
       "kind": "portal",
@@ -1563,6 +1569,14 @@
         {
           "name": "研究生部",
           "url": "https://yjsb.shcmusic.edu.cn/"
+        },
+        {
+          "name": "国际学生博士招生专业与研究领域（简章附录 1）",
+          "url": "https://yjsb.shcmusic.edu.cn/_upload/article/files/41/52/fb68d89d49b0888e20663bcba9e3/eeee4169-70b1-415a-985b-8a57386c585e.pdf"
+        },
+        {
+          "name": "港澳台博士招生专业与研究领域（简章附录 1）",
+          "url": "https://yjsb.shcmusic.edu.cn/_upload/article/files/8c/c6/2d37a58b4de7bdee8cd05867286e/0787edc8-95c3-484b-a567-d3014e71e668.pdf"
         }
       ]
     },
@@ -1973,7 +1987,18 @@
     },
     "cn-386": {
       "kind": "column",
-      "url": "https://www.jsu.edu.cn/zsjy/yjszs/bszs/index.htm"
+      "url": "https://yjsc.jsu.edu.cn/zsgz/bszs/index.htm",
+      "portal": "https://yjsc.jsu.edu.cn/",
+      "related": [
+        {
+          "name": "学校主页博士招生栏目",
+          "url": "https://www.jsu.edu.cn/zsjy/yjszs/bszs/index.htm"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://yjsc.jsu.edu.cn/zsgz/bszs/25822245e7774e40be5a182a665467a5.htm"
+        }
+      ]
     },
     "cn-387": {
       "kind": "admissions",
@@ -2394,6 +2419,14 @@
         {
           "name": "国际教育学院 · 2027 年高水平研究生奖学金",
           "url": "https://dwhy.henu.edu.cn/info/1254/7188.htm"
+        },
+        {
+          "name": "数学与统计学院本科直博招生方案",
+          "url": "https://maths.henu.edu.cn/info/1051/22010.htm"
+        },
+        {
+          "name": "纳米科学与工程研究院本科直博细则",
+          "url": "https://ercn.henu.edu.cn/info/1023/12077.htm"
         }
       ]
     },
@@ -3293,7 +3326,17 @@
     },
     "cn-72": {
       "kind": "column",
-      "url": "https://yjsxy.ahmu.edu.cn/bszs/"
+      "url": "https://yjsxy.ahmu.edu.cn/bszs/",
+      "related": [
+        {
+          "name": "2027 年国际博士招生专业目录（简章内）",
+          "url": "https://gjy.ahmu.edu.cn/2026/1130/c6038a207516/page.htm"
+        },
+        {
+          "name": "来华留学研究生导师信息与表格",
+          "url": "https://lxszs.ahmu.edu.cn/2026/1127/c6092a207498/page.htm"
+        }
+      ]
     },
     "cn-73": {
       "kind": "column",
