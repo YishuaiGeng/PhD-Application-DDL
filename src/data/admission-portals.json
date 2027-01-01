@@ -2377,7 +2377,17 @@
     "cn-483": {
       "kind": "admissions",
       "url": "https://zhaosheng.lut.edu.cn/",
-      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368588.dhtml"
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368588.dhtml",
+      "related": [
+        {
+          "name": "2027 年首批博士报名通知（官网原链接）",
+          "url": "https://zhaosheng.lut.edu.cn/info/1088/3082.htm"
+        },
+        {
+          "name": "石油化工学院首批硕博连读初审公示",
+          "url": "https://huagong.lut.edu.cn/__local/8/2B/1F/58D504D7397CB7FECA93A6D4A78_612905B0_18F17.pdf"
+        }
+      ]
     },
     "cn-488": {
       "kind": "graduate",
