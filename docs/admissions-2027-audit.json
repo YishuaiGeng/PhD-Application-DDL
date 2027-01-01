@@ -10,6 +10,17 @@
     "calendarItemsAdded": 107,
     "note": "核查官方入口、招生通知和附件。以可核实的当年报名日期入表，院系另行公布或仅公布月份的安排保留为线索。"
   },
+  "registrationFollowup": {
+    "checkedOn": "2027-01-02",
+    "scope": "上一轮后暂无国内博士报名日期的198所院校及研究院所",
+    "unitsInScope": 198,
+    "unitsReachedByAutomatedCheck": 120,
+    "linksCheckedByAutomatedCheck": 630,
+    "unitsWithNewDomesticRegistrationDates": 13,
+    "unitsStillMissingDomesticRegistrationDates": 185,
+    "windowsAdded": 46,
+    "note": "逐条读取用于补录的公开原文。院系批次仅适用于对应院系，预计窗口和有条件开放的后续批次标为暂定。原文快照和检索记录留在本地。"
+  },
   "directoryUpdate": {
     "checkedOn": "2026-12-31",
     "note": "补充培养单位、部分院所和合作办学高校博士报名记录。未逐校复核。学位授权和历史联培资料不作为当年报名依据。"
