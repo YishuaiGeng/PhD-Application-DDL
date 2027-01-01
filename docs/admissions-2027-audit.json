@@ -14418,5 +14418,54 @@
       }
     ],
     "note": "学校国际奖学金公告明确面向非中国籍考生。海南师范大学 A 类按国别机构时限办理；烟台大学一般来华简章的全年安排作为参考。"
+  },
+  "verifiedSpecialDirectDoctoralRouteAndNewSources": {
+    "checkedOn": "2027-01-02",
+    "unitsWithNewDomesticRegistrationDates": 1,
+    "unitsStillMissingDomesticRegistrationDates": 158,
+    "sources": [
+      {
+        "slug": "cn-16410",
+        "deadline": "2027-04-09",
+        "restrictedTo": "广东以色列理工学院和以色列理工学院符合申请条件的理工科本科生",
+        "urls": [
+          "https://www.gtiit.edu.cn/viewNews.aspx?flowNo=7723",
+          "https://www.gtiit.edu.cn/upload/image/20261008/6392706868976518181956202.png",
+          "https://sites.gtiit.edu.cn/research/zh/gs/registration/",
+          "https://sites.gtiit.edu.cn/research/graduate-studies/degree-programs/"
+        ]
+      },
+      {
+        "slug": "cn-16406",
+        "urls": [
+          "https://bernardshen.github.io/openings/",
+          "https://faculty.dukekunshan.edu.cn/faculty-profiles/jiacheng-shen/"
+        ],
+        "note": "新核对 2027 秋季两个机器学习系统博士联培方向，日期待核。"
+      },
+      {
+        "slug": "cn-32",
+        "urls": [
+          "https://msy.imu.edu.cn/info/1072/2467.htm"
+        ],
+        "note": "该院系民族学（030400）拟招 1 名直博，报名日期待核。"
+      },
+      {
+        "slug": "cn-228",
+        "urls": [
+          "https://grs.syau.edu.cn/info/1118/9137.htm"
+        ],
+        "note": "归档当年招生导师资格准备通知。"
+      },
+      {
+        "slug": "cn-165",
+        "urls": [
+          "https://yz.jxust.edu.cn/info/2733/2755.htm",
+          "https://yz.jxust.edu.cn/pdf/2027niantuimianshengzhaoshengzhuanyemulu.pdf"
+        ],
+        "note": "重读官方目录，校验已发布的直博院系与代码。",
+        "verifiedCatalogueRows": 26
+      }
+    ]
   }
 }

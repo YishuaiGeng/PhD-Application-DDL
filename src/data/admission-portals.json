@@ -561,7 +561,13 @@
     },
     "cn-16406": {
       "kind": "graduate",
-      "url": "https://graduate.dukekunshan.edu.cn/"
+      "url": "https://graduate.dukekunshan.edu.cn/",
+      "related": [
+        {
+          "name": "机器学习系统联培导师的校方主页",
+          "url": "https://faculty.dukekunshan.edu.cn/faculty-profiles/jiacheng-shen/"
+        }
+      ]
     },
     "cn-16407": {
       "kind": "graduate",
@@ -585,6 +591,10 @@
         {
           "name": "官方报名日期（含直博项目安排）",
           "url": "https://sites.gtiit.edu.cn/research/gs/registration/"
+        },
+        {
+          "name": "博士培养方式与直博专项资格",
+          "url": "https://sites.gtiit.edu.cn/research/graduate-studies/degree-programs/"
         }
       ]
     },
@@ -897,6 +907,10 @@
         {
           "name": "2027 年推免工作办法及专业表附件（食品学院转发）",
           "url": "https://spxy.syau.edu.cn/info/1127/6615.htm"
+        },
+        {
+          "name": "2027 年招生目录导师资格申报",
+          "url": "https://grs.syau.edu.cn/info/1118/9137.htm"
         }
       ]
     },
@@ -1475,6 +1489,10 @@
         {
           "name": "研究生院",
           "url": "https://gs.imu.edu.cn/"
+        },
+        {
+          "name": "民族学与社会学学院 2027 年推免及直博细则",
+          "url": "https://msy.imu.edu.cn/info/1072/2467.htm"
         }
       ]
     },
