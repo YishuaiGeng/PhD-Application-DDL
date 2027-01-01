@@ -273129,6 +273129,116 @@
         }
       ],
       "departments": []
+    },
+    "degree-92033": {
+      "notice": {
+        "title": "航天工程大学2027年博士研究生“申请-考核”制招生公告",
+        "url": "https://yz.chsi.com.cn/sch/viewBulletin--infoId-3548613265,categoryId-436885,schId-367824,mindex-12.dhtml",
+        "publishedAt": "2026-09-29"
+      },
+      "windows": [
+        {
+          "label": "第一批无军籍地方博士申请考核报名",
+          "source": {
+            "title": "航天工程大学2027年博士研究生“申请-考核”制招生公告",
+            "url": "https://yz.chsi.com.cn/sch/viewBulletin--infoId-3548613265,categoryId-436885,schId-367824,mindex-12.dhtml",
+            "publishedAt": "2026-09-29"
+          },
+          "start": "2026-09-29",
+          "end": "2026-10-20",
+          "note": "适用于符合该公告条件的无军籍地方考生。"
+        },
+        {
+          "label": "第一批博士电子材料发送与纸质材料邮寄",
+          "kind": "materials",
+          "source": {
+            "title": "航天工程大学2027年博士研究生“申请-考核”制招生公告",
+            "url": "https://yz.chsi.com.cn/sch/viewBulletin--infoId-3548613265,categoryId-436885,schId-367824,mindex-12.dhtml",
+            "publishedAt": "2026-09-29"
+          },
+          "end": "2026-10-20",
+          "note": "按通知发送电子版并用EMS寄出纸质材料。"
+        },
+        {
+          "label": "第一批博士网上确认",
+          "kind": "review",
+          "source": {
+            "title": "航天工程大学2027年博士研究生“申请-考核”制招生公告",
+            "url": "https://yz.chsi.com.cn/sch/viewBulletin--infoId-3548613265,categoryId-436885,schId-367824,mindex-12.dhtml",
+            "publishedAt": "2026-09-29"
+          },
+          "start": "2026-10-22",
+          "end": "2026-10-22",
+          "note": "在报名系统核验并确认报名信息。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-92004": {
+      "notice": {
+        "title": "陆军工程大学2027年博士研究生招生章程",
+        "url": "https://yz.chsi.com.cn/sch/viewZszc--infoId-3547009934,categoryId-10462633,schId-368162,mindex-12.dhtml",
+        "publishedAt": "2026-11-19"
+      },
+      "windows": [
+        {
+          "label": "第一批博士网上报名",
+          "source": {
+            "title": "陆军工程大学2027年第一批博士报名通知",
+            "url": "https://yz.chsi.com.cn/sch/viewBulletin--infoId-3547379137,categoryId-465404,schId-368162,mindex-12.dhtml",
+            "publishedAt": "2026-09-28"
+          },
+          "start": "2026-09-29T08:00:00+08:00",
+          "end": "2026-10-20",
+          "note": "适用报考人群和招生专业请通过校方招生章程核对。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-92013": {
+      "notice": {
+        "title": "海军工程大学2027年博士研究生招生简章",
+        "url": "https://mp.weixin.qq.com/s/k77B1kZDNY21utXTF2QzeQ",
+        "publishedAt": "2026-09-01"
+      },
+      "windows": [
+        {
+          "label": "地方考生申请考核博士网报",
+          "source": {
+            "title": "海军工程大学2027年博士研究生招生简章",
+            "url": "https://mp.weixin.qq.com/s/k77B1kZDNY21utXTF2QzeQ",
+            "publishedAt": "2026-09-01"
+          },
+          "start": "2026-09-01",
+          "end": "2026-10-10",
+          "note": "春季或秋季入学以取得硕士学历（学位）的时间为准。"
+        },
+        {
+          "label": "博士报名现场确认",
+          "kind": "review",
+          "source": {
+            "title": "海军工程大学2027年博士研究生招生简章",
+            "url": "https://mp.weixin.qq.com/s/k77B1kZDNY21utXTF2QzeQ",
+            "publishedAt": "2026-09-01"
+          },
+          "start": "2026-10-20",
+          "end": "2026-10-20",
+          "note": "未现场确认则报名无效，简章允许委托他人办理。"
+        },
+        {
+          "label": "博士资格考试",
+          "kind": "review",
+          "source": {
+            "title": "海军工程大学2027年博士研究生招生简章",
+            "url": "https://mp.weixin.qq.com/s/k77B1kZDNY21utXTF2QzeQ",
+            "publishedAt": "2026-09-01"
+          },
+          "start": "2026-10-21",
+          "end": "2026-10-21",
+          "note": "符合优选录取条件的考生可免考相应科目。"
+        }
+      ],
+      "departments": []
     }
   }
 }
