@@ -33,6 +33,14 @@
     "windowsAdded": 34,
     "note": "复查了研招栏目、学校与院系通知、由官网链接的官方公众号及附件。区分普通报名、院系选拔报名、考核报名和招考意向征集。逐校未决事项与已核实原文留在本地档案。"
   },
+  "registrationSourceReview": {
+    "checkedOn": "2027-01-02",
+    "scope": "185所待补单位的后续核查，本轮开始时尚缺179所",
+    "unitsWithNewDomesticRegistrationDates": 4,
+    "unitsStillMissingDomesticRegistrationDates": 175,
+    "windowsAdded": 13,
+    "note": "补查推免栏目、学院工作细则和内嵌附件。新增日期适用于对应直博、预报名或硕博连读批次，未覆盖的招生方式继续核查。"
+  },
   "directoryUpdate": {
     "checkedOn": "2026-12-31",
     "note": "补充培养单位、部分院所和合作办学高校博士报名记录。未逐校复核。学位授权和历史联培资料不作为当年报名依据。"
