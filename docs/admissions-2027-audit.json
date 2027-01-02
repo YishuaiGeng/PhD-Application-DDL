@@ -15364,5 +15364,43 @@
       "https://electric.ncepu.edu.cn/yjsjy/yjszs/e34f2713232e4319b639104014d945d6.htm",
       "https://yjsy.ncepu.edu.cn/docs/2026-11/555ad2f5b4a041908d9086e0fa6e76a5.pdf"
     ]
+  },
+  "januaryCagsDoctorateAndAhmuPhysicianApplications": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "sourceChanges": {
+      "degree-82501": {
+        "registration": [
+          "2026-11-07",
+          "2026-12-07"
+        ],
+        "paperMaterialsReceivedBy": "2026-12-15",
+        "autonomousDepartments": 15,
+        "autonomousProgrammes": 8,
+        "sources": [
+          "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a180479020007a/barId=zs_bss",
+          "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a18053d52c0081/barId=zs_bss",
+          "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5a9ffcd8aa01a066cf2b0100ac/barId=zs_sss",
+          "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5a9ffcd8aa01a066d354ed00b2/barId=zs_sss",
+          "https://edu.cags.ac.cn/#/dky/teacher/barId=szdw_bss/index=1",
+          "https://edu.cags.ac.cn/api/system/file/download/52c9bb5aa13c1cd001a18047328d0079",
+          "https://edu.cags.ac.cn/api/system/file/download/52c9bb5a9ffcd8aa01a066cf250c00ab",
+          "https://edu.cags.ac.cn/api/system/file/download/52c9bb5a9ffcd8aa01a066d3270300b1"
+        ]
+      },
+      "cn-72": {
+        "degreeOnlyRegistration": [
+          "2026-12-17T00:00:00+08:00",
+          "2027-01-10T17:00:00+08:00"
+        ],
+        "separateAcademicRegistrationStillPending": true,
+        "sources": [
+          "https://jxjy.ahmu.edu.cn/engine2/d/59891474/194408/0/74458?p=30985&t=2182227",
+          "https://tdxljy.ahmu.edu.cn/pp/#/same-education-level/apply/declare/333982/index",
+          "https://jxjy.ahmu.edu.cn/engine2/d/59891473/194408/0/74458?isMobile=1&p=30985&t=2182227"
+        ]
+      }
+    }
   }
 }

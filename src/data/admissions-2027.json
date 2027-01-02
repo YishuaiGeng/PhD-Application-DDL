@@ -267801,6 +267801,55 @@
           },
           "kind": "system",
           "note": "国际博士申请须联系导师获取接收函，学校页面提供中英对照的导师信息表。"
+        },
+        {
+          "label": "在职医师同等学力博士学位申请专项网报",
+          "source": {
+            "title": "安徽医科大学同等学力博士学位申请报名系统",
+            "url": "https://tdxljy.ahmu.edu.cn/pp/#/same-education-level/apply/declare/333982/index"
+          },
+          "degree": "professional",
+          "subjects": [
+            "1051"
+          ],
+          "special": true,
+          "start": "2026-12-17T00:00:00+08:00",
+          "end": "2027-01-10T17:00:00+08:00",
+          "note": "仅面向符合简章条件的在职临床医师，申请临床医学博士专业学位。内科学、外科学、骨科学须在 1 月 9 日参加现场确认。"
+        },
+        {
+          "label": "在职医师同等学力博士学位申请专项现场确认（内科、外科、骨科）",
+          "kind": "review",
+          "start": "2027-01-09",
+          "source": {
+            "title": "安徽医科大学2027年在职医师申请临床医学博士专业学位招生简章",
+            "url": "https://jxjy.ahmu.edu.cn/engine2/d/59891474/194408/0/74458?p=30985&t=2182227",
+            "publishedAt": "2026-12-18"
+          },
+          "note": "内科学、外科学、骨科学申请者携材料到梅山路校区继续教育学院楼。"
+        },
+        {
+          "label": "在职医师同等学力博士学位申请专项现场确认（其余专业）",
+          "kind": "review",
+          "start": "2027-01-10",
+          "source": {
+            "title": "安徽医科大学2027年在职医师申请临床医学博士专业学位招生简章",
+            "url": "https://jxjy.ahmu.edu.cn/engine2/d/59891474/194408/0/74458?p=30985&t=2182227",
+            "publishedAt": "2026-12-18"
+          },
+          "note": "其余专业按学校简章办理，地点为梅山路校区继续教育学院楼。"
+        },
+        {
+          "label": "在职医师同等学力博士学位申请专项医学外语考试",
+          "kind": "review",
+          "start": "2027-03-13T08:30:00+08:00",
+          "end": "2027-03-13T11:30:00+08:00",
+          "source": {
+            "title": "安徽医科大学2027年全国医学博士外语统一考试报名通知",
+            "url": "https://jxjy.ahmu.edu.cn/engine2/d/59891473/194408/0/74458?isMobile=1&p=30985&t=2182227",
+            "publishedAt": "2026-12-11"
+          },
+          "note": "2027 级申请者须先经过申请资格审核，外语报考安排另行通知。考试地点见准考证。"
         }
       ],
       "departments": []
@@ -275781,8 +275830,201 @@
       ]
     },
     "degree-82501": {
-      "windows": [],
+      "windows": [
+        {
+          "label": "申请考核博士网上报名",
+          "start": "2026-11-07",
+          "end": "2026-12-07",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生简章",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a180479020007a/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "note": "在研招网选择中国地质科学院（82501）。报名期间还须缴费，并在院内报考服务系统上传电子材料。"
+        },
+        {
+          "label": "申请考核博士电子材料提交",
+          "kind": "materials",
+          "start": "2026-11-07",
+          "end": "2026-12-07",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生简章",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a180479020007a/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "note": "在中国地质科学院研究生报考服务系统上传。"
+        },
+        {
+          "label": "申请考核博士纸质材料寄达",
+          "kind": "materials",
+          "end": "2026-12-15",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生简章",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a180479020007a/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "note": "以研究生院收件日期为准，仅收 EMS。"
+        },
+        {
+          "label": "申请考核博士网上缴费",
+          "kind": "payment",
+          "start": "2026-11-07",
+          "end": "2026-12-07",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生简章",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a180479020007a/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "note": "在研招网缴纳 200 元。"
+        },
+        {
+          "label": "申请考核博士资格审核及综合考核",
+          "kind": "review",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生简章",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a180479020007a/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "note": "资格审核通过后由招生单位组织综合考核，具体场次见各培养单位通知。"
+        },
+        {
+          "label": "本科直博预报名及材料上传",
+          "kind": "system",
+          "start": "2026-09-03",
+          "source": {
+            "title": "中国地质科学院2027年接收推荐免试研究生简章",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5a9ffcd8aa01a066cf2b0100ac/barId=zs_sss",
+            "publishedAt": "2026-09-03"
+          },
+          "note": "地质学及地质资源与地质工程招收学术学位直博生。院内系统预报名从简章发布日起受理，简章未写截止日。"
+        },
+        {
+          "label": "本科直博正式志愿填报系统时间",
+          "kind": "system",
+          "start": "2026-09-21",
+          "end": "2026-10-18",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "note": "院简章写至 10 月 20 日并注明以教育部开放时间为准。本项按研招网公布的 10 月 18 日填报截止。"
+        },
+        {
+          "label": "本科直博复试工作结束",
+          "kind": "review",
+          "end": "2026-09-30",
+          "source": {
+            "title": "中国地质科学院2027年接收推荐免试研究生复试和录取工作办法",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5a9ffcd8aa01a066d354ed00b2/barId=zs_sss",
+            "publishedAt": "2026-09-03"
+          },
+          "note": "工作办法要求 9 月 30 日前完成，考生的场次由各培养单位另行通知。"
+        },
+        {
+          "label": "本科直博复试前资格材料提交",
+          "kind": "materials",
+          "source": {
+            "title": "中国地质科学院2027年接收推荐免试研究生复试和录取工作办法",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5a9ffcd8aa01a066d354ed00b2/barId=zs_sss",
+            "publishedAt": "2026-09-03"
+          },
+          "note": "进入复试后按培养单位要求提交材料，其中包括两份报考学科领域专家推荐信。"
+        },
+        {
+          "label": "北京大学科研经费联合培养报名",
+          "kind": "system",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生简章",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a180479020007a/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "note": "北京大学单独组织联培博士招生及录取，报名按北京大学要求办理。"
+        }
+      ],
       "departments": [
+        {
+          "name": "中国地质科学院院部",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生专业目录",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a18053d52c0081/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "windows": []
+        },
+        {
+          "name": "成都地质调查中心",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生专业目录",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a18053d52c0081/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "windows": []
+        },
+        {
+          "name": "地质研究所",
+          "source": {
+            "title": "中国地质科学院地质研究所招收2027年推荐免试研究生（含直博生）报名通知",
+            "url": "https://mp.weixin.qq.com/s/lzU7yNkBvtpiaauRhsPnBQ",
+            "publishedAt": "2026-09-03"
+          },
+          "windows": [
+            {
+              "label": "地质研究所本科直博申请说明",
+              "kind": "system",
+              "source": {
+                "title": "中国地质科学院地质研究所招收2027年推荐免试研究生（含直博生）报名通知",
+                "url": "https://mp.weixin.qq.com/s/lzU7yNkBvtpiaauRhsPnBQ",
+                "publishedAt": "2026-09-03"
+              },
+              "note": "招收具备推免资格的优秀本科生。直博在推免申请者中选拔，学制五年，具体报名安排请查中国地质科学院研究生院招生通知。"
+            }
+          ]
+        },
+        {
+          "name": "矿产资源研究所",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生专业目录",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a18053d52c0081/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "windows": []
+        },
+        {
+          "name": "武汉地质调查中心",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生专业目录",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a18053d52c0081/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "windows": []
+        },
+        {
+          "name": "广州海洋地质调查局",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生专业目录",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a18053d52c0081/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "windows": []
+        },
+        {
+          "name": "青岛海洋地质研究所",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生专业目录",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a18053d52c0081/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "windows": []
+        },
+        {
+          "name": "地球物理地球化学勘查研究所",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生专业目录",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a18053d52c0081/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "windows": []
+        },
         {
           "name": "地质力学研究所",
           "source": {
@@ -275804,30 +276046,64 @@
           ]
         },
         {
-          "name": "地质研究所",
+          "name": "国家地质实验测试中心",
           "source": {
-            "title": "中国地质科学院地质研究所招收2027年推荐免试研究生（含直博生）报名通知",
-            "url": "https://mp.weixin.qq.com/s/lzU7yNkBvtpiaauRhsPnBQ",
-            "publishedAt": "2026-09-03"
+            "title": "中国地质科学院2027年博士研究生招生专业目录",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a18053d52c0081/barId=zs_bss",
+            "publishedAt": "2026-10-28"
           },
-          "windows": [
-            {
-              "label": "地质研究所本科直博申请说明",
-              "kind": "system",
-              "source": {
-                "title": "中国地质科学院地质研究所招收2027年推荐免试研究生（含直博生）报名通知",
-                "url": "https://mp.weixin.qq.com/s/lzU7yNkBvtpiaauRhsPnBQ",
-                "publishedAt": "2026-09-03"
-              },
-              "note": "招收具备推免资格的优秀本科生。直博在推免申请者中选拔，学制五年，具体报名安排请查中国地质科学院研究生院招生通知。"
-            }
-          ]
+          "windows": []
+        },
+        {
+          "name": "自然资源综合调查指挥中心",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生专业目录",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a18053d52c0081/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "windows": []
+        },
+        {
+          "name": "岩溶地质研究所",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生专业目录",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a18053d52c0081/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "windows": []
+        },
+        {
+          "name": "航空物探遥感中心",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生专业目录",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a18053d52c0081/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "windows": []
+        },
+        {
+          "name": "水文地质环境地质研究所",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生专业目录",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a18053d52c0081/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "windows": []
+        },
+        {
+          "name": "水文地质环境地质调查中心",
+          "source": {
+            "title": "中国地质科学院2027年博士研究生招生专业目录",
+            "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a18053d52c0081/barId=zs_bss",
+            "publishedAt": "2026-10-28"
+          },
+          "windows": []
         }
       ],
       "notice": {
-        "title": "中国地质科学院地质力学研究所招收2027年推荐免试研究生（含直博生）报名通知",
-        "url": "https://www.igm.cgs.gov.cn/yjsjy/zsxx/202609/t20260903_867867.html",
-        "publishedAt": "2026-09-03"
+        "title": "中国地质科学院2027年博士研究生招生简章",
+        "url": "https://edu.cags.ac.cn/#/dky/view/id=52c9bb5aa13c1cd001a180479020007a/barId=zs_bss",
+        "publishedAt": "2026-10-28"
       }
     },
     "cn-92": {
