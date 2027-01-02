@@ -142,9 +142,11 @@ export function formatRange({ start, end, startOnly }: { start?: string; end?: s
   return start ? `${text(formatStart(start))} 开始` : undefined;
 }
 
-/** 日期取自考试资讯类网站的转载，不是院校官网 */
-export const isReposted = (url: string) =>
-  /lingboyan\.com|gaodun\.com|educity\.cn|zhinengdayi\.com|163\.com|clewm\.net|synapse\.zhihuiya\.com/.test(url);
+/** 识别转载招生通知的媒体站点，调用方可传来源 URL 或域名。 */
+export function isReposted(source: string) {
+  const hostname = URL.canParse(source) ? new URL(source).hostname : source;
+  return /(?:^|\.)(?:lingboyan\.com|gaodun\.com|educity\.cn|zhinengdayi\.com|163\.com|clewm\.net|synapse\.zhihuiya\.com|ais\.cn)$/i.test(hostname);
+}
 
 export const onlyReposts = (sources: DeadlineItem['sources']) => sources.every(({ url }) => isReposted(url));
 
