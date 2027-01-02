@@ -356,7 +356,7 @@
     "type": "农林类",
     "category": "university",
     "evidence": "conditional",
-    "introduction": "学校公布的研究生教育概况列有林学一级学科博士学位授权点。尚未核实当年博士招生安排。",
+    "introduction": "校方资料将林学一级学科博士点列在林草学院。2027 级招生安排待核实。",
     "sources": [
       {
         "title": "西藏农牧大学研究生教育概况",
@@ -368,6 +368,13 @@
       {
         "title": "国务院学位委员会 2023 年度审核增列且需要加强建设的博士、硕士学位授予单位及其学位授权点名单",
         "url": "https://www.moe.gov.cn/srcsite/A22/yjss_xwgl/moe_818/202411/W020241107526184070527.pdf#page=1",
+        "disciplines": [
+          "0907"
+        ]
+      },
+      {
+        "title": "西藏农牧大学林草学院 · 研究生教育概况",
+        "url": "https://www.xza.edu.cn/lcxy/rcpy/yjs/gk.htm",
         "disciplines": [
           "0907"
         ]

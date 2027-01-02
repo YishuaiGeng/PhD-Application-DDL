@@ -16246,5 +16246,47 @@
       "publicationIndex": "https://xxgkw.whpu.edu.cn/zdgk1/zsksxx/yjszsjz_zszyml_fslqbf_gy_x_s_hxk_zyzsyjsrs.htm",
       "note": "补挂信息公开网的简章、专业目录和复试办法栏目。当前博士资料仍为上一年度。"
     }
+  },
+  "januaryDoctoralDepartmentsAndPastCooperation": {
+    "checkedOn": "2027-01-02",
+    "note": "本次补录申请资格、博士点所在院系及资料栏目。正式报名日期继续以校方当年公告核验。",
+    "sxau": {
+      "school": "cn-269",
+      "currentProspectus": "https://grs.sxau.edu.cn/info/1079/4812.htm",
+      "registrationIndex": "https://grs.sxau.edu.cn/zsgz/bsszs.htm"
+    },
+    "hrbcm": {
+      "school": "degree-14560",
+      "doctoralMentorPages": [
+        "https://www.hrbcm.edu.cn/info/1024/10617.htm",
+        "https://www.hrbcm.edu.cn/info/1024/10623.htm",
+        "https://www.hrbcm.edu.cn/info/1024/10629.htm"
+      ],
+      "graduateMentorPage": "https://www.hrbcm.edu.cn/info/1024/10624.htm",
+      "note": "管弦系该稿介绍硕士招生方向及研究生师资，未作博导资料引用。"
+    },
+    "ahjzu": {
+      "school": "cn-322",
+      "collegeIndex": "https://www.ahjzu.edu.cn/tmxy/14895/list.htm",
+      "pastProspectus": "https://www.ahjzu.edu.cn/yjsc/_t131/2026/0212/c5263a263848/page.htm"
+    },
+    "xafa": {
+      "school": "cn-382",
+      "publicationIndex": "https://xxgk.xafa.edu.cn/xxgkml/zsksxx/yjszs.htm"
+    },
+    "sdca": {
+      "school": "cn-549",
+      "artSchool": "https://msxy.sdca.edu.cn/mygk/xyjj.htm",
+      "musicSchool": "https://music.sdca.edu.cn/xygk/xyjj.htm",
+      "historicalJointTraining": "https://graduate.sdca.edu.cn/__local/0/D2/E3/581905A5D222317E7D9AE364C9B_0804B550_322EE8.pdf#page=26",
+      "conditionalUnitBackground": "https://www.sdca.edu.cn/info/1032/204951.htm",
+      "note": "2024 年质量报告佐证与曲阜师范大学往年开展联培，未发现本年度专项招生公告。"
+    },
+    "xza": {
+      "school": "degree-10693",
+      "degreeDepartment": "https://www.xza.edu.cn/lcxy/rcpy/yjs/gk.htm",
+      "partnerVisit": "https://news.gxu.edu.cn/info/1002/44075.htm",
+      "note": "广西大学新闻仅确认持续推进联培工作的交流，没有当年报考安排。"
+    }
   }
 }

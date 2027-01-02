@@ -2049,7 +2049,19 @@
     },
     "cn-322": {
       "kind": "column",
-      "url": "https://www.ahjzu.edu.cn/yjsc/12949/list.htm"
+      "url": "https://www.ahjzu.edu.cn/yjsc/12949/list.htm",
+      "departmentPages": [
+        {
+          "name": "土木水利学院 · 硕博招生栏目",
+          "url": "https://www.ahjzu.edu.cn/tmxy/14895/list.htm"
+        }
+      ],
+      "related": [
+        {
+          "name": "2026 年博士招生简章及专业目录（往年参考）",
+          "url": "https://www.ahjzu.edu.cn/yjsc/_t131/2026/0212/c5263a263848/page.htm"
+        }
+      ]
     },
     "cn-323": {
       "kind": "column",
@@ -2601,6 +2613,10 @@
         {
           "name": "2026 年博士招生简章（往年参考）",
           "url": "https://zhshch.xafa.edu.cn/info/1011/4386.htm"
+        },
+        {
+          "name": "信息公开网 · 研究生招生与博士考核公告",
+          "url": "https://xxgk.xafa.edu.cn/xxgkml/zsksxx/yjszs.htm"
         }
       ]
     },
@@ -4128,6 +4144,24 @@
         {
           "name": "研究生处",
           "url": "https://graduate.sdca.edu.cn/"
+        },
+        {
+          "name": "学校说明 · 博士授予单位加强建设",
+          "url": "https://www.sdca.edu.cn/info/1032/204951.htm"
+        },
+        {
+          "name": "与曲阜师范大学联合培养博士（2024 年质量报告）",
+          "url": "https://graduate.sdca.edu.cn/__local/0/D2/E3/581905A5D222317E7D9AE364C9B_0804B550_322EE8.pdf#page=26"
+        }
+      ],
+      "departmentPages": [
+        {
+          "name": "美术学院 · 艺术学与美术、书法博士点",
+          "url": "https://msxy.sdca.edu.cn/mygk/xyjj.htm"
+        },
+        {
+          "name": "音乐学院 · 博士点与院系简介",
+          "url": "https://music.sdca.edu.cn/xygk/xyjj.htm"
         }
       ]
     },
@@ -5173,7 +5207,19 @@
     },
     "degree-10693": {
       "kind": "graduate",
-      "url": "https://www.xza.edu.cn/yjsc/"
+      "url": "https://www.xza.edu.cn/yjsc/",
+      "departmentPages": [
+        {
+          "name": "林草学院 · 林学博士点与培养方向",
+          "url": "https://www.xza.edu.cn/lcxy/rcpy/yjs/gk.htm"
+        }
+      ],
+      "related": [
+        {
+          "name": "广西大学 · 硕博士联培交流（校方新闻）",
+          "url": "https://news.gxu.edu.cn/info/1002/44075.htm"
+        }
+      ]
     },
     "degree-10696": {
       "kind": "admissions",
@@ -5334,6 +5380,24 @@
         {
           "name": "民乐系 · 2027 年博导资料",
           "url": "https://www.hrbcm.edu.cn/info/1024/10628.htm"
+        },
+        {
+          "name": "作曲系 · 2027 年博导资料",
+          "url": "https://www.hrbcm.edu.cn/info/1024/10617.htm"
+        },
+        {
+          "name": "民族声乐系 · 2027 年博导资料",
+          "url": "https://www.hrbcm.edu.cn/info/1024/10623.htm"
+        },
+        {
+          "name": "钢琴系 · 2027 年博导资料",
+          "url": "https://www.hrbcm.edu.cn/info/1024/10629.htm"
+        }
+      ],
+      "departmentPages": [
+        {
+          "name": "声乐歌剧系 · 博士生招生栏目",
+          "url": "https://sygjx.hrbcm.edu.cn/zsjy/bsszs.htm"
         }
       ]
     },
