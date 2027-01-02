@@ -1162,7 +1162,17 @@
     "cn-263": {
       "kind": "column",
       "url": "https://gs.swust.edu.cn/zs/13184/list.htm",
-      "portal": "https://gs.swust.edu.cn/zs/"
+      "portal": "https://gs.swust.edu.cn/zs/",
+      "related": [
+        {
+          "name": "生命科学与农林学院 · 招生通知",
+          "url": "https://life.swust.edu.cn/2106/list.htm"
+        },
+        {
+          "name": "生命科学与农林学院 · 2027 年生物学本科直博细则",
+          "url": "https://life.swust.edu.cn/2026/0920/c2106a243336/page.htm"
+        }
+      ]
     },
     "cn-264": {
       "kind": "column",
@@ -1810,7 +1820,7 @@
           "url": "https://yz.aufe.edu.cn/bszsdt/list.htm"
         },
         {
-          "name": "2027 年应用经济学直博细则（学校原链接）",
+          "name": "2027 年应用经济学直博报名与复试细则",
           "url": "https://yz.aufe.edu.cn/2026/0922/c13916a256094/page.htm"
         }
       ]
@@ -2555,6 +2565,18 @@
         {
           "name": "博士学位授权一级学科",
           "url": "https://yjs.wit.edu.cn/xkjs/bsxwsqyjxk.htm"
+        },
+        {
+          "name": "化学与环境工程学院 · 博士生导师名录",
+          "url": "https://cee.wit.edu.cn/szdw/bssds.htm"
+        },
+        {
+          "name": "化学与环境工程学院 · 博士生导师赵庆彪",
+          "url": "https://cee.wit.edu.cn/info/1502/5173.htm"
+        },
+        {
+          "name": "化学工程与技术 · 2026 年博士选拔方案（往年）",
+          "url": "https://cee.wit.edu.cn/info/1530/11793.htm"
         }
       ]
     },
@@ -2875,6 +2897,14 @@
         {
           "name": "2027 年直博招生专业目录附件",
           "url": "https://grad.qdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1918568246&wbfileid=15311839"
+        },
+        {
+          "name": "物理科学学院 · 2027 年学术及专业博士招生简介",
+          "url": "https://physics.qdu.edu.cn/info/1061/7203.htm"
+        },
+        {
+          "name": "物理科学学院 · 博士生导师李强",
+          "url": "https://physics.qdu.edu.cn/info/1073/2383.htm"
         }
       ]
     },
@@ -3195,7 +3225,17 @@
     "cn-538": {
       "kind": "column",
       "url": "https://www.glmu.edu.cn/yjszs/bszs.htm",
-      "portal": "https://www.glmu.edu.cn/yjszs/index.htm"
+      "portal": "https://www.glmu.edu.cn/yjszs/index.htm",
+      "related": [
+        {
+          "name": "研究生院 · 2027 年博士生导师招生资格审核",
+          "url": "https://www.glmu.edu.cn/yjsxy/info/1247/8910.htm"
+        },
+        {
+          "name": "研究生院 · 内科学博士生导师简介",
+          "url": "https://www.glmu.edu.cn/yjsxy/dsgz/bssdsjj/nkx.htm"
+        }
+      ]
     },
     "cn-54": {
       "kind": "column",

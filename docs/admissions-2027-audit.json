@@ -15067,5 +15067,32 @@
       "2026-10-15"
     ],
     "domesticRegistrationPending": 154
+  },
+  "januaryOfficialApplicationAndDepartmentSources": {
+    "checkedOn": "2027-01-02",
+    "schools": [
+      "cn-335",
+      "cn-263",
+      "cn-499",
+      "cn-434",
+      "cn-538"
+    ],
+    "verifiedDomesticApplication": {
+      "school": "cn-335",
+      "start": "2026-09-21T09:00:00+08:00",
+      "end": "2026-09-25T00:00:00+08:00",
+      "source": "https://yz.aufe.edu.cn/2026/0922/c13916a256094/page.htm"
+    },
+    "verifiedDepartmentReview": {
+      "school": "cn-263",
+      "end": "2026-10-20",
+      "source": "https://life.swust.edu.cn/2026/0920/c2106a243336/page.htm"
+    },
+    "verifiedProgramme": {
+      "school": "cn-499",
+      "code": "085408",
+      "source": "https://physics.qdu.edu.cn/info/1061/7203.htm"
+    },
+    "domesticRegistrationPending": 153
   }
 }
