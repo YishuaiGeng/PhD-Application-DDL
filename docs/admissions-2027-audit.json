@@ -16059,5 +16059,35 @@
     ],
     "domesticAdmissionsColumn": "https://graduate.hrbust.edu.cn/3896/list.htm",
     "note": "两个截止日期均出自 2026 年 12 月 29 日发布的本年度国际招生简章，适用于符合规定的外国籍申请人。学校国内普通招考报名时间仍待公告。"
+  },
+  "januaryHmtExamPointAndSchoolSources": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "gafa": {
+      "school": "cn-304",
+      "schoolProspectus": "https://zs.gzarts.edu.cn/info/1038/4949.htm",
+      "guangzhouExamPoint": "https://www.gatzs.com.cn/gatzsinfo/yzDetailInfo.action?categoryId=858151&infoId=3583684697&schId=858091",
+      "verifiedSteps": ["1 月 19 日 17:00 首次确认截止", "1 月 21 日 17:00 补件截止", "1 月 22 日 17:00 缴费截止", "4 月 10 日 08:45–12:00 初试统考"],
+      "scope": "确认、补件、缴费三项仅适用于选择广州报考点的考生。"
+    },
+    "nua": {
+      "school": "cn-149",
+      "schoolProspectus": "https://grad.nua.edu.cn/2026/1211/c1959a124876/page.htm",
+      "nationalSchedule": "https://www.gatzs.com.cn/z/gatyz/",
+      "verifiedSteps": ["按选定报考点要求确认并缴费", "4 月 1 日至 4 月 10 日下载准考证"]
+    },
+    "imu": {
+      "school": "cn-32",
+      "schoolAnnouncementColumn": "https://iec.imu.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1002",
+      "schoolOriginal": "https://mp.weixin.qq.com/s/_L7vIoJcBv9oUPQ5315joQ",
+      "note": "校方公开栏目列有中英文简章。公众号正文要求验证，申请日期和专业目录待原文核实。"
+    },
+    "qlu": {
+      "school": "cn-547",
+      "departmentColumn": "https://mse.qlu.edu.cn/7963/list.htm",
+      "facultyPage": "https://mse.qlu.edu.cn/2023/1107/c12357a229088/page.htm",
+      "note": "官网核实教师所在学部和职称，现有学部申请考核细则为往年参考。系所报名时间和导师招生资格待 2027 年正式通知。"
+    }
   }
 }
