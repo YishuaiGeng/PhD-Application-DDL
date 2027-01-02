@@ -16089,5 +16089,32 @@
       "facultyPage": "https://mse.qlu.edu.cn/2023/1107/c12357a229088/page.htm",
       "note": "官网核实教师所在学部和职称，现有学部申请考核细则为往年参考。系所报名时间和导师招生资格待 2027 年正式通知。"
     }
+  },
+  "januaryArchivedOfficialSourcesAndEligibility": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "zmu": {
+      "school": "cn-518",
+      "original": "https://grs.zmu.edu.cn/info/1068/7430.htm",
+      "domesticColumn": "https://grs.zmu.edu.cn/qrzzs/bsyjs.htm",
+      "note": "外语考试仅供在培学员报名。学校表示如开展 2027 年在职医师临床医学专博招生，该次外语考试成绩不再作为报考条件，招生章程另行发布。"
+    },
+    "sdsmu": {
+      "school": "degree-10438",
+      "qualificationNotice": "https://yjshb.sdsmu.edu.cn/2026/1011/c895a180818/page.htm",
+      "note": "学校安排各学院在 2027 年 1 月底前按审核结果更新导师简介。该日期属于校内工作安排。"
+    },
+    "hainnu": {
+      "school": "cn-511",
+      "departmentRules": "https://ai.hainnu.edu.cn/2026/0924/c1156a169903/page.htm",
+      "recommendationTemplate": "https://ai.hainnu.edu.cn/_upload/article/files/62/e9/9e5a912b4794803825df14245d13/c36bb840-8fbd-4f35-adf3-1a15c2473da0.doc",
+      "note": "人工智能学院原文明确推荐专家资格及报名前提交材料。该附件适用于本科直博。"
+    },
+    "qdu": {
+      "school": "cn-499",
+      "departmentColumn": "https://physics.qdu.edu.cn/zsxx/bszs.htm",
+      "note": "补挂物理科学学院博士招生栏目，便于核查后续学院通知。"
+    }
   }
 }
