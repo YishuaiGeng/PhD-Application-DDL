@@ -15050,5 +15050,22 @@
       "degree-83401",
       "cn-231"
     ]
+  },
+  "januaryCurrentProgrammeAndFacultyReview": {
+    "checkedOn": "2027-01-02",
+    "schools": [
+      "cn-426",
+      "cn-511",
+      "cn-259",
+      "cn-432"
+    ],
+    "currentDoctoralCatalogueRows": 7,
+    "mentorQualificationDocuments": 5,
+    "additionalInternationalDeadlines": 3,
+    "tentativeReviewDates": [
+      "2026-09-24",
+      "2026-10-15"
+    ],
+    "domesticRegistrationPending": 154
   }
 }
