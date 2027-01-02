@@ -15341,5 +15341,28 @@
         ]
       }
     }
+  },
+  "januaryEpriJointDoctoralAdmission": {
+    "checkedOn": "2027-01-02",
+    "school": "degree-82302",
+    "partnerAdmissionCode": "10054",
+    "independentAdmissionCode": "82302",
+    "verifiedJointRegistration": [
+      "2026-11-20T08:00:00+08:00",
+      "2026-12-10T22:00:00+08:00"
+    ],
+    "verifiedJointMaterialsEnd": "2026-12-11",
+    "partnerDepartment": "电气与电子工程学院",
+    "partnerProgramme": [
+      "080800",
+      "电气工程"
+    ],
+    "independentRegistrationPending": true,
+    "sources": [
+      "https://yjsy.ncepu.edu.cn/zsxx/bszsxx/9eb29e4138614683adcd43881d641353.htm",
+      "https://yjsy.ncepu.edu.cn/zsxx/yjszsjz/8de12fbb1e9c49bcaa84cb6de72ca797.htm",
+      "https://electric.ncepu.edu.cn/yjsjy/yjszs/e34f2713232e4319b639104014d945d6.htm",
+      "https://yjsy.ncepu.edu.cn/docs/2026-11/555ad2f5b4a041908d9086e0fa6e76a5.pdf"
+    ]
   }
 }
