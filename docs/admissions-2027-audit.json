@@ -15818,5 +15818,102 @@
       "https://iso.usst.edu.cn/_upload/article/images/9c/69/9452c49a49f9be5ea0aa610de085/0d96f096-bb68-4d44-b320-f866e6620720.png"
     ],
     "note": "上海理工大学时间取自学校国际交流处 2027/2028 学年的申请时间图；A 类为校方预录取登记。往年工程博士资料均标为参考。"
+  },
+  "januaryImuAndShcmCurrentDoctoralProcedures": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "sourceChanges": {
+      "cn-32": [
+        "https://gs.imu.edu.cn/info/1020/2405.htm",
+        "https://gs.imu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1246019856&wbfileid=9DB5ECBE0144ECEB98F1BB07E8B89477",
+        "https://gs.imu.edu.cn/info/1020/1781.htm"
+      ],
+      "cn-326": [
+        "https://yjsb.shcmusic.edu.cn/_upload/article/files/41/52/fb68d89d49b0888e20663bcba9e3/eeee4169-70b1-415a-985b-8a57386c585e.pdf",
+        "https://yjsb.shcmusic.edu.cn/_upload/article/files/8c/c6/2d37a58b4de7bdee8cd05867286e/0787edc8-95c3-484b-a567-d3014e71e668.pdf"
+      ],
+      "cn-196": [
+        "https://www.scfai.edu.cn/gjjl/lxcm.htm",
+        "https://www.scfai.edu.cn/gjjl/info/1013/2402.htm"
+      ],
+      "cn-222": [
+        "https://www.ustl.edu.cn/hgxy/yjspy/zszt.htm"
+      ]
+    },
+    "confirmedSteps": [
+      {
+        "school": "cn-32",
+        "label": "港澳台博士报名前提交材料并取得学院许可",
+        "kind": "materials",
+        "source": {
+          "title": "内蒙古大学 2027 年面向港澳台地区研究生招生章程",
+          "url": "https://gs.imu.edu.cn/info/1020/2405.htm",
+          "publishedAt": "2026-12-16"
+        },
+        "note": "报名前联系报考学院，按学院要求提交申请材料和推荐信，取得报名许可后再网报。各学院的提交方式见学校公告。"
+      },
+      {
+        "school": "cn-32",
+        "label": "港澳台博士初试准考证下载",
+        "kind": "system",
+        "start": "2027-04-01",
+        "end": "2027-04-10",
+        "source": {
+          "title": "内蒙古大学 2027 年面向港澳台地区研究生招生章程",
+          "url": "https://gs.imu.edu.cn/info/1020/2405.htm",
+          "publishedAt": "2026-12-16"
+        },
+        "note": "通过资格审核的考生登录面向港澳台招生信息网下载、打印准考证。"
+      },
+      {
+        "school": "cn-32",
+        "label": "港澳台博士招生专业目录",
+        "kind": "system",
+        "source": {
+          "title": "内蒙古大学 2027 年港澳台博士招生专业目录（PDF）",
+          "url": "https://gs.imu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1246019856&wbfileid=9DB5ECBE0144ECEB98F1BB07E8B89477",
+          "publishedAt": "2026-12-16"
+        },
+        "note": "目录列出 14 个学科或专业学位类别，包括计算机科学与技术、生物与医药。具体招生学院、研究方向和专业代码见附件。"
+      },
+      {
+        "school": "cn-326",
+        "label": "国际学生博士汉语水平证明提交",
+        "kind": "materials",
+        "source": {
+          "title": "上海音乐学院 2027 年外籍人士博士招生简章（PDF）",
+          "url": "https://yjsb.shcmusic.edu.cn/_upload/article/files/41/52/fb68d89d49b0888e20663bcba9e3/eeee4169-70b1-415a-985b-8a57386c585e.pdf",
+          "publishedAt": "2026-12-10"
+        },
+        "note": "有效的汉语水平考试（HSK）证书或中文授课证明，简章原则上要求在 2027 年 5 月 31 日前提交。"
+      },
+      {
+        "school": "cn-326",
+        "label": "国际学生博士初试和复试预告",
+        "kind": "review",
+        "tentative": true,
+        "source": {
+          "title": "上海音乐学院 2027 年外籍人士博士招生简章（PDF）",
+          "url": "https://yjsb.shcmusic.edu.cn/_upload/article/files/41/52/fb68d89d49b0888e20663bcba9e3/eeee4169-70b1-415a-985b-8a57386c585e.pdf",
+          "publishedAt": "2026-12-10"
+        },
+        "note": "校方拟在 2027 年 3 月中旬进行。初试评议报名材料，复试为线上综合面试，具体时间见后续通知。"
+      },
+      {
+        "school": "cn-326",
+        "label": "港澳台博士英语水平测试和面试预告",
+        "kind": "review",
+        "tentative": true,
+        "source": {
+          "title": "上海音乐学院 2027 年港澳台博士招生简章（PDF）",
+          "url": "https://yjsb.shcmusic.edu.cn/_upload/article/files/8c/c6/2d37a58b4de7bdee8cd05867286e/0787edc8-95c3-484b-a567-d3014e71e668.pdf",
+          "publishedAt": "2026-12-10"
+        },
+        "note": "校方拟在 2027 年 4 月下旬至 5 月上旬进行线上测试和面试，具体时间见考试前发布的安排。"
+      }
+    ],
+    "examRangePrecision": "估计时段按简章原文显示，具体考试日期待学校发布。",
+    "note": "新增港澳台博士招生目录和报考学院许可流程，并补录已核实的国际学生申请材料及考核安排。"
   }
 }
