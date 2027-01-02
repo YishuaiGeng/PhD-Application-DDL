@@ -3,7 +3,7 @@ import '@fontsource-variable/inter/wght.css';
 import '@/styles/app.css';
 import { RiGraduationCapFill } from '@remixicon/react';
 import { HeaderActions } from '@/components/app/header-actions';
-import { dataAddedOn, dataCheckedOn } from '@/data/deadlines';
+import { dataAddedOn } from '@/data/deadlines';
 import { SITE, type NavKey } from '@/data/site';
 import { fixedNow } from '@/lib/clock';
 import { withBase } from '@/lib/url';
@@ -68,10 +68,7 @@ const { title, active, directory = false, description = SITE.tagline, consultati
     <footer class="border-t border-separator-border">
       <div class="page-frame flex flex-wrap justify-between gap-2 py-5 text-body-2-regular text-text-secondary">
         <span>{active === 'deadlines' && '时间均为北京时间 · '}招生信息以各院校官方通知为准</span>
-        <span class="flex flex-wrap gap-x-4 gap-y-1 tabular-nums">
-          <span>数据核验至 {dataCheckedOn}</span>
-          {active === 'deadlines' && <span>{dataAddedOn} 补录部分通知</span>}
-        </span>
+        {active === 'deadlines' && <span class="tabular-nums">{dataAddedOn} 补录部分通知</span>}
       </div>
     </footer>
   </body>
