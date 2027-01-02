@@ -2617,6 +2617,14 @@
         {
           "name": "化学工程与技术 · 2026 年博士选拔方案（往年）",
           "url": "https://cee.wit.edu.cn/info/1530/11793.htm"
+        },
+        {
+          "name": "化学与环境工程学院 · 2027 级博士课题组招收公告",
+          "url": "https://cee.wit.edu.cn/patt/info/1251/2341.htm"
+        },
+        {
+          "name": "磷活化与定向转化团队 · 博士生招生栏目",
+          "url": "https://cee.wit.edu.cn/patt/zszp/bss.htm"
         }
       ]
     },
@@ -2794,6 +2802,10 @@
         {
           "name": "研究生招生服务平台 · 博士考生入口",
           "url": "https://pas.ncwu.edu.cn/"
+        },
+        {
+          "name": "国际教育学院 · 招生相关通知",
+          "url": "https://ncwu.edu.cn/xxtz/gjjyxy.htm"
         }
       ]
     },
@@ -3385,6 +3397,14 @@
         {
           "name": "文学院 · 推免及本科直博细则原件",
           "url": "https://rwxy.nxu.edu.cn/__local/3/21/F8/53F441D11B6E20FDDD272E99083_AC2A6B7C_208CF.pdf"
+        },
+        {
+          "name": "生命与食品学部 · 2027 年生物学、畜牧学博士导师资格公示",
+          "url": "https://smyspxb.nxu.edu.cn/info/1019/2915.htm"
+        },
+        {
+          "name": "2027 年少数民族高层次骨干计划报考说明",
+          "url": "https://graduate.nxu.edu.cn/info/1019/8614.htm"
         }
       ]
     },
@@ -4224,6 +4244,14 @@
         {
           "name": "招生信息网",
           "url": "https://zs.sta.edu.cn/"
+        },
+        {
+          "name": "外国留学生 · 博士招生栏目",
+          "url": "https://iso.sta.edu.cn/45/list.htm"
+        },
+        {
+          "name": "2026 年外国留学生博士招生简章（往年参考）",
+          "url": "https://iso.sta.edu.cn/e8/97/c45a125079/page.htm"
         }
       ]
     },
@@ -4382,7 +4410,17 @@
     },
     "degree-11625": {
       "kind": "admissions",
-      "url": "https://www.cyu.edu.cn/yjsj/"
+      "url": "https://www.cyu.edu.cn/yjsj/",
+      "related": [
+        {
+          "name": "研究生招生简章栏目",
+          "url": "https://www.zytx.org.cn/yjsj/zsjz/"
+        },
+        {
+          "name": "2026 年社会工作博士招生章程（往年参考）",
+          "url": "https://www.cyu.edu.cn/zjtx/zzjg/yjsb/zsxx/zsjz/202511/t20251112_117415.html"
+        }
+      ]
     },
     "degree-11660": {
       "kind": "portal",
@@ -4723,7 +4761,17 @@
     "degree-83801": {
       "kind": "graduate",
       "url": "https://www.morpogs.com/",
-      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367787.dhtml"
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367787.dhtml",
+      "related": [
+        {
+          "name": "研究生院 · 信息公告",
+          "url": "https://www.morpogs.com/layout/organ?pageN=1&dictValue=1&dictCode=118"
+        },
+        {
+          "name": "2027 年博士招生正式章程及专业目录（官网下载附件）",
+          "url": "https://www.morpogs.com/layout/detail?id=a0345807cc7249adae6679018ae07783&dictCode=118"
+        }
+      ]
     },
     "degree-84201": {
       "kind": "column",

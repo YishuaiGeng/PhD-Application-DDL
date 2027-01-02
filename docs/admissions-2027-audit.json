@@ -15222,5 +15222,59 @@
         ]
       }
     }
+  },
+  "januaryRailDoctorateAndDepartmentSources": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 34,
+    "pendingDomesticRegistrationUnits": 151,
+    "sourceChanges": {
+      "degree-83801": {
+        "scope": "正式章程验明国内报名 2026-12-05 至 2027-02-28，材料邮戳 2027-02-28，初试 2027-03-11 至 03-12 暂定，专业目录 9 个培养部门和 6 个专业。",
+        "sources": [
+          "https://www.morpogs.com/layout/organ?pageN=1&dictValue=1&dictCode=118",
+          "https://www.morpogs.com/layout/detail?id=a0345807cc7249adae6679018ae07783&dictCode=118"
+        ]
+      },
+      "cn-434": {
+        "scope": "课题组 2027 年招生意向及按月公布的联系申请期间，校级报名待核。",
+        "sources": [
+          "https://cee.wit.edu.cn/patt/info/1251/2341.htm"
+        ]
+      },
+      "cn-499": {
+        "scope": "学院当年招生专业目录确认口腔医学 105200 为专业博士，同码硕士项目不纳入本条。",
+        "sources": [
+          "https://dent.qdu.edu.cn/info/1054/2146.htm"
+        ]
+      },
+      "cn-544": {
+        "scope": "生命与食品学部的生物学、畜牧学拟推荐博导和骨干计划报考说明，博士报名日期待正式批次。",
+        "sources": [
+          "https://smyspxb.nxu.edu.cn/info/1019/2915.htm",
+          "https://graduate.nxu.edu.cn/info/1019/8614.htm"
+        ]
+      },
+      "degree-11625": {
+        "scope": "招生简章持续公布栏目与上年度社会工作博士简章。",
+        "sources": [
+          "https://www.zytx.org.cn/yjsj/zsjz/",
+          "https://www.cyu.edu.cn/zjtx/zzjg/yjsb/zsxx/zsjz/202511/t20251112_117415.html"
+        ]
+      },
+      "degree-10279": {
+        "scope": "公示栏目及已明确年度的国际博士往年简章。",
+        "sources": [
+          "https://iso.sta.edu.cn/45/list.htm",
+          "https://iso.sta.edu.cn/e8/97/c45a125079/page.htm"
+        ]
+      },
+      "cn-464": {
+        "scope": "国际教育学院后续通知入口。2027 年开设专业确认文件适用于校内学院。",
+        "sources": [
+          "https://ncwu.edu.cn/xxtz/gjjyxy.htm",
+          "https://www.ncwu.edu.cn/info/1084/23448.htm"
+        ]
+      }
+    }
   }
 }
