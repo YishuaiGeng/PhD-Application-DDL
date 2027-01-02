@@ -15580,5 +15580,56 @@
       "url": "https://grszs.syuct.edu.cn/list2.html?source=9"
     },
     "note": "实地核对博士招生栏目、往年简章、专业目录、导师一览或报考通知。历史文件均标注往年参考，2027 年校本部自主报名时间仍待核实。"
+  },
+  "januaryOfficialApplicationRouteReferencesAndSyauScholarship": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "sourceChanges": {
+      "cn-88": [
+        "https://www.cauc.edu.cn/yjsy/info/1123/2403.htm"
+      ],
+      "cn-228": [
+        "https://en.syau.edu.cn/info/1028/1039.htm",
+        "https://en.syau.edu.cn/Admission/Scholarship.htm",
+        "https://thxy.syau.edu.cn/zsjy/bszs.htm"
+      ],
+      "cn-232": [
+        "https://gra.cdut.edu.cn/__local/D/86/30/8EBCC1F48BCA687D97FB8DE3B67_540D94D6_3D57C.pdf",
+        "https://gra.cdut.edu.cn/__local/8/A4/48/2B0FD9DA266166A04D3B2BDCA60_C33CDDDF_41D75.pdf"
+      ],
+      "cn-318": [
+        "https://www.suibe.edu.cn/gjys/2026/0307/c4774a194526/page.htm",
+        "https://www.suibe.edu.cn/_upload/article/files/74/6b/e941777044c8b5c6eda02928cee0/bbe19d91-a33a-4d7f-ac46-1c7c52723e45.pdf"
+      ],
+      "cn-376": [
+        "https://grs.nwupl.edu.cn/qsxx/bsqs/143649.htm",
+        "https://grs.nwupl.edu.cn/qsxx/bsqs/147199.htm"
+      ],
+      "cn-407": [
+        "https://admi.hutb.edu.cn/zkdt/yjszkdt/bszkdt/content_79605",
+        "https://admi.hutb.edu.cn/zkdt/yjszkdt/content_90629",
+        "https://admi.hutb.edu.cn/zkdt/yjszkdt/content_89507"
+      ],
+      "cn-426": [
+        "https://xyw.hrbust.edu.cn/2026/0314/c695a103370/pagem.htm",
+        "https://graduate.hrbust.edu.cn/_upload/article/files/49/15/08e08e034616ab8a5bff8b657408/db736e3a-9d94-4e83-80d8-2beb15d246c8.pdf"
+      ],
+      "degree-10015": [
+        "https://gs.bigc.edu.cn/yjszs/bszs/2026nzs/af55a33035604c6cacb646f3166bda45.htm"
+      ]
+    },
+    "sourceRechecks": {
+      "cn-88": [
+        "https://www.cauc.edu.cn/aqxy/yjs/yjszs.htm"
+      ]
+    },
+    "internationalScholarship": {
+      "school": "cn-228",
+      "source": "https://en.syau.edu.cn/info/1028/1039.htm",
+      "recurringDeadline": "03-01",
+      "confirmedCohortWindow": false
+    },
+    "note": "新增学校以及学院发布的报名参考文件。沈阳农业大学仅在院校页展示常设奖学金说明，2027 级校本部自主招生日期仍待核。"
   }
 }
