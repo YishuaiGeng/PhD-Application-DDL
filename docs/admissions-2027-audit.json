@@ -16116,5 +16116,29 @@
       "departmentColumn": "https://physics.qdu.edu.cn/zsxx/bszs.htm",
       "note": "补挂物理科学学院博士招生栏目，便于核查后续学院通知。"
     }
+  },
+  "januaryCooperativeDoctoralProgrammeRoutes": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "dku": {
+      "school": "cn-16406",
+      "publicRecruitmentLead": "https://www.1point3acres.com/bbs/forum.php?mod=viewthread&tid=1194490",
+      "facultyPage": "https://faculty.dukekunshan.edu.cn/zh-hans/faculty-profiles/paul-weng/",
+      "partnerFacultyPage": "https://en.westlake.edu.cn/faculty/yandong-wen.html",
+      "partnerSchedule": "https://engineering.westlake.edu.cn/Admission/GraduateProgram/",
+      "note": "课题组公开帖子提到 2027 年秋季联培。导师主页可核实身份与招生咨询路径。西湖工学院日程适用于相应学科，未核实此课题组后续批次资格和日期。"
+    },
+    "smbu": {
+      "school": "cn-16409",
+      "officialDoctoralColumn": "https://ru.smbu.edu.cn/Admissions/doctor.htm",
+      "partnerDepartments": ["https://cs.msu.ru/en/node/131", "https://www.econ.msu.ru/students/pg/szmsubit/"],
+      "note": "核实莫斯科大学相关院系的合作培养与查询入口。2027 年简章和招生日期待发布。"
+    },
+    "coalResearchInstitute": {
+      "school": "degree-83301",
+      "coalJointProgrammeProspectus": "https://yz.cumtb.edu.cn/upload/uid1/c/0f/ae/cc8ea9992941a310c3cb3b9155f9d0b0ff2ae0fc.pdf#page=9",
+      "note": "两个矿大官方域名的 PDF 内容一致。第九页注明拟招 10 人、报名由煤科总院负责，未列该专项正式报名日期。"
+    }
   }
 }

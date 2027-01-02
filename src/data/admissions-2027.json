@@ -276916,16 +276916,16 @@
     "degree-83301": {
       "notice": {
         "title": "中国矿业大学（北京）2027 年博士招生章程，第十二节联合培养",
-        "url": "https://yjs.cumtb.edu.cn/2027nianzhongguokuangyedaxuebeijingboshizhaoshengjianzhang11.27.pdf"
+        "url": "https://yz.cumtb.edu.cn/upload/uid1/c/0f/ae/cc8ea9992941a310c3cb3b9155f9d0b0ff2ae0fc.pdf#page=9"
       },
       "windows": [
         {
           "label": "中国矿业大学（北京）联合培养报名",
           "source": {
             "title": "中国矿业大学（北京）2027 年博士招生章程，第十二节联合培养",
-            "url": "https://yjs.cumtb.edu.cn/2027nianzhongguokuangyedaxuebeijingboshizhaoshengjianzhang11.27.pdf"
+            "url": "https://yz.cumtb.edu.cn/upload/uid1/c/0f/ae/cc8ea9992941a310c3cb3b9155f9d0b0ff2ae0fc.pdf#page=9"
           },
-          "note": "2027 级计划联培 10 人，由煤炭科学研究总院发布报名安排、简章和专业目录。当前公开栏目可查到硕士简章及推免办法，博士报名日期待核。"
+          "note": "2027 级计划联培 10 人。中国矿业大学（北京）章程第九页指向煤炭科学研究总院招生系统，报名、当年简章和专业目录由煤科总院发布。博士报名日期待核。"
         },
         {
           "label": "联合培养简章与报名系统",
@@ -277245,6 +277245,30 @@
             "url": "https://dnas.dukekunshan.edu.cn/masters-and-opportunities/phd-opportunity-cognitive-neuroscience-westlake-dku-joint-phd-program/"
           },
           "note": "学部官网介绍在昆山杜克大学开展研究、与西湖大学联合培养的博士机会，申请信息指向西湖大学研招网。当前项目说明未列招生年份或截止日期。"
+        },
+        {
+          "label": "强化学习与人工智能对齐方向联培博士咨询",
+          "kind": "system",
+          "special": true,
+          "source": {
+            "title": "昆山杜克大学翁安林（Paul Weng）课题组招生咨询",
+            "url": "https://weng.fr/"
+          },
+          "note": "公开招募帖列出 2027 年秋季联培机会，导师包括昆山杜克大学翁安林和西湖大学 Yandong Wen。报考时请向导师核实本方向的名额、学科及批次，正式招录按西湖大学的安排进行。"
+        }
+      ],
+      "departments": []
+    },
+    "cn-16409": {
+      "windows": [
+        {
+          "label": "莫斯科大学联合博士培养与申请入口",
+          "kind": "system",
+          "source": {
+            "title": "深圳北理莫斯科大学博士招生栏目（俄文）",
+            "url": "https://ru.smbu.edu.cn/Admissions/doctor.htm"
+          },
+          "note": "往年简章规定博士生注册为莫斯科大学学籍，由莫斯科大学授予博士学位。可通过莫斯科大学计算数学与控制论系、经济系的联合培养栏目核对申请要求。2027 年专业、导师和报名时段以当年简章为准。"
         }
       ],
       "departments": []
