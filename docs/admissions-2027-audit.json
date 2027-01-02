@@ -15980,5 +15980,33 @@
         "https://jxgcxy.lntu.edu.cn/yjspy/zsjy.htm"
       ]
     }
+  },
+  "januaryMnnuAstonAndYmuFacultySources": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "mnnu": {
+      "school": "cn-476",
+      "hmtOriginal": "https://xwgk.mnnu.edu.cn/info/1023/8013.htm",
+      "hmtCatalogueAccess": "正式章程附博士专业目录，下载需要验证码。",
+      "hmtAddedSteps": ["港澳台博士报考资格初审", "港澳台博士初试准考证下载", "港澳台博士复试及材料提交"],
+      "astonSources": [
+        "https://mac.mnnu.edu.cn/info/1009/4081.htm",
+        "https://www.mnnu.edu.cn/info/1411/169591.htm",
+        "https://mac.mnnu.edu.cn/zsjy/zs.htm"
+      ],
+      "astonScope": "学院确认正在推进 2027 年硕博士招生。学校公布食品与营养、国际商务两个自主招生博士专业，学位由英国阿斯顿大学授予。报名日期和当年实际名额待学院简章。"
+    },
+    "ymu": {
+      "school": "cn-345",
+      "domesticProspectusReference": "https://web.ymu.edu.cn/yjsy/info/1201/3941.htm",
+      "departmentSources": [
+        "https://web.ymu.edu.cn/shxy/index/tzgg.htm",
+        "https://web.ymu.edu.cn/ynmzyjy/index.htm",
+        "https://web.ymu.edu.cn/mztj/zsgz.htm",
+        "https://web.ymu.edu.cn/hxyhj/"
+      ],
+      "note": "往年正式章程明确四个博士招生院系及查询入口。2027 年春季汉语进修通知属于非学历项目，尚待核实当年国际博士简章。"
+    }
   }
 }
