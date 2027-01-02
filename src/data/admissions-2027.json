@@ -262528,7 +262528,44 @@
         "title": "兰州理工大学2027年博士研究生招生章程（网易号转载）",
         "url": "https://3g.163.com/dy/article/LDDLD1EC0516ARVT.html"
       },
-      "departments": [],
+      "departments": [
+        {
+          "code": "002",
+          "name": "石油化工学院",
+          "source": {
+            "title": "兰州理工大学石油化工学院 2027 年第一批硕博连读初审公示",
+            "url": "https://huagong.lut.edu.cn/__local/8/2B/1F/58D504D7397CB7FECA93A6D4A78_612905B0_18F17.pdf",
+            "publishedAt": "2026-12-22"
+          },
+          "windows": [
+            {
+              "label": "石油化工学院首批硕博连读材料初审公示",
+              "kind": "review",
+              "source": {
+                "title": "兰州理工大学石油化工学院 2027 年第一批硕博连读初审公示",
+                "url": "https://huagong.lut.edu.cn/__local/8/2B/1F/58D504D7397CB7FECA93A6D4A78_612905B0_18F17.pdf",
+                "publishedAt": "2026-12-22"
+              },
+              "start": "2026-12-22",
+              "end": "2026-12-24",
+              "note": "石油化工学院公布的初审公示期，适用于该学院 2027 级首批硕博连读。",
+              "subjects": [
+                "0817"
+              ]
+            },
+            {
+              "label": "化学工程与技术首批硕博连读报考专业",
+              "kind": "system",
+              "source": {
+                "title": "兰州理工大学石油化工学院 2027 年第一批硕博连读初审公示",
+                "url": "https://huagong.lut.edu.cn/__local/8/2B/1F/58D504D7397CB7FECA93A6D4A78_612905B0_18F17.pdf",
+                "publishedAt": "2026-12-22"
+              },
+              "note": "学院的 2027 级首批初审公示确认化学工程与技术接受硕博连读报考。该公示只覆盖首批学院初审。"
+            }
+          ]
+        }
+      ],
       "windows": [
         {
           "label": "本科直博研招网推免报名及院系选拔",
@@ -262605,18 +262642,6 @@
           "note": "转载列出硕博连读与申请考核的首批研招网报名时段。石油化工学院的官网公示证明首批初审已开展，校级原文的报名日期仍待核实。",
           "start": "2026-12-11",
           "end": "2026-12-22"
-        },
-        {
-          "label": "石油化工学院首批硕博连读材料初审公示",
-          "kind": "review",
-          "source": {
-            "title": "兰州理工大学石油化工学院 2027 年第一批硕博连读初审公示",
-            "url": "https://huagong.lut.edu.cn/__local/8/2B/1F/58D504D7397CB7FECA93A6D4A78_612905B0_18F17.pdf",
-            "publishedAt": "2026-12-22"
-          },
-          "start": "2026-12-22",
-          "end": "2026-12-24",
-          "note": "石油化工学院公布的初审公示期，适用于该学院 2027 级首批硕博连读。"
         }
       ]
     },
