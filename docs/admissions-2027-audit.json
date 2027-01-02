@@ -16208,5 +16208,43 @@
       "officialGuide": "https://yjszs.xzu.edu.cn/info/1007/1651.htm",
       "note": "重新取得校方的简章与部分细则网页，简章和目录 PDF 本次连接失败。网上报名流程仍按现有标记展示。"
     }
+  },
+  "januaryOfficialEligibilityAndApplicationSources": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "jxust": {
+      "school": "cn-165",
+      "source": "https://sie.jxust.edu.cn/sqzn/sbszs.htm",
+      "note": "官网说明国际博士申请材料全年受理。1 月 7 日截止仅适用于国际硕士春季申请。网页列有三个博士项目，授课语言和开学时间请向国际教育学院核实。"
+    },
+    "hubu": {
+      "school": "cn-425",
+      "source": "https://gs.hubu.edu.cn/info/1035/11716.htm",
+      "note": "官网两表按所在学院、招生学院和招生学科列出当年导师资格。首表正文称 48 名，实际可见 47 行，序号缺 38。按原文存档，实际招生名额待当年目录。"
+    },
+    "sut": {
+      "school": "cn-227",
+      "supervisorQualification": "https://yjsxy.sut.edu.cn/info/1361/11041.htm",
+      "csc": "https://iec.sut.edu.cn/xsxg/zgzfjxj.htm",
+      "note": "重新核实国内导师资格审核原文和国际奖学金材料、附件。网上报名结束日期为 2027-02-15，仅适用于高水平研究生奖学金项目。"
+    },
+    "wit": {
+      "school": "cn-434",
+      "officialGroupNotice": "https://cee.wit.edu.cn/patt/info/1251/2341.htm",
+      "otherGroupIndex": "https://mep.wit.edu.cn/ltjsktz/index.htm",
+      "note": "催化与能源材料方向课题组联系期按月公布。原文附三条 2026 级链接。另一课题组主页刊出招生标题，详情返回 404。"
+    },
+    "glut": {
+      "school": "cn-533",
+      "currentQualificationOriginal": "https://yjsy.glut.edu.cn/info/1029/4380.htm",
+      "degreeRegister": "https://yjsy.glut.edu.cn/xkjs/xyxwd.htm",
+      "note": "同一网址的搜索缓存还出现上一年度通知。本轮下载的网页标题、发布日期及正文均已核实为 2027 年导师资格审查。"
+    },
+    "whpu": {
+      "school": "cn-436",
+      "publicationIndex": "https://xxgkw.whpu.edu.cn/zdgk1/zsksxx/yjszsjz_zszyml_fslqbf_gy_x_s_hxk_zyzsyjsrs.htm",
+      "note": "补挂信息公开网的简章、专业目录和复试办法栏目。当前博士资料仍为上一年度。"
+    }
   }
 }
