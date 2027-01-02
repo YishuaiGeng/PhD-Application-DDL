@@ -249181,22 +249181,22 @@
             {
               "label": "直博资格材料提交",
               "source": {
-                "title": "江西理工大学2027年接收推荐免试攻读研究生（含直博生）简章",
-                "url": "https://yz.jxust.edu.cn/info/1013/2756.htm",
-                "publishedAt": "2026-09-17"
+                "title": "江西理工大学稀土学院2027年接收推荐免试攻读研究生（含直博生）简章",
+                "url": "https://xt.jxust.edu.cn/info/1036/1661.htm",
+                "publishedAt": "2026-09-18"
               },
               "kind": "materials",
-              "note": "按接收单位要求提交，两份相关专家推荐意见见简章。"
+              "note": "取得推免资格后在研招网选择稀土学院和直博类型。直博申请须有两位相关领域的专家推荐。"
             },
             {
               "label": "直博招生单位复试",
               "source": {
-                "title": "江西理工大学2027年接收推荐免试攻读研究生（含直博生）简章",
-                "url": "https://yz.jxust.edu.cn/info/1013/2756.htm",
-                "publishedAt": "2026-09-17"
+                "title": "江西理工大学稀土学院2027年接收推荐免试攻读研究生（含直博生）简章",
+                "url": "https://xt.jxust.edu.cn/info/1036/1661.htm",
+                "publishedAt": "2026-09-18"
               },
               "kind": "review",
-              "note": "材料审核、面试及思政考核由招生单位安排，具体日期见单位通知。"
+              "note": "收到复试通知后在研招网确认。学院安排材料审核、面试和思想政治考核，场次按学院通知。"
             },
             {
               "label": "本科直博研招网志愿填报",
@@ -267600,9 +267600,43 @@
             "url": "https://www.kmmc.cn/Pages_320_62152.aspx",
             "publishedAt": "2026-12-17"
           },
-          "start": "2027-01-04",
-          "end": "2027-01-11",
-          "note": "限符合简章条件的港澳台考生。网上确认按所选报考点通知办理。"
+          "start": "2027-01-04T09:00:00+08:00",
+          "end": "2027-01-11T22:00:00+08:00",
+          "note": "限符合简章条件的港澳台考生。网上确认按所选报考点通知办理。 全国网报每日 09:00–22:00 开放。"
+        },
+        {
+          "label": "港澳台博士初试准考证下载",
+          "kind": "system",
+          "source": {
+            "title": "昆明医科大学2027年招收港澳台研究生招生简章",
+            "url": "https://www.kmmc.cn/Pages_320_62152.aspx",
+            "publishedAt": "2026-12-17"
+          },
+          "start": "2027-04-01",
+          "end": "2027-04-10",
+          "note": "在港澳台招生信息网下载。"
+        },
+        {
+          "label": "港澳台博士初试统考",
+          "kind": "review",
+          "source": {
+            "title": "昆明医科大学2027年招收港澳台研究生招生简章",
+            "url": "https://www.kmmc.cn/Pages_320_62152.aspx",
+            "publishedAt": "2026-12-17"
+          },
+          "start": "2027-04-10T08:45:00+08:00",
+          "end": "2027-04-10T12:00:00+08:00",
+          "note": "统考科目为综合能力（一），考点和考试方式按报考点及准考证信息办理。"
+        },
+        {
+          "label": "港澳台博士复试安排",
+          "kind": "review",
+          "source": {
+            "title": "昆明医科大学2027年招收港澳台研究生招生简章",
+            "url": "https://www.kmmc.cn/Pages_320_62152.aspx",
+            "publishedAt": "2026-12-17"
+          },
+          "note": "学校计划于 2027 年 5 月中上旬组织复试，具体场次在研究生院网站另行通知。"
         }
       ],
       "departments": []
@@ -269102,6 +269136,16 @@
           },
           "kind": "review",
           "note": "通过学校初审后参加全国统考。初试安排见港澳台招生信息网，复试时间与地点由学校另行发布。"
+        },
+        {
+          "label": "港澳台博士招生专业目录",
+          "kind": "system",
+          "source": {
+            "title": "广州美术学院2027年面向香港、澳门、台湾地区招收博士学位研究生招生目录",
+            "url": "https://zs.gzarts.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1179354720&wbfileid=E8BE82B843CB8364DEFF5DACC9318083",
+            "publishedAt": "2026-12-09"
+          },
+          "note": "港澳台博士招生设艺术学（130100）、设计学（140300）和美术与书法（135600），目录列出研究方向、导师及初复试科目。"
         }
       ],
       "departments": []
@@ -273533,9 +273577,9 @@
             "url": "https://zb.caa.edu.cn/info/1024/7301.htm",
             "publishedAt": "2026-12-10"
           },
-          "start": "2027-01-04",
-          "end": "2027-01-11",
-          "note": "限符合本简章规定的港澳台考生。"
+          "start": "2027-01-04T09:00:00+08:00",
+          "end": "2027-01-11T22:00:00+08:00",
+          "note": "限符合本简章规定的港澳台考生。 全国网报每日 09:00–22:00 开放。"
         },
         {
           "label": "国际学生博士政府奖学金高校自主招生网上申请",
@@ -275089,9 +275133,9 @@
             "url": "https://yjsb.shcmusic.edu.cn/2026/1210/c121a62965/page.htm",
             "publishedAt": "2026-12-10"
           },
-          "start": "2027-01-04",
-          "end": "2027-01-11",
-          "note": "报名确认和缴费时间按报考点通知。"
+          "start": "2027-01-04T09:00:00+08:00",
+          "end": "2027-01-11T22:00:00+08:00",
+          "note": "报名确认和缴费时间按报考点通知。 全国网报每日 09:00–22:00 开放。"
         },
         {
           "label": "港澳台博士报名材料网上提交",
@@ -275412,16 +275456,16 @@
     "cn-149": {
       "notice": {
         "title": "南京艺术学院2027年招收香港、澳门、台湾地区人士攻读硕士、博士学位研究生简章",
-        "url": "https://www.gatzs.com.cn/yzbm/info/detail.action?id=nkpcmmrz1yxcrfo3&ty=0",
-        "publishedAt": "2026-12-11"
+        "url": "https://grad.nua.edu.cn/2026/1211/c1959a124876/page.htm",
+        "publishedAt": "2026-12-12"
       },
       "windows": [
         {
           "label": "港澳台博士网上报名",
           "source": {
             "title": "南京艺术学院2027年招收香港、澳门、台湾地区人士攻读硕士、博士学位研究生简章",
-            "url": "https://www.gatzs.com.cn/yzbm/info/detail.action?id=nkpcmmrz1yxcrfo3&ty=0",
-            "publishedAt": "2026-12-11"
+            "url": "https://grad.nua.edu.cn/2026/1211/c1959a124876/page.htm",
+            "publishedAt": "2026-12-12"
           },
           "start": "2027-01-04T09:00:00+08:00",
           "end": "2027-01-11T22:00:00+08:00",
@@ -275432,8 +275476,8 @@
           "kind": "review",
           "source": {
             "title": "南京艺术学院2027年招收香港、澳门、台湾地区人士攻读硕士、博士学位研究生简章",
-            "url": "https://www.gatzs.com.cn/yzbm/info/detail.action?id=nkpcmmrz1yxcrfo3&ty=0",
-            "publishedAt": "2026-12-11"
+            "url": "https://grad.nua.edu.cn/2026/1211/c1959a124876/page.htm",
+            "publishedAt": "2026-12-12"
           },
           "start": "2027-04-10T08:45:00+08:00",
           "end": "2027-04-10T12:00:00+08:00",
@@ -275444,8 +275488,8 @@
           "kind": "materials",
           "source": {
             "title": "南京艺术学院2027年招收香港、澳门、台湾地区人士攻读硕士、博士学位研究生简章",
-            "url": "https://www.gatzs.com.cn/yzbm/info/detail.action?id=nkpcmmrz1yxcrfo3&ty=0",
-            "publishedAt": "2026-12-11"
+            "url": "https://grad.nua.edu.cn/2026/1211/c1959a124876/page.htm",
+            "publishedAt": "2026-12-12"
           },
           "end": "2027-04-17",
           "note": "简章要求在 4 月 17 日前按材料清单发送至研究生招生办公室。"

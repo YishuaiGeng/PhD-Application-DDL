@@ -14927,5 +14927,56 @@
         ]
       }
     ]
+  },
+  "verifiedJanuaryHmtApplicationsAndJxustFacultySources": {
+    "checkedOn": "2027-01-02",
+    "unitsWithNewDomesticRegistrationDates": 0,
+    "unitsStillMissingDomesticRegistrationDates": 154,
+    "sources": [
+      {
+        "slug": "cn-149",
+        "urls": [
+          "https://grad.nua.edu.cn/2026/1211/c1959a124876/page.htm",
+          "https://www.gatzs.com.cn/yzbm/info/detail.action?id=nkpcmmrz1yxcrfo3&ty=0",
+          "https://www.gatzs.com.cn/z/gatyz/",
+          "https://grad.nua.edu.cn/_upload/article/files/25/09/9019b7fa4b938f2cbe9e11503f77/7c82dd2c-681c-473a-b0ff-db958a1f0214.doc"
+        ]
+      },
+      {
+        "slug": "cn-304",
+        "urls": [
+          "https://www.gatzs.com.cn/z/gatyz/",
+          "https://zs.gzarts.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1179354720&wbfileid=E8BE82B843CB8364DEFF5DACC9318083",
+          "https://zs.gzarts.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1179354720&wbfileid=2CB1ECBE1C2CE416FC99F2D505042962",
+          "https://zs.gzarts.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1179354720&wbfileid=CE91123033867B7288E7E135ED5383B8"
+        ]
+      },
+      {
+        "slug": "cn-347",
+        "urls": [
+          "https://www.gatzs.com.cn/z/gatyz/",
+          "https://www.kmmc.cn/Pages_320_62152.aspx"
+        ]
+      },
+      {
+        "slug": "cn-259",
+        "urls": [
+          "https://www.gatzs.com.cn/z/gatyz/"
+        ]
+      },
+      {
+        "slug": "cn-326",
+        "urls": [
+          "https://www.gatzs.com.cn/z/gatyz/"
+        ]
+      },
+      {
+        "slug": "cn-165",
+        "urls": [
+          "https://xt.jxust.edu.cn/info/1036/1661.htm",
+          "https://gnlab.jxust.edu.cn/info/1013/1812.htm"
+        ]
+      }
+    ]
   }
 }
