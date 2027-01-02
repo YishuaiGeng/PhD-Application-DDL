@@ -204640,17 +204640,19 @@
             {
               "label": "直博申请材料提交报考学院",
               "source": {
-                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
-                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+                "title": "新能源与材料学院2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/cly/info/1003/21585.htm",
+                "publishedAt": "2026-09-14"
               },
               "kind": "materials",
-              "note": "完成网上报名后提交申请材料，含直博个人陈述和专家推荐信。"
+              "note": "研招网填报志愿后，按学院办法将资料合并为 PDF，发送至学院指定邮箱。直博申请另附个人陈述和两份专家推荐信。"
             },
             {
               "label": "直博招生学院复试",
               "source": {
-                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
-                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+                "title": "新能源与材料学院2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
+                "url": "https://www.swpu.edu.cn/cly/info/1003/21585.htm",
+                "publishedAt": "2026-09-14"
               },
               "kind": "review",
               "note": "学院按通知组织线上或现场复试。"
@@ -204904,17 +204906,19 @@
             {
               "label": "直博申请材料提交报考学院",
               "source": {
-                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
-                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+                "title": "西南石油大学经济管理学院2027年推免及本科直博招生办法",
+                "url": "https://www.swpu.edu.cn/sem/info/1157/32959.htm",
+                "publishedAt": "2026-09-14"
               },
               "kind": "materials",
-              "note": "完成网上报名后提交申请材料，含直博个人陈述和专家推荐信。"
+              "note": "研招网填报志愿后，按学院办法将资料合并为 PDF，发送至学院指定邮箱。直博申请另附个人陈述和两份专家推荐信。"
             },
             {
               "label": "直博招生学院复试",
               "source": {
-                "title": "西南石油大学2027年优秀应届本科毕业生免试攻读研究生（含直博生）招生办法",
-                "url": "https://www.swpu.edu.cn/gs/info/1073/8370.htm"
+                "title": "西南石油大学经济管理学院2027年推免及本科直博招生办法",
+                "url": "https://www.swpu.edu.cn/sem/info/1157/32959.htm",
+                "publishedAt": "2026-09-14"
               },
               "kind": "review",
               "note": "学院按通知组织线上或现场复试。"
@@ -226099,7 +226103,8 @@
     "cn-227": {
       "notice": {
         "title": "沈阳工业大学2027年接收推荐免试研究生工作办法",
-        "url": "https://yjsxy.sut.edu.cn/info/1311/10771.htm"
+        "url": "https://yjsxy.sut.edu.cn/info/1311/10771.htm",
+        "publishedAt": "2026-09-15"
       },
       "windows": [
         {
@@ -248964,6 +248969,19 @@
               },
               "kind": "system",
               "note": "收到学院复试或待录取通知后，须在 24 小时内通过研招网推免服务系统确认。"
+            },
+            {
+              "label": "金融学本科直博招生章程",
+              "kind": "system",
+              "source": {
+                "title": "上海对外经贸大学金融管理学院2027年优秀应届本科生免试直接攻读金融学博士研究生招生章程",
+                "url": "https://www.suibe.edu.cn/_upload/article/files/50/de/98aa9a56493883b79435d64ce285/9ee1f748-e64c-4bba-9138-9b71fb588646.pdf",
+                "publishedAt": "2026-09-21"
+              },
+              "note": "金融学（020204）拟招本科直博生 1 人。收到复试通知后提交报考材料，研修计划不少于 2000 字。",
+              "subjects": [
+                "0202"
+              ]
             }
           ],
           "source": {
@@ -275413,6 +275431,26 @@
               "note": "研究所已发布直博接收通知，具体报名安排和专业目录以中国地质科学院研究生院当年公告为准。"
             }
           ]
+        },
+        {
+          "name": "地质研究所",
+          "source": {
+            "title": "中国地质科学院地质研究所招收2027年推荐免试研究生（含直博生）报名通知",
+            "url": "https://mp.weixin.qq.com/s/lzU7yNkBvtpiaauRhsPnBQ",
+            "publishedAt": "2026-09-03"
+          },
+          "windows": [
+            {
+              "label": "地质研究所本科直博申请说明",
+              "kind": "system",
+              "source": {
+                "title": "中国地质科学院地质研究所招收2027年推荐免试研究生（含直博生）报名通知",
+                "url": "https://mp.weixin.qq.com/s/lzU7yNkBvtpiaauRhsPnBQ",
+                "publishedAt": "2026-09-03"
+              },
+              "note": "招收具备推免资格的优秀本科生。直博在推免申请者中选拔，学制五年，具体报名安排请查中国地质科学院研究生院招生通知。"
+            }
+          ]
         }
       ],
       "notice": {
@@ -276002,6 +276040,105 @@
         "url": "https://english.nufe.edu.cn/info/1017/2249.htm",
         "publishedAt": "2026-12-23"
       },
+      "departments": []
+    },
+    "cn-232": {
+      "notice": {
+        "title": "成都理工大学2027年接收推荐免试攻读研究生（含直博生）工作办法",
+        "url": "https://mp.weixin.qq.com/s/0V_NVZO49_KUrSFEqNrvnw",
+        "publishedAt": "2026-09-15"
+      },
+      "windows": [
+        {
+          "label": "2027 年本科直博接收学科",
+          "kind": "system",
+          "source": {
+            "title": "成都理工大学2027年接收推荐免试攻读研究生（含直博生）工作办法",
+            "url": "https://mp.weixin.qq.com/s/0V_NVZO49_KUrSFEqNrvnw",
+            "publishedAt": "2026-09-15"
+          },
+          "note": "学校公布 9 个本科直博学科，包括数学（070100）、地质学（070900）、地球物理学（070800）、地质资源与地质工程（081800）、土木工程（081400）、石油与天然气工程（082000）、核科学与技术（082700）、环境科学与工程（083000）、管理科学与工程（120100）。培养单位和导师见原文附件 4。",
+          "subjects": [
+            "0701",
+            "0709",
+            "0708",
+            "0818",
+            "0814",
+            "0820",
+            "0827",
+            "0830",
+            "1201"
+          ]
+        },
+        {
+          "label": "2027 年本科直博校级计划",
+          "kind": "system",
+          "source": {
+            "title": "成都理工大学2027年招生章程（含本科直博计划）",
+            "url": "https://yz.chsi.com.cn/zsgs/zsjz/detail.action?schCode=10616&zsgsId=3552371592",
+            "publishedAt": "2026-10-08"
+          },
+          "note": "学校章程公布本科直博计划 73 人，最终接收专业和人数以当年推免服务系统为准。"
+        },
+        {
+          "label": "本科直博研招网志愿填报",
+          "kind": "system",
+          "source": {
+            "title": "研招网2027年推免服务系统说明",
+            "url": "https://yz.chsi.com.cn/tm/"
+          },
+          "start": "2026-09-21T09:00:00+08:00",
+          "end": "2026-10-18",
+          "note": "适用于取得本科院校推免资格的申请人。学院独立的报名和复试时间以学院通知为准。"
+        },
+        {
+          "label": "本科直博申请材料",
+          "kind": "materials",
+          "source": {
+            "title": "成都理工大学2027年接收推荐免试攻读研究生（含直博生）工作办法",
+            "url": "https://mp.weixin.qq.com/s/0V_NVZO49_KUrSFEqNrvnw",
+            "publishedAt": "2026-09-15"
+          },
+          "note": "网报后向学院提交资格材料和两份专家推荐书，其中一份由报考导师填写。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-83221": {
+      "notice": {
+        "title": "中国航天科工集团第二研究院2027年接收推荐免试研究生复试名单",
+        "url": "https://yz.chsi.com.cn/sch/viewBulletin--infoId-3557674148,categoryId-435939,schId-367812,mindex-12.dhtml",
+        "publishedAt": "2026-10-16"
+      },
+      "windows": [
+        {
+          "label": "2027 年本科直博复试公告",
+          "kind": "system",
+          "source": {
+            "title": "中国航天科工集团第二研究院2027年接收推荐免试研究生复试名单",
+            "url": "https://yz.chsi.com.cn/sch/viewBulletin--infoId-3557674148,categoryId-435939,schId-367812,mindex-12.dhtml",
+            "publishedAt": "2026-10-16"
+          },
+          "note": "研究院发布的复试名单中包含控制科学与工程和电子信息两个专业的直博考生。",
+          "subjects": [
+            "0811",
+            "0854"
+          ]
+        },
+        {
+          "label": "2027 年本科直博拟录取公告",
+          "kind": "system",
+          "source": {
+            "title": "中国航天科工集团第二研究院2027年接收推荐免试研究生拟录取名单",
+            "url": "https://yz.chsi.com.cn/sch/viewBulletin--infoId-3559079765,categoryId-435939,schId-367812,mindex-12.dhtml",
+            "publishedAt": "2026-10-19"
+          },
+          "note": "研究院的拟录取公示确认有控制科学与工程直博拟录取记录。",
+          "subjects": [
+            "0811"
+          ]
+        }
+      ],
       "departments": []
     }
   }

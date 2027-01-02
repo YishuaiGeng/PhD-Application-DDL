@@ -14978,5 +14978,55 @@
         ]
       }
     ]
+  },
+  "verifiedDoctoralProgrammesAndInstituteSources": {
+    "checkedOn": "2027-01-02",
+    "unitsWithNewDomesticRegistrationDates": 0,
+    "unitsStillMissingDomesticRegistrationDates": 154,
+    "newProgrammeRows": 20,
+    "newUniversityLevelSubjects": 9,
+    "sources": [
+      {
+        "slug": "cn-227",
+        "urls": [
+          "https://yjsxy.sut.edu.cn/info/1311/10771.htm",
+          "https://yjsxy.sut.edu.cn/info/1311/10811.htm"
+        ]
+      },
+      {
+        "slug": "cn-232",
+        "urls": [
+          "https://mp.weixin.qq.com/s/0V_NVZO49_KUrSFEqNrvnw",
+          "https://yz.chsi.com.cn/zsgs/zsjz/detail.action?schCode=10616&zsgsId=3552371592"
+        ]
+      },
+      {
+        "slug": "degree-83221",
+        "urls": [
+          "https://yz.chsi.com.cn/sch/viewBulletin--infoId-3557674148,categoryId-435939,schId-367812,mindex-12.dhtml",
+          "https://yz.chsi.com.cn/sch/viewBulletin--infoId-3559079765,categoryId-435939,schId-367812,mindex-12.dhtml"
+        ]
+      },
+      {
+        "slug": "degree-82501",
+        "urls": [
+          "https://mp.weixin.qq.com/s/lzU7yNkBvtpiaauRhsPnBQ"
+        ]
+      },
+      {
+        "slug": "cn-318",
+        "urls": [
+          "https://www.suibe.edu.cn/finance/2026/0921/c4217a199789/page.htm",
+          "https://www.suibe.edu.cn/_upload/article/files/50/de/98aa9a56493883b79435d64ce285/9ee1f748-e64c-4bba-9138-9b71fb588646.pdf"
+        ]
+      },
+      {
+        "slug": "cn-268",
+        "urls": [
+          "https://www.swpu.edu.cn/sem/info/1157/32959.htm",
+          "https://www.swpu.edu.cn/cly/info/1003/21585.htm"
+        ]
+      }
+    ]
   }
 }
