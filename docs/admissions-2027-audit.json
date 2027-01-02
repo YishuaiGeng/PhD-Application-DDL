@@ -15947,5 +15947,38 @@
         "note": "定位到学校的招生工作栏目，以及往年国内报考的学校、院系入口。补齐当年港澳台博士的报考专业、推荐信与临床医学、口腔医学专业学位的资格限制。"
       }
     }
+  },
+  "januaryWtuScholarshipAndDomesticDepartmentSources": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "wtuScholarship": {
+      "school": "cn-432",
+      "doctoralProgramme": "纺织科学与工程",
+      "applicationPeriodAsPublished": "2026 年 11 月至 2027 年 2 月",
+      "programmes": ["高水平研究生", "丝绸之路"],
+      "currentNotice": "https://iec.wtu.edu.cn/info/1331/14561.htm",
+      "currentNoticePdf": "https://iec.wtu.edu.cn/__local/F/D6/6D/532CE90CC07D87BB467664246A1_62D7E653_DCCDE.pdf",
+      "previousNotice": "https://iec.wtu.edu.cn/info/1171/7031.htm",
+      "doctoralAgeByVersion": {
+        "2026-10-19": "不超过 40 岁",
+        "2026-12-28": "未满 35 岁"
+      },
+      "note": "校方国际教育学院 12 月发布的嵌入式 PDF 在第 2 页列博士专业，第 3 页列博士年龄要求，第 4 页列申请步骤。具体截止日待学校公告，保留两版的年龄差异。"
+    },
+    "domesticSources": {
+      "cn-432": [
+        "https://gs.wtu.edu.cn/info/1142/4450.htm",
+        "https://gs.wtu.edu.cn/info/1101/11032.htm",
+        "https://te.wtu.edu.cn/info/1052/20271.htm",
+        "https://art.wtu.edu.cn/info/1025/12650.htm"
+      ],
+      "cn-227": ["https://yjsxy.sut.edu.cn/info/1321/9841.htm"],
+      "cn-436": ["https://sg.whpu.edu.cn/"],
+      "cn-786": [
+        "https://yjsy.lntu.edu.cn/info/1131/3998.htm",
+        "https://jxgcxy.lntu.edu.cn/yjspy/zsjy.htm"
+      ]
+    }
   }
 }
