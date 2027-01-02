@@ -837,6 +837,10 @@
         {
           "name": "招生信息网",
           "url": "https://www.scfai.edu.cn/zsb/index.htm"
+        },
+        {
+          "name": "2026 年博士招生章程（往年参考）",
+          "url": "https://www.scfai.edu.cn/zsb/info/1073/4266.htm"
         }
       ]
     },
@@ -1135,6 +1139,18 @@
         {
           "name": "研究生处",
           "url": "https://yjsy.xjufe.edu.cn/"
+        },
+        {
+          "name": "2026 年博士招生工作方案（往年参考）",
+          "url": "https://yjsy.xjufe.edu.cn/zsgz/bsyjs/99446cca9eb24e6cb8737f8d901d7c55.htm"
+        },
+        {
+          "name": "2026 年博士申请考核网报通知（往年参考）",
+          "url": "https://yjsy.xjufe.edu.cn/zsgz/bsyjs/4eb8305dd12f42449e43d83e13927eb1.htm"
+        },
+        {
+          "name": "2026 年博士普通招考网报通知（往年参考）",
+          "url": "https://yjsy.xjufe.edu.cn/zsgz/bsyjs/04a9d5cfc28849e0bfc152eda20b0c86.htm"
         }
       ]
     },
@@ -1243,6 +1259,14 @@
         {
           "name": "2027 年中文授课国际博士简章、专业目录与申请表",
           "url": "https://admission.caa.edu.cn/sqzn/zgmsxy2027ngjxsbsyjs_zwsk_zsjz.htm"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://zb.caa.edu.cn/info/1024/6951.htm"
+        },
+        {
+          "name": "2026 年博士培养方向目录（往年参考）",
+          "url": "https://grs.caa.edu.cn/info/1048/14901.htm"
         }
       ]
     },
@@ -2391,6 +2415,10 @@
         {
           "name": "博士招生最新动态",
           "url": "https://zhshch.xafa.edu.cn/bsyjszs1/zxdt.htm"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://zhshch.xafa.edu.cn/info/1011/4386.htm"
         }
       ]
     },
@@ -2710,7 +2738,25 @@
     },
     "cn-427": {
       "kind": "column",
-      "url": "https://yanjiu.byau.edu.cn/1416/list.htm"
+      "url": "https://yanjiu.byau.edu.cn/1416/list.htm",
+      "related": [
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://yanjiu.byau.edu.cn/2026/0108/c1416a143788/page.htm"
+        },
+        {
+          "name": "2026 年博士申请考核报名通知（第一批，往年参考）",
+          "url": "https://yanjiu.byau.edu.cn/2026/0108/c1416a143798/page.htm"
+        },
+        {
+          "name": "2026 年博士申请考核报名通知（第二批，往年参考）",
+          "url": "https://yanjiu.byau.edu.cn/2026/0520/c1416a149413/page.htm"
+        },
+        {
+          "name": "2026 年博士申请考核报名通知（第三批，往年参考）",
+          "url": "https://yanjiu.byau.edu.cn/2026/0610/c1416a150102/page.htm"
+        }
+      ]
     },
     "cn-428": {
       "kind": "column",
@@ -3086,7 +3132,17 @@
     "cn-480": {
       "kind": "column",
       "url": "https://www.xbmu.edu.cn/yz/bszs/tzgg.htm",
-      "portal": "https://www.xbmu.edu.cn/yz/"
+      "portal": "https://www.xbmu.edu.cn/yz/",
+      "related": [
+        {
+          "name": "博士招生简章与专业目录栏目",
+          "url": "https://www.xbmu.edu.cn/yz/bszs/zsjzyzyml.htm"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://www.xbmu.edu.cn/yz/info/1461/3661.htm"
+        }
+      ]
     },
     "cn-483": {
       "kind": "admissions",
@@ -3170,7 +3226,13 @@
     "cn-495": {
       "kind": "graduate",
       "url": "https://yjsy.nwnu.edu.cn/",
-      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368593.dhtml"
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368593.dhtml",
+      "related": [
+        {
+          "name": "教育科学学院 · 2026 年教育博士选拔实施细则（往年参考）",
+          "url": "https://jykxxy.nwnu.edu.cn/_upload/article/files/0e/51/73ae8fbd4065b376b9bcac1e417f/61917c70-7f4c-47e9-841d-eeae4c413c38.pdf"
+        }
+      ]
     },
     "cn-498": {
       "kind": "column",
@@ -3808,7 +3870,13 @@
     },
     "cn-564": {
       "kind": "portal",
-      "url": "https://yz.cafa.edu.cn/"
+      "url": "https://yz.cafa.edu.cn/",
+      "related": [
+        {
+          "name": "2026 年博士招生简章及专业目录（往年参考）",
+          "url": "https://www.cafa.edu.cn/st/2026/80633479.htm"
+        }
+      ]
     },
     "cn-565": {
       "kind": "admissions",
@@ -4596,6 +4664,22 @@
         {
           "name": "2026 年外国留学生博士招生简章（往年参考）",
           "url": "https://iso.sta.edu.cn/e8/97/c45a125079/page.htm"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://zs.sta.edu.cn/e8/94/c4460a125076/page.htm"
+        },
+        {
+          "name": "2026 年博士网上报名公告（往年参考）",
+          "url": "https://zs.sta.edu.cn/e8/9c/c4460a125084/page.htm"
+        },
+        {
+          "name": "2026 年普通招考学术学位博士专业目录（往年参考）",
+          "url": "https://xxgk.sta.edu.cn/_upload/article/files/46/6d/6c68c607413d92f58356d3df7a11/0386d2e2-6ee4-46ea-b77b-d5382220051e.pdf"
+        },
+        {
+          "name": "2026 年申请考核专业学位博士专业目录（往年参考）",
+          "url": "https://xxgk.sta.edu.cn/_upload/article/files/46/6d/6c68c607413d92f58356d3df7a11/9d4e6c39-4f0b-4859-9107-5639546cd9ce.pdf"
         }
       ]
     },

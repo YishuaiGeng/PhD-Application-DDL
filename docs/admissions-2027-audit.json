@@ -15688,5 +15688,50 @@
       "previous": "https://www.cyu.edu.cn/yjsj/"
     },
     "note": "核对校级招生栏目、2026 级简章、部分学校补报名及学院办法，往年文件明确标注。未据往年发布或报名日期推定 2027 级截止日。"
+  },
+  "januaryArtsAndApplicationBatchReferenceSources": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "sourceChanges": {
+      "cn-196": [
+        "https://www.scfai.edu.cn/zsb/info/1073/4266.htm"
+      ],
+      "cn-237": [
+        "https://yjsy.xjufe.edu.cn/zsgz/bsyjs/99446cca9eb24e6cb8737f8d901d7c55.htm",
+        "https://yjsy.xjufe.edu.cn/zsgz/bsyjs/4eb8305dd12f42449e43d83e13927eb1.htm",
+        "https://yjsy.xjufe.edu.cn/zsgz/bsyjs/04a9d5cfc28849e0bfc152eda20b0c86.htm"
+      ],
+      "cn-259": [
+        "https://zb.caa.edu.cn/info/1024/6951.htm",
+        "https://grs.caa.edu.cn/info/1048/14901.htm"
+      ],
+      "cn-382": [
+        "https://zhshch.xafa.edu.cn/info/1011/4386.htm"
+      ],
+      "cn-427": [
+        "https://yanjiu.byau.edu.cn/2026/0108/c1416a143788/page.htm",
+        "https://yanjiu.byau.edu.cn/2026/0108/c1416a143798/page.htm",
+        "https://yanjiu.byau.edu.cn/2026/0520/c1416a149413/page.htm",
+        "https://yanjiu.byau.edu.cn/2026/0610/c1416a150102/page.htm"
+      ],
+      "cn-480": [
+        "https://www.xbmu.edu.cn/yz/bszs/zsjzyzyml.htm",
+        "https://www.xbmu.edu.cn/yz/info/1461/3661.htm"
+      ],
+      "cn-495": [
+        "https://jykxxy.nwnu.edu.cn/_upload/article/files/0e/51/73ae8fbd4065b376b9bcac1e417f/61917c70-7f4c-47e9-841d-eeae4c413c38.pdf"
+      ],
+      "cn-564": [
+        "https://www.cafa.edu.cn/st/2026/80633479.htm"
+      ],
+      "degree-10279": [
+        "https://zs.sta.edu.cn/e8/94/c4460a125076/page.htm",
+        "https://zs.sta.edu.cn/e8/9c/c4460a125084/page.htm",
+        "https://xxgk.sta.edu.cn/_upload/article/files/46/6d/6c68c607413d92f58356d3df7a11/0386d2e2-6ee4-46ea-b77b-d5382220051e.pdf",
+        "https://xxgk.sta.edu.cn/_upload/article/files/46/6d/6c68c607413d92f58356d3df7a11/9d4e6c39-4f0b-4859-9107-5639546cd9ce.pdf"
+      ]
+    },
+    "note": "院校版面补充往年博士艺术专业目录、分批报名和申请考核实施细则。2027 级自主报名时间仍待原文核验。"
   }
 }
