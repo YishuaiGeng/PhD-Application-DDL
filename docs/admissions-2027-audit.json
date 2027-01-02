@@ -15276,5 +15276,70 @@
         ]
       }
     }
+  },
+  "januaryAttributedPetroleumAndVerifiedSourceRoutes": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 34,
+    "pendingDomesticRegistrationUnits": 151,
+    "newlyDatedReposts": [
+      "degree-83401"
+    ],
+    "sourceChanges": {
+      "degree-83401": {
+        "scope": "两份转载交叉核对普通招考、硕博连读、初试材料和笔试日期。原文仍待核验。",
+        "sources": [
+          "http://riped.cnpc.com.cn/yjs/bzsxx/202610/e8c5f6a4d9664e19962325039ec0555c.shtml",
+          "https://www.educity.cn/kbyy/5544527.html",
+          "https://www.gaodun.com/shenbo/1803200.html"
+        ]
+      },
+      "degree-83301": {
+        "scope": "公开招生系统为联培报名入口。核对推免办法附件仅适用于硕士，博士联培时间待核。",
+        "sources": [
+          "http://125.34.90.207:8088/#/",
+          "http://125.34.90.207:8088/#/articleDetail/113"
+        ]
+      },
+      "cn-167": {
+        "scope": "校级博士招生及报名栏目可访问，最新校级公告为 2026 年，内部保留页面。",
+        "sources": [
+          "http://yjszs.jsnu.edu.cn/8972/list.htm",
+          "http://yjszs.jsnu.edu.cn/8974/list.htm"
+        ]
+      },
+      "cn-491": {
+        "scope": "核对招生原文链接及适用年度。",
+        "sources": [
+          "https://yjszsw.qau.edu.cn/content/bszs/45899bbf63fb4fb69398fcea3ccff563"
+        ]
+      },
+      "degree-10438": {
+        "scope": "核对招生原文链接及适用年度。",
+        "sources": [
+          "https://yjshb.sdsmu.edu.cn/yjszsxxw/bszsjz/list.htm",
+          "https://yjshb.sdsmu.edu.cn/yjszsxxw/2026/0204/c9449a162186/page.htm"
+        ]
+      },
+      "degree-83000": {
+        "scope": "核对招生原文链接及适用年度。",
+        "sources": [
+          "https://www.yjsy.cetc.com.cn/dkdx/yjsjypy/2119564/index.html"
+        ]
+      },
+      "cn-567": {
+        "scope": "核对招生原文链接及适用年度。",
+        "sources": [
+          "https://yjs.bift.edu.cn/zsgz/zsjz/97c1391bccf04de3b3699ee750479082.htm",
+          "https://yjs.bift.edu.cn/zsgz/zsjz/41bc3775befe4d1c91a6abe0151b9109.htm"
+        ]
+      },
+      "cn-354": {
+        "scope": "核对招生原文链接及适用年度。",
+        "sources": [
+          "https://sygc.xsyu.edu.cn/info/1071/2551.htm",
+          "https://jxgcxy.xsyu.edu.cn/info/1040/5234.htm"
+        ]
+      }
+    }
   }
 }

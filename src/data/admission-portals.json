@@ -2006,6 +2006,14 @@
         {
           "name": "地球科学与工程学院 · 2027 年本科直博细则",
           "url": "https://zygc.xsyu.edu.cn/info/1004/3703.htm"
+        },
+        {
+          "name": "石油工程学院 · 2027 年本科直博细则",
+          "url": "https://sygc.xsyu.edu.cn/info/1071/2551.htm"
+        },
+        {
+          "name": "机械工程学院 · 2027 年本科直博细则",
+          "url": "https://jxgcxy.xsyu.edu.cn/info/1040/5234.htm"
         }
       ]
     },
@@ -2925,7 +2933,13 @@
     "cn-491": {
       "kind": "column",
       "url": "https://yjszsw.qau.edu.cn/channel/bszs",
-      "portal": "https://yjszsw.qau.edu.cn/"
+      "portal": "https://yjszsw.qau.edu.cn/",
+      "related": [
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://yjszsw.qau.edu.cn/content/bszs/45899bbf63fb4fb69398fcea3ccff563"
+        }
+      ]
     },
     "cn-492": {
       "kind": "column",
@@ -3548,7 +3562,17 @@
     },
     "cn-567": {
       "kind": "admissions",
-      "url": "https://yjs.bift.edu.cn/zsgz/zsxx/index.htm"
+      "url": "https://yjs.bift.edu.cn/zsgz/zsjz/index.htm",
+      "related": [
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://yjs.bift.edu.cn/zsgz/zsjz/97c1391bccf04de3b3699ee750479082.htm"
+        },
+        {
+          "name": "2026 年博士招生专业目录（往年参考）",
+          "url": "https://yjs.bift.edu.cn/zsgz/zsjz/41bc3775befe4d1c91a6abe0151b9109.htm"
+        }
+      ]
     },
     "cn-569": {
       "kind": "graduate",
@@ -4316,8 +4340,12 @@
       "portal": "https://yjshb.sdsmu.edu.cn/yjszsxxw/",
       "related": [
         {
-          "name": "博士招生章程",
-          "url": "https://yjshb.sdsmu.edu.cn/yjszsxxw/zsjz/list.htm"
+          "name": "博士招生章程栏目",
+          "url": "https://yjshb.sdsmu.edu.cn/yjszsxxw/bszsjz/list.htm"
+        },
+        {
+          "name": "2026 年博士招生章程（往年参考）",
+          "url": "https://yjshb.sdsmu.edu.cn/yjszsxxw/2026/0204/c9449a162186/page.htm"
         }
       ]
     },
@@ -4638,7 +4666,13 @@
     "degree-83000": {
       "kind": "graduate",
       "url": "https://www.yjsy.cetc.com.cn/dkdx/yjsjypy/index.html",
-      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-683178.dhtml"
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-683178.dhtml",
+      "related": [
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://www.yjsy.cetc.com.cn/dkdx/yjsjypy/2119564/index.html"
+        }
+      ]
     },
     "degree-83001": {
       "kind": "platform",
@@ -4756,7 +4790,13 @@
     "degree-83401": {
       "kind": "graduate",
       "url": "http://riped.cnpc.com.cn/yjs/",
-      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367781.dhtml"
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-367781.dhtml",
+      "related": [
+        {
+          "name": "2027 年博士招生章程（高顿转载）",
+          "url": "https://www.gaodun.com/shenbo/1803200.html"
+        }
+      ]
     },
     "degree-83801": {
       "kind": "graduate",
