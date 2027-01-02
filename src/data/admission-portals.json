@@ -493,6 +493,10 @@
         {
           "name": "研究生院",
           "url": "https://gs.cczu.edu.cn/main.htm"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://gs.cczu.edu.cn/2026/0128/c1799a409484/page.htm"
         }
       ]
     },
@@ -686,6 +690,14 @@
         {
           "name": "赣南实验室发布的 2027 年推免及本科直博简章",
           "url": "https://gnlab.jxust.edu.cn/info/1013/1812.htm"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://yz.jxust.edu.cn/info/1012/2685.htm"
+        },
+        {
+          "name": "博士招生简章栏目",
+          "url": "https://yz.jxust.edu.cn/index/zsjz/bszsjz.htm"
         }
       ]
     },
@@ -1539,6 +1551,14 @@
         {
           "name": "2027 年推免及本科直博正式简章",
           "url": "https://grs.gdou.edu.cn/info/1029/8232.htm"
+        },
+        {
+          "name": "2026 年全日制博士招生简章（往年参考）",
+          "url": "https://grs.gdou.edu.cn/info/1028/7682.htm"
+        },
+        {
+          "name": "2026 年博士招生考试和录取工作方案（往年参考）",
+          "url": "https://grs.gdou.edu.cn/info/1028/8001.htm"
         }
       ]
     },
@@ -1670,6 +1690,10 @@
         {
           "name": "智能科技学院直博细则",
           "url": "https://saist.usst.edu.cn/2026/0921/c16114a370913/page.htm"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://yz.usst.edu.cn/2025/1229/c3355a354747/page.htm"
         }
       ]
     },
@@ -2811,6 +2835,10 @@
         {
           "name": "博士招生通知",
           "url": "https://yjs.whpu.edu.cn/yjszs/bszsxx.htm"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://yjs.whpu.edu.cn/info/1104/4977.htm"
         }
       ]
     },
@@ -3022,6 +3050,10 @@
         {
           "name": "研究生工作部",
           "url": "https://www1.xzmu.edu.cn/yjsc/index"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://www1.xzmu.edu.cn/yjsc/getcontent?id=106607&url=show"
         }
       ]
     },
@@ -3040,6 +3072,10 @@
         {
           "name": "研究生院",
           "url": "https://yjsy.mnnu.edu.cn/"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://yjsy.mnnu.edu.cn/info/1071/4765.htm"
         }
       ]
     },
@@ -3185,6 +3221,14 @@
         {
           "name": "口腔医学院 · 博士生导师",
           "url": "https://dent.qdu.edu.cn/szdw1/bssds.htm"
+        },
+        {
+          "name": "2026 年全日制博士招生章程（往年参考）",
+          "url": "https://grad.qdu.edu.cn/info/1127/4430.htm"
+        },
+        {
+          "name": "2026 年各学院全日制博士招生实施办法（往年参考）",
+          "url": "https://grad.qdu.edu.cn/info/1127/4429.htm"
         }
       ]
     },
@@ -3521,6 +3565,10 @@
         {
           "name": "研究生院",
           "url": "https://yjsy.glut.edu.cn/index.htm"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://yjsy.glut.edu.cn/info/1018/4452.htm"
         }
       ]
     },
@@ -3623,6 +3671,18 @@
         {
           "name": "2027 年少数民族高层次骨干计划报考说明",
           "url": "https://graduate.nxu.edu.cn/info/1019/8614.htm"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://graduate.nxu.edu.cn/info/1082/8525.htm"
+        },
+        {
+          "name": "2026 年博士招生简章（第二批，往年参考）",
+          "url": "https://graduate.nxu.edu.cn/info/1082/8557.htm"
+        },
+        {
+          "name": "2026 年博士招生简章（第三批，往年参考）",
+          "url": "https://graduate.nxu.edu.cn/info/1082/8573.htm"
         }
       ]
     },
@@ -4553,7 +4613,17 @@
     "degree-10351": {
       "kind": "column",
       "url": "https://yjsb.wzu.edu.cn/zsw/bszsdt.htm",
-      "portal": "https://yjsb.wzu.edu.cn/zsw/"
+      "portal": "https://yjsb.wzu.edu.cn/zsw/",
+      "related": [
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://yjsb.wzu.edu.cn/info/1188/10732.htm"
+        },
+        {
+          "name": "2026 年博士补报名公告（往年参考）",
+          "url": "https://yjsb.wzu.edu.cn/info/1188/11142.htm"
+        }
+      ]
     },
     "degree-10356": {
       "kind": "portal",
@@ -4722,15 +4792,19 @@
     },
     "degree-11625": {
       "kind": "admissions",
-      "url": "https://www.cyu.edu.cn/yjsj/",
+      "url": "https://www.zytx.org.cn/yjsj/zsjz/",
       "related": [
         {
-          "name": "研究生招生简章栏目",
-          "url": "https://www.zytx.org.cn/yjsj/zsjz/"
+          "name": "研究生部",
+          "url": "https://www.cyu.edu.cn/yjsj/"
         },
         {
-          "name": "2026 年社会工作博士招生章程（往年参考）",
-          "url": "https://www.cyu.edu.cn/zjtx/zzjg/yjsb/zsxx/zsjz/202511/t20251112_117415.html"
+          "name": "2026 年社会工作博士招生简章（往年参考）",
+          "url": "https://www.zytx.org.cn/zjtx/zzjg/yjsb/zsxx/zsjz/202511/t20251112_117415.html"
+        },
+        {
+          "name": "2025 年社会工作博士招生简章（往年参考）",
+          "url": "https://www.zytx.org.cn/zjtx/zzjg/yjsb/zsxx/zsjz/202501/t20250118_116837.html"
         }
       ]
     },

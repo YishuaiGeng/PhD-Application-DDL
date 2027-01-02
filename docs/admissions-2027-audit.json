@@ -15631,5 +15631,62 @@
       "confirmedCohortWindow": false
     },
     "note": "新增学校以及学院发布的报名参考文件。沈阳农业大学仅在院校页展示常设奖学金说明，2027 级校本部自主招生日期仍待核。"
+  },
+  "januaryNearWindowProspectusSourcesAndCyuAdmissionsColumn": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "sourceChanges": {
+      "cn-156": [
+        "https://gs.cczu.edu.cn/2026/0128/c1799a409484/page.htm"
+      ],
+      "cn-165": [
+        "https://yz.jxust.edu.cn/info/1012/2685.htm",
+        "https://yz.jxust.edu.cn/index/zsjz/bszsjz.htm"
+      ],
+      "cn-288": [
+        "https://grs.gdou.edu.cn/info/1028/7682.htm",
+        "https://grs.gdou.edu.cn/info/1028/8001.htm"
+      ],
+      "cn-307": [
+        "https://yz.usst.edu.cn/2025/1229/c3355a354747/page.htm"
+      ],
+      "cn-436": [
+        "https://yjs.whpu.edu.cn/info/1104/4977.htm"
+      ],
+      "cn-470": [
+        "https://www1.xzmu.edu.cn/yjsc/getcontent?id=106607&url=show"
+      ],
+      "cn-476": [
+        "https://yjsy.mnnu.edu.cn/info/1071/4765.htm"
+      ],
+      "cn-499": [
+        "https://grad.qdu.edu.cn/info/1127/4430.htm",
+        "https://grad.qdu.edu.cn/info/1127/4429.htm"
+      ],
+      "cn-533": [
+        "https://yjsy.glut.edu.cn/info/1018/4452.htm"
+      ],
+      "cn-544": [
+        "https://graduate.nxu.edu.cn/info/1082/8525.htm",
+        "https://graduate.nxu.edu.cn/info/1082/8557.htm",
+        "https://graduate.nxu.edu.cn/info/1082/8573.htm"
+      ],
+      "degree-10351": [
+        "https://yjsb.wzu.edu.cn/info/1188/10732.htm",
+        "https://yjsb.wzu.edu.cn/info/1188/11142.htm"
+      ],
+      "degree-11625": [
+        "https://www.zytx.org.cn/yjsj/zsjz/",
+        "https://www.zytx.org.cn/zjtx/zzjg/yjsb/zsxx/zsjz/202511/t20251112_117415.html",
+        "https://www.zytx.org.cn/zjtx/zzjg/yjsb/zsxx/zsjz/202501/t20250118_116837.html"
+      ]
+    },
+    "updatedPrimaryColumn": {
+      "school": "degree-11625",
+      "url": "https://www.zytx.org.cn/yjsj/zsjz/",
+      "previous": "https://www.cyu.edu.cn/yjsj/"
+    },
+    "note": "核对校级招生栏目、2026 级简章、部分学校补报名及学院办法，往年文件明确标注。未据往年发布或报名日期推定 2027 级截止日。"
   }
 }
