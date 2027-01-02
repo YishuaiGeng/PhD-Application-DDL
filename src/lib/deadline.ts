@@ -143,7 +143,8 @@ export function formatRange({ start, end, startOnly }: { start?: string; end?: s
 }
 
 /** 日期取自考试资讯类网站的转载，不是院校官网 */
-export const isReposted = (url: string) => /lingboyan\.com|gaodun\.com|educity\.cn|zhinengdayi\.com|163\.com|clewm\.net/.test(url);
+export const isReposted = (url: string) =>
+  /lingboyan\.com|gaodun\.com|educity\.cn|zhinengdayi\.com|163\.com|clewm\.net|synapse\.zhihuiya\.com/.test(url);
 
 export const onlyReposts = (sources: DeadlineItem['sources']) => sources.every(({ url }) => isReposted(url));
 
