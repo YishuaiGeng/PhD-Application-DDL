@@ -15431,5 +15431,28 @@
         ]
       }
     }
+  },
+  "januaryKashiDirectedDoctoralAdmission": {
+    "checkedOn": "2027-01-02",
+    "school": "degree-10763",
+    "partnerSchool": "东北林业大学",
+    "partnerProgramme": [
+      "071000",
+      "生物学"
+    ],
+    "eligibility": "喀什大学教职工",
+    "announcedPlaces": 1,
+    "partnerRegistration": [
+      "2026-11-02T12:00:00+08:00",
+      "2026-11-16T12:00:00+08:00"
+    ],
+    "ownDomesticRegistrationPending": true,
+    "sources": [
+      "https://yz.nefu.edu.cn/info/1028/4776.htm",
+      "https://yz.nefu.edu.cn/info/1028/4726.htm",
+      "https://yz.nefu.edu.cn/info/1028/4786.htm",
+      "https://www.ksu.edu.cn/info/1031/33175.htm",
+      "https://jyy.ksu.edu.cn/info/1681/11631.htm"
+    ]
   }
 }
