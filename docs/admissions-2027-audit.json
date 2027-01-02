@@ -16038,5 +16038,26 @@
       "feeDisclosure": "https://xxgkw.tjus.edu.cn/info/1042/1962.htm",
       "note": "核实体育学一级学科博士、体育专业博士授权，以及2027级起适用的专业型博士收费公示上限。2027年实际招生专业和日期待当年章程。"
     }
+  },
+  "januaryHrbustInternationalDoctoralApplications": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "school": "cn-426",
+    "internationalAdmissionsColumn": "https://gjhz.hrbust.edu.cn/513/listm.htm",
+    "applications": [
+      {
+        "url": "https://gjhz.hrbust.edu.cn/2026/1229/c513a110046/pagem.htm",
+        "deadline": "2027-03-15",
+        "category": "中国政府奖学金高水平研究生项目"
+      },
+      {
+        "url": "https://gjhz.hrbust.edu.cn/2026/1229/c513a110048/pagem.htm",
+        "deadline": "2027-06-15",
+        "category": "国际博士常规申请"
+      }
+    ],
+    "domesticAdmissionsColumn": "https://graduate.hrbust.edu.cn/3896/list.htm",
+    "note": "两个截止日期均出自 2026 年 12 月 29 日发布的本年度国际招生简章，适用于符合规定的外国籍申请人。学校国内普通招考报名时间仍待公告。"
   }
 }
