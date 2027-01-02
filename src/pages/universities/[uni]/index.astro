@@ -5,6 +5,7 @@ import { FollowButton } from '@/components/app/follow-button';
 import { SchoolBadges } from '@/components/app/school-badges';
 import { SchoolDeadlines } from '@/components/app/school-deadlines';
 import { SchoolLogo } from '@/components/app/school-logo';
+import { Chip, type ChipColor } from '@/components/base/badges/chip';
 import { ButtonLink } from '@/components/base/buttons/button';
 import WindowList from '@/components/WindowList.astro';
 import { admissionsOf, catalogOf, reviewFormats, reviewWindows } from '@/data/admissions';
@@ -12,6 +13,7 @@ import portals from '@/data/admission-portals.json';
 import { currentDeadlinesOf, deadlinesOf, deadlineSchools } from '@/data/deadlines';
 import { catalogOfCollege, catalogsOfSchool } from '@/data/major-index';
 import { catalog } from '@/data/major-catalog';
+import admissionReviews from '@/data/school-admission-reviews.json';
 import { universities } from '@/data/universities';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { admissionDocuments } from '@/lib/admission-documents';
@@ -33,6 +35,17 @@ const admissions = admissionsOf(u.slug);
 const entries: Record<string, SchoolPortal | undefined> = portals.schools as Record<string, SchoolPortal>;
 const entry = entries[u.slug];
 const note = entry && entryNote(entry);
+const reviewStatuses = {
+  'registration-verified': { label: '国内报名日期已核实', color: 'lime' },
+  'documents-reviewed': { label: '已有当年资料，国内报名日期待核', color: 'blue' },
+  'registration-pending': { label: '暂未核实国内报名日期', color: 'soft' },
+  'source-unavailable': { label: '公开来源暂未核实', color: 'yellow' },
+  unchecked: { label: '暂无核查记录', color: 'soft' },
+} as const satisfies Record<string, { label: string; color: ChipColor }>;
+type SchoolReview = { checkedOn: string; status: Exclude<keyof typeof reviewStatuses, 'unchecked'> };
+const reviews: Partial<Record<string, SchoolReview>> = admissionReviews.schools as Record<string, SchoolReview>;
+const review = admissionReviews.year === u.year ? reviews[u.slug] : undefined;
+const reviewStatus = reviewStatuses[review?.status ?? 'unchecked'];
 const related = [
   ...(entry?.portal ? [{ name: '学校研招网', url: entry.portal }] : []),
   ...(entry?.profile ? [{ name: '研招网单位页', url: entry.profile }] : []),
@@ -81,6 +94,13 @@ const heading = 'px-4 pt-4 pb-1 text-title-3-semibold text-text-primary sm:px-6'
       {u.doctoralCatalogUrl && <ButtonLink href={u.doctoralCatalogUrl} variant="secondary" trailingIcon={RiExternalLinkLine}>研招网{historical ? ` ${historical.year} ` : ''}目录</ButtonLink>}
     </div>
     {note && <p id="entry-note" class="w-full text-body-2-regular text-text-secondary lg:order-last">{note}</p>}
+    <div id="admission-review" class="flex w-full flex-wrap items-center gap-x-3 gap-y-1 text-body-2-regular text-text-secondary lg:order-last">
+      <span>{u.year} 级招生核查</span>
+      <Chip variant="caption" color={reviewStatus.color} className="py-0.5">{reviewStatus.label}</Chip>
+      <span class="tabular-nums">
+        最后核查 {review ? <time datetime={review.checkedOn}>{review.checkedOn}</time> : '暂无记录'}
+      </span>
+    </div>
   </header>
 
   <details id="admission-documents" class={cx(panel, 'group/documents scroll-mt-32 px-4 sm:px-6 lg:scroll-mt-20')}>
