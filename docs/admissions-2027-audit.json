@@ -15915,5 +15915,37 @@
     ],
     "examRangePrecision": "估计时段按简章原文显示，具体考试日期待学校发布。",
     "note": "新增港澳台博士招生目录和报考学院许可流程，并补录已核实的国际学生申请材料及考核安排。"
+  },
+  "januaryAhtcmDeadlineDiscrepancyAndMedicalAdmissionSources": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "schools": {
+      "cn-1196": {
+        "internationalDoctoralApplication": {
+          "agreedStart": "2027-01-01",
+          "publishedOn": "2026-11-03",
+          "conflictingEndDates": {
+            "https://rwxy.ahtcm.edu.cn/info/1051/30463.htm": "2027-06-01",
+            "https://rwxy.ahtcm.edu.cn/info/1116/30523.htm": "2027-06-20"
+          },
+          "note": "两份校方简章同日发布，截止日期待核实。保留确认的开始日期和两份学校原文；申请系统公开页面仅显示登录入口。"
+        },
+        "hmtProspectus": "https://yjsb.ahtcm.edu.cn/info/1251/76181.htm",
+        "hmtCatalogueAccess": "官方简章页提供目录附件，下载需要验证码。目录中的具体学院和专业待核验。",
+        "hmtAddedSteps": ["港澳台博士网上招生咨询", "港澳台博士初试准考证下载"]
+      },
+      "cn-347": {
+        "sources": [
+          "https://www.kmmu.edu.cn/List320.aspx?page=1",
+          "https://www.kmmu.edu.cn/List325.aspx",
+          "https://www.kmmc.cn/Pages_320_62152.aspx",
+          "https://www.kmmu.edu.cn/Pages_320_60118.aspx",
+          "https://www.kmmu.edu.cn/Pages_320_60345.aspx",
+          "https://www.kmmu.edu.cn/Pages_320_60503.aspx"
+        ],
+        "note": "定位到学校的招生工作栏目，以及往年国内报考的学校、院系入口。补齐当年港澳台博士的报考专业、推荐信与临床医学、口腔医学专业学位的资格限制。"
+      }
+    }
   }
 }

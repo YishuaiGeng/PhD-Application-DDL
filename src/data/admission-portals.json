@@ -260,6 +260,22 @@
         {
           "name": "招生章程与专项简章",
           "url": "https://yjsb.ahtcm.edu.cn/xxgk/zszc.htm"
+        },
+        {
+          "name": "2027 年港澳台招生简章及专业目录",
+          "url": "https://yjsb.ahtcm.edu.cn/info/1251/76181.htm"
+        },
+        {
+          "name": "2027 年来华研究生简章 · 通知公告版",
+          "url": "https://rwxy.ahtcm.edu.cn/info/1051/30463.htm"
+        },
+        {
+          "name": "2027 年来华研究生简章 · 学历教育版",
+          "url": "https://rwxy.ahtcm.edu.cn/info/1116/30523.htm"
+        },
+        {
+          "name": "来华留学生申请系统",
+          "url": "https://admission.ahtcm.istudyedu.com/"
         }
       ]
     },
@@ -2173,8 +2189,9 @@
       "url": "https://www.westlake.edu.cn/admissions/graduate/"
     },
     "cn-347": {
-      "kind": "graduate",
-      "url": "https://www.kmmc.cn/idx314.aspx",
+      "kind": "column",
+      "url": "https://www.kmmu.edu.cn/List320.aspx?page=1",
+      "portal": "https://www.kmmc.cn/idx314.aspx",
       "related": [
         {
           "name": "2027 年来华博士奖学金简章",
@@ -2187,6 +2204,22 @@
         {
           "name": "2027 年港澳台硕博招生简章",
           "url": "https://www.kmmc.cn/Pages_320_62152.aspx"
+        },
+        {
+          "name": "学位授权与导师栏目",
+          "url": "https://www.kmmu.edu.cn/List325.aspx"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://www.kmmu.edu.cn/Pages_320_60118.aspx"
+        },
+        {
+          "name": "2026 年博士第二批报名（往年参考）",
+          "url": "https://www.kmmu.edu.cn/Pages_320_60345.aspx"
+        },
+        {
+          "name": "2026 年博士第二批考核及院系入口（往年参考）",
+          "url": "https://www.kmmu.edu.cn/Pages_320_60503.aspx"
         }
       ]
     },
