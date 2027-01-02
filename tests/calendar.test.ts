@@ -217,6 +217,10 @@ test('分享地址保留考生范围与专业条件，原文链接过滤非网�
   assert.ok(sourceURL('https://example.edu.cn'));
   assert.ok(onlyReposts([{ title: '转载', url: 'https://example.163.com/' }]));
   assert.ok(onlyReposts([{ title: '转载', url: 'https://www.ais.cn/news/cooperation/45827' }]));
+  assert.ok(onlyReposts([
+    { title: '转载', url: 'https://wentchina.com/ynmu-international-admission-2027/' },
+    { title: '转载', url: 'https://nihaouhak.com/zh/guide/ymu-csc-2027.html' },
+  ]));
   assert.ok(!onlyReposts([{ title: '官网', url: 'https://example.edu.cn/' }]));
   assert.ok(!onlyReposts([{ title: '官网', url: 'https://example.edu.cn/?source=ais.cn' }]));
 });

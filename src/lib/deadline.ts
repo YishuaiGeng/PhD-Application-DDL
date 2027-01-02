@@ -145,7 +145,7 @@ export function formatRange({ start, end, startOnly }: { start?: string; end?: s
 /** 识别转载招生通知的媒体站点，调用方可传来源 URL 或域名。 */
 export function isReposted(source: string) {
   const hostname = URL.canParse(source) ? new URL(source).hostname : source;
-  return /(?:^|\.)(?:lingboyan\.com|gaodun\.com|educity\.cn|zhinengdayi\.com|163\.com|clewm\.net|synapse\.zhihuiya\.com|ais\.cn)$/i.test(hostname);
+  return /(?:^|\.)(?:lingboyan\.com|gaodun\.com|educity\.cn|zhinengdayi\.com|163\.com|clewm\.net|synapse\.zhihuiya\.com|ais\.cn|wentchina\.com|nihaouhak\.com)$/i.test(hostname);
 }
 
 export const onlyReposts = (sources: DeadlineItem['sources']) => sources.every(({ url }) => isReposted(url));

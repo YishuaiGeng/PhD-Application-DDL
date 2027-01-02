@@ -16140,5 +16140,37 @@
       "coalJointProgrammeProspectus": "https://yz.cumtb.edu.cn/upload/uid1/c/0f/ae/cc8ea9992941a310c3cb3b9155f9d0b0ff2ae0fc.pdf#page=9",
       "note": "两个矿大官方域名的 PDF 内容一致。第九页注明拟招 10 人、报名由煤科总院负责，未列该专项正式报名日期。"
     }
+  },
+  "januaryInternationalAndHmtApplicationSteps": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "hmtProspectuses": {
+      "cn-307": "https://www.gatzs.com.cn/yzbm/info/detail.action?id=1ms1mcfvsvzvdpqh&ty=0",
+      "cn-345": "https://www.gatzs.com.cn/yzbm/info/detail.action?id=0kn9yko7fmztku06&ty=0",
+      "cn-296": "https://www.gatzs.com.cn/yzbm/info/detail.action?id=5daeoffhxpk6vj6z&ty=0",
+      "cn-425": "https://www.gatzs.com.cn/yzbm/info/detail.action?id=t4yvuqk5ube45hy4&ty=0",
+      "cn-571": "https://www.gatzs.com.cn/yzbm/info/detail.action?id=8pq7m56ul87zw45y&ty=0"
+    },
+    "verified2027HmtSteps": {
+      "cn-307": "材料须在 1 月 11 日网上报名截止前发送，4 月 1 日至 4 月 10 日下载准考证，4 月 10 日 08:45 至 12:00 初试，5 月 20 日前复试。",
+      "cn-345": "参加报考点确认时，还须向学校研招科发送扫描材料。复试由学院或研究所通知。",
+      "cn-296": "5 月上中旬复试，场次另行通知，考生在复试时递交推荐信。",
+      "cn-571": "预计 5 月复试，综合能力（一）成绩须达到 90 分。"
+    },
+    "ymuCsc": {
+      "schoolAnnouncementColumn": "https://web.ymu.edu.cn/gjxy/tzgg.htm",
+      "schoolOriginal": "https://mp.weixin.qq.com/s/0Zr9BH1YiF0fGoNzZfjYVg",
+      "reprints": [
+        "https://wentchina.com/ynmu-international-admission-2027/",
+        "https://nihaouhak.com/zh/guide/ymu-csc-2027.html"
+      ],
+      "note": "转载均列申请时间 2026-11-13 至 2027-02-25。校方公众号原文要求验证，官网展示为转载待核。"
+    },
+    "hubuInternational": {
+      "officialApplicationGuide": "https://eng.hubu.edu.cn/index/Admission/Online_Application1.htm",
+      "officialApplicationSystem": "https://hubu.at0086.cn/student",
+      "note": "英文官网含博士专业目录和导师名录附件，下载需验证。未核实当年申请日期。"
+    }
   }
 }
