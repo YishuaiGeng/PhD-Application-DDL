@@ -15525,5 +15525,60 @@
       "2026-11-03"
     ],
     "note": "联培由四川大学组织报考。研究生单位自招日期仍待原文核验。往年简章仅用作参考。"
+  },
+  "januaryDoctoralReferenceDocumentsAndSyuctColumn": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "sourceChanges": {
+      "cn-203": [
+        "https://yjs.syty.edu.cn/info/1010/2691.htm"
+      ],
+      "cn-215": [
+        "https://grszs.syuct.edu.cn/list2.html?source=9",
+        "https://grszs.syuct.edu.cn/content.html?divcol=202601&id=868204927774626900",
+        "https://zbhk-new.lnyun.com.cn/www/hgdxzs/upload/file/20260429/615eb96e-25db-4313-9ffc-2f7be7de7a3c.pdf",
+        "https://zbhk-new.lnyun.com.cn/www/hgdxzs/upload/file/20260121/59153972-cc85-491f-a17e-72c361405d33.pdf",
+        "https://grszs.syuct.edu.cn/content.html?divcol=202605&id=907299092445532164",
+        "https://grszs.syuct.edu.cn/content.html?id=913816205125489288&divcol=202605"
+      ],
+      "cn-222": [
+        "https://www.ustl.edu.cn/yjszsw/info/1154/1328.htm"
+      ],
+      "cn-235": [
+        "https://www.xjnu.edu.cn/info/1071/67772.htm"
+      ],
+      "cn-272": [
+        "https://grc.sxnu.edu.cn/info/1077/10414.htm",
+        "https://grc.sxnu.edu.cn/info/1077/10474.htm",
+        "https://grc.sxnu.edu.cn/info/1077/10654.htm"
+      ],
+      "cn-278": [
+        "https://yjsxy.tyust.edu.cn/info/1202/3642.htm"
+      ],
+      "cn-336": [
+        "https://yjsy.yau.edu.cn/info/1025/29492.htm"
+      ],
+      "cn-450": [
+        "https://gs.usth.edu.cn/info/1016/1161.htm"
+      ],
+      "cn-516": [
+        "https://yjsy.gzmu.edu.cn/zsgz/bsyjszs/content_28291"
+      ],
+      "cn-528": [
+        "https://www.sdjzu.edu.cn/yjsc/info/1034/3164.htm",
+        "https://www.sdjzu.edu.cn/yjsc/info/1071/3159.htm",
+        "https://www.sdjzu.edu.cn/__local/5/A8/A8/6FB1F1D3DF9790A94DA75E5C4CF_D43C66EC_360A7.pdf"
+      ],
+      "cn-786": [
+        "https://yjsy.lntu.edu.cn/info/1131/3988.htm",
+        "https://yjsy.lntu.edu.cn/__local/7/9E/1F/4AFA607B1E7E380A9CC0101FC18_625FA942_32658.pdf"
+      ]
+    },
+    "updatedPrimaryColumn": {
+      "school": "cn-215",
+      "url": "https://grszs.syuct.edu.cn/list2.html?source=9"
+    },
+    "note": "实地核对博士招生栏目、往年简章、专业目录、导师一览或报考通知。历史文件均标注往年参考，2027 年校本部自主报名时间仍待核实。"
   }
 }
