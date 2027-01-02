@@ -16008,5 +16008,35 @@
       ],
       "note": "往年正式章程明确四个博士招生院系及查询入口。2027 年春季汉语进修通知属于非学历项目，尚待核实当年国际博士简章。"
     }
+  },
+  "januaryBistuDoctoralSourcesGmcApplicationAndTjusDegrees": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "bistu": {
+      "school": "cn-879",
+      "directDoctoralDirectory": "https://yanjiusheng.bistu.edu.cn/docs/2026-09/93081547ee6b4fd3a01c204caae79689.pdf",
+      "directDoctoralDirectoryDetails": "第 1 页单独列出仪器科学与光电工程学院（002）仪器科学与技术（080400）学术博士，直博目录列 10 人。其余行均为硕士。",
+      "formalSources": [
+        "https://yanjiusheng.bistu.edu.cn/zsgl/bsszs/jzml_10044/index.html",
+        "https://gd.bistu.edu.cn/tzgg/index.htm",
+        "https://gd.bistu.edu.cn/yjspy/dsfc/yqkxyjsxk/4536f02c354a4806a2b3cb2a9ad0c134.htm",
+        "https://gd.bistu.edu.cn/szdw/xyjs/azy/ckjsyyqx1/e8440f23a0b6453fb30971780e661cd6.htm"
+      ],
+      "forumLead": "https://muchong.com/t-16852500-1",
+      "note": "学院官网可核实两位导师的身份。论坛帖仅作为联系线索，未公布校级报名时间。"
+    },
+    "gmc": {
+      "school": "cn-515",
+      "applicationGuide": "https://soe.gmc.edu.cn/info/1008/1780.htm",
+      "addedSteps": ["国际学生博士东盟项目申请材料提交", "国际学生博士东盟项目综合面试与预录取"],
+      "attachmentAccess": "专业和导师目录可从校方简章下载，下载需要验证码。"
+    },
+    "tjus": {
+      "school": "cn-92",
+      "approvedDegrees": "https://zb.tjus.edu.cn/info/1002/5037.htm",
+      "feeDisclosure": "https://xxgkw.tjus.edu.cn/info/1042/1962.htm",
+      "note": "核实体育学一级学科博士、体育专业博士授权，以及2027级起适用的专业型博士收费公示上限。2027年实际招生专业和日期待当年章程。"
+    }
   }
 }
