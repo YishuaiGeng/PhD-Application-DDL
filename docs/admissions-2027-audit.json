@@ -15733,5 +15733,90 @@
       ]
     },
     "note": "院校版面补充往年博士艺术专业目录、分批报名和申请考核实施细则。2027 级自主报名时间仍待原文核验。"
+  },
+  "januaryUsstInternationalScheduleAndEngineeringDoctoralReferences": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "sourceChanges": {
+      "cn-313": [
+        "https://yz.shmtu.edu.cn/yxzc/list.htm",
+        "https://yz.shmtu.edu.cn/2026/0120/c8941a287923/page.htm"
+      ],
+      "cn-458": [
+        "https://zgy.zzuli.edu.cn/zspy/list.htm",
+        "https://zgy.zzuli.edu.cn/2026/0302/c22821a345960/page.htm"
+      ],
+      "cn-464": [
+        "https://www2.ncwu.edu.cn/shuili/info/1078/3704.htm"
+      ],
+      "cn-511": [
+        "https://yjsc.hainnu.edu.cn/2026/0213/c1834a163098/page.htm",
+        "https://yjsc.hainnu.edu.cn/2026/0411/c1799a164156/page.htm"
+      ],
+      "cn-531": [
+        "https://jyxb.gxnu.edu.cn/2026/0506/c3036a341397/page.htm"
+      ],
+      "cn-1018": [
+        "https://yjszs.cqjtu.edu.cn/info/1057/2623.htm",
+        "https://yjszs.cqjtu.edu.cn/info/1057/2622.htm",
+        "https://yjszs.cqjtu.edu.cn/info/1057/2625.htm",
+        "https://yjszs.cqjtu.edu.cn/info/1057/2624.htm"
+      ],
+      "cn-307": [
+        "https://iso.usst.edu.cn/2019/1212/c9507a199637/page.htm",
+        "https://iso.usst.edu.cn/_upload/article/images/9c/69/9452c49a49f9be5ea0aa610de085/747754b3-2bdb-4236-a7d2-e6eef0eeb810.jpg",
+        "https://iso.usst.edu.cn/9482/list.htm",
+        "https://iso.usst.edu.cn/_upload/article/files/18/c5/0847d9ad4d9d92faa7c42953b317/b6589b1d-c9e4-497a-90a7-ac4372a8061b.xls",
+        "https://iso.usst.edu.cn/_upload/article/files/18/c5/0847d9ad4d9d92faa7c42953b317/a3b858f7-1b24-4b51-97d7-04258756f6dc.xls",
+        "https://xxgk.usst.edu.cn/2026/1217/c8493a377277/page.htm"
+      ]
+    },
+    "updatedPrimaryColumn": {
+      "school": "cn-313",
+      "url": "https://yz.shmtu.edu.cn/yxzc/list.htm",
+      "previous": "https://yz.shmtu.edu.cn/"
+    },
+    "confirmedInternationalWindows": [
+      {
+        "school": "cn-307",
+        "label": "国际学生博士上海市政府奖学金网上申请",
+        "start": "2027-02-08",
+        "end": "2027-04-20",
+        "kind": "registration",
+        "source": "https://iso.usst.edu.cn/2019/1212/c9507a199637/page.htm"
+      },
+      {
+        "school": "cn-307",
+        "label": "国际学生博士自费项目网上申请",
+        "start": "2027-02-08",
+        "end": "2027-05-30",
+        "kind": "registration",
+        "source": "https://iso.usst.edu.cn/2019/1212/c9507a199637/page.htm"
+      },
+      {
+        "school": "cn-307",
+        "label": "国际学生博士中国政府奖学金 A 类预录取通知书登记",
+        "start": "2026-12-11",
+        "end": "2027-03-05",
+        "kind": "registration",
+        "source": "https://iso.usst.edu.cn/2019/1212/c9507a199637/page.htm"
+      },
+      {
+        "school": "cn-307",
+        "label": "国际学生博士中国政府奖学金 B 类预录取材料签发",
+        "start": "2027-03-06",
+        "end": "2027-03-11",
+        "kind": "system",
+        "calendarListed": false,
+        "source": "https://iso.usst.edu.cn/2019/1212/c9507a199637/page.htm"
+      }
+    ],
+    "applicationTimeCharts": [
+      "https://iso.usst.edu.cn/_upload/article/images/9c/69/9452c49a49f9be5ea0aa610de085/747754b3-2bdb-4236-a7d2-e6eef0eeb810.jpg",
+      "https://iso.usst.edu.cn/_upload/article/images/9c/69/9452c49a49f9be5ea0aa610de085/73cbcd6e-4ebc-4e2a-80f1-fa66b7c4118e.png",
+      "https://iso.usst.edu.cn/_upload/article/images/9c/69/9452c49a49f9be5ea0aa610de085/0d96f096-bb68-4d44-b320-f866e6620720.png"
+    ],
+    "note": "上海理工大学时间取自学校国际交流处 2027/2028 学年的申请时间图；A 类为校方预录取登记。往年工程博士资料均标为参考。"
   }
 }

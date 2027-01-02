@@ -61,7 +61,25 @@
     "cn-1018": {
       "kind": "column",
       "url": "https://yjszs.cqjtu.edu.cn/zsxx1/bsyjs.htm",
-      "portal": "https://yjszs.cqjtu.edu.cn/"
+      "portal": "https://yjszs.cqjtu.edu.cn/",
+      "related": [
+        {
+          "name": "2026 年专业学位博士招生章程（往年参考）",
+          "url": "https://yjszs.cqjtu.edu.cn/info/1057/2623.htm"
+        },
+        {
+          "name": "2026 年学术学位博士招生章程（往年参考）",
+          "url": "https://yjszs.cqjtu.edu.cn/info/1057/2622.htm"
+        },
+        {
+          "name": "2026 年专业学位博士招生专业目录（往年参考）",
+          "url": "https://yjszs.cqjtu.edu.cn/info/1057/2625.htm"
+        },
+        {
+          "name": "2026 年学术学位博士招生专业目录（往年参考）",
+          "url": "https://yjszs.cqjtu.edu.cn/info/1057/2624.htm"
+        }
+      ]
     },
     "cn-102": {
       "kind": "column",
@@ -1718,6 +1736,30 @@
         {
           "name": "2026 年博士招生简章（往年参考）",
           "url": "https://yz.usst.edu.cn/2025/1229/c3355a354747/page.htm"
+        },
+        {
+          "name": "2027 年国际学生博士申请时间",
+          "url": "https://iso.usst.edu.cn/2019/1212/c9507a199637/page.htm"
+        },
+        {
+          "name": "2027 年国际学生申请时间一览表（官网图）",
+          "url": "https://iso.usst.edu.cn/_upload/article/images/9c/69/9452c49a49f9be5ea0aa610de085/747754b3-2bdb-4236-a7d2-e6eef0eeb810.jpg"
+        },
+        {
+          "name": "国际学生博士招生专业及授课语言",
+          "url": "https://iso.usst.edu.cn/9482/list.htm"
+        },
+        {
+          "name": "2027 年国际博士自费及上海市政府奖学金专业目录",
+          "url": "https://iso.usst.edu.cn/_upload/article/files/18/c5/0847d9ad4d9d92faa7c42953b317/b6589b1d-c9e4-497a-90a7-ac4372a8061b.xls"
+        },
+        {
+          "name": "2027 年国际博士中国政府奖学金 B 类专业目录",
+          "url": "https://iso.usst.edu.cn/_upload/article/files/18/c5/0847d9ad4d9d92faa7c42953b317/a3b858f7-1b24-4b51-97d7-04258756f6dc.xls"
+        },
+        {
+          "name": "2027 年工程硕博士校企联培对接动态",
+          "url": "https://xxgk.usst.edu.cn/2026/1217/c8493a377277/page.htm"
         }
       ]
     },
@@ -1781,8 +1823,8 @@
       ]
     },
     "cn-313": {
-      "kind": "portal",
-      "url": "https://yz.shmtu.edu.cn/",
+      "kind": "column",
+      "url": "https://yz.shmtu.edu.cn/yxzc/list.htm",
       "related": [
         {
           "name": "国际博士高水平研究生奖学金申请流程",
@@ -1791,8 +1833,13 @@
         {
           "name": "国际博士招生导师信息",
           "url": "https://en.shmtu.edu.cn/_upload/article/files/e9/b3/e888f27341d6ad533bc562fb0f28/c947d4c5-79ec-46ca-b007-505d912d89c1.pdf"
+        },
+        {
+          "name": "2026 年博士招生章程（往年参考）",
+          "url": "https://yz.shmtu.edu.cn/2026/0120/c8941a287923/page.htm"
         }
-      ]
+      ],
+      "portal": "https://yz.shmtu.edu.cn/"
     },
     "cn-314": {
       "kind": "column",
@@ -2984,6 +3031,14 @@
         {
           "name": "2026 年博士招生简章（往年参考）",
           "url": "https://yjsc.zzuli.edu.cn/2026/0210/c20542a345529/page.htm"
+        },
+        {
+          "name": "卓越工程师学院 · 招生培养栏目",
+          "url": "https://zgy.zzuli.edu.cn/zspy/list.htm"
+        },
+        {
+          "name": "卓越工程师学院 · 2026 年博士招生通知（往年参考）",
+          "url": "https://zgy.zzuli.edu.cn/2026/0302/c22821a345960/page.htm"
         }
       ]
     },
@@ -3068,6 +3123,10 @@
         {
           "name": "国际教育学院 · 招生相关通知",
           "url": "https://ncwu.edu.cn/xxtz/gjjyxy.htm"
+        },
+        {
+          "name": "水利学院 · 2026 年专业学位博士招生简章（往年参考）",
+          "url": "https://www2.ncwu.edu.cn/shuili/info/1078/3704.htm"
         }
       ]
     },
@@ -3441,6 +3500,14 @@
         {
           "name": "化学与化工学院 · 2027 年本科直博复试细则",
           "url": "https://hgxy.hainnu.edu.cn/2026/0920/c3260a169674/page.htm"
+        },
+        {
+          "name": "2026 年博士招生简章（往年参考）",
+          "url": "https://yjsc.hainnu.edu.cn/2026/0213/c1834a163098/page.htm"
+        },
+        {
+          "name": "2026 年博士普通招考报名补充说明（往年参考）",
+          "url": "https://yjsc.hainnu.edu.cn/2026/0411/c1799a164156/page.htm"
         }
       ]
     },
@@ -3612,6 +3679,10 @@
         {
           "name": "国际博士广西政府东盟国家奖学金",
           "url": "https://english.gxnu.edu.cn/2026/1214/c4263a355380/page.htm"
+        },
+        {
+          "name": "教育学部 · 2026 年教育博士申请考核细则（往年参考）",
+          "url": "https://jyxb.gxnu.edu.cn/2026/0506/c3036a341397/page.htm"
         }
       ]
     },
