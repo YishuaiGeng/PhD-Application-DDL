@@ -238942,6 +238942,20 @@
               "end": "2026-10-15",
               "kind": "review",
               "note": "该阶段主要安排医学长学制转段。第一阶段有剩余计划的专业，经研究生院审核可继续组织复试录取。"
+            },
+            {
+              "label": "2027 年生物学与生物与医药博士方向介绍",
+              "kind": "system",
+              "source": {
+                "title": "青岛大学生命科学学院2027年研究生招生信息",
+                "url": "https://smkx.qdu.edu.cn/info/1050/2388.htm",
+                "publishedAt": "2026-08-10"
+              },
+              "note": "学院简介列出生物学（0710）学术博士和生物与医药（0860）专业博士。具体招录安排以研究生院公告为准。",
+              "subjects": [
+                "0710",
+                "0860"
+              ]
             }
           ],
           "source": {
@@ -239365,6 +239379,29 @@
             "url": "https://grad.qdu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1918568246&wbfileid=15311839"
           },
           "code": "030"
+        },
+        {
+          "name": "口腔医学院",
+          "source": {
+            "title": "青岛大学口腔医学院2027年研究生招生宣传",
+            "url": "https://dent.qdu.edu.cn/info/1054/2146.htm",
+            "publishedAt": "2026-08-09"
+          },
+          "windows": [
+            {
+              "label": "2027 年口腔医学专业博士方向介绍",
+              "kind": "system",
+              "source": {
+                "title": "青岛大学口腔医学院2027年研究生招生宣传",
+                "url": "https://dent.qdu.edu.cn/info/1054/2146.htm",
+                "publishedAt": "2026-08-09"
+              },
+              "note": "学院披露口腔颌面外科学、口腔内科学、口腔修复学和口腔正畸学等研究生方向。具体博士招生方向、名额及报考安排以研究生院正式公告为准。",
+              "subjects": [
+                "1052"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -273881,7 +273918,7 @@
           "label": "国际学生中文授课博士政府奖学金高校自主招生网上申请",
           "source": {
             "title": "中国美术学院2027年国际学生博士研究生（中文授课）招生简章",
-            "url": "https://admission.caa.edu.cn/info/1861/5111.htm"
+            "url": "https://admission.caa.edu.cn/sqzn/zgmsxy2027ngjxsbsyjs_zwsk_zsjz.htm"
           },
           "end": "2027-03-01",
           "note": "仅适用于国际学生。中国政府奖学金国别双边项目按本国主管部门或使领馆通知。"
@@ -273890,7 +273927,7 @@
           "label": "国际学生中文授课博士校级新生奖学金网上申请",
           "source": {
             "title": "中国美术学院2027年国际学生博士研究生（中文授课）招生简章",
-            "url": "https://admission.caa.edu.cn/info/1861/5111.htm"
+            "url": "https://admission.caa.edu.cn/sqzn/zgmsxy2027ngjxsbsyjs_zwsk_zsjz.htm"
           },
           "end": "2027-04-01",
           "note": "仅适用于国际学生。报名材料在中国美术学院国际学生服务平台上传。"
@@ -273899,7 +273936,7 @@
           "label": "国际学生中文授课博士自费网上申请",
           "source": {
             "title": "中国美术学院2027年国际学生博士研究生（中文授课）招生简章",
-            "url": "https://admission.caa.edu.cn/info/1861/5111.htm"
+            "url": "https://admission.caa.edu.cn/sqzn/zgmsxy2027ngjxsbsyjs_zwsk_zsjz.htm"
           },
           "end": "2027-04-01",
           "note": "仅适用于国际学生。报名材料在中国美术学院国际学生服务平台上传。"
@@ -273975,6 +274012,26 @@
             "url": "https://admission.caa.edu.cn/sqzn/CAA_2027_Admissions_Guide_for_International_Studen.htm"
           },
           "note": "学校简章内附英文授课专业目录和导师介绍，查看附件时可能需要验证码。"
+        },
+        {
+          "label": "国际学生中文授课博士中国政府奖学金申请人汉语成绩提交",
+          "kind": "materials",
+          "end": "2027-03-01",
+          "note": "简章要求申请中国政府奖学金者于 2027 年 3 月 1 日前提交 HSK 成绩。",
+          "source": {
+            "title": "中国美术学院2027年国际学生博士研究生（中文授课）招生简章",
+            "url": "https://admission.caa.edu.cn/sqzn/zgmsxy2027ngjxsbsyjs_zwsk_zsjz.htm"
+          }
+        },
+        {
+          "label": "国际学生中文授课博士其他申请人汉语成绩提交",
+          "kind": "materials",
+          "end": "2027-06-30",
+          "note": "简章要求其他申请人于 2027 年 6 月 30 日前提交 HSK 成绩。网报依原定截止日期办理。",
+          "source": {
+            "title": "中国美术学院2027年国际学生博士研究生（中文授课）招生简章",
+            "url": "https://admission.caa.edu.cn/sqzn/zgmsxy2027ngjxsbsyjs_zwsk_zsjz.htm"
+          }
         }
       ],
       "departments": []
@@ -276840,6 +276897,54 @@
                 "publishedAt": "2026-10-17"
               },
               "note": "学院公布民乐系博士生导师资料。"
+            }
+          ]
+        }
+      ]
+    },
+    "cn-488": {
+      "windows": [],
+      "departments": [
+        {
+          "name": "电子与信息工程学院",
+          "source": {
+            "title": "兰州交通大学陈梅教师主页 · 2027 年博士招生意向",
+            "url": "https://faculty.lzjtu.edu.cn/chenmei/zh_CN/zsxx/2553/content/1228.htm",
+            "publishedAt": "2024-03-30"
+          },
+          "windows": [
+            {
+              "label": "陈梅老师 · 2027 年博士招生意向",
+              "kind": "system",
+              "source": {
+                "title": "兰州交通大学陈梅教师主页 · 2027 年博士招生意向",
+                "url": "https://faculty.lzjtu.edu.cn/chenmei/zh_CN/zsxx/2553/content/1228.htm",
+                "publishedAt": "2024-03-30"
+              },
+              "note": "导师主页列出人工智能（0823J1）、交通物联网（0823Z5）和智能交通与信息系统工程（0823Z1）。实际招生专业、名额及报名时间以学校和学院正式通知为准。",
+              "subjects": [
+                "0823"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "自动化与电气工程学院",
+          "source": {
+            "title": "兰州交通大学王英教师主页 · 2027 年博士招生意向",
+            "url": "https://faculty.lzjtu.edu.cn/wangying/zh_CN/zsxx/4465/content/1367.htm",
+            "publishedAt": "2026-09-01"
+          },
+          "windows": [
+            {
+              "label": "王英老师 · 2027 年电气工程方向博士招生意向",
+              "kind": "system",
+              "source": {
+                "title": "兰州交通大学王英教师主页 · 2027 年博士招生意向",
+                "url": "https://faculty.lzjtu.edu.cn/wangying/zh_CN/zsxx/4465/content/1367.htm",
+                "publishedAt": "2026-09-01"
+              },
+              "note": "导师主页列出电气工程博士方向。当年招生专业代码、名额和报名时间以学校和学院正式通知为准。"
             }
           ]
         }

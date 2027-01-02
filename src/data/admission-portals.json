@@ -1149,8 +1149,8 @@
           "url": "https://admission.caa.edu.cn/sqzn/CAA_2027_Admissions_Guide_for_International_Studen.htm"
         },
         {
-          "name": "2027 年中文授课国际博士招生简章",
-          "url": "https://admission.caa.edu.cn/info/1861/5111.htm"
+          "name": "2027 年中文授课国际博士简章、专业目录与申请表",
+          "url": "https://admission.caa.edu.cn/sqzn/zgmsxy2027ngjxsbsyjs_zwsk_zsjz.htm"
         }
       ]
     },
@@ -1425,6 +1425,10 @@
         {
           "name": "2027 年本科直博及推免的校级工作办法与进程表",
           "url": "https://grs.gdou.edu.cn/info/1029/8242.htm"
+        },
+        {
+          "name": "2027 年推免及本科直博正式简章",
+          "url": "https://grs.gdou.edu.cn/info/1029/8232.htm"
         }
       ]
     },
@@ -2300,6 +2304,10 @@
         {
           "name": "研究生院",
           "url": "https://www.jlnu.edu.cn/yjsy/index.htm"
+        },
+        {
+          "name": "化学学院 · 王平课题组 2027 年招生意向（论坛发布）",
+          "url": "https://muchong.com/t-16839144-1"
         }
       ]
     },
@@ -2866,7 +2874,21 @@
     "cn-488": {
       "kind": "graduate",
       "url": "https://yjsc.lzjtu.edu.cn/",
-      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368589.dhtml"
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368589.dhtml",
+      "related": [
+        {
+          "name": "电子与信息工程学院 · 陈梅 2027 年博士招生意向",
+          "url": "https://faculty.lzjtu.edu.cn/chenmei/zh_CN/zsxx/2553/content/1228.htm"
+        },
+        {
+          "name": "自动化与电气工程学院 · 王英 2027 年博士招生意向",
+          "url": "https://faculty.lzjtu.edu.cn/wangying/zh_CN/zsxx/4465/content/1367.htm"
+        },
+        {
+          "name": "2026 年博士报考须知及申请考核受理办法（往年参考 · 转载）",
+          "url": "https://www.lingboyan.com/academicinfo-4-5240"
+        }
+      ]
     },
     "cn-49": {
       "kind": "column",
@@ -2941,6 +2963,22 @@
         {
           "name": "物理科学学院 · 博士生导师李强",
           "url": "https://physics.qdu.edu.cn/info/1073/2383.htm"
+        },
+        {
+          "name": "生命科学学院 · 2027 年学术及专业博士方向",
+          "url": "https://smkx.qdu.edu.cn/info/1050/2388.htm"
+        },
+        {
+          "name": "生命科学学院 · 博士招生栏目",
+          "url": "https://smkx.qdu.edu.cn/zsjy/bsyjszs.htm"
+        },
+        {
+          "name": "口腔医学院 · 2027 年研究生招生介绍",
+          "url": "https://dent.qdu.edu.cn/info/1054/2146.htm"
+        },
+        {
+          "name": "口腔医学院 · 博士生导师",
+          "url": "https://dent.qdu.edu.cn/szdw1/bssds.htm"
         }
       ]
     },
@@ -3450,6 +3488,14 @@
         {
           "name": "电气与控制工程学院 · 2027 年本科直博复试细则",
           "url": "https://dqgc.ncut.edu.cn/info/1127/2776.htm"
+        },
+        {
+          "name": "2027 年本科直博申请表（官方附件）",
+          "url": "https://yjsy.ncut.edu.cn/fujian1-beifanggongyedaxuezhaoshouyouxiuyingjiebenkebiyeshengmianshizhijiegongduboshixueweiyanjiushengshenqingbiao.docx"
+        },
+        {
+          "name": "2027 年本科直博专家推荐书（官方附件）",
+          "url": "https://yjsy.ncut.edu.cn/fujian2-beifanggongyedaxuezhaoshouyouxiuyingjiebenkebiyeshengmianshizhijiegongduboshixueweiyanjiushengzhuanjiatuijianshu.docx"
         }
       ]
     },
