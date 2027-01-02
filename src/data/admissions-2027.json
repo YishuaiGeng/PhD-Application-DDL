@@ -238610,22 +238610,24 @@
               "kind": "system"
             },
             {
-              "label": "直博复试时提交申请材料",
+              "label": "本科直博填报志愿后 2 天内提交材料",
               "source": {
-                "title": "安徽理工大学2027年接收推荐免试攻读研究生工作章程",
-                "url": "https://yjszs.aust.edu.cn/info/1041/1759.htm"
+                "title": "矿业工程学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://kygc.aust.edu.cn/info/1017/7960.htm",
+                "publishedAt": "2026-09-18"
               },
               "kind": "materials",
-              "note": "按章程提交申请表、成绩单等及至少两份教授书面推荐意见。"
+              "note": "按学院细则提交电子版及纸质材料。直博申请须提供至少两位所报学科教授的书面推荐意见。"
             },
             {
               "label": "直博院系综合考核",
               "source": {
-                "title": "安徽理工大学2027年接收推荐免试攻读研究生工作章程",
-                "url": "https://yjszs.aust.edu.cn/info/1041/1759.htm"
+                "title": "矿业工程学院2027年接收推荐免试研究生复试录取实施细则",
+                "url": "https://kygc.aust.edu.cn/info/1017/7960.htm",
+                "publishedAt": "2026-09-18"
               },
               "kind": "review",
-              "note": "复试日程按各招生学院通知。"
+              "note": "学院先审核材料再组织综合考核，具体复试时间、方式和地点由学院另行通知。"
             }
           ],
           "source": {
@@ -276438,6 +276440,21 @@
             "publishedAt": "2026-11-27"
           },
           "note": "学校开展 2027 年度导师招生资格审核，涉及临床医学学术博士（1002）和专业博士（1051）。考生报名以招生简章为准。"
+        }
+      ],
+      "departments": []
+    },
+    "degree-84506": {
+      "windows": [
+        {
+          "label": "2027 年免疫学博士招生简章（转载待核）",
+          "kind": "system",
+          "source": {
+            "title": "2027 年武汉生物制品研究所博士研究生招生简章（转载）",
+            "url": "https://synapse.zhihuiya.com/organization/7c9a183dfc62edcac635d0cec65bcb11",
+            "publishedAt": "2026-10-26"
+          },
+          "note": "转载标注原发布方为中国生物，列出的报名时间为 2026 年 11 月 1 日至 12 月 31 日。公众号原链接需完成访问验证，日期待原文核实。"
         }
       ],
       "departments": []
