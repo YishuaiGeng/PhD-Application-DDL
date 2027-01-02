@@ -15402,5 +15402,34 @@
         ]
       }
     }
+  },
+  "januaryApplicationScopesAndPrimaryPortalReview": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "sourceChanges": {
+      "degree-82301": {
+        "scope": "两处转载核对网报、材料日期，补齐联培报考单位及学博、专博考核形式。研究生院原文仍待核。",
+        "sources": [
+          "http://gs.iwhr.com/skyyjsy/zsgz/jzml/webinfo/2026/10/1794776601786728.htm",
+          "https://www.educity.cn/kbyy/5546967.html",
+          "https://www.gaodun.com/xuewei/1808958.html"
+        ]
+      },
+      "cn-269": {
+        "scope": "按学校 2027 级招生章程补齐申请考核、硕博连读、材料提交、综合考核及学位类型招生计划。批次日期待公布。",
+        "sources": [
+          "https://grs.sxau.edu.cn/info/1079/4812.htm"
+        ]
+      },
+      "cn-16406": {
+        "scope": "校方认知神经科学联培说明明确由西湖大学提供申请入口。项目页面未列招生年度或截止日。",
+        "sources": [
+          "https://dnas.dukekunshan.edu.cn/masters-and-opportunities/phd-opportunity-cognitive-neuroscience-westlake-dku-joint-phd-program/",
+          "https://www.kwoklab.org/",
+          "https://gradadmission.westlake.edu.cn/"
+        ]
+      }
+    }
   }
 }
