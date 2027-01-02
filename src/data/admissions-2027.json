@@ -202994,6 +202994,16 @@
               "end": "2026-10-18",
               "kind": "review",
               "note": "此为学校规定的院系工作节点，具体复试和体检日期由各学院确定。"
+            },
+            {
+              "label": "水产学院 2027 年博士生导师招生资格",
+              "kind": "system",
+              "source": {
+                "title": "水产学院2027年研究生导师招生资格审查情况公示",
+                "url": "https://scxy.gdou.edu.cn/info/1051/5303.htm",
+                "publishedAt": "2026-11-20"
+              },
+              "note": "公示附件列出水产学院博士生导师资格审核结果。报名、复试及实际接收名额以招生通知为准。"
             }
           ],
           "source": {
@@ -276458,6 +276468,171 @@
         }
       ],
       "departments": []
+    },
+    "cn-525": {
+      "notice": {
+        "title": "内蒙古医科大学2027年攻读全日制博士学位研究生招生简章",
+        "url": "https://yjsy.immu.edu.cn/info/1047/7815.htm",
+        "publishedAt": "2026-12-15"
+      },
+      "windows": [
+        {
+          "label": "普通招考博士网上报名",
+          "start": "2026-12-16",
+          "end": "2026-12-23",
+          "degree": "both",
+          "source": {
+            "title": "内蒙古医科大学2027年攻读全日制博士学位研究生招生简章",
+            "url": "https://yjsy.immu.edu.cn/info/1047/7815.htm",
+            "publishedAt": "2026-12-15"
+          },
+          "note": "全日制学术和专业博士均须登录研招网完成网上报名，逾期不补报。招生目录列出拟招生 50 人，实际人数以教育部最终计划为准。"
+        },
+        {
+          "label": "普通招考博士报名费缴纳",
+          "kind": "payment",
+          "start": "2026-12-16",
+          "end": "2026-12-23",
+          "degree": "both",
+          "source": {
+            "title": "内蒙古医科大学2027年攻读全日制博士学位研究生招生简章",
+            "url": "https://yjsy.immu.edu.cn/info/1047/7815.htm",
+            "publishedAt": "2026-12-15"
+          },
+          "note": "报名费 190 元。考生须在研招网博士报名系统完成缴费后，才能进入资格审核。"
+        },
+        {
+          "label": "普通招考博士资格审查材料上传",
+          "kind": "materials",
+          "start": "2026-12-25",
+          "end": "2026-12-28",
+          "degree": "both",
+          "source": {
+            "title": "内蒙古医科大学2027年攻读全日制博士学位研究生招生简章",
+            "url": "https://yjsy.immu.edu.cn/info/1047/7815.htm",
+            "publishedAt": "2026-12-15"
+          },
+          "note": "完成网报及缴费后，按简章入口登录学校材料提交系统。逾期未上传视为无效报名。"
+        },
+        {
+          "label": "普通招考博士初试笔试",
+          "kind": "review",
+          "start": "2027-03-13",
+          "end": "2027-03-14",
+          "degree": "both",
+          "source": {
+            "title": "内蒙古医科大学2027年攻读全日制博士学位研究生招生简章",
+            "url": "https://yjsy.immu.edu.cn/info/1047/7815.htm",
+            "publishedAt": "2026-12-15"
+          },
+          "note": "初试在金山校区举行，初试安排如有变化，以研究生院后续公告为准。"
+        },
+        {
+          "label": "普通招考博士复试及资格复审",
+          "kind": "review",
+          "degree": "both",
+          "source": {
+            "title": "内蒙古医科大学2027年攻读全日制博士学位研究生招生简章",
+            "url": "https://yjsy.immu.edu.cn/info/1047/7815.htm",
+            "publishedAt": "2026-12-15"
+          },
+          "note": "拟参加复试的考生须提交报名时上传材料的原件。复试时间及形式等候研究生院通知。"
+        }
+      ],
+      "departments": [
+        {
+          "code": "003",
+          "name": "中医学院",
+          "windows": []
+        },
+        {
+          "code": "004",
+          "name": "蒙医药学院",
+          "windows": []
+        },
+        {
+          "code": "099",
+          "name": "临床医学院（附属医院、教学医院）",
+          "windows": [
+            {
+              "label": "第一临床医学院 · 2027 年临床医学博导资格资料",
+              "kind": "system",
+              "degree": "professional",
+              "source": {
+                "title": "新增临床医学博士研究生指导教师入库名单暨2027年博导招生资格合格名单公示",
+                "url": "https://www.nmgfy.com/yygl/info/4348.html",
+                "publishedAt": "2026-11-10"
+              },
+              "note": "附属医院公开第一临床医学院部分临床方向导师资格。实际招生专业及报考导师以当年招生目录为准。"
+            }
+          ]
+        }
+      ]
+    },
+    "degree-14560": {
+      "windows": [],
+      "departments": [
+        {
+          "name": "艺术学系",
+          "windows": [
+            {
+              "label": "2027 年研究生招生 · 博导资料",
+              "kind": "system",
+              "source": {
+                "title": "2027 研招进行时 · 导师团队风采（一） · 艺术学系",
+                "url": "https://www.hrbcm.edu.cn/info/1024/10612.htm",
+                "publishedAt": "2026-10-14"
+              },
+              "note": "学院公布艺术学方向博导资料，其中列出比较艺术学博士指导方向。"
+            }
+          ]
+        },
+        {
+          "name": "音乐学系",
+          "windows": [
+            {
+              "label": "2027 年研究生招生 · 博导资料",
+              "kind": "system",
+              "source": {
+                "title": "2027 研招进行时 · 导师团队风采（二） · 音乐学系",
+                "url": "https://www.hrbcm.edu.cn/info/1024/10613.htm",
+                "publishedAt": "2026-10-14"
+              },
+              "note": "学院公布音乐学系博士生导师及培养方向。"
+            }
+          ]
+        },
+        {
+          "name": "声乐歌剧系",
+          "windows": [
+            {
+              "label": "2027 年研究生招生 · 博导资料",
+              "kind": "system",
+              "source": {
+                "title": "2027 研招进行时 · 导师团队风采（四） · 声乐歌剧系",
+                "url": "https://www.hrbcm.edu.cn/info/1024/10618.htm",
+                "publishedAt": "2026-10-15"
+              },
+              "note": "学院公布声乐歌剧系博士生导师资料。"
+            }
+          ]
+        },
+        {
+          "name": "民乐系",
+          "windows": [
+            {
+              "label": "2027 年研究生招生 · 博导资料",
+              "kind": "system",
+              "source": {
+                "title": "2027 研招进行时 · 导师团队风采（七） · 民乐系",
+                "url": "https://www.hrbcm.edu.cn/info/1024/10628.htm",
+                "publishedAt": "2026-10-17"
+              },
+              "note": "学院公布民乐系博士生导师资料。"
+            }
+          ]
+        }
+      ]
     }
   }
 }

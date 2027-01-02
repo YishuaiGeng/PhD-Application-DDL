@@ -1413,6 +1413,18 @@
         {
           "name": "研究生院",
           "url": "https://grs.gdou.edu.cn/"
+        },
+        {
+          "name": "水产学院 · 招生信息",
+          "url": "https://scxy.gdou.edu.cn/zsjy/zsxx.htm"
+        },
+        {
+          "name": "水产学院 · 2027 年博士生导师资格公示",
+          "url": "https://scxy.gdou.edu.cn/info/1051/5303.htm"
+        },
+        {
+          "name": "2027 年本科直博及推免的校级工作办法与进程表",
+          "url": "https://grs.gdou.edu.cn/info/1029/8242.htm"
         }
       ]
     },
@@ -3151,9 +3163,24 @@
       ]
     },
     "cn-525": {
-      "kind": "portal",
-      "url": "https://pgzs.immu.edu.cn/",
-      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368002.dhtml"
+      "kind": "column",
+      "url": "https://yjsy.immu.edu.cn/zsgz/bszs.htm",
+      "profile": "https://yz.chsi.com.cn/sch/schoolInfo--schId-368002.dhtml",
+      "portal": "https://yjsy.immu.edu.cn/",
+      "related": [
+        {
+          "name": "2027 年全日制博士招生简章",
+          "url": "https://yjsy.immu.edu.cn/info/1047/7815.htm"
+        },
+        {
+          "name": "2027 年博士招生专业目录和报考附件",
+          "url": "https://yjsy.immu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1896801848&wbfileid=E1730A58BC144A850C57F6DB5A09B6CB"
+        },
+        {
+          "name": "附属医院 · 2027 年临床医学博导招生资格",
+          "url": "https://www.nmgfy.com/yygl/info/4348.html"
+        }
+      ]
     },
     "cn-528": {
       "kind": "admissions",
@@ -3327,6 +3354,14 @@
         {
           "name": "博士生导师",
           "url": "https://yjszs.qlu.edu.cn/bssds/list.htm"
+        },
+        {
+          "name": "生物工程学部 · 博士生导师名录",
+          "url": "https://sgxb.qlu.edu.cn/bssds/list.psp"
+        },
+        {
+          "name": "轻工学部 · 轻工技术与工程博士点",
+          "url": "https://qgxy.qlu.edu.cn/2025/1025/c2539a268023/page.htm"
         }
       ]
     },
@@ -4294,7 +4329,25 @@
     },
     "degree-14560": {
       "kind": "admissions",
-      "url": "https://www.hrbcm.edu.cn/zsgz/yjszs.htm"
+      "url": "https://www.hrbcm.edu.cn/zsgz/yjszs.htm",
+      "related": [
+        {
+          "name": "艺术学系 · 2027 年博导资料",
+          "url": "https://www.hrbcm.edu.cn/info/1024/10612.htm"
+        },
+        {
+          "name": "音乐学系 · 2027 年博导资料",
+          "url": "https://www.hrbcm.edu.cn/info/1024/10613.htm"
+        },
+        {
+          "name": "声乐歌剧系 · 2027 年博导资料",
+          "url": "https://www.hrbcm.edu.cn/info/1024/10618.htm"
+        },
+        {
+          "name": "民乐系 · 2027 年博导资料",
+          "url": "https://www.hrbcm.edu.cn/info/1024/10628.htm"
+        }
+      ]
     },
     "degree-80000": {
       "kind": "column",

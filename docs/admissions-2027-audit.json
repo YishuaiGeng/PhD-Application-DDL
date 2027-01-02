@@ -15112,5 +15112,27 @@
       "repost": "https://synapse.zhihuiya.com/organization/7c9a183dfc62edcac635d0cec65bcb11"
     },
     "domesticRegistrationPending": 153
+  },
+  "januaryCorrectedGraduatePortalAndDoctorateCatalogue": {
+    "checkedOn": "2027-01-02",
+    "schools": [
+      "cn-525",
+      "cn-288",
+      "degree-14560",
+      "cn-547"
+    ],
+    "verifiedDomesticApplication": {
+      "school": "cn-525",
+      "start": "2026-12-16",
+      "end": "2026-12-23",
+      "source": "https://yjsy.immu.edu.cn/info/1047/7815.htm"
+    },
+    "verifiedCatalogue": {
+      "school": "cn-525",
+      "departments": 3,
+      "programmeRows": 22,
+      "source": "https://yjsy.immu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1896801848&wbfileid=E1730A58BC144A850C57F6DB5A09B6CB"
+    },
+    "domesticRegistrationPending": 152
   }
 }
