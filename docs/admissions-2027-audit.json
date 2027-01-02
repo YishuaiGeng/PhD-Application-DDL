@@ -16172,5 +16172,41 @@
       "officialApplicationSystem": "https://hubu.at0086.cn/student",
       "note": "英文官网含博士专业目录和导师名录附件，下载需验证。未核实当年申请日期。"
     }
+  },
+  "januaryDomesticSourceRecheck": {
+    "checkedOn": "2027-01-02",
+    "verifiedDomesticRegistrationUnits": 35,
+    "pendingDomesticRegistrationUnits": 150,
+    "sourceIntake": {
+      "linksChecked": 752,
+      "unitsReached": 107,
+      "reviewedPriorityOne": 18
+    },
+    "cczu": {
+      "school": "cn-156",
+      "source": "https://gs.cczu.edu.cn/2026/1224/c1798a429000/page.htm",
+      "note": "12 月 25 日公布导师资格审核安排。院系须于 1 月 6 日前完成导师遴选并公示 3 个工作日。这是导师资格流程。"
+    },
+    "bistu": {
+      "school": "cn-879",
+      "source": "https://gd.bistu.edu.cn/tzgg/346d54d8b0f34cfcb64a1d3b1c09d8e5.htm",
+      "note": "院系细则给出本科直博材料、面试与录取说明。10 月 19 日前为预计安排，适用于仪器科学与光电工程学院推免（含直博）。"
+    },
+    "hutb": {
+      "school": "cn-407",
+      "source": "https://admi.hutb.edu.cn/zszc/yjszszc/bszszc",
+      "note": "新增校级博士章程发布栏目，当前列出往年简章。"
+    },
+    "epgc": {
+      "school": "degree-92031",
+      "officialProspectusColumn": "https://www.epgc.mil.cn/catalog-91.shtml",
+      "officialEligibility": "https://www.epgc.mil.cn/catalog-90/5631.shtml",
+      "note": "简章官方入口与转载所引公众号链接相同，地方考生 1 月启动属于预告。具体网报日期待校方通知。"
+    },
+    "xzu": {
+      "school": "cn-364",
+      "officialGuide": "https://yjszs.xzu.edu.cn/info/1007/1651.htm",
+      "note": "重新取得校方的简章与部分细则网页，简章和目录 PDF 本次连接失败。网上报名流程仍按现有标记展示。"
+    }
   }
 }

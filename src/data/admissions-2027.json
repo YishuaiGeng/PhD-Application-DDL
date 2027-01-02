@@ -225056,20 +225056,24 @@
             {
               "label": "直博申请材料审核",
               "source": {
-                "title": "北京信息科技大学2027年接收推荐免试研究生（含直博生）工作办法",
-                "url": "https://yanjiusheng.bistu.edu.cn/docs/2026-09/8a48024555014c02a82015531e7bfb6f.pdf"
+                "title": "北京信息科技大学仪器科学与光电工程学院2027年推免生（含直博生）复试录取实施细则",
+                "url": "https://gd.bistu.edu.cn/tzgg/346d54d8b0f34cfcb64a1d3b1c09d8e5.htm",
+                "publishedAt": "2026-09-16"
               },
               "kind": "materials",
-              "note": "按招生单位要求提交，具体节点见院系通知。"
+              "note": "学院按申请先后审核。直博申请者须按学院要求单独提交至少两份相关学科专家的密封推荐信，其余材料见细则。"
             },
             {
-              "label": "直博院系综合考核",
+              "label": "仪器科学与光电工程学院本科直博面试预告",
               "source": {
-                "title": "北京信息科技大学2027年接收推荐免试研究生（含直博生）工作办法",
-                "url": "https://yanjiusheng.bistu.edu.cn/docs/2026-09/8a48024555014c02a82015531e7bfb6f.pdf"
+                "title": "北京信息科技大学仪器科学与光电工程学院2027年推免生（含直博生）复试录取实施细则",
+                "url": "https://gd.bistu.edu.cn/tzgg/346d54d8b0f34cfcb64a1d3b1c09d8e5.htm",
+                "publishedAt": "2026-09-16"
               },
               "kind": "review",
-              "note": "由招生学院按工作办法组织。"
+              "note": "学院细则拟在 10 月 19 日前于沙河校区组织面试，具体场次按学院通知。综合考核按材料审核占 20%、面试占 80% 计分。",
+              "end": "2026-10-19",
+              "tentative": true
             },
             {
               "label": "光电学院课题组博士招生咨询（论坛线索）",
@@ -275581,7 +275585,18 @@
             "url": "https://mp.weixin.qq.com/s/Fwz-uOjhhZIVT0OEJzCL0w",
             "publishedAt": "2026-09-24"
           },
-          "note": "学校简章写明拟于2027年1月启动，具体时间另行通知。"
+          "note": "转载简章显示无军籍地方考生报名拟于 2027 年 1 月启动，具体时间另行通知。学校的简章栏目可查原文。",
+          "tentative": true
+        },
+        {
+          "label": "无军籍地方考生博士申请考核条件",
+          "kind": "system",
+          "source": {
+            "title": "火箭军工程大学“申请-考核”制博士研究生基本条件",
+            "url": "https://www.epgc.mil.cn/catalog-90/5631.shtml",
+            "publishedAt": "2026-09-23"
+          },
+          "note": "在原文的地方无军籍考生部分核对外语水平和学术成果要求。具体资格、材料与报名日期以当次招考公告为准。"
         }
       ],
       "departments": []
@@ -277236,7 +277251,7 @@
       "notice": {
         "title": "关于开展常州大学2027年度博士生导师招生资格审核工作的通知",
         "url": "https://gs.cczu.edu.cn/2026/1224/c1798a429000/page.htm",
-        "publishedAt": "2026-12-24"
+        "publishedAt": "2026-12-25"
       },
       "windows": [
         {
@@ -277245,9 +277260,19 @@
           "source": {
             "title": "常州大学2027年博士生招生学科及研究方向（导师资格审核附件）",
             "url": "https://gs.cczu.edu.cn/_upload/article/files/89/b4/161f34b94544b6e73a7994847411/e8a8e714-436b-4674-9f80-58059bd7ab5c.doc",
-            "publishedAt": "2026-12-24"
+            "publishedAt": "2026-12-25"
           },
           "note": "学校导师资格审核附件列出 0805 材料科学与工程、0837 安全科学与工程、0820 石油与天然气工程及各自研究方向。考生报名安排待学校发布。"
+        },
+        {
+          "label": "2027 年博士招生导师资格审核安排",
+          "kind": "system",
+          "source": {
+            "title": "关于开展常州大学2027年度博士生导师招生资格审核工作的通知",
+            "url": "https://gs.cczu.edu.cn/2026/1224/c1798a429000/page.htm",
+            "publishedAt": "2026-12-25"
+          },
+          "note": "通知要求相关学院在 1 月 6 日前完成导师遴选并公示 3 个工作日，向研究生院报送名单。考生报名窗口和正式招生目录以随后发布的简章为准。"
         }
       ],
       "departments": []
