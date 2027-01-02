@@ -16288,5 +16288,55 @@
       "partnerVisit": "https://news.gxu.edu.cn/info/1002/44075.htm",
       "note": "广西大学新闻仅确认持续推进联培工作的交流，没有当年报考安排。"
     }
+  },
+  "januaryMusicOfficialBrochureAndCandidateSources": {
+    "checkedOn": "2027-01-02",
+    "ccmusic": {
+      "school": "cn-571",
+      "schoolNotice": "https://yjsy.ccmusic.edu.cn/zsgz/bsyjszs/c7c0087518d4432d8a8ec966703fa2c6.htm",
+      "primaryPdf": "https://yjsy.ccmusic.edu.cn/docs/2026-12/ee31cbcca422416d8634cf541d1d48d9.pdf",
+      "recommendationTemplate": "https://yjsy.ccmusic.edu.cn/docs/2026-12/b4d12149391543d38cd2e20f979a636c.docx",
+      "platformNotice": "https://www.gatzs.com.cn/yzbm/info/detail.action?id=8pq7m56ul87zw45y&ty=0",
+      "examPoints": {
+        "北京理工大学": "https://grd.bit.edu.cn/zsgz/gatzsgz/tzgg_gat/a74e232d8756468882094d2508949263.htm",
+        "同济大学": "https://www.gatzs.com.cn/gatzsinfo/yzDetailInfo.action?categoryId=2381078640&infoId=3583680536&schId=2381067801",
+        "广州": "https://www.gatzs.com.cn/gatzsinfo/yzDetailInfo.action?categoryId=858151&infoId=3583684697&schId=858091",
+        "福州": "https://www.gatzs.com.cn/gatzsinfo/yzDetailInfo.action?categoryId=3539655095&infoId=3583679521&schId=3539655038",
+        "香港": "https://www.gatzs.com.cn/gatzsinfo/yzDetailInfo.action?categoryId=858154&infoId=3583677562&schId=858097",
+        "澳门": "https://www.gatzs.com.cn/gatzsinfo/yzDetailInfo.action?categoryId=858157&infoId=3583679648&schId=858142"
+      },
+      "note": "六个报考点各自发布的首次确认和缴费期限不同。港澳台报名、初试和复试仅适用于校方简章所列考生。内地普通招考日期未确认。"
+    },
+    "cafa": {
+      "school": "cn-564",
+      "previousDomesticNotice": "https://www.cafa.edu.cn/st/2026/80633479.htm",
+      "previousInternationalNotice": "https://www.cafa.edu.cn/st/2026/80633485.htm"
+    },
+    "sta": {
+      "school": "degree-10279",
+      "publishedScholarshipScope": "https://iso.sta.edu.cn/e7/0e/c28a124686/page.htm",
+      "note": "奖学金通知中的时段适用于跨文化交流硕士，不能作为博士申请日期。"
+    },
+    "hut": {
+      "school": "degree-11535",
+      "previousAssessmentIndex": "https://yjsy.hut.edu.cn/info/1025/12771.htm",
+      "academicUnits": {
+        "包装工程学院 · 博士生招生": "https://package.hut.edu.cn/list2023.jsp?urltype=tree.TreeTempUrl&wbtreeid=1621",
+        "材料科学与工程学院 · 2026 年博士复试方案（往年参考）": "https://metal.hut.edu.cn/info/1653/42784.htm",
+        "包装工程学院 · 2026 年博士复试方案（往年参考）": "https://package.hut.edu.cn/info/1207/16148.htm",
+        "生物与医学工程学院 · 2026 年博士复试方案（往年参考）": "https://lifechem.hut.edu.cn/info/2162/36071.htm",
+        "包装设计艺术学院 · 2026 年博士复试方案（往年参考）": "https://art.hut.edu.cn/info/1821/81499.htm"
+      }
+    },
+    "swun": {
+      "school": "cn-231",
+      "previousDepartmentNotice": "https://xmsyxy.swun.edu.cn/__local/0/12/84/2147D3B742388FB4D34CFEE19D1_804CA62D_3166D.pdf",
+      "note": "校级 2026 简章及 2027 直博通知仍未读取到原文。"
+    },
+    "syty": {
+      "school": "cn-203",
+      "verifiedSecondaryPortal": "https://yjsc.syty.edu.cn/tzgg/tzgg_zsgz_.htm",
+      "previousPortal": "https://yjs.syty.edu.cn/zsgong_z/tzgg.htm"
+    }
   }
 }
